@@ -1,16 +1,20 @@
-|**Lancer**|
+---
+url: "https://es.coppermind.net/wiki/Lancer"
+aliases:
+  - "Lanceryn"
+---
+|**Lancer **||
 |-|-|
-|**Type**|Greatshell|
-|**Sapient**|Yes|
-|**Native to**|[[Aimia\|Aimia]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Grancaparazón|
+|**Racional **|Sí|
+|**Nativo de **|[[Aimia]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-The **lanceryn** (singular: lancer) are a type of [[Greatshell\|greatshell]] native to [[Aimia\|Aimia]].
-The lanceryn were originally the **Ancient Guardians** or **Guardians of Ancient Sins**, tasked with the keeping of the [[Dawnshard\|Dawnshard]] underneath [[Akinah\|Akinah]]. Like all greatshells, the lanceryn were enormous. It is likely they could fly and bonded [[Mandra\|mandras]]. They, like the modern larkin, had the ability to feed on [[Investiture\|Investiture]]. At the fall of their species, the [[Sleepless\|Sleepless]] took over their role protecting the Dawnshard. Some hordelings had bred with lanceryn prior to their fall, thus passing on the ability to feed on Investiture, albeit in a limited manner.
-It is commonly believed that the lanceryn died off during the [[Scouring of Aimia\|scouring of Aimia]], to the dismay of those who had harvested their [[Gemheart\|gemhearts]]. They were the last creature known to produce gemhearts of large size prior to the discovery of the [[Chasmfiend\|chasmfiends]] on the [[Shattered Plains\|Shattered Plains]]. However, it appears that the lanceryn live on in some way in [[Larkin\|larkin]]. The [[Sleepless\|Sleepless]] [[Nikliasorm\|Nikliasorm]] believes that [[Chiri-Chiri\|Chiri-Chiri]], a larkin, is an Ancient Guardian in her own right. It also says that lanceryn are now called larkin. They are "kind of the same species." Although there is some relationship between the two, it is unclear as of yet exactly what that relationship is.
-In the undersea caverns of Aimia, there is a room containing six greatshell skulls made of carapace, presumably belonging to lanceryn. They appear to turn to face [[Rysn\|Rysn]] while she is in a nearby cavern.
+Los **lanceryn** (singular: lancer) son un tipo de [[Grancaparazón\|grancaparazón]] nativo de [[Aimia]].[1]
 
+Los lanceryn eran originalmente los **Antiguos Guardianes** o **Guardianes de los Antiguos Pecados**,[2] encargados de la custodia de la [[Esquirla del Amanecer]] bajo [[Akinah]]. Como todos los grancaparazones, los lanceryn eran enormes. Es probable que pudieran volar y se vincularan a [[Mandra\|mandras]]. Al igual que el larkin moderno, tenían la capacidad de alimentarse de [[Investidura]]. Al caer su especie, los [[Insomne\|Insomnes]] asumieron su papel de protección de la Esquirla del Amanecer. Algunos horlinos se habían reproducido con lanceryn antes de su caída, transmitiendo así la capacidad de alimentarse de Investidura, aunque de forma limitada.[3]
 
+Se cree comúnmente que los lanceryn murieron durante [[La destrucción de Aimia\|la destrucción de Aimia]], para consternación de los que habían cosechado sus [[Gema corazón\|gemas corazón]]. Eran la última criatura conocida que producía gemas corazón de gran tamaño antes del descubrimiento de los [[Abismoide\|abismoides]] en las [[Llanuras Quebradas]].[1] Sin embargo, parece que los lanceryn perviven de algún modo en [[Larkin\|larkin]].[4][5] El [[Insomne]] [[Nikliasorm]] cree que [[Chiri-Chiri]], una larkin, es una Antigua Guardiana por derecho propio. También dice que los lanceryn ahora se llaman larkin.[3] Son "más o menos de la misma especie".[5] Aunque existe cierta relación entre ambos, todavía no está claro cuál es exactamente.
 
-https://coppermind.net/wiki/Lancer
+En las cavernas submarinas de Aimia, hay una sala que contiene seis cráneos de grancaparazones, presumiblemente pertenecientes a lanceryn. Parecen volverse para mirar a [[Rysn]] mientras ella está en una caverna cercana.[3]

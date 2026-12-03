@@ -1,12 +1,11 @@
-|**ShanVen**|
+---
+url: "https://es.coppermind.net/wiki/ShanVen"
+---
+|**ShanVen **||
 |-|-|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**ShanVen** is one of the original followers of the [[Shu-Korath\|Shu-Korath]] religion, and [[Korath\|Korath's]] right-hand man.
-He took the budding religion to [[Teod\|Teod]] as their young monarchy had established it as the state religion.
+**ShanVen** es uno de los seguidores originales de la religión [[Shu-Korath]], y la mano derecha de [[Korath]].[1]
 
-
-
-https://coppermind.net/wiki/ShanVen
+Llevó la incipiente religión a [[Teod]], ya que su joven monarquía la había establecido como religión del Estado.

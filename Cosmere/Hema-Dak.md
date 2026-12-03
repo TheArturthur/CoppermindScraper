@@ -1,12 +1,10 @@
-|**Hema-Dak**|
+---
+url: "https://es.coppermind.net/wiki/Hema-Dak"
+---
+|**Hema-Dak **||
 |-|-|
-|**Nationality**|[[Natan\|Natan]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Nacionalidad **|[[De Natan\|de Natan]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Hema-Dak** lives with her children in a small port on the eastern edge of [[Roshar\|Roshar]] in an area that used to be part of the kingdom of [[Natanatan\|Natanatan]]. Her sister was sick with a fever when the [[Everstorm\|Everstorm]] came through, and [[Puuli\|Puuli]] babysat for her so she could visit her sister and take her broth.
-
-
-
-https://coppermind.net/wiki/Hema-Dak
+**Hema-Dak** vive con sus hijos en un pequeño puerto en el extremo oriental de [[Roshar]], en una zona que solía formar parte del reino de [[Natanatan]]. Su hermana estaba enferma con fiebre cuando pasó la [[Tormenta eterna\|tormenta eterna]], y [[Puuli]] la cuidó para poder visitar a su hermana y tomar su caldo.[1]

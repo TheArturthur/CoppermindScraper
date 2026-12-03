@@ -1,12 +1,9 @@
-|**Suna**|
+---
+url: "https://es.coppermind.net/wiki/Suna"
+---
+|**Suna **||
 |-|-|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Cosmere]]|
 
-For the character on Roshar, see [[Suna (Roshar)\|Suna (Roshar)]].
-**Suna** is an unknown being or entity mentioned by [[Prasanva\|Prasanva]]. They seem to command the same reverence as [[Silajana\|Silajana]], suggesting that they may be a [[/wiki/Aether#Primal Aethers]].
-
-
-
-https://coppermind.net/wiki/Suna
+**Suna** es un ser o entidad desconocido mencionado por [[Prasanva]]. Parece imponer la misma reverencia que Silajana, sugiriendo que puede ser un [[Éter\|éter primordial]].[1]

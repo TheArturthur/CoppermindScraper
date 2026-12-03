@@ -1,65 +1,62 @@
-|**Ulaam**|
+---
+url: "https://es.coppermind.net/wiki/Ulaam"
+---
+|**Ulaam **||
 |-|-|
-||
-|**Abilities**|[[Worldhopper\|Worldhopper]]|
-|**Species**|[[Kandra\|Kandra]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|![[attachments/200px-Ulaam_by_Marie_Seeberger.jpg]]||
+|**Capacidades **|[[Saltamundos]]|
+|**Especie **|[[Kandra]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Ulaam** is a [[Kandra\|kandra]] on [[Scadrial\|Scadrial]] and later [[Lumar\|Lumar]].
+**Ulaam** es un [[Kandra\|kandra]] de [[Scadrial]] y más tarde aparece en [[Lumar]].[1][2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Relationships. [[#Relationships]] 
+![[attachments/300px-Ulaam_by_ohnoesaxel.jpg|]] Al ser un kandra, Ulaam tiene la capacidad de alterar drásticamente su forma física.[3] Mientras está a bordo del *[[Canto del cuervo]]*, mantiene rasgos inhumanamente afilados, piel gris ceniza, cabello negro como el carbón y ojos rojo sangre;[2] parecido a un [[Dzhamar\|Dzhamariano]] de [[Sel]].[4] Se viste con un traje elegante (que anteriormente pertenecía a [[Hoid]]) de un estilo que [[Trenza]] consideraba extraño. Encuentra el traje negro puro, planchado y sin botones más elegante que los uniformes que llevaba la nobleza de su isla.[2]
 
-4. [[#Hoid]] 
-4. [[#Riina]] 
+Conocido como el Dr. Ulaam, tiene un amplio conocimiento en medicina y desempeña el papel de cirujano del barco.[2] Hoid incluso afirma que Ulaam es el mejor médico que ha conocido.[5] Ulaam habla con una voz refinada pero excitada, a menudo añadiendo "¿hummm?" a sus preguntas.[2] De forma similar a cómo VenDell se dedica a hacer tratos con la gente por sus huesos una vez que mueren,[6] Ulaam intenta hacer ofertas por órganos y extremidades como los ojos, riñones, lengua, cerebro, manos y dedos de [[Trenza]].[2][7][8][5] No suele intentar imitar a humanos u otros animales, lo que resulta en una personalidad completamente única, incluso entre otros de su especie.[9] 
+Ulaam afirma ser la criatura menos peligrosa en el barco; después de ser acusado por [[Ann]] de comerse a la gente, aclara que solo se alimenta de los muertos y se compara a sí mismo con una lombriz o una bacteria.[2]
 
+>“*¡Yo siempre digo que cuando las tribulaciones te atribulen, hay que poner una buena cara! O varias.*”
+>\- Ulaam[10]
 
-5 Notes. [[#Notes]] 
+Ulaam tiene un sentido del humor sarcástico y morboso (ofreciendo manos literalmente cuando ofrece su ayuda).[10] Sus bromas a menudo se perciben como bastante macabras y, aunque es extremadamente amigable, carece de empatía y perspicacia.[5] Ulaam es muy consciente del [[Cosmere]] y tiene un amplio conocimiento de los [[Éter\|éteres]] tanto en este planeta como en otros. Explica a Trenza el uso, mecánica, e historia de varias [[Esporas de éter\|esporas]] incluyendo la [[Esencia de Medianoche]].[7] Ulaam es muy querido y respetado por sus compañeros de tripulación. Siempre está dispuesto y entusiasmado a dar atención médica, ayudar con experimentos o participar en negociaciones amistosas. Ya sea porque esté físicamente incapacitado o simplemente moralmente en contra, le dice a Trenza que sería incorrecto interferir y ayudar en el motín de la tripulación, y que solo puede ofrecer atención médica si es necesario.[8] Menciona que debe permanecer neutral cuando se trata de ciertas personas como la hechicera. Se supone que hay reglas que sigue pero Hoid no.[5]
 
+## Atributos y habilidades
 
-## Appearance and Personality
- Being a kandra, Ulaam has the ability to dramatically alter his physical form. While aboard the *[[Crow's Song\|Crow's Song]]*, he maintains inhumanly sharp features, ashen grey skin, jet-black hair, and blood red eyes; this is similar to a [[Dzhamar\|Dzhamarian]] from [[Sel\|Sel]]. He dresses in a sharp suit (previously belonging to [[Hoid\|Hoid]]) of a style [[Tress\|Tress]] is unfamiliar with. She finds the pure-black, pressed, buttonless suit more elegant than the uniforms her island's nobility wore.
-Referred to as Dr. Ulaam, he is highly knowledgeable in medicine as he assumes the role of the ship’s surgeon. Hoid even claims that Ulaam is the best doctor he’s ever met. Ulaam speaks with a refined but excitable voice often adding "hmmm?" to his questions. Similar to how [[VenDell\|VenDell]] goes around making deals with people for their bones once they die, Ulaam attempts to make offers for organs and limbs such as [[Tress\|Tress]]’s eyes, kidney, tongue, brain, hands, and toes. He does not often attempt to mimic humans or other animals, resulting in a completely unique personality, even among others of his kind. 
-Ulaam claims to be the least dangerous thing on the ship; after being accused of eating people by [[Ann\|Ann]], he clarifies that he only eats dead ones and compares himself to an earthworm or bacteria.
+Como los kandra vistos en Scadrial, Ulaam es técnicamente inmortal y capaz de manipular su forma física.[11] Menciona que ha comido e imitado a varias serpientes de dos cabezas. Hace crecer una oreja en el antebrazo y se la corta sin mostrar una pizca de dolor.[7] Es casi imposible de matar y confía en sus habilidades para sobrevivir siendo arrojado a un océano de esporas.[8] La capitana [[Cuervo]] le dispara varias veces cuando llega por primera vez al *Canto del cuervo*, experiencia que él describe como vigorizante.[2]
 
->“*I always say, when trouble troubles you, keep a stiff's upper lip! Or several.*”
-\-Ulaam[11]
+[[Ann]] lo llama zombi, pero Ulaam afirma que ese es un término grosero e inexacto. Ella defiende el término diciendo que no tiene pulsaciones y su piel está fría. En respuesta, Ulaam señala que ambas adaptaciones reducen su ingesta calórica.[2]
 
-Ulaam has a sarcastic, morbid sense of humor (offering literal hands when giving assistance). His jokes are often perceived as quite gruesome and, though extremely friendly, he lacks empathy and insight. Ulaam is heavily [[Cosmere\|cosmere]]-aware and has an extensive knowledge of the [[Aether\|aethers]] both on this planet and others. He explains to Tress the use, mechanics, and history of various [[Aether spores\|spores]] including [[Midnight Essence\|Midnight Essence]]. Ulaam is well liked and respected by his crewmates. He is always willing and enthused to give medical attention, assist with experiments, or engage in friendly bargaining. Whether he is physically unable or simply morally opposed, he tells Tress that it would be improper to interfere and assist with the crew’s mutiny and that he can only offer medical attention if required. He mentions that he must remain neutral when it comes to certain people like the Sorceress. There are supposed rules that he follows but Hoid does not.
+Las posibles formas de matar a un kandra incluyen ácido y fuego.[12] Actuando como cirujano del barco, Ulaam administra ungüentos a los miembros de la tripulación heridos, curando sus heridas de forma sobrenaturalmente rápida. No pide ningún pago por sus servicios a parte de cadáveres ocasionales.[2]
 
-## Attributes and Abilities
-  With <<Tress\|Tress>> and <<Hoid\|Hoid>>
-Like the kandra seen on Scadrial, Ulaam is functionally immortal and able to manipulate his physical form. He mentions that he has eaten and mimicked several two-headed snakes. He grows and cuts off an ear on his forearm without displaying a hint of any pain. He is nearly impossible to kill and is confident in his abilities to survive being thrown into an ocean of spores. Captain [[Crow\|Crow]] shoots him several times when he first arrives on the *Crow's Song*, which experience he describes as being invigorating.
-[[Ann\|Ann]] calls him a zombie, but Ulaam claims that that is a crude and inaccurate term. She defends the word by stating that he has no heartbeat and his skin is cold. In response, Ulaam notes that both of those adaptations reduce his caloric intake. Potential ways to kill kandra include acid and fire. Acting as the ship's surgeon, Ulaam administers salves to injured crew members healing their wounds supernaturally quickly. He requests no payments for his services besides occasional corpses.
+## Historia
 
-## History
-Ulaam met [[Hoid\|Hoid]] sometime prior to the [[Night of Sorrows\|Night of Sorrows]] on [[Roshar\|Roshar]]. At Hoid's request, Ulaam took a cell culture from Hoid and kept it alive, so that Hoid could heal and recreate his body from there if his body was ever completely obliterated. Years later, when [[Retribution\|Retribution]] destroyed his body on the Night of Sorrows, Hoid successfully used this system to survive and then met with Ulaam to discuss what had happened on Roshar.
-Ulaam, alongside [[TenSoon\|TenSoon]], warned [[Melaan\|Melaan]] about her relationship with [[Wayne\|Wayne]]. Prior to his time on [[Lumar\|Lumar]], his people were "released" by [[Sazed\|Sazed]]. It is noted by [[Hoid\|Hoid]] that the kandra have become stranger and more themselves over the decades since they stopped being required to imitate humans. At some point, [[Hoid\|Hoid]] sent Ulaam a letter requesting he come to [[Lumar\|Lumar]]. After arriving on the planet and finding his friend in his current, cursed state; he joined the *[[Crow's Song\|Crow's Song]]* and had accompanied Hoid for a year before [[Tress\|Tress's]] arrival on the ship. The crew hadn't known what to make of Ulaam, and [[Crow\|Crow]] shot him several times before he was left to his own devices as the resident surgeon on the ship.
+>“*Ah, no. Casi me olvido de Ulaam. Pero como estaba muerto, tampoco cuenta.*”
+>\- Hoid[13]
 
->“*Oh, right. I nearly forgot Ulaam. But seeing as he was dead, he barely counted.*”
-\-Hoid[15]
+Ulaam conoció a [[Hoid]] en algún momento antes de la [[Noche de las Penas]] en [[Roshar]]. A petición de Hoid, Ulaam tomó un cultivo celular de Hoid y lo mantuvo con vida, para que Hoid pudiera curarse y recrear su cuerpo a partir de ahí si alguna vez su cuerpo quedaba completamente aniquilado. Años más tarde, cuando [[Represalia]] destruyó su cuerpo en la Noche de las Penas, Hoid utilizó con éxito este sistema para sobrevivir y luego se reunió con Ulaam para discutir lo que había sucedido en Roshar.[14]
 
-Ulaam met Tress after she experienced a mishap with the spores while refilling the pouches for the cannon. Ulaam would be unsuccessful in trading Tress for her eyes and other body parts, but would make deals with [[Fort\|Fort]] for gull bones. He helped Tress learn the basics of her station as the new [[Sprouter\|Sprouter]], and tries to warn her away from midnight spores to no avail. After finding out Hoid gave the midnight spores to [[Weev\|Weev]], he helps Tress work out that Hoid is suggesting [[Huck\|Huck]] may have information that will help them break his curse.
-On hearing Crow laugh, and being disappointed that this wasn't due to someone's crotch being impaled, Ulaam finds out that Tress "tricked" Crow into going into the [[Crimson Sea\|Crimson Sea]]. He has to explain to her that this is not a good thing as the dragon [[Xisis\|Xisis]] doesn't offer boons, but trades. Ulaam helps test out Tress's new flares to capture Crow, but insists he cannot do much more to help other than offer medical attention as to do more would be improper. After the failed mutiny, Ulaam did as he said he would, and gave medical assistance to Fort and [[Salay\|Salay]].
-Ulaam is the first to realize that Hoid's actions, throwing food and water overboard, were not of his own doing due to his current mental state. He causes Tress further anxiety when he fails to take her concerns of facing the Sorceress seriously at first, however he is able to calm her down and lets on about how powerful Hoid is after she notices how much he mentions him. He stays happily on the ship when Tress goes to face against the Sorceress.
+Ulaam, junto con [[TenSoon]], advirtió a [[Melaan]] sobre su relación con [[Wayne]].[1] Antes de su tiempo en [[Lumar]], su pueblo fue "liberado" por [[Sazed]]. [[Hoid]] señala que los kandra se han vuelto más extraños y más sí mismos a lo largo de las décadas desde que dejaron de ser obligados a imitar a los humanos.[5] En un momento, [[Hoid]] manda a Ulaam una carta pidiéndole que viniese a [[Lumar]]. Después de llegar al planeta y encontrar a su amigo en su actual estado maldito; se une a la tripulación del *[[Canto del cuervo]]* y ha acompañado a Hoid por un año antes de la llegada de [[Trenza]] al barco.[10][9] La tripulación no sabía qué hacer con Ulaam, y [[Cuervo]] le disparó varias veces antes de dejarlo a su suerte como cirujano residente de la nave.[2]
 
-## Relationships
+Ulaam conoció a Trenza tras sufrir un percance con las esporas mientras rellenaba las bolsas para el cañón.[2] Ulaam no consiguió intercambiar los ojos y otras partes del cuerpo de Trenza, pero hizo tratos con [[Fortín]] por huesos de gaviota.[15] Ayudó a Trenza a aprender los fundamentos de su puesto como nueva [[Germinador\|germinadora]], e intenta advertirla de que se aleje de las esporas de medianoche, sin éxito. Tras descubrir que Hoid dio las esporas de medianoche a [[Gorgo]], ayuda a Trenza a averiguar que Hoid está sugiriendo que [[Huck]] puede tener información que les ayude a romper su maldición.[10][7]
+
+Al oír reír a Cuervo, y decepcionado porque no se debía a que alguien se hubiera empalado la entrepierna, Ulaam descubre que Trenza "engañó" a Cuervo para que se adentrara en el [[Mar Carmesí\|mar Carmesí]]. Tiene que explicarle que eso no es bueno, ya que el dragón [[Xisis]] no ofrece bendiciones, sino intercambios.[16] Ulaam ayuda a probar las nuevas bengalas de Trenza para capturar a Cuervos, pero insiste en que no puede hacer mucho más por ayudar que ofrecer atención médica, ya que hacer más sería impropio.[8] Tras el fallido motín, Ulaam hizo lo que dijo que haría y prestó asistencia médica a Fortín y [[Salay]].[17]
+
+Ulaam es el primero en darse cuenta de que las acciones de Hoid, arrojando comida y agua por la borda, no fueron obra suya debido a su estado mental actual.[18] Causa más ansiedad a Trenza cuando al principio no se toma en serio su preocupación por enfrentarse a la hechicera, sin embargo, consigue calmarla y le suelta lo poderoso que es Hoid después de que ella se dé cuenta de lo mucho que lo menciona.[5] Se queda felizmente en el barco cuando Trenza va a enfrentarse a la hechicera.[12]
+
+## Relaciones
+
 ### Hoid
->“*Hoid has too many issues to count. I wouldn’t trouble yourself with his situation. He’s nearly as deft at untying knots as he is at creating them.*”
-\-Ulaam
 
-Ulaam has a previous friendship with [[Hoid\|Hoid]]. Ulaam seems to enjoy witnessing the effects of the Sorceress's curse on his friend, going so far as to write embarrassing accounts of his actions and sending them to mutual good friends of theirs. Ulaam takes advantage of Hoid's misfortunes and excites in the opportunity to explore.
-Though lacking empathy for the man and giving numerous insults, Ulaam states on multiple occasions that Hoid is far more powerful than himself and is the only person on the planet capable of defeating the Sorceress.
+>“*Hoid tiene demasiados problemas para enumerarlos. Yo no me preocuparía por su situación. Es casi tan diestro desatando nudos como creándolos.*”
+>\- Ulaam
+
+Ulaam tiene una amistad anterior con [[Hoid]]. Ulaam parece disfrutar presenciando los efectos de la maldición de la hechicera en su amigo, llegando incluso a escribir relatos vergonzosos de sus acciones y enviarlos a amigos comunes de ambos. Ulaam aprovecha las desgracias de Hoid y se emociona ante la oportunidad de explorar.[2][9]
+Aunque carece de empatía hacia el hombre y le dedica numerosos insultos, Ulaam afirma en varias ocasiones que Hoid es mucho más poderoso que él y es la única persona en el planeta capaz de derrotar a la hechicera.[5]
 
 ### Riina
-Ulaam also appears to have some history with the [[Sorceress\|Sorceress]], as she asks after him when meeting Tress. Their relationship is not an amiable one; the Sorceress states that she keeps a vat of acid just for him.
 
-
-
-https://coppermind.net/wiki/Ulaam
+Ulaam también parece tener cierta historia con la [[Hechicera\|hechicera]], ya que ella pregunta por él cuando conoce a Trenza. Su relación no es amable; la hechicera declara que ella guarda un recipiente de ácido solo para él.[12]

@@ -1,13 +1,13 @@
-|**Deeli**|
+---
+url: "https://es.coppermind.net/wiki/Deeli"
+---
+|**Deeli **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Deeli** is a [[Lighteyed\|lighteyed]] woman on the [[Shattered Plains\|Shattered Plains]] of [[Roshar\|Roshar]].
-At one point in 1173, Deeli courted Brightlord [[Adolin Kholin\|Adolin Kholin]], and even met his father Highprince [[Dalinar\|Dalinar]], but their relationship did not work out. During their relationship, she once claimed to be suffering from 'womanly reasons' four times in a single month.
-Deeli is short and has a fondness for silver hair ribbons.
+**Deeli** es una mujer [[Ojos claros\|ojos claros]] de [[Las Llanuras Quebradas\|las Llanuras Quebradas]] en [[Roshar]].[1]
 
+En un momento del año 1173, Deeli cortejó al brillante [[Adolin Kholin]] e incluso conoció a su padre, el alto príncipe [[Dalinar]], pero su relación no funcionó.[1] Durante su relación, en una ocasión afirmó estar enferma por "motivos femeninos" cuatro veces en un solo mes.[2]
 
-
-https://coppermind.net/wiki/Deeli
+Deeli es baja y tiene una predilección por las cintas para el pelo plateadas.[1]

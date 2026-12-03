@@ -1,15 +1,15 @@
-|**Hettel**|
+---
+url: "https://es.coppermind.net/wiki/Hettel"
+---
+|**Hettel **||
 |-|-|
-|**Groups**|[[Luthadel Assembly\|Luthadel Assembly]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Grupo **|[[Asamblea de Luthadel]]🐱︎|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Hettel** is a forge worker and member of the [[Luthadel Assembly\|Luthadel Assembly]].
-He is the first to accept [[Elend Venture\|Elend Venture's]] nomination of [[Penrod\|Penrod]] for the chancellor of the Assembly, after Elend is deposed as king.
+**Hettel** es un trabajador de forja y miembro de la [[Asamblea de Luthadel]].[1]
 
-
-
-https://coppermind.net/wiki/Hettel
+Es el primero en aceptar la nominación de [[Penrod]] por parte de [[Elend Venture]] como canciller de la Asamblea, una vez Elend es depuesto como rey.

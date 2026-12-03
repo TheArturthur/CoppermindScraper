@@ -1,23 +1,25 @@
-|**Joshor**|
+---
+url: "https://es.coppermind.net/wiki/Joshor"
+---
+|**Joshor **||
 |-|-|
-|**Titles**|Head of His Majesty’s Silent Gatherers|
-|**Profession**|Researcher|
-|**Groups**|[[Diagram (group)\|Diagram]]|
-|**Nationality**|[[Kharbranthian\|Kharbranthian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Títulos **|Jefe de Los Recopiladores Silenciosos de Su Majestad|
+|**Oficio **|Investigador|
+|**Grupo **|[[Diagrama (grupo)\|Diagrama]]🐱︎|
+|**Nacionalidad **|[[De Kharbranth\|de Kharbranth]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Joshor** is the head of King [[Taravangian\|Taravangian's]] [[Silent Gatherer\|Silent Gatherers]] on [[Roshar\|Roshar]].
+**Joshor** es el jefe de los [[Recopiladores Silenciosos]] del rey [[Taravangian]] en [[Roshar]].[1]
 
-## Attributes and Abilities
-Joshor seems to be a relatively high-ranking member of Taravangian's team; he oversees research that is thought to be very important to as a supplement to the [[Diagram (literature)\|Diagram]]. He also exhibits direct knowledge of Taravangian's variable intelligence.
-He is knowledgeable regarding literature and mythology that would help him interpret the typical contents of Death Rattles, including [[Ketek\|keteks]] and other forms of [[Vorin\|Vorin]] poetry.
+## Atributos y habilidades
 
-## History
-As head of the Silent Gatherers, Joshor's primary focus was on collecting and analyzing [[Death Rattle\|Death Rattles]]. He likely had oversight of other members of the [[Diagram (group)\|Diagram]] that were working on the same task, such as [[Dova\|Dova]].
-Taravangian attributed Death Rattles to the presence of [[Moelach\|Moelach]]. After Death Rattles suddenly became very rare near Kharbranth, he assumed that Moelach had moved westward. [[Adrotagia\|Adrotagia]] later reported that Moelach was thought to have settled in the [[Horneater Peaks\|Horneater Peaks]], and Joshor was sent to investigate.
+Joshor parece ser un miembro de rango relativamente alto del equipo de Taravangian; supervisa una investigación que se considera muy importante como complemento del [[Diagrama (literatura)\|Diagrama]].[2] También exhibe conocimiento directo de la inteligencia variable de Taravangian.[1]
 
+Tiene conocimientos sobre literatura y mitología que le ayudarían a interpretar el contenido típico de los susurros de muerte, incluyendo [[Ketek\|keteks]] y otras formas de poesía [[Vorin\|vorin]].[1]
 
+## Historia
 
-https://coppermind.net/wiki/Joshor
+Como jefe de los Recopiladores Silenciosos, el objetivo principal de Joshor era recoger y analizar susurros de muerte. Probablemente supervisaba a otros miembros del [[Diagrama (grupo)\|Diagrama]] que trabajaban en la misma tarea, como [[Dova]].
+
+Taravangian atribuyó los susurros de muerte a la presencia de [[Moelach]]. Después de que estos se volvieran repentinamente muy raros cerca de Kharbranth, supuso que Moelach se había trasladado hacia el oeste.[2] [[Adrotagia]] informó más tarde de que se creía que Moelach se había asentado en los [[Picos Comecuernos]], y Joshor fue enviado a investigar.[3]

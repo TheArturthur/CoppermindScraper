@@ -1,59 +1,55 @@
-|**Tvlakv**|
+---
+url: "https://es.coppermind.net/wiki/Tvlakv"
+---
+|**Tvlakv **||
 |-|-|
-|**Profession**|Merchant|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Comerciante|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*I didn't say Tvlakv isn't a bastard. He's just a likable bastard. Those are the worst kind. When you kill them, you end up feeling guilty for it.*”
-\-Kaladin to Sylphrena, on Tvlakv[1]
+>“*No he dicho que no sea un hijo de puta. Solo es un hijo de puta simpático. Esos son los peores. Cuando los matas, acabas sintiéndote culpable por ello. *”
+>\- Kaladin a Sylphrena, hablando de Tvlakv[1]
 
+**Tvlakv** es un comerciante de esclavos [[Thaylenah\|thayleño]] de [[Roshar]].[2]
 
-**Tvlakv** is a [[Thaylen\|Thaylen]] slave trader on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Contents
+>“*Era una mentira descarada. Sin embargo, después de seis días de viajar juntos, Shallan había descubierto que a Tvlakv no le importaba mucho que lo pillaran mintiendo.*”
+>\- Impresión de Shallan sobre Tvlakv[3]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Es un hombre grueso y camina con una leve cojera, aunque puede moverse con bastante rapidez cuando está motivado.[3][2] Al ser [[Thaylenah\|thayleño]], su barba y sus largas cejas son completamente blancas, en contraste con sus ojos marrones y su pelo negro. Viste con un traje y un chaleco que habían sido buenos en algún momento, pero que ahora están hechos harapos.[2][4] Suele llevar una gorra de lana azul oscura y tiene la costumbre de retorcerla entre sus manos cuando está nervioso.[2][4] También tiene una capa negra que se pone en caso de que llueva.[1] Habla [[Alezi\|alezi]] con un sutil acento thayleño.[2][4]
 
-3. [[#Trading Kaladin]] 
-3. [[#Transporting Shallan]] 
+Tvlakv es relativamente elocuente e incluso aquellos que desconfían de él toman buena nota de su carisma. No tiene escrúpulos y es propenso a mentir de manera evidente. Si le pillan en una mentira, simplemente le resta importancia.[2][3] Suele comprobar la salud de sus esclavos, pero únicamente para proteger su valor;[2] la mayoría de ellos suelen estar enfermos y desnutridos.[3] No tiene ningún problema en ejecutar a un esclavo si teme que este pueda propagar alguna enfermedad.[2]
 
+## Atributos y habilidades
 
-4 Notes. [[#Notes]] 
+Como esclavista, Tvlakv ha dirigido numerosas caravanas a las [[Llanuras Quebradas]]. Su caravana, arrastrada por [[Chull\|chulls]], consta de tres carros.[2] En la parte inferior del carro de Tvlakv hay una cabina resistente al agua en la que se refugia durante las altas tormentas.[1] Se ha convertido en un experto en lidiar con peligros como las tormentas y los bandidos,[1][3] pero todavía no se ha familiarizado con todas las rutas que llevan a las Llanuras. Recurre a mercenarios ([[Tag]] y [[Bluth]]) para que realicen trabajos físicos y proporcionen protección; también tiene a [[Taran]] como criado.[2] Más tarde adquiere a varios [[Parshmenios\|parshmenios]] para que ayuden con tareas menores.[5]
 
+## Historia
 
-## Appearance and Personality
->“*It was a flat-out lie. However, after six days of traveling together, she had discovered that Tvlakv didn't much mind being caught in a lie.*”
-\-Shallan's impression of Tvlakv[3]
+Ha estado casado en múltiples ocasiones.[1]
 
-He is a portly man and walks with a faint limp, although he can move fairly quickly when he is motivated. As a [[Thaylen\|Thaylen]], his beard and long eyebrows are stark white, contrasting with his brown eyes and black hair. He wears a suit and vest that were once fine, though they have grown ragged. He usually wears a dark blue knit cap, and has a habit of wringing it in his hands when he is nervous. He also has a black cloak that he wears in case of rain. He speaks [[Alethi\|Alethi]] with a light Thaylen accent.
-Tvlakv is relatively eloquent, and even those who distrust him take note of his charisma. He is unscrupulous and prone to telling obvious lies, and he simply glosses over them if he is caught. He checks on the health of his slaves, but only to protect their value; most of them remain sickly and underfed. He has no problem executing a slave if he is worried they could spread illness.
+No está claro como Tvlakv se convirtió en un esclavista. [[Kaladin]] creía que probablemente fuera un mercader que se había visto obligado a dedicarse al esclavismo debido a la mala suerte.[1] [[Shallan]] parecía tener la misma impresión. Esta consiguió engañarle para que la escoltara a salvo hasta las [[Llanuras Quebradas]] diciéndole que «sería un hombre libre» si lo hacía. En base a la reacción de Tvlakv y un comentario que le hace a [[Tag]], Shallan se acercó a la verdad con su suposición, y él presumiblemente tenía que pagar algún tipo de deuda considerable o se encontraba en una situación de servidumbre por contrato.[3]
 
-## Attributes and Abilities
-As a slaver, Tvlakv has led numerous caravans to the [[Shattered Plains\|Shattered Plains]]. His caravan has three wagons, and it is led by [[Chull\|chulls]]. Tvlakv's wagon has a waterproof enclosure built into the bottom where he takes refuge during highstorms. He has become experienced in dealing with dangers such as the storms and bandits, but he is not yet familiar with all of the routes to the Plains. He employs mercenaries ([[Tag\|Tag]] and [[Bluth\|Bluth]]) to perform physical labor and provide protection; he also employs [[Taran\|Taran]] as a serving boy. He later acquires several [[Parshmen\|parshmen]] to help with more menial tasks.
+### Comerciando con Kaladin
 
-## History
-He has been married multiple times.
-It is unclear how Tvlakv became a slaver. [[Kaladin\|Kaladin]] believed that he was likely a merchant that had been forced into slavery due to some sort of ill fortune. [[Shallan\|Shallan]] seemed to sense the same thing. She successfully bluffed him into escorting her safely to the [[Shattered Plains\|Shattered Plains]] by telling him that he would "be freed" if he did so. Based on Tvlakv's reaction and a comment he makes to [[Tag\|Tag]], Shallan guessed something close to the truth, and he was presumably in some kind of deep debt or indentured servitude.
+En algún momento del año 1173, Tvlakv compró a Kaladin a otro esclavista que lo vendió por una «miseria» después de que Kaladin liderara una revuelta fallida que tuvo como resultado las muertes de [[Goshel]] y varios esclavos más.[2][6] Kaladin pensó que Tvlakv era su séptimo amo tras el incidente con [[Meridas Amaram]].[1] Kaladin era un esclavo problemático y siempre estaba en conflicto con Tvlakv. Kaladin luchó con otros esclavos, amenazó a Tvlakv y a sus mercenarios e incluso consideró envenenar a Tvlakv con [[Ruinaoscura\|ruinaoscura]].[2] En algún momento, otro esclavo se vio afectado por las [[Molienda\|moliendas]]; Kaladin le dijo a Tvlakv cómo se debía tratar esta enfermedad leve, pero Tvlakv no se fiaba de él e hizo que mataran al esclavo antes que arriesgarse a que la infección se propagase. En otro incidente destacable alrededor de la [[Fiesta Media]] del 1173, Tvlakv llevó la caravana a una zona desconocida y se perdió. Kaladin fingió poder ser de ayuda y en cambio le arrebató el mapa a Tvlakv y lo rompió. Tvlakv se enfureció, ya que el mapa también incluía las próximas fechas de las altas tormentas que había adquirido de un [[Predicetormentas\|predicetormentas]] ambulante, pero se recompuso enseguida y provocó a Kaladin.[1]
 
-### Trading Kaladin
-Sometime in 1173, Tvlakv acquired Kaladin from another slaver who sold him for a "pittance" after Kaladin led a failed revolt that resulted in the deaths of [[Goshel\|Goshel]] and a number of other slaves. Kaladin thought Tvlakv was his seventh owner after the incident with [[Meridas Amaram\|Meridas Amaram]]. Kaladin was a troublesome slave, and was constantly in conflict with Tvlakv. Kaladin fought other slaves, threatened Tvlakv and his mercenaries, and even considered poisoning Tvlakv with [[Blackbane\|blackbane]]. At one point, a fellow slave was afflicted by the [[Grindings\|grindings]]; Kaladin told Tvlakv how to treat the mild illness, but Tvlakv did not trust him and had the slave killed rather than risk further infection. In another notable incident around [[Middlefest\|Middlefest]] of 1173, Tvlakv took the caravan into an unfamiliar area and became lost. Kaladin pretended he could help, but instead snatched the map from Tvlakv and shredded it. Tvlakv was incensed, as the map also included upcoming highstorm dates that he had purchased from a roving [[Stormwarden\|stormwarden]], but quickly pulled himself together and taunted Kaladin.
-Tvlakv ultimately brought Kaladin and the other slaves to the [[Shattered Plains\|Shattered Plains]], where he sold them in [[Torol Sadeas\|Torol Sadeas's]] warcamp. Tvlakv was forced to barter with [[Hashal\|Hashal]], who clearly intimidated him. Kaladin lied about the reason for his brands, hoping to join an army, but at the last minute Tvlakv told Hashal that Kaladin was a deserter who tried to lead slave rebellions. This led to Kaladin and some of the other slaves being purchased for the [[Bridge crew\|bridge crews]]. Tvlakv briefly apologized to Kaladin, saying he had to reveal what he knew or the Alethi would not trust him the next time he came to the Plains. During the transaction, Tvlakv claimed that none of the slaves had paid down any of their debt; Kaladin suspected that this was a lie.
+Finalmente Tvlakv llevó a Kaladin y al resto de esclavos a las [[Llanuras Quebradas]], donde los vendió en el campamento de guerra de [[Torol Sadeas]]. Tvlakv se vio obligado a negociar con [[Hashal]], que claramente le intimidaba. Kaladin mintió acerca de la razón por la que llevaba sus marcas, con la esperanza de unirse a un ejército, pero en el último momento Tvlakv le dijo a Hashal que Kaladin era un desertor que había intentado liderar rebeliones de esclavos. Esto hizo que Kaladin y algunos de los otros esclavos fueran adquiridos para unirse a las [[Cuadrilla del puente\|cuadrillas de los puentes]]. Tvlakv se disculpó brevemente con Kaladin, alegando que tenía que revelar lo que sabía o de lo contrario los alezi no se fiarían de él la próxima vez que fuera a las Llanuras. Durante la transacción, Tvlakv declaró que ninguno de los esclavos había saldado sus deudas; Kaladin sospechaba que era una mentira.[7]
 
-### Transporting Shallan
-In Tanatak 1173, a few months after selling Kaladin, Tvlakv's caravan made camp in the southern [[Frostlands\|Frostlands]], planning to head west after purchasing some slaves in the [[Shallow Crypts\|Shallow Crypts]]. One night, Shallan Davar approached and fell unconscious, exhausted from her time on her own after the sinking of the *[[Wind's Pleasure\|Wind's Pleasure]]*. Tvlakv woke her up the next morning and told her that they would be leaving, and she requested to travel with them. Although Shallan had no memory of meeting the men, she could tell that they might rob her, and quickly pretended that she was an important [[Lighteyes\|lighteyes]] and could pay them handsomely for their services. Tvlakv was confused, but ultimately submitted to Shallan's authority and agreed to travel back north to the Shattered Plains. He was also very interested to see what was in the trunk she had saved from the shipwreck.
+### Transportando a Shallan
 
->“*I shall worry about our little lighteyed companion. Someone is missing her, someone rich. If we can sell her back to them, Tag, it could be what finally digs us out.*”
-\-Tvlakv[3]
+En Tanatak de 1173, unos pocos meses después de vender a Kaladin, la caravana de Tvlakv acampó en el sur de las [[Tierras Heladas]], con el plan de dirigirse hacia el oeste tras comprar algunos esclavos en las [[Criptas Huecas]]. Una noche, Shallan Davar se acercó allí y perdió el conocimiento, exhausta después del tiempo que había pasado por su cuenta tras el hundimiento del *[[Placer del Viento]]*. Tvlakv la despertó a la mañana siguiente y le dijo que se marchaban, a lo que ella respondió solicitando viajar con ellos. Aunque Shallan no recordaba conocer a los hombres, notaba que podían llegar a robarle, y rápidamente fingió que era una importante [[Ojos claros\|ojos claros]] y que podía pagarles generosamente por sus servicios. Tvlakv estaba confuso, pero finalmente se sometió a la autoridad de Shallan y aceptó viajar de vuelta al norte en dirección a las Llanuras Quebradas.[4] También estaba muy interesado por ver qué había dentro del baúl que ella había rescatado del naufragio.[8]
 
-During the journey to the Plains, Tvlakv gave Shallan a minimal amount of comfort and care in order to make her more dependent upon his services, not even affording her proper shoes. Shallan knew he was lying, and continued to press him for more minor luxuries. Shallan used [[Pattern\|Pattern]] to spy on Tvlakv, and learned that his intent was to sell her off to whomever was expecting her at the Shattered Plains for a high price. Armed with this information, she confronted him and claimed she was to be betrothed on arrival. She claimed that she could "free" Tvlakv and that he should "stuff his schemes deep in a crevice". Tvlakv was shocked and abandoned his plans to betray her.
-[[Vathah\|Vathah]] and his band of deserters had been spotted in the distance, and soon began openly chasing the caravan. Tvlakv was concerned but tried to keep moving quickly to stay ahead of them. At the same time, Shallan and Tvlakv spotted smoke ahead and thought it might be another caravan. Tvlakv wanted to flee, hoping the deserters might attack the presumably richer bounty ahead. He was overruled by Shallan, who hoped that the two caravans could join forces. When they approached the source of the smoke, they realized a battle had already occurred and many of the merchants in the other caravan had been killed; they met a few survivors including [[Tyn\|Tyn]], [[Yix\|Yix]], and [[Macob\|Macob]]. They explained that they had been attacked by bandits, who would be returning soon.
-Shallan realized that the deserters were advancing upon them, and changed her plans. She sent Tvlakv and Tag to help defend the caravans, while Bluth took her to the deserters so she could try to recruit them to their side. She surprised the deserters by approaching them directly, then promised to absolve them for any past crimes. Vathah was not swayed, but many of the deserters believed Shallan and joined the fight against the bandits. The bandits were ultimately defeated, although Bluth was killed in the fighting. Tvlakv survived the battle, after which [[Shallan\|Shallan]] took his five remaining slaves (hiring them as paid workers instead), and bought the now-surplus wagon for five [[Spheres\|sapphire broams]]. Incredibly insulted, Tvlakv left with his parshmen to return south again.
-When Kaladin and Shallan became stuck in a [[Highstorm\|highstorm]] together, Kaladin mentioned being a slave under Tvlakv, causing Shallan to gasp in recognition.
+>“*Yo ya me encargo de nuestra pequeña compañera ojos claros. Alguien la echa de menos, alguien rico. Si podemos vendérsela, Tag, podría ser lo que por fin nos sacara del hoyo.*”
+>\- Tvlakv[3]
 
+Durante el trayecto hacia las Llanuras, Tvlakv le brindó a Shallan el mínimo bienestar y atención posibles con el fin de hacer que fuera más dependiente de sus servicios, no proporcionándole ni siquiera el calzado apropiado. Shallan sabía que estaba mintiendo y siguió presionándole para obtener más lujos menores.[8] Shallan utilizó a [[Patrón]] para espiar a Tvlakv y así se enteró de que su intención era venderla por un alto precio a quienquiera que estuviera esperándola en las Llanuras Quebradas.[3] Con esta información en la recámara se enfrentó a él y reveló que se iba a comprometer una vez llegase a su destino. Dijo que podía «liberar» a Tvlakv y que él debía «meter sus planes en una grieta». Tvlakv se quedó estupefacto y abandonó su plan de traicionarla.[3]
 
+[[Vathah]] y su banda de desertores habían sido avistados en la distancia y no tardaron en empezar a perseguir abiertamente a la caravana. Tvlakv estaba preocupado, pero intentó seguir avanzando rápidamente para llevarles la delantera. Al mismo tiempo, Shallan y Tvlakv avistaron humo más adelante y creyeron que podría tratarse de otra caravana.[5] Tvlakv quería huir, con la esperanza de que los desertores atacaran por delante a la que presumiblemente era una mayor recompensa. Shallan le desautorizó, con la esperanza de que las dos caravanas aunaran sus fuerzas. Cuando se aproximaron al origen del humo, descubrieron que ya había tenido lugar una batalla y que muchos de los mercaderes de la otra caravana habían sido asesinados; también conocieron a unos pocos supervivientes, incluyendo a [[Tyn]], [[Yix]] y [[Macob]]. Les explicaron que habían sido atacados por bandidos, los cuales regresarían pronto.[9]
 
-https://coppermind.net/wiki/Tvlakv
+Shallan se dio cuenta de que los desertores avanzaban respecto a ellos y cambió sus planes. Envió a Tvlakv y a Tag para ayudar a defender las caravanas, mientras que Bluth se la llevó con los desertores para que pudiera intentar reclutarlos y ponerlos de su parte. Sorprendió a los desertores dirigiéndose a ellos directamente y les prometió absolverlos de cualquier crimen pasado. Vathah no se dejó persuadir, pero muchos de los desertores creyeron a Shallan y se unieron en la lucha contra los bandidos.[9] Estos fueron finalmente derrotados, aunque Bluth murió en el enfrentamiento. Tvlakv sobrevivió a la batalla, tras la que [[Shallan]] acogió a sus cinco esclavos restantes (contratándoles como trabajadores asalariados) y compró el carro que ahora sobraba a cambio de cinco [[Esferas\|broams de zafiro]]. Sintiéndose increíblemente insultado, Tvlakv se marchó junto con sus parshmenios para regresar al sur de nuevo.[10]
+
+Cuando Kaladin y Shallan se quedaron atrapados juntos durante una [[Alta tormenta\|alta tormenta]], Kaladin mencionó haber sido un esclavo de Tvlakv, provocando un jadeo de Shallan al reconocer el nombre.[11]

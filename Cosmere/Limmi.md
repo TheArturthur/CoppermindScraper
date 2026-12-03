@@ -1,18 +1,21 @@
-|**Limmi**|
+---
+url: "https://es.coppermind.net/wiki/Limmi"
+---
+|**Limmi **||
 |-|-|
-|**Profession**|Head of staff|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Oficio **|Jefa de personal|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
-**Limmi** is the head of the ground-floor staff for [[House Ladrian\|House Ladrian]] on [[Scadrial\|Scadrial]].
+**Limmi** es la jefa de personal de la planta baja para la [[Casa Ladrian]] en [[Scadrial]].[1]
 
-## History
-Lord [[Waxillium Ladrian\|Waxillium Ladrian]] had Limmi draft a response to [[House Yomen\|House Yomen]] indicating that he and Lady [[Steris Harms\|Steris Harms]] would be attending their [[Yomen-Ostlin wedding dinner\|wedding reception]] but to wait to send it until he confirmed that she should. She tried to warn him that it was [[Wayne\|Wayne]] waiting in the sitting room and not the Harms family, but he walked in before she could tell him. Soon afterward, when [[Jackstom Harms\|Lord Harms]], Steris, and [[Marasi\|Marasi]] actually arrived, Limmi was unable to stop them from interrupting Wax and Wayne's conversation about the [[Vanishers\|Vanishers]].
-Later, while further investigating the Vanishers, Wax had Limmi bring him broadsheets from the [[Elendel Daily\|Elendel Daily]] covering recent events and the robberies in particular.
-[[Tillaume\|Tillaume]], Wax's butler, knocked Limmi out prior to his assassination attempt on Wax. He hid her and [[Miss Grimes\|Miss Grimes]] in a closet, presumably to protect them from the potential explosion. After the explosion, Wax carried Limmi and Miss Grimes outside to the back garden, hoping the constables or [[Krent\|Krent]], his coachman, would find them.
+## Historia
 
+Lord [[Waxillium Ladrian]] y Limmi redactaron una respuesta para la [[Casa Yomen]] indicando que él y lady [[Steris Harms]] asistirían a la [[Banquete nupcial Yomen-Ostlin\|recepción de la boda]], pero que esperasen a enviarla hasta que él confirmase que ella también iba a asistir.
+Limmi intentó advertirle que era [[Wayne]] quien esperaba en la sala de estar y no la familia Harms, pero él entró antes de que ella pudiera decírselo. Poco después, cuando [[Jackstom Harms\|lord Harms]], Steris y [[Marasi]] llegaron, no pudo evitar que interrumpiesen la conversación de Wax y Wayne sobre los [[Desvanecedores\|desvanecedores]].[1]
 
+Después, mientras avanzaban en la investigación de los desvanecedores, Wax y Limmi le llevaron páginas de periódicos del [[Diario de Elendel]] que cubrían eventos recientes sobre robos en particular.[2]
 
-https://coppermind.net/wiki/Limmi
+[[Tillaume]], el mayordomo de Wax, noqueó a Limmi antes de su intento de asesinato contra Wax. Las escondio a ella y a la [[Señorita Grimes\|señorita Grimes]] en un armario, probablemente para protegerlas de una potencial explosión. Tras la explosión, Wax cargó con Limmi y la señorita Grimes afuera al jardín trasero, esperando que los alguaciles o [[Krent]], su cochero, las encontrase.[3]

@@ -1,85 +1,94 @@
-|**Edwarn Ladrian**|
+---
+url: "https://es.coppermind.net/wiki/Edwarn_Ladrian"
+aliases:
+  - "Conjunto"
+  - "Edwarn"
+  - "Señor Conjunto"
+  - "Señor Elegante"
+---
+|**Edwarn Ladrian **||
 |-|-|
-||
-|**[[House Ladrian\|House Ladrian]]**|
-|**Spouse**||
-|**Children**|[[Hinston\|Hinston]]|
-|**Relatives**|[[Waxillium Ladrian\|Waxillium Ladrian]], [[Telsin Ladrian\|Telsin Ladrian]], [[Maxillium Ladrian\|Maxillium]], [[Tindwyl Ladrian\|Tindwyl]]|
-|**Ancestors**|[[Ashweather Cett\|Ashweather]], [[Allrianne's mother\|Allrianne's mother]], [[Breeze\|Breeze]], [[Allrianne\|Allrianne]]|
-|**Died**|Murdered 342 [[Catacendre\|PC]]|
-|**Abilities**|[[Hemalurgy\|Hemalurgist]]|
-|**Aliases**|Mister Suit|
-|**Groups**|[[Set\|Set]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|![[attachments/200px-Suit_by_Laurys_L.jpg]]||
+|**[[Casa Ladrian]] **||
+|**Hijos **|[[Hinston]]|
+|**Parientes **|[[Waxillium Ladrian]], [[Telsin Ladrian]], [[Maxillium Ladrian\|Maxillium]], [[Tindwyl Ladrian\|Tindwyl]]|
+|**Ancestros **|[[Ashweather Cett\|Ashweather]], [[Madre de Allrianne\|madre de Allrianne]], [[Brisa]], [[Allrianne]]|
+|**Fallecido **|Asesinado[1]|
+|**Capacidades **|[[Hemalurgia\|Hemalurgo]]|
+|**Apodos **|Señor Conjunto|
+|**Grupo **|[[El Grupo]]🐱︎|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Lost Metal\|The Lost Metal]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Edwarn Ladrian** also known as **Mister Suit**, is the uncle of  [[Waxillium Ladrian\|Waxillium Ladrian]], a member of high society in [[Elendel\|Elendel]] and a high ranked member of the [[Set\|Set]]. 
+**Edwarn Ladrian**, también conocido como el **Señor Conjunto**[NdT 1], es el tío de [[Waxillium Ladrian]], miembro de la alta sociedad de [[Elendel]] y uno de los altos cargos del [[El Grupo\|Grupo]].
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Relationships. [[#Relationships]] 
+![[attachments/250px-Edwarn_ladrian_portrait.png|]] 
+Edwarn Ladrian es un hombre de cara redondeada y de complexión robusta que destaca por su barba meticulosamente recortada, sus trajes elegantemente confeccionados y sus corbatas, tan finas y estrechas que caen lisas como una pajarita aflojada al final de una larga noche.[2]
 
-4. [[#Waxillium Ladrian]] 
-4. [[#Telsin Ladrian]] 
+Suele vestir con un gusto impecable con trajes caros de seda negra, chalecos de color turquesa y un bastón de marfil de ballena.[3] Otra de sus características más notables es que no le gusta el olor a cigarrillos.[4] Edwarn estaba muy al corriente de todos los movimientos de su fortuna familiar y vigilaba de cerca todo lo que las familias rivales transportaban,[5] aunque acabó invirtiendo todo su dinero en financiar al Grupo.[6]
 
+Como fiel seguidor del [[Trellismo\|trellismo]] tenía la intención de darle información relacionada con estas creencias a [[Wax]], tras lo cual [[Ojos de Hierro]] le entregó un libro a su sobrino. Cuando la [[Kandra\|Inmortal Sin Rostro]] de ojos rojos fue a buscarle, Edwarn afirma que seguirá a Trell.
 
-5 Quotes. [[#Quotes]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+Edwarn es un [[Hemalurgo\|hemalurgo]] con tres clavos, lo que le confiere el poder de un [[Lanzamonedas\|lanzamonedas]],[7] un [[Hacedor de sangre\|hacedor de sangre]],[8] y una [[Sanguijuela\|sanguijuela]][9] respectivamente, ya que el hecho de tener cuatro o más clavos hemalúrgicos podría volver al portador susceptible a un control completo de Armonía.
 
-## Appearance and Personality
- 
-Edwarn Ladrian is a round-faced, stocky man distinguished by a short, precisely trimmed beard, a beautifully tailored suit, and a cravat so narrow and thin, it lay flat like a bowtie loosened at the end of a long night.
-He is usually wearing an extremely stylish and expensive suit of black silk with a turquoise vest. He also uses a whale-ivory cane. He doesn’t like the smell of cigars. Edwarn was very invested on the fortune of his house and had kept very good track of what his competitor houses had been shipping, still he ended up spending it to fund the Set.
-He is a follower of [[Trellism\|Trellism]], a claim is made that he will deliver information to [[Wax\|Wax]] in relation to these beliefs, after which [[Ironeyes\|Ironeyes]] delivers a book for [[Wax\|Wax]]. When the red eyed [[Kandra\|Faceless Immortal]] comes to him he makes a claim stating that he will follow Trell. 
+## Historia
 
-## Attributes and Abilities
-He is a [[Hemalurgy\|Hemalurgist]] with three spikes, granting him the power of a [[Coinshot\|Coinshot]], a [[Bloodmaker\|Bloodmaker]], and a [[Leecher\|Leecher]] respectively, due to the fact that having four or more Hemalurgic spikes would make one susceptible to Harmony's complete control.
+![[attachments/127px-Edwarn_Ladrian-MotP.png|]] 
+Edwarn era el tío de [[Wax]], descendiente de [[Brisa]] y [[Allrianne]] y fue el decimoquinto Gran Señor de la [[Casa Ladrian]].[5]
 
+Antes de que Edwarn fingiera su muerte, todo el mundo pensaba que había dilapidado su fortuna familiar a través de acuerdos comerciales poco rentables a la par que ganaba una suma escasa de dinero apostando en carreras de caballos.[5] Se le recordaba casi como un ermitaño excepto por sus cartas a los periódicos sobre asuntos políticos,[3] y había ofendido a tres cuartas partes de la alta sociedad de la ciudad.[10]
 
-## History
- 
-Edwarn was [[Wax\|Wax's]] uncle, a descendant of [[Breeze\|Breeze]] and [[Allrianne\|Allrianne]], and was the fifteenth High Lord of [[House Ladrian\|House Ladrian]].
-Before Edwarn faked his death, it was widely believed that he had wasted the family fortune through poor business deals while earning a meager sum betting on horse races. He was remembered as hermit-like save for his letters to the broadsheets about political matters, and had offended three-quarters of the city’s upper crust.
-It was later revealed he had prepared [[Hinston\|Hinston]] to take over the Ladrians’ house, but owing to an unfortunate disease that resulted in his death, Edwarn had to resort to Wax instead. He also confirmed that he was secretly transferring funds into the Set's bank account in preparation for his fake death and subsequent new life.
-Overtime Edwarn proposed and was given approval to begin his own operation under the Set known as the [[Community\|Community]]. The original goal of the project had been to provide allomancer to the Set for their experiments in the long term. In order to facilitate this plan he formed the [[Vanishers\|Vanishers]].
-He managed to doom House Tekiel. By funding the [[Vanishers\|Vanishers]] in their robberies, the house owed payments on too many high-profile losses. These attacks, and the insurance claims, devastated them and their financial integrity. Company shareholders had been selling their stakes for pennies.
-Edwarn and the [[Set\|Set]] wanted to breed Allomancers. He hired [[Miles\|Miles]] and the Vanishers to capture women with correct powers to do so. Both [[Steris\|Steris]] and [[Marasi\|Marasi]] were on his list, and when the former was captured, [[Wax\|Wax]] took it upon himself to find her.
-Wax figured out he was alive and under the alias of “Mr Suit”, Miles' employer. He also decoded Miles' notes which tracked his moves. He found his uncle, but had to let him go, as he had his sister captive.
-Edwarn was later confirmed to be looking to start a rebellion in Elendel, creating chaos and profiting from it. Along with the Set he was developing higher technology that was still kept secret from the rest of the population; they were probably using it to create Allomancers, as there was not time for breeding.
-Edwarn was also looking for a weapon in the south, so he trekked to the temple housing them. He tried to negotiate with Wax to help get them and almost managed to kill him by using his sister [[Telsin\|Telsin]] as a mole who shot him.
-As Wax got the Bands' power and recovered, he confronted his uncle who was quick to arm a bomb in an airship and managed a duel. Eventually Wax beat Edwarn, leaving him tied to the top of the temple’s Lord Ruler’s spear.
-Later, a [[Kandra\|Faceless Immortal]] with glowing red eyes visited him in prison and was impressed that he didn't give away any information. It then killed Edwarn and itself with an explosion just after stating: “You will be allowed to serve in another Realm.”
+Más tarde se descubrió que había estado preparando a [[Hinston]] para tomar el relevo de la Casa Ladrian pero, debido a una enfermedad desafortunada que le había provocado la muerte, Edwarn había tenido que recurrir a Wax en su lugar. También confirmó que estaba transfiriendo fondos en secreto a la cuenta corriente del Grupo como medida para preparar su falsa muerte y, por consiguiente, su nueva vida.[6]
 
-## Relationships
+Con el tiempo, Edwarn propuso y obtuvo la aprobación para iniciar su propia operación para el Grupo conocida como [[La Comunidad\|la Comunidad]]. El objetivo original del proyecto había sido proporcionar alomantes al grupo para sus experimentos a largo plazo.[11] Para facilitar este plan formó los [[Desvanecedores]].
+
+Se las apañó para acabar con la Casa Tekiel, que debía dinero por pérdidas de gran valor, ya que invertía en los robos de los [[Desvanecedores]]. Gracias a estos ataques y las reclamaciones del seguro, la integridad financiera de la Casa quedó arrasada hasta el punto en que los accionistas de la empresa acabaron vendiendo sus acciones por meros peniques.[6]
+
+Uno de los objetivos de Edwarn y [[El Grupo\|el Grupo]] era poder reproducir alomantes. Para ello contrataron a [[Miles]] con el fin de capturar a mujeres que tuvieran el poder adecuado para cumplir esta tarea.[6] Tanto [[Steris]] como [[Marasi]][12] estaban en la lista de posibles candidatas y, cuando la primera fue capturada, fue [[Wax]] quien fue a rescatarla.[13]
+
+Más tarde, Wax descubrió que Edwarn continuaba con vida bajo el alias de «Señor Conjunto», el jefe de Miles. Además, decodificó las notas de Miles en las que se rastreaban sus movimientos, lo que le llevó a encontrar a su tío, aunque tuvo que dejarle ir, ya que mantenía a su hermana cautiva.[6]
+
+Más tarde se confirmó que Edwarn buscaba desatar una rebelión en Elendel aprovechándose del caos que él mismo crearía. Se encontraba desarrollando tecnología muy avanzada que todavía no había visto la luz junto con el Grupo; probablemente con el fin de poder crear alomantes, ya que no había tiempo para que tuvieran descendencia.[14]
+
+También perseguía un arma en el sur, por lo que emprendió un viaje hacia el templo donde se encontraba. Trató de negociar con Wax para que este le ayudara a conseguirla, pero casi logró matarle usando como topo a su hermana [[Telsin]], la cual le disparó.[7]
+
+Según Wax obtuvo el poder de los Brazales, se enfrentó a su tío. Acto seguido, Edwarn programó una bomba desde la aeronave y consiguió que se enfrentaran en un duelo que acabó con Wax venciendo a su tío, dejándole atado a lo alto de la lanza del lord Legislador en el templo.[15]
+
+Más tarde, un [[Kandra\|Inmortal Sin Rostro]] con unos brillantes ojos rojos le hizo una visita en prisión y quedó impresionado por su negativa a revelar cualquier tipo de información. En ese momento el Inmortal explotó, sacrificándose y acabando con la vida de Edwarn en el proceso justo después de decir «Se te permitirá continuar trabajando para nosotros en otro Reino».[1]
+
+## Relaciones
+
 ### Waxillium Ladrian
-As Wax's uncle, Edwarn understands his nephew very much to the point of nearly predicting his every movements. He had overseen Wax´s education, grooming him specifically as heir to the house. 
-Because Hinston dies, he searches for Wax to take over his fortune and estate after his death, hoping he has overcome his sense of morality.
-This is not the case, and though he resisted killing him in the beginning he later asked his butler [[Tillaume\|Tillaume]] kill Wax. He survives and understood that for someone who had been loyal to the family for so long, the only reason he could be so eager to kill him was that he was following his former master. This is how Wax finds out his uncle is still alive.
+
+Como tío de Wax, Edwarn conoce tanto a su sobrino que es capaz de predecir todos sus movimientos.[16] Ha supervisado la educación de Wax, preparándole para convertirse en el heredero de su Casa.[17] 
+Debido a la muerte de Hinston, Edwarn busca que Wax tome las riendas de su fortuna y de su estatus, con la esperanza de que haya superado su sentido de la moralidad.[6]
+Como este no es el caso, y aunque al principio se resistía a matarle, finalmente Edwarn pidió a [[Tillaume]], su mayordomo, que asesinara a su sobrino.[13] Este sobrevivió y comprendió que, para alguien que siempre se había mostrado tan leal a la familia, el único motivo por el cual tenía tanta insistencia en matarle debía ser porque seguía órdenes de su antiguo señor, lo que hace que Wax descubra que su tío continuaba con vida.[6]
 
 ### Telsin Ladrian
-Edwarn is [[Telsin\|Telsin's]] uncle, and they both faked their death in the same carriage accident. She is a member of the Set and had him join. She outranks him, and can give him orders.
 
-## Quotes
->“*Money is meaningless; Only expectation has value as currency*”
-\-Edwarn to Wax on how to run business[20]
+Edwarn es el tío de [[Telsin]] y ambos fingen su muerte en el mismo accidente de carruaje.[5] Ella ya era un miembro del Grupo y fue quien hizo que Edwarn se uniese, por lo que ostentaba un cargo superior al suyo y tenía la potestad para darle órdenes.[18]
 
+## Citas
 
->“*The day of mighty men to be worshiped has gone, and with its passing goes the right of Allomancers to power*”
-\-Edwarn to Wax before the latter dies[9]
+>“*El dinero no tiene la menor importancia. Únicamente las expectativas tienen algún valor como moneda de cambio *”
+>\- Edwarn a Wax sobre cómo gestionar un negocio[19]
 
+>“*La época en que se adoraba a los privilegiados ya es historia, al igual que el derecho de los alomantes a ostentar el poder. *”
+>\- Edwarn a Wax antes de morir[8]
 
-## Trivia
-In the Mistborn books, [[Brandon Sanderson\|Brandon]] likes to give characters nicknames along the lines of what might happen in a thieving crew; Edwarn's moniker "Mr. Suit" is an example of this.
-Edwarn's wife is dead.
+## Curiosidades
 
+- En los libros de Nacidos de la bruma, [[Brandon]] suele darle apodos a los personajes de acuerdo a lo que podría ocurrir en un grupo de ladrones. El alias «Señor Conjunto» de Edwarn es un ejemplo de esto.[20]
 
-https://coppermind.net/wiki/Edwarn_Ladrian
+- La mujer de Edwarn está muerta.[21]
+
+## Notas del traductor

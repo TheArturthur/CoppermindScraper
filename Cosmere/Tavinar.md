@@ -1,28 +1,31 @@
-|**Tavinar**|
+---
+url: "https://es.coppermind.net/wiki/Tavinar"
+---
+|**Tavinar **||
 |-|-|
-|**Family**|
-|**Spouse**|Brightness Tavinar |
-|**Children**|[[Eylita Tavinar\|Eylita]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Familia **||
+|**Cónyuge **|Brillante Tavinar (anónima)|
+|**Hijos **|[[Eylita Tavinar\|Eylita]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“* Brightlord and Brightness Tavinar had been there on that day, when the bastard had come. They were not fond of Father, or his children.*”
-\- Shallan[1]
+>“* El brillante señor y la brillante dama Tavinar habían estado presentes ese día, cuando llegó el bastardo. No les agradaba su padre, ni sus hijos. *”
+>\- Shallan[1]
 
+**Tavinar** es un brillate señor [[Veden\|veden]], además del padre de [[Eylita Tavinar\|Eylita]], la prometida de [[Balat Davar]].[1] Tanto él como su familia son vasallos de la [[Casa Davar\|casa Davar]].[2]
 
-**Tavinar** is a [[Veden\|Veden]] brightlord and father of [[Eylita Tavinar\|Eylita]], [[Balat Davar\|Balat Davar's]] betrothed. He and his family are vassals of [[House Davar\|House Davar]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Tavinar is a tall, lean, [[Lighteyes\|lighteyed]] man. Neither he nor his wife are particularly fond of their liege lord, [[Lin Davar\|Lin Davar]], and in fact appear mildly scared by him. Nonetheless, Tavinar remains a loyal vassal, and takes care to maintain a good relationship with his brightlord. In return, the Davars consider the Tavinars to be good subjects, but not particularly important ones.
-He has a good relationship with his daughter, and allows her a lot of freedom, so long as she keeps a handmaid with her.
+Tavinar es un [[Ojos claros\|ojos claros]] alto y esbelto. Ni él ni su mujer aprecian demasiado a su señor, [[Lin Davar]], y de hecho parecen tenerle un poco de miedo. No obstante, Tavinar sigue siendo un vasallo leal y se preocupa de mantener una buena relación con su brillante señor.[2] A cambio, los Davar consideran que los Tavinar son buenos súbditos, mas no demasiado importantes.[3]
 
-## History
-Tavinar and his family are first seen visiting [[Lin Davar\|Lin Davar]] when he announces his betrothal to [[Malise Gevelmar\|Malise Gevelmar]]. They are clearly uncomfortable in brightlord Davar's presence and gladly leave as soon as the opportunity presents itself. Since then, brightlord Tavinar comes to dislike Lin Davar and his family, which forces Eylita to visit them in secret.
-At some point, he and his wife travel to [[Alethkar\|Alethkar]] for a month; during that time, his daughter intends to elope with Balat, although in the end, this doesn't happen. Afterwards, it appears that brightlord Tavinar changes his mind on the Davar family, as by the time of [[Shallan\|Shallan's]] journey to [[Kharbranth\|Kharbranth]], Eylita and Balat are formally betrothed.
-His fate in the aftermath of the [[Jah Keved\|Jah Keved]] civil war is uncertain, as Eylita arrives in [[Urithiru\|Urithiru]] without either of her parents.
+Tiene una buena relación con su hija, a la que le permite tener mucha libertad, siempre y cuando vaya acompañada de una sirvienta.[1]
 
+## Historia
 
+La primera vez que se ve a Tavinar y a su familia es durante una visita a [[Lin Davar]], en la que anuncia su compromiso con [[Malise Gevelmar]]. Muestran una clara incomodidad en presencia del brillante señor Davar y se marchan gustosamente tan pronto como se presenta la oportunidad.[2] Desde ese momento, el brillante señor Tavinar empieza a desarrollar aversión por Lin Davar y su familia, lo que obliga a Eylita a visitarlos en secreto.[1]
 
-https://coppermind.net/wiki/Tavinar
+En algún momento, él y su mujer viajan un mes a [[Alezkar]]; durante este tiempo, su hija se propone fugarse con Balat, aunque al final esto no sucede.[4] Más adelante, parece que el brillante señor Tavinar cambia de opinión respecto a la familia Davar, dado que, para cuando [[Shallan]] viaja a [[Kharbranth]], Eylita y Balat están comprometidos oficialmente.[5]
+
+Su destino tras la guerra civil de [[Jah Keved]] es incierto, ya que Eylita llega a [[Urithiru]] sin ninguno de sus dos padres.[6]

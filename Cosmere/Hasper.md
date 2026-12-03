@@ -1,20 +1,24 @@
-|**Hasper**|
+---
+url: "https://es.coppermind.net/wiki/Hasper"
+---
+|**Hasper **||
 |-|-|
-|**Type**|Animal|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Animal|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Haspers** are a form of mollusk on [[Roshar\|Roshar]]. A **stranna hasper** refers to a variety of the mollusk that can be cooked and eaten.
+Los **haspers** son una forma de molusco en [[Roshar]].[1] Un **hasper de stranna** se refiere a una variedad del molusco que se puede cocinar y comer.[2]
 
-## Appearance and Behavior
-Haspers are comprised of two shells that enclose a slimy interior. These two shells open and close in rhythm with one another. Due to this motion, haspers are often compared to tiny mouths that are breathing. At least some varieties of haspers have pearly shells. They may be related to tiny snails.
-Haspers are creatures that appear to spend most, if not all, of their life totally stationary. They grow in clusters, attached to the side of objects made of stone, wood, or on [[Shalebark\|shalebark]]. A cluster of haspers can support the weight of a few waterskins.
-Haspers can be found in a wide variety of places across eastern Roshar, including the docks of [[Kharbranth\|Kharbranth]], [[Hearthstone\|Hearthstone]], and the chasms of the [[Shattered Plains\|Shattered Plains]]. They reproduce during the [[Weeping\|Weeping]], with clusters seeming to grow out of nowhere. It is unknown what haspers feed on.
+## Apariencia y comportamiento
 
-## Culinary Use
-[[Adolin\|Adolin]] included steamed stranna haspers in a platter of food that he brought to [[Shallan\|Shallan's]] quarters in [[Urithiru\|Urithiru]] after training her in the use of a [[Shardblade\|Shardblade]].
-[[Eshonai\|Eshonai]] ate a meal of steamed haspers just before discovering the humans.
+Los haspers se componen de dos conchas[3] que encierran un interior viscoso.[4] Estas dos conchas se abren y cierran al ritmo de la otra.[1] Debido a este movimiento, a menudo se compara a los haspers con pequeñas bocas que respiran. Al menos algunas variedades de haspers tienen conchas nacaradas.[1] Pueden estar emparentados con los caracoles diminutos.[3]
 
+Los haspers son criaturas que parecen pasar la mayor parte de su vida, si no toda, totalmente inmóviles.[3][5] Crecen en grupos,[3] fijados al costado de objetos de piedra,[6] madera,[7] o sobre [[Cortezapizarra\|cortezapizarra]].[1] Un grupo de haspers puede soportar el peso de unos cuantos odres.[5]
 
+Los haspers pueden encontrarse en una gran variedad de lugares del este de Roshar, incluidos los muelles de [[Kharbranth]],[7] [[Piedralar]],[3] y los abismos de las [[Llanuras Quebradas]].[8] Se reproducen durante el [[Llanto]], con racimos que parecen crecer de la nada.[3] Se desconoce de qué se alimentan.[7]
 
-https://coppermind.net/wiki/Hasper
+## Uso culinario
+
+[[Adolin]] incluyó haspers de stranna al vapor en una fuente de comida que llevó a los aposentos de [[Shallan]] en [[Urithiru]] tras entrenarla en el uso de un [[Hoja esquirlada\|hoja esquirlada]].[2]
+
+[[Eshonai]] comió haspers al vapor justo antes de descubrir a los humanos.[9]

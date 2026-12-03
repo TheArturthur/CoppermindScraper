@@ -1,14 +1,14 @@
-|**Rashir**|
+---
+url: "https://es.coppermind.net/wiki/Rashir"
+---
+|**Rashir **||
 |-|-|
-||
-|**Princedom**|[[Sebarial princedom\|Sebarial princedom]]|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Rashir_locator.png]]||
+|**Principado **|[[Principado Sebarial]]🐱︎|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Rashir** is a city in [[Alethkar\|Alethkar]] in [[Sebarial princedom\|Sebarial princedom]] on [[Roshar\|Roshar]]. It is east of the princedom of [[Bethab\|Bethab]]. Rasher serves as a key center for trade in the [[Sebarial\|Sebarial]] princedom. After the occupation, Rashir lies far from constant Fused influence which has led to the local singers being given latitude in administration. This in turn led to the city being governed by an elected council of singers and humans.
-Rashir is home to a number of rumours regarding dark, shadowy monsters menacing nearby settlements. In truth, these creatures are [[Midnight Essence\|Midnight Essence]] spawned by [[Re-Shephir\|Re-Shephir]] after she fled [[Urithiru\|Urithiru]].
+**Rashir** es una ciudad de [[Alezkar]] en el [[Principado Sebarial]], en [[Roshar]].[1] Se encuentra al este del principado de [[Bethab]]. Rasher es un centro clave para el comercio en el principado de Sebarial. Tras la ocupación, Rashir se encuentra lejos de la influencia constante de los Fusionados, lo que ha llevado a que los cantores locales tengan libertad en la administración. Esto, a su vez, ha llevado a que la ciudad sea gobernada por un consejo electo de cantores y humanos.[2]
 
-
-
-https://coppermind.net/wiki/Rashir
+Rashir es escenario de numerosos rumores sobre monstruos de oscuridad y sombras que amenazan los asentamientos cercanos. En realidad, estas criaturas son [[Esencia de Medianoche]] engendradas por [[Re-Shephir]] tras huir de [[Urithiru]].[2]

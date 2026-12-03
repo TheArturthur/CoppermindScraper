@@ -1,32 +1,26 @@
-|**Seinalan**|
+---
+url: "https://es.coppermind.net/wiki/Seinalan"
+---
+|**Seinalan **||
 |-|-|
-||
-|**Titles**|Patriarch of Shu-Korath|
-|**Nationality**|[[Teo\|Teo]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Títulos **|Patriarca del Shu-Korath|
+|**Nacionalidad **|[[De Teod\|de Teod]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Seinalan** is the Patriarch of [[Shu-Korath\|Shu-Korath]] during the [[Invasion of Arelon\|Invasion of Arelon]].
+**Seinalan** es el patriarca del [[Shu-Korath]] durante la [[Invasión de Arelon\|invasión de Arelon]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Patriarch. [[#Patriarch]] 
-4 Notes. [[#Notes]] 
+Es un hombre alto, de largos cabellos dorados y rasgos delicados. Tiene unos cuarenta años.[1]
 
+## Historia
 
-## Appearance and Personality
-He is a tall man, with long golden hair and has delicate features. He is around forty years of age.
+Poco después de que [[Iadon]] se convirtiera en rey de [[Arelon]] se reunió con Seinalan, entregándole un decreto real que reestructuraba las leyes de herencia de Arelon para que fuera leído en el funeral de Iadon o quince años después de su creación. Es de suponer que Iadon se lo entregó a Seinalan porque, como patriarca, su palabra es absoluta. Ni siquiera [[Hrathen]], un gyorn derethi, lo cuestionaría.[1]
 
-## History
-Shortly after [[Iadon\|Iadon]] became King of [[Arelon\|Arelon]] he met with Seinalan, giving him a royal decree that restructured Arelon's inheritance laws to be read at Iadon's funeral or fifteen years after it was created. Presumably Iadon gave it to Seinalan because, as Patriarch, his word is absolute. Not even [[Hrathen\|Hrathen]], a Derethi gyorn, would question it.
-He is present at the wedding of Princess [[Sarene\|Sarene]] and Duke [[Roial\|Roial]], although he is displeased at not being asked to preside over it. He does however preside over the crowning of [[Raoden\|Raoden]], though is so shocked when Raoden's disguise falls that Sarene has to complete the ceremony.
+Está presente en la boda de la princesa [[Sarene]] y el duque [[Roial]], aunque le disgusta que no le pidan que la presida.[1] Sin embargo, preside la coronación de [[Raoden]], aunque se queda tan sorprendido cuando el disfraz de Raoden cae que Sarene tiene que completar la ceremonia.[2]
 
-## Patriarch
-As Patriarch, Seinalan is the head of the Korathi Church. His selection is prompted by [[Wulfden the Fourth\|Wulfden the Fourth]] becoming [[Wyrn (title)\|Wyrn]], the leaders of Shu-Korath felt they needed a leader just as young, regardless of his suitability for the position.
+## Patriarca
 
-
-
-https://coppermind.net/wiki/Seinalan
+Como patriarca, Seinalan es el jefe de la iglesia korathi. Su elección se debe a que [[Wulfden IV]] se convirtió en [[Wyrn (título)\|Wyrn]], los líderes del Shu-Korath sintieron que necesitaban un líder igual de joven, independientemente de su idoneidad para el cargo.[1]

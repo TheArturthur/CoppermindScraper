@@ -1,17 +1,17 @@
-|**Cvaderln**|
+---
+url: "https://es.coppermind.net/wiki/Cvaderln"
+---
+|**Cvaderln **||
 |-|-|
-|**Type**|[[Shardplate\|Shardplate]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|[[Armadura esquirlada]]🐱︎|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*Adolin was confronted by a figure in glistening black Shardplate, a large hammer strapped to its back. The helm had stylized eyebrows like knives sweeping backward, and the Plate was skirted with a triangular pattern of interlocking scales.*”
-\-Adolin's impression of Cvaderln.[1]
+>“*Adolin se vio ante un hombre con una reluciente armadura esquirlada negra y un enorme martillo sujeto a la espalda. El yelmo tenía unas cejas estilizadas como cuchillos hacia atrás, y la falda de la loriga tenía un patrón triangular de escamas entrelazadas. *”
+>\- Impresión de Adolin acerca de Cvaderln.[1]
 
+**Cvaderln** es un conjunto de [[Armadura esquirlada\|armadura esquirlada]] en poder del reino de [[Thaylenah]].[1]
 
-**Cvaderln** is a set of [[Shardplate\|Shardplate]] held by the kingdom of [[Thaylenah\|Thaylenah]].
-It is [[Thaylen\|Thaylen]] for "shell of Cva" and is painted gloss black. The helmet has Thaylen eyebrows which are stylized into backwards-pointing knives, and the legs are covered by a scale armor skirt.
-During the [[Battle of Thaylen Field\|Battle of Thaylen Field]], [[Hrdalm\|Hrdalm]] wears Cvaderln, armed with a large warhammer. He fought the [[Thunderclast\|thunderclast]] [[Kai-garnis\|Kai-garnis]] and some [[Fused\|Fused]] along with support from [[Adolin\|Adolin]], who lent him [[Maya\|Maya]] for a time. At one point his helm cracked but he continues to fight, and helps [[Renarin\|Renarin]] remove all of Kai-garnis' limbs before [[Renarin\|Renarin]] forces her to leave.
+En [[Thaylenah\|thayleño]] significa "caparazón de Cva" y está pintada de negro reluciente. El yelmo tiene cejas thayleñas estilizadas como cuchillos hacia atrás, y las piernas de la armadura están cubiertas por una falda cubierta de escamas.[1]
 
-
-
-https://coppermind.net/wiki/Cvaderln
+Durante la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], [[Hrdalm]] viste a Cvaderln, armado con un enorme martillo. Luchó contra la [[Tronador\|tronador]] [[Kai-garnis]] y algunos [[Fusionado\|Fusionados]] con el apoyo de [[Adolin]], quien le prestó a [[Maya]] durante un tiempo. En un momento determinado su yelmo se rompe, pero él continúa luchando y ayuda a [[Renarin]] a quitarle todas las extremidades a Kai-garnis antes de que se vea obligada a marchar.[1]

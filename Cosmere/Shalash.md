@@ -1,147 +1,154 @@
-|**Shalash**|
+---
+url: "https://es.coppermind.net/wiki/Shalash"
+aliases:
+  - "Pom"
+---
+|**Shalash **||
 |-|-|
-||
-|**Parents**|[[Jezrien\|Jezrien]]|
-|**Abilities**|[[Cognitive Shadow\|Cognitive Shadow]], [[Shardbearer\|Shardbearer]]|
-|**Titles**|[[Herald\|Herald]] of the [[Almighty\|Almighty]], Herald of Beauty, Lady of Dreams, Patron of the [[Order of Lightweavers\|Lightweavers]]|
-|**Aliases**|Shush-daughter-God, Ash, Epan, Pom|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Ashyn\|Ashyn]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Shalash_Endsheet.jpg]]||
+|**Padres **|[[Jezrien]]|
+|**Capacidades **|[[Sombra cognitiva]], [[Portador de esquirlada]]|
+|**Títulos **|[[Heraldo]] del [[Todopoderoso]], Heraldo de la Belleza, Dama de los Sueños, Patrona de los [[Orden de los Tejedores de Luz\|Tejedores de Luz]]|
+|**Apodos **|Shush-hija-Dios,[1] Ash, Epan, Pom|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Ashyn]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*A woman sits and scratches out her own eyes. Daughter of kings and winds, the vandal.*”
-\-A Death Rattle[2]
+>“*Una mujer se sienta y se rasca los ojos. Hija de reyes y vientos, vándala. *”
+>\- Un Susurro de muerte[2]
 
+**Shalash**, también conocida como **Ash**, es una de los diez [[Heraldo\|Heraldos]] del [[Todopoderoso]] en [[Roshar]].[3] Comúnmente se la conoce como **Heraldo de la Belleza**,[4] es la patrona de la [[Orden de los Tejedores de Luz]] y la hija de otro Heraldo, [[Jezrien]].[5] Antes de la [[Verdadera Desolación]], viajaba por el continente destruyendo cualquier representación de ella que pudiera encontrar.[6] En la actualidad vive con los [[Caballeros Radiantes]] en [[Urithiru]].[7] Había sido poco más que una niña cuando se produjo el éxodo de los humanos de Ashyn a Roshar, y no le gustó que Jezrien la tratara como a una niña durante mucho tiempo después.
 
-**Shalash**, also known as **Ash**, is one of the ten [[Herald\|Heralds]] of [[The Almighty\|The Almighty]] on [[Roshar\|Roshar]]. She's commonly titled the **Herald of Beauty**; she's the patron of the [[Order of Lightweavers\|Order of Lightweavers]] and the daughter of another Herald, [[Jezrien\|Jezrien]]. Prior to the [[True Desolation\|True Desolation]], she was traveling the world destroying any depiction of herself she could find. Currently, she resides with the [[Knights Radiant\|Knights Radiant]] in [[Urithiru\|Urithiru]]. She had been little more than a child when the exodus of humans from Ashyn to Roshar occured, and did not appreciate Jezrien treating her like a child for a long time afterward.
+## Apariencia y personalidad
 
-## Contents
+![[attachments/200px-Baxil's_Mistress_by_Shuravf.jpg|]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+>“*¡Tienes que odiarme! Ódiame, **por favor**. *”
+>\- Shalash a Taln[8]
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+### Apariencia
 
+Shalash tiene la piel oscura y el pelo largo y negro. Sus ojos son de un leve color violeta, tan suave que es casi blanco y carece de pliegue epicántico. Se la describe como una mujer alta y esbelta, así como excepcionalmente hermosa.[9] Los [[Roshar\|rosharianos]] que la ven creen que es [[Makabak\|makabaki]] con algo de herencia [[Shin\|shin]].[10] En los últimos años, prefiere vestir con ropa práctica antes que cualquier vestimenta particularmente femenina. Lleva con ella una espada de hoja fina, aunque no es una [[Hoja esquirlada\|hoja esquirlada]].[9]
 
-2 Abilities and Attributes. [[#Abilities and Attributes]] 
+### Personalidad
 
-2. [[#Immortality]] 
-2. [[#Surgebinding]] 
-2. [[#Other]] 
+Pese a que no le gusta el robo, no tiene problemas con colarse en las casas de los ricos para destruir arte, e incluso hay ocasiones en las que no quiere que el destrozo sea pequeño. Esto parece ser una perversión de su atributo divino, la Creatividad, y puede ser un síntoma de haber abandonado el [[Juramento]].[9] Se centra en las representaciones de sí misma: cada vez que ve su propio rostro, ya sea en una pintura, una estatua o un tapiz, se ve forzada a destruirlo. Parece incapaz de resistir esta sensación incluso cuando está limitada por la falta de tiempo. Shalash es consciente de esto y cuando está haciendo algo importante se esfuerza por no mirar a ningún lado donde pueda encontrar representaciones de los [[Heraldo\|Heraldos]].[6] Odia que la gente le rinda culto y se burla de quienes la consideran divina.[10] Piensa que la gente debería dejar de adorar, hablar y pintar a los Heraldos.[11]
 
+No le interesan mucho los temas académicos, como la [[Teoría Realmática]], lo que implica que no fue una erudita.[10] A pesar de ello, como patrona de los Tejedores de Luz, comprende el poder simbólico de las imágenes y sus implicaciones para las sombras cognitivas.[12]
 
-3 History. [[#History]] 
+Shalash es muy reservada y no le gusta que le hagan preguntas indiscretas.[9] Parece estar muy arrepentida por haber abandonado el [[Juramento]]. Tras reencontrarse con [[Taln]], se muestra muy compungida por haberlo dejado atrás, y está consternada porque él no la odie por ello.[8] A pesar de ello, ya no le importa el futuro de [[Roshar]] y su gente.[6] También parece tener momentos en los que pierde el contacto con la realidad, ya que menciona que ha perdido décadas, si no siglos, de recuerdos.[8]
 
-3. [[#Heraldic Epochs]] 
-3. [[#Era of Solitude]] 
-3. [[#True Desolation]] 
-3. [[#Battle of Azimir]] 
-3. [[#Reforging of the Oathpact]] 
+## Habilidades y atributos
 
+![[attachments/300px-Shalash_by_Gar_leyva.jpg|Shalash]] 
 
-4 Relationships. [[#Relationships]] 
+### Inmortalidad
 
-4. [[#Other Heralds]] 
-4. [[#Hoid]] 
+Shalash es una [[Sombra cognitiva\|sombra cognitiva]] capaz de volver a la vida, aunque desconocemos el mecanismo exacto que lo permite. Tras cada muerte, viaja a [[Braize]] y cada vez que ella u otro [[Heraldo]] cede, vuelve a la vida en [[Roshar]].[13] Mientras viva, no envejece, y es probable que viva para siempre a menos que la maten.[6] Tampoco parece tener ninguna necesidad de dormir, o por lo menos, parece que no puede perder el conocimiento con facilidad.[7]
 
+Incluso antes de convertirse en Heraldo, su acceso a las potencias ralentizó su envejecimiento en un grado extraordinario, hasta el punto de que mostró signos mínimos de envejecimiento durante varias décadas.[14][15][16]
 
-5 Culture. [[#Culture]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+### Potenciación
 
+Como parte del [[Juramento]], se le entregó una de las [[Hoja de Honor\|hojas de Honor]], lo que le permitió acceder a la [[Potenciación\|potenciación]]. Su espada le permitía acceder a las [[Potencia\|potencias]] de [[Iluminación]] y [[Transformación]]. Aun así, dejó su [[Hoja de Honor\|espada]] atrás durante [[Aharietiam]], y no la ha recuperado desde entonces.[17][9]
 
-## Appearance and Personality
- 
->“*You have to hate me! Hate me, **please**.*”
-\-Shalash to Taln[8]
+Poseía alguna forma de potenciación antes de convertirse en Heraldo,[15][16] que no estaba sujeta a muchas de las reglas y restricciones que se aplicaban a su potenciación otorgada por [[Honor]], y estaba asociada con [[Odium]].[18]
 
+### Otros
 
-For more images, see [[Shalash/Gallery\|/Gallery]].
-### Appearance
-Shalash has dark skin and long black hair. Her eyes are a faint violet, so faint as to be almost white, and lack epicanthic folds. She is also described as being tall and lean as well as exceptionally beautiful. [[Rosharan\|Rosharans]] who see her think she's [[Makabak\|Makabaki]] with some [[Shin\|Shin]] heritage. In recent years, she tends to wear practical clothing over anything particularly feminine. She carries around a thin-bladed sword, though it's not a [[Shardblade\|Shardblade]].
+Teniendo en cuenta todas las características que sabemos sobre ella, es probable que Shalash fuera algún tipo de artista, o al menos alguien con inclinaciones artísticas.[19] También se dice que su oído es excepcionalmente bueno.[9] Es hábil espiando y en tareas de infiltración, ya que no tiene problemas en mezclarse en una ciudad nueva o encontrar un camino hacia un campamento militar.[20][6] Aunque su obsesión por las representaciones de sí misma es compulsiva, es muy discreta al respecto, ya que irrumpe en las casas y se marcha sin dejar ningún rastro de su presencia allí, más allá del arte destruido o perdido.[9][21]
 
-### Personality
-She dislikes thievery, though she has no issues with breaking into the dwellings of the rich to destroy art, even if she doesn't want the destruction to be too easy. This appears to be a perversion of her divine attribute of Creative, and may be a symptom of her forsaking of the [[Oathpact\|Oathpact]]. It's focused on depictions of herself - whenever she sees her own face, whether as a painting, statue or tapestry, she is compelled to destroy it. She seems unable to resist the urge even when pressed for time. She is, however, aware of this, and when doing something important, she actively avoids looking anywhere one may find artwork of the [[Herald\|Heralds]]. She hates people worshipping her at all, and sneers at those who consider her divine. She thinks that all people should stop worshipping, talking about, and painting Heralds.
-She isn't interested much in scholarly matters, such as [[Realmatic Theory\|Realmatic Theory]], which implies that she wasn't a scholar. Despite this, as the patron of Lightweavers, she understands the symbolic power of imagery and its implications for Cognitive Shadows.
-Shalash is very private and does not appreciate being asked prying questions. She seems to be highly regretful of abandoning the [[Oathpact\|Oathpact]]. Upon meeting [[Taln\|Taln]] again, she's extremely apologetic for leaving him behind, and expresses dismay that he doesn't hate her for it. Despite that, she no longer cares about the fate of [[Roshar\|Roshar]] and its people. She also seems to have periods of losing touch with reality, as she mentions missing decades, if not centuries of memories.
+## Historia
 
-## Abilities and Attributes
-  Shalash
-For more information about Heralds' powers, see [[/wiki/Herald#Abilities]].
-### Immortality
-Shalash is a [[Cognitive Shadow\|Cognitive Shadow]] capable of returning to life, though the exact mechanics of how are unclear. Following every death, she travels to [[Braize\|Braize]]; whenever she or another [[Herald\|Herald]] gives in, she returns to life on [[Roshar\|Roshar]]. While alive, she's ageless, and will likely live forever unless killed. She also appears to have no need of sleep; at the very least, it seems she cannot easily lose consciousness.
-Even prior to becoming a Herald, her access to the Surges slowed her aging by a tremendous degree, such that she showed minimal signs of aging over a period of several decades.
+### Épocas Heráldicas
 
-### Surgebinding
-As part of the [[Oathpact\|Oathpact]], she was given one of the [[Honorblade\|Honorblades]], granting her access to [[Surgebinding\|Surgebinding]]. Her Blade allowed her to use the [[Surge\|Surges]] of [[Illumination\|Illumination]] and [[Transformation\|Transformation]]. However, she has left her [[Honorblade\|Blade]] behind at [[Aharietiam\|Aharietiam]], and hasn't recovered it since.
-She possessed some form of Surgebinding before becoming a Herald, this form of Surgebinding was unbound by many of the rules and restrictions that applied to her Surgebinding granted by [[Honor\|Honor]], and was associated with [[Odium\|Odium]].
+![[attachments/445px-Ending_the_Oathpact_by_Katie_Payne.jpg|Fin del Juramento]] 
+Shalash nació en [[Ashyn]], entonces conocida como Alaswha, hija de [[Jezrien]] y de una madre desconocida más de siete mil años antes de la [[Noche de las Penas]].[22] Nació durante un período de agitación política en Ashyn, ya que se produjeron guerras entre la multitud de ciudades-estado que cubrían el planeta, como resultado de la intervención de [[Odium]] y [[Honor]].[18] En algún momento, obtuvo el poder de la potenciación, que ralentizó su ritmo de envejecimiento.[14][15][16]
 
-### Other
-Considering her well-known attributes, it's likely Shalash was once an artist of some sort, or at least artistically inclined. Her hearing is noted as exceptionally good. She's also fairly capable of spying and infiltration, as she has no problems mixing herself into a new city or finding her way into a military camp. Though her obsession with depictions of herself is compulsive, she is very covert about it, breaking into houses and leaving without any trace of her presence other than missing or destroyed art.
+Vivió durante las décadas de paz con los [[Cantor\|cantores]], y sobrevivió hasta las [[Desolación\|Desolaciones]], cuando la humanidad empezó a volverse contra sus benefactores y a expandir su hegemonía.*[Falta cita]* Debido al poder de las potencias, envejeció poco durante estas décadas.[15][16]
 
-## History
-### Heraldic Epochs
-  End of the Oathpact
-Shalash was born on [[Ashyn\|Ashyn]], then known as Alaswha, to [[Jezrien\|Jezrien]] and an unknown mother over seven-thousand years before the [[Night of Sorrows\|Night of Sorrows]]. She was born during a period of political upheaval on Ashyn, as wars occurred between the myriad city-states that covered the planet, as a result of the intervention of [[Odium\|Odium]] and [[Honor\|Honor]]. At some point, she gained the power of Surgebinding, which slowed down her rate of aging.
-She lived through the decades of peace with the [[Singers\|singers]], and survived into the [[Desolation\|Desolations]] when humanity began to turn against their benefactors and expand their hegemony. Due to the power of the Surges, she aged little during these decades.
-When the Desolations started, she was chosen by [[Honor\|Honor]] to be one of his Heralds. This formed the [[Oathpact\|Oathpact]], which included Shalash receiving one of the [[Honorblade\|Honorblades]] to aid her in her duties. The precise circumstances of how this came to be are unknown, but there are stories about [[Proving Day\|Proving Day]], during which the would-be Heralds faced difficult, if not impossible, tasks to prove themselves.
-Following the formation of the Oathpact, Shalash and the other Heralds spent several thousand years helping the people of [[Roshar\|Roshar]] fight the [[Voidbringer\|Voidbringers]] in subsequent Desolations. Preceding each Desolation, the Heralds would return to Roshar and have a short time to prepare them for said Desolation, teaching them any necessary technology they may have lost in the intervening time. The level of technology the Heralds returned to varied with each Desolation, in some cases the Rosharans had not progressed past the Stone Age. At the end of each Desolation, if Shalash did not "die", she, along with any other surviving Heralds, was required to leave Roshar and return to [[Braize\|Braize]]. There, she and the others would be tortured to get them to give in and return, whereupon a new Desolation would begin.
-At [[Aharietiam\|Aharietiam]], around three-thousand years after becoming a Herald, Shalash and all Heralds other than [[Taln\|Taln]] -- who was dead at the time -- decided to forsake the Oathpact and abandon their Honorblades. They lied to the people of Roshar, telling them they had "won" and went their separate ways. They were, however, not as successful in their breaking as they'd thought.
+Cuando empezaron las Desolaciones, ella fue una de las elegidas por [[Honor]] para ser uno de sus Heraldos. Así se creó el [[Juramento]], y Shalash recibió una de las [[Hoja de Honor\|hojas de Honor]] para ayudarla en sus obligaciones.[13] Desconocemos las circunstancias exactas que llevaron a ello, pero existen historias sobre el [[Día de Pruebas]], que narran como los aspirantes a Heraldo se enfrentaron a tareas difíciles, si no imposibles, para demostrar su valor.[23]
 
-  Shalash destroying a painting of herself
-### Era of Solitude
->“*I'm worried about Ash. She’s getting worse.*”
-\-Kalak [27]
+Tras la creación del Juramento, Shalash y el resto de Heraldos pasaron varios miles de años ayudando a la gente de [[Roshar]] a luchar contra los [[Portadores del Vacío]] en las siguientes Desolaciones. Antes de cada Desolación, los Heraldos volvían a Roshar y disponían de poco tiempo para ayudar a la humanidad a prepararse para esa Desolación, enseñándoles la tecnología necesaria que podían haber perdido durante su ausencia. El nivel tecnológico con el que los Heraldos se encontraban en cada Desolación variaba, en algunos casos los rosharianos no habían avanzado más allá de la Edad de Piedra.[24][25] Al final de cada Desolación, si Shalash no "moría", ella, junto con los otros Heraldos que habían sobrevivido, estaban obligados a volver a [[Braize]]. Allí, ella y los demás serían torturados hasta que alguno de ellos se rindiera y volviera a Roshar, con lo que se iniciaría una nueva Desolación.[13]
 
+Durante el [[Aharietiam]], unos tres mil años después de convertirse en Heraldo, Shalash y el resto de Heraldos excepto [[Taln]], que ya estaba muerto en ese momento, decidieron renunciar al Juramento y abandonar sus hojas de Honor. Mintieron a la gente de Roshar al decirles que habían "ganado", y se marcharon cada uno por su lado.[17] Sin embargo, al romper el Juramento no tuvieron tanto éxito como pensaban.[26]
 
-At an unknown point in time during the [[Era of Solitude\|Era of Solitude]] she lived in [[Shinovar\|Shinovar]], where the Shin tried to kill her, which she wasn't particularly against. She only left after they started worshipping her.
-Shalash was present during the [[Challenge of Stormhold\|Challenge of Stormhold]], which she recounts to [[Jasnah Kholin\|Jasnah Kholin]] that King [[Iyalid\|Iyalid]] had been drunk during the Challenge, settling a debate between her and [[Jochi\|Jochi]].
-Roughly four and a half thousand years after Aharietiam Shalash was traveling the world destroying any depictions of herself. Sometime prior to the [[Assassination of Gavilar\|assassination]] of King [[Gavilar Kholin\|Gavilar Kholin]] of [[Alethkar\|Alethkar]] in 1168 she infiltrated the royal palace in [[Kholinar\|Kholinar]] and destroyed her own statue. This pattern of behavior seemed to have gotten much worse at the time, as her fellow Heralds noted that she was getting worse.
-Five years later, in 1173, Shalash, alongside with hired help [[Baxil\|Baxil]] and [[Av\|Av]], infiltrated the palace of [[Ashno of Sages\|Ashno of Sages]], the Prime of [[Emul\|Emul]], and destroyed a great deal of artwork depicting herself, including a canvas painting and a statue. Either during or prior to that time, she also infiltrated the [[Bronze Palace\|Bronze Palace]] in [[Azimir\|Azimir]], where she defaced the mural of the Heralds, scratching out her own face, along with destroying many of the statues in her temple in [[Thaylenah\|Thaylenah]].
+![[attachments/200px-Shalash_by_Esther_Schrader.jpg|Shalash destruyendo una pintura de sí misma]] 
 
-### True Desolation
-Following the [[Jah Keved\|Jah Keved]] civil war, at the start of the [[True Desolation\|True Desolation]], Ash became a washerwoman under the assumed name Pom to track down a painting of herself by [[Dandos\|Dandos the Oilsworn]]. This turned out to be a trap set up by [[Mraize\|Mraize]], who wished to tell her where [[Taln\|Taln]] was. This set her on the path to [[Thaylen City\|Thaylen City]], where she arrived just in time for the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. There, she found Taln.
-During the battle, Taln was next to catatonic, requiring Ash to pull him along until [[Dalinar Kholin\|Dalinar Kholin]] managed to open [[Honor's Perpendicularity\|Honor's Perpendicularity]], whereupon the two Heralds managed to have a short conversation. After the battle, with Taln once more uncommunicative, Ash decided to take him to [[Ishar\|Ishar]]. This was, however, not to be, as at the same time, [[Vyre\|Vyre]] managed to kill [[Jezrien\|Jezrien]], sending her into deep shock. The resulting commotion made Jasnah notice them and come to confront them, as she was watching the line to the [[Oathgates\|Oathgates]] for the two Heralds by comparing faces to drawings she had received from [[Hoid\|Hoid]]. Shalash fell unconscious before the two could talk.
-After being discovered at the Battle of Thaylen Field, Ash and Taln moved to [[Urithiru\|Urithiru]], where they were often interviewed by Jasnah. Ash provided some information about [[Bondsmiths\|Bondsmiths]] and the Oathpact to Dalinar, but claimed that Ishar was the real expert on the subject. The two Heralds were brought along to the offensive in Emul, and Ash was eventually again questioned by Dalinar about Ishar.
+### Era de la Soledad
 
-  With <<Taln\|Taln>>
-### Battle of Azimir
-After the offensive in Emul, Ash and Taln were brought to and kept in an Azish hospital. During the battle of Azimir, [[Abidi\|Abidi the Monarch]] enters and orders his Fused to kill those in the hospital. After Taln launches into battle with the Fused, she joins him, wielding a sword. They manage to kill almost every Fused in the city, but both Ash and Taln die of their wounds.
+>“*Me preocupa Ash. Está cada vez peor. *”
+>\- Kalak [27]
 
-### Reforging of the Oathpact
-On Palahanah 1175, she and the other eight living Heralds reforged the Oathpact alongside [[Kaladin\|Kaladin]], who replaced Jezrien's place. As opposed to the original Oathpact that forced the Heralds to experience their torture on Braize, the new Oathpact sent their minds into a paradisical vision, such that they would not experience said torture.
+En un momento desconocido de la [[Era de la Soledad]] vivió en [[Shinovar]], donde los shin intentaron matarla, a lo que ella no se opuso especialmente. Solo se marchó cuando empezaron a adorarla.[10]
 
-## Relationships
-### Other Heralds
-Shalash is the daughter of [[Jezrien\|Jezrien]], a fellow [[Herald\|Herald]]. It doesn't seem as though the two are very close; the only time she's seen thinking about him is when she feels the pain of his death.
-She considers all the Heralds --except herself and maybe [[Ishar\|Ishar]] -- to be mad from thousands years of torture. She also considers the Herald of Mysteries a man willing to risk his life, soul, and work for the better of humankind.
-She views [[Taln\|Taln]] as a brother and was very close with him; she finds herself drawn to his hands, and remembers the sensation of them even after four thousand years. He's also the only person to whom she's apologetic about abandoning the [[Oathpact\|Oathpact]], and she nearly breaks down when he refuses to hate her for it. She treats Taln very gently and leads him like a disabled man when they walk together.
-Other Heralds -- [[Nale\|Nale]] and possibly [[Kalak\|Kalak]] -- appear to have been keeping tabs on her activities, though it's unknown whether they've met with her directly in recent years.
+Shalash estuvo presente durante el [[Desafío de Fuertormenta]], del que cuenta a [[Jasnah Kholin]] que el rey [[Iyalid]] se había emborrachado durante el Desafío, zanjando un debate entre ella y [[Jochi]].[28]
+
+Alrededor de cuatro mil quinientos años después de Aharietiam, Shalash viajaba por el continente destruyendo cualquier representación de sí misma. En algún momento antes del asesinato del rey [[Asesinato de Gavilar\|Gavilar Kholin]] de [[Alezkar]] en 1168 se infiltró en el palacio real de [[Kholinar]] y destruyó su propia estatua.[29][3] Este comportamiento parece haber ido a peor en los últimos tiempos, por cómo notan sus compañeros Heraldos que Shalash ha ido empeorando.[27]
+
+Cinco años después, en 1173, Shalash, con la ayuda de [[Baxil]] y [[Av]], se infiltraron en el palacio de [[Ashno\|Ashno de Sages]], el dirigente de [[Emul]], y destruyó un montón de obras de arte que la representaban, entre ellos un lienzo y una estatua.[9] También se infiltró, antes o en esa misma época, en el [[Palacio de Bronce]] en [[Azimir]], donde desfiguró un mural de los Heraldos, arañando su propia cara, además de destruir muchas de las estatuas de su templo en [[Thaylenah]].[21][30]
+
+### Verdadera Desolación
+
+Tras la guerra civil en [[Jah Keved]], al inicio de la [[Verdadera Desolación]], Ash se convirtió en una lavandera para, usando el nombre falso de Pom, localizar una obra de ella misma de [[Dandos Heraldin\|Dandos el Ilustre]]. Todo resultó ser una trampa de [[Mraize]], quien quería contarle donde estaba [[Taln]].[20] Esto la condujo hasta [[Ciudad Thaylen]], a la que llegó justo a tiempo para la [[Batalla de la Explanada Thayleña]]. Allí encontró a Taln.[6]
+
+Durante la batalla, Taln estaba es una estado casi catatónico, lo que hacía que Ash tuviera que arrastrarlo hasta que [[Dalinar Kholin]] consiguió abrir la [[Perpendicularidad de Honor]] y ambos Heraldos consiguieron mantener una breve conversación.[8] Tras la batalla, y con Taln poco comunicativo una vez más, Ash decidió llevarlo con [[Ishar]]. Esto, sin embargo, no llegó a suceder, ya que al mismo tiempo [[Moash\|Vyre]] se las ingenió para matar a [[Jezrien]], dejándolos a los dos en un profundo estado de shock. La conmoción resultante hizo que Jasnah se percatara de su presencia y acudiera a enfrentarse a ellos, ya que estaba vigilando la fila de la [[Puerta Jurada]] en busca de los dos Heraldos comparando los rostros con los dibujos que había recibido de [[Hoid]]. Shalash cayó inconsciente antes de que ambos pudieran hablar.[7]
+
+Tras ser descubiertos en la Batalla de la Explanada Thayleña, Ash y Taln se trasladaron a [[Urithiru]], donde Jasnah los interrogó con frecuencia. Ash le proporcionó alguna información acerca de los [[Forjadores de Vínculos]] y del Juramento a Dalinar, pero aseguró que Ishar era el verdadero experto en ese tema.[10] Llevaron a los dos Heraldos a la ofensiva en Emul, y Dalinar volvió a interrogar a Ash acerca de Ishar.[11]
+
+![[attachments/180px-Ash-and-taln.jpeg|Con <<Taln\|Taln>>]] 
+
+### Batalla de Azimir
+
+Tras la ofensiva en Emul, Ash y Taln fueron llevados a un hospital azishiano y mantenidos allí. Durante la batalla de Azimir, [[Abidi\|Abidi el Monarca]] entró y ordenó a sus Fusionados que mataran a quienes estaban allí. Después de que Taln se lanzara a pelear contra los Fusionados, ella se le unió blandiendo una espada. Juntos, consiguieron matar a casi todos los Fusionados de la ciudad, aunque tanto Ash como Taln sucumbieron a sus heridas.
+
+### Reforjando el Juramento
+
+En Palahanah 1175, ella y los otros ocho Heraldos vivos reforjaron el Juramento junto a [[Kaladin]], que ocupó el lugar de Jezrien.*[Falta cita]* A diferencia del Juramento original, que obligaba a los Heraldos a experimentar su tortura en Braize, el nuevo Juramento enviaba sus mentes a una visión paradisíaca para que no experimentaran dicha tortura.[31]*[Falta cita]**[expandir]*
+
+## Relaciones
+
+### Otros Heraldos
+
+Shalash es la hija de [[Jezrien]], otro [[Heraldo]]. No parece que tuvieran una relación muy estrecha y la única vez que la vemos pensar en él es cuando siente el dolor por su muerte.[7]
+
+Considera que todos los Heraldos, excepto ella misma y tal vez [[Ishar]], están locos por miles de años de tortura.[32] También considera al Heraldo de los Misterios un hombre dispuesto a arriesgar su vida, su alma y su trabajo por el bien de la humanidad.[33]
+
+Ve a [[Taln]] como a un hermano y estaba muy unida a él;[34] ella se siente atraída por sus manos y recuerda la sensación que le provocaban incluso después de cuatro mil años. Él también es la única persona con la que se disculpa por abandonar el [[Juramento]], y casi se desmorona cuando Taln se niega a odiarla por ello.[8] Trata a Taln con mucha delicadeza y lo guía como a un discapacitado cuando caminan juntos.[10]
+
+Otros Heraldos, como [[Nale]] y probablemente [[Kalak]], parecen haber seguido las actividades de Shalash, aunque se desconoce si se han reunido con ella en los últimos años.[27]
 
 ### Hoid
-She has met [[Hoid\|Hoid]], and knows him well enough to be able to recognize his art style, though she refers to him as Midius. Hoid is particularly tender and reverent when he deals with her and Taln.
 
-## Culture
->“*Ash's eyes!*”
-\-Shallan[35]
+Ha conocido a [[Hoid]] y lo conoce lo suficientemente bien como para reconocer su estilo artístico, aunque se refiere a él como Midius.[7] Hoid se muestra especialmente tierno y reverente cuando trata con ella y con Taln.[10]
 
+## Cultura
 
-In [[Vorinism\|Vorinism]], Shalash is known as **Shalash'Elin**, the Herald of Beauty, though the nickname Ash is also used. Tradition associates her with the number 6 (shash), the [[Ten Essences\|Essence]] of Blood, and the divine attributes of Creative and Honest. Like all other Heralds, she has temples to herself in all major cities. There are numerous pieces of artwork devoted to her, and depictions of her can be found decorating even utilitarian items like braziers.
-"Ash's eyes" and "Ash's mask" are extremely common phrases, often used to express shock or surprise. "Shalashian temperament" is an idiom with uncertain meaning, though it may refer to being honest or impulsive. The name [[Shallan\|Shallan]] is derived from Shalash. "Ash's brush of endless paint" is a phrase likely said by artists when they see something beautiful and astonishing.
-Further west, in [[Emul\|Emul]] and, likely, other [[Makabak\|Makabaki]] countries, Shalash is known as **Epan** and titled the **Lady of Dreams**. In [[Shinovar\|Shinovar]], she is called **Shush-daughter-God**.
+>“*¡Ojos de Ash! *”
+>\- Shallan[35]
 
-## Trivia
-  Ash's chapter icon
-  Shalash's <<Glyph\|glyph>>
-Shalash will be the flashback character in the eighth book of the Stormlight Archive.
-She's one of only two Heralds, alongside [[Kalak\|Kalak]], whose names are naturally symmetric under [[Vorin\|Vorin]] rules.
-"Shalash" bears a certain resemblance to [[Aon\|Aons]] Shao (Transformation), Ala (Beauty), and Ashe (Light). While this isn't coincidental, Shalash herself may be unaware of the linguistics of her name.
-Her name and [[Shashara\|Shashara's]] are similar, but this isn't significant.
-Shalash's portrait used in the chapter arches is called the Artist by the [[Dragonsteel Entertainment\|Dragonsteel Entertainment]] staff.
-In Syrian mythology, Shalash was the wife of the god Dagon.
+En el [[Vorinismo\|vorinismo]], Shalash es conocida como **Shalash'Elin**, la Heraldo de la Belleza, aunque también se utiliza su apodo Ash.[4] La tradición la asocia con el número 6 (shash), la [[Diez Esencias\|Esencia]] sangre, y con los atributos divinos Creativo y Honrado.[19] Como los otros Heraldos, tiene templos en su honor en todas las grandes ciudades.[30][36] Existen numerosas obras de arte dedicadas a ella, y pueden encontrarse representaciones de ella incluso en objetos tan cotidianos como un brasero.[6]
 
+«Ojos de Ash» y «por la máscara de Ash» son frases muy comunes y que a menudo se utilizan para expresar conmoción o sorpresa.[37][13][38] El «temperamento shalashiano» es un modismo de significado desconocido, aunque puede hacer referencia a alguien que es honesto o impulsivo.[39] El nombre [[Shallan]] proviene de Shalash.[37] «El pincel de pintura infinita de Ash» es una frase que probablemente dicen los artistas cuando ven algo bello y asombroso.[40]
 
-https://coppermind.net/wiki/Shalash
+Más al oeste, en [[Emul]] y probablemente en otros países [[Makabak\|makabaki]], Shalash es conocida como **Epan** y recibe el título **Dama de los Sueños**.[9] En [[Shinovar]], se la conoce como **Shush-hija-Dios**.[1]
+
+## Curiosidades
+
+![[attachments/Shalash.jpg|Símbolo de capítulo de Ash]] 
+![[attachments/Herald_Glyph_Shalash.svg|<<Glifo\|Glifo>> de Shalash]] 
+- Shalash será el personaje del flashback en el octavo libro de *El archivo de las tormentas*.[41]
+
+- Shalash es una de los dos Heraldos, junto con [[Kalak]], cuyos nombres son simétricos de forma natural según las reglas [[Vorin\|vorin]].[42]
+
+- "Shalash" guarda cierto parecido con los [[Aon\|aones]] Shao (Transformación), Ala (Belleza), y Ashe (Luz). Pese a que sabemos que esto no es una coincidencia, la misma Shalash puede que desconozca el origen lingüístico de su nombre.[43]
+
+- Su nombre y el de [[Shashara]] son parecidos, pero esto no es relevante.[44]
+
+- Al retrato de Shalash que se utiliza en los arcos de los capítulos, el equipo de [[Dragonsteel Entertainment]] lo llama *the Artist*.[45]
+
+- En la mitología siria, Shalash era la mujer del dios Dagón.[46]

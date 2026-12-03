@@ -1,40 +1,37 @@
-|**Mi'chelle Yomen**|
+---
+url: "https://es.coppermind.net/wiki/Mi%27chelle_Yomen"
+aliases:
+  - "Mi'chelle Ostlin"
+---
+|**Mi'chelle Yomen **||
 |-|-|
-|**[[House Yomen\|House Yomen]]**|
-|**Spouse**|[[Joshin Yomen\|Joshin Yomen]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**[[Casa Yomen]] **||
+|**Cónyuge **|[[Joshin Yomen]]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
->“*Vennis is a rat, of course-- but Lady Yomen is a good friend. As close a senator as I trust.*”
-\-Wax's response to Lady Yomen being implicated with the Set.[1]
+>“*Conozco a algunas personas de aquí. Vennis es una alimaña, desde luego, pero lady Yomen es buena amiga. Lo más parecido a alguien en quien confío en el Senado. *”
+>\- La respuesta de Wax a la implicación de Lady Yomen con el Grupo.[1]
 
-
-**Lady Mi'chelle Yomen**, née Ostlin, is a wealthy [[Elendel\|Elendel]] noblewoman on [[Scadrial\|Scadrial]], and member of [[House Yomen\|House Yomen]].
-
-## Contents
-
-1 History. [[#History]] 
-2 House Ladrian. [[#House Ladrian]] 
-3 Connection with Hoid. [[#Connection with Hoid]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
-
+**Lady Mi'chelle Yomen**, apellido de soltera Ostlin, es una noble rica de [[Elendel]], en [[Scadrial]] y miembro de la [[Casa Yomen]].[2][3]
 
 ## History
-Mi'chelle wed Lord [[Joshin Yomen\|Joshin Yomen]], and [[Yomen-Ostlin wedding dinner\|their reception]] was held at [[Yomen Manor\|Yomen Manor]]. The event was attended by [[Waxillium Ladrian\|Waxillium Ladrian]], [[Wayne\|Wayne]], [[Jackstom Harms\|Jackstom Harms]], [[Steris Harms\|Steris Harms]], [[Marasi Colms\|Marasi Colms]], and [[Hoid\|Hoid]]. It was attacked by [[Miles\|Miles]] and the [[Vanishers\|Vanishers]]. They stole a number of valuables from the reception, including Mi'chelle's bridal necklace.
 
-## House Ladrian
-Lady Yomen is the first Senator to vote on the bill to give Elendel more power over the outer cities, voting against it, aligning her decision with Wax's speech. She is also described as a good friend and a very trustworthy senator by Wax when a letter implicating many members of the Elendel Senate is brought to light by [[Maraga\|Maraga]]. Wax and his allies's heroic actions at the [[Yomen-Ostlin wedding dinner\|Yomen wedding]] as well as his involvement in the investigation and capture of the [[Vanishers\|Vanishers]] is likely what caused a high amount of trust between these two senators. 
+Mi'chelle se casó con lord [[Joshin Yomen]], y [[Banquete nupcial Yomen-Ostlin\|su banquete]] se realizó en la [[Casa de Yomen\|casa de Yomen]]. Al evento acudieron [[Waxillium Ladrian]], [[Wayne]], [[Jackstom Harms]], [[Steris Harms]], [[Marasi Colms]] y [[Hoid]].[2][3] El banquete fue atacado por [[Miles]] y los [[Desvanecedores]].[3] Robaron varios objetos de valor del banquete, incluyendo el collar nupcial de Mi'chelle.[3][4][5]
 
-## Connection with Hoid
-> [!info] This page or section deals with theories or speculation.Please read carefully and note that this is not necessarily canonical.
+## Casa Ladrian
 
-[[Hoid\|Hoid]] came to the reception, dressed as a beggar wearing black, to offer his congratulations. The reasons Hoid is friends with Joshin and Mi'chelle are still unknown, perhaps they are [[Worldhoppers\|worldhoppers]] themselves.
+Lady Yomen es la primera senadora en votar sobre el proyecto de ley para dar a Elendel más poder sobre las Ciudades Exteriores, votando en contra, alineando su decisión con el discurso de Wax.[6] También es descrita como una buena amiga y una senadora muy digna de confianza por Wax cuando [[Maraga]] saca a la luz una carta que implica a muchos miembros del Senado de Elendel.[1] Las heroicas acciones de Wax y sus aliados en la [[Banquete nupcial Yomen-Ostlin\|boda de Yomen]][3] así como su participación en la investigación y captura de los [[Desvanecedores]] es probablemente lo que causó una gran confianza entre estos dos senadores.
 
-## Trivia
-Lady Mi'chelle is a cameo for , one of the founders of [[17thshard.com\|17thshard.com]].
+## Conexión con Hoid
 
+> [!info] Esta página o sección usa información basada en teorías y especulaciones
+Se recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
 
-https://coppermind.net/wiki/Mi%27chelle_Yomen
+[[Hoid]] llegó a la recepción, vestido como un mendigo con ropa negra,[7] para ofrecer sus felicitaciones.[8] Las razones por las que Hoid es amigo de Joshin y Mi'chelle aún son desconocidas, quizás ellos mismos sean [[Saltamundos\|saltamundos]].
+
+## Curiosidades
+
+- Lady Mi'chelle es un cameo de Mi'chelle Walker, una de las fundadoras de [[17thshard.com]].[9]

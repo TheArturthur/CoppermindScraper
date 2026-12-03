@@ -1,19 +1,19 @@
-|**Rite**|
+---
+url: "https://es.coppermind.net/wiki/Rite"
+---
+|**Rite **||
 |-|-|
-|**Titles**|[[Lord Artisan\|Lord Artisan]]|
-|**Groups**|[[Taishin\|Taishin]], [[/wiki/Lossand#The Draft]]|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Nationality**|[[Lossandin\|Lossandin]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Títulos **|[[Lord artesano]]|
+|**Grupo **|[[Taishin]]🐱︎, [[Lossand\|El Proyecto]]|
+|**Residencia **|[[Kezare]]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Nacionalidad **|[[De Lossand\|de Lossand]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-**Rite** is the current [[Lord Artisan\|Lord Artisan]] of [[Lossand\|Lossand]]. He is the Taisha in charge of the [[/wiki/Lossand#The Draft]]. He resides at the Artisan Conference Center  and leads the manufactured goods industry of Lossand. He was selected to be Lord Artisan by a vote of the guild's members.
+**Rite** es el actual [[Lord artesano\|lord artesano]] de [[Lossand]]. Es el taisha encargado del [[Lossand\|Proyecto]]. Reside en el Taller Central de Artesanos[1] y dirige la industria de productos manufacturados de Lossand. Fue elegido lord artesano por votación de los miembros del gremio.
 
-## History
-In the first vote of the [[Taishin\|Taishin]] Rite voted for the [[Diem\|Diem's]] dissolution. After [[Kenton\|Kenton]], at the advising of [[Khriss\|Khriss]], promised the services of sand masters to the Artisans Guild, and with the help of a loan from the Guild, repaid the Diem's 150,000 [[Lak\|lak]] debt; Rite agreed to vote for the Diem.
+## Historia
 
-
-
-https://coppermind.net/wiki/Rite
+En la primera votación del [[Taishin]] Rite votó a favor de la disolución del [[Diem]]. Después de que Kenton, aconsejado por [[Khriss]], prometiera los servicios de los maestros de la arena al Gremio de Artesanos, y con la ayuda de un préstamo del Gremio,[2] pagara la deuda de 150.000 [[Lak\|laks]] del Diem; Rite aceptó votar a favor del Diem.[3]{[4]

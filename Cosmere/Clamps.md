@@ -1,28 +1,33 @@
-|**Clamps**|
+---
+url: "https://es.coppermind.net/wiki/Clamps"
+---
+|**Clamps **||
 |-|-|
-|**Groups**|[[Vanishers\|Vanishers]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Grupo **|[[Desvanecedores]]🐱︎|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
-**Clamps** is a member of the [[Vanishers\|Vanishers]] in the [[Elendel\|Elendel]] underworld on [[Scadrial\|Scadrial]]. One of the most important leaders of the Vanishers under [[Miles Dagouter\|Miles Dagouter]], Clamps handles recruitment and accompanies the Vanishers on many of their raids.
+**Clamps** es un miembro de los [[Desvanecedores]] en los bajos fondos de [[Elendel]] en [[Scadrial]].[1] Es uno de los líderes más importantes de los Desvanecedores bajo el mando de [[Miles Dagouter]] y es el encargado del reclutamiento[2] y acompaña al grupo en muchas de sus incursiones.[3]
 
-## Appearance and Personality
->“*I’m tellin’ you, the boys are gettin’ jumpy. You can’t give ’em all this and never let ’em fire the bloody things. You’re gonna have to let the boys loose sooner or later, boss.*”
-\-Clamps advising Miles to allow the Vanishers to hurt the wedding guests[4]
+## Apariencia y personalidad
 
+>“*Te digo que los muchachos se están poniendo nerviosos. No puedes darles todo esto y no dejarles disparar las malditas armas. Tendrás que darles rienda suelta a los muchachos más pronto que tarde, jefe *”
+>\- Clamps aconsejando a Miles que permita a los Desvanecedores hacer daño a los invitados de la boda[4]
 
-Clamps is an unpleasant and violent man. He is brutal, willing to kill any who witness his crimes, including a whole group of Elendel beggars. Clamps would even let his men harm innocent bystanders simply because they had the opportunity to do so. He claims to be dedicated to the Vanisher's cause, but in actuality he joined the group for the thrill of the robberies, rather than because he shares Miles' ideology. This, along with his occasional insubordinate behavior and tone, causes some friction between him and Miles.
-Clamps is a member of the [[Church of the Survivor\|Church of the Survivor]]. A religious fanatic, Clamps' neck is scarred in a similar pattern to the scars Kelsier obtained during his time in the [[Pits of Hathsin\|Pits of Hathsin]]. He has developed a habit of scratching these scars while he is thinking. Clamps' face is fine-featured, and he often wears a scowl.
-Clamps has some knowledge of traps and explosives.
+Clamps es un hombre desagradable y violento.[1] Es brutal, dispuesto a matar a cualquiera que presencie sus crímenes, incluido todo un grupo de mendigos de Elendel. Incluso deja que sus hombres dañen a espectadores inocentes simplemente porque tienen la oportunidad de hacerlo.[4] Dice estar dedicado a la causa de los Desvanecedores, pero en realidad se unió al grupo por la emoción de los robos, más que porque comparta la ideología de Miles.[5] Esto, junto con su comportamiento y tono ocasionalmente insubordinado, provoca algunos roces entre él y Miles.[1]
 
-## History
-Much is unknown about Clamps' early life, prior to his involvement with the Vanishers. At some point, as a sign of his devotion to the Survivor, Clamps was scarred along his neck.
-As a member of the Vanishers, Clamps served as third in command of the gang, behind Miles and [[Tarson\|Tarson]]. Clamps' primary duty among the Vanishers was handling recruitment of new members, which he trained and managed in a foundry in [[Longard\|Longard]]. Clamps recruited all of Miles' men. Clamps accompanied Miles and the Vanishers to the [[Yomen-Ostlin wedding dinner\|Yomen-Ostlin wedding dinner]]. He told Miles that the men he recruited were itching to use the guns they had been given on the dinner guests. After High Lord [[Waxillium Ladrian\|Waxillium Ladrian]] and [[Wayne\|Wayne]] defeated the Vanishers in a gunfight at the dinner, several of the men Clamps had recruited were captured. One of the captured men, [[Sindren\|Sindren]], and several others were later tricked by [[Wayne\|Wayne]] into confirming that they had been recruited by Clamps.
-Clamps and the other Vanishers left the foundry, and Clamps placed a series of explosive traps to try to kill [[Waxillium Ladrian\|Waxillium Ladrian]] and Wayne, which he promised Miles would be successful. Clamps then continued to recruit more men to replace those killed and captured during the wedding raid. He was at the foundry beneath the [[Ironspine Building\|Ironspine Building]] when the Vanishers relocated there, and Miles met with [[Edwarn Ladrian\|Mister Suit]], but did not participate or observe the conversation. Clamps watched over the men as they prepared for their raid on the [[Breaknaught\|Breaknaught]]. He accompanied the Vanishers on their raid on the car and then returned with them to their lair beneath the Ironspine Building.
-Clamps' ultimate fate is so far unknown, it is not certain whether he was killed in the gunfight below the Ironspine Building, captured by the constables, or if he escaped from justice.
+Clamps es miembro de la [[Iglesia del Superviviente]].[3] Fanático religioso, el cuello de Clamps tiene cicatrices con un patrón similar al de las cicatrices que Kelsier obtuvo durante su estancia en los [[Pozos de Hathsin]]. Ha desarrollado la costumbre de rascarse estas cicatrices mientras piensa.[1][3] El rostro tiene rasgos finos, y a menudo lleva el ceño fruncido.[4]
 
+Clamps tiene algunos conocimientos sobre trampas y explosivos.[1]
 
+## Historia
 
-https://coppermind.net/wiki/Clamps
+Se desconoce mucho sobre la vida temprana de Clamps, antes de su implicación con los Desvanecedores. En algún momento, como muestra de su devoción por el Superviviente, Clamps se hizo cicatrices a lo largo del cuello.[3]
+
+Como miembro de los Desvanecedores, Clamps ocupaba el tercer puesto al mando de la banda, detrás de Miles y [[Tarson]].[1] El principal deber de Clamps entre los Desvanecedores era encargarse del reclutamiento de nuevos miembros, a los que formaba y dirigía en una fundición en [[Longard]].[2] Clamps reclutó a todos los hombres de Miles y le acompaó a él y a los Desvanecedores al [[Banquete nupcial Yomen-Ostlin\|la cena de la boda de los Yomen-Ostlin]].[4] Le dijo a Miles que los hombres que había reclutado estaban deseando utilizar las armas que les habían dado contra los invitados a la cena. Después de que el gran señor [[Waxillium Ladrian]] y [[Wayne]] les derrotaran en un tiroteo en la cena, varios de los hombres que Clamps había reclutado fueron capturados.[2] Uno de ellos, [[Sindren]], y varios otros fueron engañados más tarde por [[Wayne]] para confirmar por quién habían sido reclutados.
+
+Clamps y los demás Desvanecedores abandonaron la fundición, y este colocó una serie de trampas explosivas para intentar matar a [[Waxillium Ladrian]] y a Wayne, lo que prometió a Miles que tendría éxito.[1] Luego, Clamps siguió reclutando más hombres para reemplazar a los muertos y capturados durante el asalto a la boda. Estaba en la fundición bajo el [[Edificio Columna de Hierro]] cuando los Desvanecedores se trasladaron allí, y Miles se reunió con [[Edwarn Ladrian\|Señor Conjunto]], pero no participó ni observó la conversación. Clamps vigiló a los hombres mientras se preparaban para su incursión en el [[Inexpugnable]].[5] Acompañó a los Desvanecedores en su asalto al vagón y luego retornó con ellos a su guarida bajo el edificio Columna de Hierro.[3]
+
+El destino final de Clamps es hasta ahora desconocido, no se sabe con certeza si murió en el tiroteo bajo el edificio Columna de Hierro, si fue capturado por los alguaciles o si escapó de la justicia.

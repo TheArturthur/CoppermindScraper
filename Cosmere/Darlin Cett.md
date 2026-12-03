@@ -1,21 +1,27 @@
-|**Darlin Cett**|
+---
+url: "https://es.coppermind.net/wiki/Darlin_Cett"
+aliases:
+  - "Darlin"
+---
+|**Darlin Cett **||
 |-|-|
-|**[[House Cett\|House Cett]]**|
-|**Relatives**|[[Aving\|Aving]], [[Westweather\|Westweather]], [[Cett (coach owner)\|Unnamed Cett]]|
-|**Ancestors**|[[Ashweather\|Ashweather]], [[Allrianne's mother\|Allrianne's mother]], [[Gneorndin\|Gneorndin]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**[[House Cett]] **||
+|**Parientes **|[[Aving]], [[Westweather]]], [[Cett (propietario de carruajes)\|Cett sin nombre propio]]|
+|**Ancestros **|[[Ashweather]], [[Madre de Allrianne\|madre de Allrianne]], [[Gneorndin]]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Darlin Cett** is a member of [[House Cett\|House Cett]] on [[Scadrial\|Scadrial]]. He is either the Lord of House Cett during 348 [[Catacendre\|PC]], or acts as the representative of House Cett on the Elendel Senate.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Appearence and Personality
-Darlin Cett is a well dressed man, with slicked back, thinning hair. He also uses powders, likely to whiten his skin as is fashionable during 348 [[Catacendre\|PC]]. Darlin is knowledgable about Elendel politics, and he is somewhat of a war hawk, believing that they should deal the first strike to the Outer Cities. However, after realising that there was a bomb pointed at [[Elendel\|Elendel]], he immediately made arrangements to flee, valuing his own life above those of the common people.
+**Darlin Cett** es miembro de la [[Casa Cett]] en [[Scadrial]]. Es el lord de la Casa Cett desde 348 [[Catacendro\|PC]] o actúa como representante de esta en el Senado de Elendel.[1]
 
-## History
-Darlin was the senator for House Cett during 348 [[Catacendre\|PC]]. After [[Steris Ladrian\|Steris Ladrian]] asked the Senate to approve of a [[/wiki/Elendel#Senate]] to deal with the issue of the Outer Cities, Darlin voted in favour of this proposal, knowing that he would be included in the council. During the meeting this council held, Darlin argued for a preemptive strike against the Outer Cities, believing that if they waited, they soon wouldn’t be able to win anymore. After receiving a message detailing the presence of an Outer Cities’ bomb that was pointed at Elendel, Darlin immediately made arrangements to flee the city.
+## Apariencia y personalidad
 
+Darlin Cett es un hombre bien vestido,[2] con el pelo peinado hacia atrás y cada vez más escaso.[1] También usa polvos, probablemente para blanquear su piel, como está de moda durante 348 [[Catacendro\|PC]]. Darlin está bien informado sobre la política de Elendel, y es un poco belicista, creyendo que deberían dar el primer golpe a las Ciudades Exteriores.[2] Sin embargo, tras darse cuenta de que había una bomba apuntando a [[Elendel]], inmediatamente hizo los arreglos necesarios para huir, valorando su propia vida por encima de la de la gente común.[3]
 
+## Historia
 
-https://coppermind.net/wiki/Darlin_Cett
+Darlin fue senador de la Casa Cett durante 348 [[Catacendro\|PC]]. Después de que [[Steris Ladrian]] pidiera al Senado que aprobara un consejo privado para tratar el asunto de las Ciudades Exteriores, Darlin votó a favor de esta propuesta, sabiendo que él mismo sería incluido en el consejo.[1] Durante la reunión que celebró este consejo, Darlin abogó por un ataque preventivo contra las Ciudades Exteriores, creyendo que si esperaban, pronto ya no podrían ganar.[2] Después de recibir un mensaje que detallaba la presencia de una bomba de las Ciudades Exteriores que apuntaba a Elendel, Darlin inmediatamente hizo los preparativos para huir de la ciudad.[3]

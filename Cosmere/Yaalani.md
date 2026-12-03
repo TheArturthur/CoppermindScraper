@@ -1,19 +1,21 @@
-|**Yaalani**|
+---
+url: "https://es.coppermind.net/wiki/Yaalani"
+---
+|**Yaalani **||
 |-|-|
-|**Profession**|Trapper|
-|**Ethnicity**|[[Eelakin\|Eelakin]]|
-|**Homeworld**|[[First of the Sun\|First of the Sun]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Isles of the Emberdark\|Isles of the Emberdark]]*|
+|**Oficio **|Trampera|
+|**Etnia **|[[De las islas Eelakin\|de las islas Eelakin]]|
+|**Mundo natal **|[[Primero del Sol]]|
+|**Universo **|[[Cosmere]]|
 
-**Yaalani the Brave** is a mythological [[Eelakin\|Eelakin]] woman on [[First of the Sun\|First of the Sun]].
+**Yaalani la Valerosa** es una mujer mitológica [[Eelakin\|eelakin]] en [[Primero del Sol]].[1]
 
-## History
-According to legend, Yaalani is the only female trapper recorded in Eelakin history. She ignored custom and traveled to the [[Pantheon\|Pantheon]] to perform the incredibly dangerous task of trapping [[Aviar\|Aviar]]. Her story is well known and often told to young girls.
-[[Vathi\|Vathi]], a well-educated Eelakin woman, grew up listening to stories of Yaalani. She has since learned of myths from many other cultures wherein an extraordinary woman served in a role traditionally held by men, such as a warrior, general, or trapper. Vathi believes that Yaalani and other myths regarding gender role reversal are actually used by parents to remind girls that breaking tradition is the exception and not the rule.
+## Historia
 
-## Trivia
-*Sixth of the Dusk* takes place near the end of the [[Cosmere\|cosmere]] timeline and some readers have speculated about Yaalani's identity, but Brandon has confirmed that Yaalani is not from another work currently (as of the release of *[[Oathbringer\|Oathbringer]]*).
+Según la leyenda, Yaalani es la única mujer trampera de la que se tiene constancia en la historia eelakin. Hizo caso omiso de la costumbre y viajó al [[Panteón]] para llevar a cabo la tarea increíblemente peligrosa de atrapar un [[Aviar\|aviar]].[1] Su historia es bien conocida y se cuenta a menudo a las jóvenes.
 
+[[Vathi]], una mujer eelakin muy culta, creció oyendo historias de Yaalani.[1] Desde entonces ha conocido mitos de muchas otras culturas en los que una mujer extraordinaria desempeñaba un papel tradicionalmente masculino, como guerrera, general o trampera. Vathi cree que los padres utilizan a Yaalani y otros mitos sobre la inversión de los roles de género para recordar a las niñas que romper la tradición es la excepción y no la norma.[1]
 
-https://coppermind.net/wiki/Yaalani
+## Curiosidades
+
+- *Sexto del Ocaso* tiene lugar cerca del final de la línea temporal del [[Cosmere]][2] y algunos lectores han especulado sobre la identidad de Yaalani, pero Brandon ha confirmado que Yaalani no procede de otra obra actualmente (en el momento de publicación de *[[Juramentada]]*).[3]

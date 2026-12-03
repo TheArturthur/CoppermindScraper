@@ -1,31 +1,27 @@
-|**Mantiz**|
+---
+url: "https://es.coppermind.net/wiki/Mantiz"
+---
+|**Mantiz **||
 |-|-|
-|**Dominance**|[[Western Dominance\|Western Dominance]]|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Dominio **|[[Dominio Occidental]]🐱︎|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Mantiz** is a city in the [[Western Dominance\|Western Dominance]] of the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]].
+**Mantiz** es una ciudad en el [[Dominio Occidental]] del [[Imperio Final]], en [[Scadrial]].[1]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 Architecture. [[#Architecture]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Mantiz se encuentra en el extremo norte del Dominio Occidental y tiene un tamaño importante para la zona.[1]
 
+Tan solo un [[Monte de Ceniza\|monte de ceniza]], Torinost, se encuentra cerca de Mantiz. Esto significa que allí cae un poco menos de ceniza que en [[Luthadel]], pero debido a que nadie se ha organizado para limpiarla, la ciudad casi se está ahogando en ella.[1]
 
-## Geography
-Mantiz lies in the far north of the Western Dominance, and is of a respectable size for the area.
-Only one of the [[Ashmounts\|Ashmounts]] lies near Mantiz. This means that a bit less ash falls there than in [[Luthadel\|Luthadel]], but because nobody has organized an effort to clean it up, the city is almost drowning in it.
+Mantiz tenía cuatro enormes fortalezas que sobresalían entre los edificios de la ciudad, una de ellas era la [[Fortaleza Shezler\|fortaleza Shezler]].[1]
 
-## Architecture
-Mantiz has four massive keeps breaking its skyline, one of them being [[Keep Shezler\|Keep Shezler]].
-The buildings in Mantiz are rounded, have no corners, and are rarely symmetrical. The buildings have an organic feel, look unfinished, and are constructed of stone with hardened mud outside. Like other places in the Western Dominance, some of the buildings in Mantiz have irregularly shaped windows.
+## Arquitectura
 
-## History
-During [[Kelsier\|Kelsier's]] [[Allomancy\|Mistborn]] training with [[Gemmel\|Gemmel]] they visited Mantiz, at least long enough for Kelsier to get in touch with the local underground. On a certain night they infiltrated Keep Shezler. Inside Kelsier fought with and killed [[Antillius Shezler\|Antillius Shezler]], another Mistborn, and afterwards he freed Shezler's [[Skaa\|skaa]] prisoners and took his notebook containing rumours about an [[Malatium\|eleventh metal]].
+Los edificios en Mantiz son redondeados, no tienen esquinas y rara vez son simétricos. Los edificios tienen una sensación orgánica, parecen inacabados y están construidos de piedra con barro endurecido en el exterior. Como en otros lugares del Dominio Occidental, algunos de los edificios en Mantiz tienen ventanas con formas irregulares.[1]
 
+## Historia
 
-
-https://coppermind.net/wiki/Mantiz
+Durante el entrenamiento de [[Kelsier]] como [[Alomancia\|nacido de la bruma]] con [[Gemmel]], ellos visitaron Mantiz, al menos el tiempo suficiente para que Kelsier se pusiese en contacto con la resistencia local. Una noche se infiltraron en la fortaleza Shezler. Dentro Kelsier luchó con [[Antillius Shezler]], otro nacido de la bruma, acabó con su vida, y después liberó a sus presos [[Skaa\|skaa]] y tomó su libro de notas que contenía rumores sobre un [[Malatium\|undécimo metal]].[1]

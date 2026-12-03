@@ -1,14 +1,13 @@
-|**Tark Vestingdow**|
+---
+url: "https://es.coppermind.net/wiki/Tark_Vestingdow"
+---
+|**Tark Vestingdow **||
 |-|-|
-|**Residence**|[[Tinweight Settlement\|Tinweight Settlement]]|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Residencia **|[[Asentamiento Pesoestaño]]|
+|**Etnia **|[[De Terris\|de Terris]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Tark Vestingdow** is a man from [[Tinweight Settlement\|Tinweight Settlement]] on [[Scadrial\|Scadrial]] whom [[Wayne\|Wayne]] knows as a child. His [[Terris\|Terris]] heritage causes Wayne to feel inferior when he realizes that he isn't as obedient as most Terris.
-In 319 [[Catacendre\|PC]], Tark left a deck of cards in his overalls that he sent to be laundered. [[Wayne\|Wayne]] found that deck and used them to try to learn cards, since he wanted to earn a good living with them. [[Wayne's mother\|Wayne's mother]] confiscated the cards; knowing that she would spend time looking for their owner, Wayne confessed whose clothes the cards had arrived in so that she could save time in returning them straight to Tark.
+**Tark Vestingdow** es un hombre del [[Asentamiento Pesoestaño\|asentamiento Pesoestaño]] en [[Scadrial]] al cual [[Wayne]] conoció de niño. Su herencia de [[Terris]] hace que Wayne se sienta inferior cuando se da cuenta de que no es tan obediente como la mayoría de los terrisanos.[1]
 
-
-
-https://coppermind.net/wiki/Tark_Vestingdow
+En 319 [[Catacendro\|PC]], Tark dejó una baraja de cartas en la ropa de trabajo que envió a lavar. [[Wayne]] encontró esa baraja y la usó para tratar de aprender a jugar a las cartas, ya que quería ganarse la vida con ellas. La [[Madre de Wayne\|madre de Wayne]] confiscó las cartas; sabiendo que pasaría tiempo buscando a su dueño, Wayne confesó en qué ropa había encontrado las cartas para que ella pudiese ahorrar tiempo devolviéndoselas directamente a Tark.[1]

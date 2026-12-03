@@ -1,15 +1,14 @@
-|**Lalai**|
+---
+url: "https://es.coppermind.net/wiki/Lalai"
+---
+|**Lalai **||
 |-|-|
-|**Family**|
-|**Relatives**|[[Torol Sadeas\|Torol Sadeas]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Familia **||
+|**Parientes **|[[Torol Sadeas]][1]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-Brightness **Lalai** is a lighteyed woman on [[Roshar\|Roshar]].
-Lalai is a cousin of [[Highprince\|Highprince]] [[Torol Sadeas\|Torol Sadeas]]. She served as one of King [[Elhokar Kholin\|Elhokar Kholin's]] clerks, in [[Jasnah Kholin\|Jasnah Kholin's]] absence. Lalai and Jasnah did not get along well.
+La brillante **Lalai** es una mujer ojos claros de [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Lalai
+Lalai es prima del [[Alto príncipe\|alto príncipe]] [[Torol Sadeas]].[1] Fue una de las asistentes del rey [[Elhokar Kholin]] en ausencia de [[Jasnah Kholin]]. Lalai y Jasnah no se llevaban bien.

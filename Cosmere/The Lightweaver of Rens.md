@@ -1,15 +1,16 @@
-|**[[The Liar of Partinel\|<]]*The Lightweaver of Rens*[[Dragonsteel Prime\|>]]**|
+---
+url: "https://es.coppermind.net/wiki/The_Lightweaver_of_Rens"
+---
+|**[[The Liar of Partinel\|<]]*The Lightweaver of Rens*[[Dragonsteel Prime\|>]] **||
 |-|-|
-|**Series**|
-|**Follows**|*[[The Liar of Partinel\|The Liar of Partinel]]*|
-|**Precedes**|*[[Dragonsteel Prime\|Dragonsteel Prime ]]*|
-|**Setting**|[[Yolen\|Yolen]], [[Cosmere\|Cosmere]]|
+|**[[Dragonsteel]] **||
+|**Anterior **|*[[The Liar of Partinel]]*|
+|**Siguiente **|*[[Dragonsteel Prime\|Dragonsteel Prime ]]*|
+|**Localización **|[[Yolen]], [[Cosmere]]|
 
-> [!info] This page or section contains details from the unpublished work **!This information has the potential to ruin plot elements of both published works and upcoming book releases for the reader. It should also be considered uncanonical and could completely change in the future.
+> [!info] ¡Esta página o sección contiene detalles del trabajo (sin publicar) *The Lightweaver of Rens*!
+Esta información puede destripar algunos elementos de la trama de cualquier libro publicado. También debe considerarse como no canon y que puede cambiar por completo en el futuro
 
-***The Lightweaver of Rens*** is an unpublished [[Cosmere\|cosmere]] work set on [[Yolen\|Yolen]]. During Brandon's 2007 rewrite of the [[Dragonsteel (series)\|Dragonsteel series]], he outlined this book as a direct sequel to *[[The Liar of Partinel\|The Liar of Partinel]]* and a prequel to the main Dragonsteel arc. Brandon was ultimately dissatisfied with *Liar*, and so this book was never finished.
-Similar to *The Liar of Partinel*, this story is believed to have featured a character named Midius who later becomes [[Hoid\|Hoid]].
+***The Lightweaver of Rens*** es una obra inédita del [[Cosmere]] ambientada en [[Yolen]]. Durante la reescritura de la saga *[[Dragonsteel (saga)\|Dragonsteel]]* de 2007, Brandon esbozó este libro como una secuela directa de *[[The Liar of Partinel]]* y una precuela del arco principal de *Dragonsteel*. Al final, Brandon no quedó satisfecho con *Liar*, por lo que este libro nunca se terminó.[1]
 
-
-
-https://coppermind.net/wiki/The_Lightweaver_of_Rens
+Al igual que *The Liar of Partinel*, se cree que esta historia presentaba a un personaje llamado Midius que más tarde se convertiría en [[Hoid]].

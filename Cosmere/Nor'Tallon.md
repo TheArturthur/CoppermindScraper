@@ -1,14 +1,15 @@
-|**Nor'Tallon**|
+---
+url: "https://es.coppermind.net/wiki/Nor'Tallon"
+---
+|**Nor'Tallon **||
 |-|-|
-|**Region**|[[Dayside\|Dayside]]|
-|**Nation**|[[Tallon\|Tallon]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Lado Diurno]]🐱︎|
+|**Nación **|[[Tallon]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Nor'Tallon** is a city on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]]. It is the capital of [[Tallon\|Tallon]]. It is located in a mountain range east of [[KraeDa\|KraeDa]], at the northern headwaters of the [[Nor'Tallon River\|Nor'Tallon River]].
+**Nor'Tallon** es una ciudad del [[Lado Diurno]] de [[Taldain]]. Es la capital de [[Tallon]].[1] Está situada en una cadena montañosa al este de [[KraeDa]], en la cabecera septentrional del [[Río Nor'Tallon\|río Nor'Tallon]].[2][1]
 
-## Trivia
-In the original *[[White Sand\|White Sand]]* maps, Nor'Tallon was a nation on the eastern coast of Dayside with [[Seevis\|Seevis]] to the north and [[Tallon\|Tallon]] to the south, with its western borders extending over the mountain range along the Nor'Tallon River. However, an updated map in the *White Sand* omnibus edition merged Nor'Tallon into Tallon, with the former expressly defined as a city in the glossary.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Nor%27Tallon
+- En los mapas originales de *[[Arena Blanca]]*, Nor'Tallon era una nación situada en la costa oriental de Lado Diurno, con [[Seevis]] al norte y [[Tallon]] al sur, y sus fronteras occidentales se extendían por la cordillera a lo largo del río Nor'Tallon.[3] Sin embargo, un mapa actualizado en la edición ómnibus de *Arena Blanca* fusionó Nor'Tallon con Tallon, con la primera definida expresamente como ciudad en el glosario.[1]

@@ -1,75 +1,55 @@
-|**Cortezapizarra**|
+---
+url: "https://es.coppermind.net/wiki/Cortezapizarra"
+---
+|**Cortezapizarra **||
 |-|-|
-||
-|**Tipo**|Animal|
-|**Mundo de origen**|[[Roshar\|Roshar]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Shalebark.jpg]]||
+|**Tipo **|Animal|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*Clusters of a bulbous variety of shalebark grew along the inside, bursting with a variety of bright colors. Oranges, reds, yellows and blues. Some outcroppings looked like heaps of clothing, with folds spread like fans, others grew out like horns. Most had tendril like threads that waved in the wind.*”
-\-Description of shalebark at Roshone's estate[1]
+>“*Manojos de bulbosas variedades de cortezapizarra crecían en el interior, rebosando de una gama de brillantes colores. Naranjas, rojos, amarillos y azules. Algunos macizos parecían montones de ropa, con pliegues esparcidos como abanicos. Otros crecían como cuernos. La mayoría tenían tentáculos como hilos que se agitaban al viento. *”
+>\- Descripción de la cortezapizarra en la mansión de Roshone.[1]
 
+La **cortezapizarra** es una clase de organismos nativos de [[Roshar]]. Aunque tiene varias formas, su apariencia siempre es similar a la de una roca con tentáculos retráctiles.[2][3] La cortezapizarra crece de manera silvestre en distintos lugares, desde las relativamente áridas [[Llanuras Quebradas]] hasta las junglas que crecen sobre los [[Tai-na]] en el [[Mar Reshi\|mar Reshi]].[4][5] También se cultiva y se emplea extensamente en la jardinería a lo largo y ancho de Roshar.[6]
 
-**Shalebark** is a class of organisms native to [[Roshar\|Roshar]]. Though it comes in many forms, it always has a rocklike appearance with retractable tendrils. Shalebark grows wild in diverse locations, from the relatively barren [[Shattered Plains\|Shattered Plains]] to the jungles growing on the [[Tai-na\|Tai-na]] in the [[Reshi Sea\|Reshi Sea]]. It is also cultivated and used extensively in landscaping across Roshar.
-Although Rosharan scholars believe that shalebark is a plant, it is actually an animal similar to coral.
+Aunque los eruditos rosharianos creen que la cortezapizarra es una planta, en realidad se trata de un animal parecido al coral.[7][8]
 
-## Sumario
+## Ecología
 
-1 Ecology. [[#Ecology]] 
+La cortezapizarra tiene una capa exterior dura que se confunde fácilmente con piedra.[7] Crecen siguiendo distintas formas: bulbosa, nudosa y plegada; dado que crecen en manojos o montículos, a menudo crean formaciones que se parecen a otros objetos, como manos, ramas o cuernos.[1][9][5][10] La cortezapizarra suele exhibir colores brillantes, entre ellos el naranja, el rojo, el amarillo, el azul, el verde y el rosa, las principales tonalidades conocidas.[1][7][11] Puede crecer en una variedad de superficies y parece ser difícil de arrancar, visto que puede sobrevivir a las violentas inundaciones de los abismos de las Llanuras Quebradas.[3] Algunas especies también pueden crecer debajo del agua.[12]
 
-1. [[#Symbiosis]] 
+Los animales que viven en el interior de la cortezapizarra tienen tentáculos retráctiles que emergen de los poros.[9] Normalmente los tentáculos parecen hilos o cabellos, pero algunos tienen forma de abanico.[7][6] Los tentáculos son flexibles y se les suele ver agitándose al viento. Estos también son coloridos, aunque no son necesariamente del mismo color que la capa protectora exterior.[9] Presumiblemente los tentáculos han evolucionado para retraerse con el fin de protegerse durante las [[Alta tormenta\|altas tormentas]]; este es un mecanismo de adaptación común en Roshar.[13] También se retraen si alguien se acerca demasiado.[3] En función de la especie, los tentáculos pueden emerger a cierta hora del día. La cortezapizarra suele crecer de tal manera que los tentáculos son capaces de extenderse hacia la luz.[7][6]
 
+Es sabido que la cortezapizarra crece mejor con temperaturas cálidas.[14] En las [[Islas Reshi]] se pueden encontrar grandes campos de cortezapizarra silvestre que crece en enormes montículos.[5] Se sabe que hay al menos, y probablemente muchas más, un centenar de especies diferentes de cortezapizarra nativas de las Llanuras Quebradas.[11]
 
-2 Cultivation. [[#Cultivation]] 
-3 Uses. [[#Uses]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Produce un aceite que se puede extraer, al que se le conoce simplemente como aceite de cortezapizarra.[15]
 
+### Simbiosis
 
-## Ecology
-Para more images, ver .
-Shalebark has a hard exterior that is easily mistaken for stone. They grow in various shapes including flat, bulbous, knobby, and folded; because they grow in clusters or mounds, they often create formations that resemble other objects like hands, branches, or horns. Shalebark often exhibits vibrant colors, with orange, red, yellow, blue, green, and pink among the known hues. It can grow on a variety of surfaces and seems to be very hard to dislodge, as it can survive the violent floods in the chasms of the Shattered Plains. Some species may also grow underwater.
-The living animals inside shalebark have retractable tendrils that emerge from pores. The tendrils usually look like thread or hair, but some are fan-shaped. The tendrils are flexible, and are commonly seen waving in the wind. They are also colorful, and are not necessarily the same color as the protective outer shell. The tendrils have presumably evolved to retract in order to protect themselves during [[Highstorm\|highstorms]]; this is a common adaptation on Roshar. They will also retract if someone gets too close to them. Depending on the species, the tendrils may come out at a certain time of day. Shalebark typically grows in such a way that the tendrils are able to reach towards light.
-Shalebark is known to grow best in warm temperatures. In the [[Reshi Isles\|Reshi Isles]], vast fields of wild shalebark growing in huge mounds can be found.
-It produces an oil that can be extracted, known simply as shalebark oil.
+Algunas variedades de cortezapizarra han establecido relaciones simbióticas con otra fauna. Por ejemplo, un caracol al que Shallan se refiere de manera coloquial como «caracol pizarra» ha desarrollado una concha plana cuya coloración azul y amarilla se asemeja bastante a la de una especie común de cortezapizarra conocida como «piedra plato». Los caracoles limpian el musgo y el liquen de la cortezapizarra, y pueden camuflarse rápidamente en ella si se sienten amenazados.[9][2] Una versión nudosa de la cortezapizarra con protuberancias similares a dedos está habitada por pequeños [[Cremlino\|cremlinos]] cuyo color hace que se mimeticen con las protuberancias.[9] Los cremlinos parecen cumplir una labor de limpieza similar a la de los caracoles.[16]
 
-### Symbiosis
-Some varieties of shalebark have formed symbiotic relationships with other fauna. For instance, a snail that Shallan colloquially refers to as a "shale snail" has evolved a flat shell that closely resembles the blue and yellow coloration of a common species of shalebark known as 'plated stone'. The snails clean moss and lichen from the shalebark, and can quickly camouflage themselves in the shalebark if threatened. A knobby form of shalebark with fingerlike protrusions has tiny [[Cremling\|cremlings]] that are colored to blend in with the protrusions. The cremlings appear to serve a similar cleaning function as the snails.
-[[/wiki/Spren#Lifespren]] are often found drifting around shalebark.
+A menudo se pueden encontrar [[Spren\|vidaspren]] flotando alrededor de la cortezapizarra.[6][3]
 
-## Cultivation
->“*The crusty, hard plants had no true stalks or leaves, just waving tendrils like colorful hair. Except for those, shalebark seemed more rock than vegetation. And yet, scholars said it must be a plant for the way it grew and reached toward the light.*”
-\-Dalinar observing shalebark in the Gallery of Maps[7]
+## Cultivo
 
+>“*Las duras y crujientes plantas no tenían ni tallos ni hojas de verdad, solo tentáculos que se agitaban como cabellos de colores. A excepción de esto, los cortezapizarra parecían más roca que vegetación, y sin embargo los sabios decían que debía de ser una planta por la forma en que crecía y se extendía hacia la luz. *”
+>\- Dalinar observando cortezapizarra en la galería de mapas.[7]
 
-Shalebark is widely used in landscaping across Roshar by both humans and [[Singer\|singers]]. Gardeners shape it by filing it down; painting it with sap can encourage it to grow in particular directions. It is used to line paths and to form ridges and walls, and it can also be grown in simple rows. In the cooler climate of eastern Roshar, shalebark grows relatively slowly, and it can take years to cultivate large ridges. Heating [[Fabrial\|fabrials]] can help, but the growth may still be stunted, with few lifespren attracted to the shalebark.
-It is unclear how shalebark reproduces, but gardeners sometimes use small "starters" when attempting to create a new patch.
+La cortezapizarra se emplea de manera muy extendida en jardinería a través de todo Roshar, tanto por humanos como por [[Cantor\|cantores]]. Los jardineros le dan forma limándola; además, pintarla con savia puede potenciar su crecimiento en una dirección específica.[17] Se utiliza para delimitar caminos[18] y para crear riscos y muros; también se puede cultivar en simples filas.[17] En las zonas con un clima más fresco del este de Roshar, la cortezapizarra crece de manera relativamente lenta y se puede llegar a tardar años en cultivar riscos de gran tamaño.[18] Los [[Fabrial\|fabriales]] calentadores pueden ser de ayuda, pero aún así el crecimiento se puede ver retrasado, lo que atrae a menos vidaspren hacia la cortezapizarra.[14]
 
-## Uses
-Shalebark is usually cultivated as if it were an ornamental plant. However, due to its hardy structure, it can also be considered more of a permanent architectural element; it is used to add color and texture to buildings. It is commonly seen in and around palaces and mansions, and the wealthy may import different exotic varieties from other parts of Roshar to add variety to their gardens.
-Because shalebark can be shaped, it can be used to create sculptures. In [[Kharbranth\|Kharbranth]], there is a hedge maze where the hedges are formed of shalebark. It can also be used to create more mundane items, such as benches or railings.
-Oil can be extracted from shalebark; when added to the drinking water of [[Chull\|chulls]], it can help discourage pupation.
-Although shalebark does not have true "leaves", pieces of it are used to fletch arrows by both humans and singers since feathers are very rare on Roshar.
+No está claro cuál es el método de reproducción de la cortezapizarra, pero a veces los jardineros utilizan «esquejes» para intentar crear un nuevo cultivo.[19]
 
-## Trivia
-Shalebark's description and appearance are highly reminiscent of real-life species of stony coral such as ** and **. This is intentional, as "coral reefs above water" was a key element of Brandon's original vision for Rosharan flora and fauna.
-## Notes
+## Usos
 
-> [!info] ¡Esta página está completa!Esta página contiene todo el conocimiento que tenemos sobre este tema en este momento.
-Big Smooth (talk) 18:52, 15 March 2023 (UTC)
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
+La cortezapizarra se suele cultivar como planta decorativa. Sin embargo, debido a su estructura resistente, también se le puede considerar como un elemento arquitectónico permanente; se utiliza para dar color y textura a los edificios.[20] Es común verla tanto en el interior como el exterior de palacios y mansiones. Las personas adineradas pueden importar distintas variedades exóticas de otras partes de Roshar para añadir variedad a sus jardines.[1]
 
+Gracias a que se le puede dar forma a la cortezapizarra, se puede emplear para crear esculturas.[21] En [[Kharbranth]], hay un laberinto en el que los muros están formados por cortezapizarra.[9] También se puede utilizar para crear objetos más mundanos, como bancos o barandillas.[22][23]
 
+Se puede extraer aceite de la cortezapizarra, que, al añadirse al agua de beber de los [[Chull\|chulls]], puede ayudar a evitar su conversión en pupa.[15]
 
-https://es.coppermind.net/wiki/Cortezapizarra
+Aunque la cortezapizarra no tiene «hojas» de verdad, tanto los humanos como los cantores utilizan trozos de esta para emplumar las flechas, ya que las plumas son muy poco comunes en Roshar.[24]
+
+## Curiosidades
+
+- La descripción y la apariencia de la cortezapizarra recuerdan a las de especies de corales pétreos como la *Acropora hyacinthus* y la *Montipora aequituberculata*. Esto es intencional, puesto que los «arrecifes de coral sobre el nivel del mar» eran un elemento clave de la visión original de Brandon para la flora y la fauna rosharianas.[25][26]

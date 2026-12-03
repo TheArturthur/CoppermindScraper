@@ -1,21 +1,21 @@
-|**Tatara**|
+---
+url: "https://es.coppermind.net/wiki/Tatara"
+---
+|**Tatara **||
 |-|-|
-|**Family**|
-|**Parents**|[[Llarimar\|Llarimar]]|
-|**Relatives**|[[Lightsong\|Lightsong]]|
-|**Nationality**|[[Hallandren\|Hallandren]]|
-|**Homeworld**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Warbreaker\|Warbreaker]]*|
+|**Familia **||
+|**Padres **|[[Llarimar]]|
+|**Parientes **|[[Sondeluz]]|
+|**Mundo natal **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El aliento de los dioses]]*|
 
-**Tatara** is [[Llarimar\|Llarimar's]] daughter and [[Lightsong\|Lightsong's]] favorite niece. She is saved by Lightsong after falling into the ocean while sailing.
+**Tatara** es la hija de [[Llarimar]] y la sobrina favorita de [[Sondeluz]].[1] Es salvada por Sondeluz tras caer al océano mientras navegaba.[2]
 
-## Appearance
-Tatara has a youthful face with brown hair and dark tan skin. [[Lightsong\|Lightsong]] poetically describes her red lips as being "three shades shy of the seventh harmonic, with a deep beauty."
+## Apariencia
 
-## History
-Tatara and [[Stennimar\|Stennimar]] often went sailing with [[Llarimar\|Llarimar]], as it was her father's hobby. During one trip, they borrowed a boat named *[[Red Panther\|Red Panther]]* and set sail only to encounter a terrible storm. In the chaos, Tatara left the safety of the cabin to lend help to her father. A massive wave swept Tatara overboard, but Stennimar leapt into the ocean and managed to tie her to a rope despite barely knowing how to swim. Tatara was saved, but at the cost of Stennimar's life. Stennimar eventually [[Returned\|Returned]] as Lightsong the Bold.
+Tatara tiene un rostro juvenil con pelo castaño y piel morena. [[Sondeluz]] describe poéticamente sus labios rojos como «tres tonos por debajo del séptimo armónico, con una profunda belleza».[3].
 
+## Historia
 
-
-https://coppermind.net/wiki/Tatara
+Tatara y [[Stennimar]] salían a menudo a navegar con [[Llarimar]], ya que era la afición de su padre. Durante un viaje, tomaron prestado un barco llamado *[[Pantera Roja]]* y zarparon sólo para encontrarse con una terrible tormenta. En medio del caos, Tatara abandonó la seguridad del camarote para ayudar a su padre. Una enorme ola la arrastró por la borda, pero Stennimar saltó al océano y consiguió atarla a una cuerda a pesar de que apenas sabía nadar. Tatara se salvó, pero a costa de la vida de Stennimar. Este [[Retornado\|Retornó]] con el tiempo como Sondeluz el Audaz.[1]

@@ -1,31 +1,28 @@
-|**Tellingdwar**|
+---
+url: "https://es.coppermind.net/wiki/Tellingdwar"
+---
+|**Tellingdwar **||
 |-|-|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Residencia **|[[Elendel]]|
+|**Etnia **|[[De Terris\|de Terris]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Brazales de Duelo (libro)\|Brazales de Duelo]]*|
 
-**Tellingdwar** is an elder in [[The Village\|the Village]], a [[Terris\|Terris]] enclave in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+**Tellingdwar** es un venerable en [[La Aldea\|la Aldea]], un enclave [[Terris]] en [[Elendel]], en [[Scadrial]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Es bajo y se viste al estilo tradicional de un mayordomo Terris, con la cabeza afeitada y túnicas [[Tinningdar\|tinningdar]] de amarillo brillante y naranja.[1] Es muy versado en la tradición Terris y tiene la personalidad típica de un mayordomo; es pacífico, sincero, y convierte cualquier conversación en una lección.[1] Parece ser uno de los maestros más destacados de la Aldea; [[Vwafendal]] menciona que proporciona informes sobre los progresos de [[Asinthew]],[1] y Asinthew más tarde se preocupa por haber decepcionado a Tellingdwar.[1]
 
+## Historia
 
-## Appearance and Personality
-He is short and dresses in a the traditional style of a Terris steward, with a shaved head and [[Tinningdar\|tinningdar]] robes of bright yellow and orange. He is well-versed in Terris tradition and has the typical personality of a steward; he is peaceable, candid, and turns any conversation into a lesson. He appears to be one of the more prominent teachers in the Village; [[Vwafendal\|Vwafendal]] mentions that he provides reports on [[Asinthew\|Asinthew's]] progress, and Asinthew later worries that he has disappointed Tellingdwar.
+Sobre el año 314 [[Catacendro\|PC]], Tellingdwar enseñó a un grupo de jóvenes estudiantes terrisanos sobre las tradiciones de Terris.[1] Más tarde dio un recital nocturno y habló sobre [[Conservación]] y [[Metal\|metal]].[1]
 
-## History
-Around the year 314 [[Catacendre\|PC]], Tellingdwar taught a group of young Terris students about Terris traditions. He later gave an evening recitation and spoke about [[Preservation\|Preservation]] and [[Metal\|metal]].
-A fifteen year old student named Asinthew, who was also known as [[Waxillium Ladrian\|Waxillium Ladrian]], asked him about past violence in the Village. Tellingdwar told him about a murder that happened fifteen years prior, when a Terrisman had killed his wife with a gun of unknown origin. Tellingdwar knew the couple personally. He told Wax that Terris were no better than other men.
-Tellingdwar was among a group of Terris that discovered the gruesome scene after Wax was forced to kill [[Forch\|Forch]].
+Un estudiante de quince años llamado Asinthew, quien era conocido también como [[Waxillium Ladrian]], le preguntó sobre la violencia en el pasado en la Aldea. Tellingdwar le habló de un asesinato que ocurrió quince años antes, cuando un terrisano había matado a su esposa con una pistola de origen desconocido.[1] Tellingdwar conocía personalmente a la pareja. Le dijo a Wax que los terrisanos no eran mejores que otros hombres.[1]
 
-## Trivia
-The name originated in a [[Mistborn Adventure Game\|Mistborn Adventure Game]] session that Brandon played at a convention. A fan dressed as a steward was given the name Tellingdwar, and Brandon later used the name in *[[Bands of Mourning\|Bands of Mourning]]* - also making the character short in stature in honor of the fan.
+Tellingdwar estaba entre un grupo de terrisanos que descubrió la escena horripilante después de que Wax se viese obligado a matar a [[Forch]].[1]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Tellingdwar
+- El nombre se originó en una sesión de [[Mistborn Adventure Game]] que Brandon jugó en una convención.[2] Un fan vestido de mayordomo recibió el nombre de Tellingdwar, y Brandon usó más trade el nombre en *[[Brazales de Duelo (libro)\|Brazales de Duelo]]* - también haciendo al personaje bajo de estatura en honor al fan.[3]

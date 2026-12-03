@@ -1,18 +1,17 @@
-|**Valla**|
+---
+url: "https://es.coppermind.net/wiki/Valla"
+---
+|**Valla **||
 |-|-|
-|**Era**|[[Classical Scadrial\|Classical Scadrial]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Era **|Scadrial clásico|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
->“* Oh, they had leaders, Master Kelsier. Dead ones, true, but leaders nonetheless.*”
-\- Sazed[1]
+>“* Sí, claro que tenían líderes, maese Kelsier. Muertos, bien es cierto, pero líderes al fin y al cabo. *”
+>\- Sazed[1]
 
+Los **Valla** eran una secta religiosa del [[Scadrial clásico]].
 
-The **Valla** were a religious sect from [[Classical Scadrial\|Classical Scadrial]].
+## Historia
 
-## History
-It is one of many historical religions that [[Sazed\|Sazed]] discusses with [[Kelsier\|Kelsier]]. The Vallan religion is notable for being the longest to survive after the rise of the [[Final Empire\|Final Empire]] and the [[Lord Ruler\|Lord Ruler's]] persecution of religions other than his own, enduring even after all of its leaders were slaughtered. After a meeting with his crew, Kelsier asks Sazed about the Valla, claiming that he wants a reminder of their perseverance. However, his actual motive was to confirm that martyrs can galvanize people's resolve, foreshadowing his own death and the rise of the [[Church of the Survivor\|Church of the Survivor]].
-
-
-
-https://coppermind.net/wiki/Valla
+Es una de las muchas religiones históricas que [[Sazed]] discute con [[Kelsier]]. La religión vallana es notable por ser la que más tiempo ha sobrevivido después del surgimiento del [[Imperio Final]] y la persecución del [[Lord Legislador\|lord Legislador]] hacia las religiones que no eran la suya propia, perdurando incluso después de que todos sus líderes fuesen masacrados.[1] Después de una reunión con su banda, Kelsier le pregunta a Sazed sobre los Valla, alegando que quiere que le recuerde su perseverancia.[1] Sin embargo, su verdadero motivo era confirmar que los mártires pueden fortalecer la determinación de las personas, anticipando así su propia muerte[2] y el surgimiento de la [[Iglesia del Superviviente]].

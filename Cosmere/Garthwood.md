@@ -1,16 +1,15 @@
-|**Garthwood**|
+---
+url: "https://es.coppermind.net/wiki/Garthwood"
+---
+|**Garthwood **||
 |-|-|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“* Except, koloss didn't take bribes. They just killed. Fatren shuddered, thinking of Garthwood. That city had been bigger than his own, but fewer than a hundred survivors had made their way to Vetitan.*”
-\- Fatren, thinking about the destruction of Garthwood.[1]
+>“* Solo que los koloss no aceptaban sobornos, sino que mataban sin más. Fatren se estremeció al pensar en Garthwood. Esa ciudad era más grande que la suya, pero menos de un centenar de supervivientes habían conseguido llegar a Vetitan. *”
+>\- Fatren, reflexionando sobre la  destrucción de Garthwood.[1]
 
+**Garthwood** es una ciudad del [[Imperio Final]] en [[Scadrial]].[1] Se encuentra en el [[Dominio Meridional]], al sureste de [[Vetitan]].[2]
 
-**Garthwood** is a city in the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]]. It is in the [[Southern Dominance\|Southern Dominance]], southeast of [[Vetitan\|Vetitan]].
-Three months before [[Koloss\|koloss]] attacked [[Vetitan\|Vetitan]], koloss attacked Garthwood. Garthwood was larger than Vetitan--which meant that it had many more than Vetitan's seven thousand residents--but less than a hundred survivors eventually made it to Vetitan.
-
-
-
-https://coppermind.net/wiki/Garthwood
+Tres meses antes de que los [[Koloss\|koloss]] atacaran [[Vetitan]], estos atacaron Garthwood.[1] Garthwood era más grande que Vetitan, lo que significa que tenía más de los siete mil habitantes de Vetitan, pero menos de cien supervivientes lograron huir a Vetitan.

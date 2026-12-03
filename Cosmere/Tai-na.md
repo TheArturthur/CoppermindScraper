@@ -1,54 +1,52 @@
-|**Tai-na**|
+---
+url: "https://es.coppermind.net/wiki/Tai-na"
+---
+|**Tai-na **||
 |-|-|
-||
-|**Type**|Greatshell|
-|**Sapient**|Yes|
-|**Native to**|[[Reshi Sea\|Reshi Sea]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Tan-na_by_Marie_Seeberger.jpg]]||
+|**Tipo **|Grancaparazón|
+|**Racional **|Si|
+|**Nativo de **|[[Mar Reshi]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*The Tai-na is a good place to grow. Good place to live. Except when it's at war.*”
-\-Gu to Rysn[1]
+>“*The Tai-na is a good place to grow. Good place to live. Except when it's at war. *”
+>\- Gu to Rysn[1]
 
+Los **Tai-na** son [[Grancaparazón\|grancaparazones]] sapientes del tamaño de una isla y son adorados como dioses. Están habitados por los [[Reshi\|reshi]] de [[Roshar]].[2][3]
 
-The **Tai-na** are sapient island-sized [[Greatshell\|greatshells]] worshiped as gods. They are inhabited by the [[Reshi\|Reshi]] of [[Roshar\|Roshar]].
+## Apariencia y anatomía
 
-## Contents
+Los Tai-na son los grancaparazones más grandes de Roshar.[4] Tienen el tamaño de islas y comunidades enteras habitan en sus espaldas. [[Rysn]] cree que el Tai-na conocido como [[Relu-na]] es tan grande como una ciudad.[5] Un solo ojo de Tai-na es descrito como «del tamaño de una casa» y está situado a más de quince metros de la parte superior de su cabeza.[1] Tienen bocas gigantes de mandíbulas enormes y les encanta la fruta como tentempié, aunque se desconoce cuál es su alimento principal.[1]
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
+Se sabe que sus patas miden, al menos, 18 metros de largo,[3] aunque puede que sean aún más largas dado que son capaces de llegar al fondo del [[Mar Reshi]] por el que caminan.[1] El cuerpo del Tai-na tiene docenas de metros de altura. El centro de su espalda es el punto más alto y caminar hasta la parte superior de su caparazón desde el nivel del mar es una subida larga y ardua.[1] Los Tai-na tienen la piel cubierta por placas de caparazón. Los reshi suelen tallar escaleras en él para poder subir más fácilmente por el Tai-na; esto no daña al animal.[1] Son extremadamente longevos.[6]
 
-1. [[#Spren bond]] 
+### Vínculo con spren
 
+Los Tai-na pueden crecer hasta alcanzar tamaños extraordinarios debido a un vínculo con los [[Spren\|spren]][7] relacionado con su [[Gema corazón\|gemas corazón]][8] que permite que sus cuerpos desafíen las leyes de la física.[9][10] Los Tai-na pueden crecer más que los grancaparazones terrestres por su hábitat acuático,[4] aunque técnicamente podrían sobrevivir en la tierra.[7] [[Axies el Coleccionista]], que es un experto en spren, cree que los spren de los Tai-na deben ser "espectaculares" (incluso en comparación a los spren de los grancaparazones comunes) para permitirles crecer a un tamaño tan grande.[1] Los spren de los Tai-na parecen ser inteligentes y se cree que pueden tener cierta interacción, limitada, con el mundo físico, como ralentizar la caída de objetos.[1] Los reshi protegen con celo a los spren de la isla, y se niegan a que los extranjeros los investiguen.[1]
 
-2 Ecology. [[#Ecology]] 
-3 Culture. [[#Culture]] 
-4 Notable Tai-na. [[#Notable Tai-na]] 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+## Ecología
 
+En la parte superior del Tai-na encontramos un ecosistema completo, que incluye hierba, árboles y [[Cortezapizarra\|cortezapizarra]]. Algunas plantas logran asidero en las grietas de las placas del caparazón del Tai-na. La mayor parte del caparazón está cubierto de bosque y jungla, mientras que la parte superior de la cabeza es un campo cubierto de [[Rocabrote\|rocabrotes]].[3] Algún [[Larkin\|larkin]] también vivió en al menos un Tai-na, a pesar de la creencia de que se habían extinguido en la destrucción de [[Aimia]].[1] Hay unos cien Tai-na en el mar Reshi.[1]
 
-## Appearance and Anatomy
-The Tai-na are the largest greatshells on Roshar. They are the size of islands, and entire communities reside on their backs; [[Rysn\|Rysn]] believes that the Tai-na known as [[Relu-na\|Relu-na]] is as large as a town. A single Tai-na eye is described as "the size of a house" and it is situated more than fifty feet from the top of its head. They have huge mouths with massive mandibles; they enjoy fruit as a snack, although their primary sustenance is not known.
-Their legs are known to be at least sixty feet long, although they might be much longer then that, with the ability to reach the bottom of the [[Reshi Sea\|Reshi Sea]] as they walk along. The main body of the Tai-na is hundreds of feet tall; with the center of the Tai-na‘s back also being the highest point, and hiking to the top of the shell from sea level is a long, arduous trek. Tai-na have skin that is covered in plates of carapace. The shell is often carved by the Reshi into stairs in order to more easily climb the Tai-na; this doesn’t harm the animal. They are extremely long-lived.
+## Cultura
 
-### Spren bond
-The Tai-na are able to grow to extraordinary size due to a [[Spren\|spren]] bond related to their [[Gemheart\|gemhearts]] that allow their bodies to defy the laws of physics. Tai-na are able to grow larger than terrestrial greatshells due to their aquatic habitat, although they technically could survive on land. [[Axies the Collector\|Axies the Collector]], who is an expert on spren, believes that the Tai-na spren must be "spectacular" (even in comparison to those of other greatshells) to allow them to grow to such a large size. The Tai-na spren seem to be sapient, and are thought to be capable of limited interaction with the physical world, such as slowing the fall of objects. The Reshi jealously guard the island's spren, refusing to let outsiders investigate it.
+Los reshi habitan a decenas de Tai-na.[2] También los adoran como a sus dioses y afirman que viven para servirles y complacerles. Creen que los Tai-na aprueban la audacia e interpretan los movimientos del Tai-na como voluntad divina.[1] También creen que estos movimientos pueden predecirse, aunque a veces se desvían de la trayectoria esperada. En algunas ocasiones, cuando dos Tai-na quedan cerca las dos islas pueden entrar en guerra. Cada isla cuenta con soldados y un rey (que puede ser de cualquier género) que los lidera en estas refriegas.[1] Se produce un pequeño derramamiento de sangre y la victoria es para los soldados más audaces. Otras veces cuando un Tai-na se acerca a otro, ocurren cosas buenas. Lo que ocurre está determinado de alguna manera por el Tai-na.[1]
 
-## Ecology
-A full ecosystem exists on the back of a Tai-na, including grass, trees, and [[Shalebark\|shalebark]]. Some plants manage to find root in cracks on the Tai-na's plate. Most of the carapace is covered in forest and jungle, while the top of the head contains an open field of [[Rockbud\|rockbuds]]. Some [[Larkin\|larkin]] also lived on at least one Tai-na, despite the belief that they had gone extinct in the scouring of [[Aimia\|Aimia]]. There are about a hundred Tai-na on the Reshi Sea.
+Los habitantes del Tai-na son, en general, reservados sobre el Tai-na y sus spren. Por respeto,[11] no hablarán de los spren (a los que se refieren como las «almas» de las islas) con los forasteros, y no siempre son comunicativos con hechos tan simples como la dieta de los Tai-na.[1] Esta reticencia se traduce en que incluso las personas educadas en otras partes de Roshar (como [[Rysn]]) a veces desconocen por completo la existencia de los Tai-na.[1]
 
-## Culture
-The Reshi have inhabited tens of Tai-na. They also worship the Tai-na as their gods; they state that they live to serve and please their gods. They believe that the Tai-na approve of boldness, and interpret the movements of the Tai-na as divine will. They also believe that these movements can be predicted, although sometimes they deviate from the expected course. At times when two Tai-na get close, the two islands may go to war. Each island has soldiers and a king (who may be of either gender) who lead them in these skirmishes. Little bloodshed takes place, with the victory going to the bolder warriors. Other times when Tai-na get close to one another, good things happen. Which occurs is somehow determined by the Tai-na.
-The residents of the Tai-na are generally secretive about the Tai-na and their spren. Out of reverence, they will not discuss the spren—which they refer to as the "souls" of the islands—with outsiders, and they are not always forthcoming about simple facts like the Tai-na's diet. Their reticence means that even educated people from other parts of Roshar (such as [[Rysn\|Rysn]]) are sometimes completely unaware of the existence of Tai-na.
-The inhabitants include both native Reshi and expatriates from other Rosharan nations who have sought out the Reshi lifestyle. [[Vstim\|Vstim]] notes that the immigrants from other parts of Roshar are only allowed to stay if they give all of their possessions to the king. Many of the inhabitants are somewhat carefree and spend much of their time swimming or high diving, usually in the nude. Some residents are combative, but in both battle and trade they are prone to posturing. The islanders are not primitive, but they do not have a great deal of contact with the outside world and are unaware of political and economic conditions on the mainland. However, they cannot produce all of the goods that they need on the island (such as medicine and textiles), and are forced to trade with outsiders. Therefore, they only trade with those that they respect and trust to be fair. Some Reshi travel to other parts of Roshar for education and training.
+Entre los habitantes se incluyen tanto nativos reshi como expatriados de otras naciones rosharianas que han adoptado el estilo de vida reshi. [[Vstim]] explica que a los inmigrantes de otras partes de Roshar solo se les permite quedarse si entregan todas sus posesiones al rey.[1] Muchos de los residentes son ciertamente despreocupados y pasan gran parte de su tiempo nadando o buceando, normalmente desnudos.[1] Algunos de ellos son combativos, pero tanto en la batalla como en el comercio son propensos a mantener una pose.[1] Los isleños no son primitivos, pero no tienen mucho contacto con el resto del mundo y desconocen la situación económica y política del continente.[1] Como no pueden producir todos los bienes que necesitan en la isla (como medicinas o tejidos) se ven obligados a comerciar con extranjeros. A pesar de ello, solo comercian con aquellos a los que respetan y creen que son justos.[1] Algunos reshi viajan a otras partes de Roshar para recibir educación y entrenamiento.[1]
 
-## Notable Tai-na
-[[Relu-na\|Relu-na]] - Saved [[Rysn\|Rysn's]] life and somehow gave her a larkin.
-[[Na-Alind\|Na-Alind]] - A family of Tai-na that took the larkin in after their near-extinction.
-## Trivia
-The Tai-na were first alluded to in *[[The Way of Kings\|The Way of Kings]]*, during [[Ashir\|Ashir's]] interlude.
-The Tai-na are larger than some versions of Godzilla.
-In some Slavic languages "taina" means "mystery" or "secret".
+## Tai-na conocidos
 
+- [[Relu-na]] - Le salvó la vida a [[Rysn]] y de alguna forma le dió un larkin.[1]
 
-https://coppermind.net/wiki/Tai-na
+- [[Na-Alind]] - Una familia de Tai-na que acogió a larkin después de su casi extinción.[12]
+
+## Curiosidades
+
+- Los Tai-na se mencionan por primera vez en *[[El camino de los reyes]]*, en el interludio de [[Ashir]].[13]
+
+- Los Tai-na son más grandes que algunas versiones de Godzilla.[4]
+
+- En algunos idiomas eslavos "taina" significa "misterio" o "secreto".

@@ -1,24 +1,26 @@
-|**Beldre**|
+---
+url: "https://es.coppermind.net/wiki/Beldre"
+---
+|**Beldre **||
 |-|-|
-||
-|**Family**|
-|**Siblings**|[[Quellion\|Quellion]]|
-|**Abilities**|[[/wiki/Steel#Allomantic Use]]|
-|**Groups**|[[Originators\|Originators]], [[Preservers\|Preservers]]|
-|**Birthplace**|[[Urteau\|Urteau]]|
-|**Residence**|[[Urteau\|Urteau]]|
-|**Ethnicity**|[[Skaa\|Skaa]] and [[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hero of Ages\|The Hero of Ages]]*|
+|![[attachments/200px-Spook_beldre_first_meeting.png]]||
+|**Familia **||
+|**Hermanos **|[[Quellion]]|
+|**Capacidades **|[[Acero\|Lanzamonedas]]|
+|**Grupo **|[[Originadores]]🐱︎, [[Preservadores]]🐱︎|
+|**Lugar de nacimiento **|[[Urteau]]|
+|**Residencia **|[[Urteau]]|
+|**Etnia **|[[Skaa]] y [[Noble\|noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Héroe de las Eras]]*|
 
-For more images, see [[Beldre/Gallery\|/Gallery]].
-**Beldre** is a half-[[Skaa\|skaa]] and half-[[Noble\|noble]] [[Steel\|steel]] [[Misting\|Misting]] (aka a [[Coinshot\|Coinshot]]) from [[Urteau\|Urteau]] on [[Scadrial\|Scadrial]].
-She is [[Quellion\|Quellion's]] sister. She has deep auburn hair, green eyes and is described by [[Spook\|Spook]] as being able to wear a [[Skaa\|skaa]] dress with "striking elegance". Beldre is naive and trusting, and is aware of these traits. She also demonstrates her inexperience when she shows up alone at Spook's hideout.
-Beldre does not especially like confrontation, but will stand up for what she believes is right. When Spook first causes a scene during one of Quellion's speeches, she uses her [[Allomancy\|Allomancy]] to stop him from killing one of the guards with a sword, although Spook assumes that Quellion is the Coinshot.
-She later reveals herself as a Coinshot when defending her brother from Spook's [[Ruin\|Ruin]]-influenced attempt at murder.
-She has a relationship with Spook after the [[Catacendre\|Catacendre]].
+**Beldre** es un medio-[[Skaa\|skaa]] y medio-[[Noble\|noble]][1] [[Brumoso\|brumosa]] de [[Acero\|acero]] (también conocida como [[Lanzamonedas]])[2] de [[Urteau]] en [[Scadrial]].
 
+Es hermana de [[Quellion]]. Tiene el pelo castaño oscuro, los ojos verdes[3] y [[Fantasma]] afirma que es capaz de llevar un vestido skaa con "sorprendente elegancia".[4] Beldre es inocente y confiada, y es consciente de ello. También demuestra su falta de experiencia cuando acude sola al escondite de Fantasma.
 
+No disfruta especialmente de la confrontación, pero está dispuesta a dar la cara por aquello en lo que cree. Cuando Fantasma causa un alboroto durante uno de los discursos de Quellion, ella utiliza su [[Alomancia\|alomancia]] para evitar que mate a uno de los guardias con una espada, aunque en ese momento Fantasma cree que Quellion es el lanzamonedas.[3]
 
-https://coppermind.net/wiki/Beldre
+Más adelante Beldre se revela como lanzamonedas cuando defiende a su hermano del intento de asesinato que Fantasma lleva a cabo influido por [[Ruina]].[2]
+
+Mantiene una relación con Fantasma después del [[Catacendro]].[5]

@@ -1,16 +1,15 @@
-|**Arintol**|
+---
+url: "https://es.coppermind.net/wiki/Arintol"
+---
+|**Arintol **||
 |-|-|
-|**Profession**|Solicitor|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Alloy of Law\|Alloy of Law]]*|
+|**Oficio **|Abogado|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Arintol** is a solicitor in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+**Arintol** es un abogado en [[Elendel]], en [[Scadrial]].[1]
 
-## History
-[[Wayne\|Wayne]] was told by people he spoke to on the street that Arintol was an honest solicitor. While in the guise of a corrupt constable, Wayne recommended Arintol's services to a captured [[Vanishers\|Vanisher]], a man named Sindren. He told [[Sindren\|Sindren]] to get the constables to promise him freedom with Arintol in the room and then confess his knowledge of the Vanishers' activities. 
+## Historia
 
-
-
-https://coppermind.net/wiki/Arintol
+[[Wayne]] oye en las calles que Arintol es un abogado honesto.[1] Mientras está disfrazado de alguacil corrupto, Wayne recomienda los servicios de Arintol a un [[Desvanecedores\|desvanecedor]] capturado, un hombre llamado [[Sindren]]. Le aconseja que, estando Arintol presente, pida a los alguaciles que le prometan la libertad a cambio de confesar todo lo que sabe acerca de las actividades de los Desvanecedores.

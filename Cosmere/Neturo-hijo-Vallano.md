@@ -1,79 +1,82 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Neturo-hijo-Vallano**|
+---
+url: "https://es.coppermind.net/wiki/Neturo-hijo-Vallano"
+aliases:
+  - "Neturo"
+---
+|**Neturo-hijo-Vallano **||
 |-|-|
-|**Familia**|
-|**Hijos**|[[Szeth\|Szeth]], hija|
-|**Padres**|Vallano|
-|**Fallecido**|Cerca de Vev 1175, en un encuentro con [[Ishar\|Ishar]]|
-|**Capacidades**|[[Portador de esquirlada\|Portador de esquirlada]]|
-|**Religión**|[[Chamanismo de la piedra\|Chamanismo de la piedra]]|
-|**Etnia**|[[De Shinovar\|de Shinovar]]|
-|**Mundo natal**|[[Roshar\|Roshar]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Familia **||
+|**Cónyuge **|[[Zeenid-hija-Beth\|Zeenid]]|
+|**Hijos **|[[Szeth]], [[Elid-hija-Zeenid\|Elid]]|
+|**Fallecido **|Cerca de Vev 1175,[1] en un encuentro con [[Ishar]] Palahanah 1175,[2] liberado por [[Szeth]] usando a [[Sangre Nocturna]]|
+|**Capacidades **|[[Portador de esquirlada]], [[Sombra cognitiva]]|
+|**Religión **|[[Chamanismo de la piedra]]|
+|**Etnia **|[[De Shinovar\|de Shinovar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*The best and truest duty of a person is to add to the world. To create, and not destroy.*”
-\-Neturo-hijo-Vallano, recordado por Szeth[2]
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+>“*The best and truest duty of a person is to add to the world. To create, and not destroy. *”
+>\- Neturo-hijo-Vallano, recordado por Szeth[3]
 
-**Neturo-hijo-Vallano** es un hombre [[Shin\|shin]] de [[Roshar\|Roshar]] y padre de [[Szeth\|Szeth]]. Fue el portador de la [[Hoja de Honor\|hoja de Honor]] de [[Ishar\|Ishar]] hasta su muerte.
-
-## Sumario
-
-1 Apariencia y personalidad. [[#Apariencia y personalidad]] 
-2 Atributos y habilidades. [[#Atributos y habilidades]] 
-3 Historia. [[#Historia]] 
-4 Relaciones. [[#Relaciones]] 
-
-4. [[#Szeth]] 
-
-
-5 Curiosidades. [[#Curiosidades]] 
-6 Notas. [[#Notas]] 
-
+**Neturo-hijo-Vallano** es un hombre [[Shin\|shin]] de [[Roshar]] y padre de [[Szeth]]. Fue el portador de la [[Hoja de Honor\|hoja de Honor]] de [[Ishar]] hasta su muerte.[1] Después de esto, se convierte en uno de los Fusionados de Ishar. Estaba casado con [[Zeenid-hija-Beth]] y es también el padre de [[Elid-hija-Zeenid]].[4]
 
 ## Apariencia y personalidad
-Neturo-hijo-Vallano es étnicamente shin, lo que significa que probablemente tiene la piel más clara y es más bajo que otros rosharianos y que sus ojos carecen de . Como guardián asignado de una hoja de Honor, es presumiblemente un seguidor del [[Chamanismo de la piedra\|chamanismo de la piedra]]. Cree que el mayor servicio que puede prestar un hombre es crear, añadir al universo, y por eso no le gustaba verse obligado a matar, a restar.
+
+Neturo-hijo-Vallano es étnicamente shin, lo que significa que probablemente tiene la piel más clara y es más bajo que otros rosharianos y que sus ojos carecen de pliegue epicántico. Es un hombre tranquilo con una larga barba que le gusta llevar atada en la parte inferior con una cinta verde, a juego con las otras dos que se ata en los brazos. Lleva un sombrero de junco para protegerse del sol.[5]
+
+Es seguidor del [[Chamanismo de la piedra\|chamanismo de la piedra]], pero no lo sigue ciegamente y es flexible con lo que está bien y lo que está mal según su religión.[5][6] Cree que el mayor servicio que un hombre puede realizar es crear o añadir al universo y, por lo tanto, no le gusta que le obliguen a matar. Sin embargo, sigue dispuesto a hacerlo si eso significa poder seguir a Szeth.[7]
 
 ## Atributos y habilidades
-Es probable que Neturo-hijo-Vallano haya entrenado con todas las potencias otorgadas por las [[Hoja de Honor\|hojas de Honor]] en posesión de Shinovar. Mientras portaba la hoja de Honor de Ishar, presumiblemente tenía acceso a las [[Potencias\|potencias]] de [[Tensi%C3%B3n\|Tensión]] y [[Adhesi%C3%B3n\|Adhesión]] y era un experto en su uso. Estas son las mismas potencias usadas por los [[Caballeros Radiantes\|Radiantes]] de la [[Orden de los Forjadores de V%C3%ADnculos\|Orden de los Forjadores de Vínculos]], pero la potenciación que otorgan estas espadas suele diferir de la potenciación que otorga un [[V%C3%ADnculo Nahel\|vínculo Nahel]]. Sin embargo, Szeth se refiere específicamente a la espada de Neturo como la "hoja de Honor de Forjador de Vínculos" y el [[Padre Tormenta\|Padre Tormenta]] da a entender que la recuperación de la espada por parte de Ishar estaba relacionada con su aparente habilidad para usar poderes de Forjador de Vínculos. Se desconoce si la hoja de Ishar puede conceder a otros usuarios, como Neturo, acceso a los usos más esotéricos y específicos de la potenciación de los Forjadores de Vínculos.
+
+Neturo es el portador de Honor Forjador de Vínculos. Sin embargo, al igual que Szeth, parece que Neturo fue entrenado en el uso de todas las diferentes espadas, posiblemente durante el tiempo que acompañó a Szeth en su peregrinación.[8]
+
+Mientras porta la hoja de Honor de Ishar,[1] tiene acceso a las [[Potencia\|Potencias]] de [[Tensión]] y [[Adhesión]]. Estas son las mismas Potencias que utilizan los [[Caballeros Radiantes\|Radiantes]] de la [[Orden de los Forjadores de Vínculos]], pero la potenciación otorgada por las hojas de Honor suele diferir de la potenciación otorgada por un [[Vínculo Nahel\|vínculo Nahel]].[9][10]
 
 ## Historia
-Neturo-hijo-Vallano trabajó como pastor en la costa de Shinovar durante la juventud de Szeth. Había acantilados blancos cerca de su casa. En algún momento, le entregaron a su familia las hojas de Honor por causas desconocidas. Neturo se convirtió en el portador de la hoja de Honor de Ishar, y se vio obligado a aprender a matar. Szeth se entrenó con estas espadas en su juventud y llegó a empuñar la de Jezrien, pero no está claro cuándo la recibió en comparación con Neturo.
-Cuando Szeth se convirtió en [[Sinverdad\|Sinverdad]], dejó de llamarse a si mismo «Szeth-hijo-Neturo» para no dañar el nombre de su padre, e incluso dejó de pensar en Neturo.
-Neturo guardó los secretos de Ishar, pero decidió quedarse su hoja en el caso de que viniera a buscarla. Sin embargo, Ishar afirma que Neturo le dio su hoja voluntariamente y dio la bienvenida a Ishar por la oportunidad de morir. Aunque los detalles no están claros, Neturo perdió la posesión de la hoja de Honor y actualmente está muerto.
+
+Neturo-hijo-Vallano trabajó como pastor en la costa de Shinovar durante la juventud de Szeth. Un día, Szeth fue atacado por un soldado que patrullaba la zona alrededor de su casa, y mientras se defendía, mató al hombre.[11] A partir de ese momento, Szeth fue reconocido como un sustractor y se vio obligado a unirse al [[Monasterio del Custodio de la Piedra]] para entrenar como soldado. Neturo dio un paso al frente y decidió unirse a su hijo en su formación para mantener unida a su familia, por lo que Zeenid y Elid también se unieron a él.[7]
+
+Con el paso del tiempo, se le encomendó la organización del campamento militar, lo que le otorgó un puesto de honor. Así fue hasta que Szeth hundió dos barcos que defendían la costa de Shinovar de una incursión de caminapiedras, un acto que se consideró merecedor de un castigo por tomar medidas excesivas.
+
+Durante este incidente, los portadores del Honor descubrieron que Szeth estaba siendo hablado por [[Ishar\|la Voz]], y que eso lo hacía parte de un plan superior, por lo que fue perdonado y obligado a unirse al [[Monasterio de la Nominadora de lo Otro]] como acólito. Esto significaba que Szeth tenía que mudarse, dejando todo atrás una vez más. Neturo, una vez más, decidió seguir a su hijo, renunciando a su puesto para convertirse en el administrador de Bajomok, la ciudad situada a las afueras del monasterio de los Nominadores de lo Otro. Esta vez, sin embargo, solo Elid decidió seguirle; Zeenid no estaba de acuerdo con lo que estaba haciendo Neturo al seguir a su hijo y decidió volver a vivir con sus hermanas.[11]
+
+Mientras vivían en Bajomok, Neturo volvió a destacar en su trabajo como administrador. En algún momento de su estancia allí, inició una relación con [[Sivi]], la portadora del Honor de los Escultores de Voluntad.[6]
 
 >“*Your father was barely a man when I found him. The Shin had accepted the Unmade. Tried to make gods of them. I saved them. And your father did give me this Blade. He thanked me for letting him die.*”
-\-Ishar, to Szeth[1]
+>\- Ishar, to Szeth[1]
 
-Durante la [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]], Ishar se apoderó de [[Tukar\|Tukar]] y otras partes del sur de Roshar e hizo la guerra contra la [[Coalici%C3%B3n de monarcas\|coalición de monarcas]]. [[Dalinar\|Dalinar]] intentó localizar a Ishar para dialogar, encontrándolo finalmente en un pequeño campamento cerca de la costa. Ishar reveló que había reclamado su hoja de Honor a Shinovar, afirmando que los shin servían a los [[Heraldo\|Heraldos]] y que simplemente le habían estado guardando la espada. Szeth le dijo a Ishar que Neturo-hijo-Vallano y los otros shin guardaban secretos para los Heraldos, pero que no tenían planes de devolverles las hojas de Honor. Ishar descartó esta idea y le dijo a Szeth que los shin habían aceptado a los [[Deshecho\|Deshechos]] como sus dioses antes de que él los salvara. Dijo que no mató al padre de Szeth, sino que Neturo renunció voluntariamente a su espada y aceptó la oportunidad de morir. La locura de Ishar pone en duda su versión de los hechos, pero Neturo perdió realmente la posesión de la hoja de Honor. Szeth no quiso creer a Ishar y se sintió profundamente conmocionado. Al recuperarse, desenvainó a [[Sangre Nocturna\|Sangre Nocturna]] por primera vez en un año para golpear a Ishar.
-Antes del encuentro con Ishar, [[Taravangian\|Taravangian]] mencionó la muerte de Neturo-hijo-Vallano a Szeth, quien no lo tomó en serio ya que sabía que el viejo rey intentaba manipularlo. Cuando Szeth vio a Ishar con la espada, pareció confirmarse el destino de su padre. Enfurecido, encontró a Taravangian y le exigió que revelara cómo había sabido que Neturo estaba muerto. Sin embargo, ese día Taravangian era demasiado estúpido para responder antes de que Szeth lo matara; sigue sin estar claro cómo o cuándo Taravangian se enteró realmente de la muerte de Neturo.
+Después de un tiempo, se decidió que Szeth debía comenzar una peregrinación para convertirse en el sucesor del anterior portador de la hoja de Honor de [[Jezrien]], [[Tuko-hijo-Tuko]]. Szeth intentó escabullirse sin que nadie lo acompañara, pero justo cuando salía de la ciudad, se encontró con Neturo, que lo siguió una vez más.[12]
+
+Después de que Szeth conociera a la Voz y creyera que era un [[Deshecho]], dejó atrás a Neturo y comenzó su rebelión. Durante este tiempo, Neturo completó su formación y ascendió al puesto de portador de Honor del Forjador de Vínculos.[13][14] Se enfrentó a Szeth, que ahora lideraba una rebelión considerable, y lo convenció de que se retirara. Después de que su hijo fuera declarado Sinverdad y exiliado, Neturo siguió trabajando con el resto de los portadores de Honor bajo las órdenes de Ishar. Alrededor de Vev 1175, Ishar lo mató y lo convirtió en uno de sus [[Fusionado\|Fusionados]].
+
+Neturo fue finalmente enterrado en Palahanah 1175 después de una pelea con Szeth en la que su hijo acabó con su vida usando a [[Sangre Nocturna]].
 
 ## Relaciones
+
 ### Szeth
-Szeth respetaba mucho a su padre y lo consideraba un hombre amable y sabio. Cuando Szeth se convirtió en [[Sinverdad\|sinverdad]], dejó de pensar en sí mismo como "Szeth-hijo-Neturo" para evitar mancillar el nombre de su padre, utilizando en su lugar el nombre de su abuelo; incluso intentó dejar de pensar en Neturo por completo. Neturo también tuvo una pareja y una hija, pero no se sabe nada de ellas.
+
+Szeth respetaba mucho a su padre y lo consideraba un hombre amable y sabio. Cuando Szeth se convirtió en [[Sinverdad\|sinverdad]], dejó de pensar en sí mismo como "Szeth-hijo-Neturo" para evitar mancillar el nombre de su padre, utilizando en su lugar el nombre de su abuelo; incluso intentó dejar de pensar en Neturo por completo.[15][16][3] Neturo también tuvo una pareja y una hija, pero no se sabe nada de ellas.[3]
+
+### Elid
+
+Elid es la hija de Neturo y la hermana mayor de Szeth. Elid quiere mucho a su padre; cuando él decidió seguir a Szeth en sus viajes, ella lo acompañó incluso después de que Zeenid decidiera quedarse. Ayudó a Neturo a sobrellevar el dolor después de que su esposa lo dejara y confrontó a Szeth por su dependencia de su padre.*[Falta cita]*
+
+### Zeenid
+
+Zeenid es la esposa de Neturo y madre de Szeth y Elid. Cuando se conocen, Neturo la convence de cuestionar la ortodoxia del chamanismo de piedra.[12] Tan convencida, se muda con él a las afueras de Shinovar.[11][5] Ella se distancia de él durante su estancia en el campamento de soldados, ya que es un lugar incómodo para vivir y culpa a Neturo de haberla hecho mudarse allí. Dejan de dormir juntos y Zeenid empieza a evitarle activamente. Esto lo angustia e intenta hacer todo lo posible para que el campamento de soldados sea un lugar en el que ella se sienta bien viviendo.[17] Cuando Neturo decide seguir a Szeth por segunda vez, ella opta por quedarse y volver a vivir con sus hermanas.[11] Esto le rompe el corazón a Neturo, y pasa muchas noches llorando.[12]
+
+### Sivi
+
+[[Sivi]] era la portadora de Honor de los Escultores de Voluntad. Durante la estancia de Neturo en Bajomok, ella empezó a visitarlo y a tener una relación con él. Esto continuó incluso después de que Neturo decidiera seguir a Szeth en su peregrinación y no está claro si alguna vez terminó.*[Falta cita]*
+
+### Ishar
+
+Ishar era la identidad detrás de la Voz y, en algún momento, comenzó a hablar con Neturo y lo guió para que se convirtiera en el portador de Honor Forjador de Vínculos. Una vez que Ishar decidió revelar su verdadera identidad a los portadores de Honor, reclamó su hoja de Honor de Neturo y lo mató, convirtiéndolo en una [[Sombra cognitiva\|sombra cognitiva]].*[Falta cita]*
 
 ## Curiosidades
-Un concepto temprano del personaje que se convirtió en Neturo se menciona brevemente en *[[El camino de los reyes Prime\|El camino de los reyes Prime]]* cuando Jek (el prototipo de Szeth) señala que es experto en el arte de matar sigilosamente debido al extenso entrenamiento con su padre.
-## Notas
 
-> [!info] ¡Esta página está completa!Esta página contiene todo el conocimiento que tenemos sobre este tema en este momento.
-Big Smooth (talk) 18:15, 2 de agosto de 2023 (UTC)
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
-
-
-
-https://es.coppermind.net/wiki/Neturo-hijo-Vallano
+- Un concepto temprano del personaje que se convirtió en Neturo se menciona brevemente en *[[El camino de los reyes Prime]]* cuando Jek (el prototipo de Szeth) señala que es experto en el arte de matar sigilosamente debido al extenso entrenamiento con su padre.[18]

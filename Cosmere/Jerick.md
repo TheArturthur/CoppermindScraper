@@ -1,24 +1,27 @@
-|**Jerick**|
+---
+url: "https://es.coppermind.net/wiki/Jerick"
+---
+|**Jerick **||
 |-|-|
-||
-|**Homeworld**|[[Yolen\|Yolen]]|
-|**Introduced In**|*[[Wind and Truth\|Wind and Truth]]*|
+|![[attachments/200px-Jerick_by_enrichcoulet.jpg]]||
+|**Mundo natal **|[[Yolen]]|
+|**Presentado en **|*[[Viento y verdad]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Jerick** is the son of a lumberer on [[Yolen\|Yolen]].
+**Jerick** es el hijo de un leñador en [[Yolen]].[1][2]
 
-## History
-Jerick was born on Yolen to a lumberman. Eventually he was chosen for his acumen in order to prove the mental capacity and capabilities of the lower classes in a contest. This was put into motion by a king of a city-state that sincerely believed that all people had the capacity for great things if given the chance, and his desire to prove it to those that doubted his idea.
-Jerick succeeded in every trial right up until the last, when he fled and went off to war, not showing up for the trial. He would eventually return and a coup would occur where he killed several barons of the city-state. The ultimate result of the coup, however, is unknown.
-[[Hoid\|Hoid]] -- who witnessed this story, having been selected to judge the final trial -- later told of Jerick to [[Dalinar Kholin\|Dalinar Kholin]], just before the [[Contest of champions\|contest of champions]].
+## Historia
 
-## Development
-> [!info] This page or section contains details from the unpublished work *[[Dragonsteel Prime\|Dragonsteel Prime]]*!This information has the potential to ruin plot elements of both published works and upcoming book releases for the reader. It should also be considered uncanonical and could completely change in the future.
+Jerick nació en Yolen, hijo de un leñador. Con el tiempo fue elegido por su perspicacia para demostrar la capacidad mental y las aptitudes de las clases más bajas en un concurso. Esto fue puesto en marcha por un rey de una ciudad-estado que creía sinceramente que todas las personas tenían la capacidad de hacer grandes cosas si se les daba la oportunidad, y su deseo de demostrarlo a aquellos que dudaban de su idea.[1][2]
 
-Jerick was one of the first characters that [[Brandon Sanderson\|Brandon Sanderson]] created, appearing in the very first story he wrote in his mid-teens. He was originally named "Rick", and at one point he was an elf. He was a hero character that was falsely accused of murder; Brandon later cited him as an example of a "flawless hero" in his writing who did not have internal struggles like those of [[Vin\|Vin]] or [[Dalinar\|Dalinar]]. In [[Dragonsteel Prime\|Dragonsteel Prime]] he was very different, being the son of a lumberman that was chosen by a king to partake in trials to prove the capacity of the lower class to the upper class, much like the form of him that was later canonized in *[[Wind and Truth\|Wind and Truth]]*.
-Brandon has mentioned including Jerick as part of a rewritten [[Dragonsteel (series)\|Dragonsteel series]] on several occasions over the years, but this would not occur until after the completion of *[[The Stormlight Archive\|The Stormlight Archive]]*. Because characters and plot points were cannibalized from *Dragonsteel* Prime to improve *[[The Way of Kings\|The Way of Kings]]*, Jerick's character arc would need to be significantly changed. Brandon had stated that Jerick had been written out of the Cosmere entirely, but he appears to have returned as at least a character in [[Hoid\|Hoid's]] backstory, as Hoid tells part of Jerick's story in *Wind and Truth*.
+Jerick tuvo éxito en todas las pruebas hasta la última, cuando huyó y se fue a la guerra, sin presentarse al tribunal. Retornaría con el tiempo y se produciría un golpe de estado en el que mató a varios barones de la ciudad-estado. Sin embargo, se desconoce el resultado final del golpe.[1][2]
 
+[[Hoid]], que presenció esta historia y habiendo sido seleccionado para juzgar el juicio final, le habló más tarde de Jerick a [[Dalinar Kholin]], justo antes del [[Duelo de campeones\|duelo de campeones]].[1][2]
 
+## Desarrollo
 
-https://coppermind.net/wiki/Jerick
+Jerick fue uno de los primeros personajes que [[Brandon Sanderson]] creó, apareciendo en la primera historia que escribió en su adolescencia.[3] Inicialmente se llamaba "Rick", [3] y en algún momento fue un elfo. [4] Era un personaje heróico que había sido acusado falsamente de asesinato. [3] Brandon habló de él más adelante como un ejemplo de "héroe sin fallos" en sus escritos, el cual no tiene luchas internas como [[Vin]] o [[Dalinar]].[5] En [[Dragonsteel Prime]] era muy diferente, siendo el hijo de un leñador que fue elegido por un rey para participar en pruebas para demostrar la capacidad de la clase baja a la clase alta, muy parecido a la forma que más tarde se canonizó de él en *[[Viento y verdad]]*.
+
+Brandon ha comentado que incluirá a Jerick como parte de su reescritura de la saga *[[Dragonsteel (saga)\|Dragonsteel]]* en muchas ocasiones a lo largo de los años,[6][3] pero que no ocurrirá hasta que termine con *[[El archivo de las tormentas]]*.[7] Dado que muchos personajes y parte de la trama de *Dragonsteel* Prime fueron absorbidos por *[[El camino de los reyes]]*,[8][9] el arco de personaje de Jerick tendría que ser cambiado sustancialmente.[10] Brandon había afirmado que Jerick había sido excluido por completo del Cosmere,[11] pero parece haber vuelto, al menos como personaje de la historia de [[Hoid]], ya que este cuenta parte de la historia de Jerick en *Viento y verdad*.[2]

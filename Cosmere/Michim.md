@@ -1,12 +1,12 @@
-|**Michim**|
+---
+url: "https://es.coppermind.net/wiki/Michim"
+---
+|**Michim **||
 |-|-|
-|**Type**|Game|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Juego|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Michim** is a guessing game on [[Roshar\|Roshar]]. It involves betting numbers of colored stones.
-[[Sigzil\|Sigzil]] and [[Teft\|Teft]] play it while waiting for [[Kaladin\|Kaladin]] to return from the Shattered Plains. Teft complains about Sigzil using the name 'michim' as it is a 'holy word' in [[Vorinism\|Vorinism]], though Sigzil points out that the word is not holy where the game originated. Teft loses most of the time.
+**Michim** es un juego de adivinación en [[Roshar]]. Consiste en apostar un número de piedras de colores.
 
-
-
-https://coppermind.net/wiki/Michim
+[[Sigzil]] y [[Teft]] juegan mientras esperan a que [[Kaladin]] regrese de las Llanuras Quebradas. Teft se queja de que Sigzil utilice el nombre «michim» por ser una «palabra sagrada» en el [[Vorinismo\|vorinismo]], aunque Sigzil señala que la palabra no es sagrada en el lugar de origen del juego. Teft pierde casi siempre.[1]

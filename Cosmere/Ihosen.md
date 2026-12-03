@@ -1,11 +1,10 @@
-|**Ihosen**|
+---
+url: "https://es.coppermind.net/wiki/Ihosen"
+---
+|**Ihosen **||
 |-|-|
-|**Nation**|[[Torio\|Torio]]|
-|**World**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Torio]]🐱︎|
+|**Mundo **|[[Komashi]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Ihosen** is a village in the kingdom of [[Torio\|Torio]] on [[Komashi\|Komashi]]. This the town that [[Yumi\|Yumi]] spent most of the seventeen hundred years after the [[Father machine\|Father machine]] until the [[Hijo\|spirit]] connected her and [[Nikaro\|Nikaro]] when they were moved to [[Gongsha Town\|Gongsha Town]].
-
-
-
-https://coppermind.net/wiki/Ihosen
+**Ihosen** es una aldea del reino de [[Torio]], en [[Komashi]].[1] Este es el pueblo en el que [[Yumi]] pasó la mayor parte de los mil setecientos años posteriores a la [[Máquina padre\|máquina padre]] hasta que el [[Haijo\|espíritu]] la conectó a ella y a [[Nikaro]] cuando fueron trasladados al [[Pueblo de Gongsha\|pueblo de Gongsha]].[1][2]

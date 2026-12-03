@@ -1,30 +1,18 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Océano Limítrofe**|
+---
+url: "https://es.coppermind.net/wiki/Océano_Limítrofe"
+---
+|**Océano Limítrofe **||
 |-|-|
-|**Tipo**|Mar|
-|**Mundo**|[[Taldain\|Taldain]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Mar|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-El **océano Limítrofe** es un enorme océano que cubre la mayor parte de [[Taldain\|Taldain]] y separa el [[Lado Diurno\|Lado Diurno]] del [[Lado Oscuro\|Lado Oscuro]]. Se divide en océano Limítrofe del Norte y océano Limítrofe del Sur.
-Directamente entre Lado Diurno y Lado Oscuro, a lo largo del centro del océano Limítrofe, hay una poderosa tormenta conocida como **Tormenta del Límite**. Formada supuestamente debido a la diferencia de temperatura entre el Lado Diurno y el Lado Oscuro, la tormenta limítrofe puede tardars en cruzarse más de dos días.
-El mar está lleno de algas productoras de oxígeno, que proporcionan gran parte del oxígeno de la atmósfera de Taldain.
+El **Océano Limítrofe** es un enorme océano que cubre gran parte de [[Taldain]].[1] Rodea el [[Lado Diurno]] y lo separa del [[Lado Oscuro]].[2] Comprende el Océano Limítrofe Norte y el Océano Limítrofe Sur, aunque no existe una separación evidente entre ambas secciones.[1]
 
-## Notas
+El Océano Limítrofe es navegable por marineros experimentados, pero entrar en las corrientes equivocadas puede impedir que los barcos realicen la travesía entre continentes.[3] Directamente entre el Lado Oscuro y el Lado Diurno, a lo largo del centro del océano, hay una poderosa tormenta perpetua conocida como Tormenta del Límite.[3][2] La Tormenta del Límite incluye tormentas eléctricas y lluvias torrenciales constantes; puede llevar varios días navegar a través de ella, dependiendo de las condiciones del viento.[3]
 
-> [!info] ¡Esta página está probablemente completa!Esta página contiene casi todo el conocimiento que tenemos sobre este tema en este momento.
-El contenido no ha sido revisado todavía.
-Este artículo estaba completo y revisado , pero tras la publicación de *[[Arena Blanca\|Arena Blanca]]*, ahora necesita volver a revisarse.
-|**[[Arena Blanca\|Arena Blanca]] ([[Taldain\|Taldain]])**|
-|-|-|
-|**Personajes**|[[Kenton\|Kenton]] · [[Khrissalla\|Khrissalla]] · [[Baon\|Baon]] · [[Ais\|Ais]] · [[Drile\|Drile]] · [[Aarik\|Aarik]] · [[Praxton\|Praxton]] · [[Jon Acron\|Jon Acron]] · [[Allstren Cynder\|Allstren Cynder]] · [[Nilto\|Nilto]] · [[Dirin\|Dirin]] · [[Gevalden\|Gevalden]] · [[Heelis\|Heelis]] · [[Delius\|Delius]] · [[Vey\|Vey]] · [[N'Teese\|N'Teese]] · [[Sharezan\|Sharezan]]|
-|**Lugares**|[[Lossand\|Lossand]] · [[Kezare\|Kezare]] · [[Kerzta\|Kerzta]] · [[Elis\|Elis]] · [[Dinast%C3%ADa\|Dinastía]] · [[Lraezare\|Lraezare]] · [[Kerla\|Kerla]]|
-|**Formas de vida**|[[Cavadizo\|Cavadizo]] · [[Parra dorim\|Parra dorim]] · [[Tonk\|Tonk]]|
-|**Grupos**|[[Taishin\|Taishin]] · [[Diem\|Diem]] · [[DaiKeen\|DaiKeen]]|
-|**Magia**|[[Maestr%C3%ADa de la arena\|Maestría de la arena]] · [[Arena (Taldain)\|Arena]]|
-|**Mitología**|[[Autonom%C3%ADa\|Autonomía]] · [[Ker'reen\|Ker'reen]] · [[Se%C3%B1or de la Arena\|Señor de la Arena]]|
+El mar está lleno de algas productoras de oxígeno, que proporcionan gran parte del oxígeno de la atmósfera de Taldain.[4]
 
+## Historia
 
-
-https://es.coppermind.net/wiki/Oc%C3%A9ano_Lim%C3%ADtrofe
+Viajar a través del Océano Limítrofe desde el Lado Oscuro al Lado Diurno no sólo era difícil debido a las condiciones ambientales, sino que también estaba prohibido por el emperador [[Skathan]] de la [[Dinastía]].[3] Sin embargo, no era imposible realizar el viaje, como demuestra la presencia de oscurenses en lugares como [[Lonzare]]. El príncipe [[Gevalden]] de [[Elis]] llegó al Lado Diurno en busca de los [[Diem\|maestros de la arena]], pero supuestamente murió en circunstancias misteriosas, lo que llevó a la duquesa [[Khrissalla]] a organizar su propia expedición. El equipo de Khrissalla navegó por el océano con algunas dificultades; Khriss estaba especialmente fascinada por la tormenta terminal.[3] El equipo cruzó de nuevo el Océano Limítrofe en su retorno al Lado Oscuro.[5]

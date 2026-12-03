@@ -1,18 +1,19 @@
-|**Tasinar**|
+---
+url: "https://es.coppermind.net/wiki/Tasinar"
+---
+|**Tasinar **||
 |-|-|
-|**Profession**|Slaver|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Esclavista|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-Brightlord **Tasinar** is one of [[Kaladin\|Kaladin's]] former slavers on [[Roshar\|Roshar]].
+El brillante señor **Tasinar** es uno de los primeros esclavistas de [[Kaladin]] en [[Roshar]].[1]
 
-## Appearance and Personality
-Tasinar uses the title "Brightlord" and is therefore a [[Lighteyes\|lighteyes]]; he is likely [[Alethi\|Alethi]], although it is possible that he hails from another [[Vorin\|Vorin]] nation. Like many lighteyes, he has little regard for the lives of [[Darkeyes\|darkeyes]]. When some of his slaves are killed, he bemoans the fact that his property is being destroyed.
+## Apariencia y personalidad
 
-## History
-Tasinar owned Kaladin after his expulsion from [[Amaram\|Amaram's]] army. One of Tasinar's other slaves at the time was named [[Nalma\|Nalma]], whom Kaladin befriended. He promised to help her escape so that she could find her husband, who was illegally sold to a different slaver. Kaladin led Nalma and a few other slaves on his most successful escape attempt as a slave; they were able to hide in the forest for about a week. Tasinar sent a hunting party of [[Lighteyes\|lighteyes]]—including a local highlord—to find the escapees, and they steadily closed in. The hunting party used brutal techniques, and all of the slaves except Kaladin were killed during their capture. Kaladin was with Nalma when she died, and her death had a lasting emotional effect on him. Kaladin was later reminded of the escape attempt from Tasinar when he was crossing through fields and forests with the [[Singer\|singer]] group that he encountered after the coming of the [[Everstorm\|Everstorm]].
+Tasinar utiliza el título de «brillante señor»[2], por lo que es un [[Ojos claros\|ojos claros]]; probablemente sea [[Alezi\|alezi]], aunque es posible que provenga de otra nación [[Vorin\|vorin]]. Al igual que muchos ojos claros, no tiene mucha consideración por las vidas de los [[Ojos oscuros\|ojos oscuros]]. Cuando algunos de sus esclavos son asesinados, se lamenta de que se está destruyendo su propiedad.[2]
 
+## Historia
 
-
-https://coppermind.net/wiki/Tasinar
+Tasinar era el dueño de Kaladin tras su expulsión del ejército de [[Amaram]]. Una de los esclavos de Tasinar en aquel entonces se llamaba [[Nalma]], quien trabó amistad con Kaladin. Este le prometió ayudarla a escapar para que pudiera encontrar a su marido, que había sido vendido ilegalmente a otro esclavista distinto. Kaladin guio a Nalma y a otros pocos esclavos en su intento de fuga más exitoso como esclavo; llegaron a permanecer escondidos en el bosque durante aproximadamente una semana.[2] Tasinar envió a una partida de caza compuesta por [[Ojos claros\|ojos claros]] (incluyendo a un alto señor local) para encontrar a los fugitivos, y fueron aproximándose progresivamente. La partida de caza empleó métodos brutales, y todos los esclavos excepto Kaladin fueron asesinados durante su captura.[2] Kaladin estaba con Nalma cuando murió, y su muerte tuvo un impacto emocional duradero en él.[3] Un tiempo después, Kaladin recordó el intento de fuga de Tasinar cuando estaba atravesando campos y bosques con el grupo de [[Cantor\|cantores]] que se encontró tras la llegada de la [[Tormenta eterna\|tormenta eterna]].[1]

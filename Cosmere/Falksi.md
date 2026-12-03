@@ -1,17 +1,18 @@
-|**Falksi**|
+---
+url: "https://es.coppermind.net/wiki/Falksi"
+---
+|**Falksi **||
 |-|-|
-|**Profession**|Handmaiden|
-|**Ethnicity**|[[Azish\|Azish]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Sirvienta|
+|**Etnia **|[[De Azir\|de Azir]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Falksi** is a darkeyed Azish woman on [[Roshar\|Roshar]].
+**Falksi** es una mujer azishiana ojos oscuros en [[Roshar]].[1]
 
-## History
-Falksi was Brightlady [[Janala Lustow\|Janala Lustow's]] handmaiden. During Brightlord [[Adolin Kholin\|Adolin Kholin's]] date with Janala, she waited with [[Tibon\|Tibon]] and [[Marks (Roshar)\|Marks]], two members of the [[Cobalt Guard\|Cobalt Guard]], while Adolin and Janala were inside the leather-working shop, speaking with [[Yis\|Yis]] and [[Avaran\|Avaran]].
-When Janala and Adolin exited the shop, Falksi was annoyed that Adolin had not arranged for a palanquin to carry Janala.
+## Historia
 
+Falksi era la sirvienta de la brillante señora [[Janala Lustow]].[1] Durante la cita del brillante señor [[Adolin Kholin]] con Janala, ella esperó con [[Tibon]] y [[Marks (Roshar)\|Marks]], dos miembros de la [[Guardia de Cobalto]], mientras Adolin y Janala estaban dentro de la tienda de cueros, hablando con [[Yis]] y [[Avaran]].
 
-
-https://coppermind.net/wiki/Falksi
+Cuando Janala y Adolin salieron de la tienda, Falksi estaba molesta de que Adolin no hubiera pedido un palanquin para llevar a Janala.[1]

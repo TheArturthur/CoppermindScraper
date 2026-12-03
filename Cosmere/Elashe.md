@@ -1,18 +1,18 @@
-|**Elashe**|
+---
+url: "https://es.coppermind.net/wiki/Elashe"
+---
+|**Elashe **||
 |-|-|
-|**Ancestors**|[[Raoshem\|Raoshem]]|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Ancestros **|[[Raoshem]]|
+|**Capacidades **|[[Elantrino]]|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Elashe** is a historic [[Aonic\|Aonic]] princess on [[Sel\|Sel]].
-She was a descendant of [[Raoshem\|Raoshem]], the first king of [[Arelon\|Arelon]]. A few decades after Arelon was founded, people began to be taken by the [[Shaod\|Shaod]] and becoming [[Elantrian\|Elantrians]]. Elashe was among the first to be taken, and the first of Raoshem's line.
-Elashe claimed to have seen [[/wiki/Aon#Ehe]] inscribed on a coal in her hearth the day after she transformed. This has led to the belief that a rock or piece of coal inscribed with Aon Ehe is good luck and provides protection against winter spirits.
+**Elashe** fue una princesa histórica [[Aónico\|aónica]] en el planeta [[Sel]].
 
+Era descendiente de [[Raoshem]], el primer rey de [[Arelon]]. Unas décadas después de que se fundase Arelon, la [[Shaod]] comenzó a tomar a la gente y convertirla en [[Elantrino\|elantrinos]]. Elashe estaba entre los primeros en ser tomados, y la primera del linaje de Raoshem.[1]
 
-
-https://coppermind.net/wiki/Elashe
+Elashe afirmaba haber visto el [[Aon\|aon Ehe]] grabado en una brasa de la chimenea el día posterior a su transformación. Esto condujo a la creencia de que una piedra o brasa en la que esté grabado el aon Ehe significa «buena suerte» y otorga protección contra los espíritus invernales.[1]

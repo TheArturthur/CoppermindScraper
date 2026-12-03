@@ -1,14 +1,14 @@
-|**Gaino**|
+---
+url: "https://es.coppermind.net/wiki/Gaino"
+---
+|**Gaino **||
 |-|-|
-|**Residence**|[[Kilahito\|Kilahito]]|
-|**Nationality**|[[Nagadan\|Nagadan]]|
-|**Homeworld**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Yumi and the Nightmare Painter\|Yumi and the Nightmare Painter]]*|
+|**Residencia **|[[Kilahito]]|
+|**Nacionalidad **|[[De Nagadan\|de Nagadan]]|
+|**Mundo natal **|[[Komashi]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Yumi y el pintor de pesadillas]]*|
 
-**Gaino** is a resident of [[Kilahito\|Kilahito]] on [[Komashi\|Komashi]]. He is a weightlifter and a friend of [[Tojin\|Tojin]], as well as a patron of the [[Noodle Pupil\|Noodle Pupil]].
-Gaino gives Tojin some advice regarding the lat press, which Tojin finds very helpful. [[Yumi\|Yumi]] watches Tojin and Gaino interact while trying to get a better read on the former's character and interests. Tojin removes his shirt to show his muscles as evidence of the workout's effectiveness, and Gaino asks him what his reps were. Tojin responds that he did four sets of twenty reps.
+**Gaino** es un habitante de [[Kilahito]] en [[Komashi]]. Es culturista y amigo de [[Tojin]], además de cliente habitual del [[El Pupila del Fideo\|Pupila del Fideo]].[1]
 
-
-
-https://coppermind.net/wiki/Gaino
+En una ocasión, Gaino dio a Tojin algunos consejos sobre la tracción al pecho, que a Tojin le resultaron muy útiles. Yumi observa la interacción entre Tojin y Gaino mientras intenta conocer mejor el carácter y los intereses del primero. Tojin se quita la camiseta para mostrar sus músculos como prueba de la eficacia del entrenamiento y responde a la pregunta de Gaino que está haciendo cuatro series de veinte repeticiones.[1]

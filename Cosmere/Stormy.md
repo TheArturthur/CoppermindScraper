@@ -1,11 +1,11 @@
-|**Stormy**|
+---
+url: "https://es.coppermind.net/wiki/Stormy"
+---
+|**Stormy **||
 |-|-|
-|**Groups**|[[Aspect\|Aspect]]|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
+|**Grupos **|[[Aspecto\|Aspectos]]|
+|**Mundo natal **|[[Tierra (Legión)]]|
 
-**Stormy** is one of [[Stephen Leeds\|Stephen Leeds']] [[Aspects\|aspects]].
-Stormy makes drinks for the other aspects while Stephen is chasing [[Sandra\|Sandra]]. She makes a mimosa for [[Audrey\|Audrey]].
+**Stormy** is one of [[Stephen Leeds]]' aspects.[1]
 
-
-
-https://coppermind.net/wiki/Stormy
+Stormy makes drinks for the other aspects while Stephen is chasing [[Sandra]]. She makes a mimosa for [[Audrey]].[1]

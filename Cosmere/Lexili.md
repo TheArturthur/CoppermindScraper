@@ -1,11 +1,10 @@
-|**Lexili**|
+---
+url: "https://es.coppermind.net/wiki/Lexili"
+---
+|**Lexili **||
 |-|-|
-|**Nation**|[[Greater Hexi\|Greater Hexi]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Gran Hexi]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Lexili** is a town in [[Greater Hexi\|Greater Hexi]] on [[Roshar\|Roshar]]. It lies along a river that separates Hexi and [[Marat\|Marat]], and is near the western edge of Hexi, by its mountains.
-
-
-
-https://coppermind.net/wiki/Lexili
+**Lexili** es una ciudad del [[Gran Hexi]] en [[Roshar]]. Se encuentra a lo largo de un río que separa Hexi y [[Marat]], cerca del borde occidental de Hexi, junto a sus montañas.[1]

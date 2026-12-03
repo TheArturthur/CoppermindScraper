@@ -1,21 +1,23 @@
-|**Axikk**|
+---
+url: "https://es.coppermind.net/wiki/Axikk"
+---
+|**Axikk **||
 |-|-|
-|**Profession**|[[Vizier\|Vizier]]|
-|**Residence**|[[Azimir\|Azimir]]|
-|**Nationality**|[[Azish\|Azish]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Edgedancer (novella)\|Edgedancer]]*|
+|**Oficio **|[[Visir]]|
+|**Residencia **|[[Azimir]]|
+|**Nacionalidad **|[[De Azir\|de Azir]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Danzante del Filo (novella)\|Danzante del Filo]]*|
 
-**Axikk** is a vizier in the [[Azish\|Azish]] government on [[Roshar\|Roshar]].
+**Axikk** es un visir en el gobierno [[Azishiano]] de [[Roshar]].[1]
 
-## Attributes and Abilities
-Axikk was presumably a high-ranking vizier based on his candidacy for Prime and his presence in the emperor's quarters with other important viziers such as Dalksi and [[Noura\|Noura]].
+## Atributos y habilidades
 
-## History
-Axikk was one of the potential [[Prime Aqasix\|Prime Aqasix]] candidates during the Azish succession crisis following the assassination of two Primes in one week by [[Szeth\|Szeth]]. [[Lift\|Lift]] overheard him in the [[Bronze Palace\|Bronze Palace]] talking to a number of other viziers. Like the other candidates, Axikk intentionally wrote a bad application essay in an attempt to avoid elevation to Prime. Additionally, he claimed to be disqualified due to a bad back. This excuse was refuted by [[Dalksi\|Dalksi]], who pointed out that [[Ashno\|Ashno of Sages]] had a bad back, but was considered one of the greatest [[Emuli\|Emuli]] Primes.
-He is implied to be one of the viziers who attempts to teach Lift during her time in the Bronze Palace after the ascension of [[Yanagawn\|Yanagawn]]; Lift mentions a vizier that she refers to as "Big A" because of the choking sounds in his name. He was likely one of the many viziers present during [[Dalinar Kholin\|Dalinar Kholin's]] diplomatic visit to Azimir.
+Axikk era, presumiblemente, un visir de alto rango, en base a su candidatura a Supremo y su presencia en los aposentos del emperador junto a otros visieres importantes como Dalski y [[Noura]].[1]
 
+## Historia
 
+Axikk era uno de los potenciales candidatos a [[Aqasix Supremo]] durante la crisis de sucesión Azishiana que surge tras el asesinato de dos Supremos en una sola semana a manos de [[Szeth]].[1] [[Lift]] le escucha de pasada en el [[Palacio de Bronce]] hablando con otros visires. Igual que los otros candidatos, Axikk presenta una solicitud deficiente a propósito para evitar el cargo de Supremo. Además, afierma que su descalificación se debe a sus problemas de espalda. [[Dalksi]] rechaza esta excusa, argumentando que [[Ashno\|Ashno de Sages]] también tenía problemas de espalda y es considerado uno de los mejores Supremos [[Emuli\|Emulis]].[1]
 
-https://coppermind.net/wiki/Axikk
+Se entiende que es uno de los visires que intenta educar a Lift en el tiempo que pasa en el Palacio de Bronce tras el ascenso de [[Yanagawn]].[2] Lift menciona que se refiere a un visir como «Gran A» porque su nombre tiene ruidos como de ahogarse.[3] Es probable que fuera uno de los varios visires que estaban presentes durante la visita diplomática de [[Dalinar Kholin]] a Azimir.[4]

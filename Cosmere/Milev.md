@@ -1,18 +1,20 @@
-|**Milev**|
+---
+url: "https://es.coppermind.net/wiki/Milev"
+---
+|**Milev **||
 |-|-|
-|**Died**|1022 [[Final Empire\|FE]]|
-|**Groups**|[[Camon's crew\|Camon's crew]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Fallecido **|1022 [[Imperio Final\|IF]]|
+|**Grupo **|[[Banda de Camon]]|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**Milev** was a dark skinned skaa from [[Luthadel\|Luthadel]] on [[Scadrial\|Scadrial]].
-He acted as [[Camon\|Camon's]] second in command in the thief crew and was given leadership of the crew by [[Kelsier\|Kelsier]].
-When giving command of the crew to Milev, Kelsier demands Camon be made a beggar. Vin assumes Milev will simply have Camon killed, but it is later proven that Milev's fear and/or awe of Kelsier was enough for him to follow through on his promise.
-Milev was slowly tortured to death by [[Steel Inquisitors\|Steel Inquisitors]] for information on [[Vin\|Vin's]] whereabouts. They tied him to a chair and gouged out his eyes while questioning him.
+**Milev** era un skaa de piel oscura de [[Luthadel]], en [[Scadrial]].[1]
 
+Actuó como el segundo al mando de [[Camon]] en la banda de ladrones y recibió el liderazgo de la banda por parte de [[Kelsier]].[2]
 
+Cuando Kelsier dio el mando de la banda a Milev, exigió que Camon se hiciese mendigo. Vin asume que Milev simplemente matará a Camon, pero más tarde se demuestra que el miedo y/o la admiración de Milev por Kelsier fueron suficientes para que cumpliese su promesa.
 
-https://coppermind.net/wiki/Milev
+Milev fue torturado lentamente hasta la muerte por los [[Inquisidor de acero\|Inquisidores de Acero]] para obtener información sobre el paradero de [[Vin]].[3] Ataron a Milev a una silla y le arrancaron los ojos mientras lo interrogaban.

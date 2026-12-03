@@ -1,17 +1,19 @@
-|**Dandos Heraldin**|
+---
+url: "https://es.coppermind.net/wiki/Dandos_Heraldin"
+---
+|**Dandos Heraldin **||
 |-|-|
-|**Died**|c. 870|
-|**Aliases**|Dandos the Oilsworn|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|c. 870[1]|
+|**Apodos **|Dandos Juraóleo[2]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Dandos Heraldin**, also known as **Dandos the Oilsworn**, was a master artist with pencils on [[Roshar\|Roshar]]. He was also knowledgeable about mathematics and created the study of ratios in art.
-[[Shallan Davar\|Shallan Davar]] learned how to draw by reading one of his books, though Dandos himself had died three hundred years previously. In his teachings he advised that aspiring artists should paint self-portraits.
-[[Mraize\|Mraize]] used some of Oilsworn's art to bait [[Shalash\|Shalash]] into meeting him; she found a picture she wanted to destroy in his laundry room, and he cornered her after she slashed it.
+**Dandos Heraldin**, también conocido como **Dandos Juraóleo**, era un maestro artista con los pinceles en [[Roshar]]. También tenía conocimientos de matemáticas y comenzó el estudio de las proporciones en el arte.[3]
 
-## Trivia
-He is a cameo for [[Dan dos Santos\|Dan dos Santos]], one of the people that create art for [[Brandon\|Brandon's]] works.
+[[Shallan Davar]] aprendió a dibujar leyendo uno de sus libros,[4] a pesar de que el propio Dandos había muerto hace trescientos años.[1] En sus enseñanzas, aconsejaba a los futuros artistas a pintar autorretratos.[2]
 
+[[Mraize]] usó algo del arte de Oilsworn como cebo para encontrarse con [[Shalash]]; encontró una foto que quería destruir en su cuarto de lavado, y él la arrinconó después de que ella la cortara.[5]
 
-https://coppermind.net/wiki/Dandos_Heraldin
+## Curiosidades
+
+- Dandos es un cameo de [[Dan dos Santos]], uno de los artistas que trabaja en las obras de [[Brandon]].

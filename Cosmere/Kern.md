@@ -1,11 +1,10 @@
-|**Kern**|
+---
+url: "https://es.coppermind.net/wiki/Kern"
+---
+|**Kern **||
 |-|-|
-|**Profession**|Admiral|
-|**Homeworld**|*Unknown*|
-|**Introduced In**|*[[Firstborn\|Firstborn]]*|
+|**Oficio **|Admiral|
+|**Mundo natal **|*Desconocido*|
+|**Presentado en **|*[[Firstborn]]*|
 
-**Kern** was a High Admiral in the imperial navy.
-
-
-
-https://coppermind.net/wiki/Kern
+**Kern** was a High Admiral in the imperial navy.[1]

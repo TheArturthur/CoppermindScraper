@@ -1,63 +1,60 @@
-|**Mrall**|
+---
+url: "https://es.coppermind.net/wiki/Mrall"
+---
+|**Mrall **||
 |-|-|
-|**Died**|Palahanes 1175|
-|**Profession**|Bodyguard & Servant|
-|**Groups**|[[Diagram (group)\|Diagram]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Fallecido **|Palahanes 1175|
+|**Oficio **|Guardaespaldas y sirviente|
+|**Grupo **|[[Diagrama (grupo)\|Diagrama]]🐱︎|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Mrall** is a [[Thaylen\|Thaylen]] bodyguard and one of the most trusted followers of King [[Taravangian\|Taravangian]] and the [[Diagram (group)\|Diagram]].
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-## Contents
+**Mrall** es un guardaespaldas de [[Thaylen]] y uno de los seguidores de más confianza del rey [[Taravangian]] y el [[Diagrama (grupo)\|Diagrama]].[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Relationships. [[#Relationships]] 
+## Aparencia y personalidad
 
-4. [[#Taravangian]] 
-4. [[#Adrotagia]] 
+Mrall es un hombre thaylen de brazos gruesos que se afeita la cabeza y cejas.[1][2] Proclama que puede simplemente desconectarse de sus emociones y parar de sentirse de ciertas maneras, pero aun así está asombrado por el nivel de destrucción causado por la guerra creada en [[Jah Keved]]. También consideró cruel la petición de [[Valam]] a su hijo bastardo de que le matara.[1]
 
+No es un erudito pero participa en la organización del Diagrama. Cree en la causa y no tiene miedo de decir lo que piensa.[2] Está muy de acuerdo con los métodos que su organización usa para "salvar lo que puedan" de [[Odium]], y se consideran "los únicos ganadores del día" cuando Taravangian es recibido con aplausos en Jah Keved.[1]
 
-5 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+Mrall tiene un agudo sentido de su entorno y experiencia en el comando de guardias.[1]  Aunque no es un erudito, los miembros del Diagrama toman en consideración su opinión para decidir que dirección seguir.[2]
 
-## Appearance and Personality
-Mrall is a thick-armed, Thaylen man who shaves his head and eyebrows. He claims that he can simply turn off emotions and stop feeling a certain way, but is still awed by the level of destruction caused by the war they created in [[Jah Keved\|Jah Keved]]. He also considered [[Valam\|Valam's]] request for his bastard son to kill him cruel.
-He is no scholar but is a full participant in the Diagram organization. He believes in the cause and is not afraid to speak his mind.  He is very supportive of the methods used by his organization to "save what they can" from [[Odium\|Odium]], and considers themselves "the only victors of the day" when Taravangian is received in Jah Keved with cheers.
+## Historia
 
-## Attributes and Abilities
-Mrall has a keen sense of awareness of his surroundings and experience commanding guards. Though not a scholar, members of the Diagram take his opinions on their course of action into consideration.
-
-## History
-Once, on the day that Taravangian solved [[Fabrisan\|Fabrisan's Conundrum]], Mrall had to have Taravangian locked up because Taravangian believed that it was reasonable to draft a law requiring all citizens below average intelligence commit suicide for the good of Kharbranth.
+Una vez, el dia en que Taravangian resolvió el [[Fabrisan\|acertijo de Fabrisan]], Mrall tubo que encerrarle porque creía que era razonable escribir una ley demandando a todos los ciudadanos con una inteligencia por debajo de la media cometer suicidio para el bien de Kharbranth.[1]
 
 >“*Do you realize that the Eighty’s War between Emul and Tukar has lasted six years, and hasn’t produced nearly this level of desolation? Jah Keved ate itself in a matter of months!*”
-\-Mrall to Taravangian at their arrival to Vedenar[1]
+>\- Mrall a Taravangian después de su llegada a Vedenar[1]
 
-Mrall accompanied Taravangian to [[Vedenar\|Vedenar]] after the [[Veden civil war\|Veden civil war]] where Taravangian gained control of the Veden throne. When [[Szeth\|Szeth]] arrived to confront Taravangian, Mrall had his guards separate Taravangian from the Veden soldiers so Taravangian would not be associated with the Assassin in White. Mrall made excuses, claiming the king was old and overcome with grief. Mrall then brought Taravangian to see [[Highprince\|Highprince]] Valam on his deathbed.
-When the [[Alethi\|Alethi]] discovered [[Urithiru\|Urithiru]], Mrall accompanied Taravangian and other key members of the Diagram as they took up residence in the tower city. On a day of notable brilliance in Urithiru, Mrall had to revise his original restrictions on Taravangian, after [[Adrotagia\|Adrotagia]] realized he had cheated the test. Mrall was later disturbed to see that Taravangian had made changes to the [[Diagram (literature)\|Diagram]].
+Mrall acompañó a Taravangian a [[Vedenar]] donde ganó control del trono. Cuando [[Szeth]] llegó para confrontarle, Mrall hizo que sus guardias separaran a Taravangian de los soldados veden para que no fuera asociado con el Asesino en Blanco. Mrall dió excusas, prolamando que el rey era mayor y había sucumbido a la pena. Luego Mrall llevó Taravangian a ver al [[Alto príncipe\|alto príncipe]] Valam en su lecho de muerte.[1]
+
+Cuando los [[Alezi\|alezi]] descubrieron [[Urithiru]], Mrall acompañó a Taravangian y otros miembros clave del Diagrama cuando tomaron residencia en la ciudad torre.[3] En un día de notable genialidad en Urithiru, Mrall tubo que revisar sus restricciones originales en Taravangian, después de que [[Adrotagia]] se diera cuenta de que había hecho trampa en el test. Más tarde, Mrall quedó perturbado al ver que Taravangian había hecho cambios al [[Diagrama (literatura)\|Diagrama]].[4]
 
 >“*You're being thrown away! After all you've done, Odium casts you aside? At least go to Jah Keved.*”
-\-Mrall to Taravangian before his departure[5]
+>\- Mrall a Taravangian antes de su partida[5]
 
-After [[Dalinar Kholin\|Dalinar Kholin]] did not yield to Odium at the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Mrall questioned the Diagram's accuracy, concerned that it might be flawed. Prior to Taravangian's meeting with Odium, he suggested drafting a change of plan.
-When Taravangian left Urithiru to go with the Coalition’s forces in [[Emul\|Emul]], planning to betray them and be captured, Mrall was greatly saddened. He wept openly as Taravangian prepared to leave, and didn't like that Taravangian was separating himself from the Diagram and disbanding the group. Mrall didn't want to abandon Taravangian to his fate, and felt that Taravangian's life was being thrown away. Taravangian explained his reasoning briefly, and Mrall bid him farewell with a firm handshake and a hug.
-Days before the [[Contest of champions\|Contest of champions]], Mrall was killed by [[Cultivation\|Cultivation's]] agents while protecting Taravangian's family.
+Después de que [[Dalinar Kholin]] no cediera ante Odium en la [[Batalla de la Explanada Thayleña]], Mrall questionó la precisión del Diagrama, preocupado de que puediera tener fallos. Antes del encuentro de Taravangian con Odium, sugirió preparar un posible cambio de planes.[2]
 
-## Relationships
+Cuando Taravangian dejó Urithiru para ir con las fuerzas de la Coalición a [[Emul]], planeando traicionarles y ser capturado, Mrall se entristeció mucho. Lloró abiertamente mientras Taravangian se preparaba para partir, y no le gustó que Taravangian se separara del Diagrama y disolviera el grupo. Mrall no quería abandonarle a su destino, y sentía que la vida de Taravangian estaba siendo tirada por la borda. Taravangian explica su razonamiento brevemente, y Mrall le desea lo mejor con un apretón de manos y un abrazo[5]
+
+Días antes del [[Duelo de campeones\|duelo de campeones]], Mrall fue asesinado por agentes de [[Cultivación]] mientras protegía a la familia de Taravangian.[6]
+
+## Relaciones
+
 ### Taravangian
->“*Do you accept this assessment and these restrictions, Your Majesty?*”
-\-Mrall to Taravangian[1]
 
-Mrall is Taravangian's bodyguard, but the king also considers him one of his closest and most loyal friends. Not only is he close to the King himself, but is the final adjudicator of his daily capacity. He is the one to decide what tasks he would be allowed to do without supervision, based on daily tests and the elderly man's behavior.
+>“*Do you accept this assessment and these restrictions, Your Majesty?*”
+>\- Mrall a Taravangian[1]
+
+Mrall es el guardaespaldas de Taravangian, pero el rey también lo considera uno de sus amigos más cercanos y leales.[2] No solo es cercano al rey mismo, sinó que también es el juez final de su capacidad diaria. Es el encargado de decidir que tareas se le permitirá hacer sin supervisión, basado en los questionarios diarios y el comportamiento del hombre mayor.[1][4]
 
 ### Adrotagia
-Adrotagia trusts Mrall and seems to be his confidant when it comes to Taravangian's state and decisions. They also seem to be friends.
 
-
-
-https://coppermind.net/wiki/Mrall
+Adrotagia confía en Mrall y parece ser su confidente en cuanto a las decisiones sobre Taravangian y su estado. También parece que son amigos.[4]

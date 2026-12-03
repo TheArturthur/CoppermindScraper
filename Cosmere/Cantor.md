@@ -1,337 +1,348 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Cantor**|
+---
+url: "https://es.coppermind.net/wiki/Cantor"
+aliases:
+  - "Cantores"
+  - "Forma artística"
+  - "Forma carnal"
+  - "Forma de guerra"
+  - "Forma de mediación"
+  - "Forma de trabajo"
+  - "Forma diestra"
+  - "Forma esclava"
+  - "Forma gris"
+  - "Parsh"
+  - "Parshmenia"
+  - "Parshmenio"
+  - "Parshmenios"
+---
+|**Cantor **||
 |-|-|
-||
-|**Mundo de origen**|[[Roshar\|Roshar]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Folio_-_Contemporary_Singer_Fashion_color.jpeg]]||
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra\|El ritmo de la guerra]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*The betrayal of spren has brought us here.They gave their Surges to human heirs,But not to those who know them most dear, before us.’Tis no surprise we turned awayUnto the gods we spent our daysAnd to become their molding clay, they changed us.*”
-\-Song of Secrets, 40th Stanza[1]
+>“*Por la traición de los spren aquí estamos. Sus potencias dieron a herederos humanos, y no a quienes los conocían y amaron antes que nosotros. No sorprendió cuando partimos que a los dioses nuestros días dimos para no moldearnos, su arcilla fuimos *”
+>\- Canción de los secretos, estrofa 40[1]
 
+Los **cantores** son la especie sapiente más común y extendida en [[Roshar]].[2][3] Los alezi se refieren a ellos como **parsh**[4] o **parshmenios**,[5] mientras que los [[Iri\|iriali]] se refieren a ellos como los «**dueños**».[6] Son formas de vida nativas rosharianas[7] caracterizadas por su bipedismo, caparazón, gran inteligencia, paradigma sexual tetramorfo y la presencia de una gema corazón que pueden utilizar para crear vínculos simbióticos con los spren, lo que tiene un impacto significativo tanto en su biología como en su cognición. Son seres vivos sapientes altamente sociables capaces de formar estructuras sociales complejas y civilizaciones con instituciones de gran complejidad que definen sus interacciones sociales.
 
-Los **cantores** son la especie sapiente más común y extendida en [[Roshar\|Roshar]]. Los alezi se refieren a ellos como **parsh'** o **parshmenios**. Son formas de vida nativas rosharianas caracterizadas por su bipedismo, caparazón, gran inteligencia, paradigma sexual tetramorfo y la presencia de una gema corazón que pueden utilizar para crear vínculos simbióticos con los spren, lo que tiene un impacto significativo tanto en su biología como en su cognición. Son animales altamente sociales capaces de formar estructuras sociales y civilizaciones complejas, con instituciones de gran complejidad que definen sus interacciones sociales.
-Descienden de los antiguos [[Cantores del alba\|cantores del alba]] que habitaron por primera vez la antigua Roshar antes de la [[Fragmentaci%C3%B3n de Adonalsium\|Fragmentación de Adonalsium]], apareciendo por primera vez tras su creación unos diez mil años antes de la [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]. El nivel de similitud biológica que tienen con sus antepasados no está claro.
-Los cantores preceden a los humanos como habitantes de Roshar. Alrededor del momento de la [[Traici%C3%B3n\|Traición]], muchos de los cantores fueron despojados de su [[Conexi%C3%B3n\|Conexión]] e [[Identidad\|Identidad]], piezas de sus almas arrancadas. Esto hizo a los cantores dóciles y serviciales, por lo que los humanos les llamaron parshmenios y los esclavizaron durante los siguientes milenios. Con la llegada de la [[Tormenta eterna\|Tormenta eterna]], estos cantores fueron sanados y restaurados.
+Descienden de los antiguos [[Cantores del alba\|cantores del alba]] que habitaron por primera vez la antigua Roshar antes de la [[Fragmentación de Adonalsium]], surgieron por primera vez tras su creación unos diez mil años antes de la [[Verdadera Desolación]].[8][7] El nivel de similitud biológica que tienen con sus antepasados no está claro.
 
-## Sumario
-
-1 Etimología y definición. [[#Etimolog.C3.ADa y definici.C3.B3n]] 
-2 Evolución. [[#Evoluci.C3.B3n]] 
-3 Biología y Apariencia. [[#Biolog.C3.ADa y Apariencia]] 
-
-3. [[#Envejecimiento y senectud]] 
-3. [[#Caparaz.C3.B3n]] 
-3. [[#Sistema circulatorio]] 
-3. [[#Endoesqueleto]] 
-3. [[#Epidermis y manchas epid.C3.A9rmicas]] 
-3. [[#Extremidades]] 
-3. [[#Gemas coraz.C3.B3n]] 
-3. [[#Altura]] 
-3. [[#Estructura de la mand.C3.ADbula y los molares]] 
-3. [[#Metabolismo y dieta]] 
-3. [[#Estructura Ocular]] 
-3. [[#Sexos y reproducci.C3.B3n]] 
-
-3. [[#Cruce e introgresi.C3.B3n entre especies]] 
-3. [[#Tetramorfismo sexual]] 
-
-
-3. [[#Aspectos espirituales]] 
-
-
-4 Formas. [[#Formas]] 
-
-4. [[#Formas comunes conocidas]] 
-
-4. [[#Forma gris]] 
-4. [[#Forma carnal]] 
-4. [[#Forma de guerra]] 
-4. [[#Forma de trabajo]] 
-4. [[#Forma diestra]] 
-4. [[#Forma de mediaci.C3.B3n]] 
-4. [[#Forma sabia]] 
-4. [[#Forma art.C3.ADstica]] 
-
-
-4. [[#Formas de poder]] 
-
-
-5 Forma esclava. [[#Forma esclava]] 
-
-5. [[#Explotaci.C3.B3n]] 
-
-
-6 Ritmos. [[#Ritmos]] 
-7 Historia. [[#Historia]] 
-
-7. [[#Creaci.C3.B3n]] 
-7. [[#Los Cantores del Alba]] 
-7. [[#Los Fusionados]] 
-7. [[#Los parsh]] 
-7. [[#Los oyentes]] 
-7. [[#Los nuevos cantores]] 
-
-
-8 Grupos de cantores conocidos. [[#Grupos de cantores conocidos]] 
-9 Curiosidades. [[#Curiosidades]] 
-10 Notas. [[#Notas]] 
-
+Los cantores preceden a los humanos como habitantes de Roshar.[7] Alrededor del momento de la [[Traición]],[9] muchos de los cantores fueron despojados de su [[Conexión]] e [[Identidad]], piezas de sus almas arrancadas.[10] Esto hizo a los cantores dóciles y serviciales, por lo que los humanos los llamaron parshmenios y los esclavizaron durante los siguientes milenios.[11] Con la llegada de la [[Tormenta eterna\|tormenta eterna]], estos cantores fueron sanados y restaurados.[10]
 
 ## Etimología y definición
-*Cantor* y *oyente* son las traducciones de cómo se llaman a sí mismos los cantores en sus respectivas lenguas, [[Canto del alba\|canto del alba]] y *Oyente*, ambas de la familia lingüística alborea. *Cantor* técnicamente no se refiere a toda la especie, siendo el nombre de la especie actualmente desconocido. *Oyente* se refiere específicamente a los cantores que, en algún momento anterior a la [[Traici%C3%B3n\|Traición]], se apartaron de Odium y abandonaron sus formas [[Regio\|Regias]] y eligieron asentarse en las [[Llanuras Quebradas\|Llanuras Quebradas]].
-Etimológicamente, *Cantor* se refiere a su canto de los Ritmos de Roshar, y es probable que derive de *Cantor del Alba*.
+
+*Cantor* y *oyente* son las traducciones de cómo se llaman a sí mismos los cantores en sus respectivas lenguas, [[Canto del alba\|canto del alba]] y *oyente*, ambas de la familia lingüística alborea.[12] *Cantor* técnicamente no se refiere a toda la especie, siendo el nombre de la especie actualmente desconocido.[13][14] *Oyente* se refiere específicamente a los cantores que, en algún momento anterior a la [[Traición]], se apartaron de Odium y abandonaron sus formas [[Regio\|Regias]] y eligieron asentarse en las [[Llanuras Quebradas]].[15]
+
+Etimológicamente, *cantor* se refiere a su canto de los ritmos de Roshar,[16] y es probable que derive de *cantor del alba*.
+
+Para los alezi, son conocidos como los *parshendi*, que se traduce como *parshmenios que pueden pensar*, en referencia a su alta capacidad cognitiva en comparación con los que están en [[Forma esclava\|forma esclava]], mantenidos como siervos por los humanos.[17]
 
 ## Evolución
-Los cantores no evolucionaron de forma natural, sino que fueron creados intencionadamente por [[Adonalsium\|Adonalsium]] algún tiempo antes de su Fragmentación. Se desconoce en qué medida difieren los cantores modernos de sus antepasados.
-Fueron creados como parte esencial del ecosistema roshariano, aunque se desconoce el efecto que tuvieron. También fueron creados intencionadamente para poder reproducirse con los humanos.
+
+Los cantores no evolucionaron de forma natural, sino que fueron creados intencionadamente por [[Adonalsium]] algún tiempo antes de su Fragmentación.[18] Se desconoce en qué medida difieren los cantores modernos de sus antepasados.
+
+Fueron creados como parte esencial del ecosistema roshariano, aunque se desconoce el efecto que tuvieron.[8] También fueron creados intencionadamente para poder reproducirse con los humanos.[19]
 
 ## Biología y Apariencia
-  Una mujeren cantora
+
+![[attachments/250px-Call_to_Adventure_-_Willshaper.png|Una mujeren cantora]] 
 Los cantores son humanoides, pero no totalmente similares al *Homo sapiens*, ya que difieren en varios aspectos notables.
+
 Son bípedos y poseen un foramen magnum en la base del cráneo; también tienen un gran espacio intracraneal, comparable al del *Homo sapiens*. Esto, junto con un cerebro presumiblemente bien desarrollado, les confiere una gran capacidad cognitiva. No está claro si poseen una cresta supraorbital prominente. Tienen una protuberancia nasal muy similar a la de los humanos.
-Tienen mayor resistencia al frío que los humanos.
+
+Su resistencia a temperaturas extremas es mayor que la de los humanos.[20][21]
 
 ### Envejecimiento y senectud
-Aparte de su piel policromática, los cantores tiene otros rasgos que los diferencian de los humanos. Crecen a un ritmo más rápido que los humanos, pero tienen una esperanza de vida media más corta. En la cultura [[Oyente\|oyente]], [[Venli\|Venli]] empezó a aprender sobre cantar como una guardiana de las canciones a los tres años de edad y se le consideró adulta a los diez.
-El blanqueamiento de su marmoleo epidérmico en los bordes es un signo de edad y senescencia. Además, los cantores ancianos pueden experimentar deterioro cognitivo, pérdida de memoria y dificultad para desarrollar nuevos recuerdos. La forma gris experimenta una rápida degradación de las facultades mentales a medida que se envejece, los niños cantores nacen con forma gris y no experimentan los trastornos cognitivos normales de la forma gris en los cantantes adultos. Hacia los siete u ocho años rosharianos, el deterioro cognitivo comienza a manifestarse, obligando a los jóvenes cantores a adoptar una forma diferente.
+
+Aparte de su piel policromática, los cantores tiene otros rasgos que los diferencian de los humanos. Crecen a un ritmo más rápido que los humanos, pero tienen una esperanza de vida media más corta.[22][23] En la cultura [[Oyente\|oyente]], [[Venli]] empezó a aprender sobre el canto como una guardiana de las canciones a los tres años de edad y se la consideró adulta a los diez.[23]
+
+El blanqueamiento de las vetas epidérmicas en los bordes es un signo de edad y senescencia.[24] Además, los cantores ancianos pueden experimentar deterioro cognitivo, pérdida de memoria y dificultad para desarrollar nuevos recuerdos.[15] La forma gris experimenta una rápida degradación de las facultades mentales a medida que se envejece, los niños cantores nacen con forma gris y no experimentan los trastornos cognitivos normales de la forma gris en los cantores adultos. Hacia los siete u ocho años rosharianos, el deterioro cognitivo comienza a manifestarse, obligando a los jóvenes cantores a adoptar una forma diferente.[25][26]
 
 ### Caparazón
-Sus cuerpos tienen caparazones de color rojo anaranjado que crecen sobre varias partes de su cuerpo; dónde y cuánto depende de la forma que tenga el cantor en ese momento, pero normalmente cubren el cráneo y las extremidades superiores. El caparazón está sujeto al cuerpo por una serie de ligamentos azules, lo que sugiere la ausencia de epidermis bajo el caparazón.
-La cantidad de caparazón y dónde se forma depende de la forma del cantor, por ejemplo, en forma de guerra se manifiesta como una armadura que recubre todo el cuerpo; esta armadura está diseñada no sólo para ofrecer mayor protección al cantor, sino también para atrapar el aire y empujarlo hacia arriba para enfriarlo. Por otro lado, la forma diestra carece por completo de caparazón.
+
+Sus cuerpos tienen caparazones de color rojo anaranjado que crecen sobre varias partes de su cuerpo; dónde y cuánto depende de la forma que tenga el cantor en ese momento, pero normalmente cubren el cráneo y las extremidades superiores.[27] El caparazón está sujeto al cuerpo por una serie de ligamentos azules, lo que sugiere la ausencia de epidermis bajo el caparazón.[28]
+
+La cantidad de caparazón y dónde se forma depende de la forma del cantor, por ejemplo, en forma de guerra se manifiesta como una armadura que recubre todo el cuerpo; esta armadura está diseñada no solo para ofrecer mayor protección al cantor, sino también para atrapar el aire y empujarlo hacia arriba para enfriarlo.[29] Por otro lado, la forma diestra carece por completo de caparazón.[30][15]
 
 ### Sistema circulatorio
-Los cantores tienen sangre de color naranja. Poseen un corazón que bombea sangre a través de su cuerpo en un sistema circulatorio cerrado.{cite}}
+
+Los cantores tienen sangre de color naranja.[31] Poseen un corazón que bombea sangre a través de su cuerpo en un sistema circulatorio cerrado.[7][32]*[Falta cita]*
 
 ### Endoesqueleto
-Su endoesqueleto está formado por huesos de color rojo. Se sabe que poseen un esternón, que está fusionado con su gema corazón. Dentro del hueso hay una sustancia blanca parecida a la médula.
+
+Su endoesqueleto está formado por huesos de color rojo.[28][33][34] Se sabe que poseen un esternón, que está fusionado con su gema corazón.[35] Dentro del hueso hay una sustancia blanca parecida a la médula.[36]
 
 ### Epidermis y manchas epidérmicas
-El signo más evidente de su naturaleza no humana es la epidermis, que está cubierta de manchas, remolinos de varios colores: rojo, negro o blanco. La mayoría de los cantores tienen epidermis dicromáticas, rojinegras o rojiblancas; estos jaspeados pueden manifestarse de diversas maneras, tanto en forma de delicados remolinos como de grandes patrones barridos por el viento. Hay cantores cuya piel es tricromática, pero son extremadamente raros en relación con el fenotipo dicromático. El blanqueamiento del color en los bordes es un signo de edad y senectud. Su pelo suele ser anaranjado o rojo, colores que no parecen darse de forma natural en los humanos rosharianos, salvo en aquellos con una mezcla genética parcial con los cantores. Existe una relación entre el color del pelo de los cantores y el color de su marmoleado.
+
+El signo más evidente de su naturaleza no humana es la epidermis, que está cubierta de manchas, remolinos de varios colores: rojo, negro o blanco.[30] La mayoría de los cantores tienen epidermis dicromáticas, rojinegras o rojiblancas; estos jaspeados pueden manifestarse de diversas maneras, tanto en forma de delicados remolinos como de grandes patrones como barridos por el viento.[35][37] Hay cantores cuya piel es tricromática, pero son extremadamente raros en relación con el fenotipo dicromático.[2][38] El blanqueamiento del color en los bordes es un signo de edad y senectud.[24] Su pelo suele ser anaranjado o rojo, colores que no parecen darse de forma natural en los humanos rosharianos, salvo en aquellos con una mezcla genética parcial con los cantores.[39][40] Existe una relación entre el color del pelo de los cantores y el color de su marmoleado.[41]
 
 ### Extremidades
+
 Poseen cuatro extremidades, compuestas por dos superiores y dos inferiores. Sus extremidades superiores terminan en manos de cinco dedos, y sus extremidades inferiores terminan en pies de cinco dedos.
 
 ### Gemas corazón
-Como muchas especies locales de la biosfera roshariana, los cantores poseen [[Gema coraz%C3%B3n\|gemas corazón]], aunque los suyos tienen una coloración blanca turbia, y están fusionados a su esternón y crecen en él. Estas gemas corazón les permiten vincularse con spren, lo que les deja cambiar sus **formas**, modificando su apariencia y algunas facultades mentales. Debido a sus gemas corazón, los cantores no pierden [[Luces\|luz]] como los humanos.
-La gema corazón se forma debido al funcionamiento químico interno del cuerpo, que utiliza los nutrientes y las sustancias químicas presentes en el crem para formarla.
+
+Como muchas especies locales de la biosfera roshariana, los cantores poseen [[Gema corazón\|gemas corazón]], aunque los suyos tienen una coloración blanca turbia, y están fusionadas a su esternón y crecen en él.[35][36] Estas gemas corazón les permiten vincularse con spren, lo que les deja cambiar sus **formas**, modificando su apariencia y algunas facultades mentales.[30] Debido a sus gemas corazón, los cantores no pierden [[Luces\|luz]] como los humanos.[42]
+
+La gema corazón se forma debido al funcionamiento químico interno del cuerpo, que utiliza los nutrientes y las sustancias químicas presentes en el crem para formarla.[43][44]
 
 ### Altura
-Debido a la gravedad relativamente baja de Roshar, son relativamente altos en comparación con los humanos de otros planetas, con una media de más de 1,83 metros. Su altura varía entre formas, con algunas como la forma de guerra más altas y más voluminosas que otras formas, y con la forma emisaria siendo incluso más alta que la forma de guerra y los humanos alezi. 
+
+Debido a la gravedad relativamente baja de Roshar, son relativamente altos en comparación con los humanos de otros planetas, con una media de más de 1,80 metros. Su altura varía entre formas, con algunas, como la forma de guerra, más altas y más voluminosas que otras formas,[45][25] y con la forma emisaria siendo incluso más alta que la forma de guerra y los humanos alezi. [45][25][42][40][46][35]
 
 ### Estructura de la mandíbula y los molares
-Sus dientes están construidos de manera diferente a los dientes humanos; sus molares traseros les permiten masticar a través de caparazones, su fórmula dental es desconocida, pero es probable divergente de la fórmula dental del *homo sapiens*. Su capacidad para triturar caparazones se ve favorecida por una estructura mandibular divergente, con varios huesos no presentes en las mandíbulas humanas, situados cerca de la parte posterior de la estructura.
+
+Sus dientes están construidos de manera diferente a los dientes humanos; sus molares traseros les permiten masticar y romper caparazones, su fórmula dental es desconocida, pero es probable que diverja de la fórmula dental del *Homo sapiens*.[47][39] Su capacidad para triturar caparazones se ve favorecida por una estructura mandibular divergente, con varios huesos no presentes en las mandíbulas humanas, situados cerca de la parte posterior de la estructura.[48]
 
 ### Metabolismo y dieta
-Su metabolismo está orientado a metabolizar los caparazones, que su estructura mandibular les ayuda a triturar, lo que les permite aprovechar mejor la fauna local.
-Los cantores pueden beber crem sin caer enfermos.
+
+Su metabolismo está orientado a metabolizar los caparazones, que su estructura mandibular les ayuda a triturar, lo que les permite aprovechar mejor la fauna local.[47]
+
+Los cantores pueden beber crem sin caer enfermos.[49]
 
 ### Estructura Ocular
-Tienen dos ojos situados en cavidades orbitales. Son diferentes a los ojos del *homo sapiens* - con escleróticas negras y sin iris visible, dándoles una apariencia completamente negra.
+
+Tienen dos ojos situados en cavidades orbitales.*[Falta cita]* Son diferentes a los ojos de los humanos - con escleróticas negras y sin iris visible, dándoles una apariencia completamente negra o negra-grisacea.[50][51] Son capaces de llorar durante periodos de gran emoción.[52][53]
 
 ### Sexos y reproducción
-Los cantores poseen cuatro sexos diferentes; hombre y mujer, que son capaces de reproducirse, y sus variedades castradas, **hombren** y **mujeren**.  El sexo de los cantores cambia entre hombre y hombren, o mujer y mujeren, cuando cambian de formas; la gran mayoría de las formas son o mujeren u hombren. Como tal, la mayoría de los cantores son asexuales la gran mayoría del tiempo. Usualmente los cantores se identifican como uno de esos cuatro géneros, aunque algunos se identifican con un género no cuaternario y la cultura cantora reconoce al menos un género no cuaternnario.
-Los cantores no pueden cambiar entre macho y hembra u hombren y mujeren por medios biológicos, aunque es posible hacerlo por medios Investidos. Su sistema de determinación del sexo es desconocido, y a raíz de la incapacidad de cambiar entre macho y hembra, en última instancia, decide entre dos sexos, a pesar de su tetramorfismo.
+
+Los cantores poseen cuatro sexos diferentes; hombre y mujer, que son capaces de reproducirse, y sus variedades castradas, **hombren** y **mujeren**. [30] El sexo de los cantores cambia entre hombre y hombren, o mujer y mujeren, cuando cambian de formas; la gran mayoría de las formas son o mujeren u hombren. Como tal, la mayoría de los cantores son asexuales la gran mayoría del tiempo.[54][55] Usualmente los cantores se identifican como uno de esos cuatro géneros, aunque algunos se identifican con un género no cuaternario y la cultura cantora reconoce al menos un género no cuaternnario.[56]
+
+Los cantores no pueden cambiar entre hombre y mujer u hombren y mujeren por medios biológicos, aunque es posible hacerlo por medios Investidos.[57] Su sistema de determinación del sexo es desconocido, y a raíz de la incapacidad de cambiar entre hombre y mujer, en última instancia, decide entre dos sexos, a pesar de su tetramorfismo.[48][39]
 
 #### Cruce e introgresión entre especies
-A pesar de estas diferencias genotípicas y fenotípicas, cantores y humanos son capaces de cruzarse; los herdazianos y los unkalakis son ejemplos notables de etnias humanas con ancestros cantores, aunque experimentaron un alto grado de introgresión. Esta ascendencia es el origen de las uñas de piedra de los herdazianos, así como de los dientes masticadores de caparazones y el pelo pelirrojo de los unkalakis. Como resultado de su ascendencia cantora, los herdazianos y los unkalakis también son más propensos a identificarse como asexuales. Se desconoce si actualmente hay personas con ascendencia humana y cantora que se identifiquen como cantores.
-No comparten un ancestro común, aunque pueden cruzarse debido a la similar Intención que hay detrás de su creación.
+
+A pesar de estas diferencias genotípicas y fenotípicas, cantores y humanos son capaces de cruzarse; los herdazianos y los unkalaki son ejemplos notables de etnias humanas con ancestros cantores, aunque experimentaron un alto grado de introgresión. Esta ascendencia es el origen de las uñas de piedra de los herdazianos, así como de los dientes masticadores de caparazones y el pelo pelirrojo de los unkalaki.[48][39] Como resultado de su ascendencia cantora, los herdazianos y los unkalaki también son más propensos a identificarse como asexuales.[54] Se desconoce si actualmente hay personas con ascendencia humana y cantora que se identifiquen como cantores.
+
+No comparten un ancestro común, aunque pueden cruzarse debido a la similar Intención que hay detrás de su creación.[48][19]
 
 #### Tetramorfismo sexual
-El tetramorfismo sexual es mínimo en las formas asexuales, lo suficiente como para que sea fácil identificar erróneamente el sexo de un cantor. La presencia de vello facial en cantores masculinos y mujeresen es una marca de dimorfismo sexual presente en formas hombren y mujeren. Las mujeres, especialmente las de forma carnal, tienen pechos prominentes que son menos notables en las de forma femenina.
+
+El tetramorfismo sexual es mínimo en las formas asexuales, lo suficiente como para que sea fácil identificar erróneamente el sexo de un cantor.*[Falta cita]* La presencia de vello facial en cantores hombre y hombren es una marca de dimorfismo sexual presente entre formas hombren y mujeren.*[Falta cita]* Las mujeres, especialmente las de forma carnal, tienen pechos prominentes que son menos notables en las de forma mujeren.[30]
 
 ### Aspectos espirituales
-A pesar de estas diferencias biológicas, los cantores son como los humanos en muchos aspectos [[Reino Espiritual\|Espirituales]]. Como los humanos, pueden recibir bendiciones y maldiciones de la [[Vigilante Nocturna\|Vigilante Nocturna]]. También pueden vincular a [[Spren\|spren]] para obtener poderes [[Caballeros Radiantes\|Radiantes]], aunque la mayoría de los spren no están dispuestos a establecer este tipo de vínculo. Los cantores pueden ver la realidad de los spren más de cerca que un humano.
+
+A pesar de estas diferencias biológicas, los cantores son como los humanos en muchos aspectos [[Reino Espiritual\|Espirituales]]. Como los humanos, pueden recibir bendiciones y maldiciones de la [[Vigilante Nocturna]].[58] También pueden vincular a [[Spren\|spren]] para obtener poderes [[Caballeros Radiantes\|Radiantes]], aunque la mayoría de los spren no están dispuestos a establecer este tipo de vínculo.[59] Los cantores pueden ver la realidad de los spren más de cerca que un humano.[60][61]
 
 ## Formas
-  Una mujeren cantora
-Vinculandose a diferentes [[Spren\|spren]] en la [[Alta tormenta\|alta tormenta]] o en la [[Tormenta eterna\|Tormenta eterna]], los cantores son capaces de cambiar su **forma**, conduciendo a diferentes apariencias, capacidades e incluso estado mental, así como cambiando sutilmente su [[Reino Espiritual\|aspecto Espiritual]]. Es posible que las formas también alteren la [[Identidad\|Identidad]]. Las nuevas formas vienen con un nivel de entendimiento instintivo. ​ Los cantores pueden mantener su forma indefinidamente, sin necesidad de reabastecerse de [[Luz tormentosa\|luz tormentosa]] o [[Luz del vac%C3%ADo\|luz del vacío]], y pueden usar las habilidades concedidas por la forma sin necesidad de combustible adicional. Pueden existir nuevas formas. Algunas cosas pueden detener a un cantor de cambiar de forma, como una [[Armadura esquirlada\|armadura esquirlada]].
-Las formas son especializaciones, y conducen al cantor hacia un objetivo particular; por ejemplo, la forma de guerra concede armadura y fuerza aumentada, haciéndola apropiada para el combate, mientras que la forma diestra concede destreza, haciéndola apropiada para tareas delicadas.También hay formas más específicas, como la forma artística para empeños creativos, o la forma carnal para la cría. Menos la forma gris, cada forma está asociada a un tipo específico de spren. Ordinariamente, el spren que el cantor vincule (y por tanto la forma que tome) depende de su mentalidad durante la alta tormenta. Sin embargo, capturar a un spren en una gema y traerlo a la alta tormenta, asegura que una forma específica será elegida. Vincularse a un spren [[Sja-anat\|corrrupto]] dará diferentes resultados.
-Cuando se cambia la forma, el cantor puede no escuchar ciertos ritmos temporalmente, o escuchar tonos puros.
-La [[Hemalurgia\|Hemalurgia]] podría ser usada para replicar la transformación de las formas.
-Los [[Oyente\|oyentes]] recontaron muchas formas comunes en la [[Canci%C3%B3n de las clasificaciones\|Canción de las clasificaciones]]; también tienen canciones que hablan de [[Regio\|formas de poder]]: la [[Canci%C3%B3n de los secretos\|Canción de los secretos]] y la [[Canci%C3%B3n de los vientos\|Canción de los vientos]].
+
+![[attachments/250px-Parshendi_by_Javier_Corpas.png|Una mujeren cantora]] 
+Vinculandose a diferentes [[Spren\|spren]] en la [[Alta tormenta\|alta tormenta]] o en la [[Tormenta eterna\|tormenta eterna]], los cantores son capaces de cambiar su **forma**, conduciendo a diferentes apariencias, capacidades e incluso estado mental, así como cambiando sutilmente su [[Reino Espiritual\|aspecto Espiritual]].[62][63] Es posible que las formas también alteren la [[Identidad]].[64] Las nuevas formas vienen con un nivel de entendimiento instintivo.[29] ​ Los cantores pueden mantener su forma indefinidamente, sin necesidad de reabastecerse de [[Luz tormentosa\|luz tormentosa]] o [[Luz del vacío\|luz del vacío]], y pueden usar las habilidades concedidas por la forma sin necesidad de combustible adicional.[65] Pueden existir nuevas formas.[66] Algunas cosas pueden evitar que un cantor cambie de forma, como una [[Armadura esquirlada\|armadura esquirlada]].[67]
+
+Las formas son especializaciones, y conducen al cantor hacia un objetivo particular; por ejemplo, la forma de guerra concede armadura y fuerza aumentada, haciéndola apropiada para el combate, mientras que la forma diestra concede destreza, haciéndola apropiada para tareas delicadas.[68][30] También hay formas más específicas, como la forma artística para empeños creativos, o la forma carnal para la cría.[30] Menos la forma gris, cada forma está asociada a un tipo específico de spren.[15] Ordinariamente, el spren que el cantor vincule (y por tanto la forma que tome) depende de su mentalidad durante la alta tormenta. Sin embargo, capturar a un spren en una gema y traerlo a la alta tormenta, asegura que una forma específica será elegida.[62] Vincularse a un spren [[Sja-anat\|corrrupto]] dará diferentes resultados.[69]
+
+Cuando se cambia la forma, el cantor puede no escuchar ciertos ritmos temporalmente, o escuchar tonos puros.[62][25]
+
+La [[Hemalurgia]] podría ser usada para replicar la transformación de las formas.[70] El [[Vínculo Nahel\|vínculo Nahel]] permite que los cantores conserven su sentido de sí mismos independientemente de la forma que adopten.[71]
+
+Los [[Oyente\|oyentes]] recontaron muchas formas comunes en la [[Canción de las clasificaciones]]; también tienen canciones que hablan de [[Regio\|formas de poder]]: la *[[Canción de los secretos]]* y la *[[Canción de los vientos]]*.
 
 ### Formas comunes conocidas
-Estas formas se mencionan en la [[Canci%C3%B3n de las clasificaciones\|Canción de las clasificaciones]] oyente. Tras la [[Traici%C3%B3n\|Traición]] y antes de la [[Verdadera Desolaci%C3%B3n\|Verdadera Desolación]], cuando los únicos cantores que podían pensar claramente eran los [[Oyente\|oyentes]], éstos solo descubrieron cinco formas: forma gris, forma carnal, forma de guerra, forma de trabajo, y la forma diestra. Cuando la [[Tormenta eterna\|Tormenta eterna]] llegó y curó a los otros cantores, éstos tenían estas formas y otras formas comunes que los oyentes no podían reproducir, como la forma artística y la forma sabia, y tenían una "docena" de opciones.
+
+Estas formas se mencionan en la *[[Canción de las clasificaciones]]* oyente. Tras la [[Traición]] y antes de la [[Verdadera Desolación]], cuando los únicos cantores que podían pensar claramente eran los [[Oyente\|oyentes]], estos solo descubrieron cinco formas: forma gris, forma carnal, forma de guerra, forma de trabajo, y la forma diestra. Cuando la [[Tormenta eterna\|tormenta eterna]] llegó y curó a los otros cantores, estos tenían estas formas y otras formas comunes que los oyentes no podían reproducir, como la forma artística y la forma sabia, y tenían una «docena» de opciones.[72]
 
 #### Forma gris
- 
->“* Dullform dread, with the mind most lost.The lowest, and one not bright.To find this form, one needs banish cost.It finds you and brings you to blight.*”
-\- final stanza of the Song of Listing[63]
 
+![[attachments/200px-Dullform_by_Marie_Seeberger.jpg|]] 
 
-La forma gris ocurre cuando un cantor vincula a un [[Spren\|spren]] incorrecto, o un spren que no otorga ninguna otra forma. Es físicamente similar a la "forma esclava" de los parhsmenios, hasta el punto de que un cantor en forma gris puede pasar fácilemente por uno. También es mentalmente limitante; aquéllos en forma gris encuentran difícil pensar, como si estuvieran medio dormidos, y les cuesta más escuchar los [[Ritmo\|ritmos]].
-La forma gris fue una de las dos formas con las que la [[%C3%9Altima Legi%C3%B3n\|Última Legión]] se quedó tras separarse del resto de los cantores, junto con la forma carnal. Fue mayoritariamente abandonada según se fueron descubriendo otras formas. Sin embargo, los espías [[Oyentes\|oyentes]] siguieron usándola cuando se infiltraron en los campamentos de guerra humanos, gracias a su similitud con la forma esclava.
-Los niños cantores nacen con la forma gris, aunque para ellos, es más vibrante y menos nublosa; una propiedad que se pierde con la edad. Los oyentes llaman a este subtipo de la forma gris "forma infantil". Necesitan adoptar otra forma alrededor de los siete u ocho años.
+>“*Temida forma gris, mente sin presencia. La más baja, y sin inteligencia.  Al hallar esta forma, el precio se olvida. Te encuentra y te trae la ruina. *”
+>\- Estrofa final de la Canción de las clasificaciones[73]
 
+La forma gris ocurre cuando un cantor vincula a un [[Spren\|spren]] incorrecto, o un spren que no otorga ninguna otra forma.[15] Es físicamente similar a la «forma esclava» de los parhsmenios, hasta el punto de que un cantor en forma gris puede hacerse pasar fácilmente por uno.[68] Hay algunas diferencias sutiles, no obstante, como que los cantores en forma gris son ligeramente más altos.[15] También es mentalmente limitante; aquellos en forma gris encuentran difícil pensar, como si estuvieran medio dormidos, y les cuesta más escuchar los [[Ritmo\|ritmos]].[30][27] Sin embargo, no están tan limitados mentalmente como los cantores en forma esclava.[15]
 
+La forma gris fue una de las dos formas con las que la [[Última Legión]] se quedó tras separarse del resto de los cantores, junto con la forma carnal. Fue mayoritariamente abandonada según se fueron descubriendo otras formas. Sin embargo, los espías [[Oyentes\|oyentes]] siguieron usándola cuando se infiltraron en los campamentos de guerra humanos, gracias a su similitud con la forma esclava.[30][15] A pesar de la connotación negativa de su nombre, la forma gris induce un estado protector que optimiza la supervivencia, conservando energía para las funciones más básicas del cuerpo.[74]
+
+Los niños cantores nacen con la forma gris, aunque para ellos, es más vibrante y menos turbia; una propiedad que se pierde con la edad.[25] Los oyentes llaman a este subtipo de la forma gris "forma infantil".[26] Necesitan adoptar otra forma alrededor de los siete u ocho años.[25]
 
 #### Forma carnal
- 
->“* Mateform meek, for love to share,Given to life, it brings us joy.To find this form, one must care.True empathy, one must employ.*”
-\- 5th stanza of the Song of Listing[64]
 
+![[attachments/200px-Mateform_by_Marie_Seeberger.jpg|]] 
 
-La forma carnal la usan los cantores para reproducirse; aunque las otras formas son capaces de tener descendencia, la forma carnal es la que más se especializa para ese propósito. En mujeres cantoras, entrar en la forma carnal aumenta el tamaño de sus pechos; se desconoce el efecto físico que tiene en hombres cantores. Mentalmente, la forma carnal provoca un comportamiento irresponsable de los cantores, así como una distracción en favor del objetivo primario de la forma; las formas carnales a veces ignoran sus tareas asignadas, o hacen cosas que están expresamente prohibidas, sin darse cuenta del problema que supone. Sin embargo, algunos cantores son capaces de contenerse mientras están en forma carnal, aunque esto conlleva una disciplina mental fuerte. Los cantores en forma carnal están vinculados a [[/wiki/Spren#Vidaspren]].
-Fue una de las formas originales que la [[%C3%9Altima Legi%C3%B3n\|Última Legión]] tuvo tras abandonar las formas [[Regios\|Regias]], junto con la forma gris. En el presente, la mayoría de los cantores la asumen solo transicionalmente, cuando quieren intentar tener descendencia, aunque hay algunos que la mantienen en todo momento.
+>“*Forma carnal mansa, para compartir el amor, dada a la vida, nos trae furor.  Para encontrar esta forma, hay que preocuparse. La verdadera empatía debe emplearse *”
+>\- Estrofa 5, Canción de las clasificaciones[75]
 
+La forma carnal la usan los cantores para reproducirse; aunque la mayoría de las otras formas son capaces de tener descendencia,[74] la forma carnal es la que más se especializa para ese propósito.[54] En mujeres cantoras, entrar en la forma carnal aumenta el tamaño de sus pechos; se desconoce el efecto físico que tiene en hombres cantores.[76] La forma carnal dirige la energía del cuerpo hacia la producción de hormonas.[74] Mentalmente, la forma carnal provoca un comportamiento irresponsable de los cantores, así como una distracción en favor del objetivo primario de la forma; las formas carnales a veces ignoran sus tareas asignadas, o hacen cosas que están expresamente prohibidas, sin darse cuenta del problema que supone.[30] Sin embargo, algunos cantores son capaces de contenerse mientras están en forma carnal, aunque esto conlleva una disciplina mental fuerte.[15] Un cantor puede adoptar la forma carnal vinculándose a un vidaspren y dedicándose a su deseo de dar y recibir intimidad emocional.[74]
 
+Fue una de las formas originales que la [[Última Legión]] tuvo tras abandonar las formas [[Regios\|Regias]], junto con la forma gris. En el presente, la mayoría de los cantores la asumen solo transicionalmente, cuando quieren intentar tener descendencia, aunque hay algunos que la mantienen en todo momento.[15]
 
 #### Forma de guerra
- 
->“* Warform is worn for battle and reign,Claimed by the gods, given to kill.Unknown, unseen, but vital to gain.It comes to those with the will.*”
-\- 15th stanza of the Song of Listing[65]
 
+![[attachments/200px-Warform_by_Marie_Seeberger.jpg|]] 
 
+>“*Forma de guerra para batallar y gobernar, reclamada por los dioses, dada para matar.  Desconocida, invisible,pero vital para ganar. Viene a quienes poseen la voluntad. *”
+>\- Estrofa 15 de la Canción de las clasificaciones[77]
 
-La forma de guerra otorga a los oyentes un caparazón similar a una armadura, y los hace más altos y voluminosos que otras formas. La armadura caparazón está diseñada para atrapar aire y empujarlo hacia dentro para refrescar al cantor. Les garantiza fuerza muy incrementada; un cantor en forma de guerra puede saltar sobre un abismo de las [[Llanuras Quebradas\|Llanuras Quebradas]] con carrerilla. Aumenta mucho su aguante, permitiéndoles correr durante horas sin esfuerzo. También hace más grave su voz. De todas las formas conocidas por los oyentes, la forma de guerra es la que requiere más comida, pero también es la más duradera, y se cura más rápido de lo que lo harían en cualquier otra forma. Mentalmente, la forma de guerra tiene menos impacto que la mayoría de las otras formas; hace a uno más pragmático y propenso a la violencia. También obstaculiza severamente la habilidad artística, y no está bien equipada para manejar las abstracciones. Los cantores en forma de guerra están vinculados a [[/wiki/Spren#Dolorspren]].
-Los primeros oyentes en conseguir la forma de guerra escucharon el tono puro de Honor.
+La forma de guerra otorga a los oyentes un caparazón similar a una armadura, y los hace más altos y voluminosos que otras formas.[45][25] La armadura caparazón está diseñada para atrapar aire y empujarlo hacia dentro para refrescar al cantor.[29] Les garantiza fuerza muy incrementada; un cantor en forma de guerra puede saltar sobre un abismo de las [[Llanuras Quebradas]] con carrerilla.[62] Aumenta mucho su aguante, permitiéndoles correr durante horas sin esfuerzo.[29] También hace más grave su voz.[25] De todas las formas conocidas por los oyentes, la forma de guerra es la que requiere más comida, pero también es la más duradera, y se cura más rápido de lo que lo harían en cualquier otra forma.[15][29]
 
+Mentalmente, la forma de guerra tiene menos impacto que la mayoría de las otras formas; hace a uno más pragmático y propenso a la violencia, así como a seguir órdenes.[30][78][71] Fomenta el pragmatismo y disminuye la capacidad de pensar de forma abstracta.[74] También obstaculiza severamente la habilidad artística, y no está bien equipada para manejar las abstracciones.[30] Los cantores en forma de guerra están vinculados a [[Spren\|dolorspren]].[25]
+
+Los primeros oyentes en conseguir la forma de guerra escucharon el tono puro de Honor.[25]
 
 #### Forma de trabajo
- 
->“* Workform worn for strength and care.Whispering spren breathe at your ear.Seek first this form, its mysteries to bear.Found here is freedom from fear.*”
-\- 19th stanza of the Song of Listing[67]
 
+![[attachments/200px-Workform_by_Marie_Seeberger.jpg|]] 
 
-La forma de trabajo dota de un aumento de fuerza, aunque le falta la armadura; los cantores con esta forma son más bien ágiles y fuertes. Es más adecuada para la mano de obra, y la mayoría de los trabajadores la usan; sin embargo, a veces se usa para pelear. Los cantores en esta forma tienen caparazón en forma de crestas a lo largo de la parte trasera de la mano, y carecen de él en el resto del cuerpo. También son bastante resistentes al frío. En este forma, los cantores son más obedientes, y tienen más dificultad para cometer actos violentos, forzándoles a encontrar soluciones pacíficas a diferentes problemas. También se le considera más flexible que la forma de guerra. Los cantores en forma de trabajo están vinculados a [[/wiki/Spren#Gravitacionspren]].
-Los primeros oyentes que consiguieron esta forma escucharon el tono puro de Cultivación.
+>“*Forma de trabajo para la fuerza y lo medido, susurrantes spren respiran en tu oído.  Busca esta forma, y sus misterios escondidos. Aquí se encuentra la libertad del miedo. *”
+>\- Estrofa 19 de la Canción de las clasificaciones[79]
 
+La forma de trabajo dota de un aumento de fuerza, aunque le falta la armadura; los cantores con esta forma son más bien ágiles y fuertes. Es más adecuada para la mano de obra, y la mayoría de los trabajadores la usan; sin embargo, a veces se usa para pelear.[30][80] Los cantores en esta forma tienen caparazón en forma de crestas a lo largo de la parte trasera de la mano, y carecen de él en el resto del cuerpo.[24] También son bastante resistentes al frío.[25] En este forma, los cantores son más obedientes, y tienen más dificultad para cometer actos violentos, forzándolos a encontrar soluciones pacíficas a diferentes problemas.[30][78] También se la considera más flexible que la forma de guerra.[81] Los cantores en forma de trabajo están vinculados a [[Spren\|gravitacionspren]].[46]
+
+Los primeros oyentes que consiguieron esta forma escucharon el tono puro de Cultivación.[25]
 
 #### Forma diestra
- 
->“* Nimbleform has a delicate touch.Gave the gods this form to many,Tho' once defied, by the gods they were crushed.This form craves precision and plenty.*”
-\- 27th stanza of the Song of Listing[70]
 
+![[attachments/200px-Nimbleform_by_Marie_Seeberger.jpg|]] 
 
-La forma diestra es una forma general sin ninguna función singular; es más bien útil para todo trabajo que requiera destreza y cuidado. Por esta razón, los oyentes la usan para trabajos como la investigación, el arte, y educar a los hijos. No tiene caparazón, y tiene menos resistencia que otras formas; los cantores en esta forma son más débiles físicamente, les crece pelo más largo, y tienen rasgos faciales más delgados, más finos. No obstruye la mente, y de hecho aumenta la concentración.
-Esta forma fue redescubierta por los cantores durante la [[Guerra de la Venganza\|Guerra de la Venganza]], a través de la investigación dirigida por [[Venli\|Venli]]. Es posible que un vínculo con un vientospren sea lo que permite a los cantores alcanzar la forma diestra. Durante la [[Verdadera Desolaci%C3%B3n\|Verdadera Desolación]], la mayoría de los cantores liberados llevaron esta forma y la de trabajo.
+>“*Forma diestra de toque delicado. Los dioses esta forma a muchos han dado.  Al desafiar a los dioses, se los aplastó. Esta forma ansía suficiencia y precisión. *”
+>\- Estrofa 27 de la Canción de las clasificaciones[82]
 
+La forma diestra es una forma general sin ninguna función singular; es más bien útil para todo trabajo que requiera destreza y cuidado. Por esta razón, los oyentes la usan para trabajos como la investigación, el arte, y educar a los hijos.[30] No tiene caparazón, y tiene menos resistencia que otras formas; los cantores en esta forma son más débiles físicamente, les crece pelo más largo, y tienen rasgos faciales más delgados y finos.[30][15] Dirige la energía del cuerpo hacia una mayor función cerebral y habilidades motoras finas.[74] También aumenta la concentración.[78]
+
+Esta forma fue redescubierta por los cantores durante la [[Guerra de la Venganza]], a través de la investigación dirigida por [[Venli]].[30] Los cantores crean un vínculo con un vientospren para entrar en forma diestra.[83][74] Durante la [[Verdadera Desolación]], la mayoría de los cantores liberados llevaron esta forma y la de trabajo.[35]
 
 #### Forma de mediación
->“* Mediationform made for peace, it's said.Form of teaching and consolation.When used by the gods, it became insteadForm of lies and desolation.*”
-\- 33rd stanza of the Song of Listing[72]
 
+>“*Forma mediación se dice, hecha para la paz. Una forma para enseñar y consolar.  Cuando la usaron los dioses, en cambio resultó forma de mentiras y desolación. *”
+>\- Estrofa 33 de la Canción de las clasificaciones[84]
 
-Se sabe poco de la forma de mediación; parece dotar de capacidades de habla mejoradas, o de una mejor habilidad para convencer o dar información a otros. Los cantores en esta forma tienen caparazones bonitos y suaves, y rostros descubiertos. La investigadora líder de los oyentes, [[Venli\|Venli]], dice haber estado buscándola durante la [[Guerra de la Venganza\|Guerra de la Venganza]], pero en realidad, nunca intentó redescubrir la forma de mediación verdaderamente, buscando la forma tormenta en su lugar.
+En forma de mediación, la elocuencia y la claridad mental de los cantores aumentan y son capaces de comunicarse y resolver disputas con mayor facilidad.[85][86] La investigadora líder de los oyentes, [[Venli]], dice haber estado buscándola durante la [[Guerra de la Venganza]], pero en realidad, nunca intentó realmente redescubrir la forma de mediación, sino que buscaba la forma tormenta en su lugar.[15] Los cantores se vinculan a un [[Unespren\|unespren]] para entrar en forma de mediación.[85]
 
 #### Forma sabia
->“* Scholarform shown for patience and thought.Beware its ambitions innate.Though study and diligence bring the reward,Loss of innocence may be one's fate.*”
-\- 69th stanza of the Song of Listing[74]
 
+>“*Forma sabia para paciencia y pensamiento. Cuidado con su innato anhelo del conocimiento.  Aunque el estudio y la diligencia traen su recompensa, puede ser tu destino la pérdida de la inocencia. *”
+>\- Estrofa 69 de la Canción de las clasificaciones[87]
 
-Aunque está presenta en la [[Canci%C3%B3n de las clasificaciones\|Canción de las clasificaciones]], la forma sabia solo ha sido reclamada durante la [[Verdadera Desolaci%C3%B3n\|Verdadera Desolación]]; durante la [[Guerra de la Venganza\|Guerra de la Venganza]], los oyentes usaban la forma diestra como substituta. Parece incrementar la paciencia y facultades mentales. Físicamente, produce largos mechones de pelo y rasgos angulares.
+Aunque está presente en la [[Canción de las clasificaciones]], la forma sabia solo ha sido reclamada durante la [[Verdadera Desolación]]; durante la [[Guerra de la Venganza]], los oyentes usaban la forma diestra como sustituta.[35][30] En la forma sabia, la agudeza mental y la paciencia de un cantor aumentan, y pueden retener con facilidad grandes cantidades de información nueva.[85] Su ambición también se incrementa.[88] Físicamente, produce largos mechones de pelo y rasgos angulares.[35] Los cantores se vinculan con un [[Logispren\|logispren]] para entrar en esta forma.[85]
 
 #### Forma artística
->“* Artform applied for beauty and hue.One yearns for the songs it creates.Most misunderstood by the artist it's true,Come the spren to foundation's fates.*”
-\-90th stanza of the Song of Listing[75]
 
+>“*Forma artística para belleza y matices.  Las canciones que crea nos hacen felices.  La mayoría es incomprendida por el artista es cierto, Atrayendo a los spren, del destino son cimientos. *”
+>\- Estrofa 90 de la Canción de las clasificaciones[89]
 
->“* Artform for colors beyond our ken;For its grand songs we yearn.We must attract creationspren;These songs suffice 'til we learn.*”
-\-279th stanza of the Song of Revision[76]
+>“*Forma artística para colores insondables; pues anhelamos sus canciones venerables.  A los creacionespren atraer debemos; estas canciones tenemos hasta que lo logremos. *”
+>\- Estrofa 279 de la Canción de revisión[90]
 
-
-La forma artística se forma vinculando un [[Creacionspren\|creacionspren]]; como implica su nombre, se especializa en la expresión artística, como la pintura o la música. Venli dice haber estado investigando esta forma, aunque seguramente sea mentira. No fue descubierta durante la [[Guerra de la Venganza\|Guerra de la Venganza]], sino que volvió a los cantores a través de la [[Tormenta eterna\|Tormenta eterna]].
+La forma artística se forma vinculando un [[Creacionspren\|creacionspren]];[90] como implica su nombre, se especializa en la expresión artística, como la pintura o la música.[89] En la forma artística, el cuerpo de un cantor se adorna con un caparazón colorido y ornamental. La mente de un cantor se inclina hacia la expresión personal y artística, y se vuelve hipersensible a los ritmos, colores y otros aspectos del mundo.[85][91] Venli dice haber estado investigando esta forma, aunque seguramente sea mentira.[15] No fue descubierta durante la [[Guerra de la Venganza]], sino que volvió a los cantores a través de la [[Tormenta eterna\|tormenta eterna]].[35]
 
 ### Formas de poder
-  Un cantor en <<Forma tormenta\|forma tormenta>>
->“*Qualify yourselves for greater service, and you will be elevated to the place of a Regal, given a form of power.*”
-\-Fused propaganda[68]
 
+![[attachments/250px-Eshonai_Portrait_-_Stormform_by_Marie_Seeberger.jpg|Un cantor en <<Forma tormenta\|forma tormenta>>]] 
 
-Las formas de poder se consiguen vinculando a [[Vac%C3%ADospren\|vacíospren]], no a spren ordinarios. En el ejército de Odium, a estos cantores se les llama [[Regio\|Regios]]. Contrastando a las formas comunes, las formas de poder dotan de habilidades explícitamente sobrenaturales, como la capacidad de lanzar rayos desde los dedos o hablar cualquier idioma del mundo. Pueden alterar drásticamente la manera en la que piensa uno, haciéndolo más egoísta y monstruoso, y se pueden sentir tóxicas. Permiten a los cantores escuchar y usar nuevos ritmos, pero hacen extremadamente difícil escuchar los antiguos.
-Las formas de poder incluyen, entre otras, la [[Forma tormenta\|forma tormenta]], la [[Forma nocturna\|forma nocturna]], la [[Forma de humo\|forma de humo]], la [[Forma p%C3%BAtrida\|forma pútrida]], y la [[Forma emisaria\|forma emisaria]].
+>“*Si demostráis estar cualificados para un servicio mayor, se os ascenderá a regios y se os concederá una forma de poder. *”
+>\- Propaganda de los Fusionados[80]
 
-**Para una lista de formas Regias conocidas, ver [[/wiki/Regio#Formas de poder conocidas]].**
+Las formas de poder se consiguen vinculando a [[Vacíospren\|vacíospren]], no a spren ordinarios. En el ejército de Odium, a estos cantores se los llama [[Regio\|regios]].[35] Contrastando a las formas comunes, las formas de poder dotan de habilidades explícitamente sobrenaturales, como la capacidad de lanzar rayos desde los dedos o hablar cualquier idioma del mundo.[35][92] Pueden alterar drásticamente la manera en la que piensa uno, haciéndolo más egoísta y monstruoso, y se pueden sentir tóxicas.[78][93] Permiten a los cantores escuchar y usar nuevos ritmos, pero hacen extremadamente difícil escuchar los antiguos.[78]
+
+Las formas de poder incluyen, entre otras, la [[Forma tormenta\|forma tormenta]], la [[Forma nocturna\|forma nocturna]], la [[Forma de humo\|forma de humo]], la [[Forma pútrida\|forma pútrida]], la [[Forma emisaria\|forma emisaria]] y la [[Forma comunicadora\|forma comunicadora]].[94]
+
+****
+
 ## Forma esclava
-  Un criado parshmenio
->“*They may have taken your freedom, but they took our **minds**.*”
-\-Sah to Kaladin on their respective forms of slavery[9]
 
+![[attachments/250px-Slaveform_by_Marie_Seeberger.jpg|Un criado parshmenio]] 
 
-El término **forma esclava** es como los oyentes describen a los cantores sin ningún vínculo [[Spren\|spren]], que no tienen forma, y capacidad mental vastamente limitada; los humanos se refieren a estos cantores como los **parshmenios**. Se parece visualmente a la forma gris, suficiente para que los humanos las confundan. La forma esclava no existía hasta después de la [[Falsa Desolaci%C3%B3n\|Falsa Desolación]]. Se creó cuando [[Melishi\|Melishi]] dirigió un equipo de asalto para capturar a [[Ba-Ado-Mishram\|Ba-Ado-Mishram]], quien proveía a los cantores de sus formas [[Regio\|Regias]]. Aunque triunfaron, tuvo el efecto involuntario de robarle a los cantores [[Conexi%C3%B3n\|Conexión]] e [[Identidad\|Identidad]], creando así la forma esclava.
-Físicamente, los cantores en forma esclava son suficientemente fuertes para realizar trabajos físicos. Sin embargo, les falta [[Identidad\|Identidad]] y [[Conexi%C3%B3n\|Conexión]], haciéndolos mentalmente atrofiados. Aunque parecen ser capaces de sentir y entender su situación, no pueden comprenderla del todo. Su conciencia es parecida a un sueño y no tienen capacidad para entender del todo o actuar según sus sentimientos. Pueden procesar y entender órdenes, y obedecerán sin rechistar. Cuando se les deja solos, se quedan sentados, sin hacer nada.
-A pesar de esto, los cantores en forma esclava retienen alguna facultad mental. Pueden hablar, aunque raramente lo hagan. Se preocupan y son protectores de sus muertos, normalmente objetando que cualquiera los atienda. También se preocupan por sus jóvenes, aunque tiene poca capacidad para objetar si se les separa. El paso de la [[Tormenta eterna\|Tormenta eterna]] curó a los parshmenios restaurando su [[Conexi%C3%B3n\|Conexión]] e [[Identidad\|Identidad]]. Como tal, esta forma ya no existe durante la [[Verdadera Desolaci%C3%B3n\|Verdadera Desolación]].
+>“*Puede que a ti te quitaran la libertad, pero a nosotros nos arrebataron nuestras **mentes**. *”
+>\- Sah a Kaladin sobre sus respectivas formas de esclavitud[10]
+
+El término **forma esclava** es como los oyentes describen a los cantores sin ningún vínculo [[Spren\|spren]], que no tienen forma, y capacidad mental vastamente limitada; los humanos se refieren a estos cantores como los **parshmenios**.[30][17] Se parece visualmente a la forma gris, lo suficiente como para que los humanos las confundan.[95] La forma esclava no existía hasta después de la [[Falsa Desolación]].[96] Se creó cuando [[Melishi]] dirigió un equipo de asalto para capturar a [[Ba-Ado-Mishram]], quien proveía a los cantores de sus formas [[Regio\|regias]].[97] Aunque triunfaron, tuvo el efecto involuntario de robarle a los cantores [[Conexión]] e [[Identidad]], creando así la forma esclava.[9]
+
+Físicamente, los cantores en forma esclava son suficientemente fuertes para realizar trabajos físicos.[98] Sin embargo, les falta [[Identidad]] y [[Conexión]], haciéndolos mentalmente atrofiados.[10] Aunque parecen ser capaces de sentir y entender su situación, no pueden comprenderla del todo. Su conciencia es parecida a un sueño y no tienen capacidad para entender del todo o actuar según sus sentimientos. Se describe como alguien que vive en la niebla, confundido sobre el mundo que lo rodea.[10] Pueden procesar y entender órdenes, y obedecerán sin rechistar. Cuando se los deja solos, se quedan sentados, sin hacer nada.[99] A pesar de ello, los cantores en forma esclava conservan algunas facultades mentales. Pueden hablar, aunque rara vez lo hacen.[100] Cuidan y protegen a sus muertos, y suelen oponerse a que alguien los atienda.[101] También cuidan y quieren a sus hijos, aunque tienen poca capacidad para oponerse si se los separa.[10]
+
+Era posible que efectos mágicos exóticos para Roshar como los [[Aliento\|alientos]] afectasen a la forma esclava.[102] El paso de la [[Tormenta eterna\|tormenta eterna]] curó a los parshmenios y restauró su [[Conexión]] e [[Identidad]]; como tal, esta forma ya no existe durante la [[Verdadera Desolación]].[102][10] Muchos antiguos cantores que sufrieron la forma esclava recuerdan sus experiencias como esclavos y las limitaciones que les imponía.[10]
 
 ### Explotación
-Previo a la llegada de la [[Tormenta eterna\|Tormenta eterna]], los parshmenios se usaban como esclavos de trabajo a lo largo de todo [[Roshar\|Roshar]]. Los esclavos parshmenios son típicamente más caros que los humanos, debido a su naturaleza obediente y extremadamente raros intentos de escape. Los cantores que pueden dar a luz con éxito son criados con este propósito, y a menudo vendidos por esto mismo, aunque esto suponga separar familias.
-A menudo se les usa como criados, así como para trabajos pesados de baja categoría. Se les usa como porteadores en varias localidades del mundo, transportando cargamento y carruajes. Muchos países confían en ellos para ocuparse de su economía y del funcionamiento correcto de sus ciudades; la pérdida de su trabajo debido a la Tormenta eterna causaría una crisis incluso sin la guerra en curso.
+
+Previo a la llegada de la [[Tormenta eterna\|tormenta eterna]], los parshmenios se usaban como esclavos de trabajo a lo largo de todo [[Roshar]].[5] Los esclavos parshmenios son típicamente más caros que los humanos, debido a que son naturalmente obedientes y es muy improbable que intenten escapar.[81] Las cantoras que pueden dar a luz con éxito son criadas con este propósito, y a menudo vendidas por esto mismo, aunque esto suponga separar familias.[10]
+
+A menudo se los usa como criados, así como para trabajos pesados de baja categoría.[17][103] Se los usa como porteadores en varias localidades del mundo, transportando cargamento y carruajes.[100][104] Muchos países confían en ellos para ocuparse de su economía y del funcionamiento correcto de sus ciudades; la pérdida de su mano de obra debido a la tormenta eterna causaría una crisis incluso sin la guerra en curso.[105]
 
 ## Ritmos
-Para más información, ver [[Ritmo\|Ritmo]].
-Los cantores están conectados a los ritmos, los "latidos" subyacentes del [[Cosmere\|Cosmere]] que se manifiestan particularmente fuerte en [[Roshar\|Roshar]]. Hay numerosos ritmos, y los cantores pueden armonizar a cualquiera de ellos. Cada ritmo representa un estado mental, emoción, o sentimiento concreto; cuando no prestan atención, los cantores armonizan al ritmo que corresponde con su estado de ánimo, pero pueden armonizar a otro que se adapte a su mensaje. Esta armonización se manifiesta como la escucha del latido del ritmo en la cabeza de uno. Todos los ritmos conectan a los cantores entre ellos y al mismo [[Roshar\|Roshar]]. Esto, y su naturaleza regular, permite a los cantores usar los ritmos para medir tiempo, entre otras cosas.
-Los cantores hablan y cantan a los ritmos; pueden llevar las emociones, así como añadirle significado a sus palabras. Sin embargo, no todas las formas pueden armonizar a los ritmos de la misma manera. La forma gris solo puede escucharlos ligeramente; la forma gris no puede escucharlos. Adicionalmente, los infusos con el poder de [[Odium\|Odium]], principalmente los [[Fusionado\|Fusionados]], solo pueden escuchar los ritmos de Odium, también conocidos como los Ritmos de Poder. Esos ritmos, aunque similares a los normales, se usan más violenta y agresivamente, y representan emociones más retorcidas y furiosas. Por ejemplo, el del Escarnio sustituye al de la Diversión, y el de Mando se aproxima a Apreciación. También se sienten y suenan diferente de los ritmos normales.
-Los [[Aplacador\|aplacadores]] pueden afectar los ritmos cantores y podrían desalentar la influencia de Odium. Los cantores con la Tercera [[Elevaci%C3%B3n\|Elevación]] podrían cantar los tonos puros de otros planetas que no sean Roshar, y potencialmente podría hacerse antes de la Tercera Elevación.
+
+Los cantores están conectados a los ritmos, los «latidos» subyacentes del [[Cosmere]] que se manifiestan con especial intensidad en [[Roshar]].[106][30][61] Hay numerosos ritmos, y los cantores pueden armonizar a cualquiera de ellos. Cada ritmo representa un estado mental, emoción, o sentimiento concreto; cuando no prestan atención, los cantores armonizan al ritmo que corresponde con su estado de ánimo, pero pueden armonizar a otro que se adapte a su mensaje. Esta armonización se manifiesta como la escucha del latido del ritmo en la cabeza de uno.[15] Todos los ritmos conectan a los cantores entre ellos y al propio [[Roshar]].[107]
+
+Los cantores también pueden medir el paso del tiempo utilizando los ritmos. Lo hacen de manera intuitiva, sintonizando el Ritmo de la Paz, un ritmo planetario que gira de forma continua para aquellos capaces de escucharlo. Sus pulsos suaves varían en ciclos superpuestos. El primer ciclo está ligado a los tonos puros del propio Roshar. El segundo ciclo se sincroniza con el Sosiego, también conocido como el Llanto. El tercer ciclo tiene en cuenta las posiciones de las tres lunas a medida que orbitan una vez al día. Siempre presente pero sutil, el Ritmo de la Paz queda sutilmente velado en el fondo. Un cantor que se concentre puede sentir la intensidad de los pulsos y el espacio entre ellos, lo que le permite determinar el período actual de los tres ciclos y, así, la fecha y la hora actuales.[108]
+
+Los cantores hablan y cantan a los ritmos; pueden llevar las emociones, así como añadirle significado a sus palabras. Sin embargo, no todas las formas pueden armonizar a los ritmos de la misma manera. La forma gris solo puede escucharlos ligeramente; la forma esclava no puede escucharlos.[27] Adicionalmente, los infusos con el poder de [[Odium]], principalmente los [[Fusionado\|Fusionados]], solo pueden escuchar los ritmos de Odium, también conocidos como los Ritmos de Poder. Esos ritmos, aunque similares a los normales, se usan más violenta y agresivamente, y representan emociones más retorcidas y furiosas. Por ejemplo, el del Escarnio sustituye al de la Diversión, y el de Mando se aproxima a Apreciación.[93][78] También se sienten y suenan diferente de los ritmos normales.[109]
+
+Los [[Aplacador\|aplacadores]] pueden afectar los ritmos cantores y podrían desalentar la influencia de Odium.[110] Los cantores con la Tercera [[Elevación]] podrían cantar los tonos puros de otros planetas que no sean Roshar, y potencialmente podría hacerse antes de la Tercera Elevación.[111]
 
 ## Historia
+
 ### Creación
-Los cantores son anteriores a la llegada de los humanos a Roshar, habiendo sido creados por Adonalsium como parte del ecosistema natural del planeta.
+
+Los cantores son anteriores a la llegada de los humanos a Roshar, habiendo sido creados por Adonalsium como parte del ecosistema natural del planeta.[8] Durante este tiempo, adoraban a Adonalsium, y a [[Viento]] y [[Piedra]].[112][113][114] A la llegada de Honor y Cultivación, diez mil años antes de la [[Noche de las Penas]], los cantores eran cazadores-recolectores incipientes.[115] Cuando llegó Honor, intentó imponerse como Dios de los Cantores, y muchos se convirtieron a su culto, aunque las antiguas costumbres de adorar a Adonalsium, Viento y Piedra, persistirían incluso miles de años después.[112]
 
 ### Los Cantores del Alba
->“*Our pity destroyed us.*”
-\-From the Eila Stele[6]
 
+>“*Nuestra piedad nos destruyó. *”
+>\- Del Eila Stele[7]
 
-Tras la [[Expulsi%C3%B3n\|Expulsión]], en la que la humanidad accidentalmente destruyó su mundo natal, [[Ashyn\|Ashyn]], los cantores fueron ordenados por sus dioses [[Honor\|Honor]] y [[Cultivaci%C3%B3n\|Cultivación]] a ayudar a los refugiados humanos que llegaron a su planeta. Estos antiguos cantores se conocían como los Cantores del Alba. Inicialmente, las dos especies interactuaron pacíficamente, con algunos cantores y humanos entremezclándose, creando a los [[Herdaziano\|herdazianos]] y a los [[Unkalaki\|unkalaki]].
-Sin embargo, la llegada de la humanidad también trajo a [[Odium\|Odium]], y el conflicto pronto comenzó. Los humanos, que originalmente se les concedió solo la tierra de [[Shinovar\|Shinovar]], buscaron expandirse, causando el conflicto que finalmente se conocería como la [[Primera Desolaci%C3%B3n\|Primera Desolación]]. Durante ese tiempo, los cantores comenzaron a llamar a los humanos como "Portadores del Vacío", ya que los humanos no podían escuchar los ritmos. En ese conflicto, los [[Spren\|spren]] finalmente se aliaron con los humanos, llevando un sentimiento de profunda traición a los cantores. Parece que los cantores hicieron algo que causó a los spren a girarse contra ellos.
+Ocho mil años antes de la [[Noche de las Penas]], Honor abandonó Roshar para librar una guerra de poder contra Odium en Alaswha. Durante estos siglos, alrededor de novecientos años, los cantores empezarían a sentir que Honor los había abandonado.[16][116][117]
+
+A la llegada de la humanidad, siete mil cien años antes de la Verdadera Desolación, llevaban taparrabos básicos con correas sobre el caparazón. Se sabe que tenían chulls como animales de carga, pero se desconoce si estaban completamente domesticados en ese momento.[112]
+
+Tras la [[Expulsión]], en la que la humanidad accidentalmente destruyó su mundo natal, [[Ashyn]], los cantores fueron ordenados por sus dioses [[Honor]] y [[Cultivación]] a ayudar a los refugiados humanos que llegaron a su planeta. Estos antiguos cantores se conocían como los Cantores del Alba.[7] Inicialmente, las dos especies interactuaron pacíficamente, con algunos cantores y humanos entremezclándose, creando a los [[Herdaziano\|herdazianos]] y a los [[Unkalaki\|unkalaki]].[118]
+
+Los humanos, a quienes originalmente se les concedió solo la tierra de [[Shinovar]], buscaron expandirse, causando el conflicto que finalmente se conocería como la [[Primera Desolación]]. Durante ese tiempo, los cantores comenzaron a llamar a los humanos como "Portadores del Vacío", ya que los humanos no podían escuchar los ritmos. En ese conflicto, los [[Spren\|spren]] finalmente se aliaron con los humanos, llevando un sentimiento de profunda traición a los cantores.[7] Esto se unió a sus sentimientos preexistentes de traición y abandono de Honor y Cultivación.[117]
+
+Parece que los cantores hicieron algo que provocó que los spren se volvieran contra ellos. [119][120]
 
 ### Los Fusionados
-Para más información, ver [[Fusionado\|Fusionado]].
-  Un <<Fusionado\|Fusionado>> volador
-En algún punto, [[Honor\|Honor]] y [[Cultivaci%C3%B3n\|Cultivación]] se aliaron con los humanos, mientras que los cantores comenzaron a trabajar con [[Odium\|Odium]], quien otorgó a sus más valientes guerreros inmortalidad y un gran poder para pelear contra los humanos. Este poder los convirtió en [[Sombra Cognitiva\|Sombras cognitivas]], y les permitió renacer poseyendo los cuerpos de otros cantores. Estos cantores inmortales se conocieron como los Fusionados. Se convirtieron en dioses y soberanos de los cantores, repudiando a la humanidad, y queriéndola borrar de la faz de Roshar sin importar el precio.
-Para combatir a los Fusionados, Honor creó a los diez [[Heraldo\|Heraldos]], quienes los encarcelaron en [[Braize\|Braize]] hasta que uno de ellos se rompiese, tras lo que los Fusionados y Heraldos retornarían a Roshar y una nueva [[Desolaci%C3%B3n\|Desolación]] comenzaría. El ciclo continuó por muchos siglos hasta que finalmente, en el [[Aharietiam\|Aharietiam]], los Heraldos decidieron dejar al más fuerte de ellos, [[Taln\|Taln]], para hacer frente a la tortura solo.
-Sin embargo, no todos los cantores anhelaban combatir a la humanidad continuamente para Odium. Uno de esos grupos, la **Última Legión**, abandonó las formas [[Regio\|Regias]] otorgadas por Odium y se fue a las [[Llanuras Quebradas\|Llanuras Quebradas]], donde se asentaría, lejos del conflicto en curso. Finalmente se apodarían a sí mismos los **[[Oyente\|oyentes]]**.
+
+![[attachments/350px-The_Fused_by_jurassicpencil.jpg|Un <<Fusionado\|Fusionado>> volador]] 
+Unos cincuenta años después de la Expulsión, [[Honor]] y [[Cultivación]] se aliaron con los humanos, mientras que los cantores comenzaron a trabajar con [[Odium]], quien otorgó a sus más valientes guerreros inmortalidad y un gran poder para pelear contra los humanos. Este cambio de bando se debió a que muchos cantores, durante los siglos de ausencia de Honor, llegaron a creer que los había abandonado, lo que los hizo más proclives a ponerse del lado de Odium.[117] Este poder los convirtió en [[Sombra Cognitiva\|sombras cognitivas]], y les permitió renacer poseyendo los cuerpos de otros cantores. Estos cantores inmortales se conocieron como los Fusionados.[31] Se convirtieron en dioses y soberanos de los cantores, repudiando a la humanidad, y queriéndola borrar de la faz de Roshar sin importar el precio.[31][93]
+
+Para combatir a los Fusionados, Honor creó a los diez [[Heraldo\|Heraldos]], quienes los encarcelaron en [[Braize]] hasta que uno de ellos se rompiese, tras lo que los Fusionados y Heraldos retornarían a Roshar y una nueva [[Desolación]] comenzaría. Sus sentimientos probablemente se intensificaron por la posterior traición de Honor a los cantores, ya que se puso del lado de los humanos y les dio el poder para luchar contra ellos.*[Falta cita]* Los [[Spren\|spren]] finalmente se pusieron del lado de los humanos, creando a los [[Caballeros Radiantes]], lo que provocó un sentimiento de profunda traición en los cantores, que se sumó a sus sentimientos preexistentes de traición hacia Honor y Cultivación.[7]
+
+El ciclo continuó durante unos tres mil años hasta que finalmente, en el [[Aharietiam]], los Heraldos decidieron dejar solo al más fuerte de ellos, [[Taln]], para que se enfrentara en solitario a la tortura.[31]
+
+Sin embargo, no todos los cantores anhelaban combatir a la humanidad continuamente para Odium. Uno de esos grupos, la **Última Legión**, abandonó las formas [[Regio\|regias]] otorgadas por Odium y se fue a las [[Llanuras Quebradas]], donde se asentaría, lejos del conflicto en curso. Finalmente se apodarían a sí mismos los **[[Oyente\|oyentes]]**.[15]
 
 ### Los parsh
->“*The parsh, as they are now called, continue their war with zeal, even without their masters from Damnation.*”
-\-From the Urithiru gem archive[4]
 
+>“*Los parsh, como se llaman ahora, siguen guerreando con ímpetu, incluso sin sus amos salidos de Condenación. *”
+>\- Del Archivo de gemas de Urithiru[4]
 
-Los cantores, ya no siendo la especia dominante en Roshar, continuaron luchando con la humanidad y los [[Caballeros Radiantes\|Caballeros Radiantes]]. A lo largo de los siglos, se acabaron conociendo como los **parsh**, aunque el significado de la palabra no es claro.
-Alrededor de dos mil años después de la Última Desolación, cerca de la Traición, otro conflicto entre las dos especies estalló. Apodado la [[Falsa Desolaci%C3%B3n\|Falsa Desolación]], fue notable por la participación de [[Ba-Ado-Mishram\|Ba-Ado-Mishram]], uno de los [[Deshechos\|Deshechos]] de [[Odium\|Odium]]. Ba-Ado-Mishram se Conectó con los cantores y les proporcionó las formas [[Regio\|Regias]] y la [[Luz del vac%C3%ADo\|Luz del vacío]], como Odium hizo en las Desolaciones, permitiendo a los cantores llevar la guerra a niveles parecidos a los de las Desolaciones reales. Como respuesta, los [[Caballeros Radiantes\|Caballeros Radiantes]] encarcelaron a [[Ba-Ado-Mishram\|Ba-Ado-Mishram]]. Tuvieron éxito, pero haciéndolo, robaron parte de las almas de los cantores, arrebatándoles su [[Conexi%C3%B3n\|Conexión]] e [[Identidad\|Identidad]] y volviéndolos cáscaras casi sin mente.
-Estos cantores sin forma ("formas esclavas" para los oyentes, y **parshmenios** para los humanos) se convirtieron en propiedad de los humanos, transformándose en mano de obra barata y servicial que sería explotada en los siguientes milenios. Los únicos que escaparon de ese destino fueron los oyentes, ya que habían roto lazos con los [[Deshechos\|Deshechos]] y [[Odium\|Odium]].
+Unos dos mil quinientos años después de la Última Desolación,[121] un nuevo movimiento de cantores se alzaría contra la humanidad en un conflicto sangriento. Se los llamó *parsh*. [4][122] Este conflicto fue bautizado posteriormente como la [[Falsa Desolación]], destacó por la participación de [[Ba-Ado-Mishram]], una de los [[Deshecho\|Deshechos]] de [[Odium]].[123]
+
+Ba-Ado-Mishram, usando el [[Pozo de Control]] se Conectó con los cantores y les proporcionó las formas [[Regio\|regias]] y la [[Luz del vacío\|luz del vacío]], como Odium hizo en las Desolaciones, permitiendo a los cantores llevar la guerra a niveles parecidos a los de las Desolaciones reales.[97] Como respuesta, los [[Caballeros Radiantes]] encarcelaron a [[Ba-Ado-Mishram]]. Tuvieron éxito, pero haciéndolo, robaron parte de las almas de los cantores, arrebatándoles su [[Conexión]] e [[Identidad]] y volviéndolos cascarones casi sin mente.[10][9]
+
+Estos cantores sin forma ("formas esclavas" para los oyentes, y **parshmenios** para los humanos) se convirtieron en propiedad de los humanos, transformándose en mano de obra barata y servicial que sería explotada en los siguientes milenios.[5][30] Los únicos que escaparon de ese destino fueron los oyentes, ya que habían roto lazos con los [[Deshechos]] y [[Odium]].[15]
 
 ### Los oyentes
-Para más información, ver [[Oyente\|Oyente]].
-  Un ejército <<Oyente\|oyente>>
-Los oyentes vivieron en las [[Llanuras Quebradas\|Llanuras Quebradas]] durante los siguientes milenios, formando un número de tribus que se establecieron en los cráteres alrededor del borde occidental de las Llanuras. Finalmente, contactaron con los Alezi y, a través de esfuerzos diplomáticos, forjaron un tratado. Sin embargo, en la noche en la que el tratado iba a firmarse, la oyente [[Eshonai\|Eshonai]] supo de los planes del Rey [[Gavilar\|Gavilar]] sobre el retorno de los "dioses oyentes" (los Fusionados) a Roshar. Temiendo las consecuencias, los oyentes organizaron el asesinato de Gavilar. Como resultado, fueron forzados a huir, abandonando sus hogares por la distante meseta de [[Narak\|Narak]] al llegar los humanos para exigir venganza. Así dio comienzo la [[Guerra de la Venganza\|Guerra de la Venganza]].
-Tras seis años de guerra, los oyentes, manipulados por uno de los [[Vac%C3%ADospren\|vacíospren]], recuperaron la forma tormenta, una de las formas de poder. Espoleados por su estado mental, planearon la invocación de la [[Tormenta eterna\|Tormenta eterna]], teniendo éxito durante la [[Batalla de Narak\|batalla de Narak]]. A medida que pasaba sobre Roshar, la Tormenta eterna iba restaurando a los parshmenios, curando su [[Conexi%C3%B3n\|Conexión]] e [[Identidad\|Identidad]].
+
+![[attachments/350px-Parshendi_Army.jpg|Un ejército <<Oyente\|oyente>>]] 
+Los oyentes vivieron en las [[Llanuras Quebradas]] durante los siguientes milenios, formando un número de tribus que se establecieron en los cráteres alrededor del borde occidental de las Llanuras. Finalmente, contactaron con los alezi y, a través de esfuerzos diplomáticos, forjaron un tratado. Sin embargo, en la noche en la que el tratado iba a firmarse, la oyente [[Eshonai]] supo de los planes del rey [[Gavilar]] sobre el retorno de los «dioses oyentes» (los Fusionados) a Roshar. Temiendo las consecuencias, los oyentes organizaron el asesinato de Gavilar.[81] Como resultado, fueron forzados a huir, abandonando sus hogares por la distante meseta de [[Narak]] al llegar los humanos para exigir venganza. Así dio comienzo la [[Guerra de la Venganza]].[15]
+
+Tras seis años de guerra, los oyentes, manipulados por uno de los [[Vacíospren\|vacíospren]], recuperaron la forma tormenta, una de las formas de poder. Espoleados por su estado mental, planearon la invocación de la [[Tormenta eterna\|tormenta eterna]], teniendo éxito durante la [[Batalla de Narak\|batalla de Narak]].[124] A medida que pasaba sobre Roshar, la tormenta eterna iba restaurando a los parshmenios, curando su [[Conexión]] e [[Identidad]].[10]
 
 ### Los nuevos cantores
->“*Can't we simply enjoy being able to **think**? Being able to **exist**?*”
-\-Vldgen[102]
 
+>“*¿No podríamos dejarlo en disfrutar de ser capaces de **pensar**? ¿De poder **existir**? *”
+>\- Vldgen[125]
 
-Los nuevos oyentes restaurados aparentemente asumieron formas aleatorias. Sus actitudes eran similares a las de los humanos con los que habían pasado toda su vida: los oyentes [[Alezi\|alezi]] eran airosos y belicosos, los [[Azishiano\|azishianos]] querían negociar con los gobernadores, y los [[Thayle%C3%B1o\|thayleños]] robaron barcos y navegaron lejos. La mayoría, sin embargo, fueron rápidamente reclutados por los [[Fusionado\|Fusionados]], quienes habían retornado y buscaban crear nuevos ejércitos con los que conquistar Roshar.
-Para preparar a estos oyentes mejor para el combate, los Fusionados emplearon no sólo su enfado natural hacia sus anteriores opresores, sino también grandes cantidades de propaganda, más notablemente usando a la supuesta última [[Oyente\|oyente]], [[Venli\|Venli]], como su portavoz. Sin embargo, muchos cantores siguen siendo aprensivos a luchar contra humanos, y algunos desean que la paz fuese una opción. Algunos cantores usan el término **essai** para describir a un partidario humano (aunque la traducción real significa "peludo").
+Los cantores recién restaurados adoptaron formas aparentemente aleatorias.[35] Sus actitudes eran similares a las de los humanos con los que habían pasado toda su vida: los cantores [[Alezi\|alezi]] eran airosos y belicosos, los [[Azishiano\|azishianos]] querían negociar con los gobernadores, y los [[Thayleño\|thayleños]] robaron barcos y navegaron lejos. La mayoría, sin embargo, fueron rápidamente reclutados por los [[Fusionado\|Fusionados]], quienes habían retornado y buscaban crear nuevos ejércitos con los que conquistar Roshar.[126]
+
+Para preparar a estos nuevos cantores mejor para el combate, los Fusionados emplearon no solo su enfado natural hacia sus anteriores opresores, sino también grandes cantidades de propaganda, más notablemente usando a la supuesta última [[Oyente\|oyente]], [[Venli]], como su portavoz.[35] Sin embargo, muchos cantores siguen siendo aprensivos a luchar contra humanos, y algunos desean que la paz fuese una opción.[125] Algunos cantores usan el término ***essai*** para describir a un partidario humano (aunque la traducción real significa *peludo*).[127]
+
+### La Noche de las Penas
+
+Después de la Noche de las Penas, Retribución se declaró benefactor del pueblo cantor. Si colocaban sus esferas bajo el cielo a medianoche y pedían su bendición, él las infundiría con luz de guerra, que podían usar en lugar de luz tormentosa para cultivar sus cosechas y alimentar sus poderes.[128]
 
 ## Grupos de cantores conocidos
-[[Oyente\|Oyentes]] - la nación oyente en las [[Llanuras Quebradas\|Llanuras Quebradas]]
-[[Regio\|Regios]] - cantores que han vinculado [[Vac%C3%ADospren\|Vacíospren]]
-[[Fusionado\|Fusionados]] - [[Sombra Cognitiva\|Sombras Cognitivas]] de oyentes vinculados a [[Odium\|Odium]]
-[[Portadores del Vac%C3%ADo\|Portadores del Vacío]] - nombre general para todos los cantores (y humanos) que trabajan para [[Odium\|Odium]]
+
+- [[Oyente\|Oyentes]] - la nación oyente en las [[Llanuras Quebradas]]
+
+- [[Regio\|Regios]] - cantores que han vinculado [[Vacíospren\|vacíospren]]
+
+- [[Fusionado\|Fusionados]] - [[Sombra Cognitiva\|Sombras Cognitivas]] de oyentes vinculados a [[Odium]]
+
+- [[Portadores del Vacío]] - nombre general para todos los cantores (y humanos) que trabajan para [[Odium]]
+
 ## Curiosidades
-Las gemas corazón de los cantores están relacionadas con Tamu Keks, un tipo de hueso de *[[Dragonsteel Prime\|Dragonsteel Prime]]*.
-## Notas
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**| · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
-
-
-
-https://es.coppermind.net/wiki/Cantor
+- Las gemas corazón de los cantores están relacionadas con Tamu Keks, un tipo de hueso de *[[Dragonsteel Prime]]*.[129]

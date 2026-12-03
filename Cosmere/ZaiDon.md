@@ -1,13 +1,16 @@
-|**ZaiDon**|
+---
+url: "https://es.coppermind.net/wiki/ZaiDon"
+aliases:
+  - "Zaidon"
+---
+|**ZaiDon **||
 |-|-|
-||
-|**World of Origin**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Dayside_Food_Zaidon.jpg]]||
+|**Mundo de origen **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-**ZaiDon** is a staple food on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]], it is a soft and flexible jerky made from [[Sandling\|sandlings]] melted with water, then seasoned and spiced while left out in the sun to dry. It is eaten with every Dayside meal, or is at least a common part of the average Dayside meal. It is often eaten alongside a variety of sauces, dips, , and ; or used to thicken soups.
-It varies in thickness, with some being thick and others being thin, and it melts in your mouth as you eat it. The flavor of ZaiDon depends upon the sandling it is made from, ranging from buttery to gamy. ZaiDon is sometimes spiced with .
+El **ZaiDon** es un alimento básico en el [[Lado Diurno]] de [[Taldain]], es una cecina blanda y flexible hecha de [[Cavadizo\|cavadizo]] derretido con agua, luego sazonado y condimentado mientras se deja secar al sol. Se come con todas las comidas del Lado Diurno, o al menos es una parte habitual de la comida habitual del Lado Diurno.[1] A menudo se come junto con diversas salsas, salsas, chutneys y tapenades, o se utiliza para espesar sopas.[1]
 
-  Dayside Sauce to accompany zaidon or flatbread
+Su grosor varía: unos son gruesos y otros finos, y se deshace en la boca al comerlo. El sabor del ZaiDon depende del cavadizo con el que se elabore, y va de mantecoso a jugoso.[1] A veces, el ZaiDon se condimenta con ashawen.[1]
 
-
-https://coppermind.net/wiki/ZaiDon
+![[attachments/125px-Dayside_Food_Sauces.jpg|Salsa del Lado Diurno para acompañar el zaidon o pan]]

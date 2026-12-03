@@ -1,15 +1,17 @@
-|**Kylrm**|
+---
+url: "https://es.coppermind.net/wiki/Kylrm"
+---
+|**Kylrm **||
 |-|-|
-|**Profession**|Guard|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Guardia|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Kylrm** is a guardsman on [[Roshar\|Roshar]].
-He is the head guard of [[Vstim\|Vstim's]] merchant train.
-During Vstim's visit to [[Shinovar\|Shinovar]], Kylrm is suspicious of the Shin, and they outnumber him and the rest of the guards.
-On the way to the [[Reshi\|Reshi]] island, Klyrm plays with [[Rysn\|Rysn's]] parasol. She is surprised at him not warning her about the island, or its inhabitants. He and [[Nlent\|Nlent]] accompany Rysn up to see the king of the isle, keeping hold of his [[Gtet\|gtet]].
+**Kylrm** es un guardia en [[Roshar]].
 
+Es el jefe de la guardia del convoy mercante de [[Vstim]].[1]
 
+Durante la visita de Vstim a [[Shinovar]], Kylrm desconfía de los Shin, que lo superan en número a él y al resto de guardias.
 
-https://coppermind.net/wiki/Kylrm
+De camino a la isla [[Reshi\|reshi]], Klyrm juega con la sombrilla de [[Rysn]]. Ella se sorprende de que él no la haya advertido sobre la isla, ni sobre sus habitantes. Él y [[Nlent]] acompañan a Rysn a ver al rey de la isla, sujetando su [[Gtet\|gtet]].[2]

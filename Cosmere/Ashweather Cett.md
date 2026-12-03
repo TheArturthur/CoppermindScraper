@@ -1,44 +1,45 @@
-|**Ashweather Cett**|
+---
+url: "https://es.coppermind.net/wiki/Ashweather_Cett"
+aliases:
+  - "Ashweather"
+---
+|**Ashweather Cett **||
 |-|-|
-||
-|**[[House Cett\|House Cett]]**|
-|**Spouse**|[[Allrianne's mother\|Allrianne's mother]]|
-|**Children**|[[Allrianne Cett\|Allrianne]], [[Gneorndin Cett\|Gneorndin]]|
-|**Descendants**|[[Edwarn\|Edwarn]], [[Waxillium\|Waxillium]], [[Telsin\|Telsin]], [[Hinston\|Hinston]], [[Aving Cett\|Aving]], [[Westweather Cett\|Westweather]], [[Maxillium Ladrian\|Maxillium]], [[Tindwyl Ladrian\|Tindwyl]]|
-|**Titles**|King of the [[Western Dominance\|Western Dominance]]|
-|**Groups**|Venture army, [[Originators\|Originators]]|
-|**Birthplace**|[[Western Dominance\|Western Dominance]]|
-|**Residence**|[[Fadrex City\|Fadrex City]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**[[Casa Cett]] **||
+|**Cónyuge **|[[Madre de Allrianne]]|
+|**Hijos **|[[Allrianne Cett\|Allrianne]], [[Gneorndin Cett\|Gneorndin]]|
+|**Descendientes **|[[Edwarn]], [[Waxillium]], [[Telsin]], [[Hinston]], [[Aving Cett\|Aving]], [[Westweather Cett\|Westweather]]|
+|**Títulos **|Rey del [[Dominio Occidental]]|
+|**Grupo **|Ejército de Venture, [[Originadores]]🐱︎|
+|**Lugar de nacimiento **|[[Dominio Occidental]]|
+|**Residencia **|[[Ciudad Fadrex]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Ashweather Cett** is a nobleman from [[Fadrex City\|Fadrex City]] during the [[Final Empire\|Final Empire]].
+**Ashweather Cett** es un noble de [[Ciudad Fadrex]] durante el [[Imperio Final]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Relationships. [[#Relationships]] 
-4 Notes. [[#Notes]] 
+Cett es agresivo y se deleita en ser grosero a propósito. También tiende a utilizar esto para desequilibrar a los invitados, lo que le permite tener más control sobre la situación; cuando se encuentra con [[Elend Venture]], Cett sirve deliberadamente comida pringosa para que Elend se sienta incómodo.[2]
 
+## Historia
 
-## Appearance and Personality
-Cett is abrasive and takes delight in being purposefully rude. He also tends to use this to throw guests off balance, allowing him to have more control over the situation; when he meets with [[Elend Venture\|Elend Venture]], Cett deliberately serves messy food to make Elend uncomfortable.
+Tras la muerte del [[Lord Legislador\|lord Legislador]] y el [[Colapso]], toma rápidamente el control del [[Dominio Occidental]] pero es incapaz de mantener el control de [[Ciudad Fadrex]].[3][4] Cett terminó en una lucha por el poder con [[Aradan Yomen]], un [[Obligador\|obligador]] de la ciudad. En algún momento Cett perdió 2.000 soldados en una batalla contra 500 [[Koloss\|koloss]]. Al cabo de un año empezó a quedar claro que Yomen sería el que tomaría el control. Cett achacó su desventaja a la falta de alomantes (sólo tenía 9). Fue manipulado por [[Brisa]], que le convenció de que el alijo de [[Atium\|atium]] del lord Legislador estaba en Luthadel y que podía utilizarlo para comprar alomantes. Decidió asediar [[Luthadel]] con un ejército de 40.000 soldados para arrebatar el Dominio Central y el atium a [[Elend Venture]].[5]. Antes de que llegara su ejército, envió a 4 brazos de peltre, un ahumador, un lanzamonedas y un nacido de la bruma con atium para matar a Vin. Los asesinos fracasaron y fueron asesinados, pero hicieron que Vin utilizara su último atium.
 
-## History
-After the [[Lord Ruler\|Lord Ruler's]] death and the [[Collapse\|Collapse]], he quickly took control of the [[Western Dominance\|Western Dominance]] but was unable to keep control of [[Fadrex City\|Fadrex City]]. Cett ended up in a struggle for power with [[Aradan Yomen\|Aradan Yomen]], an [[Obligator\|Obligator]] in the city. At some point Cett lost two thousand soldiers in a battle against five hundred [[Koloss\|koloss]]. After one year it began to become clear that Yomen would be the one to take control. Cett blamed his disadvantage on a lack of Allomancers (he only had nine). He was manipulated by [[Breeze\|Breeze]], who convinced him that the Lord Ruler's [[Atium cache\|atium cache]] was in Luthadel and that he could use the atium to buy Allomancers. He decided to lay siege on [[Luthadel\|Luthadel]] with an army of forty thousand soldiers to take the Central Dominance and the atium from [[Elend Venture\|Elend Venture]].. Before his army arrived he sent four Pewterarms, a Smoker, a Lurcher, a Coinshot, and a Mistborn with atium to kill Vin. The assassins failed and were killed, but made Vin use up her last atium.  
-In the [[Siege of Luthadel\|Siege of Luthadel]], Cett's army was outnumbered by [[Straff Venture\|Straff Venture's]] forces of fifty thousand. Realizing this, he secretly entered Luthadel and presented himself to [[Elend Venture\|Elend Venture]] at a [[Luthadel Assembly\|Luthadel Assembly]] meeting, proposing that his troops enter the city and the pair ally against Straff. However, when Elend was attacked by Mistings, [[Vin\|Vin]] believed them to be agents of Cett after recognizing one Thug supposedly as a servant of his. Vin and [[Zane Venture\|Zane Venture]] then entered [[Keep Hasting\|Keep Hasting]], killing Cett's soldiers and almost killing Cett himself--Vin suspected him to be a Mistborn, although he was not. Cett then left the city with his troops.
-After the siege, Vin forced Cett to pledge allegiance to Elend, and Cett became a general in the new emperor's army. He took part in the [[Siege of Fadrex City\|Siege of Fadrex City]].
-During the siege he was glad to see that [[Elend\|Elend]] had finally agreed to take back his own capital from Yomen. He helped to direct and manage the army. According to [[Elend\|Elend]], if something should happen to him, Cett would be third in line to take command of his empire, after [[Vin\|Vin]] and [[Sazed\|Sazed]], respectively.
-During the planning of the siege, Cett put forward some of the more brutal but effective ideas, such as sending parts of the army out to attack undefended small villages in order to force Yomen to play his hand, as well as simply assassinating him and taking control. [[Elend\|Elend]] also requested that he draft up a list of [[Noble\|noblemen]] and informants inside the city who could possibly aid them with information or perhaps act as double-agents within the city. He thus gave [[Vin\|Vin]] information on how to find and contact [[Slowswift\|Slowswift]] as well as [[Hoid\|Hoid]] inside the city.
-During the battle against the [[Koloss\|koloss]] at [[Fadrex City\|Fadrex City]], Cett stayed behind the fighting and commanded tactics while [[Elend\|Elend]] went out to help wherever his soldiers were having trouble with the koloss brutes.
-As part of the [[Catacendre\|Final Ascension]], Sazed repaired all genetic defects and physical ailments in the people who were in the storage caches. This included Cett, giving him the ability to walk once more. He was so shocked that he spent quite some time walking around in the cavern, marveling.
+En el [[Asedio de Luthadel]], el ejército de Cett fue superado en número por las fuerzas de [[Straff Venture]], de 50.000 personas. Al darse cuenta de ello, entró en secreto en Luthadel y se presentó ante [[Elend Venture]] en una reunión de la [[Asamblea de Luthadel]], proponiendo que sus tropas entraran en la ciudad y que ambos se aliaran contra Straff.[2] Sin embargo, cuando Elend es atacado por los brumosos, [[Vin]] cree que éstos son agentes de Cett tras reconocer a un violento supuestamente como siervo de Cett.[6] Vin y [[Zane Venture]] entran entonces en el [[Torreón Hasting]], matando a los soldados de Cett y casi matando al propio Cett. Vin sospechaba que era un nacido de la bruma, aunque no lo era.[4] Cett abandona entonces la ciudad con sus tropas.[7]
 
-## Relationships
-He is the head of [[House Cett\|House Cett]] and sired both [[Allrianne Cett\|Allrianne]] and [[Gneorndin Cett\|Gneorndin Cett]].
+Tras el asedio, Vin obliga a Cett a jurar lealtad a Elend y se convierte en general del ejército del nuevo emperador. [8] Participa en el [[Asedio de Ciudad Fadrex]].[9]
 
+Durante el asedio se alegra de ver que [[Elend]] ha aceptado finalmente recuperar su propia capital de manos de Yomen. Ayuda a dirigir y gestionar el ejército. Según [[Elend]], si le ocurriera algo, Cett sería el tercero en la línea de mando de su imperio, después de [[Vin]] y [[Sazed]], respectivamente.
 
+Durante la planificación del asedio, Cett propone algunas de las ideas más brutales pero efectivas, como enviar partes del ejército a atacar pequeñas aldeas no defendidas para obligar a Yomen a actuar, así como simplemente asesinarle y tomar el control. [[Elend]] también le pide que elabore una lista de [[Noble\|nobles]] e informantes dentro de la ciudad que podrían ayudarles con información o quizás actuando como agentes dobles dentro de la ciudad.[9] De este modo, da a [[Vin]] información sobre cómo encontrar y contactar con [[Lentoveloz]] así como con [[Hoid]] dentro de la ciudad.[10]
 
-https://coppermind.net/wiki/Ashweather_Cett
+Durante la batalla contra los [[Koloss\|koloss]] en [[Ciudad Fadrex]], Cett se queda detrás de los combates y dirige las tácticas mientras [[Elend]] sale a ayudar allí donde sus soldados tienen problemas con los brutos koloss.[11]
+
+Como parte de la [[Catacendro\|Ascensión Final]] Sazed repara todos los defectos genéticos y dolencias físicas de las personas que estaban en los depósitos. Esto incluye a Cett, dándole la capacidad de caminar una vez más. Está tan sorprendido por esto que se pasa todo el epílogo caminando por la caverna, maravillado.[12]
+
+## Relaciones
+
+Es el jefe de la [[Casa Cett]] y engendró a [[Allrianne Cett\|Allrianne]] y a [[Gneorndin Cett]].[13]

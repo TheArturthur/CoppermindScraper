@@ -1,31 +1,24 @@
-|**Litima**|
+---
+url: "https://es.coppermind.net/wiki/Litima"
+---
+|**Litima **||
 |-|-|
-|**Profession**|Scribe|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Escriba|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-Brightness **Litima** is a [[Lighteyes\|lighteyed]] [[Alethi\|Alethi]] woman and a scribe in [[Dalinar Kholin\|Dalinar Kholin's]] warcamp on the [[Shattered Plains\|Shattered Plains]] of [[Roshar\|Roshar]].
+La brillante **Litima** es una mujer [[Alezi\|alezi]] [[Ojos claros\|ojos claros]] y escriba en el campamento de [[Dalinar Kholin]] en los campamentos de guerra de las [[Llanuras Quebradas]] de [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Es alta, rolliza y viste una [[Havah\|havah]] violeta con ribetes amarillos.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-She is tall and plump, and wears a violet [[Havah\|havah]] with yellow trim.
+Es una escriba veterana y sabe leer y escribir en [[Escritura femenina\|escritura femenina]].[2][1] También es experta en el uso de [[Vinculacañas\|vinculacañas]].[2] Tiene una joven pupila.[1]
 
-## Attributes and Abilities
-She is a senior scribe and is able to read and write in [[Women's script\|women's script]].  She is also skilled in the use of [[Spanreed\|spanreeds]]. She has a young ward.
+## Historia
 
-## History
-Dalinar had Litima read him passages from *[[The Way of Kings (in-world)\|The Way of Kings]]* in his living quarters on the [[Shattered Plains\|Shattered Plains]]. She was present when Dalinar received a [[Spanreed\|spanreed]] from [[Jasnah\|Jasnah]] regarding her research in [[Kharbranth\|Kharbranth]], but she deferred to the recently arrived [[Danlan Morakotha\|Danlan Morakotha]] to read and reply to it.
-
-
-
-https://coppermind.net/wiki/Litima
+Dalinar hizo que Litima le leyese pasajes de *[[El camino de los reyes (in-world)\|El Camino de los Reyes]]* en su alojamiento de las [[Llanuras Quebradas]].[1] Estuvo presente cuando Dalinar recibió una [[Vinculacañas\|vinculacaña]] de [[Jasnah]] sobre su investigación en [[Kharbranth]], pero dejó que el recién llegado [[Danlan Morakotha]] lo leyese y respondiese.[2]

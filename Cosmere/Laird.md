@@ -1,20 +1,22 @@
-|**Laird**|
+---
+url: "https://es.coppermind.net/wiki/Laird"
+---
+|**Laird **||
 |-|-|
-|**Profession**|[[/wiki/Obligator#Prelan]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Oficio **|[[Obligador\|Prelado]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-Prelan **Laird** was an [[Obligator\|obligator]] of the [[Canton\|Canton of Finance]] on [[Scadrial\|Scadrial]] during the times of the [[Final Empire\|Final Empire]].
+El prelado **Laird** era un [[Obligador\|obligador]] del [[Ministerio del Acero\|Cantón de las Finanzas]] en [[Scadrial]] durante los tiempos del [[Imperio Final]].
 
-## Appearance and Personality
-Like all obligators Laird is bald and wears a dark gray robe, but the complex tattoos around his eyes mark him as more than an ordinary obligator, namely a prelan. Laird has a lordly air, he doesn't bother to bow back to lesser noblemen or to dismiss servants.
+## Apariencia y personalidad
 
-## History
-He visited [[Camon\|Camon]] to arrange a transportation deal. Camon, who acted as 'Lord Jedue', tried to swindle the prelan by setting up a contract he wouldn't live up to. Laird was suspicious of Camon's too good to be true offer, but after repeated Soothings by [[Vin\|Vin]] he said that he was willing to propose Camon's adjusted offer to the council again.
-It is likely that Laird felt Vin's Soothings, as obligators are trained to recognize this, and Camon's follow-up appointment with the ministry was planned with High Prelan [[Arriev\|Arriev]] who was better suited to decide if either Vin or Camon was an [[Allomancer\|Allomancer]].
+Como todos los obligadores, Laird es calvo y lleva una túnica gris oscuro, pero la complejidad de los tatuajes alrededor de sus ojos lo marcan como algo más que un simple obligador, en concreto, como un prelado. Laird tiene un aire señorial, no se molesta en devolver el saludo a los nobles menores o en despedir a los sirvientes.[1]
 
+## Historia
 
+Visitó a [[Camon]] para arreglar un trato de transporte. Camon, quien actuó como 'lord Jedue', trató de engañar al prelado estableciendo un contrato que no cumpliría. Laird sospechó que la oferta de Camon era demasiado buena para ser verdad, pero después de repetidos aplacimientos de Vin, dijo que estaba dispuesto a llevar la oferta ajustada de Camon al Consejo nuevamente.[1]
 
-https://coppermind.net/wiki/Laird
+Probablemente Laird sentía como Vin aplacaba, ya que los obligadores están entrenados para ello, y la cita de seguimiento de Camon con el ministerio fue planificada con el alto prelado [[Arriev]], quien estaba mejor preparado para decidir si Vin o Camon eran [[Alomante\|Alomantes]].[2]

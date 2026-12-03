@@ -1,20 +1,19 @@
-|**Alabet**|
+---
+url: "https://es.coppermind.net/wiki/Alabet"
+---
+|**Alabet **||
 |-|-|
-|**Died**|Ishi 1172|
-|**Profession**|Member of Kaladin's squad in Amaram's army|
-|**Groups**|Amaram's army, [[Kaladin's squad\|Kaladin's squad]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Ishi 1172[1]|
+|**Oficio **|Miembro del escuadrón de Kaladin en el ejercito de Amaram|
+|**Grupo **|Ejército de Amaram, [[Escuadrón de Kaladin]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*Is he dead?*”
-\-Alabet, after Kaladin fells the unnamed Shardbearer.[2]
+>“*¿Está muerto? *”
+>\- Alabet, después de que Kaladin mate al portador de esquirlada sin nombre.[2]
 
+**Alabet** es un soldado ojos oscuros del ejercito de [[Amaram]] en [[Alezkar]], en [[Roshar]][2] Es uno de los cuatros supervivientes del [[Escuadrón de Kaladin\|escuadrón de Kaladin]] junto con [[Hab]], [[Reesh]] y [[Coreb]] tras el ataque de [[Helaran Davar]]. Kaladin mata al portador de esquirlada, pero rechaza las esquirladas.
 
-**Alabet** is a darkeyed soldier in [[Amaram\|Amaram's]] army in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]] He is one of the four survivors of [[Kaladin\|Kaladin's]] squad--along with [[Hab\|Hab]], [[Reesh\|Reesh]], and [[Coreb\|Coreb]]--after the attack of [[Helaran Davar\|Helaran Davar]]. Kaladin kills the Shardbearer, but refuses the Shards. 
-Later, Amaram betrays Kaladin, and Alabet and Hab have their knives out, but one of Amaram's guards slays Hab and two cut down Alabet.
-
-
-
-https://coppermind.net/wiki/Alabet
+Más tarde, Amaram traiciona a Kaladin, y Alabet y Hab sacan sus cuchillos, pero uno de los guardias de Amaram mata a Hab y dos abaten a Alabet.[1]

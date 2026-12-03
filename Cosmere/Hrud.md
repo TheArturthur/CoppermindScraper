@@ -1,18 +1,17 @@
-|**Hrud**|
+---
+url: "https://es.coppermind.net/wiki/Hrud"
+---
+|**Hrud **||
 |-|-|
-|**Groups**|[[Camon's crew\|Camon's crew]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Grupo **|[[Banda de Camon]]|
+|**Residencia **|[[Luthadel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
->“*Some say that the real Kelsier is dead, that the thing wearing his face is...something else.*”
-\-Hrud[1]
+>“*Algunos dicen que el verdadero Kelsier está muerto, que la criatura que lleva su rostro es... otra cosa. *”
+>\- Hrud[1]
 
+**Hrud** es un miembro de la banda de ladrones de [[Camon]] en [[Luthadel]] en [[Scadrial]]. Es un hombre de cara chata y callado.[1]
 
-**Hrud** is a member of [[Camon\|Camon's]] thieving crew in [[Luthadel\|Luthadel]] on [[Scadrial\|Scadrial]]. He is a flat-faced and quiet man.
-Hrud was with the rest of the [[Camon's crew\|crew]] who told [[Vin\|Vin]] the story of the Survivor of Hathsin shortly before [[Kelsier's crew\|Kelsier's crew]] arrived at their safe house. He distrusted [[Kelsier\|Kelsier]], spreading rumors of his unnatural abilities. Hrud, [[Milev\|Milev]], and the rest of the group left, leaving Vin behind to attend the meeting with Kelsier's crew.
-
-
-
-https://coppermind.net/wiki/Hrud
+Hrud estaba con el resto de la [[Banda de Camon\|banda]] que le contó a [[Vin]] la historia del Superviviente de Hathsin poco antes de que la [[Banda de Kelsier\|banda de Kelsier]] llegara a su refugio. Desconfiaba de [[Kelsier]], difundiendo rumores sobre sus habilidades antinaturales. Hrud, [[Milev]], y el resto de la banda se marcharon, dejando a Vin atrás para que asistiera a la reunión con la banda de Kelsier.[1]

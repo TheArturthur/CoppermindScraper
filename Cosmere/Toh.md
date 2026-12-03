@@ -1,32 +1,35 @@
-|**Toh**|
+---
+url: "https://es.coppermind.net/wiki/Toh"
+---
+|**Toh **||
 |-|-|
-||
-|**Family**|
-|**Siblings**|[[Evi Kholin\|Evi Kholin]]|
-|**Relatives**|[[Adolin\|Adolin]], [[Renarin\|Renarin]]|
-|**Nationality**|[[Riran\|Riran]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Toh_by_Dragontrill.png]]||
+|**Familia **||
+|**Hermanos **|[[Evi Kholin]]|
+|**Parientes **|[[Adolin]], [[Renarin]]|
+|**Nacionalidad **|[[De Rira\|de Rira]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“* The Heralds themselves favor you.*”
-\- Toh to Gavilar[1]
+>“* Los mismísimos Heraldos os favorecen *”
+>\- Toh a Gavilar[1]
 
+**Toh** es un hombre [[Rira (país)\|rirano]] en [[Roshar]] y hermano de [[Evi Kholin]]. Es cuñado de [[Dalinar]] y tío de [[Adolin]] y [[Renarin]].[1]
 
-**Toh** is a [[Rira (country)\|Riran]] man on [[Roshar\|Roshar]] and [[Evi Kholin\|Evi Kholin's]] brother. He is [[Dalinar\|Dalinar's]] brother-in-law and [[Adolin\|Adolin]] and [[Renarin\|Renarin's]] uncle.
+## Apariencia y personalidad
 
-## Appearance and Personality
-Toh is a tall [[Lighteyes\|lighteyed]] man with golden hair. Like most [[Rira (country)\|Rirans]], his skin is lighter than a typical [[Alethi\|Alethi's]]. He speaks Alethi with a thick accent, lengthening his "ah" and "oh" sounds, although his accent is not as thick as [[Evi\|Evi's]].  He is described as slender or even spindly, and walks with a delicate gait. He would never be mistaken for a soldier, even in military-style clothing.
-Toh is careful and overly cautious, with a certain sense of delicacy about him. He tends to act in a rather innocent and naive way, such as mistaking the aftermath of a brawl for a party, and he speaks a lot when nervous. [[Dalinar Kholin\|Dalinar Kholin]] thinks he is a sycophant when they first meet, although [[Gavilar Kholin\|Gavilar Kholin]] and [[Ialai Sadeas\|Ialai Sadeas]] believe him to be genuine, but desperate.
+Toh es un hombre alto [[Ojos claros\|ojos claros]] con pelo dorado. Como la mayoría de los [[Rira (país)\|riranos]], su piel es más clara que la de un alezi típico.[1][2] Habla alezi con un acento marcado, alargando los sonidos «ah» y «oh»,[1] aunque su acento no es tan marcado como el de [[Evi]].[3]  Se lo describe como delgado o incluso flaco, y camina con paso delicado.[1][2] Nunca le confundirían con un soldado, ni siquiera con ropa de estilo militar.[2]
 
-  Toh with his sister <<Evi\|Evi>>
-He has some knowledge of military strategy in western [[Roshar\|Roshar]], but is less informed regarding war in and around Alethkar. He displays curiosity about the ways in which they wage war, being particularly impressed with the use of [[Soulcaster\|Soulcasters]]. He seems to adore Alethi history, most of all the achievements of the [[Sunmaker\|Sunmaker]]. He does not display the same aversion to war as his sister, although it's uncertain how much of his behavior is genuine, and how much is his wariness of Dalinar and the need to get into Gavilar's good graces.
+Toh es cuidadoso y demasiado cauto, con un cierto sentido de la delicadeza. Suele actuar de forma bastante inocente e ingenua, como confundir las secuelas de una reyerta con una fiesta, y habla mucho cuando está nervioso.[1][2] [[Dalinar Kholin]] piensa que es un adulador cuando se conocen por primera vez, aunque [[Gavilar Kholin]] e [[Ialai Sadeas]] creen que es sincero, pero que está desesperado.[1]
 
-## History
-Toh grew up in [[Rira (country)\|Rira]] with his sister, [[Evi\|Evi]]. They presumably had a high level of status in their country, as Evi was gifted a set of [[Shardplate\|Shardplate]] at some point in her youth. When the two were in their late teens, they fled their home with Evi's Shardplate for unknown reasons, to the ire of their relatives. Evi noted that they were "exiles" from Rira, even years later. They sought out the [[Alethi\|Alethi]] and tried to use the Plate as a bargaining chip to gain political asylum, with Toh negotiating with [[Gavilar Kholin\|Gavilar Kholin]] for the two of them. Toh initially seemed to have some reservations about the ability of the Alethi to offer protection, but his doubts were removed after he met [[Dalinar Kholin\|Dalinar Kholin]] during his "Blackthorn" years. [[Ialai Sadeas\|Ialai Sadeas]] suggested that marrying Dalinar and Evi would be the best way to solidify the agreement.
-Assisted by Riran customs, Toh dragged out the betrothal, using the extra time to try and add more favorable clauses into the marriage contract. Toh wanted to become part of House Kholin's royal line, in addition to receiving protection from retribution by Rira. After Dalinar won [[Kalanor\|Kalanor's]] [[Shardblade\|Blade]] and Plate, Gavilar believed that [[House Kholin\|House Kholin's]] increased strength would not allow Toh to delay the marriage any longer. Dalinar finally married Evi in exchange for the Plate, and both she and Toh gained significant status. The Plate was later given to Evi's son, [[Adolin Kholin\|Adolin Kholin]]. [[Iri\|Iri]], which was involved in a dispute over the possession of Rira, later made a claim to the Plate, although they would never have attempted war with Alethkar. Iri's royal line did not have any blood relation to Toh and Evi, further weakening their claim.
-For some time, Toh lived in [[Kholinar\|Kholinar]] along with his sister. He seemed to integrate into Alethi society; he wore local fashion and was known to some of Dalinar's generals such as [[Havar\|Havar]]. He displayed some disdain for Dalinar's habitual visits to [[Firemoss\|firemoss]] dens. Toh was present when Evi gave birth to Adolin, and brought the good news to Dalinar. Several years later, he moved to the coast of [[Herdaz\|Herdaz]], where he lived for at least another decade under the protection of Alethi bodyguards. He is nowhere to be seen during the [[War of Reckoning\|War of Reckoning]], making his current fate uncertain. 
+![[attachments/250px-Toh_and_Evi_by_Dragontrill.jpg|Toh con su hermana <<Evi\|Evi>>]] 
+Tiene algunos conocimientos sobre la estrategia militar en [[Roshar]] occidental, pero está menos informado sobre la guerra en Alezkar y sus alrededores. Muestra curiosidad por la forma en que libran la guerra, quedando especialmente impresionado por el uso de [[Moldeador de almas\|moldeadores de almas]]. Parece adorar la historia alezi, sobre todo los logros del [[Hacedor de Soles]].[1] No muestra la misma aversión a la guerra que su hermana, aunque no está claro hasta qué punto su comportamiento es auténtico y hasta qué punto se debe a su recelo hacia Dalinar y a la necesidad de ganarse la simpatía de Gavilar.
 
+## Historia
 
+Toh creció en [[Rira (país)\|Rira]] junto a su hermana, [[Evi]]. Es de suponer que gozaban de un alto estatus en su país, ya que Evi recibió un conjunto de [[Armadura esquirlada\|armadura esquirlada]] en algún momento de su juventud.[1] Cuando ambos eran adolescentes, huyeron de su casa con la armadura esquirlada de Evi por motivos desconocidos, para ira de sus familiares.[1] Evi recordó que eran «exiliados» de Rira, incluso años después.[4] Buscaron a los [[Alezi\|alezi]] e intentaron utilizar la armadura como moneda de cambio para conseguir asilo político, negociando Toh con [[Gavilar Kholin]] por ellos dos. Al principio, Toh parecía tener ciertas reservas sobre la capacidad de los alezi para ofrecer protección, pero sus dudas se disiparon tras conocer a [[Dalinar Kholin]] durante sus años como «Espina Negra».[1] [[Ialai Sadeas]] sugirió que casar a Dalinar y Evi sería la mejor manera de consolidar el acuerdo.[1]
 
-https://coppermind.net/wiki/Toh
+Ayudado por las costumbres riranas, Toh alargó los esponsales, aprovechando el tiempo extra para intentar añadir cláusulas más favorables al contrato matrimonial.[3] Toh quería formar parte de la línea real de la casa Kholin, además de recibir protección frente a las represalias de Rira.[1] Después de que Dalinar ganase la [[Hoja esquirlada\|hoja]] y la armadura de [[Kalanor]], Gavilar creyó que el aumento de fuerza de la [[Casa Kholin\|casa Kholin]] no permitiría a Toh retrasar más el matrimonio.[1] Dalinar finalmente se casó con Evi a cambio de la armadura, y tanto ella como Toh ganaron un estatus importante.[3] Más tarde, la armadura fue entregada al hijo de Evi, [[Adolin Kholin]].[5] [[Iri]], que se encontraba inmersa en una disputa por la posesión de Rira, reclamó posteriormente la armadura, aunque nunca habría intentado una guerra con Alezkar. La línea real de Iri no tenía ningún parentesco de sangre con Toh y Evi, lo que debilitaba aún más su reclamación.[5]
+
+Durante algún tiempo, Toh vivió en [[Kholinar]] junto con su hermana. Parecía integrarse en la sociedad alezi; vestía a la moda local y era conocido de algunos generales de Dalinar, como [[Havar]]. Mostró cierto desdén por las habituales visitas de Dalinar a los antros de [[Musgoardiente\|musgoardiente]].[2] Toh estaba presente cuando Evi dio a luz a Adolin, y llevó la buena noticia a Dalinar.[2] Varios años después, se trasladó a la costa de [[Herdaz]], donde vivió al menos otra década bajo la protección de guardaespaldas alezi.[4] No se lo ve por ninguna parte durante la [[Guerra de la Venganza]], por lo que su destino actual es incierto.

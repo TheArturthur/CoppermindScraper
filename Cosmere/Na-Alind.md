@@ -1,11 +1,11 @@
-|**Na-Alind**|
+---
+url: "https://es.coppermind.net/wiki/Na-Alind"
+---
+|**Na-Alind **||
 |-|-|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-The **Na-Alind** are a family of [[Tai-na\|Tai-na]] in the [[Reshi Sea\|Reshi Sea]] area of [[Roshar\|Roshar]]. They took in the few [[Larkin\|larkin]] that survived the [[Scouring of Aimia\|scouring of Aimia]], promising to protect their "cousins".
-[[Relu-na\|Relu-na]] may be a member of the family given that she gifted [[Chiri-Chiri\|Chiri-Chiri]] to [[Rysn\|Rysn]].
+Los **Na-Alind** son una familia de [[Tai-na]] en la zona del [[Mar Reshi\|mar Reshi]] de [[Roshar]]. Acogieron a los pocos [[Larkin\|larkin]] que sobrevivieron a [[La destrucción de Aimia\|la destrucción de Aimia]], prometiendo proteger a sus «primos».[1]
 
-
-
-https://coppermind.net/wiki/Na-Alind
+[[Relu-na]] podría ser miembro de la familia, ya que regaló [[Chiri-Chiri]] a [[Rysn]].[2]

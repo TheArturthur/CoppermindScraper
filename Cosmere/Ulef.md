@@ -1,24 +1,28 @@
-|**Ulef**|
+---
+url: "https://es.coppermind.net/wiki/Ulef"
+---
+|**Ulef **||
 |-|-|
-|**Died**|c.1021 [[Final Empire\|FE]]|
-|**Groups**|[[Camon's crew\|Camon's crew]]|
-|**Birthplace**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Fallecido **|c.1021 [[Imperio Final\|IF]]|
+|**Grupo **|[[Banda de Camon]]|
+|**Lugar de nacimiento **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**Ulef** is a young skaa thief from [[Luthadel\|Luthadel]] on [[Scadrial\|Scadrial]].
+**Ulef** es un joven ladrón skaa de [[Luthadel]], en [[Scadrial]].[1]
 
-## Appearance and Personality
-He is young and gangly. He is relatively naive for someone who has grown up in the underworld. [[Vin\|Vin]] thinks that he is nice, but also knows that he would betray her in the name of self-preservation.
+## Apariencia y personalidad
 
-## History
-Ulef was a member of [[Camon\|Camon's]] [[Camon's crew\|thief crew]] at the same time as Vin. Vin noted on several occasions that Ulef was the only member of the crew that showed her any sort of kindness.
-After Camon's attempt to scam [[Arriev\|Arriev]], Vin asked Ulef to run away with her because she believed that the [[Obligator\|obligators]] might send [[Steel Inquisitor\|Steel Inquisitors]] to attack the safehouse. Ulef was the closest thing Vin had to a friend; she also did not want to leave alone, and believed that Ulef had contacts in Luthadel that could help the two of them get new jobs. Vin approached Ulef while he and a few other members of the crew were drinking together. Ulef and the others initially thought that Vin might have had a romantic interest in Ulef, but Vin quickly informed Ulef of her desire to leave. Ulef agreed, and Vin started to gather her belongings. While she was distracted, Ulef snitched to Camon. Ulef appeared to feel guilty as he watched Camon beat Vin mercilessly.
-After [[Dockson\|Dockson]] and [[Kelsier\|Kelsier]] appeared in [[Camon's safehouse\|Camon's safehouse]], Ulef was very excited about working with them; he seemed to idolize Kelsier. After quickly getting over his guilt about betraying Vin, he relayed several rumors about Kelsier's exploits to her. Like the rest of Camon's crew, he assumed that Kelsier and his crew had chosen Vin as the go-between for the two crews.
-The [[Steel Ministry\|Steel Ministry]] was still looking for Camon and Vin, and an Inquisitor eventually found the safehouse and butchered everyone that he found there. Vin saw Ulef's mangled body and was shocked by the brutality of the Inquisitor. Vin was sad about Ulef's death and put some of the blame on herself, but she still did not consider him a friend.
+Es joven y larguirucho.[1] Es relativamente ingenuo para alguien que ha crecido en los bajos fondos. [[Vin]] piensa que él es agradable, pero también sabe que la traicionaría para salvarse a sí mismo.[1]
 
+## Historia
 
+Ulef era miembro de la [[Banda de Camon\|banda de ladrones]] de [[Camon]] al mismo tiempo que Vin. Vin señaló en varias ocasiones que Ulef era el único miembro de la banda que le mostró algún tipo de simpatía.[1][2]
 
-https://coppermind.net/wiki/Ulef
+Después del intento de Camon de estafar a [[Arriev]], Vin le pidió a Ulef que huyese con ella porque creía que los [[Obligador\|obligadores]] podrían enviar [[Inquisidor de acero\|inquisidores de acero]] para atacar la guarida.[3] Ulef era lo más cercano a un amigo que tenía Vin; además, no quería irse sola y creía que Ulef tenía contactos en Luthadel que podrían ayudarlos a conseguir nuevos trabajos. Vin se acercó a Ulef mientras él y otros miembros de la banda estaban bebiendo juntos. Ulef y los demás al principio pensaron que Vin podría tener un interés romántico con Ulef, pero Vin informó rápidamente a Ulef de su deseo de irse. Ulef estuvo de acuerdo, y Vin comenzó a recoger sus pertenencias. Mientras estaba distraída, Ulef se chivó a Camon. Ulef parecía sentirse culpable mientras veía a Camon golpear a Vin sin piedad.[3]
+
+Cuando [[Dockson]] y [[Kelsier]] aparecieron en la [[Guarida de Camon\|guarida de Camon]], Ulef estaba muy emocionado por trabajar con ellos; parecía idolatrar a Kelsier. Después de superar rápidamente su culpa por traicionar a Vin, le contó a ella varios rumores sobre las hazañas de Kelsier. Como el resto de la banda de Camon, asumió que Kelsier y su banda habían elegido a Vin como intermediaria entre ambas bandas.[2]
+
+El [[Ministerio del Acero]] seguía buscando a Camon y Vin, y un inquisidor finalmente encontró el refugio y masacró a todos los que encontró allí.[4][5] Vin vio el cuerpo destrozado de Ulef y se sorprendió por la brutalidad del Inquisidor.[5] Vin estaba triste por la muerte de Ulef y se sintio en parte culpable, aunque ella no lo consideraba un amigo aún.[5]

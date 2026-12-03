@@ -1,34 +1,32 @@
-|**Yushah**|
+---
+url: "https://es.coppermind.net/wiki/Yushah"
+---
+|**Yushah **||
 |-|-|
-|**Died**|[[Battle of Thaylen Field\|Battle of Thaylen Field]], Nanishah 1174|
-|**Species**|[[Thunderclast\|Thunderclast]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|[[Batalla de la Explanada Thayleña]], Nanishah 1174[1]|
+|**Especie **|[[Tronador]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Yushah** is a [[Thunderclast\|thunderclast]] on [[Roshar\|Roshar]]. She was formerly a singer, but was turned into a thunderclast by [[Odium\|Odium]] after she died.
+**Yushah** es un [[Tronador\|tronador]] en [[Roshar]]. Antes era una cantora, pero se convirtió en una tronador por culpa de [[Odium]] después de morir.[2]
 
-## Contents
+## Aparencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+[[Venli]] observa el espíritu de Yushah en el [[Reino Cognitivo]], describiendola con el tamaño de un edificio y retocida hasta el punto de ser irreconocible como un [[Cantor\|cantor]].[3] Su cuerpo se manifiesta en el [[Reino Físico]] como un monstruo altísimo que parece un esqueleto hecho de piedra, con brazos tan largos como su cuerpo y manos que parecen ganchos o espinas.[4][5] Como otros tronadores, Yushah tiene unos nueve metros de altura y tiene ojos rojos.[4][6]
 
+## Atributos y abilidades
 
-## Appearance and Personality
-[[Venli\|Venli]] observes Yushah's spirit in the [[Cognitive Realm\|Cognitive Realm]], describing it as the size of a building and twisted to the point of being unrecognizable as a [[Singer\|singer]]. Her body manifests in the [[Physical Realm\|Physical Realm]] as a towering monster that resembles a skeleton made of stone, with arms as long as her body and hands that resemble hooks or spikes. Like other thunderclasts, Yushah is about thirty feet tall and has red eyes.
+Los tronadores son entidades cognitivas inusuales[7] que han existido desde las [[Desolación\|Desolaciones]][8] y no pueden ser matadas por los medios habituales,[9] así que no se conoce la edad de Yushah.
 
-## Attributes and Abilities
-Thunderclasts are unusual Cognitive entities that have existed since the [[Desolation\|Desolations]] and cannot usually be killed, so Yushah's age is unknown.
-She is incredibly strong and can easily crush enemies or structures with her massive hands. Despite her size, she can strike with speed and precision. Conventional weapons cannot harm thunderclasts, but [[Shardblade\|Shardblades]] can cut through their hardened bodies.
-She can understand commands from [[Odium\|Odium]] or the [[Fused\|Fused]], but does not appear to be able to speak or otherwise communicate.
+Ella es increíblemente fuerte y puede aplastar a sus enemigos o a estructuras fácilmente con sus masivas manos. A pesar de su tamaño, puede atacar con rapidez y precisión.[5] Las armas convencionales no pueden herir a los tronadores, pero las [[Hoja esquirlada\|hojas esquirladas]] pueden cortar sus cuerpos endurecidos.[10]
 
-## History
-Yushah and [[Kai-garnis\|Kai-garnis]] were the thunderclasts awakened in the midst of the [[Singer\|singer]] army before the [[Battle of Thaylen Field\|Battle of Thaylen Field]], near the bay adjacent to [[Thaylen City\|Thaylen City]]. The spirits of the thunderclasts sank into the stone of the ground, animating it; Kai-garnis emerged into the [[Physical Realm\|Physical Realm]] first and was tasked with destroying the city wall and attacking the [[Thaylen Gemstone Reserve\|Thaylen Gemstone Reserve]]. [[Dalinar Kholin\|Dalinar Kholin]] knew Yushah had manifested a short time later, hearing the loud cracks of stone as her body took shape. Yushah headed east across the battlefield, meeting Kai-garnis when she returned with the [[King's Drop\|King's Drop]]; Odium assigned Yushah to help guard it. Yushah stayed near the rear of Odium's army while Kai-garnis moved back into the city to attack the Oathgate.
-After Dalinar realized the importance of the King's Drop, he sent [[Lift\|Lift]] to retrieve it. Lift pursued the [[Fused\|Fused]] that was carrying the gemstone, but came too close to Yushah, who was smashing the ground attempting to crush Lift despite inadvertently killing nearby allies. Yushah eventually landed a blow on Lift, severely injuring her, and moved to kill her. However, [[Szeth\|Szeth]] appeared wielding an unsheathed [[Nightblood\|Nightblood]], cleaving Yushah in two and subsequently vaporizing her body.
-Nightblood is known to consume [[Investiture\|Investiture]] and destroy in all three [[Realmatic Theory\|Realms]], and Yushah is permanently dead. Yushah's death is not something Odium would have anticipated, and will have ramifications in the future.
+Puede entender órdenes de [[Odium]] o los [[Fusionado\|Fusionados]],[5] pero no parece ser capaz de hablar o comunicarse por ella misma.
 
+## Historia
 
+Yushah y [[Kai-garnis]] son los tronadores que fueron despertados para el ejército de [[Cantores\|cantores]] antes de la [[Batalla de la Explanada Thayleña]], cerca de la bahía contigua a [[Ciudad Thaylen]]. Los espíritus de los tronadores se hundieron en la piedra del suelo, animandola; Kai-garnis aparece al [[Reino Físico]] antes y se le encarga derribar la muralla de la ciudad y atacar la [[Reserva Thayleña de Gemas]].[3] [[Dalinar Kholin]] sabía que Yushah se había manifestado poco después, ya que oyó los ruidosos crujidos de la piedra mientras el cuerpo tomaba forma.[3] Yushah se dirigió al este a través del campo de batalla, encontrándose con Kai-garnis cuando volvía con la [[Lágrima del Rey]]; Odium asignó a Yushah ayudar a protejerla.[5] Yushah se quedó cerca de la retaguardia del ejército de Odium, mientras que Kai-garnis volvió a la ciudad para atacar la Puerta Jurada.[5]
 
-https://coppermind.net/wiki/Yushah
+Al darse cuenta de la importancia de la Lágrima del Rey, Dalinar envió a [[Lift]] a recuperarla. Lift persiguió al [[Fusionado]] que transportaba la gema, pero pasó demasiado cerca de Yushah, quien estaba golpeando el suelo en un intento de aplastar a Lift aunque también estubiera matando aliaos cercanos sin darse cuenta.[5] Yushah consigue golpear a Lift eventualmente, hiriendola de gravedad, y prosiguió a matarla. Sin embargo, [[Szeth]] apareció blandiendo a [[Sangre Nocturna]] desenvainada, cortando a Yushah en dos y vaporizando su cuerpo.[5]
+
+Sangre Nocturna es conocida por consumir [[Investidura]] y destruirla en los tres [[Teoría Realmática\|Reinos]],[11] así que Yushah está muerta permanentemente.[9] La muerte de Yushah no es algo que Odium hubiera anticipado, y tendrá ramificaciones en el futuro.[9]

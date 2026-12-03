@@ -1,28 +1,24 @@
-|**Gtet**|
+---
+url: "https://es.coppermind.net/wiki/Gtet"
+---
+|**Gtet **||
 |-|-|
-|**Type**|Sword|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Espada|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-The **gtet** is a traditional sword used in [[Thaylenah\|Thaylenah]] on [[Roshar\|Roshar]].
+El **gtet** es una espada tradicional usada en [[Thaylenah]], en [[Roshar]].[1]
 
-## Contents
+## Apariencia
 
-1 Appearance. [[#Appearance]] 
-2 Known Users. [[#Known Users]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+El gtet tiene una gran hoja de forma triangular muy parecida a una cuña. La hoja se extiende más allá de la empuñadura, que se sujeta como un puño. El agarre está directamente en la parte inferior y parte de la empuñadura descansa alrededor de la muñeca para proporcionar soporte. Es más como un mango que una verdadera empuñadura.[2] El gtet se lleva en una funda al costado cuando no se utiliza.[1]
 
+## Usuarios conocidos
 
-## Appearance
-The gtet has a large, triangular-shaped blade that is very wedge-like. The blade extends down past the grip, which is held like a fist. The grip is directly at the bottom and part of the hilt rests around the wrist for support. It is more of a handle than a true hilt. The gtet is carried in a sheath at one's side when it is not in use.
+[[Kylrm]], uno de los guardias de [[Vstim]], lleva un gtet como arma, junto con un arco.[1]
 
-## Known Users
-[[Kylrm\|Kylrm]], one of [[Vstim\|Vstim's]] guards, carries a gtet as his weapon, along with a bow.
-[[Adolin Kholin\|Adolin Kholin]] brings a gtet with him on his expedition to visit [[Lasting Integrity\|Lasting Integrity]]. He shows it to [[Godeke\|Godeke]] before they depart.
+[[Adolin Kholin]] lleva consigo un gtet en su expedición para visitar [[Integridad Duradera]]. Se lo enseña a [[Godeke]] antes de partir.[2]
 
-## Trivia
-The description of the gtet has some similarities to both a [[Roshar\|Rosharan]] blade known as the [[Kattari\|kattari]] and a real-life dagger from India known as the .
+## Curiosidades
 
-
-https://coppermind.net/wiki/Gtet
+- La descripción del gtet tiene algunas similitudes tanto con una hoja de [[Roshar]] conocida como [[Kattari\|kattari]] como con una daga de la vida real de la India conocida como katar..

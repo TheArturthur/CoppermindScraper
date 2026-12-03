@@ -1,12 +1,11 @@
-|**Velf**|
+---
+url: "https://es.coppermind.net/wiki/Velf"
+---
+|**Velf **||
 |-|-|
-|**Region**|[[Sycla\|Sycla]]|
-|**Nation**|[[Geant\|Geant]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Sycla]]🐱︎|
+|**Nación **|[[Geant]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Velf** is a city on the border of [[Geant\|Geant]] and [[Svorden\|Svorden]] in northeastern [[Sycla\|Sycla]] on [[Sel\|Sel]]. In a [[Fjordell\|Fjordell]] map of the region, it is the only labeled city within Geant, suggesting that it is the nation's capital.
-
-
-
-https://coppermind.net/wiki/Velf
+**Velf** es una ciudad en la frontera de [[Geant]] y [[Svorden]] en el noreste de [[Sycla]] en [[Sel]]. En un mapa [[Fjordell\|fjordell]] de la región. Es la única ciudad etiquetada en Geant, lo que sugiere que es la capital de la nación.[1]

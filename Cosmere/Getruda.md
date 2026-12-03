@@ -1,35 +1,31 @@
-|**Getruda**|
+---
+url: "https://es.coppermind.net/wiki/Getruda"
+---
+|**Getruda **||
 |-|-|
-||
-|**Died**|Killed by [[Waxillium Ladrian\|Waxillium Ladrian]] in 348 [[Catacendre\|PC]]|
-|**Abilities**|[[Hemalurgy\|Hemalurgist]]|
-|**Groups**|[[Set\|Set]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|![[attachments/200px-Getruda_by_Matthew_Johnson.png]]||
+|**Fallecido **|Asesinada por [[Waxillium Ladrian]] en 348 [[Catacendro\|PC]][1]|
+|**Capacidades **|[[Hemalurgia\|Hemalurgo]]|
+|**Grupo **|[[El Grupo]]🐱︎|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Lost Metal\|The Lost Metal]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Getruda** is a member of the [[Set\|Set]] on [[Scadrial\|Scadrial]] and the partner of [[Dumad\|Dumad]]. She is a [[Bloodmaker\|Bloodmaker]] and [[Slider\|Slider]] with a notable obsession with [[Wayne\|Wayne]].
+**Getruda** es miembro del [[El Grupo\|Grupo]] en [[Scadrial]] y compañera de [[Dumad]].[2] Es una [[Hacedor de sangre\|hacedora de sangre]] y [[Deslizador\|deslizadora]], y tiene una obsesión considerable con [[Wayne]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Getruda es una mujer de estatura baja. Suele llevar un bombín e imitar a Wayne aunque, según éste, su acento es un despropósito. Ella afirma entenderle, pero su juicio de Wayne es meramente superficial. Por ejemplo, cree que al nacidoble le gusta sentir dolor e intenta forzarse a disfrutar de la sensación durante las peleas. Cuando Wax le pregunta por su obsesión, ella le contesta que hay personas a quienes les llama tener la oportunidad de convertirse en otra persona.
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Getruda is a short woman who often wears a bowler hat. She has a remarkable obsession with Wayne and attempts to imitate him, although according to Wayne her accent is all over the place. While she claims to have understood him, it is just a superficial thing; for example, she believes him to enjoy feeling pain, and she tries to brute-force liking it as well mid-fight. When asked about this obsession by Wax, she said that for certain people the chance to become someone else is appealing.
+Getruda es una deslizadora y hacedora de sangre, con una reserva de salud muy grande en su mente de metal. Sus habilidades tienen origen [[Hemalurgia\|hemalúrgico]]. No se sabe si tiene algún otro clavo hemalúrgico en el cuerpo. Es muy hábil con los bastones de duelo, más incluso que [[Waxillium Ladrian]] y [[Wayne]].
 
-## Attributes and Abilities
-Getruda is a Slider and a Bloodmaker with large quantities of health stored in her metalmind. Her abilities are the result of [[Hemalurgy\|Hemalurgy]] and not natural; it is unknown whether or not she has other spikes in her body. She is remarkably skilled with dueling canes, more than [[Waxillium Ladrian\|Waxillium Ladrian]] and [[Wayne\|Wayne]].
+## Historia
 
-## History
-Getruda is introduced in The Lost Metal as a direct antagonist to Wayne. She is partnered with Dumad, who plays the same antagonistic, mirror role with Wax. She is first seen during the Bilming Raid when she barges into a speed bubble Wayne had set up so that he and Marasi could confer and plan in the midst of the battle. This is the first time one of Wayne's speed bubbles is infringed upon, and it disturbs both him and Marasi. 
-Throughout The Lost Metal she antagonizes and annoys Wayne, trying to mimic not only his abilities, but also his personality.
+Getruda aparece en *El metal perdido* como antagonista directa de Wayne. Forma pareja con Dumad, que desempeña el mismo papel antagónico y reflejo de Wax. Se la ve por primera vez durante el asalto a Bilming, cuando irrumpe en una burbuja de velocidad que Wayne había instalado para que él y Marasi pudieran hablar y planear en medio de la batalla. Esta es la primera vez que una de las burbujas de velocidad de Wayne es invadida, lo que le perturba tanto a él como a Marasi.
 
-
-
-https://coppermind.net/wiki/Getruda
+A lo largo de *El metal perdido*, se enemista con Wayne y lo molesta, tratando de imitar no sólo sus habilidades, sino también su personalidad.

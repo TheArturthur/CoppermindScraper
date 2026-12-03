@@ -1,47 +1,38 @@
-|**Rian**|
+---
+url: "https://es.coppermind.net/wiki/Rian"
+---
+|**Rian **||
 |-|-|
-|**Profession**|Guardsman|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Oficio **|Guardia|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-For the noble from the Final Empire, see [[Rian Strobe\|Rian Strobe]].
->“*You can’t save [[Replar Innate\|him]]. [[Bleeder\|She’s]] going to kill him. She promised me freedom, but here I am, bound. Oh, [[Ruin\|Ruin]].*”
-\-Rian to Waxillium Ladrian[1]
+>“*No puedes [[Replar Innate\|salrvarlo]]. Ella lo matará. Me prometió libertad, pero aquí estoy, maniatado. Ay, [[Ruina]].*”
+>\- Rian a Waxillium Ladrian[1]
 
-**Rian** is one of Governor [[Replar Innate\|Replar Innate's]] guardsmen in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+**Rian** es uno de los guardias del gobernador [[Replar Innate]] en [[Elendel]], en [[Scadrial]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+No se sabe nada de la apariencia de Rian, pero a menudo usa el traje oscuro y sombrero que es el uniforme de los guardias del gobernador.[2]
 
-2. [[#Early Life]] 
-2. [[#Assassination Attempt]] 
-2. [[#Imprisonment]] 
+Es difícil saber cómo es normalmente la personalidad de Rian. Tras la manipulación de Sangradora, Rian parece estar loco.[1] Habla entre dientes y murmura sin sentido. También se balancea hacia adelante y hacia atrás mientras está sentado o de pie[2] y parece entender solo de manera tangencial lo que está sucediendo a su alrededor.[1] Solo a veces mira a la gente con la que está hablando, y de vez en cuando comienza a tararear. Se desconoce si Rian se recuperará alguna vez de la intromisión de Sangradora en su mente.
 
+## Historia
 
-3 Notes. [[#Notes]] 
+### Juventud
 
+Rian nació como un hombre normal, no es parte de una familia noble.[1] En algún momento de su vida, fue contratado como uno de los guardias del gobernador.[2]  También comenzó una familia, y tuvo al menos una hija.[1] Mientras trabajaba de guardia, fue [[Hemalurgia\|clavado]] por Sangradora.[3] Se desconoce que tipo de clavo usó, pero es posible que estuviese hecho de [[Trellium\|trellium]], como pros clavos usados anteriormente por ella.[4] Puso usar este clavo para ganar algo de control sobre las acciones de Rian.[1] Sangradora hizo que Rian llevase mentes de acero falsas, esperando que si era arrestado los alguaciles creerían que él era responsable del asesinato de lord [[Winsting Innate]]. También le introdujo una moneda del pasado de [[Waxillium Ladrian]] en el antebrazo, con un mensaje para Wax, en caso de que este se diese cuenta de que Rian no era el auténtico criminal.
 
-## Appearance and Personality
-Nothing is known of Rian's appearance, but he often wears the dark suit and hat that is the uniform of the governor's guards.
-It is difficult to know what Rian's personality is like normally. After Bleeder influences his mind, Rian appears mad. He mutters and mumbles to himself nonsensically. He also rocks back and forth while sitting or standing and appears to only tangentially understand what is going on around him. He only sometimes looks at people that he is speaking to, and he will randomly break into humming on occasion. It is uncertain if or when Rian will ever recover from Bleeder's interference with his mind.
+### Intento de asesinato
 
-## History
-### Early Life
-Rian was born a common man, he was not part of any noble family. At some point in Rian's life, he was hired as one of the governor's guardsmen.  He also began a family, and had at least one child, a daughter. While working as a guard, he was [[Hemalurgy\|spiked]] by Bleeder. It is unknown what type of spike she used, but it is likely that it was made of [[Trellium\|trellium]], like other spikes Bleeder used. She was able to use this spike to gain some level of control over Rian's actions. Bleeder made Rian wear fake steelminds, hoping that if Rian was arrested, the constables would believe that Rian was responsible for the assassination of Lord [[Winsting Innate\|Winsting Innate]]. She also inserted a rare coin from [[Waxillium Ladrian\|Waxillium Ladrian's]] past into Rian's forearm, with a message for Waxillium, in case Wax realized that Rian was not a true criminal.
+Tras el asesinato de Winsting Innate, el gobernador Innate dio un discurso defendiendo a su hermano.[2] Rian era uno de los guardias del gobernador presente en el evento. Mientras el gobernador comenzaba a finalizar su discurso, Sangradora habló con él, diciéndole que disparase al gobernador.[1] Rian comenzó a agitarse y girar en su lugar.[2] Después de hacer una mueca de dolor y susurrarse a sí mismo, Rian levantó su revólver y apuntó al gobernador. La alguacil [[Marasi Colms]] fue la única en ver como actuaba Rian, y se enfrentó a él creando una burbuja de [[Cadmio\|cadmio]]. Esto ralentizó el tiempo alrededor de Rian y ella justo antes de que Rian lograse disparar su arma, dando tiempo a los guardias para llevar al gobernador a un lugar seguro. Los otros guardias se dieron cuenta rápidamente de lo que estaba sucediendo y lo detuvieron a pesar de su resistencia.
 
-### Assassination Attempt
-After Winsting Innate was murdered, Governor Innate gave a speech defending his brother's character. Rian was one of the governer's guardsmen present at the event. As the governor began to end his speech, Bleeder spoke to him, telling him to shoot the governor. Rian began shuffling and turning in place. After grimacing in pain and whispering to himself, Rian raised his revolver and took aim at the governor. Constable [[Marasi Colms\|Marasi Colms]] was the only one to see Rian's actions, but she tackled Rian and created a [[Cadmium\|cadmium]] bubble. This slowed time around Rian and her just before Rian managed to fire his gun, giving the guards time to rush the governor to safety. The other guardsmen rapidly realized what was happening and apprehended Rian despite his struggles.
+### Encarcelamiento
 
-### Imprisonment
->“*Why did you leave, Wax?*”
-\-Bleeder's message to Wax on the coin[5]
+>“*¿Por qué te fuiste, Wax?*”
+>\- Mensaje de Sangradora a Wax grabado en la moneda[5]
 
-Rian was brought to a cell designed to hold [[Metalborn\|Metalborn]] in the First Octant precinct station, where he was questioned by Constable-General [[Claude Aradel\|Claude Aradel]], Captain [[Reddi\|Reddi]], Lieutenant [[Caberel\|Caberel]], and Marasi. They had no luck getting Rian to talk, all he would do was mumble. Reddi and Cabarel were in favor of trying to beat a confession out of Rian or threatening his daughter, but Marasi dissuaded them from those illegal courses of action. Soon afterward, Waxillium and [[Wayne\|Wayne]] arrived at the precinct. Wax determined that Rian's metalminds were fake by trying to Push on them. He and Wayne questioned to Rian briefly and Rian admitted that Bleeder had made him try to kill the governor, and that she would continue trying. Rian told Wax about Bleeder's message in his forearm and Wax cut his arm open to retrieve the coin. Marasi and the constables continued to question Rian after Wax and Wayne left, but they learned nothing. They did discover the Hemalurgic spike embedded in Rian's body, but the metal it was made of is not mentioned.
-
-
-
-https://coppermind.net/wiki/Rian
+Rian fue llevado a una celda diseñada para mantener a un [[Nacido del metal\|nacido del metal]] en la comisaría de Primer Octante, donde fue interrogado por el comisario general [[Claude Aradel]], el capitán [[Reddi]], la teniente [[Caberel]] y Marasi.[1] No tuvieron suerte haciendo hablar a Rian, todo lo que hacía era murmurar. Reddi y Cabarel estaban a favor de intentar sacarle una confesión a Rian o amenazar a su hija, pero Marasi los disuadió de esos cursos de acción ilegales. Poco después, Waxillium y [[Wayne]] llegaron a la comisaría. Wax llegó a la conclusión de que las mentes de metal de Rian eran falsas cuando intentó empujarlas. Wayne y él interrogaron a Rian brevemente y este admitió que Sangradora lo había forzado a tratar de matar al gobernador, y que ella continuaría intentandolo. Rian le contó a Wax sobre el mensaje de Sangradora en su antebrazo y Wax se abrió el brazo para recuperar la moneda. Marasi y los alguaciles continuaron interrogando a Rian después de que Wax y Wayne se fuesen, pero no le sacaron nada.[3] Descubrieron el clavo hemalúrgico que tenía intestado en el cuerpo de Rian.

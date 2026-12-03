@@ -1,26 +1,27 @@
-|**Davim**|
+---
+url: "https://es.coppermind.net/wiki/Davim"
+---
+|**Davim **||
 |-|-|
-|**Groups**|[[Council of Five\|Council of Five]]|
-|**Species**|[[Singer\|Singer]]|
-|**Residence**|[[Narak\|Narak]]|
-|**Nationality**|[[Listener\|Listener]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Grupo **|[[Consejo de los Cinco]]🐱︎|
+|**Especie **|[[Cantor]]|
+|**Residencia **|[[Narak]]|
+|**Nacionalidad **|[[Oyente]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“* We must be unified in this decision. I will accept nothing else.*”
-\- Davim about taking on stormform[1]
+>“* We must be unified in this decision. I will accept nothing else. *”
+>\- Davim about taking on stormform[1]
 
+**Davim** es miembro del [[Consejo de los Cinco]] de los [[Oyentes\|oyentes]] en [[Narak]] durante la [[Guerra de la Venganza]] en [[Roshar]].[1]
 
-**Davim** is a member of the [[Listener\|listener]] [[Council of Five\|Council of Five]] in [[Narak\|Narak]] during the [[War of Reckoning\|War of Reckoning]] on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Davim wears [[Workform\|workform]], representing it in the Council of Five. He's broad-faced, with skin that is mostly black with some red swirls. He is somewhat impatient, seeking to obtain the ability to use [[Stormform\|stormform]] regardless of the dangers that it might pose. Nonetheless, he is reasonable and relatively careful, and acknowledges that the Council needs to be unified given the possible dangers of the new form. After seeing the changes in [[Eshonai\|Eshonai]], he's still eager to use it, and becomes tempted by the power that the form bestows.
+Davim lleva la [[Forma de trabajo\|forma de trabajo]], representándola en el Consejo de los Cinco. Es de cara ancha, con la piel mayoritariamente negra con algunos remolinos rojos. Es un poco impaciente, ya que quiere obtener la capacidad de usar la [[Regal\|forma de tormenta]] sin importar los peligros que pueda suponer.[1] No obstante, es razonable y relativamente cuidadoso, y reconoce que el Consejo necesita estar unificado dados los posibles peligros de la nueva forma.[1] Después de ver los cambios en [[Eshonai]], sigue deseando usarla, y se ve tentado por el poder que la forma otorga.[2]
 
-## History
-At some point during the [[War of Reckoning\|War of Reckoning]], Davim was chosen for the Council of Five and joined it in workform. After [[Venli\|Venli]] proposed the plan of taking on stormform, he was eager to try it out. Nonetheless, he sided with Eshonai in saying that she should be the one to perform the test, as Venli was too important to lose. He was also concerned about the possibility of Eshonai herself dying, pointing out that she was their last remaining [[Shardbearer\|Shardbearer]].
-After Eshonai was taken over by stormform, Davim was initially angry with her for not sharing her plans with the rest of the Five, then cautious about her proposed plan to transform the entire listener population. Later, he inquired about how the new form felt, and became far more interested in taking it on when he heard the answer. He intended to speak with Eshonai further about the topic out of earshot of other members of the Five, and she believed he was already on her side. His attitude implied that he planned to wear stormform himself, but whether he did so is unknown.
+## Historia
 
+En algún momento de la [[Guerra de la Venganza]], Davim fue elegido para el Consejo de los Cinco y se unió a él en la forma de trabajo. Después de que [[Venli]] le propusiera el plan de adoptar la forma tormenta, estaba ansioso por probarla. Sin embargo, se puso del lado de Eshonai al decir que debía ser ella quien realizara la prueba, ya que Venli era demasiado importante para perderla. También le preocupaba la posibilidad de que la propia Eshonai muriera, señalando que era la última [[Portador de esquirlada\|portadora de esquirlada]] que les quedaba.[1]
 
-
-https://coppermind.net/wiki/Davim
+Después de que Eshonai asumiera la forma tormenta, Davim se enfadó inicialmente con ella por no compartir sus planes con el resto de los Cinco, y luego se mostró cauto ante su propuesta de transformar a toda la población oyente. Más tarde, preguntó cómo se sentía la nueva forma, y se interesó mucho más en adoptarla cuando escuchó la respuesta. Tenía la intención de seguir hablando con Eshonai sobre el tema fuera del alcance de los demás miembros de los Cinco, y ella creía que él ya estaba de su parte.[2] Su actitud implicaba que planeaba llevar él mismo la forma tormenta, pero se desconoce si lo hizo.

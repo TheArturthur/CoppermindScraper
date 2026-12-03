@@ -1,21 +1,21 @@
-|**Sudi Valam**|
+---
+url: "https://es.coppermind.net/wiki/Sudi_Valam"
+---
+|**Sudi Valam **||
 |-|-|
-|**Family**|
-|**Parents**|[[Valam\|Valam]]|
-|**Siblings**|[[Redin\|Redin]]|
-|**Born**|c. 1117|
-|**Died**|c. 1173|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Familia **||
+|**Padres **|[[Valam]]|
+|**Hermanos **|[[Redin]]|
+|**Nacido en **|c. 1117[2]|
+|**Fallecido **|c. 1173[3]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Sudi Valam** is a [[Veden\|Veden]] noble on [[Roshar\|Roshar]]. She's the daughter of [[Highprince\|Highprince]] [[Valam\|Valam]].
+**Sudi Valam** es una noble [[Veden]] en [[Roshar]]. Es la hija del [[Alto príncipe\|alto príncipe]] [[Valam]].[1]
 
-## History
-In 1172, [[Lin Davar\|Lin Davar]] suggested that his son [[Balat\|Balat]] marry Sudi; Lin was hoping to gain political influence for [[House Davar\|House Davar]]. Balat pointed out that she was in her fifties at the time, and had been recently widowed after a duel. Balat also believed that Valam would never approve of the marriage, although Lin felt that House Davar's newfound wealth might change his mind. Balat protested vigorously, even insulting Lin and nearly coming to blows with him. Balat was particularly agitated by Lin's suggestion because he was in love with [[Eylita Tavinar\|Eylita Tavinar]].
-After the [[Veden civil war\|Veden civil war]], when King [[Valam\|Valam]] was on his deathbed, he mentioned that [[Redin\|Redin]] was his only living child, indicating that Sudi died at some point in late 1172 or 1173.
+## Historia
 
+En 1172, [[Lin Davar]] sugirió que su hijo [[Balat]] se casase con Sudi; Lin esperaba ganar influencia política para la [[Casa Davar\|casa Davar]]. Balat señaló que entonces tenía unos cincuenta años y había enviudado recientemente tras un duelo.[1] Balat también creía que Valam nunca aprobaría el matrimonio, aunque Lin pensaba que la nueva riqueza de la casa Davar podría hacerle cambiar de opinión.[1] Balat protestó enérgicamente, incluso insultó a Lin y estuvo a punto de llegar a las manos con él. A Balat le molestaba especialmente la sugerencia de Lin porque estaba enamorado de [[Eylita Tavinar]].[1]
 
-
-https://coppermind.net/wiki/Sudi_Valam
+Después de la [[Guerra civil veden\|guerra civil veden]], cuando el rey [[Valam]] estaba en su lecho de muerte, mencionó que [[Redin]] era su único hijo vivo, lo que indica que Sudi murió en algún momento a finales de 1172 o 1173.[3]

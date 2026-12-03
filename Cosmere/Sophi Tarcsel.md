@@ -1,25 +1,29 @@
-|**Sophi Tarcsel**|
+---
+url: "https://es.coppermind.net/wiki/Sophi_Tarcsel"
+---
+|**Sophi Tarcsel **||
 |-|-|
-|**Parents**|[[Remmingtel Tarcsel\|Remmingtel Tarcsel]]|
-|**Born**|c. 327 [[Catacendre\|PC]]|
-|**Profession**|Inventor, entrepreneur|
-|**Residence**|15 Stranat Place, [[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Padres **|[[Remmingtel Tarcsel]]|
+|**Nacido en **|c. 327 [[Catacendro\|PC]][1]|
+|**Oficio **|Inventora, emprendedora|
+|**Residencia **|Plaza Stranat 15, [[Elendel]][2]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-**Sophi Tarcsel** is an inventor in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+**Sophi Tarcsel** es una inventora de [[Elendel]], en [[Scadrial]].
 
-## Appearance and Personality
-She is a short woman with long, straight blonde hair and a lean face, and is seen wearing a green dress. [[Wayne\|Wayne]] thinks she looks like she is around fifteen years old. She is intelligent, ambitious, and very determined. She is fiercely defensive of her father's work and legacy.
+## Apariencia y personalidad
 
-## History
-Sophi's father, [[Remmingtel Tarcsel\|Remmingtel Tarcsel]], was an inventor. She claimed that he invented the incandescent light bulb and that his work was stolen by Professor [[Hanlanaze\|Hanlanaze]]. She wrote opinion pieces in the Elendel broadsheets trying to bring this to light. When she met [[Wayne\|Wayne]] masquerading as Professor Hanlanaze, she slapped him and told him that he should always remember what he did to her father. This took Wayne aback, as it reminded him of his history with [[Allriandre\|Allriandre's]] father.
-One of Sophi's inventions was a sound amplification system that was used for at least one of Governor [[Replar Innate\|Replar Innate's]] speeches. 
-She understood that marketing was as important as inventing in order to be successful, and was determined to succeed where her father had failed. To this end, she placed ads in the broadsheets looking for people willing to invest in electrics. Sophi was later spotted by Wayne at a party after Elendel was saved from Bleeder. He asked her if she needed money, which she excitedly accepted while talking about the potential of electricity.
-[[Wax\|Wax]] and his colleagues later visited [[New Seran\|New Seran]] on the edge of the [[Elendel Basin\|Elendel Basin]] and were surprised to see that Sophi's amplification devices were already available there. They were used during a speech by [[Bastien Severington\|Bastien Severington]]. When Wayne later mistook the [[Bands of Mourning\|Bands of Mourning]] for a simple (but extremely valuable) [[Aluminum\|aluminum]] spearhead, he grabbed it thinking that it could be sold to help fund Sophi's business.
-Within the next few years, Sophi formed a highly profitable company called [[Tarcsel Electric\|Tarcsel Electric]]. Wayne invested heavily in her business, and its success contributed a large portion of his wealth.
+Es una mujer baja con pelo rubio largo y liso, tiene un rostro delgado y es vista llevando un vestido verde.[3][1] [[Wayne]] cree que ella parece tener alrededor de quince años.[1] Es inteligente, ambiciosa y muy decidida.[1] Ella defiende ferozmente el trabajo y legado de su padre.[1]
 
+## Historia
 
+El padre de Sophi, [[Remmingtel Tarcsel]], fue un inventor. Ella asegura que él inventó la bombilla incandescente y que su trabajo fue robado por el profesor [[Hanlanaze]].[1] Escribió artículos de opinión en los periódicos de Elendel tratando de sacar esto a la luz.[3] Cuando se encuentra con [[Wayne]] disfrazado del profesor Hanlanaze, le dio una bofetada y le dijo que siempre debería recordar lo que le hizo a su padre.[1] Esto tomó a Wayne desprevenido, y le recordó su historia con el padre de [[Allriandre]].[1]
 
-https://coppermind.net/wiki/Sophi_Tarcsel
+Una de las invenciones de Sophi fue un sistema de amplificación de sonido que se utilizó al menos en uno de los discursos del gobernador [[Replar Innate]].[3] 
+Ella comprendió que el marketing era tan importante como la invención para tener éxito, y estaba decidida a triunfar donde su padre había fracasado.[1] Para lograr esto, colocó anuncios en los periódicos buscando personas dispuestas a invertir en electrónica.[2] Sophi fue vista más tarde por Wayne en una fiesta después de que Elendel fuese salvada de Sangradora. Él le preguntó si necesitaba dinero, lo cual ella aceptó con entusiasmo mientras hablaba sobre el potencial de la electricidad.[4]
+
+[[Wax]] y sus colegas visitaron más tarde [[Nueva Seran]] al borde de la [[Cuenca de Elendel]] y se sorprendieron al ver que los dispositivos de amplificación de Sophi ya estaban disponibles allí. Fueron usados durante un discurso de [[Bastien Severington]].[5] Cuando Wayne más tarde confundió los [[Brazales de Duelo]] con una simple (pero extremadamente valiosa) punta de lanza de [[Aluminio\|aluminio]], la tomó pensando que podría venderla para ayudar a financiar el negocio de Sophi.[6]
+
+En los siguientes años, Sophi formó una compañía altamente rentable llamada [[Electricidad Tarcsel]].[7] Wayne invirtió mucho en su empresa, y su éxito contribuyó en gran medida a su riqueza.[7]

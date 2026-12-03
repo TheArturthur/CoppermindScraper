@@ -1,19 +1,22 @@
-|**Beld**|
+---
+url: "https://es.coppermind.net/wiki/Beld"
+---
+|**Beld **||
 |-|-|
-|**Died**|killed by [[Szeth\|Szeth]]|
-|**Profession**|[[King's Guard\|King's Guard]]|
-|**Groups**|[[Bridge Four\|Bridge Four]], Kholin army, [[King's Guard\|King's Guard]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Fallecido **|Asesinado por [[Szeth]][1]|
+|**Oficio **|[[Guardia del Rey]]🐱︎|
+|**Grupo **|[[Puente Cuatro]]🐱︎, Ejército de Kholin, [[Guardia del Rey]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Beld** is a member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]].
-Beld serves as a member of Bridge Four under [[Highprince\|Highprince]] [[Torol Sadeas\|Torol Sadeas]]. He is not a slave, so this is likely due to some indiscretion as a soldier. He presumably fights in the [[Battle of the Tower\|Battle of the Tower]] with the rest of Bridge Four, although he is not mentioned by name. He is then freed from service under Sadeas when Highprince [[Dalinar Kholin\|Dalinar Kholin]] trades his [[Shardblade\|Shardblade]], [[Oathbringer (Shardblade)\|Oathbringer]], for the freedom of the bridgemen.
-Despite the fact that he has never been a slave, Beld receives the Bridge Four freedom tattoo on his forehead, composed of the [[Glyph\|glyph]] for freedom, as well as the date of their freedom and the words "Bridge Four".
-Beld also serves as a member of the [[King's Guard\|King's Guard]], protecting King [[Elhokar\|Elhokar]]. During [[Szeth\|Szeth's]] first attempt on [[Dalinar\|Dalinar's]] life at the [[Pinnacle\|Pinnacle]], Captain [[Kaladin\|Kaladin]] sends Beld and [[Hobber\|Hobber]] ahead of the main group as an advanced guard. Beld is run through by Szeth's [[Honorblade\|Honorblade]] and is killed instantly.
-[[Kaladin\|Kaladin]] remembers him, [[Jaks\|Jaks]], [[Malop\|Malop]], [[Pedin\|Pedin]], [[Rod (Roshar)\|Rod]], [[Mart\|Mart]], [[Goshel\|Goshel]], [[Nalma\|Nalma]], [[Dallet\|Dallet]] and the squad, and [[Tien\|Tien]] while trying to say the Fourth [[Immortal Words\|Ideal]] of the [[Windrunners\|Windrunners]].
+**Beld** es uno de los miembros del [[Puente Cuatro]] en [[Roshar]].[2]
 
+Beld sirve como miembro del Puente Cuatro bajo el mando del [[Alto príncipe\|alto príncipe]] [[Torol Sadeas]]. No es un esclavo, así que su estancia en las cuadrillas puede deberse a insubordinación. Probablemente haya participado en la [[Batalla de la Torre]], aunque no se le menciona explícitamente. Después de esta batalla es liberado de su servicio a Sadeas, cuando el alto príncipe [[Dalinar Kholin]] cambia su [[Hoja esquirlada\|hoja esquirlada]], [[Juramentada (hoja esquirlada)\|Juramentada]], por la libertad de los hombres del puente.[3]
 
+Aunque nunca haya sido un esclavo, también se hace el tatuaje del Puente Cuatro en la frente, compuesto por el [[Glifo\|glifo]] de «libertad», además de la fecha de su liberación y las palabras «Puente Cuatro».[2]
 
-https://coppermind.net/wiki/Beld
+Beld también sirve como miembro de la [[Guardia del Rey]], protegiendo al rey [[Elhokar]].[4] Durante el primer intento de asesinato de [[Szeth]] sobre [[Dalinar]] en el [[Pináculo]], el capitán [[Kaladin]] los manda a él y a [[Hobber]] adelantarse al grupo principal como avanzadilla. La hoja esquirlada de Szeth le atraviesa, matándole en el momento.[1]
+
+[[Kaladin]] se acuerda de él, [[Jaks]], [[Malop]], [[Pedin]], [[Rod (Roshar)\|Rod]], [[Mart]], [[Goshel]], [[Nalma]], [[Dallet]] y el resto del escuadrón cuando intenta decir el Cuarto [[Palabras Inmortales\|Ideal]] de los [[Corredores del Viento]].[5]

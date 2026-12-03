@@ -1,53 +1,52 @@
-|**Natanatan**|
+---
+url: "https://es.coppermind.net/wiki/Natanatan"
+aliases:
+  - "De Natan"
+  - "Natan"
+  - "Natano"
+---
+|**Natanatan **||
 |-|-|
-||
-|**Ethnicity**|Natan|
-|**Capital**|[[Stormseat\|Stormseat]]|
-|**Era**|[[Heraldic Epochs\|Heraldic Epochs]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-SK_Natanatan_locator.png]]||
+|**Etnia **|De Natan|
+|**Capital **|[[Sedetormenta]][1]|
+|**Era **|[[Épocas Heráldicas]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Natanatan** was one of the [[Silver Kingdoms\|Silver Kingdoms]] on [[Roshar\|Roshar]] during the [[Heraldic Epochs\|Heraldic Epochs]].
+**Natanatan** era uno de los [[Reinos Plateados]] de [[Roshar]] durante las [[Épocas Heráldicas]].[2]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
+### Reinos Plateados
 
-1. [[#Silver Kingdom]] 
-1. [[#Modern Roshar]] 
+Natanatan abarcaba la esquina sureste del continente roshariano. Limitaba con [[Alezela]] al norte, y la frontera está surcada por una prominente cordillera que termina en el [[Mar de las Lanzas]]. Limita con [[Thalath]] al oeste, y presenta un largo litoral que se extiende del sur al este.[3] La capital era la ciudad de [[Sedetormenta]],[1] que tenía una [[Puerta Jurada]].[4]
 
+### Roshar actual
 
-2 History. [[#History]] 
-3 Culture. [[#Culture]] 
-4 New Natanan. [[#New Natanan]] 
-5 Notes. [[#Notes]] 
+En la actualidad, el territorio que antes constituía Natanatan ahora incluye las [[Colinas Irreclamadas]], las [[Llanuras Quebradas]], las [[Tierras de la Corona Orientales]] de [[Alezkar]], y la parte este de las [[Tierras Heladas]].[3][5] El nombre de "Natanatan" se sigue empleando hoy en día para describir las antiguas tierras que abarcaba dicha nación, que continúan estando inexploradas en gran parte tanto por humano como por [[Oyente\|oyentes]].[6] Aún quedan algunos asentamientos; las ruinas de Sedetormenta fueron reutilizadas por los oyentes para crear Narak, la ciudad estado de [[Nueva Natanan]] que constituye el último remanente del antiguo reino,[7] y [[Sombra del Amanecer]] y las [[Criptas Huecas]] se encuentran en el litoral.[5] Los natanos nativos viven repartidos a lo largo y ancho de su antigua nación.[8]
 
+El antiguo territorio de Natanatan es concebido como un "páramo vacío"[9] con muchos bosques y junglas.[10] Ambos, [[Gavilar]] y [[Eshonai]], recuerdan realizar expediciones a las Colinas Irreclamadas en su juventud.[8][10] La fuerza de las altas tormentas hace que navegar por la costa este de Natanatan, en el [[Océano de los Orígenes\|océano de los Orígenes]], sea extremadamente peligroso,[11] aunque haya gente que lo haga.[12]
 
-## Geography
-### Silver Kingdom
-Natanatan encompassed the southeast corner of the Rosharan continent. It bordered [[Alethela\|Alethela]] to the north, with the border running through a prominent mountain range to the [[Sea of Spears\|Sea of Spears]]. It bordered [[Thalath\|Thalath]] to the west, and had a long coastline to the south and east. The capital was the city of [[Stormseat\|Stormseat]], which contained an [[Oathgate\|Oathgate]].
+## Historia
 
-### Modern Roshar
-In current-day Roshar, the land that formerly comprised Natanatan now includes the [[Unclaimed Hills\|Unclaimed Hills]], the [[Shattered Plains\|Shattered Plains]], the [[Eastern Crownlands\|Eastern Crownlands]] of [[Alethkar\|Alethkar]], and the eastern [[Frostlands\|Frostlands]].
-The name "Natanatan" is still commonly used to describe the former nation's lands, which remain largely unexplored by both humans and [[Listener\|listeners]]. A few settlements remain; the ruins of Stormseat were repurposed as Narak by listeners, the city-state of [[New Natanan\|New Natanan]] is the last remnant of the former kingdom, and [[Dawn's Shadow\|Dawn's Shadow]] and The [[Shallow Crypts\|Shallow Crypts]] lie on the coast. Native Natans also live scattered throughout their former nation.
-Natanatan's former territory is generally thought of as an "empty wasteland" with many forests and jungles. [[Gavilar\|Gavilar]] and [[Eshonai\|Eshonai]] each recall expeditions into the Unclaimed Hills in their youth. The strength of the highstorms makes sailing the east coast of Natanatan in the [[Ocean of Origins\|Ocean of Origins]] extremely dangerous, although not unheard of.
+Siendo uno de los Reinos Plateados, Natanatan jugó un papel importante en la historia de Roshar, pero muchos detalles se han perdido con el paso del tiempo. [13] Natanatan fue el último de los Reinos Plateados en establecerse, y su Puerta Jurada la décima en construirse.[14] Una de las primeras visiones de [[Dalinar]], en la que luchaba contra la [[Esencia de Medianoche]] de [[Re-Shephir]] junto con los [[Caballeros Radiantes]], tiene lugar en Natanatan durante la Octava Época.[15]
 
-## History
-As one of the Silver Kingdoms, Natanatan played a prominent role in the history of Roshar, but many of the details about it have been lost. Natanatan was the last of the Silver Kingdoms to be established, and its Oathgate the tenth to be built. One of [[Dalinar\|Dalinar's]] first visions, in which he fights off [[Re-Shephir\|Re-Shephir's]] [[Midnight Essence\|Midnight Essence]] alongside the [[Knights Radiant\|Knights Radiant]], takes place in Natanatan during the Eighth Epoch.
-It is thought that Stormseat was destroyed during the [[Last Desolation\|Last Desolation]] (Aharietiam), thousands of years ago. Vorin tradition holds that the nation of Natanatan persisted despite the loss of its capital and later allied with [[Thaylenah\|Thaylenah]], [[Alethkar\|Alethkar]], [[Jah Keved\|Jah Keved]], and [[Kharbranth\|Kharbranth]] as the "five Vorin kingdoms" after the [[Day of Recreance\|Day of Recreance]]. Natanatan was presumably still part of this coalition during the [[Hierocracy\|Hierocracy]] and the [[War of Loss\|War of Loss]]. Despite this alliance, the kingdom fell several hundred years ago under unknown circumstances.
-In the present day, a Natan lighthouse keeper named [[Puuli\|Puuli]] ponders whether the [[Everstorm\|Everstorm]] heralds the time that his grandfather had warned of, "the time of changes, when the men from the hidden island of the Origin at last come to reclaim Natanatan."
+Se cree que Sedetormenta fue destruida durante la [[Última Desolación]] (Aharietiam), hace miles de años.[1] La tradición vorin sostiene que la nación de Natanatan aguantó a pesar de perder su capital y se alió más tarde con [[Thaylenah]], [[Alezkar]], [[Jah Keved]] y [[Kharbranth]] como los "cinco reinos vorin" tras el [[Día de la Traición]].[16] Presuntamente, Natanatan seguía formando parte de esta coalición durante la [[Hierocracia]] y la [[Guerra de la Pérdida\|guerra de la Pérdida]].[17] Pese a dicha alianza, el reino cayó hace varios cientos de años[15] bajo circunstancias desconocidas.
 
-## Culture
-Natan people have pale blue skin, wide noses, and wool-like white hair. Natans view the moons of Roshar as deities, and revere the blue moon [[Nomon\|Nomon]] in particular. [[Hoid\|Hoid]] tells a folk tale about Nomon conceiving a child with the Natan Queen [[Tsa\|Tsa]], resulting in blue-skinned descendants who were blessed with poise and beauty. However, it is heavily implied that Natans are actually human-[[Siah Aimian\|Siah Aimian]] hybrids, giving them their blue skin and an increased lifespan. How or why these cultures came together is unknown.
-Natanatan was nicknamed the "Granite Kingdom". Hoid's tale describes the kingdom as having a rich culture and fine architecture. The historicity of his story is unclear, but Hoid was alive during the Heraldic Epochs, and stories of a civilized Natanatan persist on modern-day Roshar.
-[[Highstorm\|Highstorms]] are particularly strong in eastern Roshar, and many people believe that this is due to its proximity to the [[Origin\|Origin]]. Natans adapted to life with the storms, devising ways to farm the area by using low-profile crops. The Origin features prominently in at least one folk tale told by modern Natans.
+En el presente, un natano llamado [[Puuli]], farero por profesión, se pregunta si la [[Tormenta eterna\|tormenta eterna]] proclama la época de la que advirtió su abuelo, "la época de cambios, en la que los hombres de la isla oculta del Origen por fin llegarían para reclamar Natanatan."[18]
 
-## New Natanan
-For more information, see [[New Natanan\|New Natanan]].
-The city-state of New Natanan, located on the easternmost coast of Roshar, is all that remains of the former Natan government. It functions as a sovereign nation, with a few smaller settlements as protectorates. Despite its geographical isolation, New Natanan appears to retain influence in the Vorin church. New Natanan has diplomatic relationships with other nations, and often communicates with them by [[Spanreed\|spanreed]]. Dalinar includes New Natanan in his meetings in [[Urithiru\|Urithiru]] when he attempts to form a coalition to fight the [[Voidbringer\|Voidbringers]]. The Natans are appreciative of Dalinar's efforts, but are primarily concerned with reclaiming their homeland and its Oathgate.
+## Cultura
 
+Los natanos tienen una piel azul pálida, nariz ancha y un cabello blanco similar a la lana.[8] [[Hoid]] cuenta una leyenda sobre la luna azul [[Nomon]] concibiendo un hijo con la reina natana [[Tsa]], dando lugar a descendientes de piel azul bellos y con gracia.[9] De hecho, los natanos son híbridos entre humanos y [[Siah aimiano\|shiah aiminanos]],[19][20] dotándoles de piel azul y una esperanza de vida aumentada.[21]
 
+Las [[Alta tormenta\|altas tormentas]] son particularmente fuertes en el este de Roshar,[22] y muchas personas creen que esto se debe a su proximidad con el [[Origen]].[23][11] Los natanos se adaptaron a convivir con las tormentas, ideando maneras para cultivar la zona empleando cultivos de pequeño tamaño.[24]
 
-https://coppermind.net/wiki/Natanatan
+La historia de Hoid insinúa que Natanatan tuvo una vez una rica cultura y una elegante arquitectura.[9] Se apodó a Natanatan como el "Reino de Granito".[22]
+
+## Nueva Natanan
+
+La ciudad estado de Nueva Natanan, situada en la parte más oriental de la costa roshariana, es todo lo que queda del antiguo gobierno natano. Se trata de una nación soberana, con unos pocos pequeños asentamientos que actúan como protectorados.[7] A pesar de su asilamiento geográfico, Nueva Natanan parece seguir conservando influencia en la Iglesia vorin.[25] Nueva Natanan mantiene relaciones diplomáticas con otras naciones, y a menudo se comunica con ellas mediante [[Vinculacañas\|vinculacañas]].[25][26] Dalinar incluye a Nueva Natanan en sus reuniones en [[Urithiru]] cuando intenta formar una coalición para combatir a los [[Portadores del Vacío]].[7] Los natanos aprecian los esfuerzos de Dalinar, pero están principalmente preocupados con el interés por reclamar su tierra natal y su Puerta Jurada.[27]

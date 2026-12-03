@@ -1,15 +1,14 @@
-|**Koen**|
+---
+url: "https://es.coppermind.net/wiki/Koen"
+---
+|**Koen **||
 |-|-|
-|**Abilities**|[[Order of Windrunners\|Windrunner]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] , [[Cobalt Guard\|Cobalt Guard]] , [[Bridge Four\|Bridge Four]], Kholin army|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Capacidades **|[[Orden de los Corredores del Viento\|Corredor del Viento]][1]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Corredores del Viento\|Corredor del Viento]]), [[Guardia de Cobalto]]🐱︎ (anteriormente), [[Puente Cuatro]]🐱︎, Ejército de Kholin|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Koen** is a [[Darkeyes\|darkeyed]] soldier from [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. A former member of the [[Cobalt Guard\|Cobalt Guard]], he joined [[Bridge Four\|Bridge Four]] after the [[Battle of the Tower\|Battle of the Tower]] and was one of the first non-bridgemen to become a [[Windrunner\|Windrunner]] [[Squire\|squire]].
-As a former squire to Kaladin, he bonded an [[Honorspren\|honorspren]] and swore at least the [[Immortal Words\|Second Ideal]] of the Windrunners, assuming that he was alive in early 1175.
+**Koen** es un soldado [[Ojos oscuros\|ojos oscuros]][2] de [[Alezkar]], en [[Roshar]]. Antiguo miembro de la [[Guardia de Cobalto]], se unió al [[Puente Cuatro]] tras la [[Batalla de la Torre]] y fue uno de los primeros que no era hombre del puente en convertirse en [[Escudero\|escudero]] de los [[Corredores del Viento]].[3]
 
-
-
-https://coppermind.net/wiki/Koen
+Como antiguo escudero de Kaladin, se vinculó a un [[Honorspren\|honorspren]] y juró al menos el [[Palabras Inmortales\|Segundo Ideal]] de los Corredores del Viento, suponiendo que estuviese vivo a principios de 1175.[1]

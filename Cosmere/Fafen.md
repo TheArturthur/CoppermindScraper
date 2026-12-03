@@ -1,29 +1,30 @@
-|**Fafen**|
+---
+url: "https://es.coppermind.net/wiki/Fafen"
+---
+|**Fafen **||
 |-|-|
-|**Family**|
-|**Parents**|[[Dedelin\|Dedelin]], [[Vivenna's mother\|Mother]]|
-|**Siblings**|[[Vivenna\|Vivenna]], [[Ridger\|Ridger]], [[Siri\|Siri]]|
-|**Relatives**|[[Denth\|Denth]], [[Shashara\|Shashara]]|
-|**Ancestors**|[[Vo\|Vo]]|
-|**Abilities**|[[Royal Locks\|Royal Locks]]|
-|**Titles**|Princess of [[Idris\|Idris]]|
-|**Profession**|Monk|
-|**Religion**|[[Austrism\|Austrism]]|
-|**Residence**|[[Bevalis\|Bevalis]]|
-|**Nationality**|[[Idrian\|Idrian]]|
-|**Homeworld**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Warbreaker\|Warbreaker]]*|
+|**Familia **||
+|**Padres **|[[Dedelin]], [[Madre de Vivenna\|madre]]|
+|**Hermanos **|[[Vivenna]], [[Ridger]], [[Siri]]|
+|**Parientes **|[[Denth]],[1] [[Shashara]]|
+|**Ancestros **|[[Vo]]|
+|**Capacidades **|[[Mechones Reales]]|
+|**Títulos **|Princesa de [[Idris]]|
+|**Oficio **|Monja|
+|**Religión **|[[Austrismo]]🐱︎|
+|**Residencia **|[[Bevalis]]|
+|**Nacionalidad **|[[De Idris\|de Idris]]|
+|**Mundo natal **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El aliento de los dioses]]*|
 
->“*The treaty," Vivenna said. "It protects our people.""Austre protects our people.*”
-\-Fafen and Vivenna discussing Siri's departure from Idris.[2]
+>“*"El tratado protege a nuestro pueblo."   "Austre protege a nuestro pueblo." *”
+>\- Fafen y Vivenna hablando de la partida de Siri de Idris.[2]
 
+**Fafen** es una princesa de [[Idris]], la tercera hija del rey [[Dedelin]], siendo sus hermanos mayores [[Vivenna]], [[Ridger]], y su hermana menor [[Sisirinah]].[3] De las tres hermanas, Fafen es la mediana en casi todos los sentidos. Tiene una estatura intermedia entre Vivenna y Siri, y es menos correcta que Vivenna, aunque no tan descuidada como Siri.[2]
 
-**Fafen** is a princess of [[Idris\|Idris]], the third child of King [[Dedelin\|Dedelin]], with elder siblings being [[Vivenna\|Vivenna]], [[Ridger\|Ridger]], and her younger sister being [[Sisirinah\|Sisirinah]]. Of the three sisters, Fafen is the middle sister in almost every way. She is midway in height between Vivenna and Siri, and less proper than Vivenna, though not as careless as Siri.
-Fafen is a monk of [[Austrism\|Austrism]], and so she wears white robes and is required to have her hair completely shaven off. Her duty, as with all monks, is to grow food for the needy, do tasks around the city, and provide for those who could not provide for themselves. Fafen made the choice to become a monk before her tenth birthday, and has devoted herself to this task ever since. It is tradition that noble or rich families are obligated to send a child to the monasteries. Siri is happy that Fafen is the monk in the family and not her, and she said she would have gone crazy living as a monk. Fafen also had a curvy figure, which attracted men around [[Bevalis\|Bevalis]], but her status as a monk kept suitors at bay, as they would have to become monks if they wished to marry her.
-Fafen had taken lessons in court life and politics in case Vivenna died before marrying the [[God King\|God King]] of [[Hallandren\|Hallandren]]. When Siri was sent to Hallandren instead of Vivenna, Fafen believed that Vivenna would inherit the throne of [[Idris\|Idris]] instead of Ridger.
-Fafen had a tendency to avoid thinking things through unless she was confronted with them directly, which meant that people often had to engage her with blunt comments to get through to her.
+Fafen es una monja del [[Austrismo\|austrismo]], por lo que viste túnicas blancas y debe llevar el pelo completamente rapado. Su deber, como el de todos los monjes, es cultivar alimentos para los necesitados, realizar tareas en la ciudad y mantener a aquellos que no pueden valerse por sí mismos. Fafen tomó la decisión de convertirse en monja antes de cumplir los diez años, y desde entonces se ha dedicado a esta tarea.[2] Era tradición que las familias nobles o ricas estuvieran obligadas a enviar a un hijo a los monasterios. Siri se alegraba de que Fafen fuera la monja de la familia y no ella, y decía que se habría vuelto loca viviendo como una.[4] Fafen también tenía una figura curvilínea, que atraía a los hombres de los alrededores de [[Bevalis]], pero su condición de monja mantenía a raya a los pretendientes, ya que tendrían que convertirse en monjes si deseaban casarse con ella.[2]
 
+Fafen había tomado lecciones sobre la vida en la corte y la política por si Vivenna moría antes de casarse con el [[Rey-dios\|rey-dios]] de [[Hallandren]]. Cuando Siri fue enviada a Hallandren en lugar de Vivenna, Fafen creyó que Vivenna heredaría el trono de Idris en lugar de Ridger.[2]
 
-
-https://coppermind.net/wiki/Fafen
+Fafen tenía tendencia a evitar pensar las cosas a menos que se le plantearan directamente, lo que significaba que la gente a menudo tenía que enfrentarse a ella con comentarios contundentes para conseguir hablar con ella.[2]

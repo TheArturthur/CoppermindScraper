@@ -1,14 +1,13 @@
-|**Seor**|
+---
+url: "https://es.coppermind.net/wiki/Seor"
+---
+|**Seor **||
 |-|-|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Capacidades **|[[Elantrino]]|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Seor** was an ancient [[Elantrian\|Elantrian]] scholar on [[Sel\|Sel]]. His name is based on [[/wiki/Aon#Seo]].
-He authored the book *Seor's Encyclopedia of Political Myths*, a treatise regarding the false rhetoric of [[Fjorden\|Fjorden]] and the [[Derethi\|Derethi]] church. [[Sarene\|Sarene]] is fascinated by the book, and tells [[Raoden\|Raoden]] that it contains the original version of the poem *[[Wyrn the King\|Wyrn the King]]*. The poem was later altered by Derethi priests to both falsely indicate that the original [[Wyrn (character)\|Wyrn]] was Derethi and to elevate [[Jaddeth\|Jaddeth]] from a minor god to the primary deity of Shu-Dereth. Sarene believes that the original version of the poem was suppressed by Fjorden, and would be a major embarrassment to them if it were publicized.
+**Seor** fue un antiguo erudito [[Elantrino\|elantrino]] en [[Sel]].[1] Su nombre se basa en el [[Aon\|aon Seo]].
 
-
-
-https://coppermind.net/wiki/Seor
+Es autor del libro *Enciclopedia de mitos políticos de Seor*, un tratado sobre la falsa retórica de [[Fjorden]] y la iglesia [[Derethi\|derethi]]. [[Sarene]] está fascinada por el libro, y le cuenta a [[Raoden]] que contiene la versión original del poema *[[Wyrn el rey]]*. El poema fue alterado posteriormente por los sacerdotes derethi tanto para indicar falsamente que el [[Wyrn (personaje)\|Wyrn]] original era derethi como para elevar a [[Jaddeth]] de dios menor a deidad principal del Shu-Dereth. Sarene cree que la versión original del poema fue suprimida por Fjorden, y sería una gran vergüenza para ellos si se hiciera pública.[2]

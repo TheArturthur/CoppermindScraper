@@ -1,15 +1,15 @@
-|**Thaspic**|
+---
+url: "https://es.coppermind.net/wiki/Thaspic"
+---
+|**Thaspic **||
 |-|-|
-|**Residence**|[[Fu Abra\|Fu Abra]]|
-|**Ethnicity**|[[Selay\|Selay]]|
-|**Nationality**|[[Purelaker\|Purelaker]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Residencia **|[[Fu Abra]]|
+|**Etnia **|[[Selay]]|
+|**Nacionalidad **|[[De Lagopuro\|de Lagopuro]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Thaspic** is a [[Purelaker\|Purelaker]] on [[Roshar\|Roshar]].
-Thaspic is a dark-skinned, scrawny man who spoke with [[Ishikk\|Ishikk]] while doing his laundry. Thaspic lost a shirt while washing, but doesn't seem troubled by this, and points Ishikk to [[Maib\|Maib's]] place, where [[Seventeenth Shard\|Ishikk's foreigners]] are at.
+**Thaspic** es un [[Lagopuro\|lagopureño]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Thaspic
+Thaspic es un hombre de piel oscura y escuálido que habló con [[Ishikk]] mientras lavaba la ropa. Thaspic perdió una camisa mientras se estaba lavando, pero no parece preocupado por ello, y le indica a Ishikk la casa de [[Maib]], donde están los [[Decimoséptima Esquirla\|extranjeros de Ishikk]].[1]

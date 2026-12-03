@@ -1,14 +1,15 @@
-|**Orson Ansed**|
+---
+url: "https://es.coppermind.net/wiki/Orson_Ansed"
+---
+|**Orson Ansed **||
 |-|-|
-|**Profession**|Police captain|
-|**Homeworld**|[[Evensong\|Evensong]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Defending Elysium\|Defending Elysium]]*|
+|**Oficio **|Capitán de policía|
+|**Mundo natal **|[[Vísperas]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[La defensa del Elíseo]]*|
 
-Captain **Orson Ansed** is a member of the [[Evensong\|Evensong]] Police Department.
-In 2211, a piece of carapace, presumed to be from the recently-missing [[Varvax\|Varvax]] ambassador, is found in a burning station on Evensong, and Ansed is assigned to investigate the case. When he first arrives at the scene, he receives a report from officer [[Ken Harris\|Ken Harris]]. He initially hopes to keep news of the incident from the media, but the worker who found the carapace had already released the information, and feels as though it might have been better if the burner hadn't been emptied for another couple of days so that the body could have been completely destroyed. When [[Jason Write\|Jason Write]] arrives at the crime scene, Ansed assumes he had been sent by the [[Phone Company\|Phone Company]] to investigate the death, though Jason actually came to retrieve a PC scientist, [[Denise Carlson\|Denise Carlson]], who appears to have gone crazy, and he allows the police department to continue to investigate.
-He is not one to stand on formality, and waves away the salutes of officers working under him.
+El capitán **Orson Ansed** es un miembro del Departamento de Policía de [[Vísperas]] . [1]
 
+En 2211, un trozo de caparazón, presuntamente del recientemente desaparecido embajador [[Varvax\|varvax]], es encontrado en una estación en llamas en Vísperas, y Ansed es asignado para investigar el caso. Cuando llega por primera vez al lugar de los hechos, recibe un informe del oficial [[Ken Harris]]. En un principio espera mantener la noticia del incidente alejada de los medios de comunicación, pero el trabajador que encontró el caparazón ya había hecho pública la información, y cree que habría sido mejor que el quemador no se hubiera vaciado hasta dentro de un par de días para que el cuerpo hubiera podido ser destruido por completo. Cuando [[Jason Write]] llega a la escena del crimen, Ansed supone que ha sido enviado por la [[Compañía Telefónica]] para investigar la muerte, aunque Jason en realidad ha venido a recuperar a una científica de la CT, [[Denise Carlson]], que parece haberse vuelto loca, y permite que el departamento de policía siga investigando.[1]
 
-
-https://coppermind.net/wiki/Orson_Ansed
+No le gustan las formalidades y rechaza los saludos de los agentes que trabajan a sus órdenes.[1]

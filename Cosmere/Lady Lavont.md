@@ -1,14 +1,13 @@
-|**Lady Lavont**|
+---
+url: "https://es.coppermind.net/wiki/Lady_Lavont"
+---
+|**Lady Lavont **||
 |-|-|
-||
-|**Residence**|[[New Seran\|New Seran]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|![[attachments/Lady_Lavont.jpg]]||
+|**Residencia **|[[Nueva Seran]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Lady Lavont** is a woman living in [[New Seran\|New Seran]] on [[Scadrial\|Scadrial]].
-She held a party in her home to auction off buttons from [[Spook\|The Lord Mistborn's]] favorite smoking jacket. She was with [[Jak\|Jak]] when [[Mustaches\|Mustaches]] confronted him at which point she backed off in fright. During the altercation her buttons that were to be auctioned off were stolen and replaced with fakes.
+**Lady Lavont** es una mujer que vive en [[Nueva Seran]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Lady_Lavont
+Organizó una fiesta en su casa para subastar botones del batín preferido del [[Fantasma\|lord Nacido de la Bruma]]. Estaba con [[Jak]] cuando [[Bigotes]] se enfrentó a él, momento en el que ella retrocedió asustada. Durante el altercado, los botones que se iban a subastar fueron robados y reemplazados por imitaciones.[1]

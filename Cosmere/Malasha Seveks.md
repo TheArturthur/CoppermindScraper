@@ -1,20 +1,22 @@
-|**Malasha Seveks**|
+---
+url: "https://es.coppermind.net/wiki/Malasha_Seveks"
+---
+|**Malasha Seveks **||
 |-|-|
-|**Parents**|[[Brightlord Seveks\|Brightlord Seveks]]|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Padres **|[[Brillante señor Seveks]]|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Malasha Seveks** is a [[Lighteyes\|lighteyed]] woman on [[Roshar\|Roshar]] who was courted by [[Adolin Kholin\|Adolin Kholin]].
+**Malasha Seveks** es una mujer [[Ojos claros\|ojos claros]] en [[Roshar]] que fue cortejada por [[Adolin Kholin]].[1]
 
-## Appearance and Personality
-Malasha is likely [[Alethi\|Alethi]] since she was present in the warcamps in the [[Shattered Plains\|Shattered Plains]]. She wears her hair up in braids and is considered to be very nice looking.
-She is curious about war and asks Adolin if she can accompany him to the battlefield; she becomes annoyed when he will not let her come. Dalinar considers a woman desiring to watch the fighting to be "unnatural". Malasha's interest in war is indeed unusual given Adolin's description of her as "rather religious", since the [[Vorin\|Vorin]] work *[[Arts and Majesty\|Arts and Majesty]]* expressly defines combat as a masculine art.
+## Apariencia y personalidad
 
-## History
-Adolin started courting Malasha in 1173 shortly after [[Janala Lustow\|Janala Lustow]] grew bored of him. Malasha was religious, and Adolin liked her enough to spend time listening to readings from *[[The Arguments\|The Arguments]]*. However, Malasha started to grow cold towards Adolin after he refused to satisfy her curiosity by taking her with him on a plateau run. Adolin still seemed interested, but also became intrigued by [[Danlan Morakotha\|Danlan Morakotha]]. Malasha and Adolin broke up a short time later.
+Malasha es probablemente [[Alezi\|alezi]] ya que estuvo presente en los campos de guerra de las [[Llanuras Quebradas]]. Lleva el pelo recogido en trenzas y se la considera muy guapa.[2]
 
+Siente curiosidad por la guerra y le pregunta a Adolin si puede acompañarlo al campo de batalla; se enfada cuando él no la deja ir. Dalinar considera "antinatural" que una mujer desee ver los combates.[2] El interés de Malasha por la guerra es realmente inusual, dada la descripción que Adolin hace de ella como "bastante religiosa",[1] ya que la obra [[Vorin\|vorin]] *[[Artes y Majestuosidad]]* define expresamente el combate como un arte masculino.[2]
 
+## Historia
 
-https://coppermind.net/wiki/Malasha_Seveks
+Adolin empezó a cortejar a Malasha en 1173 poco después de que [[Janala Lustow]] se aburriese de él. Malasha era religiosa, y a Adolin le gustaba lo suficiente como para pasar tiempo escuchando lecturas de *[[Las discusiones]]*.[1] Sin embargo, Malasha empezó a mostrarse fría hacia Adolin después de que éste se negase a satisfacer su curiosidad llevándola con él a correr por una meseta.[2][3] Adolin aún parecía interesado, pero también se sintió intrigado por [[Danlan Morakotha]]. Malasha y Adolin rompieron poco después.[3]

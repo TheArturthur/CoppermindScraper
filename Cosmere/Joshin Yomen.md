@@ -1,35 +1,33 @@
-|**Joshin Yomen**|
+---
+url: "https://es.coppermind.net/wiki/Joshin_Yomen"
+---
+|**Joshin Yomen **||
 |-|-|
-|**[[House Yomen\|House Yomen]]**|
-|**Spouse**|[[Mi'chelle Ostlin\|Mi'chelle Ostlin]]|
-|**Ancestors**|[[Aradan Yomen\|Aradan Yomen]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**[[Casa Yomen]] **||
+|**Cónyuge **|[[Mi'chelle Yomen]]|
+|**Ancestros **|[[Aradan Yomen]]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
-**Lord Joshin Yomen** is a wealthy and powerful lord in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+**Lord Joshin Yomen** es un rico[1] y poderoso lord de [[Elendel]] en [[Scadrial]].[2]
 
-## Contents
+## Historia
 
-1 History. [[#History]] 
-2 Connection with Hoid. [[#Connection with Hoid]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Como Yomen, Joshin fue criado como [[Lasquismo\|lasquista]].[2]
 
+Joshin se casó con lady [[Mi'chelle Yomen\|Mi'chelle Ostlin]] en una [[Banquete nupcial Yomen-Ostlin\|ceremonia]] en la [[Mansión Yomen\|mansión Yomen]] a la que acudieron [[Waxillium Ladrian]], [[Wayne]], [[Steris Harms]], [[Marasi Colms]] y [[Hoid]]. Durante la boda se produjo el ataque de [[Miles]] y los [[Desvanecedores]]. Para ira de Joshin, los Desvanecedores incluso robaron sus joyas y dinero a Joshin, a su esposa y a su familia, así como el collar de la novia.[3]
 
-## History
-As a Yomen, Joshin was raised as a [[Sliverism\|Sliverist]].
-Joshin married Lady [[Mi'chelle Ostlin\|Mi'chelle Ostlin]] in a [[Yomen-Ostlin wedding dinner\|wedding]] at [[Yomen mansion\|Yomen mansion]] attended by [[Waxillium Ladrian\|Waxillium Ladrian]], [[Wayne\|Wayne]], [[Steris Harms\|Steris Harms]], [[Marasi Colms\|Marasi Colms]], and [[Hoid\|Hoid]]. The wedding was attacked by [[Miles\|Miles]] and the [[Vanishers\|Vanishers]]. To Joshin's fury, the Vanishers even robbed Joshin, his wife, and their family stealing their jewelry and money, as well as the bridal necklace.
-Joshin has several property investments in [[Elendel\|Elendel]]. He had purchased buildings in a run-down area of town and renovated it, causing the crime rate in the area to drop substantially.
+Joshin tiene varias inversiones inmobiliarias en [[Elendel]]. Había comprado edificios en una zona deteriorada de la ciudad y los había renovado, lo que hizo que la tasa de delincuencia en la zona disminuyera sustancialmente.[1]
 
-## Connection with Hoid
-> [!info] This page or section deals with theories or speculation.Please read carefully and note that this is not necessarily canonical.
+## Conexión con Hoid
 
-[[Hoid\|Hoid]] came to Joshin's [[Yomen-Ostlin wedding dinner\|wedding]], dressed as a beggar wearing black, to offer him congratulations. The reasons Hoid is friends with Joshin and Mi'chelle are still unknown, perhaps they are [[Worldhoppers\|Worldhoppers]] themselves. This is most likely a nod to the former name of the [[17thshard.com\|17thshard.com]] being "Hoid's Compendium" although this is not certain.
+> [!info] Esta página o sección usa información basada en teorías y especulaciones
+Se recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
 
-## Trivia
-Lord Joshin is a cameo for , one of the founders of [[17thshard.com\|17thshard.com]].
+[[Hoid]] vino a la [[Banquete nupcial Yomen-Ostlin\|boda]] de Joshin, vestido como un mendigo con ropa negra,[4] para felicitarlo.[5] Las razones por las que Hoid es amigo de Joshin y Mi'chelle son aun desconocidas, quizás ellos mismos sean [[Saltamundos\|saltamundos]]. Lo más probable es que esto sea una referencia al antiguo nombre de [[17thshard.com]], que era «Hoid's Compendium» (El compendio de Hoid), aunque no es seguro.
 
+## Curiosidades
 
-https://coppermind.net/wiki/Joshin_Yomen
+- Lord Joshin es un cameo para Josh Walker, uno de los fundadores de [[17thshard.com]].[6]

@@ -1,61 +1,55 @@
-|**Dhatri**|
+---
+url: "https://es.coppermind.net/wiki/Dhatri"
+---
+|**Dhatri **||
 |-|-|
-|**[[Shard\|Shards]]**|*Unknown*|
-|**[[Investiture\|Investitures]]**|[[Aether\|Aethers]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**[[Esquirla\|Esquirlas]] **|*Desconocido*|
+|**[[Investidura\|Investiduras]] **|[[Éter\|Éteres]]|
+|**Universo **|[[Cosmere]]|
 
->“*There are potential allies out there. Moonlight's world, perhaps. Or the land of the aethers. Hell, maybe even Mythos.*”
-\-Kelsier to Harmony[1]
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Islas de la Ascuaoscura]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
+>“*Ahí fuera hay aliados potenciales. El mundo de Luzdeluna, quizá. O la tierra de los éteres. Qué narices, puede que hasta Mythos. *”
+>\- Kelsier a Armonía[1]
 
-**Dhatri** is a [[/wiki/Cosmere#Planets]] in the [[Cosmere\|cosmere]] that is the origin of the [[Aether\|aethers]]. [[Kelsier\|Kelsier]] mentioned the planet to [[Harmony\|Harmony]] as a potential ally for [[Scadrial\|Scadrial]].
+**Dhatri**[2][3] es un [[Cosmere\|planeta]] en el [[Cosmere]] que es el origen de los [[Éter\|éteres]].[4] [[Kelsier]] mencionó el planeta a [[Armonía]] como un aliado potencial para [[Scadrial]].[1]
 
-## Contents
+## Historia
 
-1 History. [[#History]] 
-2 Culture. [[#Culture]] 
+En un punto desconocido antes de 348 [[Catacendro\|PC]] fue golpeado por una fuerza o entidad conocida como [[Éter oscuro\|éter oscuro]], dejando el planeta inhóspito para los etervínculos.[5][6]
 
-2. [[#Ethnicity.2C Fashion and Other]] 
-2. [[#Religion]] 
+En algún momento tuvo una [[Perpendicularidad\|perpendicularidad]], pero dejó de tenerla en un momento indeterminado anterior a que se hiciera público el descubrimiento de la perpendicularidad de [[Primero del Sol]]. Tras la instauración de la ley de comercio, el viaje a Dhatri se volvió muy caro.[7] Dhatri es conocido por vender éteres, aunque son muy caros y están muy regulados.[8]
 
-2. [[#Gods]] 
-2. [[#Rebirth]] 
+## Cultura
 
+### Etnia, moda y otros
 
+Como mínimo algunos habitantes de Dhatri tienen la piel marrón, con ligeros matices bronceados y pelo negro recogido, en ocasiones, en una trenza. La gente del planeta suele llevar ropa brillante y colorida. También tienen su propia escritura fluida.[7] Tener un éter muerto está visto como algo que da mucha mala suerte.[9]
 
+### Religión
 
-3 Politics. [[#Politics]] 
-4 Notable Dhatrians. [[#Notable Dhatrians]] 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+Se sabe que adoran a los éteres como dioses, que creen que son anteriores no sólo a la [[Fragmentación]], sino incluso al mismo [[Adonalsium]].[5] Creen que los éteres hicieron a todas las personas, creándolas para que cada una piense de forma diferente a las demás.[10]
 
+#### Renacimiento
 
-## History
-At an unknown point before 348 [[Catacendre\|PC]], it was struck by a force or entity known as the [[Dark aether\|dark aether]], leaving the planet inhospitable to aetherbound.
-At some point it had a [[Perpendicularity\|perpendicularity]], but at an unknown point before the discovery of the perpendicularity on [[First of the Sun\|First of the Sun]] was made public, it no longer had one. Following the law of commerce, travel to Dhatri became very expensive. Dhatri is known to sell aethers, although they are expensive and heavily regulated.
+También creen que los éteres han dotado a los humanos con el renacimiento para animar, bendecir y elevar a sus semejantes.[11] Aquellos que siguen a los éteres también sostienen que las personas regresan a los éteres después de su muerte para reflexionar sobre sus elecciones en la vida.[6] Se cree que las personas que han tomado malas decisiones están condenadas a esperar mucho tiempo hasta su próximo renacimiento.[11] Suelen maldecir con frases como "por el primer éter".[12]
 
-## Culture
-### Ethnicity, Fashion and Other
-At least some people from Dhatri have brown skin, with light tan undertones and black hair, which is sometimes worn in a braid. Dhatrians often wear bright, colorful clothing. They also have their own flowing script. Having a dead aether is seen as terrible luck.
+## Política
 
-### Religion
-#### Gods
-They are known to worship the aethers as gods, which they believe predate not only the [[Shattering\|Shattering]], but [[Adonalsium\|Adonalsium]] in its entirety. They believe that aethers made all people, creating them to each think differently from one another.
+Tiene al menos doce reinos conocidos, cada uno aparentemente asociado con un éter específico.[11] Se desconoce la naturaleza exacta de sus gobiernos, pero tienen un cargo conocido como Raj y un órgano conocido como Corte del Cilantro.[11] Al parecer, Dhatri forma parte de una entidad política conocida como la red planetaria dhatriana. Sin embargo, no está claro lo que esto conlleva.[7]
 
-#### Rebirth
-They also believe humans were gifted with rebirth by the aethers to encourage, bless, and uplift their fellow people. Those that follow the aethers also hold that people return to the aethers upon their deaths to reflect upon their choices in life. It is believed that people who have made poor choices are cursed to wait a long time until their next rebirth. They often swear with phrases such as "by the first aether".
+## Dhatrianos destacados
 
-## Politics
-It has at least twelve known kingdoms, each one seemingly associated with a specific aether. The exact nature of their governments is unknown, but they have a position known as a Raj, and a body known as the . It seems that Dhatri is part of a political entity known as the Dhatrian Planetary Network. It is unclear what this entails however.
+- [[Sanvith Prasanva Maahik va Sila]]
 
-## Notable Dhatrians
-[[Sanvith Prasanva Maahik va Sila\|Sanvith Prasanva Maahik va Sila]]
-[[Aditil\|Aditil]]
-## Trivia
-The planet is a "12 world" just like [[Roshar\|Roshar]] is a 10-world and [[Scadrial\|Scadrial]] is a 16-world.
-The planet is inspired by the Indian subcontinent.
-Brandon considers it to be one of the "core planets", and is planning a series set on the world.
-Brandon is being assisted in the world-building for Dhatri by individuals named Kalyani and Rahul.
+- [[Aditil]]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Dhatri
+- El planeta es un «mundo basado en el 12» al igual que [[Roshar]] lo es en el 10 y [[Scadrial]] en el 16.[13]
+
+- El planeta está inspirado en el subcontinente indio.[14]
+
+- Brandon lo considera uno de los «planetas centrales»[15][16] y está planeando una serie ambientada en este mundo.[17]
+
+- Brandon está siendo asistido en la construcción del mundo de Dhatri por personas llamadas Kalyani y Rahul.[2][18]

@@ -1,20 +1,21 @@
-|**Dridel**|
+---
+url: "https://es.coppermind.net/wiki/Dridel"
+---
+|**Dridel **||
 |-|-|
-|**Groups**|[[Luthadel Assembly\|Luthadel Assembly]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Grupo **|[[Asamblea de Luthadel]]🐱︎|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-Lord **Dridel** is one of the [[Noble\|noble]] members of the [[Luthadel Assembly\|Luthadel Assembly]] on [[Scadrial\|Scadrial]].
+Lord **Dridel** es uno de los miembros del sector [[Noble\|noble]] de la [[Asamblea de Luthadel\|asamblea de Luthadel]], en [[Scadrial]].[1]
 
-## Appearance and Personality
-He has a permanent sneer, which fits his sharp face and dark hair.
+## Apariencia y personalidad
 
-## History
-Dridel voted with the rest of the Assembly to depose [[Elend Venture\|Elend Venture]] as king. After Elend was ousted, he initiated the process of nominating a chancellor. Dridel quipped that Elend would nominate himself.
+Tiene siempre una mueca de desdén, que parece apropiada para su cara afilada y su pelo oscuro.[1]
 
+## Historia
 
-
-https://coppermind.net/wiki/Dridel
+Dridel vota, con el resto de la asamblea, a favor de destituir como rey a [[Elend Venture]].[2] Después que este pierda el cargo, Dridel inicia el proceso de nominar a un canciller, y anticipa que Elend votará por sí mismo.[1]

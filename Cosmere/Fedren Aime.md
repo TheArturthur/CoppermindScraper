@@ -1,14 +1,13 @@
-|**Fedren Aime**|
+---
+url: "https://es.coppermind.net/wiki/Fedren_Aime"
+---
+|**Fedren Aime **||
 |-|-|
-|**Family**|[[House Aime\|House Aime]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Familia **|[[Casa Aime]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Fedren Aime** is a minor [[Noble\|noble]] in [[Luthadel\|Luthadel]] during the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]].
-During a ball at [[Keep Lekal\|Keep Lekal]], [[Vin\|Vin]] (as Valette Renoux) and Lady [[Kliss\|Kliss]] briefly discussed the possibility of a political marriage between [[Tren-Pedri Delouse\|Tren-Pedri Delouse]] and one of the sons of [[House Aime\|House Aime]]. Kliss dismissed the idea since the Aime sons were undesirable, calling Fedren in particular "an absolute buffoon".
+**Fedren Aime** es un [[Noble\|noble]] menor en [[Luthadel]] durante el [[Imperio Final]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Fedren_Aime
+Durante un baile en la [[Fortaleza Lekal]], [[Vin]] (como Valette Renoux) y lady [[Kliss]] discutieron brevemente la posibilidad de un matrimonio político entre [[Tren-Pedri Delouse]] y uno de los hijos de la [[Casa Aime]]. Kliss descartó la idea, ya que los hijos de Aime eran poco codiciados, y llamó a Fedren en particular "un bufón redomado".[1]

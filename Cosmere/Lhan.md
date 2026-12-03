@@ -1,41 +1,36 @@
-|**Lhan**|
+---
+url: "https://es.coppermind.net/wiki/Lhan"
+---
+|**Lhan **||
 |-|-|
-|**Aliases**|Kharat|
-|**Profession**|[[Ardent\|Ardent]]|
-|**Groups**|[[Cult of Moments\|Cult of Moments]]|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Apodos **|Kharat[1]|
+|**Oficio **|[[Fervoroso]]|
+|**Grupo **|[[Culto de los Momentos]]|
+|**Residencia **|[[Kholinar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*Congratulations. You have found your way to the easiest job in the world.*”
-\-Brother Lhan to Pai[2]
+>“*Enhorabuena. Has encontrado tu camino para el trabajo más fácil del mundo. *”
+>\- El hermano Lhan a Pai[2]
 
+El hermano **Lhan**, también conocido como **Kharat**, es un [[Fervoroso\|fervoroso]] [[Alezi\|alezi]] en [[Roshar]].[2]
 
-Brother **Lhan**, also known as **Kharat**, is an [[Alethi\|Alethi]] [[Ardent\|ardent]] on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Contents
+Lhan es un hombre rollizo de ojos verdes.[1] Es un [[Fervoroso\|fervoroso]] de la [[Aesudan\|reina]] egoísta y egocéntrico que ama la facilidad de la vida que se le ha dado, aunque ve la hipocresía de la misma. Trabaja lo menos posible y come todo lo que puede. No ve ningún problema en la cantidad de comida que se desperdicia en el [[Palacio de Kholinar]], ni en que la gente del reino sea pobre y pase hambre. Aunque muchos fervorosos escriben poesía sobre la reina, Lhan cree que esto se parece demasiado a un trabajo y nunca lo hace.[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+## Historia
 
+En algún momento durante la [[Verdadera Desolación]], Lhan fue asignado para mostrar a [[Pai]] el palacio de la reina en [[Kholinar]]. Le explicó que la reina daba a sus [[Fervoroso\|fervorosos]] vidas fáciles porque temía que el [[Todopoderoso]] estuviese disgustado con ella. Intentó mostrar a Pai todos los maravillosos lujos del palacio, pero no consiguió hacerla feliz con ninguno de ellos. Se horrorizó a la mañana siguiente cuando vio su graffiti describiendo cómo la reina se parecía a cada uno de los [[Diez locos\|diez locos]].[2]
 
-## Appearance and Personality
-Lhan is a round man with green eyes. He is a selfish and self-centered [[Ardent\|ardent]] to the [[Aesudan\|queen]] who loves the ease of the life that he has been given, even though he sees the hypocrisy of it. He does as little work as he can and eats as much as he can. He sees no problem with the amount of food that goes to waste in [[Kholinar Palace\|Kholinar Palace]], or that people in the kingdom are poor and starving. Though many ardents write poetry about the queen, Lhan feels that this resembles work far too much and never does so.
+>“*No provoques una tormenta, chica. Eso no interesa a nadie...*”
+>\- Kharat a Shallan[1]
 
-## History
-Some time during the [[True Desolation\|True Desolation]], Lhan was assigned to show [[Pai\|Pai]] around the queen's palace in [[Kholinar\|Kholinar]]. He explained to her that the queen gave her [[Ardent\|ardents]] easy lives because she feared that the [[Almighty\|Almighty]] was displeased with her. He tried to show Pai all the wonderful luxuries of the palace but did not succeed in making her happy about any of it. He was horrified the next morning when he saw her graffiti describing how the queen resembled each of the [[Ten fools\|ten fools]].
+Durante el [[Asedio a Kholinar]], Lhan sucumbió a [[Ashertmarn]] y pasó a llamarse Kharat. Introdujo a [[Shallan]] en la procesión; llamándola Kishi, la mantuvo en el anillo exterior de la misma y le dijo que no podía entrar. Comió dulces y sirvió vino a Shallan. Insistiendo en que debía vigilarla, Kharat se sentó frente a su puerta cuando ella encontró una habitación vacía en un edificio cercano y le dijo que necesitaba algo de tiempo para sí misma. [[Patrón]] se coló en el pasillo y repitió los susurros que habían oído de Ashertmarn, incitando a Kharat a volver fuera en busca de una bebida. Volvió a entrar y se instaló de nuevo en el pasillo, sin saber que ahora custodiaba una ilusión de Velo y que Shallan había pasado a su lado con un nuevo rostro.[1]
 
->“*Don't cause a storm, girl. Nobody wants that....*”
-\-Kharat to Shallan[1]
+## Curiosidades
 
-During the [[Siege of Kholinar\|Siege of Kholinar]], Lhan succumbed to [[Ashertmarn\|Ashertmarn]] and became known as Kharat. He introduced [[Shallan\|Shallan]] to the revel; calling her Kishi, he kept her in the outer ring of the revel and told her she couldn't go inside. He ate sweets and plied Shallan with wine. Insisting that he was to keep watch on Shallan, Kharat sat outside her door when she found an empty room in a nearby building and told him she needed some time to herself. [[Pattern\|Pattern]] snuck into the hallway and repeated the whispers they had heard from Ashertmarn, enticing Kharat to go back outside to look for a drink. He came back in and settled down in the hallway again, unaware that he was now guarding an illusion of Veil and that Shallan had walked right by him wearing a new face.
+- Según [[Peter Ahlstrom\|Peter]], probablemente no esté relacionado con [[Barlesha Lhan]]..[3]
 
-## Trivia
-According to [[Peter Ahlstrom\|Peter]], he is probably unrelated to [[Barlesha Lhan\|Barlesha Lhan]].
-Lhan is a viewpoint character in *[[The Way of Kings Prime\|The Way of Kings Prime]]* whose storyline is intertwined with that of [[Taln\|Taln]]. Since [[Taln\|Taln's]] story has been postponed to the latter half of [[The Stormlight Archive\|The Stormlight Archive]], Lhan is featured in an interlude in [[Words of Radiance\|Words of Radiance]] instead.
-
-
-https://coppermind.net/wiki/Lhan
+- Lhan es un personaje de *[[El camino de los reyes Prime]]* cuya historia se entrelaza con la de [[Taln]]. Dado que la historia de [[Taln]] se ha pospuesto hasta la segunda mitad de [[El archivo de las tormentas]], Lhan aparece en un interludio en [[Palabras Radiantes]] en su lugar.[4]

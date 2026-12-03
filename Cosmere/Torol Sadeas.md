@@ -1,170 +1,195 @@
-|**Torol Sadeas**|
+---
+url: "https://es.coppermind.net/wiki/Torol_Sadeas"
+aliases:
+  - "Torol"
+---
+|**Torol Sadeas **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Ialai Sadeas\|Ialai]]|
-|**Relatives**|[[Lalai\|Lalai]]|
-|**Ancestors**|[[Sadees\|Sadees]]|
-|**Born**|1123|
-|**Died**|Jesesach 1174|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Titles**|[[Highprince\|Highprince]] of [[Alethkar\|Alethkar]], [[Highprince of Information\|Highprince of Information]] (renounced)|
-|**Groups**|Sadeas army|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Sadeas_Shuravf.jpg]]||
+|**Familia **||
+|**Cónyuge **|[[Ialai Sadeas\|Ialai]]|
+|**Parientes **|[[Lalai]][2]|
+|**Ancestros **|[[Sadees]][1]|
+|**Nacido en **|1123[3][4]|
+|**Fallecido **|Jesesach 1174[5]|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Títulos **|[[Alto príncipe]] de [[Alezkar]], [[Alto Príncipe de Información]] (renunciado)|
+|**Grupo **|Ejército de Sadeas|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*We’re two old whitespines who both want a kingdom. It's him or me. We’ve been pointed that way since Gavilar died.*”
-\-Sadeas about Dalinar[5]
+>“*Tu padre y yo somos dos viejos espinablancas que quieren un reino. Es él o yo. Estamos encaminados a ello desde que murió Gavilar. *”
+>\- Sadeas sobre Dalinar[5]
 
+**Torol Sadeas** es un [[Alto príncipe\|alto príncipe]] [[Alezi\|alezi]] en [[Roshar]]. A través de un número de batallas exitosas al lado de [[Gavilar]] y [[Dalinar]] Kholin, se convirtió en uno de los hombres más poderosos del reino. Conocido por su crueldad y brutalidad, Sadeas es un hábil maestro de la política; junto con su mujer [[Ialai Sadeas\|Ialai]], eliminan a las personas que consideran inconvenientes. Comanda uno de los dos ejércitos más significativos en las [[Llanuras Quebradas]], siendo el otro el ejército de Dalinar Kholin.
 
-**Torol Sadeas** is an [[Alethi\|Alethi]] [[Highprince\|Highprince]] on [[Roshar\|Roshar]]. Through a number of successful battles fought alongside [[Gavilar\|Gavilar]] and [[Dalinar\|Dalinar]] Kholin, he became one of the most powerful men in the kingdom.  Known for his cruelty and brutality, Sadeas is a proficient political master; along with his wife [[Ialai Sadeas\|Ialai]], they eliminate people they consider inconvenient. He commands one of the two most significant armies on the [[Shattered Plains\|Shattered Plains]], the other being the army of Dalinar Kholin.
-As Highprince of Information, he was able to manipulate the king and the other Highprinces. He was still able to outmaneuver Dalinar, even after he was openly found guilty of treason. He possesses both a set of [[Shardplate\|Shardplate]] and a [[Shardblade\|Shardblade]], which is called [[Oathbringer (Shardblade)\|Oathbringer]].
-He is murdered by [[Adolin Kholin\|Adolin Kholin]] a short time after his arrival in [[Urithiru\|Urithiru]].
+Como alto príncipe de información, fue capaz de manipular al rey y a los otros altos príncipes. Fue capaz de superar a Dalinar, incluso después de ser culpado abiertamente de traición. Posee un conjunto completo de [[Armadura esquirlada\|armadura esquirlada]] y [[Hoja esquirlada\|hoja esquirlada]], llamada [[Juramentada (hoja esquirlada)\|Juramentada]].
 
-## Contents
+Es asesinado por [[Adolin Kholin]] al poco tiempo de llegar a Urithiru.[5]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+## Apariencia y personalidad
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+![[attachments/203px-Sadeas_by_Marie_Seeberger.jpg|]] 
 
+### Apariencia
 
-2 History. [[#History]] 
+Torol Sadeas es un hombre de ojos vivaces de poco más de cincuenta años. [3][4] Tiene una cabeza bulbosa, cabello rizado y rostro rojizo.[6] Como roshariano, se le consideraría alto entre la gente de otros planetas del Cosmere;[7] y como hombre alezi, tendría la piel bronceada y pliegues epicánticos.[8] Los colores de su principado son el verde y el blanco,[9] y así lo refleja en su vestimenta.[9]
 
-2. [[#Birth and Early Life]] 
-2. [[#Unification of Alethkar]] 
-2. [[#The Rift]] 
-2. [[#The War of Reckoning]] 
-2. [[#Highprince of Information]] 
-2. [[#Betrayal]] 
-2. [[#After the Battle of the Tower]] 
-2. [[#Death and Aftermath]] 
+Su armadura esquirlada está pintada de rojo. Está decorada, incluyendo borlas en su yelmo.[10]
 
+### Personalidad
 
-3 Relationships. [[#Relationships]] 
+Sadeas ha sido un hombre brutal y cruel durante gran parte de su vida. No tiene compasión y disfruta alardeando y saqueando.[11] Sacrifica a la gente con facilidad para alcanzar sus objetivos; este fue su patrón tanto durante la guerra de [[Gavilar]] para unificar Alezkar como más tarde con sus hombres del puente en las Llanuras Quebradas.[12][11]
 
-3. [[#Adolin Kholin]] 
-3. [[#Dalinar Kholin]] 
-3. [[#Gavilar Kholin]] 
-3. [[#Ialai Sadeas]] 
+Es competente en política y estrategia. Su matrimonio con Ialai es fuerte debido a que ella también es muy buena en conspiraciones, intriga, y maquinaciones.[3][13] Dirigen su principado con esos mismos valores, y su campamento de guerra lo refleja. Aunque disfruta de su posición de autoridad, no desea ser rey, ya que lo considera un trabajo poco gratificante y divertido.[14][15]
 
+Uno de sus principales objetivos son la vida y la estabilidad del reino de Alezkar. Está dispuesto a sacrificar a cualquiera, incluso a aquellos a quienes respeta y admira, si los considera una amenaza para Alezkar y su estabilidad.[14][16][15] Aunque con el tiempo, este deseo comenzó a ser suplantado por su ansia de guerra y conflicto, lo que le hizo cuestionarse si el colapso de Alezkar es realmente algo malo, ya que habría significado el nacimiento de una guerra mayor.[3]
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Sadeas no cree en los Códigos y está convencido de que el honor, la compasión y la diplomacia son signos de debilidad.[17] Cree que la muerte de Gavilar Kholin fue una prueba de que los Códigos llevan a la ruina. Esta fue una de las razones principales por las que traicionó a Dalinar.[16][18][19]
 
+## Historia
 
-## Appearance and Personality
- 
-For more images, see [[Torol Sadeas/Gallery\|/Gallery]].
-### Appearance
-Torol Sadeas is a bright-eyed man in his early fifties. He has a bulbous head, curly hair, and ruddy face. As a Rosharan, he would be considered tall amongst people from other planets in the cosmere; and as an Alethi man, he would have tan skin and epicanthic folds. His Princedom's colors are green and white.
-His Shardplate is painted red. It is decorated, including tassels on his helm.
+![[attachments/300px-Diplomacy_by_Marie_Seeberger.jpg|Con <<Ialai\|Ialai>> y los Kholin en un festín diplomático]] 
 
-### Personality
-Sadeas has been a brutal, cruel man for much of his life. He has no compassion and enjoys showing off and pillaging. He will sacrifice people easily to meet his goals; this was his pattern both during [[Gavilar\|Gavilar's]] war to unify Alethkar and later with his bridgemen at the Shattered Plains.
-He is proficient at politics and strategy. His marriage to Ialai is strong because she is also very good at conspiracy, intrigue, and plotting. They run their princedom with those same values, and their warcamp reflects this. While he relishes in his position of authority, he has no desire to be king, considering it a job with little praise or amusement.
-One of his main goals are the life and stability of the kingdom of Alethkar. He is willing to sacrifice anyone, even those he respects and admires, if he considers them a threat to Alethkar and its stability. Though in time, this desire began to be superseded by his lust for war and conflict, making him question if the collapse of Alethkar is really a bad thing, as it would have meant the birth of a larger war.
-Sadeas does not believe in the Codes and is sure that honor, compassion, and diplomacy are signs of weakness. He believes Gavilar Kholin's death was evidence that the Codes lead to ruin. This was one of the main reasons for him to betray Dalinar.
+### Nacimiento y vida temprana
 
-## History
-  With <<Ialai\|Ialai>> and the Kholins at a diplomatic feast
-### Birth and Early Life
-Sadeas was born in Alethkar in early 1123 into House Sadeas. Little is known about his early life, except that at some point prior to 1140 he became close friends with Gavilar and Dalinar Kholin.
+Sadeas nació en Alezkar a principios de 1123 en la casa Sadeas.[3][4] Poco se sabe de sus primeros años, excepto que en algún momento anterior a 1140 se hizo amigo íntimo de Gavilar y Dalinar Kholin.*[Falta cita]*
 
-### Unification of Alethkar
-During the Unification of Alethkar, he and Gavilar would plot together, discussing strategy and the direction of the war. House Sadeas was one of the three princedoms to fight alongside the Kholins.
-He was instrumental in pushing the alliance to greater brutality. He was not ashamed of his cold heart and was known for showing off his cruelty, which included hanging the heads of the fallen Highprinces and their officers. He openly enjoyed the pillage of the fallen cities.
-Sadeas has always been very proficient at politics. He would speak persuasively to gain new allies; if he was not convinced of their full loyalty, he would find "Alethi" ways to get rid of them. His wife, Ialai Sadeas, was known among their friends for coming up with elaborate schemes for getting rid of their problematic allies and enemies.
+### Unificación de Alezkar
 
-### The Rift
->“*I have no interest in being king—it’s a job with little praise and even less amusement. I mean for this kingdom to stand for centuries.*”
-\-Sadeas to Dalinar[14]
+Durante la unificación de Alezkar, él y Gavilar planeaban juntos, discutiendo estrategia y la dirección de la guerra. La casa Sadeas era uno de los tres principados que luchaban junto a los Kholin.[20]
 
+Fue fundamental para impulsar a la alianza hacia una mayor brutalidad. No se avergonzaba de su frialdad y era conocido por hacer gala de su crueldad, lo que incluía colgar las cabezas de los altos príncipes caídos y sus oficiales. Disfrutaba abiertamente del saqueo de las ciudades caídas.[11]
 
-During times of a unified Alethkar, Sadeas enjoyed doing politics, especially with the power he had under Gavilar. He helped plot tactics to keep power and stability, maintaining war and fear as his most important weapons, while Gavilar moved to a more political type of leadership. This difference was key to the decisions leading to the destruction of the Rift.
-[[Tanalan\|Tanalan]], son of [[Tanalan's father\|old Tanalan]] who was murdered by Dalinar ten years ago, led [[Rathalas\|Rathalas]]. Now a young leader, he retained intense contempt for Dalinar despite Dalinar's mercy towards him as a small boy and led his people in rebellion against the Kholins. Gavilar had tried diplomacy and indirect fear (sending Dalinar to [[Herdaz\|Herdaz]]), but failed. Eventually, he had to agree to send an army and take the city by force.
-Dalinar lead the army to take the Rift, however, after a convincing argument by [[Evi\|Evi]], he tried to get Tanalan to agree on surrender without murdering anyone. Tanalan offered a pact where he would give the names of the traitors who had helped them to rise, in exchange for no violence. He accused Sadeas as the traitor. Dalinar followed the caravan leaving the Rift and fell into a trap, causing him to realizing that Tanalan, and not Sadeas, had betrayed him.
-When Dalinar got back to camp, he found that his army thought he was dead. He and Sadeas decided to delay sending the news of his survival to Gavilar and decided not only to attack but to utterly destroy the Rift. They do so, and in the process, Evi is accidentally murdered.
-Sadeas spun the news of the Rift’s destruction to the king’s advantage. He said it was regrettable that the Rifters had forced the Kholins to action by killing Dalinar’s wife and that it was unfortunate the city caught fire during the fighting. He continued to be a close advocate for Gavilar and his kingdom, as well as an ally. During the night of Gavilar's assassination, Sadeas acted as a decoy in an attempt to lead [[Szeth-son-son-Vallano\|Szeth]] away so the king could escape. In the aftermath, he was the first Highprince to offer allegiance to [[Elhokar\|Elhokar]] when he called for war on the Parshendi to avenge his father.
+Sadeas siempre ha sido muy competente en la política. Solía hablar de forma persuasiva para conseguir nuevos aliados; si no estaba convencido de su absoluta lealtad, encontraba métodos alezis para deshacerse de ellos. Su esposa, Ialai Sadeas, era conocida entre sus amigos por idear complejos planes para deshacerse de sus aliados y enemigos problemáticos.[1]
 
-### The War of Reckoning
-  Sadeas's <<Glyph\|glyph>>
-During their time at the warcamps, Sadeas participated in a hunt out on the [[Shattered Plains\|Shattered Plains]] with Dalinar, [[Renarin\|Renarin]], [[Adolin\|Adolin]], and King Elhokar. When they arrived at the plateau where preparations for the hunt were under way, a [[Chasmfiend\|chasmfiend]] appeared on the plateau with all the courtiers and scribes instead of on the smaller plateau where the hunt was supposed to take place. Dalinar, Adolin, and Elhokar immediately dashed for the chasmfiend, hoping to kill it before it hurt any bystanders. Sadeas used his [[Grandbow\|grandbow]] from a distance to weaken it while Dalinar and Adolin went for its legs and Elhokar distracted it. At some point in the battle, Elhokar's saddle strap broke, throwing him to the ground. To save him from being crushed, Dalinar caught the claw that would have otherwise crushed Elhokar with his Shardplate-enhanced strength. Adolin continued to cut off its legs until the chasmfiend was unable to support its own weight, at which point Elhokar summoned his Shardblade again and used it to kill the chasmfiend, then harvest its [[Gemheart\|gemheart]].
-Back in the pavilion on the Plains, Elhokar remarked to Dalinar that Sadeas had won three gemhearts in the last few weeks, followed up by chiding Dalinar for not having won any himself in that time. Both Elhokar and Sadeas made use of the topic to highlight many of Sadeas' achievements, which Dalinar calls into question, especially the act of sending unprotected [[Bridgemen\|bridgemen]] against the [[Parshendi\|Parshendi]]. While Elhokar noted that Sadeas' bridge crews were more efficient than Dalinar's, and were why he was able to win so many gemhearts, Dalinar was of the opinion that Sadeas' method wasted lives. Sadeas, however, felt that Dalinar's reliance on wheels to maneuver his bridges was foolish.
-Sadeas, with the mindset of most Alethi, couldn't reconcile how Dalinar could have more important things to attend to than the war of vengeance for Gavilar. While Dalinar took a moralistic stance, a very un-Alethi way of thinking, Sadeas was only concerned with efficiency and results. From this point on, the argument deteriorated until Sadeas insulted Dalinar's sons, which is defused only by their mutual understanding for the safety of the king, not allowing their rivalry to descend into open conflict.
-Sadeas and Dalinar planned to manipulate Highprince [[Vamah\|Vamah]] into using more of Elhokar's [[Soulcaster\|Soulcasters]], proving the two of them could work together in the best interests of the king. Dalinar told Adolin that Sadeas had sworn to protect Elhokar at any cost.
-Dalinar investigated the cut girth strap on the king's saddle, but at one particular king's feast, Elhokar announced that in light of the recent attempt on his life with the saddle, he was appointing Sadeas the [[Highprince of Information\|Highprince of Information]] to investigate. This was to spite Dalinar, whom Elhokar believed was not taking the investigation seriously. Sadeas had learned of Dalinar's request to be [[Highprince of War\|Highprince of War]], and this was Sadeas' way of outmaneuvering his opponent.
+### La Grieta
 
-### Highprince of Information
->“*Bah. Nobody would **really** believe that you tried to kill the king. They’d gossip, but they wouldn’t believe it.*”
-\-Sadeas to Dalinar[16]
+>“*No tengo el menor interés en ser rey: es un puesto de pocos halagos y aún más escasa diversión. Pretendo que este reino perdure a lo largo de los siglos. *”
+>\- Sadeas a Dalinar[14]
 
-In his new position, Sadeas investigated the cut girth strap. Dalinar was insistent that Sadeas reveal the results of the investigation at another of Elhokar's feasts, though Adolin was convinced Sadeas would use the opportunity to incriminate Dalinar and turn the other Brightlords against him. This conviction was punctuated by Sadeas beginning by saying to Dalinar, “You demanded this, old friend.”
-Even Dalinar himself was tense at Sadeas' proclamation, given for all in attendance to hear. He had the strap sent to three different leather-workers, all of whom concluded the strap had been cut – the leather was relatively new, as shown by its lack of flaking and cracking, and the tear too even. To answer when it was cut, Sadeas interviewed many on the hunt and they all reported the same oddity: Dalinar and Elhokar storming off to the rock formation alone. This presented a problem, a problem that Sadeas discovered in the king's Plate: eight of the ten sapphires used to infuse the king's plate had been damaged. When Adolin (who still thought Sadeas suspected Dalinar) protested, Sadeas noted how highly improbable this would be, since a simple fall from horseback wearing full Plate would not cause sufficient strain; even after a battle, only two or three sapphires usually needed replacing. Someone, therefore, must have sabotaged the Plate.
-Next, Sadeas brought out one of the grooms in the king's employ, asking him to repeat what he told Sadeas in private. The [[Fin\|groom]] confirmed the saddle had been checked over in Dalinar's camp, but also noted that the horse was wearing a different saddle on the way to Dalinar's camp after the groom had himself outfitted the horse with Elhokar's favorite saddle. Sadeas proclaimed that, in his personal opinion, the strap had been cut in Dalinar's camp to cast suspicion on Dalinar, and that Dalinar had no hand in the plot. This shocked both Adolin and Dalinar, both on their toes waiting for Sadeas to accuse Dalinar. Despite their rivalry, Sadeas did not want to claim a victory so easily.
+Durante los tiempos de una Alezkar unificada, Sadeas disfrutaba de participar en la política, especialmente con el poder que tenía bajo Gavilar. Ayudó a planear tácticas para mantener poder y estabilidad, manteniendo la guerra y el miedo como sus armas más importantes, mientras Gavilar avanzaba hacia un tipo de liderazgo más político. Esta diferencia fue clave para las decisiones que llevaron a la destrucción de la Grieta.
 
-  Riding away from <<Tower (Roshar)\|the Tower>>
-### Betrayal
->“*That honor of yours is going to get you killed, Dalinar.*”
-\-Sadeas[17]
+[[Tanalan]], hijo del [[Padre de Tanalan\|viejo Tanalan]] que fue asesinado por Dalinar diez años antes,[20] lideró [[Rathalas]]. Ahora convertido en un joven líder, conservaba un intenso desprecio hacia Dalinar a pesar de la clemencia que Dalinar había tenido con él cuando era un niño pequeño, y guio a su pueblo en rebelión contra los Kholin. Gavilar había probado la diplomacia y el miedo indirecto (mandando a Dalinar a [[Herdaz]]), pero fracasó.[21] Al final, tuvo que acceder a mandar un ejército y tomar la ciudad por la fuerza.[22]
 
+Dalinar condujo al ejército para tomar la Grieta. Sin embargo, tras un argumento convincente de [[Evi]], intentó que Tanalan aceptara rendirse sin asesinar a nadie. Tanalan ofreció un pacto donde daría los nombres de los traidores que le habían ayudado a ascender, a cambio de que no hubiera violencia, y acusó a Sadeas de ser el traidor.[23] Dalinar siguió a la caravana que salía de la Grieta y cayó en una trampa, haciendo que se diera cuenta de que Tanalan, y no Sadeas, lo había traicionado.
 
-Right after being vindicated, Dalinar proposed that he and Sadeas try a joint plateau assault to combine the speed of Sadeas' army with the strength of Dalinar's. Sadeas agreed only after they agreed on the division of spoils, ceding any Blades which might be won to Sadeas while Dalinar would keep any Plate. They tested the tactics successfully in several battles, though the Parshendi sent a second army straight at Sadeas' banner during one of the battles and forced Dalinar to rush to his aid.
-Later, Sadeas and Dalinar sat with Elhokar while watching Adolin duel. As the three of them talked, Dalinar outlined why he would choose to leave the war--but not abandon the Vengeance Pact--at the Shattered Plains, Sadeas asked to listen to [[The Way of Kings (in-world)\|The Way of Kings]] sometime, and Dalinar agreed to try using Sadeas' mobile bridges in place of his [[Chull\|chull]]-drawn ones in their joint assaults.
-One day, a chasmfiend was spotted on the [[Tower (Roshar)\|Tower]], a plateau close to Parshendi territory on which the Alethi had never been victorious. Sadeas rode over to Dalinar's camp to plot strategy, convincing Dalinar that the battle could be used to decimate the Parshendi's ability to wage war, all the while really setting up Dalinar to be in a vulnerable position. As they approached the Tower, they could see the Parshendi had not yet extracted the gemheart from the chrysalis. Sadeas wanted to attack the Tower together, placing all forty bridges in a single wave. Dalinar refused, citing the Codes again and saying he would attack only after Sadeas had made a landing point for Dalinar's borrowed bridge crews.
-The plan worked well for a time. Sadeas managed to get his forces across the bridges and onto the Tower, carving out a landing platform for Dalinar to follow. The two forces were separated by the Parshendi, Sadeas to the west and Dalinar on the eastern edge, fighting inward. When another Parshendi force appeared behind Dalinar, Sadeas retreated to the northern plateau, pulling the eight bridge crews he'd lent to the Kholin army with him and abandoning Dalinar and his army.
+Cuando Dalinar volvió al campamento, encontró que su ejército pensaba que estaba muerto. Él y Sadeas decidieron retrasar el envío de la noticia de su supervivencia a Gavilar y no solo atacar, si no destruir completamente la Grieta.[24] Lo llevaron a cabo y, en el proceso, Evi es asesinada accidentalmente.[14]
 
-  Receiving <<Oathbringer (Shardblade)\|Oathbringer>> from <<Dalinar\|Dalinar>>
-Upon Sadeas' return to camp, he was met by [[Navani\|Navani]]. Acting regretful, he told her he had to be the harbinger of grave news; he offered his condolences and claimed he did all he could to save Dalinar but was himself ultimately overwhelmed by the Parshendi and forced back. Sadeas declared that Dalinar was both a friend and an ally, asserting that he would seek vengeance for Dalinar's death. He watched Navani ink and burn a large *thath* [[Glyph\|glyph]] shortly before a runner quietly announced Dalinar's approach.
-Sadeas attempted to reconcile with Dalinar, offering an apology that Dalinar accepted publicly. However, the two moved close so no one could overhear them and Dalinar asked for an explanation. Sadeas claimed he was upholding his oath: “Protect Elhokar. Protect this kingdom.” He thought Elhokar was being influenced by Dalinar's insistence on the Codes,  worrying that the king talked of retreating from the Plains, as Dalinar had wanted. Sadeas saw Dalinar as a threat to the kingdom and, despite their old friendship, admitted that he just wanted Dalinar gone.
-Before leaving, Dalinar asked Sadeas to give him the members of [[Bridge Four\|Bridge Four]] to fulfill a promise he had made to [[Kaladin\|Kaladin]]. Sadeas refused the initial offers, asserting that he would not give up the bridgemen for a thousand [[Spheres\|broams]] each. Dalinar then summoned his Shardblade and drove it point-first in the earth before Sadeas, offering his Blade in exchange for every bridgeman in Sadeas' camp. Sadeas, shocked, nevertheless agreed and gained the Blade he had always desired.
+Sadeas tergiversó las noticias de la destrucción de la Grieta en beneficio del rey. Afirmó que era lamentable que los de la Grieta hubiesen forzado a los Kholin a actuar tras matar a la mujer de Dalinar, y que era desafortunado que la ciudad se hubiese incendiado durante los combates.[25] Continuó siendo un firme defensor de Gavilar y su reinado, así como un aliado. Durante la noche del asesinato de Gavilar, Sadeas actuó como señuelo en un intento de alejar a [[Szeth-hijo-hijo-Vallano\|Szeth]] para que el rey pudiese escapar.[26] Posteriormente, fue el primer alto príncipe en ofrecer lealtad a [[Elhokar]] cuando convocó una guerra contra los parshendi para vengar a su padre.[27]
 
-### After the Battle of the Tower
->“*I'm not meant for this, love. This stupid game on the plateaus. It sated me at first, but I’m growing to loathe it. I want **war**, Ialai.*”
-\-Sadeas[3]
+### La guerra de la Venganza
 
-After the [[Battle of the Tower\|Battle of the Tower]], Sadeas was despondent about obtaining Oathbringer and bemoaned how it didn't quench his thirst for bloodshed. At one point, he stuck it into a table point-first, staring at it in awe. When Ialai came into the room and complained about the table, he told her how he intended to force the Alethi soldiers back into a full-out war instead of a prolonged game of chasing down gemhearts. He began plotting with her, instructing her to send more spies into Dalinar's warcamp and to prepare for any other steps which might be required, including assassinating him.
-After a failed plateau assault on the Shattered Plains, Adolin spoke to [[Jakamav\|Jakamav]] about his attempts at winning Shardblades and Shardplate through duels and his frustration at how no one would rise to his challenge. Jakamav told him that Sadeas, in order to stop Dalinar's plans, had been making offers and promises to Shardbearers in return for them turning down Adolin's challenges; he suggested [[Eranniv\|Eranniv]] as one who might be more interested in fame than Sadeas' offers.
-Sadeas began to undermine both Dalinar and Elhokar by using his swift bridge crews to go on plateau runs when it was not his turn in the rotation, arriving before the scheduled parties and then triumphantly throwing the harvested gemheart at their feet before leaving. This later developed into him simply pretending the gemheart had been lost, but secretly keeping it; his motive was purely to further push the throne's authority.
-Sadeas and his wife were present at the duel between Adolin and Eranniv. He spent the duration speaking with Ialai about their plots and about Dalinar's attempts to unite the Highprinces.
-Later, Sadeas was at the same winehouse that Adolin and [[Shallan\|Shallan]] visited together. While waiting out the [[Highstorm\|highstorm]] in the safety of the [[Lighteyes\|lighteyes']] bunker, Sadeas approached Adolin and began goading him about the Battle of the Tower and how he intended to do away with both Elhokar and Adolin. Sadeas wore uncut gems along his clothes from one of the gemhearts he had won earlier but which he had claimed to have lost.
-After Adolin won his duel with the four Shardbearers, Sadeas was forced to accept his [[King's Boon\|boon]] of a [[Right of Challenge\|challenge]]. However, due to Kaladin interrupting, Adolin only successfully sought a challenge; Sadeas left before he could pin down a time. As such, Sadeas took the liberty of accepting the duel for a year from the date. He put on an air of control and mirth, but in secret was terrified to see that Adolin was becoming another Blackthorn.
-On the last day before the [[Weeping\|weeping]], Sadeas and his wife took a ride, supposedly for pleasure but in fact to gauge the extent of [[Sebarial\|Sebarial's]] warcamp's industry. He spoke with his wife about Dalinar and Elhokar. Ialai believed they should seize the opportunity to attempt a coup on the [[Pinnacle\|Pinnacle]], but Sadeas thought it wouldn't be necessary and also pointed out the failure of their last assassin. Sadeas was stunned to see Highprince [[Aladar\|Aladar]] join with Dalinar's forces; he thought on the events for a while before ultimately deciding that it did not matter, as those on the expedition would all die on the Shattered Plains. Instead, he felt that he and his wife must set about deciding who would take the places of the doomed Highprinces.
+![[attachments/Glyph-Sadeas.svg|<<Glifo\|Glifo>> de Sadeas]] 
+Durante su tiempo en los campamentos de guerra, Sadeas participó en una cacería en las [[Llanuras Quebradas]] con Dalinar, [[Renarin]], [[Adolin]], y el rey Elhokar. Cuando llegaron a la meseta donde se estaban realizando los preparativos para la cacería, un [[Abismoide\|abismoide]] apareció en la meseta con todos los cortesanos y escribas en vez de en la meseta más pequeña donde se suponía que iba a tener lugar la cacería.[6] Dalinar, Adolin y Elhokar inmediatamente fueron a por el abismoide, esperando matarlo antes de que pudiese matar a ningún presente. Sadeas usó su [[Granarco\|granarco]] a distancia para debilitarlo mientras Dalinar y Adolin fueron a pur sus patas y Elhokar lo distraía. En algún momento de la batalla, la cincha de la silla de montar de Elhokar se rompió, tirándolo al suelo. Para salvarlo de ser aplastado, Dalinar detuvo con su fuerza mejorada por la armadura esquirlada la pinza que de otro modo habría aplastado a Elhokar. Adolin continuó cortando sus patas hasta que el abismoide fue incapaz de sostener su propio peso, entonces Elhokar invocó su hoja esquirlada de nuevo y la usó para matarlo, extrayendo después su [[Gema corazón\|gema corazón]].[28]
 
-  Sadeas being killed by <<Adolin Kholin\|Adolin Kholin>>
-### Death and Aftermath
->“*I will take this from him. This city, these discoveries. It’s just a setback.*”
-\-Sadeas' last words[5]
+De vuelta en el pabellón en las Llanuras, Elhokar le comentó a Dalinar que Sadeas había ganado tres gemas corazón en las últimas semanas, y a continuación reprendió a Dalinar por no haber ganado ninguna él mismo en ese tiempo. Tanto Elhokar como Sadeas aprovecharon el tema para resaltar muchos de los logros de Sadeas, los cuales Dalinar puso en tela de juicio, especialmente el acto de enviar [[Hombres de los puentes\|hombres de los puentes]] desprotegidos contra los [[Parshendi\|parshendi]]. Mientras que Elhokar señaló que las cuadrillas de puente de Sadeas eran más eficientes que las de Dalinar, y que por esa razón había podido ganar tantas gemas corazón, Dalinar opinaba que el método de Sadeas desperdiciaba vidas. Sin embargo, Sadeas consideraba que la dependencia de Dalinar de las ruedas para maniobrar sus puentes era una insensatez.
 
+Sadeas, con la mentalidad propia de la mayoría de los alezi, no concebía cómo Dalinar podía tener asuntos más apremiantes que atender que la guerra de venganza por Gavilar. Mientras Dalinar adoptaba una postura moralista, una forma de pensar muy poco alezi, Sadeas se centraba exclusivamente en la eficiencia y los resultados. A partir de ese momento, la disputa se agravó hasta que Sadeas insultó a los hijos de Dalinar; dicha situación solo se apaciguó debido al entendimiento mutuo entre ambos en pro de la seguridad del rey, lo que impidió que su rivalidad desembocara en un conflicto abierto.
 
-Surprisingly, Dalinar's call to the [[/wiki/Shattered Plains#Warcamps]] was answered by Sadeas as quickly as it was by [[Aladar\|Aladar]] and [[Roion\|Roion]]. Sadeas personally made his way to Urithiru with his wife.
-They were exploring the tower when Adolin came upon Sadeas alone. Sadeas taunted Adolin by expressing the next round of rumors he planned to spread about Dalinar: the presence of [[Rlain\|a parshman]] in his personal guard was proof of how he had managed to get the Parshendi to cooperate with him in the ruse of the [[Battle of Narak\|Battle of Narak]]. Adolin's restraint finally broke, and after a brief struggle, he stabbed his side-knife through the Highprince's eye. When Oathbringer coalesced, Adolin threw it out the window and then proceeded to get rid of any other evidence that he had been there before rejoining his scouting party.
-Men of Bridge Four found the body, and Sadeas' guards immediately accused them of the murder. Though the blood was dry, confirming that the death had happened days ago, the division between the camps increased; many continued to blame Dalinar for his death.
-Shortly after the murder, the corpse of [[Vedekar Perel\|Vedekar Perel]] was found; the curious connection between the victims was that they had died of identical wounds. It was later discovered that this second kill was made by the unmade [[Re-Shephir\|Re-Shephir]], the Midnight Mother, who was copying acts of violence in Urithiru.
-While several people, including [[Sebarial\|Sebarial]], saw Sadeas' death as one less problem for the new alliance, Dalinar was very affected by the event and asked Adolin to investigate the assassination. Adolin struggled with guilt over what he had done and confessed his actions first to Shallan and later to Dalinar himself.
-After Torol's death, Ialai named Highmarshal [[Amaram\|Amaram]] regent and heir to the house title, making him Highprince Sadeas. In doing this, she cemented a division with the Kholins that continued until [[Shallan\|Radiant]] killed her, roughly a year after the [[Battle of Thaylen Field\|Battle of Thaylen Field]].
+Sadeas y Dalinar planearon manipular al alto príncipe [[Vamah]] para que usase más de los [[Moldeador de almas\|moldeadores de almas]] de Elhokar, probando que los dos podían trabajar juntos para interés del rey. Dalinar le contó a Adolin que Sadeas había jurado proteger a Elhokar a cualquier precio.[26]
 
-## Relationships
+Dalinar investigó la circunferencia del corte en la cincha de la silla de montar del rey, pero en un banquete del rey en particular, Elhokar anunció que debido al reciente intento de asesinato con la silla de montar, nombraba a Sadeas [[Alto Príncipe de Información]] para que lo investigase. Esto fue para provocar a Dalinar, ya que Elhokar creía que no se estaba tomando la investigación en serio. Sadeas supo de la petición de Dalinar de ser [[Alto Príncipe de la Guerra]] y esta fue su manera de superar a su oponente.[29]
+
+### Alto Príncipe de Información
+
+>“*Bah. Nadie habría creído de verdad que intentaste asesinar al rey. Harían comentarios, pero no lo creerían.*”
+>\- Sadeas a Dalinar[16]
+
+En su nuevo puesto, Sadeas investigó la cincha cortada. Dalinar insistía en que Sadeas revelara los resultados de la investigación en otro de los banquetes de Elhokar, aunque Adolin estaba convencido de que Sadeas aprovecharía la oportunidad para incriminar a Dalinar y poner a los demás brillantes señores en su contra. Dicha convicción se vio subrayada cuando Sadeas comenzó diciéndole a Dalinar: «Tú lo has pedido, viejo amigo».
+
+Incluso el propio Dalinar estaba tenso ante la proclamación de Sadeas, hecha para que todos los presentes la oyeran. Hizo enviar la correa a tres peleteros diferentes, quienes concluyeron que había sido cortada: el cuero era relativamente nuevo, como mostraba la falta de desgaste, y la rotura demasiado uniforme. Para responder cuándo fue cortada, Sadeas entrevistó a muchos de los participantes de la cacería, y todos señalaron la misma rareza: Dalinar y Elhokar corriendo a la formación rocosa solos. Esto planteaba un problema, que Sadeas descubrió en la armadura esquirlada de Elhokar: ocho de los diez zafiros usados para imbuir la armadura del rey habían sido dañados. Cuando Adolin (quien todavía creía que Sadeas sospechaba de Dalinar) protestó, Sadeas señaló lo sumamente improbable que era aquello, ya que una simple caída de caballo llevando una armadura esquirlada completa no causaría daño suficiente; incluso después de una batalla, por lo general solo era necesario reemplazar dos o tres zafiros. Por ende, alguien debía haber saboteado la armadura esquirlada.[30]
+
+Después, Sadeas trajo a uno de los mozos de establo empleados por el rey, pidiéndole que repitiera lo que le había dicho a Sadeas en privado. El [[Fin\|mozo]] confirmó que la silla de montar había sido revisada en el campamento de Dalinar, pero también indicó que el caballo llevaba una silla diferente de camino a dicho campamento, después de que él mismo hubiera equipado al animal con la silla favorita de Elhokar. Sadeas proclamó que, según su opinión personal, la cincha había sido cortada en el campamento de Dalinar para sembrar sospechas sobre él, y que este no había formado parte del complot. Esto desconcertó tanto a Adolin como a Dalinar, quienes se mantenían en tensión a la espera de que Sadeas acusara a Dalinar. A pesar de su rivalidad, Sadeas no quería reclamar una victoria tan fácilmente.[30]
+
+![[attachments/250px-Grave_Injustice_by_Artur_Mosca.jpg|Yéndose de <<Torre (Roshar)\|la Torre>>]] 
+
+### Traición
+
+>“*Ese honor tuyo te costará la vida, Dalinar. *”
+>\- Sadeas[17]
+
+Justo después de que se le diera la razón, Dalinar propuso que él y Sadeas intentaran un asalto conjunto a las mesetas para combinar la velocidad del ejército de Sadeas con la fuera del de Dalinar. Sadeas accedió solo después de acordar el reparto del botín, cediendo las hojas esquirladas que pudiese ganar a Sadeas mientras que Dalinar se quedaría las armaduras.[30] Probaron la táctica con éxito en varias batallas,[31] aunque los parshendi mandaron un segundo ejército directamente contra el estandarte de Sadeas en una batalla y obligaron a Dalinar a acudir rápidamente en su ayuda.[17]
+
+Más tarde, Sadeas y Dalinar se sentaron con Elhokar mientras veían a Adolin batirse en duelo. Mientras los tres hablaban, Dalinar explicó por qué había decidido abandonar la guerra (pero no el Pacto de Venganza) en las Llanuras Quebradas. Sadeas pidió escuchar [[El camino de los reyes (in-world)\|El camino de los reyes]] en alguna ocasión, y Dalinar accedió a intentar usar los puentes móviles de Sadeas en vez de sus puentes tirados por [[Chull\|chulls]] en sus asaltos conjuntos.[32]
+
+Un día, un abismoide fue avistado en la [[Torre (Roshar)\|Torre]], una meseta cerca del territorio parshendi en la que los alezi nunca habían salido victoriosos. Sadeas fue al campamento de Dalinar para planear la estrategia, convenciendo a Dalinar que la batalla podría ser usada para diezmar la habilidad de los parshendi para hacer la guerra, todo para realmente poner a Dalinar en una posición de vulnerabilidad.[33] Según se acercaban a la Torre, pudieron ver que los parshendi todavía no habían extraído la gema corazón de la crisálida. Sadeas quería atacar la Torre de forma conjunta, poniendo los cuarenta puentes en una sola oleada. Dalinar lo rechazó, citando los Códigos de nuevo y diciendo que solo atacaría después de que Sadeas asegurase un lugar para que Dalinar atacase con sus hombres de los puentes.[9]
+
+El plan funcionó bien durante un tiempo. Sadeas se las arregló para cruzar los puentes con sus fuerzas y llegar a la Torre, abriéndose paso para crear una plataforma de aterrizaje que Dalinar lo siguiese. Las dos fuerzas estaban separadas por los parshendi; Sadeas se encontraba al oeste y Dalinar en el extremo oriental, combatiendo hacia el interior. Cuando otra fuerza parshendi apareció detrás de Dalinar, Sadeas se retiró a la meseta más al norte, llevándose a los hombres del puente que le había prestado al ejército Kholin con él, abandonando a Dalinar y a su ejército.[9]
+
+![[attachments/250px-Oathbringer_by_Marie_Seeberger.jpg|Recibiendo <<Juramentada (hoja esquirlada)\|Juramentada>> de <<Dalinar\|Dalinar>>]] 
+A su regreso al campamento, Sadeas fue recibido por [[Navani]]. Mostrándose arrepentido, le comunicó que debía ser el portador de funestas noticias; le ofreció sus condolencias y afirmó que hizo todo lo posible por salvar a Dalinar, pero que al final resultó abrumado por los parshendi y obligado a retroceder. Sadeas declaró que Dalinar era tanto un amigo como un aliado, y aseveró que buscaría venganza por la muerte de Dalinar. Observó a [[Navani]] entintar y quemar un gran [[Glifo\|glifo]] *thath* poco antes de que un corredor anunciase la aproximación de Dalinar.[16]
+
+Sadeas intentó reconciliarse con Dalinar, ofreciendo una disculpa que Dalianr aceptó públicamente. Sin embargo, los dos se acercaron para que nadie puediese escucharlos, y Dalinar pidió explicaciones. Sadeas dijo que estaba cumpliendo su juramento: «Proteger a Elhokar. Proteger este reino». Pensó que Elhokar estaba siendo influenciado por la insistencia de Dalinar con los Códigos, preocupándose de que el rey hablase sobre retirarse de las Llanuras, como Dalinar quería. Sadeas vio a Dalinar como una amenaza para el reino y, a pesar de su vieja amistad, admitió que quería que Dalinar desapareciese.[16]
+
+Antes de marcharse, Dalinar le pidió a Sadeas que le entregase a los miembros del [[Puente Cuatro]] para cumplir una promesa que le había hecho a [[Kaladin]]. Sadeas rechazó las ofertas iniciales, afirmando que no cedería a los hombres del puente por mil [[Esferas\|broams]] cada uno. Entonces Dalinar invocó su hoja esquirlada y la clavó en la tierra enfrente de Sadeas, ofreciendo su hoja a cambio de todos los hombres de los puentes en los campamentos de Sadeas. Sadeas, sorprendido, aceptó y consiguió la hoja que siempre había deseado.[16]
+
+### Tras la batalla de la Torre
+
+>“*No estoy hecho para esto, amor. Este estúpido juego en las mesetas. Me saciaba al principio, pero estoy empezando a aborrecerlo. Quiero guerra, Ialai.*”
+>\- Sadeas[3]
+
+Tras la [[Batalla de la Torre\|batalla de la Torre]], Sadeas estaba desanimado por haber obtenido a Juramentada y lamentaba que no hubiese saciado su sed de sangre. En un momento, la clavó de punta en una mesa, admirándola. Cuando Ialai entró a la habitación y se quejó por la mesa, él le contó cómo pretendía forzar a los soldados alezi de vuelta a una guerra total en vez de un prolongado juego persiguiendo gemas corazón. Comenzó a conspirar con ella, ordenándole que enviase más espías al campamento de guerra de Dalinar y que se preparase para cualquier otro paso que pudiese ser necesario, incluyendo su asesinato.[3]
+
+Tras un asalto fallido a una meseta en las Llanuras Quebradas, Adolin habló con [[Jakamav]] sobre sus intentos de conseguir hojas y armaduras esquirladas mediante duelos, así como de su frustración porque nadie aceptaba sus desafío. Jakamav le contó que Sadeas como, con el fin de detener los planes de Dalinar, había estado haciendo ofertas y promesas a los portadores de esquirlada a cambio de que rechazasen los desafíos de Adolin y sugirió a [[Eranniv]] como uno de los que podría estar más interesado en la fama que en las ofertas de Sadeas.[34]
+
+Sadeas comenzó a socavar tanto a Dalinar como a Elhokar al emplear sus veloces cuadrillas de puente para realizar carreras de meseta cuando no correspondía en su turno de rotación, llegando antes que los bandos programados y arrojando de forma triunfante la gema corazón recolectada a los pies de ambos antes de retirarse.[13] Esto evolucionó posteriormente hasta el punto de que se limitaba a fingir que la gema corazón se había perdido mientras se la quedaba en secreto; su motivo era puramente presionar la autoridad del trono.[35]
+
+Sadeas y su mujer estaban presentes en el duelo entre Adolin y Eranniv. Estuvo todo el duelo hablando con Ialai sobre sus planes y sobre los intentos de Dalinar de unir a los altos príncipes.[13]
+
+Más tarde, Sadeas estaba en la misma taberna que Adolin y [[Shallan]] habían visitado juntos. Mientras esperaban a la [[Alta tormenta\|alta tormenta]] en la seguridad del búnker de [[Ojos claros\|ojos claros]], Sadeas se acercó a Adolin y comenzó a provocarlo sobre la batalla de la Torre y sobre cómo pretendía deshacerse de Elhokar y Adolin. Sadeas llevaba gemas sin tallar adornando sus prendas, de una de las gemas corazón que había ganado previamente, pero que había afirmado haber perdido.[18]
+
+Después de que Adolin ganase su duelo contra los cuatro portadores de esquirlada, Sadeas se vio forzado a aceptar su [[Premio del Rey\|premio]] de un [[Derecho de Desafío\|desafío]]. Sin embargo, debido a la interrupción de Kaladin, Adolin solo logró concretar la solicitud de un desafío; Sadeas se marchó antes de que pudiesen establecer una fecha concreta. En consecuencia, Sadeas se tomó la libertad de aceptar el duelo un año más tarde a partir de ese día. Adoptó un aire de control y seguridad, pero en su interior estaba aterrorizado al comprobar que Adolin se estaba convirtiendo en otro Espina Negra.[36]
+
+En el último día antes del [[Llanto]], Sadeas y su mujer pasearon en caballo, supuestamente por placer, pero en realidad para calibrar la extensión de la industria en el campamento de guerra de [[Sebarial]]. Habló con su esposa sobre Dalinar y Elhokar. Ialai creía que deberían aprovechar la oportunidad e intentar dar un golpe de estado en el [[Pináculo]], pero Sadeas pensó que no sería necesario, señalando el fracaso de su último asesino. Sadeas se sorprendió de ver al alto príncipe [[Aladar]] unirse a las fuerzas de [[Dalinar]]; pensó sobre los acontecimientos durante un tiempo antes de finalmente decidir que no importaba, ya que todos los integrantes de la expedición morirían en las Llanuras Quebradas. En cambio, consideró que él y su esposa debían decidir quiénes tomarían los puestos de aquellos altos príncipes caídos.[37]
+
+![[attachments/250px-Better_Man_by_Marie_Seeberger.jpg|Sadeas siendo asesinado por <<Adolin Kholin\|Adolin Kholin>>]] 
+
+### Muerte y consecuencias
+
+>“*Le arrebataré todo esto. Esta ciudad, estos descubrimientos. Es solo un contratiempo. *”
+>\- Últimas palabras de Sadeas[5]
+
+Sorprendentemente, la llamada de Dalinar a los [[Llanuras Quebradas\|campamentos de guerra alezi]] fue contestada por Sadeas tan rápido como lo hicieron [[Roion]] y [[Aladar]]. Sadeas se dirigió en persona a Urithiru con su esposa.[38]
+
+Estaban explorando la torre cuando Adolin se encontró a Sadeas solo. Sadeas se mofó de Adolin contándole la siguiente ronda de rumores que planeaba difundir sobre Dalinar: la presencia de [[Rlain\|un parshmenio]] en su guardia personal era la prueba de cómo había conseguido que los parshedi cooperaran con él en el ardid de la [[Batalla de Narak\|batalla de Narak]]. La contención de Adolin finalmente se rompió, y tras un breve forcejeo, clavó su cuchillo a través del ojo del alto príncipe. Cuando Juramentada se materializó, Adolin la arrojó por una ventana y se deshizo de cualquier evidencia que lo inculpara antes de reunirse de nuevo con su grupo de exploradores.[5]
+
+Los hombres del Puente Cuatro encontraron el cuerpo, y los guardias de Sadeas inmediatamente los acusaron del asesinato. Aunque la sangre estaba seca, confirmando que la muerte había ocurrido hacía días, la división entre los campamentos se incrementó; muchos continuaron culpando a Dalinar por su muerte.[39]
+
+Poco después del asesinato, se encontró el cadáver de [[Vedekar Perel]]; la curiosa conexión entre las víctimas era que habían muerto a causa de heridas idénticas. Se descubrió más tarde que esta segunda muerte fue llevada a cabo por la Deshecha [[Re-Shephir]], la Madre Medianoche, quien estaba copiando los actos violentos en Urithiru.[40]
+
+Mientras mucha gente, incluyendo a [[Sebarial]], veían la muerte de Sadeas como un problema menos para la nueva alianza, a Dalinar le afectó mucho el suceso y le pidió a Adolin que investigase el asesinato.[41] Adolin sufrió por la culpa acerca de lo que había hecho y confesó sus acciones primero a Shallan[42] y más tarde al propio Dalinar.[43]
+
+Tras de la muerte de Torol, Ialai nombró al alto mariscal [[Amaram]] regente y heredero del título de la casa, convirtiéndolo en el alto príncipe Sadeas.[44] Con ello, afianzó una división con los Kholin que continuó hasta que [[Shallan\|Radiante]] la matase, un año más tarde de la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]].[45]
+
+## Relaciones
+
 ### Adolin Kholin
-Adolin Kholin despises Torol Sadeas for his continuous betrayals of him and his father. This hatred was enough that, in early Jes 1174, he murdered him in the halls of Urithiru.
+
+Adolin Kholin desprecia a Torol Sadeas por sus continuas traiciones a él y a su padre. Este odio fue suficiente para que, a principios de Jes 1174, lo asesinara en los pasillos de Urithiru.[5]*[expandir]*
 
 ### Dalinar Kholin
-Before Gavilar's assassination, Sadeas and Dalinar were very close friends. They maintain their respect for the other's abilities and appear cordial to each other for a while after Dalinar's trip to the [[Nightwatcher\|Nightwatcher]] changes him, but Sadeas secretly desires to outmaneuver Dalinar any way he can and feels that getting rid of Dalinar is what is best for Alethkar. Despite seeing him as a threat to Alethkar and a boulder in his path, Sadeas still claims to respect and admire Dalinar.
+
+Antes del asesinato de Gavilar, Sadeas y Dalinar eran amigos muy íntimos. Mantienen su respeto por las habilidades del otro y se muestran cordiales durante un tiempo después de que el viaje de Dalinar a la [[Vigilante Nocturna]] lo cambia, pero Sadeas desea en secreto superar a Dalinar por cualquier medio posible y considera que deshacerse de él es lo mejor para Alezkar.[46][16] A pesar de considerarlo una amenaza para Alezkar y una piedra en su camino, Sadeas sigue afirmando que respeta y admira a Dalinar.[16]
 
 ### Gavilar Kholin
-He deeply respected Gavilar Kholin, and wanted to keep him in the position of king of Alethkar. His respect was enough that he helped to unify Alethkar under Gavilar during the Alethi War of Unification.
+
+Respetaba profundamente a Gavilar Kholin, y quería mantenerlo en el cargo de rey de Alezkar. Su respeto era tal que ayudó a unificar Alezkar bajo el mando de Gavilar durante la Guerra de Unificación alezi.*[Falta cita]**[expandir]*
 
 ### Ialai Sadeas
-Ialai Sadeas is Torol Sadeas' wife. He is attracted to her "dangerous" personality, and the two of them often work on political schemes together.
 
-## Trivia
-His name's similarity to the word "sadist" was not a coincidence, but it was more of a subconscious choice by Brandon than one that he was aware of.
-In early versions of *The Way of Kings*, Sadeas's officers in the market scene in chapter 46 are said to wear red uniforms. In later versions of the book, this is corrected to green.
-In a draft of *Words of Radiance*, Adolin did not kill Sadeas. When [[Brandon Sanderson\|Brandon]] decided to have Amaram survive Iyatil's assassination attempt, he decided that Sadeas had to die instead.
-Sadeas would get along well with [[Rayse\|Rayse]].
-If he were in the place of [[Straff Venture\|Straff Venture]], he would make far better use of [[Zane\|Zane]].
+Ialai Sadeas es la esposa de Torol Sadeas. Él se siente atraído por su personalidad «peligrosa», y a menudo trabajan juntos en tramas políticos.[3]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Torol_Sadeas
+- La similitud de su nombre a la palabra «sádico» («sadist» en inglés) no es una coincidencia, pero fue más una elección subconsciente de Brandon que una hecha aposta.[47]
+
+- En las primeras versiones de *El camino de los reyes*, se dice que los oficiales de Sadeas en la escena del mercado del capítulo 46 visten uniformes rojos. En versiones posteriores del libro, esto se corrige a verde.
+
+- En un borrador de *Palabras radiantes*, Adolin no mataba a Sadeas. Cuando [[Brandon Sanderson\|Brandon]] decidió que Amaram sobreviviría al intento de asesinato de Iyatil, decidió que Sadeas debería morir en su lugar.[48]
+
+- Sadeas se llevaría bien con [[Rayse]].[49]
+
+- Si estuviese en el lugar de [[Straff Venture]], haría mejor uso de [[Zane]].[50]

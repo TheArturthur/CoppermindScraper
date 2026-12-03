@@ -1,58 +1,53 @@
-|**Trellium**|
+---
+url: "https://es.coppermind.net/wiki/Trellium"
+aliases:
+  - "Bavadinium"
+---
+|**Trellium **||
 |-|-|
-|**[[Hemalurgy\|Hemalurgy]]**|
-|**Power**|Steal Allomantic and Feruchemical abilities, grant [[Kandra\|kandra]] partial sapience, *possibly others*|
-|**Metal type**|[[God Metal\|God Metal]] ([[Autonomy\|Autonomy]])|
-|**Properties**|Repels other forms of [[Investiture\|Investiture]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**[[Hemalurgia]] **||
+|**Poder **|Roba habilidades alománticas y feruquímicas, concede a los [[Kandra\|kandra]] sapiencia parcial, *posiblemente otros*|
+|**Tipo de metal **|[[Metal divino]] ([[Autonomía]])|
+|**Propiedades **|Repele otras formas de [[Investidura]]|
+|**Universe **|[[Cosmere]]|
 
-**Trellium**, also known as **bavadinium**, is the [[God Metal\|God Metal]] of [[Autonomy\|Autonomy]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+El **trellium**, también conocido como **bavadinium**, es el [[Metal divino\|metal divino]] de [[Autonomía]].
 
-1 Properties. [[#Properties]] 
+## Propiedadess
 
-1. [[#Chemical Properties]] 
-1. [[#Interactions with Harmonium]] 
+El trellium es un metal plateado con un tono rojizo y manchas rojas oscuras similares al óxido.[1][2] Al igual que otros metales divinos, muestra muchas propiedades inusuales; el trellium destaca por repeler otras formas de [[Investidura]], con una fuerza proporcional a lo cerca que esté de la fuente de Investidura.[3] Esto hace que intente alejarse rodando cuando se coloca junto a armonium, clavos hemalúrgicos o un alomante que queme metales.
 
+### Propiedades químicas
 
-2 Allomantic Use. [[#Allomantic Use]] 
-3 Feruchemical Use. [[#Feruchemical Use]] 
-4 Hemalurgic Use. [[#Hemalurgic Use]] 
+La dureza del metal está justo por encima de un nueve, ya que lo raya el diamante, pero apenas marca el corindón. También es muy quebradizo. Tiene un punto de fusión extraordinariamente alto, superior a 3.000 grados. Cuando se calienta, emite todo el espectro visual de la luz (es decir, parece perfectamente blanco), y la parte roja del espectro se sale de la escala espectrométrica.[4]
 
-4. [[#Hemalurgic Constructs]] 
+### Interacciones con el armonium
 
+Cuando se hace pasar una corriente eléctrica a través del [[Armonium\|armonium]], el metal se ablanda y su Investidura comienza a polarizarse, volviéndose más parecido al atium en un extremo y más parecido al lerasium en el otro.[3] Si se inserta trellium entre los dos polos, se produce una reacción violenta, ya que parte de la Investidura o materia del armonium se convierte en energía pura.[5] Aunque esta técnica fracasa a la hora de dividir armonium, la explosión resultante es extremadamente poderosa; convertir menos de medio gramo de armonium en energía es capaz de destruir una caja fuerte gruesa y la habitación fortificada que la rodea.[5] Esta interacción puede utilizarse para crear potentes bombas, sin embargo, como estas armas dependen de un novedoso mecanismo de liberación de energía, ni siquiera Autonomía o [[Armonía]] comprenden plenamente su verdadero potencial destructivo.[6]
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+Una interacción separada, detonando armonium contra trellium, produce pequeñas cantidades de [[Lerasium\|lerasium]] y [[Atium\|atium]].[7][8] Armonía utiliza este efecto para fabricar principalmente atium.
 
+## Uso alomántico
 
-## Properties
-Trellium is a silvery metal with a red cast to it, and dark red spots similar to rust. Like other God Metals, it displays many unusual properties. It is notable for repelling other forms of [[Investiture\|Investiture]], with a force proportional to how close it is to the source of Investiture. This causes it to try and roll away when in the proximity of harmonium, Hemalurgic spikes or an Allomancer burning metals.
+Cuando lo quema un alomante, el trellium tiene propiedades desconocidas.[9]
 
-### Chemical Properties
-The hardness of the metal is just above a nine, as it is scratched by diamond, but barely marks corundum. It is also very brittle. It has an extraordinarily high melting point, above 3,000 degrees. When heated, it lets off the full visual spectrum of light (i.e. it appears perfectly white), with the red portion of the spectrum going off the spectrometric scale.
+## Uso feruquímico
 
-### Interactions with Harmonium
-When an electric current is passed through [[Harmonium\|harmonium]], the metal softens and its Investiture begins to polarize, becoming more atium-like on one end and more lerasium-like on the other. If trellium is inserted between the two poles, a violent reaction occurs, as some of the harmonium's Investiture or matter is converted into pure energy. While this technique fails to divide the harmonium, the resultant blast is extremely powerful; converting less than half a gram of harmonium into energy is capable of destroying a thick safe and the fortified room around it. This interaction can be used to create powerful bombs; however, as these weapons rely upon a novel energy release mechanism, not even Autonomy or [[Harmony\|Harmony]] fully understand their true destructive potential.
-A separate interaction, detonating harmonium against trellium, produces small amounts of [[Lerasium\|lerasium]] and [[Atium\|atium]]. Harmony uses this effect to primarily manufacture atium.
+Cuando lo utiliza un feruquimista, el trellium tiene propiedades desconocidas.[9]
 
-## Allomantic Use
-When burned by an Allomancer, trellium has unknown properties.
+## Uso hemalúrgico
 
-## Feruchemical Use
-When used by a Feruchemist, trellium has unknown properties.
+El trellium puede robar habilidades alománticas y feruquímicas y otorgárselas a los kandra.[2] Es de suponer que su capacidad hemalúrgica es similar a la del [[Atium\|atium]], permitiendo la transferencia de cualquier habilidad con un éxito algo variable en función del punto de fijación. Usarlo como clavo [[Hemalurgia\|hemalúrgico]] puede mantener al usuario oculto de [[Armonía]].[10][11] Sin embargo, esto tiene un efecto limitado, y más de un clavo hará que el usuario sea visible para la Esquirla. Es una propiedad inherente del metal, y no un atributo hemalúrgico, lo que oculta al usuario.[10]
 
-## Hemalurgic Use
-Trellium can steal Allomantic and Feruchemical abilities and grant them to kandra. Presumably its Hemalurgic ability is similar to that of [[Atium\|atium]], allowing the transfer of any ability with somewhat variable success depending on the binding point. Using it as a [[Hemalurgy\|Hemalurgic]] spike can keep the user hidden from [[Harmony\|Harmony]]. This has a limited effect, however, and any more than a single spike will make the user visible to the Shard. It is an inherent property of the metal, and not a Hemalurgic attribute, that hides the user.
-Using trellium as a spike allows users to communicate with others. They can speak to others who have a Hemalurgic spike, but they cannot hear their thoughts. They can also create a Connection with Autonomy's avatars, allowing them to communicate and feel each other's presence. Furthermore, Autonomy herself can act and speak through an individual spiked by a trellium spike.
-Some individuals spiked with trellium exhibit glowing red eyes at times. This behavior is inconsistent; [[Granks\|Granks's]] eyes start faintly glowing during his fight with Marasi, then the glow becomes vivid when he is near death. The glow fades once Marasi removes his trellium spike and he dies.
+Usar trellium como clavo permite a los usuarios comunicarse con los demás. Pueden hablar a otros que tengan un clavo hemalúrgico, pero no pueden oír sus pensamientos.[12][13] También pueden crear una Conexión con los avatares de la Autonomía, lo que les permite comunicarse y sentir la presencia del otro.[14][15] Algunos individuos clavados con trellium muestran a veces ojos rojos brillantes.[16] Este comportamiento es incoherente; los ojos de [[Granks]] empiezan a brillar débilmente durante su lucha con Marasi, y luego el brillo se vuelve vívido cuando está a punto de morir. El brillo se desvanece cuando Marasi le quita el clavo de trellium y muere.[17] Además, la propia Autonomía puede actuar y hablar a través de un individuo clavado con un clavo de trellium.[16][18]
 
-### Hemalurgic Constructs
-[[Hemalurgic chimera\|Hemalurgic chimeras]] are created when a living human is implanted with a trellium spike in a specific manner.
+### Criaturas hemalúrgicas
 
-## Trivia
-In the *Alloy of Law: Masks of the Past* adventure game supplement, trellium allows kandra to use the Allomantic or Feruchemical abilities of another Hemalurgic spike they are spiked with. They also cannot be controlled by Harmony or brass Allomancy, but they also lose the non-sapience half of their blessing.
+Las [[Quimera hemalúrgica\|quimeras hemalúrgicas]] se crean cuando a un ser humano vivo se le implanta un clavo de trellium de una forma específica.[1]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Trellium
+- En el suplemento del juego de aventuras *Alloy of Law: Masks of the Past*, el trellium permite a los kandra utilizar las habilidades alománticas o feruquímicas de otro clavo hemalúrgico con el que estén atravesados. Tampoco pueden ser controlados por Armonía o la alomancia de latón, pero también pierden la parte no sapiente de su bendición.

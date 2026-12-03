@@ -1,39 +1,23 @@
-|**Veredicto**|
+---
+url: "https://es.coppermind.net/wiki/Veredicto"
+---
+|**Veredicto **||
 |-|-|
-|**Tipo**|Essay|
-|**Autor**|[[Jasnah Kholin\|Jasnah Kholin]]|
-|**Creado en**|True Desolation|
-|**Mundo de origen**|[[Roshar\|Roshar]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Ensayo|
+|**Autor **|[[Jasnah Kholin]]|
+|**Creado en **|Verdadera Desolación|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*The allusions… Such wordplay… The momentum and rhetoric… This is a work of art.*”
-\-Reactions from the viziers to Verdict[1]
+>“*Las alusiones… Esos juegos de palabras… El ímpetu y la retórica… Esto es una obra de arte. *”
+>\- Reacciones de los visires a Verdicto[1]
 
+**Verdicto** es un ensayo escrito por [[Jasnah Kholin]] en el año 1174. Es uno de los tres argumentos presentados al [[Azir\|gobierno de Azir]] por la [[Coalición de monarcas\|coalición de monarcas]] en un intento de conseguir que el imperio situado en el centro de [[Roshar]] se una a sus fuerzas.[1]
 
-**Verdict** is an essay written by [[Jasnah Kholin\|Jasnah Kholin]] in the year 1174. It is one of three arguments presented to the [[/wiki/Azir#Government]] by the [[Coalition of monarchs\|coalition of monarchs]] in an attempt to get the central  empire to join their forces.
-*Verdict* is the shortest essay of the three, being only a single, double-sided page long. It is written entirely in single rhythmic meter and includes references to [[Aqqu\|Aqqu's seven Logical Forms]] and the Grand Orientation. It also contains a quote by [[Kasimarlix\|Prime Kasimarlix]] that is used to extrapolate to different levels of Superior Understanding, in three sequential stages.
-The essay was presented to the Azish  and  by [[Dalinar Kholin\|Dalinar Kholin]], in an effort to convince the country to join the coalition against [[Odium\|Odium]] and the [[Fused\|Fused]]. It was the final essay to be presented and convinced Vizier [[Noura\|Noura]] to at least consider the alliance offer and present the arguments to the [[Prime Aqasix\|Prime]]. *Verdict* was received favorably by the officials and they were highly impressed by Jasnah's writing, finding it to live up to her reputation as a scholar. Nevertheless, it was not Jasnah's essay, but [[Navani\|Navani]]'s, that eventually convinced the Azish to join the coalition.
+*Verdicto* es el ensayo más corto de los tres, pues sólo ocupa una página a doble cara. Está escrito completamente en un solo compás rítmico e incluye referencias a las [[Aqqu\|siete Formas Lógicas de Aqqu]] y a la Gran Orientación. También contiene una cita del [[Kasimarlix\|Supremo Kasimarlix]] que se utiliza para extrapolar a diferentes niveles de Entendimiento Superior, en tres etapas secuenciales.[1]
 
-## Trivia
-'Verdict' is the chapter title in which the three essays are presented to the Azish.
-## Notes
+El ensayo fue presentado a los [[Visir\|visires]] y [[Vástago\|vástagos]] de Azir por [[Dalinar Kholin]], en un esfuerzo por convencer al país de que se uniese a la coalición contra [[Odium]] y los [[Fusionado\|Fusionados]]. Fue el último ensayo que se presentó y convenció al visir [[Noura]] para que al menos considerase la oferta de alianza y presentase los argumentos al [[Aqasix Supremo\|Supremo]]. Los funcionarios recibieron favorablemente *Veredicto* y quedaron muy impresionados por los escritos de Jasnah, pues consideraron que estaban a la altura de su reputación de erudita. Sin embargo, no fue el ensayo de Jasnah, sino el de [[Navani]], el que acabó convenciendo a los azishianos de unirse a la coalición.[1]
 
-> [!info] ¡Esta página está completa!Esta página contiene todo el conocimiento que tenemos sobre este tema en este momento.
-LadyLameness (talk) 10:46, 22 May 2020 (UTC)
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
+## Curiosidades
 
-
-
-https://es.coppermind.net/wiki/Veredicto
+- «Veredicto» es el título del capítulo en el que se presentan los tres ensayos a los azishanos.[1]

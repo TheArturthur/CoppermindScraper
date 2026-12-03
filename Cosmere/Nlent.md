@@ -1,11 +1,10 @@
-|**Nlent**|
+---
+url: "https://es.coppermind.net/wiki/Nlent"
+---
+|**Nlent **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-**Nlent** is a squat [[Thaylen\|Thaylen]] guard on [[Vstim\|Vstim's]] caravan. He and [[Kylrm\|Kylrm]] accompany [[Rysn\|Rysn]] when she goes onto [[Relu-na\|Relu-na]] to trade. When they come across [[Axies\|Axies]] on the way up, Nlent warns Rysn to stay away from him, showing some knowledge of the abilities of [[Aimian\|Aimians]], though it is tainted by superstition. He carries a charm of courage on his wrist: a small item that has no magical properties but serves as a reminder to the wearer to show courage and passion.
-
-
-
-https://coppermind.net/wiki/Nlent
+**Nlent** es un guardia [[Thayleño\|thayleño]] en la caravana de [[Vstim]]. Él y [[Kylrm]] acompañan a [[Rysn]] cuando ella va a [[Relu-na]] a comerciar. Cuando se cruzan con [[Axies]] en la subida, Nlent le advierte a Rysn que se mantenga alejada de él, mostrando cierto conocimiento de las habilidades de los [[Aimiano\|aimianos]], aunque está contaminado por la superstición. Lleva un amuleto del valor en la muñeca: un pequeño objeto que no tiene propiedades mágicas, pero que sirve para recordar a su portador que debe mostrar valor y pasión.[1]

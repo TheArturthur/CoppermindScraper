@@ -1,20 +1,21 @@
-|**Ton (Veden)**|
+---
+url: "https://es.coppermind.net/wiki/Ton_(Veden)"
+---
+|**Ton (Veden) **||
 |-|-|
-|**Profession**|Miner|
-|**Residence**|[[Ironsway\|Ironsway]]|
-|**Nationality**|[[Veden\|Veden]] ([[Bav\|Bav]])|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
-For the [[Singer\|singer]], see [[Ton (singer)\|Ton (singer)]].
-**Ton** is a [[Bav\|Bav]] mine worker on [[Roshar\|Roshar]] who once encountered [[Took\|Took]] and [[Szeth\|Szeth]].
+|**Oficio **|Minero|
+|**Residencia **|[[Camino de Hierro]]|
+|**Nacionalidad **|[[De Jah Keved]]🐱︎ ([[Bav]]🐱︎)|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-## Appearance and Personality
-Like other miners, Ton is often covered in dirt and grime. He likes to drink beer in a local tavern when he is not working. He has a Bav accent and swears on the [[Dustmother\|Dustmother's]] name.
+**Ton** es un minero [[Bav\|bav]] en [[Roshar]] que una vez se encontró con [[Took]] y [[Szeth]].[1]
 
-## History
-Ton lived in the town of [[Ironsway\|Ironsway]] in Bavland and worked in the nearby mines. He was one of the miners drinking with [[Amark\|Amark]] when Took and [[Szeth\|Szeth]] visited a tavern in town. Took held Szeth's [[Oathstone\|Oathstone]] and boasted about it to the miners. Took ordered Szeth to pour Ton's beer over his own head, but Ton did not want to waste his beer. Ton was surprised by Szeth's manner of speaking, as he was not familiar with people from [[Shinovar\|Shinovar]].
+## Apariencia y personalidad
 
+Como otros mineros, Ton suele estar cubierto de suciedad y mugre. Le gusta beber cerveza en una taberna local cuando no está trabajando. Tiene acento bav y jura por el nombre de [[Madrepolvo]].[1]
 
+## Historia
 
-https://coppermind.net/wiki/Ton_(Veden)
+Ton vivía en la ciudad de [[Camino de Hierro]], en Bavland, trabajando en las minas cercanas. Era uno de los mineros que bebía con [[Amark]] cuando Took y [[Szeth]] visitaron una taberna de la ciudad. Se apoderó de la [[Piedra Jurada]] de Szeth y se jactó de ello ante los mineros. Took ordenó a Szeth que se echase la cerveza de Ton sobre su propia cabeza, pero Ton no quiso desperdiciar su cerveza. A Ton lo sorprendió la forma de hablar de Szeth, ya que no estaba familiarizado con la gente de [[Shinovar]].[1]

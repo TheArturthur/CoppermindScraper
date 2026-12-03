@@ -1,26 +1,30 @@
-|**Jendel**|
+---
+url: "https://es.coppermind.net/wiki/Jendel"
+---
+|**Jendel **||
 |-|-|
-|**Died**|c. 319 [[Catacendre\|PC]]|
-|**Profession**|Laborer|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Fallecido **|c. 319 [[Catacendro\|PC]][1]|
+|**Oficio **|Obrero|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
->“*The loan will help us move up, get a place out of the slums. I have three sons. We'll work hard, I promise you we will.*”
-\-Jendel to Edwarn Ladrian.[1]
+>“*El préstamo nos facilitaría la mudanza. Saldríamos de los suburbios. Tengo tres varones. Trabajaremos como burros, se lo prometo. *”
+>\- Jendel a Edwarn Ladrian.[1]
 
+**Jendel** es un cliente del [[Primer Banco Central]] de [[Elendel]] en [[Scadrial]].[1]
 
-**Jendel** is a patron of the [[First Central Bank\|First Central Bank]] in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-He is middle aged and wears dusty clothing, including a felt cap.
+Es un hombre de mediana edad. Lleva la ropa cubierta de polvo, y viste una gorra de fieltro.[1]
 
-## History
-Jendel was a laborer who lived in the slums of Elendel with his three sons. Around 311 [[Catacendre\|PC]], when [[Waxillium Ladrian\|Waxillium Ladrian]] was twelve years old, his uncle [[Edwarn\|Edwarn]] brought him to the First Central Bank to teach him about banking. Edwarn and Wax observed two men seeking a loan, Jendel and a wealthy man named [[Nikolin\|Nikolin]].  Edwarn told Wax that most banks would only lend money to Nikolin. However, he had instituted a policy wherein First Central Bank would loan money to riskier debtors, but with unfavorable loan terms such as extremely high interest rates and potential . Edwarn had also marketed aggressively to people that would not normally qualify for a loan. Edwarn and his colleagues had effectively invented  in Elendel.
-Upon hearing about the draconian terms of the contract that Jendel was about to sign, Wax intervened. He attempted to give Jendel a rare, valuable coin that Edwarn had just gifted him. Jendel did not accept the coin, not believing that someone would give him something so valuable. Edwarn was incensed, but was able to smoothly convince Jendel to sign the loan papers anyway. Jendel was not able to fulfill the loan terms, and committed suicide by jumping off a bridge eight years later. His sons remained indebted to the bank after his death.
-Wax recounted Jendel's story to [[Steris Harms\|Steris Harms]] after [[Bleeder\|Bleeder]] sent him a message on the rare coin that Jendel had refused. He told Steris that the incident with Jendel was one of the factors that drove him to leave the unscrupulous, bureaucratic environment of Elendel to seek adventure in the [[Roughs\|Roughs]].
+## Historia
 
+Jendel era un trabajador que vivía en los suburbios de Elendel con sus tres hijos. Alrededor del 311 [[Catacendro\|PC]], cuando [[Waxillium Ladrian\| Wax]] tenía doce años, su tío [[Edwarn]] lo llevó al Primer Banco Central para enseñarle una lección sobre la banca. Allí vieron a dos hombres que buscaban un préstamo: Jendel y un hombre adinerado llamado [[Nikolin]]. Edwarn le explicó a Wax que la mayoría de bancos solo concederían el préstamo a Nikolin, mientras que el Primer Banco Central, debido a una política aplicada por el propio Edwarn, concedía préstamos a los deudores de mayor riesgo, pero con condiciones desfavorables como tipos de interés extremadamente altos y posibilidad de embargos salariales[NdT 1]. También publicitaban agresivamente estos servicios a personas que normalmente no podrían permitírselos. A efectos prácticos, Edwarn y sus socios habían inventado el crédito subprime en Elendel.[1]
 
+Al escuchar los abusivos términos del contrato que Jendel estaba a punto de firmar, Wax intervino. Intentó darle a Jendel una valiosa moneda rara que su tío le acababa de regalar. Él la rechazó, creyendo que nadie le ofrecería algo tan valioso. Edwarn se enfadó, pero mantuvo la calma y finalmente convenció a Jendel de que firmase los papeles. Este no pudo cumplir los términos del contrato, por lo que ocho años más tarde se suicidó saltando desde un puente. Sus hijos heredaron la deuda tras su muerte.[1]
 
-https://coppermind.net/wiki/Jendel
+Wax le contó esta historia a [[Steris Harms]] después de que [[Sangradora]] le enviase un mensaje acerca de la inusual moneda que Jendel rechazó.[2] Le aclaró que este evento fue uno de los factores que lo llevó a abandonar el ambiente burocrático y despiadado de Elendel y buscar aventuras en [[Los Áridos\| los Áridos]].[1]
+
+## Notas del traductor

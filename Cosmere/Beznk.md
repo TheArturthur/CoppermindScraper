@@ -1,17 +1,17 @@
-|**Beznk**|
+---
+url: "https://es.coppermind.net/wiki/Beznk"
+---
+|**Beznk **||
 |-|-|
-|**Profession**|Sailor|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Beznk** is a [[Thaylen\|Thaylen]] sailor on the *[[Wind's Pleasure\|Wind's Pleasure]]* under Captain [[Tozbek\|Tozbek]] on [[Roshar\|Roshar]].
+**Beznk** es un pescador [[Thaylen\|thayleño]] que navega en el *[[Placer del Viento]]* a las órdenes del capitán [[Tozbek]] en [[Roshar]].[1]
 
-## History
-He was part of the crew that sailed with [[Jasnah Kholin\|Jasnah Kholin]] and [[Shallan Davar\|Shallan Davar]] to the [[Shattered Plains\|Shattered Plains]]. He was presumably a friend of his crewmate [[Yalb\|Yalb's]], as Yalb made a joking comment about Shallan's backside to Beznk.
-It is unclear if Beznk was one of the few survivors of the sinking of the *Wind's Pleasure*.
+## Historia
 
+Era parte de la tripulación que navegó con [[Jasnah Kholin]] y [[Shallan Davar]] a las [[Llanuras Quebradas]]. Era presumiblemente amigo de su compañero [[Yalb]], pues Yalb hizo un comentario de broma sobre el trasero de Shallan a Beznk.[1]
 
-
-https://coppermind.net/wiki/Beznk
+No está claro si Beznk fue uno de los pocos supervivientes del naufragio del *Placer del Viento*.[2][3]

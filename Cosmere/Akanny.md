@@ -1,13 +1,14 @@
-|**Akanny**|
+---
+url: "https://es.coppermind.net/wiki/Akanny"
+---
+|**Akanny **||
 |-|-|
-|**Region**|[[Sadeas princedom\|Sadeas princedom]], [[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Principado Sadeas]]🐱︎, [[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Akanny** is a region of [[Sadeas princedom\|Sadeas princedom]] valued highly for its farmlands.
-They grew [[Lavis\|lavis]] and [[Tallew\|tallew]], and [[Kaladin\|Kaladin]] reckoned that the yield fed most of [[Alethkar\|Alethkar]]. Some villages bred hogs for leather and meat, or [[Gumfrem\|gumfrems]] for their gemhearts which could be used to [[Soulcast\|soulcast]] meat.
-[[Kaladin\|Kaladin]] passed over the region while searching for the [[Voidbringer\|Voidbringer]] army after leaving [[Hearthstone\|Hearthstone]].
+**Akanny** es una región del [[Principado Sadeas]] altamente valorada por sus granjas.
 
+Cultivaban [[Lavis\|lavis]] y [[Taliú\|taliú]], y [[Kaladin]] calculaba que la producción alimentaba a la mayor parte de [[Alezkar]]. Algunas aldeas criaban cerdos para obtener cuero y carne, o [[Gumfremos\|gumfremos]] por sus gemas corazón que podían utilizarse para [[Moldear\|moldear]] carne.
 
-
-https://coppermind.net/wiki/Akanny
+[[Kaladin]] pasó por la región mientras buscaba al ejército de [[Portadores del Vacío]] tras abandonar [[Piedralar]].[1]

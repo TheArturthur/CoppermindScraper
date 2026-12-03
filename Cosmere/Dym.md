@@ -1,18 +1,17 @@
-|**Dym**|
+---
+url: "https://es.coppermind.net/wiki/Dym"
+---
+|**Dym **||
 |-|-|
-|**Profession**|Soldier|
-|**Groups**|[[Dalinar's elites\|Dalinar's elites]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Soldado|
+|**Grupo **|[[Élites de Dalinar]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Dym** is one of [[Dalinar\|Dalinar's]] elites.
-He is present during the battle where they recruited [[Teleb\|Teleb]] and threw [[Dalinar\|Dalinar]] a poleaxe after he lost his longsword during his battle with [[Yezriar\|Yezriar]]. Dalinar gives the poleaxe back to Dym while talking to a wounded soldier, and then gestures for Dym to end the soldiers suffering. When another soldier approaches with Dalinar's sword, Dym chides him for breaking it and asks if he's ok when Dalinar doesn't respond jovially.
+**Dym** es un miembro de las élites de [[Dalinar]].
 
->“*You're supposed to stick it into the squishy parts, Brightlord, not pound it against the hard parts.*”
-\-Dym on Dalinar's sword skills[1]
+Está presente durante la batalla donde reclutaron a [[Teleb]] y le arrojó a [[Dalinar]] una alabarda después de que perdiera su espada larga en su enfrentamiento con [[Yezriar]].[1] Dalinar devuelve la alabarda a Dym mientras habla con un soldado herido y luego hace un gesto para que Dym ponga fin al sufrimiento del soldado. Cuando otro soldado se acerca con la espada de Dalinar, Dym lo reprende por romperla y le pregunta a Dalinar si está bien cuando no responde con jovialidad.
 
-
-
-
-https://coppermind.net/wiki/Dym
+>“*Se supone que tienes que clavarla en las partes blanditas, brillante señor, no usarla para aporrear las partes duras.  *”
+>\- Dym sobre la habilidad con la espada de Dalinar[1]

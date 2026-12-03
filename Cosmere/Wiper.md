@@ -1,14 +1,14 @@
-|**Wiper**|
+---
+url: "https://es.coppermind.net/wiki/Wiper"
+---
+|**Wiper **||
 |-|-|
-|**Died**|Shot by [[David\|David]]|
-|**Abilities**|[[Epic\|Epic]]|
-|**Residence**|[[Ildithia\|Ildithia]]|
-|**Homeworld**|[[Earth (Reckoners)\|Earth (Reckoners)]]|
-|**Introduced In**|*[[Calamity\|Calamity]]*|
+|**Fallecido **|Shot by [[David]][1]|
+|**Capacidades **|[[Épico]]|
+|**Residencia **|[[Ildithia]]|
+|**Mundo natal **|[[Tierra (Reckoners)]]|
+|**Presentado en **|*[[Calamity]]*|
 
-**Wiper**  is an [[Epic\|Epic]] that lives in [[Ildithia\|Ildithia]] and works for [[Limelight\|Limelight]]. At first, Wiper did not immediately join Limelight. However, she explains that "those who are quick to give their allegiance are quick to change it." She promises to kill [[Larcener\|Larcener]], but Prof reprimands her, and claims he needs a sample of Larcener's DNA first. Wiper uses her power to short out [[Megan Tarash\|Megan's]] illusions when Prof realizes that the Reckoners are in the same room as them.
-Wiper is in her early twenties, and wears her blonde hair in a braid. She has the ability to temporarily shut down another Epic's external powers (but not internal ones like defensive or healing powers). She has no immortality benefits, and is easily killed by David with a simple gunshot.
+**Wiper**  is an Epic that lives in [[Ildithia]] and works for [[Limelight]]. At first, Wiper did not immediately join Limelight. However, she explains that "those who are quick to give their allegiance are quick to change it." She promises to kill [[Larcener]], but Prof reprimands her, and claims he needs a sample of Larcener's DNA first.[2] Wiper uses her power to short out [[Megan Tarash\|Megan]]'s illusions when Prof realizes that the Reckoners are in the same room as them.
 
-
-
-https://coppermind.net/wiki/Wiper
+Wiper is in her early twenties, and wears her blonde hair in a braid. She has the ability to temporarily shut down another Epic's external powers (but not internal ones like defensive or healing powers).[3] She has no immortality benefits, and is easily killed by David with a simple gunshot.[1]

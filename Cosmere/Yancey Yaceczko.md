@@ -1,18 +1,17 @@
-|**Yancey Yaceczko**|
+---
+url: "https://es.coppermind.net/wiki/Yancey_Yaceczko"
+---
+|**Yancey Yaceczko **||
 |-|-|
-|**Profession**|Senator|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Oficio **|Senador|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
->“*Good show indeed. It's always a pleasure.*”
-\-Yancey Yaceczko[1]
+>“*Good show indeed. It's always a pleasure. *”
+>\- Yancey Yaceczko[1]
 
+**Yancey Yaceczko** es un miembro del senado de [[Elendel]] en [[Scadrial]].[1] Se le describe como bonachón y paciente.[1]
 
-**Yancey Yaceczko** is a member of the [[Elendel\|Elendel]] Senate on [[Scadrial\|Scadrial]]. He is described as good-natured and patient.
-When [[Waxillium Ladrian\|Waxillium Ladrian]], a fellow senator, finishes his speech against the [[Elendel Supremacy Bill\|Elendel Supremacy Bill]], he notes Yancey as one of the senators who'd actually been listening. Yancey then gives positive remarks to Wax, appreciating the show he put on.
-
-
-
-https://coppermind.net/wiki/Yancey_Yaceczko
+Cuando [[Waxillium Ladrian]], un compañero senador, termina su discurso contra la [[Ley de la Supremacía de Elendel]], señala a Yancey como uno de los senadores que realmente había estado escuchando. Yancey entonces hace comentarios positivos a Wax, apreciando el espectáculo que montó.[1]

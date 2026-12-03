@@ -1,11 +1,10 @@
-|**Mikhan**|
+---
+url: "https://es.coppermind.net/wiki/Mikhan"
+---
+|**Mikhan **||
 |-|-|
-|**Nation**|[[Marat\|Marat]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Marat]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Mikhan** is a town in northern [[Marat\|Marat]] on [[Roshar\|Roshar]]. It is south of the city [[Lexili\|Lexili]] in [[Greater Hexi\|Greater Hexi]].
-
-
-
-https://coppermind.net/wiki/Mikhan
+**Mikhan** es una ciudad en el norte de [[Marat]] en [[Roshar]]. Está al sur de la ciudad de [[Lexili]] en [[Gran Hexi]].[1]

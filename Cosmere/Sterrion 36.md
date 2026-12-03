@@ -1,16 +1,19 @@
-|**Sterrion 36**|
+---
+url: "https://es.coppermind.net/wiki/Sterrion_36"
+aliases:
+  - "Sterrion"
+---
+|**Sterrion 36 **||
 |-|-|
-||
-|**Type**|Weapon|
-|**Creator**|[[Ranette\|Ranette]]|
-|**Owner**|[[Waxillium Ladrian\|Waxillium Ladrian]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Sterrion36.png]]||
+|**Tipo **|Arma|
+|**Creador **|[[Ranette]]|
+|**Propietario **|[[Waxillium Ladrian]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-The **Sterrion 36** is a handgun on [[Scadrial\|Scadrial]], crafted by [[Ranette\|Ranette]] for [[Waxillium Ladrian\|Waxillium Ladrian]]. Wax considers them to be one of the best guns he's ever used.
-The Sterrion is a double action, six chamber  with an unadorned steel-alloy frame and a swing-out cylinder. It is not fancy, with an un-exotic grip, but is reliable with tight tolerances and no play in the cylinder. It is capable of shooting large-caliber bullets. The barrel is long and hard to conceal, meant to be carried in a side holster as opposed to under the arm. As a lawman in the [[Roughs\|Roughs]], Wax typically carried two and wielded them at the same time. After moving back to [[Elendel\|Elendel]] from the Roughs, Wax placed them in storage along with his shotgun and mistcoat. Wax was able to recover the pistols with some assistance from [[Harmony\|Harmony]] during his raid on the [[Vanishers\|Vanishers]] hideout.
-After Wax acquires [[Vindication\|Vindication]] from Ranette, the Sterrions become somewhat of a secondary weapon for him, with him using them when Vindication runs out of bullets.
+La **Sterrion 36** es una pistola de [[Scadrial]], fabricada por [[Ranette]] para [[Waxillium Ladrian]]. Wax las considera una de las mejores armas que ha usado.[1]
 
+La Sterrion es un revólver de doble acción, con tambor de seis balas abatible, con un armazón de aleación de acero sin adornos. No es elegante, con un agarre nada exótico, pero es fiable, con tolerancias ajustadas y sin detalles en el tambor.[2] Es capaz de disparar balas de gran calibre. El cañón es largo y difícil de ocultar, destinado a ser llevado en una funda lateral en lugar de debajo del brazo.[3] Como agente de la ley en [[Los Áridos\|los Áridos]], Wax solía llevar dos y las blandía al mismo tiempo. Tras regresar a [[Elendel]] de los Áridos, Wax las guardó junto con su escopeta y su abrigo de brumas. Wax pudo recuperar las pistolas con ayuda de [[Armonía]] durante su incursión a la guarida de los [[Desvanecedores]].[4]
 
-
-https://coppermind.net/wiki/Sterrion_36
+Una vez que Wax obtiene a [[Vindicación]] de Ranette, las Sterrions se convierten en un arma secundaria para él, usándolas cuando Vindicación se queda sin balas.[5][6]

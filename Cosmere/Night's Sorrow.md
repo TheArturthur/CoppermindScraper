@@ -1,13 +1,14 @@
-|**Night's Sorrow**|
+---
+url: "https://es.coppermind.net/wiki/Night's_Sorrow"
+---
+|**Night's Sorrow **||
 |-|-|
-|**Powers**|[[Epic\|Epic]]|
-|**Homeworld**|[[Earth (Reckoners)\|Earth (Reckoners)]]|
-|**Introduced In**|*[[Steelheart\|Steelheart]]*|
+|**Poderes **|[[Épico]]|
+|**Mundo natal **|[[Tierra (Reckoners)]]|
+|**Presentado en **|*[[Steelheart]]*|
 
-**Night's Sorrow** is an [[Epic\|Epic]].
-Along with [[Steelheart (Epic)\|Steelheart]] and [[Obliteration\|Obliteration]], she is among the most feared and probably most tyrannical of the Epics. Night's Sorrow destroyed Oregon. Almost no one has ever seen her.
-Night's Sorrow was still dominant slightly before [[Calamity (Epic)\|Calamity's]] defeat, and [[Edmund Sense\|Edmund Sense]] threatened to join himself to her.
+**Night's Sorrow** is an Epic.[1]
 
+Along with Steelheart and [[Obliteration]], she is among the most feared and probably most tyrannical of the Epics. Night's Sorrow destroyed Oregon.[2] Almost no one has ever seen her.[3]
 
-
-https://coppermind.net/wiki/Night%27s_Sorrow
+Night's Sorrow was still dominant slightly before Calamity's defeat, and [[Edmund Sense]] threatened to join himself to her.[4]

@@ -1,21 +1,23 @@
-|**Chaeyung**|
+---
+url: "https://es.coppermind.net/wiki/Chaeyung"
+---
+|**Chaeyung **||
 |-|-|
-|**Died**||
-|**Abilities**|[[Nightmare\|Nightmare]]|
-|**Nationality**|[[Torish\|Torish]]|
-|**Homeworld**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Yumi and the Nightmare Painter\|Yumi and the Nightmare Painter]]*|
+|**Fallecido **|[1]|
+|**Capacidades **|[[Pesadilla]]|
+|**Nacionalidad **|[[De Torio\|de Torio]]|
+|**Mundo natal **|[[Komashi]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Yumi y el pintor de pesadillas]]*|
 
-**Chaeyung** is a [[Torish\|Torish]] woman who worked as an attendant to [[Yoki-hijo\|yoki-hijo]] [[Yumi\|Yumi]].
+**Chaeyung** es una mujer de [[Torio]] que trabajaba como asistente de la [[Yoki-haijo\|yoki-haijo]] [[Yumi]].[2]
 
-## Appearance and Personality
-Chaeyung appears to be in her thirties and has a willowy figure with very short hair, which she wears in a bun.
+## Apariencia y personalidad
 
-## History
-Chaeyung is from Torio. She eventually became an attendant of Yumi, under [[Liyun\|Liyun]]. Chaeyung has a particular talent for combing the tangles out of Yumi's hair without hurting her. Her duties included feeding, bathing, and dressing Yumi, as well as escorting her, fetching needs such as water, and performing various other acts of service. Following the activation of the [[Father machine\|father machine]], Chaeyung was turned into a [[Nightmare\|nightmare]].
-Chaeyung continued to attend Yumi over the centuries that followed, at the direction of the machine, until the time of Yumi and [[Nikaro\|Nikaro's]] bond. When Nikaro noticed a man's [[Flyer\|flyer]] operating strangely and inquired as to the reason, Chaeyung quietly explained that the creations of the scholars from the [[Institute of Mechanical Solutions\|Institute of Mechanical Solutions]] do not work as well as those created by a yoki-hijo.
+Chaeyung aparenta unos treinta años, tiene una figura esbelta y el pelo muy corto, que lleva recogido en un moño.[3][4]
 
+## Historia
 
+Es de Torio. Con el tiempo se convirtió en asistente de Yumi, a las órdenes de [[Liyun]]. Tiene un talento especial para peinar los enredos del pelo de Yumi sin hacerle daño.[5] Sus deberes incluían alimentar, bañar y vestir a Yumi, así como escoltarla, satisfacer necesidades como el agua y realizar otros actos de servicio. Tras la activación de la [[Máquina padre\|máquina padre]], Chaeyung se convirtió en una [[Pesadilla\|pesadilla]].[6]
 
-https://coppermind.net/wiki/Chaeyung
+Chaeyung siguió atendiendo a Yumi durante los siglos siguientes, bajo la dirección de la máquina, hasta el momento en que Yumi y [[Nikaro]] se vincularon. Cuando Nikaro se percató de que el [[Aparatos voladores\|aparatos volador]] de un hombre funcionaba de forma extraña y le preguntó el motivo, esta le explicó en voz baja que las creaciones de los eruditos del [[Instituto de Soluciones Mecánicas]] no funcionan tan bien como las creadas por una yoki-haijo.[7]

@@ -1,32 +1,27 @@
-|**Skai**|
+---
+url: "https://es.coppermind.net/wiki/Skai"
+---
+|**Skai **||
 |-|-|
-||
-|**Died**|[[Splinter\|Splintered]]|
-|**Abilities**|[[Shard\|Shard]] of [[Dominion\|Dominion]]|
-|**Titles**|[[Dominion\|Dominion]]|
-|**Homeworld**|[[Yolen\|Yolen]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|![[attachments/200px-Dominion_by_zoethatcher.jpg]]||
+|**Fallecido **|[[Astilla\|Astillado]][1]|
+|**Capacidades **|[[Esquirla]] [[Dominio]]|
+|**Títulos **|[[Dominio]]|
+|**Mundo natal **|[[Yolen]]|
+|**Universo **|[[Cosmere]]|
 
-**Skai** was the original [[Vessel\|Vessel]] of the [[Shard\|Shard]] [[Dominion\|Dominion]]. Sometime after the [[Shattering\|Shattering]], he and [[Aona\|Aona]] took up residence on [[Sel\|Sel]]. [[Edgli\|Edgli]] believes that, by doing so, they violated the original Vessels' pact to not settle on the same world as another Shard, though the exact terms of that agreement are somewhat unclear.
+**Skai** era el [[Recipiente]] original de la [[Esquirla]] [[Dominio]].[2] Tiempo después de la [[Fragmentación]], Skai y Aona se asentaron en el planeta [[Sel]].[1] [[Edgli]] cree que, al hacer esto, violaron el pacto de los Recipientes originales de que no se asentaran varias Esquirlas en un mismo planeta,[3][4] aunque los términos exactos de ese pacto son desconocidos.[5]
 
-## Contents
+## Atributos y habilidades
 
-1 Abilities and Attributes. [[#Abilities and Attributes]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Skai era una [[Esquirla]] de [[Adonalsium]], lo que la convertía en una de las entidades más poderosas del [[Cosmere]]. Antes de ser Astillada, era inmortal, no envejecía y era incorpórea. El [[Dor]] es su Esquirla y la de Aona empujadas al Reino Cognitivo por Odium e impulsa las magias [[AonDor]], [[Dakhor\|dakhor]], [[ChayShan]], [[Falsificación\|falsificación]] y [[Sellado de sangre\|sellado de sangre]].[6][7]
 
+## Historia
 
-## Abilities and Attributes
- Skai was a [[Shard\|Shard]] of [[Adonalsium\|Adonalsium]], making him one of the most powerful entities in the [[Cosmere\|cosmere]]. Prior to being splintered he was immortal, unaging, and incorporeal. The [[Dor\|Dor]] is his and Aona's Shards pushed into the Cognitive Realm by Odium; it fuels the magics [[AonDor\|AonDor]], [[Dakhor\|Dakhor]], [[ChayShan\|ChayShan]], [[Forgery\|Forgery]], and [[Bloodsealing\|Bloodsealing]].
-## History
-Nothing is known about Skai's origins and life prior to the [[Shattering\|Shattering]], other than that he came from [[Yolen\|Yolen]]. For unknown reason, he and a group of others broke the [[Cosmere\|cosmere's]] creator deity, [[Adonalsium\|Adonalsium]], into sixteen pieces. Of those sixteen, he took up [[Dominion\|Dominion]], and departed alongside [[Devotion\|Devotion]] for [[Sel\|Sel]].
-Odium manipulated him into conflict with Aona and finished him off while he was weakened from it.
+No se sabe nada sobre los orígenes y la vida de Skai antes de la [[Fragmentación]], aparte de que procede de [[Yolen]].[8] Por razones desconocidas, ella y un grupo de personas rompieron la deidad creadora del [[Cosmere]], [[Adonalsium]], en dieciséis pedazos.[9] De esos dieciséis, tomó [[Dominio]], y partió junto a [[Devoción]] hacia [[Sel]].[10]
 
-For subsequent events, see [[/wiki/Dominion#History]].
-## Trivia
-Brandon once thought he might make Skai use she/her pronouns, but the very male-presenting Shards of Creation art (and image description) suggests that didn't make it into canon.
+Odium la manipuló para que entrara en conflicto con Aona y acabó con ella mientras estaba debilitada por ello.[11]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Skai
+- Aunque en el fandom se solía suponer que Skai era un hombre, actualmente Brandon tiene previsto que los pronombres de Skai sean femeninos (ella/she/her), aunque esto está sujeto a cambios hasta que se canonice en un libro.[12]

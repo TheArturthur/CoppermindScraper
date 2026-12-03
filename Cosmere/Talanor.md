@@ -1,17 +1,17 @@
-|**Talanor**|
+---
+url: "https://es.coppermind.net/wiki/Talanor"
+---
+|**Talanor **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Talanor** is an [[Alethi\|Alethi]] [[Shardbearer\|Shardbearer]] who fights on the [[Shattered Plains\|Shattered Plains]] of [[Roshar\|Roshar]] during the [[War of Reckoning\|War of Reckoning]].
+**Talanor** es un [[Portador de esquirlada\|portador de esquirlada]] [[Alezi\|alezi]] que combate en las [[Llanuras Quebradas]] de [[Roshar]] durante la [[Guerra de la Venganza\|guerra de la Venganza]].[1]
 
-## History
-Talanor won his [[Shardblade\|Shardblade]] in 1145 during a battle between [[House Kholin\|House Kholin]] and [[Kalanor\|Kalanor]].
-Talanor only had a [[Shardblade\|Shardblade]], he did not own a suit of [[Shardplate\|Shardplate]].  As none of the full Shardbearers would accept his challenge to duel for Shards, [[Adolin Kholin\|Adolin Kholin]] decided to try challenging Talanor. He felt that Talanor was eager for notoriety, and would accept for the chance to gain prestige, as well as Adolin's Shards. However, it appears that he also denied Adolin's challenge.
+## Historia
 
+Talanor ganó su [[Hoja esquirlada\|hoja esquirlada]] en 1145 durante una batalla entre la [[Casa Kholin\|casa Kholin]] y [[Kalanor]].[2]
 
-
-https://coppermind.net/wiki/Talanor
+Talanor solo tenía una [[Hoja esquirlada\|hoja esquirlada]] y no poseía un conjunto de [[Armadura esquirlada\|armadura esquirlada]].[1] Dado que ningún portador de armadura esquirlada completo aceptaba su desafío de batirse en un duelo por esquirladas, [[Adolin Kholin]] decidió intentar desafiar a Talanor. Sentía que Talanor estaba ansioso por lograr notoriedad y que aceptaría por la posibilidad de obtener prestigio, así como por las esquirladas de Adolin. Sin embargo, parece que también rechazó el desafío de Adolin.

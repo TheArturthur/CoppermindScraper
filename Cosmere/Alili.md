@@ -1,25 +1,26 @@
-|**Alili**|
+---
+url: "https://es.coppermind.net/wiki/Alili"
+---
+|**Alili **||
 |-|-|
-|**Profession**|[[Master-servant\|Master-servant]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|[[Maestro de sirvientes\|Maestra de sirvientes]]|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*Whatever the enemy did, it knocked out all the others. Every **single** one. Except you.*”
-\-Alili to Kaladin[1]
+>“*Lo que sea que hizo el enemigo derribó a todos los demás. Hasta el **último** de ellos. *”
+>\- Alili to Kaladin[1]
 
+**Alili** es una [[Maestro de sirvientes\|maestra de sirvientes]] [[Alezi\|alezi]] de [[Roshar]]. Durante la [[Verdadera Desolación]], también sirve como mensajera y exploradora de la [[Coalición de monarcas\|coalición de monarcas]].[1]
 
-**Alili** is an [[Alethi\|Alethi]] [[Master-servant\|master-servant]] on [[Roshar\|Roshar]]. During the [[True Desolation\|True Desolation]], she also serves as a messenger and scout for the [[Coalition of monarchs\|coalition of monarchs]].
+## Apariencia
 
-## Appearance
-As a master-servant, Alili is presumably [[Darkeyed\|darkeyed]]. She has white and grey hair, but she is young enough to make it appear premature. Her normal clothing is presumably the typical black and white uniform of a master-servant. During [[Raboniel\|Raboniel's]] invasion of [[Urithiru\|Urithiru]], she served as a messenger and wore a disheveled uniform; she was still identifiable as a master-servant due to the white gloves she kept tucked into her belt.
+Como maestra de sirvientes, Alili es probablemente [[Ojos oscuros\|ojos oscuros]]. Tiene el pelo blanco y gris, pero es lo suficientemente joven como para que parezca algo prematuro. Su vestimenta normal es, presumiblemente, el típico uniforme blanco y negro de un maestro de sirvientes. Durante la invasión de [[Rabeniel]] a [[Urithiru]], sirvió como mensajera y llevaba un uniforme desaliñado; aún así se la podía identificar como maestra de sirvientes debido a los guantes blancos que llevaba metidos en el cinturón.[1]
 
-## History
-On the day that [[Odium\|Odium's]] forces took over Urithiru, Alili heard about the failure of [[Teofil\|Teofil's]] last stand and then personally saw [[Navani\|Navani]] and Raboniel together. Navani confirmed the surrender to Alili and told her that the humans should not resist. Alili ran the message of surrender to all of the neighborhoods on the sixth floor, finally arriving at [[Lirin\|Lirin]] and [[Kaladin\|Kaladin's]] clinic after a wearying day. Sitting at the table with [[Hesina\|Hesina]] over a cup of cold tea, Alili became involved in their conversation, protesting first to Lirin that it felt wrong to consider running the tower's [[Fabrial\|fabrials]] on [[Voidlight\|Voidlight]] and then to Kaladin that the war couldn't be over so long as the [[Coalition of monarchs\|coalition's]] armies and the bulk of their [[Knights Radiant\|Radiants]] were deployed in other parts of Roshar.
-When Kaladin stated that he was 'waiting for the thunder to hit' after the lightning flash of the enemy's incursion, Alili asked him if he could help the other Radiants to do what he had done. She explained to a confused Kaladin that he was the only Radiant who was still awake. She moved to leave after she got no reply. Just before Alili reached the door, [[Syl\|Syl]] alerted the group to an enemy soldier approaching; Alili passed a [[Regal\|Regal]] on her way out.
+## Historia
 
+El día en que las fuerzas de [[Odium]] se apoderaron de Urithiru, Alili se enteró del fracaso de la última resistencia de [[Teofil]] y entonces vio personalmente a [[Navani]] y Rabeniel juntas. Navani confirmó la rendición a Alili y le dijo que los humanos no debían resistirse. Alili hizo llegar el mensaje de rendición a todos los barrios de la sexta planta, llegando finalmente a la clínica de [[Lirin]] y [[Kaladin]] tras un día agotador. Sentada a la mesa con [[Hesina]] mientras tomaba una taza de té frío, Alili se involucró en su conversación, protestando primero a Lirin que le parecía mal que se considerara el funcionamiento de los [[Fabrial\|fabriales]] de la torre con [[Luz del vacío\|luz del vacío]] y luego a Kaladin que la guerra no podía terminar mientras los ejércitos de la [[Coalición de monarcas\|coalición]] y el grueso de sus [[Caballeros Radiantes\|Radiantes]] estuvieran desplegados en otras partes de Roshar.[1]
 
-
-https://coppermind.net/wiki/Alili
+Cuando Kaladin declaró que estaba 'esperando a que llegara el trueno' tras el relámpago de la incursión del enemigo, Alili le preguntó si podía ayudar a los demás Radiantes a hacer lo que él había hecho. Le explicó a un confundido Kaladin que era el único Radiante que seguía despierto. Se dispuso a marcharse al no obtener respuesta. Justo antes de que Alili llegara a la puerta, [[Syl]] alertó al grupo de que se acercaba un soldado enemigo; Alili se cruzó con un [[Regio]] al salir.[1]

@@ -1,14 +1,14 @@
-|**Jan Ven**|
+---
+url: "https://es.coppermind.net/wiki/Jan_Ven"
+---
+|**Jan Ven **||
 |-|-|
-||
-|**Species**|[[Sho Del\|Sho Del]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|![[attachments/200px-MeLaan_and_Jan_Ven_by_Bernado_Curvello.jpg]]||
+|**Especie **|[[Sho del]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Jan Ven** is a [[Sho Del\|Sho Del]] in the [[Cosmere\|cosmere]].
-Like all Sho Del, she has chalk-white skin and hair, four arms, and reptilian eyes. She works as a guide and a boatwoman in the [[Cognitive Realm\|Cognitive Realm]]; [[MeLaan\|MeLaan]] hires her when she travels through Shadesmar on behalf of [[Harmony\|Harmony]]. Jan Ven is empathetic and willing to accomodate MeLaan, as well as explain various aspects of Cognitive Realm culture and mechanics to her.
+**Jan Ven** es una [[Sho del\|sho del]] en el [[Cosmere]].[1]
 
-
-
-https://coppermind.net/wiki/Jan_Ven
+Como todo sho del, tiene una piel blanca como la tiza y pelo del mismo color, cuatro brazos y ojos reptilianos. Trabaja como guía y barquera en el [[Reino Cognitivo]]; [[MeLaan]] la contrata cuando viaja por Shadesmar en nombre de [[Armonía]]. Jan Ven es empática y está dispuesta a dar hospedaje a MeLaan, así como a explicarle varios aspectos de la cultura y las mecánicas del Reino Cognitivo.[1]

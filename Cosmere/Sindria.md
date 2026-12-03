@@ -1,12 +1,10 @@
-|**Sindria**|
+---
+url: "https://es.coppermind.net/wiki/Sindria"
+---
+|**Sindria **||
 |-|-|
-|**Spouse**|[[Shale\|Shale]]|
-|**Homeworld**|[[Alornia\|Alornia]]|
-|**Universe**|[[Wode\|Wode]] [[State\|States]]|
-|**Introduced In**|*[[Perfect State\|Perfect State]]*|
+|**Cónyuge **|[[Shale]]|
+|**Mundo natal **|[[Alornia]]|
+|**Universo **|[[Wode]] [[State\|States]]|
 
-**Sindria** is a [[Machineborn\|Machineborn]] living in the [[State\|State]] of [[Alornia\|Alornia]]. She is happily married to [[Shale\|Shale]], and together they raise five children.
-
-
-
-https://coppermind.net/wiki/Sindria
+**Sindria** is a [[Machineborn]] living in the [[State]] of [[Alornia]]. She is happily married to [[Shale]], and together they raise five children.[1]

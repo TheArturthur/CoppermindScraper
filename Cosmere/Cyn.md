@@ -1,15 +1,15 @@
-|**Cyn**|
+---
+url: "https://es.coppermind.net/wiki/Cyn"
+---
+|**Cyn **||
 |-|-|
-|**Died**|Ishi 1172|
-|**Profession**|Member of Kaladin's squad in Amaram's army|
-|**Groups**|Amaram's army, [[Kaladin's squad\|Kaladin's squad]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Ishi 1172[1]|
+|**Oficio **|Miembro del escuadrón de Kaladin en el ejercito de Amaram|
+|**Grupo **|Ejército de Amaram, [[Escuadrón de Kaladin]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Cyn** is a member of [[Kaladin\|Kaladin's]] squad in Highmarshal [[Meridas Amaram\|Meridas Amaram's]] army on [[Roshar\|Roshar]].
-During a battle in [[Alethkar\|Alethkar]] in 1172, Cyn and [[Korater\|Korater]] were told by [[Kaladin\|Kaladin]] to escort the wounded [[Cenn\|Cenn]] to a medic. However, the [[Shardbearer\|Shardbearer]] [[Helaran Davar\|Helaran Davar]] rode by Cyn as he was retreating to the medics with Cenn, killing Cyn with his [[Shardblade\|Shardblade]] as he passed.
+**Cyn** fue un miembro del escuadrón de [[Kaladin]] en el ejercito del alto mariscal [[Meridas Amaram]] en [[Roshar]].[2]
 
-
-
-https://coppermind.net/wiki/Cyn
+Durante la batalla en [[Alezkar]] en 1172, Cyn y [[Korater]] fueron enviados por [[Kaladin]] a escoltar al herido [[Cenn]] hasta un médico.[2] Sin embargo, el [[Portador de esquirlada\|portador de esquirlada]] [[Helaran Davar]] cabalgó hacia Cyn mientras este se retiraba junto a Cenn hasta los médicos, matando a Cyn con su [[Hoja esquirlada\|hoja esquirlada]] mientras pasaba.[1]

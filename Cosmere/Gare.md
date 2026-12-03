@@ -1,25 +1,27 @@
-|**Gare**|
+---
+url: "https://es.coppermind.net/wiki/Gare"
+---
+|**Gare **||
 |-|-|
-|**Profession**|Squadleader|
-|**Groups**|Amaram's army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Líder de pelotón|
+|**Grupo **|Ejército de Amaram|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*Well then, maybe I don't like how everyone does what you tell them. I don’t care how good you are with a spear. My squad is my own.*”
-\-Gare to Kaladin[1]
+>“*Bueno, tal vez no me guste que todo el mundo haga lo que les dices. No me importa lo bueno que seas con la lanza. Mi pelotón es mío. *”
+>\- Gare a Kaladin[1]
 
+**Gare** es un líder de pelotón en el ejército del alto mariscal [[Meridas Amaram]] en [[Roshar]].[1]
 
-**Gare** is a squadleader in Highmarshal [[Meridas Amaram\|Meridas Amaram's]] army on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Appearance & Personality
-Gare is a beefy man, with a thick black beard. He fights with an axe rather than a spear, and is missing a section of his scalp on the right side of his head, presumably lost in combat. Kaladin considered Gare so incompetent that he might as well be fighting for the other army.
-Gare is a stubborn and belligerent man. He does not enjoy taking Kaladin's bribes because he does not like how everyone listens to Kaladin all the time. However, it seems that his greed is stronger than his anger, as he eventually accepts the bribe.
+Gare es un hombre robusto, con una barba negra y espesa.[1] Pelea con hacha en lugar de con lanza, y le falta una sección de cuero cabelludo en el lado derecho de su cabeza, presumiblemente perdida en combate. 
+Kaladin consideraba a Gare tan incompetente que prácticamente estaba luchando por el otro ejército.[2]
 
-## History
-At some point Gare became a squadleader in Amaram's army. He appointed [[Nalem\|Nalem]] and [[Korabet\|Korabet]] to be his sergeants, and they often accompanied him around.
-In 1172, [[Cenn\|Cenn]] was assigned to Gare's squad when he joined Amaram's army as a new recruit. [[Kaladin\|Kaladin]] found Gare and bribed him with some [[Spheres\|spheres]] to transfer Cenn to his squad.
+Gare es un hombre terco y beligerante.[1] A él no le agrada aceptar los sobornos de Kaladin porque no le gusta cómo todo el mundo siempre le hace caso. Sin embargo, parece que su avaricia es más fuerte que su enojo, ya que finalmente acepta el soborno.
 
+## Historia
 
-
-https://coppermind.net/wiki/Gare
+En algún momento, Gare se convirtió en líder de pelotón en el ejército de Amaram. Nombró a [[Nalem]] y [[Korabet]] como sus sargentos, y a menudo lo acompañaban.[1]
+En 1172, [[Cenn]] fue asignado al pelotón de Gare cuando se unió al ejército de Amaram como nuevo recluta.[1][2] [[Kaladin]] encontró a Gare y lo sobornó con algunas [[Esferas\|esferas]] para transferir a Cenn a su escuadrón.

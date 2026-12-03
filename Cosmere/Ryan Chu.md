@@ -1,13 +1,13 @@
-|**Ryan Chu**|
+---
+url: "https://es.coppermind.net/wiki/Ryan_Chu"
+---
+|**Ryan Chu **||
 |-|-|
-|**Profession**|Detective|
-|**Homeworld**|[[Earth (Frugal Wizard)\|Earth (Frugal Wizard)]]|
-|**Introduced In**|*[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*|
+|**Oficio **|Detective|
+|**Mundo natal **|[[Tierra (Mago frugal)]]|
+|**Presentado en **|*The Frugal Wizard's Handbook for Surviving Medieval England*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Ryan Chu** is a detective in the Seattle Police Department's Anti-Cartel and Illegal Augments Division.
-
-
-
-https://coppermind.net/wiki/Ryan_Chu
+**Ryan Chu** is a detective in the Seattle Police Department's Anti-Cartel and Illegal Augments Division.[1]

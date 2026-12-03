@@ -1,18 +1,17 @@
-|**Ishal**|
+---
+url: "https://es.coppermind.net/wiki/Ishal"
+---
+|**Ishal **||
 |-|-|
-|**Profession**|[[Ardent\|Ardent]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|[[Fervoroso]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“* His name, Brightlord? I would burn the proper glyphwards, if it pleases you.*”
-\- Ishal to Dalinar on Adolin's name[1]
+>“* ¿Su nombre, brillante señor? Querría quemar las glifoguardas como es debido, con tu permiso. *”
+>\- Ishal a Dalinar sobre el nombre de Adolin[1]
 
+**Ishal** es una [[Fervoroso\|fervorosa]] [[Alezi\|alezi]] de [[Kholinar]] durante la [[Era de la Soledad]] en [[Roshar]].[1]
 
-**Ishal** is an [[Alethi\|Alethi]] [[Ardent\|ardent]] from [[Kholinar\|Kholinar]] in the [[Era of Solitude\|Era of Solitude]] on [[Roshar\|Roshar]].
-At some point in her life, Ishal became an ardent in Kholinar, joining the [[Devotary of Purity\|Devotary of Purity]]. Late in her life, in the year 1150, Ishal was present for the birth of Prince [[Adolin Kholin\|Adolin Kholin]]. She asked Highprince [[Dalinar Kholin\|Dalinar Kholin]] to name Adolin, so she could burn the appropriate [[Glyphward\|glyphwards]].
-
-
-
-https://coppermind.net/wiki/Ishal
+En algún momento de su vida, Ishal se convirtió en una fervorosa en Kholinar, uniéndose al [[Vorinismo\|Devotario de la Pureza]].[1] Al final de su vida, en el año 1150, Ishal estuvo presente en el nacimiento del príncipe [[Adolin Kholin]].[1] Pidió al alto príncipe [[Dalinar Kholin]] que le pusiese nombre a Adolin, para poder quemar los [[Glifoguarda\|glifoguardas]] apropiados.[1]

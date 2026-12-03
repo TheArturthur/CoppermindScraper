@@ -1,18 +1,21 @@
-|**Bendal**|
+---
+url: "https://es.coppermind.net/wiki/Bendal"
+---
+|**Bendal **||
 |-|-|
-|**Died**|1022 [[Final Empire\|FE]], killed by [[Kelsier\|Kelsier]]|
-|**Abilities**|[[Hemalurgy\|Hemalurgist]]|
-|**Species**|[[Steel Inquisitor\|Steel Inquisitor]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Fallecido **|1022 [[Imperio Final\|IF]], asesinado por [[Kelsier]]|
+|**Capacidades **|[[Hemalurgia\|Hemalurgo]]|
+|**Especie **|[[Inquisidores de acero]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Imperio Final]]*|
 
-**Bendal** was a [[Steel Inquisitor\|Steel Inquisitor]] near the end of the [[Final Empire\|Final Empire]]. 
-He swore that [[Tevidian\|Tevidian]] had fathered a half-breed child, and hunted [[Vin\|Vin's]] half-brother, [[Reen\|Reen]], to get him to admit it. Reen died promising Vin had starved to death long ago, but Bendal remained convinced one was out there.
-After Vin Soothed Prelan [[Laird\|Laird]] for [[Camon\|Camon]] and [[Camon's crew\|his crew]], Bendal hunted her, to eventually bring the evidence against Tevidian. However, Vin escaped the Canton of Finance Headquarters because [[Kelsier\|Kelsier]] threw Bendal off Vin's trail.
-Bendal was the lead Inquisitor who stopped Kelsier and Vin during their infiltration of [[Kredik Shaw\|Kredik Shaw]].
-Bendal eventually fought Kelsier at [[Square of the Survivor\|fountain square]] and was decapitated.
+**Bendal** es un [[Inquisidor de acero\|inquisidor de acero]] hacia el final del [[Imperio Final]].
 
+Está seguro de que [[Tevidian]] había tenido un hijo mestizo, y caza al hermanastro de [[Vin]], [[Reen]], para que este lo admita. Sin embargo, aunque Reen muere asegurando que Vin había muerto de hambre hacía tiempo, Bendal sigue convencido de que hay más hijos de Tevidian sueltos.[1]
 
+Cuando Vin aplaca al prelado [[Laird]] en una misión para la [[Banda de Camon\|banda de Camon]], Bendal comienza a darle caza con el objetivo de llevar las pruebas ante Tevidian. Sin embargo, Vin consigue escapar de las oficinas del Cantón de las Finanzas gracias a que [[Kelsier]] hace que Bendal pierda la pista.[2][3]
 
-https://coppermind.net/wiki/Bendal
+Bendal es el jefe de los inquisidores que detienen a Kelsier y Vin durante su infiltración en [[Kredik Shaw]].[4][5]
+
+Finalmente, Bendal se enfrenta a Kelsier en la [[Plaza del Superviviente\|plaza de la fuente]] y es decapitado.[6]

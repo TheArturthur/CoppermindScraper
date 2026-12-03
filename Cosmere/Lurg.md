@@ -1,37 +1,36 @@
-|**Lurg**|
+---
+url: "https://es.coppermind.net/wiki/Lurg"
+---
+|**Lurg **||
 |-|-|
-||
-|**Type**||
-|**Native to**|[[Alethkar\|Alethkar]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Lurg_by_Connor_Chamberlain.jpg]]||
+|**Tipo **|Anfibio|
+|**Nativo de **|[[Alezkar]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-A **lurg** is an  on [[Roshar\|Roshar]].
+Un **lurg** es un anfibio en [[Roshar]].[1]
 
-## Contents
+## Apariencia y anatomía
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
-2 Ecology. [[#Ecology]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Los lurgs son anfibios del tamaño de un puño.[2][1] Su piel es marrón y verde y parece resbaladiza. Este aspecto resbaladizo se debe probablemente a la mucosidad que segregan. Un lurg se desplaza saltando rápidamente de un lugar a otro, dejando tras de sí manchas de mucosidad. Es capaz de agarrarse a las rocas con sus seis patas, al menos dos de las cuales tienen pequeñas manos. Los ojos del lurg están situados en el centro de la espalda.[1]
 
+## Ecología
 
-## Appearance and Anatomy
-Lurgs are fist-sized amphibians. Their skin is brown and green and appears slick. This slickness is likely due to the mucus that they secrete. A lurg moves by jumping quickly from place to place, leaving spots of mucus behind it. It is able to cling to rocks using its six legs, at least two of which have tiny hands. A lurg's eyes are located near the center of its back.
+Se sabe que los lurgs habitan en el norte de [[Alezkar]].[1] Es probable que también vivan en [[Tashikk]],[3] lo que implica una amplia distribución en el continente de Roshar.
 
-## Ecology
-Lurgs are known to inhabit northern [[Alethkar\|Alethkar]]. It is likely that they also live in [[Tashikk\|Tashikk]], implying widespread distribution on the Rosharan continent.
-A lurg feeds on insects that come out during a rainstorm. Lurgs will find a crevice in the rock and spin themselves a cocoon of white silk, making it spherical with their hands. The container is water-tight from the inside, sealed by the lurg's mucus, but will dissolve during a rainstorm so that the lurg can come out to hunt.
-Due to this unique trait, children often go hunting for lurgs to pour water on them and dissolve the cocoon, tricking the lurg into running about. The lurgs will quickly tire when they do not find food, and will stop jumping if this trick is repeated more than a few times. Children also sometimes keep them for pranks, such as putting a lurg into someone's bathwater.
+Un lurg se alimenta de insectos que salen durante una tormenta. Buscan una grieta en la roca y se tejen un capullo de seda blanca que hacen esférico con las manos. El recipiente es hermético desde el interior, sellado por la mucosidad del lurg, pero se disolverá durante una tormenta para que el este pueda salir a cazar.[1]
 
-## History
-[[Kaladin\|Kaladin]] and [[Tien\|Tien]] enjoyed playing with lurgs while they were growing up in [[Hearthstone\|Hearthstone]], and Tien was particularly fascinated by them. [[Lift\|Lift]] also liked to catch lurgs.
-When Kaladin and [[Syl\|Syl]] were hiking to Hearthstone in the wake of the [[Everstorm\|Everstorm]], Syl spotted a lurg. She was entertained by it and briefly changed form to imitate it.
-When Kaladin was fighting [[Leshwi\|Leshwi]] outside of Hearthstone he used some cocooned lurgs to distract her and gain a momentary advantage in the fight.
+Debido a este rasgo único, los niños suelen ir a la caza de lurgs para echarles agua y disolver el capullo, engañando al lurg para que corra. Los lurgs se cansarán rápidamente cuando no encuentren comida, y dejarán de saltar si este truco se repite mucho. A veces, los niños también los guardan para gastar bromas, como meter un lurg en el agua de la bañera de alguien.[1]
 
-## Trivia
-In [[Shadesmar\|Shadesmar]], [[Anticipationspren\|anticipationspren]] are described as lurglike; they have bulbous bodies, long tongues, and squat legs.
+## Historia
 
+[[Kaladin]] y [[Tien]] disfrutaban jugando con lurgs mientras crecían en [[Piedralar]], y a Tien le fascinaban especialmente.[1] A [[Lift]] también le gustaba cazar lurgs.[3]
 
-https://coppermind.net/wiki/Lurg
+Cuando Kaladin y [[Syl]] iban de excursión a Pedralar tras la [[Tormenta eterna\|tormenta eterna]], Syl vio un lurg. Se entretuvo con él y cambió brevemente de forma para imitarlo.[2]
+
+Cuando Kaladin luchaba contra [[Leshwi]] en las afueras de Piedralar, utilizó a unos lurgs en capullo para distraerla y obtener una ventaja momentánea en el combate.[4]
+
+## Curiosidades
+
+- En [[Shadesmar]], los [[Expectaspren\|expectaspren]] se describen como parecidos a los lurg; tienen cuerpos gordos y bulbosos, lenguas largas y patitas rechonchas.[5][6]

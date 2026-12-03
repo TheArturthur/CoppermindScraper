@@ -1,88 +1,88 @@
-|**Bilming**|
+---
+url: "https://es.coppermind.net/wiki/Bilming"
+---
+|**Bilming **||
 |-|-|
-||
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Wax_and_Wayne_by_Gerard_Segura.jpg]]||
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“*Many in Elendel thought they had let the people of Bilming grow too independent—and in recent years, it had become the one city in the Basin that could legitimately rival Elendel.*”
-\-Marasi Colms[1]
+>“*Many in Elendel thought they had let the people of Bilming grow too independent—and in recent years, it had become the one city in the Basin that could legitimately rival Elendel. *”
+>\- Marasi Colms[1]
 
+**Bilming** es una ciudad portuaria de la [[Cuenca de Elendel]] en [[Scadrial]].[2] Se trata de un centro industrial y es la única ciudad portuaria importante de la cuenca aparte de [[Elendel]].[3] El símbolo de la ciudad es una tortuga,[4] y a los residentes se les llama "bilmingués".[5] Bilming es la ubicación de la base del [[El Grupo\|Grupo]] en 348 [[Catacendro\|PC]] cuando pretenden destruir el gobierno de Elendel y demostrar su valía a [[Autonomía]].[6] La presencia del Grupo en los años previos impulsa ciertos cambios políticos y culturales en Bilming, que se encuentra atrapada entre dos fuegos; [[Telsin]] y el Grupo manipulan las cosas desde un segundo plano como parte de su plan para apoderarse del planeta.[6][7]
 
-**Bilming** is a port city in the [[Elendel Basin\|Elendel Basin]] on [[Scadrial\|Scadrial]]. A center of industry, it is the only major port city in the Basin other than [[Elendel\|Elendel]]. The city's symbol is a tortoise, and residents are referred to as "Bilmingers." Bilming is the location of the [[Set\|Set's]] base in 348 [[Catacendre\|PC]] when the group aims to destroy the Elendel government and prove themselves to [[Autonomy\|Autonomy]]. The presence of the Set in the years leading up to this drives certain political and cultural changes in Bilming, which finds itself caught in the crossfire; [[Telsin\|Telsin]] and the Set manipulate things from the background as part of their scheme to take over the planet.
+## Geografía
 
-## Contents
+La ciudad de Bilming está situada en una península del [[Mar de Yomend]].[2] Un ferrocarril la conecta con Elendel pero no con las demás ciudades exteriores;[2] sólo su puerto le permite eludir este monopolio ferroviario.[1] A diferencia de los muelles de Elendel, que están relativamente protegidos de las olas, Bilming está situada de tal forma que los mares más agitados llegan hasta sus muelles.[8]
 
-1 Geography. [[#Geography]] 
-2 Landmarks. [[#Landmarks]] 
-3 History. [[#History]] 
+>“*Allí, en el promontorio sobre el que se alzaba Bilming, el agua saltaba y se arremolinaba, estrellándose una y otra vez contra el puerto.*”
+>\- Waxillium[8]
 
-3. [[#Friction with Elendel]] 
-3. [[#The Set.27s Presence]] 
+## Lugares de interés
 
+Bilming mantiene una gran flota de clipers y cargueros en su "impresionante" puerto, y alrededor de 342 [[Catacendro\|PC]] añade un nuevo tipo de buque de guerra conocido como [[Peltrenauta]] con cascos blindados y torretas de artillería.[4] Además, la ciudad cuenta con una línea de ferrocarril elevada, que la hace única entre las demás partes de la cuenca.[6] El ferrocarril es un medio de transporte excepcionalmente rápido por la ciudad, y está equipado con asientos acolchados y compartimentos privados.[9]
 
-4 Culture. [[#Culture]] 
-5 Politics. [[#Politics]] 
-6 Notable Citizens. [[#Notable Citizens]] 
-7 Trivia. [[#Trivia]] 
-8 Notes. [[#Notes]] 
+El edificio de la Oficina Municipal de Registro e Investigación de la Ciudad de Bilming es un ejemplo de la arquitectura moderna de la ciudad. Fabricado en metal plateado, está diseñado con numerosas ventanas en las paredes exteriores y alberga en su interior novedosas salas con paredes de cristal.[10]
 
+Desde su auge económico, Bilming se ha convertido en una metrópolis con suburbios periféricos.[1] Su edificio más alto es un rascacielos en el centro de la ciudad llamado [[Torre de la Independencia]], apodado Shaw porque recuerda a las agujas de [[Kredik Shaw]].[11] La torre tiene unos setenta u ochenta pisos de altura, con una construcción continua evidente en la parte superior durante 348 [[Catacendro\|PC]].[1] Esta torre es el centro de actividad del [[El Grupo\|Grupo]] y cuenta con fuertes fortificaciones con la capacidad de detectar [[Sombra cognitiva\|sombras cognitivas]].[12] Originalmente, el Grupo planea utilizarla como punto de lanzamiento para un cohete destinado a destruir Elendel.[11]
 
-## Geography
-The city of Bilming is located on a peninsula on the [[Sea of Yomend\|Sea of Yomend]]. A railway connects it to Elendel but not to others of the outer cities; its port alone allows it to circumvent this rail monopoly. At a contrast to the docks in Elendel which are relatively sheltered from large waves, Bilming is located such that it experiences rougher seas right up to its docks.
+Uno de los recintos de entrenamiento ocultos del Grupo se encuentra en Bilming.[13] Es probable que este complejo esté conectado con las cavernas bajo la ciudad, que incluyen lugares para la investigación secreta y son la localización de [[La Comunidad\|la Comunidad]].[14] Las cavernas tienen entradas conocidas en la Torre Independencia, el [[Edificio Dulouis]] y una fábrica de neumáticos a las afueras de la ciudad propiedad de [[Neumáticos La Cuenca]].[12]
 
->“*Here on the promontory that Bilming occupied, the waters chopped and churned, crashing against the docks.*”
-\-Waxillium[8]
+![[attachments/454px-Wax_and_Wayne_by_Gerard_Segura.jpg|<<Wax\|Wax>> y <<Wayne\|Wayne>> observando Bilming]] 
 
-## Landmarks
-Bilming maintains a large fleet of clipper ships and cargo ships in its "impressive" harbor, and around 342 [[Catacendre\|PC]] it adds a new type of warship known as the [[Pewternaut\|Pewternaut]] with armored hulls and gun turrets. In addition, the city boasts an elevated rail line, which makes it unique among the other parts of the basin. The rail is an exceptionally quick mode of transportation through the city, and it is equipped with cushioned seats and private compartments.
-The Bilming City Records and Research Building is an example of the modern architecture found in the city. Made of a silvery metal, it is designed with many windows in the exterior walls and houses novel glass-walled rooms within.
-Since its economy boom, Bilming has become a metropolis with outlying suburbs. Its tallest building is a skyscraper at the center of the city called [[Independence Tower\|Independence Tower]], nicknamed the Shaw because it is reminiscent of the spires of [[Kredik Shaw\|Kredik Shaw]]. The tower is some seventy or eighty stories high, with continuing construction evident on the top during 348 [[Catacendre\|PC]]. This tower is the [[Set\|Set's]] central hub of activity and features heavy fortifications with the capability to detect [[Cognitive Shadow\|Cognitive Shadows]]. Originally, the Set plans to use it as a launching point for a rocket intended to destroy Elendel. In Bilming, factories churn out aerodynamic steel motorcars as well as larger vehicles for commercial use; the city also leads in producing affordable vehicles and fuel alternatives like biodiesel. Its oil refineries are the best in the Basin, more advanced and efficient than even those in Elendel.
-One of the Set's hidden training compounds is located in Bilming. Likely, this compound is connected with the caverns under the city which include places for secret research and are the location of the [[Community\|Community]]. The caverns have known entrances at Independence Tower, the [[Dulouis Building\|Dulouis Building]], and a tire factory at the outskirts of town owned by [[Basin Tires\|Basin Tires]].
+## Historia
 
-  <<Wax\|Wax>> and <<Wayne\|Wayne>> overlooking Bilming
-## History
-### Friction with Elendel
-Bilming was created as part of the reshaping of Scadrial during the [[Catacendre\|Catacendre]]. A little over three hundred years later, its status as an alternative port to Elendel, which had set itself up as the undisputed capital of the basin, began causing some friction between the two cities. Elendel's governor [[Replar Innate\|Replar Innate]] at one point promised to raise tariffs on imports that came from Bilming, but it never happened. In 342 [[Catacendre\|PC]], Lord [[Bastien Severington\|Bastien Severington]], the mayor of Bilming, invited a number of senators from Elendel to the introduction of the [[Pewternaut\|Pewternauts]] as a gesture of friendship, only to have a senator named [[Inis Julien\|Inis Julien]] publicly call them pointless "toys." That same year, [[Devlin Airs\|Devlin Airs]] spoke to [[Waxillium Ladrian\|Waxillium Ladrian]] at [[Kelesina Shores's party\|Kelesina Shores's party]] and warned him that civil war was brewing. Wax listened to Lord Severington give an anti-Elendel speech at the party and realized that Bilming had enough power to spearhead a conflict. The establishment of trade relations with the [[Malwish Consortium\|Malwish Consortium]] subsequently led Bilming to great prosperity, as most of the trade came in through the city. By 348 [[Catacendre\|PC]], the economy was booming and there was a large amount of construction.
+### Roce con Elendel
 
-### The Set's Presence
-The [[Set\|Set]] began establishing its presence in Bilming by at least 341 [[Catacendre\|PC]], in which year it brought [[Allomancer\|Allomancers]] kidnapped from Elendel there to live in the cavern system underneath the city. Residents of Bilming began noticing earthquakes in 343 [[Catacendre\|PC]]. In explanation, the city published news of a new subway system and began hiking taxes to fund it. However, at the same time the Bilming Transportation Authority also expanded the elevated rail system and the highways. In reality, the tremors were a result of the Set testing its bombs in the caverns. [[Gave Entrone\|Gave Entrone]] became lord mayor of Bilming in 346 [[Catacendre\|PC]] after proving himself the right kind of person to stand up to Elendel.
+Bilming se creó como parte de la remodelación de Scadrial durante el [[Catacendro]].[15] Poco más de trescientos años después, su condición de puerto alternativo a Elendel, que se había erigido como capital indiscutible de la cuenca, comenzó a causar ciertas fricciones entre ambas ciudades. El gobernador de Elendel, [[Replar Innate]], prometió en un momento dado aumentar los aranceles sobre las importaciones que procedían de Bilming, pero nunca llegó a suceder.[16] En 342 [[Catacendro\|PC]], lord [[Bastien Severington]], alcalde de Bilming, invitó a varios senadores de Elendel a la presentación de los [[Peltrenauta\|Peltrenautas]] como gesto de amistad, sólo para que un senador llamado [[Inis Julien]] los llamara públicamente "juguetes" sin sentido.[4] Ese mismo año, [[Devlin Airs]] habló con [[Waxillium Ladrian]] en la fiesta de [[Kelesina Shores]] y le advirtió de que se avecinaba una guerra civil.[3] Wax escuchó a lord Severington dar un discurso anti-Elendel en la fiesta y se dio cuenta de que Bilming tenía poder suficiente para encabezar un conflicto.[17][3] El establecimiento de relaciones comerciales con el [[Consorcio Malwish]] llevó posteriormente a Bilming a una gran prosperidad, ya que la mayor parte del comercio entraba a través de la ciudad. Hacia 348 [[Catacendro\|PC]], la economía estaba en auge y había una gran cantidad de construcciones.[1]
+
+### Presencia del Grupo
+
+[[El Grupo]] comenzó a establecer su presencia en Bilming al menos en 341 [[Catacendro\|PC]], año en el que llevó allí a [[Alomante\|alomantes]] secuestrados en Elendel para que vivieran en el sistema de cavernas bajo la ciudad.[18] Los residentes de Bilming comenzaron a notar terremotos en 343 [[Catacendro\|PC]]. Como explicación, la ciudad publicó la noticia de un nuevo sistema de metro y comenzó a subir los impuestos para financiarlo. Sin embargo, al mismo tiempo, la Secretaría de Transportes de Bilming también amplió el sistema de ferrocarril elevado y las autopistas.[5] En realidad, los temblores eran consecuencia de que el Grupo probaba sus bombas en las cavernas.[19] [[Gave Entrone]] se convirtió en alcalde de Bilming en 346 [[Catacendro\|PC]] tras demostrar que era la persona adecuada para enfrentarse a Elendel.[20]
 
 >“*PRIDE IN PROGRESS. OUTER CITIES SELF-RELIANCE MOVEMENT.*”
-\-From a billboard in Bilming[1]
+>\- From a billboard in Bilming[1]
 
-Tensions with Elendel rose even higher with the passage of the [[Elendel Supremacy Bill\|Elendel Supremacy Bill]] in 348 [[Catacendre\|PC]]. The same year, [[Marsh\|Marsh]] went to Bilming looking for [[Atium\|atium]] and heard rumors of some unexpected happenings which he later related to Wax and his companions. [[Marasi\|Marasi]] and the Elendel constabulary conducted a sting operation in Bilming, which the Set used as propaganda against Elendel by saying their constabulary was meddling in outer cities affairs. Local papers inflated the operation's failure, further inflaming people against Elendel.
-The Elendel senate formed a council on the Bilming crisis, where they shared news of Bilming's efforts regarding railroad blockades, recruitment fliers for "security forces" spread throughout the [[Roughs\|Roughs]], and warships. In the meantime, Wax, [[Wayne\|Wayne]], Marasi, and [[Moonlight\|Moonlight]] investigated [[Tobal Copper\|Tobal Copper's]] disappearance in the city; the trail of evidence led them to confront [[Maraga Dulcet\|Maraga Dulcet]], after which the group split up. Marasi and Moonlight rescued the political prisoners and the [[Allomancer\|Allomancers]] secreted away by the Set into the caverns, bringing to light concrete evidence of the Bilming government's corruption. Wax and Wayne fought their way through Independence Tower and eventually made their way to the [[Pewternaut\|Pewternaut]] A16, stopping it from delivering its payload and starting a civil war ostensibly in the name of the outer cities.
+Las tensiones con Elendel aumentaron aún más con la aprobación de la [[Ley de la Supremacía de Elendel]] en 348 [[Catacendro\|PC]].[5] Ese mismo año, [[Marsh]] fue a Bilming en busca de [[Atium\|atium]] y escuchó rumores de algunos sucesos inesperados que más tarde relató a Wax y sus compañeros.[21] [[Marasi]] y la policía de Elendel llevaron a cabo una operación encubierta en la ciudad, que el Grupo utilizó como propaganda contra Elendel diciendo que su policía se entrometía en los asuntos de las ciudades exteriores.[22] Los periódicos locales inflaron el fracaso de la operación, encendiendo aún más a la gente contra Elendel.[23]
 
-## Culture
-Residents of Bilming hold a deep distrust of [[Malwish\|Malwish]] technology, which is pushed by a propaganda campaign in broadsheets such as *[[The Two Seasons\|The Two Seasons]]*. They consider their unsealed and unkeyed metalminds to be a form of nefarious witchcraft that puts them and their loved ones in danger.
+El senado de Elendel formó un consejo sobre la crisis de Bilming,[23] donde compartieron noticias sobre los esfuerzos de Bilming en relación con los bloqueos de ferrocarril, los volantes de reclutamiento para las "fuerzas de seguridad" repartidos por [[Los Áridos\|los Áridos]] y los buques de guerra.[24] Mientras tanto, Wax, [[Wayne]], Marasi y [[Luzdeluna]] investigaron la desaparición de [[Tobal Cobre]] en la ciudad;[25] el rastro de pruebas les llevó a encontrarse con [[Maraga Dulcet]], tras lo cual el grupo se separó.[26][27] Marasi y Luzdeluna rescataron a los prisioneros políticos y a los [[Alomante\|alomantes]] ocultos por el Grupo en las cavernas, sacando a la luz pruebas concretas de la corrupción del gobierno de Bilming.[28][29] Wax y Wayne se abrieron paso por la Torre Independencia y con el tiempo llegaron hasta el [[Peltrenauta]] A16, impidiéndole entregar su carga útil y comenzando una guerra civil aparentemente en nombre de las ciudades exteriores.[30][31]
+
+## Cultura
+
+Los habitantes de Bilming desconfían profundamente de la tecnología [[Malwish\|malwish]], impulsada por una campaña de propaganda en periódicos como *[[Las Dos Estaciones]]*. Consideran que sus mentes metálicas sin sellar y liberadas son una forma de brujería nefasta que les pone a ellos y a sus seres queridos en peligro.[5]
 
 >“*This wasn't a rural backwater; Bilming was a metropolis in the making.*”
-\-Marasi Colms[1]
+>\- Marasi Colms[1]
 
-In 343 [[Catacendre\|PC]] the city begins to be characterized by a regular pattern of modern buildings with calculated differences which are erected in the place of older, more individual ones. The overall effect is that of "mass-produced individuality." In fact, the new style taking over the city comes from a  movement on [[Taldain\|Taldain]] which has been brought to [[Scadrial\|Scadrial]] by Autonomy's influence. In her drive to impress Autonomy, [[Telsin\|Telsin]] plans on making the whole world like Bilming in this regard. The Bilming government advertises on billboards all over the city in a bid both to popularize the modernization of the city and to promote ill feelings toward Elendel.
-Bilmingers are characterized by their own distinct accent, and they also have a particular way of dressing. Their fashion often uses bright colors in particularly clashing styles. They are said to be brash, individualistic people.
+En 343 [[Catacendro\|PC]] la ciudad empieza a caracterizarse por un patrón regular de edificios modernos con diferencias calculadas que se erigen en el lugar de otros más antiguos e individuales.[1][26] El efecto general es el de una "individualidad producida en serie". De hecho, el nuevo estilo que se apodera de la ciudad procede de un movimiento brutalista en [[Taldain]] que ha llegado a [[Scadrial]] por influencia de Autonomía.[1] En su afán por impresionarla, [[Telsin]] planea que todo el mundo sea como Bilming en este aspecto.[32] El gobierno de la ciudad se anuncia en vallas publicitarias en un intento tanto de popularizar la modernización de la ciudad como de promover los malos sentimientos hacia Elendel.[1]
 
-## Politics
->“*Lord mayor of Bilming was an important position—probably the most important one outside of Elendel.*”
-\-Waxillium[22]
+Los bilmingueses se caracterizan por su acento propio,[33] y también tienen una forma particular de vestir.[12][9]
 
+## Política
 
-Bilming has a local government consisting of a mayor and a council made up from different political parties. [[Bastien Severington\|Bastien Severington]] serves as mayor at least from 342 [[Catacendre\|PC]] until 346 [[Catacendre\|PC]], when [[Gave Entrone\|Gave Entrone]] takes over the position. During Entrone's term, [[Pielle Fromed\|Pielle Fromed]] acts as head of the opposition in the Bilming Council and the local advisor to the senate. Entrone's alliance with the Set, however, gives him the power to shut down opposing viewpoints. Pielle and several others who disagree with the governor's actions are kidnapped and taken to the caverns under the city. It isn't until after [[Waxillium\|Waxillium]], [[Marasi\|Marasi]], and their companions foil the Set's plots against Elendel and Telsin's bid to impress [[Autonomy\|Autonomy]] that the constabulary in Bilming begins to accept evidence of Gave Entrone's malfeasance.
-As one of the [[/wiki/Elendel Basin#Outer Cities]], Bilming largely resents the role of [[Elendel\|Elendel]] in governing the Basin. Its location as a port city allows it to take a forward role in opposing Elendel's supremacy. Bilming is a thriving industrial center, and its government employs its own chemists and has its own military. The city began building a fleet of [[Pewternaut\|warships]] even before it could reasonably adopt the guise of defending the basin from the [[Malwish Consortium\|Malwish Consortium]]. By 348 [[Catacendre\|PC]], Bilming had completed six large steel warships, each one larger then the previous one. This gives Bilming naval supremacy in the Basin, since Elendel has no warships of its own. As the most powerful outer city, Bilming is considered to be the main representative of their interests and the mayor of Bilming holds considerable influence.
-The [[Set\|Set]] is happy to inflame the city's grievances against Elendel, and the political situation lends itself well to them establishing a base in Bilming. The organization becomes so entrenched in the city that it effectively has control over it. As part of her plot against Elendel involving a [[Harmonium\|harmonium]] bomb, [[Telsin\|Telsin]] forges letters from Elendel senators that she plans to reveal after the bomb's detonation to make it look like Elendel blew itself up. Bilming would then "reluctantly" have to access the technology used in the bomb to be able to defend the basin from the Malwish Consortium.
-The [[Ghostblood\|Ghostbloods]] also have a presence in the city, with three agents residing there during 348 [[Catacendre\|PC]]. They assist Marasi in stopping the Set in order to save the planet from Autonomy.
+>“*Lord mayor of Bilming was an important position—probably the most important one outside of Elendel. *”
+>\- Waxillium[20]
 
-## Notable Citizens
-For a full list of residents, see :Category:Residents of Bilming.
+Bilming tiene un gobierno local compuesto por un alcalde y un consejo formado por diferentes partidos políticos.[28] [[Bastien Severington]] ejerce como alcalde al menos desde 342 [[Catacendro\|PC]] hasta 346 [[Catacendro\|PC]], cuando [[Gave Entrone]] asume el cargo.[3][20] Durante el mandato de Entrone, [[Pielle Fromed]] actúa como jefe de la oposición en el Consejo de Bilming y consejero local del Senado. Sin embargo, la alianza de Entrone con el Grupo le otorga el poder de acallar los puntos de vista contrarios. Pielle y varios otros que no están de acuerdo con las acciones del gobernador son secuestrados y llevados a las cavernas bajo la ciudad.[28] No es hasta después de que [[Waxillium]], [[Marasi]] y sus compañeros frustren las conspiraciones del Grupo contra Elendel y el intento de Telsin de impresionar a [[Autonomía]] que la policía de Bilming empieza a aceptar pruebas de las fechorías de Gave Entrone.[29]
 
-[[Gave Entrone\|Gave Entrone]]
-[[Kyndlip Ternavyl\|Kyndlip Ternavyl]]
-[[Pielle Fromed\|Pielle Fromed]]
-[[Tobal Copper\|Tobal Copper]]
+Como una de las [[Cuenca de Elendel\|ciudades exteriores]], Bilming resiente en gran medida el papel de [[Elendel]] en el gobierno de la cuenca. Su ubicación como ciudad portuaria le permite tomar un papel de vanguardia en la oposición a la supremacía de Elendel.[3] Bilming es un centro industrial en auge, y su gobierno emplea a sus propios químicos y su ejército.[25][19] La ciudad comenzó a construir una flota de [[Peltrenauta\|buques de guerra]] incluso antes de poder aparentar que defendían a la cuenca del [[Consorcio Malwish]].[4][3][6] Para el 348 [[Catacendro\|PC]], Bilming había completado seis grandes buques de guerra de acero, cada uno mayor que el anterior.[8] Esto le da a la ciudad supremacía naval en la cuenca, dado que Elendel no cuenta con buques de guerra propios.[4] Como ciudad más poderosa de entre las exteriores, Bilming es considerada la principal representante de los intereses de dichas ciudades, y el alcalde tiene una influencia considerable.[34]
 
-## Trivia
-The city is presumably named after [[Brandon\|Brandon's]] editor, [[Joshua Bilmes\|Joshua Bilmes]].
+[[El Grupo]] está encantado de avivar los rencores de la ciudad contra Elendel, y la situación política se presta bien a que establezcan una base en Bilming. La organización llega a estar tan arraigada en la ciudad que efectivamente tiene el control sobre ella.[7] Como parte de su complot contra Elendel con una bomba de [[Armonium\|armonium]], [[Telsin]] falsifica cartas de senadores de Elendel que planea revelar tras la detonación de la bomba para que parezca que Elendel se explotó a sí misma. Bilming tendría entonces que acceder «a regañadientes» a la tecnología utilizada en la bomba para poder defender la cuenca del Consorcio Malwish.[35]
 
+Los [[Sangre Espectral]] también tienen presencia en la ciudad, con tres agentes residiendo allí durante 348 [[Catacendro\|PC]]. Ayudan a Marasi a detener al Grupo para salvar el planeta de Autonomía.[36]
 
-https://coppermind.net/wiki/Bilming
+## Ciudadanos destacados
+
+- [[Gave Entrone]]
+
+- [[Kyndlip Ternavyl]]
+
+- [[Pielle Fromed]]
+
+- [[Tobal Cobre]]
+
+## Curiosidades
+
+- La ciudad recibe probablemente el nombre del editor de [[Brandon]], [[Joshua Bilmes]].

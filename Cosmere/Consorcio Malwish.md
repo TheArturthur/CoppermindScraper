@@ -1,62 +1,42 @@
-
-
-|**Consorcio Malwish**|
+---
+url: "https://es.coppermind.net/wiki/Consorcio_Malwish"
+---
+|**Consorcio Malwish **||
 |-|-|
-|**Etnia**|Malwish|
-|**Capital**|Desconocida|
-|**Gobernado por**|Desconocido|
-|**Mundo**|[[Scadrial\|Scadrial]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Etnia **|Malwish|
+|**Capital **|Desconocida|
+|**Gobernado por **|Desconocido|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido\|El metal perdido]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
-
-El **Consorcio Malwish** es un estado nación de Scadrial situado en el [[Scadrianos del sur\|continente meridional]]. Es una confederación de las cinco naciones de Scadrial del sur bajo el estandarte malwish.
-
-## Sumario
-
-1 Historia. [[#Historia]] 
-2 Economía. [[#Econom.C3.ADa]] 
-3 Malwish destacados. [[#Malwish destacados]] 
-4 Notas. [[#Notas]] 
-
+El **Consorcio Malwish** es un estado nación de Scadrial situado en el [[Scadrianos del sur\|continente meridional]]. Es una confederación de cinco naciones de Scadrial del sur bajo el estandarte malwish.[1] La unificación de estos estados fue lograda en su mayor parte por una sola facción. Esta facción se opone a los scadrianos del norte y odia que les hayan causado tantos problemas a lo largo de los siglos, advirtiendo que las nuevas bombas de trellium son solo el comienzo de nuevas dificultades. Ven al norte como un lugar caótico e impredecible. A pesar de su aparente unidad, las distintas naciones conservan a sus propios líderes, lo que hace que no esté claro hasta qué punto se han unificado realmente.[2]
 
 ## Historia
-Originalmente el Consorcio Malwish estaba formado por cinco naciones separadas, que más tarde se unieron tras el descubrimiento de la Cuenca de Elendel y la toma de los [[Brazales de Duelo (in-world)\|Brazales de Duelo]]. Como parte de esta fusión, las otras cuatro naciones adoptaron el estandarte de la nación malwish.
-Las tensiones entre los malwish y la [[Cuenca de Elendel\|Cuenca de Elendel]] se acentuaron durante los seis años de la unificación del sur porque Wax entregó los Brazales de Duelo a los [[Kandra\|kandra]], y los malwish creían que ellos eran los legítimos propietarios de los Brazales.
-A Wax le preocupaba que la noticia de la formación del consorcio hiciera creer a los políticos de Elendel que la [[Ley de la Supremac%C3%ADa de Elendel\|Ley de la Supremacía de Elendel]] era más necesaria que nunca.
-Los malwish enviaron al almirante [[Daal\|Daal]] como embajador a [[Elendel\|Elendel]]. Cuando el selecto consejo recibió el mensaje de [[Waxillium Ladrian\|Wax]] sobre la bomba que [[El Grupo\|el Grupo]] envió a Elendel, deciden usar los Brazales de Duelo para alejarla. El almirante Daal dijo que los Brazales tendrían que entregarse, ya que romperían su tratado. Cuando [[Adawathwyn\|Adawathwyn]] intentó usar los Brazales y descubrió que están agotados, Daal se los llevó, ya que dijo que así seguía cumpliendo sus condiciones para el intercambio. Después de eso, huyó de Elendel.
-Seis meses después de la detonación de la bomba del Grupo, las tensiones entre los malwish y Elendel eran cada vez mayores, ya que la Cuenca consideraba que los Brazales habían sido tomados injustamente y los malwish afirmaban que la Cuenca había mostrado agresividad al considerar siquiera la posibilidad de utilizarlos, y se hablaba de cerrar las fronteras a los norteños.
-Dos años después de la detonación, la Cuenca envió a [[Marasi Colms\|Marasi Colms]] como embajadora ante el Consorcio malwish.
+
+Originalmente el Consorcio Malwish estaba formado por cinco naciones separadas, que más tarde se unieron tras el descubrimiento de la Cuenca de Elendel y la toma de los [[Brazales de Duelo (in-world)\|Brazales de Duelo]]. Como parte de esta fusión, las otras cuatro naciones adoptaron el estandarte de la nación malwish.[1]
+
+Las tensiones entre los malwish y la [[Cuenca de Elendel]] se acentuaron durante los seis años de la unificación del sur porque Wax entregó los Brazales de Duelo a los [[Kandra\|kandra]], y los malwish creían que ellos eran los legítimos propietarios de los Brazales.[1]
+
+A Wax le preocupaba que la noticia de la formación del consorcio hiciera creer a los políticos de Elendel que la [[Ley de la Supremacía de Elendel]] era más necesaria que nunca.[1]
+
+Los malwish enviaron al almirante [[Daal]] como embajador a [[Elendel]].[1] Cuando el selecto consejo recibió el mensaje de [[Waxillium Ladrian\|Wax]] sobre la bomba que [[El Grupo\|el Grupo]] envió a Elendel, deciden usar los Brazales de Duelo para alejarla. El almirante Daal dijo que los Brazales tendrían que entregarse, ya que romperían su tratado.[3] Cuando [[Adawathwyn]] intentó usar los Brazales y descubrió que están agotados, Daal se los llevó, ya que dijo que así seguía cumpliendo sus condiciones para el intercambio. Después de eso, huyó de Elendel.
+
+Seis meses después de la detonación de la bomba del Grupo, las tensiones entre los malwish y Elendel eran cada vez mayores, ya que la Cuenca consideraba que los Brazales habían sido tomados injustamente y los malwish afirmaban que la Cuenca había mostrado agresividad al considerar siquiera la posibilidad de utilizarlos, y se hablaba de cerrar las fronteras a los norteños.[4][2]
+
+Dos años después de la detonación, la Cuenca envió a [[Marasi Colms]] como embajadora ante el Consorcio malwish.[2] Tras un tiempo indeterminado, el Consorcio malwish se convirtió en el Imperio malwish.[fn 1]
 
 ## Economía
-Al principio, el Consorcio Malwish y la Cuenca de Elendel establecieron sencillas relaciones de comercio. Mientras el consorcio parece estar centrado en el comercio mediante naves voladoras, la mayor parte de los intercambios con el norte todavía se llevan a cabo mediante barcos normales. Sin embargo, tras ser drenados los Brazales de Duelo, el consorcio prohíbe la mayor parte de formas de comercio con el norte, especialmente del [[Armonium\|armonium]], así como el turismo.
+
+Al principio, el Consorcio Malwish y la Cuenca de Elendel establecen sencillas relaciones de comercio.[6] Mientras el consorcio parece estar centrado en el comercio mediante naves voladoras,[7] la mayor parte de los intercambios con el norte todavía se llevan a cabo mediante barcos normales.[8] Sin embargo, tras ser drenados los Brazales de Duelo, el consorcio prohíbe la mayor parte de formas de comercio con el norte, especialmente del [[Armonium\|armonium]], así como el turismo.[2]
+
+## Diseño y tecnología de las aeronaves
+
+El Consorcio Malwish hace un uso intensivo de aeronaves. Las aeronaves malwish están comandadas por un único capitán y varios «subcapitanes».[9] Cuentan con ojos de buey, dos grandes puentes flotantes y son muy pesadas, a pesar de la reducción de peso aplicada a las personas a bordo.[10] Es costumbre devolver los medallones prestados al capitán de la aeronave al abandonar la nave.[6]
 
 ## Malwish destacados
-Para más malwish, ver :Categoría: Malwish.
-[[Allik Nuncalejos\|Allik Nuncalejos]] - miembro de la tripulación del *[[Brunstell\|Brunstell]]*.
-[[Jordis\|Jordis]] - capitana de la aeronave *[[Brunstell\|Brunstell]]*.
-[[Daal\|Daal]] - el embajador del Consorcio Malwish en [[Elendel\|Elendel]].
-## Notas
 
-Este artículo es muy corto. Por favor, ayuda a The Coppermind .
-|**[[Nacidos de la bruma Era 2\|Nacidos de la bruma Era 2]]**|
-|-|-|
-|**Personajes**|[[Waxillium Ladrian\|Waxillium Ladrian]] · [[Wayne\|Wayne]] · [[Marasi Colms\|Marasi Colms]] · [[Steris Harms\|Steris Harms]] · [[MeLaan\|MeLaan]] · [[Miles Dagouter\|Miles Dagouter]] · [[Ranette\|Ranette]] · [[Edwarn Ladrian\|Edwarn Ladrian]] · [[Paalm\|Sangradora]] · [[Claude Aradel\|Claude Aradel]] · [[Telsin Ladrian\|Telsin Ladrian]]|
-|**Lugares**|[[Elendel\|Elendel]] · [[Cuenca de Elendel\|Cuenca de Elendel]] · [[Los %C3%81ridos\|Los Áridos]] · [[Nueva Seran\|Nueva Seran]] · [[Bilming\|Bilming]] · |
-|**Cultura**|[[Iglesia del Superviviente\|Supervivencialismo]] · [[El Camino\|El Camino]] · [[Lasquismo\|Lasquismo]] · [[Trell (trellismo)\|Trellismo]]|
-|**Organizaciones**|[[El Grupo\|El Grupo]] · [[Desvanecedores\|Desvanecedores]] · [[Sangre Espectral\|Sangre Espectral]]|
-|**Periódicos**|[[El Diario de Elendel\|El Diario de Elendel]] · [[El Archivo Local\|El Archivo Local]] · [[El Nuevo Ascendiente\|El Nuevo Ascendiente]]|
-|**Otros**|[[Alto Imperial\|Alto Imperial]] · [[Acuerdo Alom%C3%A1ntico del 94\|El Acuerdo Alomántico del 94]]|
+- [[Allik Nuncalejos]] - miembro de la tripulación del *[[Brunstell]]*.[11]
 
-|**[[Nacidos de la bruma (saga)\|Nacidos de la bruma]] ([[Scadrial\|Scadrial]])**|
-|-|-|
-|**Libros [[/wiki/Nacidos de la bruma#Era 1]]**|[[El Imperio Final (libro)\| El Imperio Final]] · [[El Pozo de la Ascensi%C3%B3n (libro)\| El Pozo de la Ascensión]] · [[El H%C3%A9roe de las Eras\|El Héroe de las Eras]] |
-|**Libros [[/wiki/Nacidos de la bruma#Era 2]]**|[[Aleaci%C3%B3n de ley\|Aleación de ley]] · [[Sombras de identidad\|Sombras de identidad]] · [[Brazales de Duelo (libro)\| Brazales de Duelo]] · [[El metal perdido\|El metal perdido]]  |
-|**[[Esquirla\|Esquirlas]]**|[[Conservaci%C3%B3n\|Conservación]] · [[Ruina\|Ruina]] · [[Armon%C3%ADa\|Armonía]]|
-|**Historia**|[[Scadrial cl%C3%A1sico\|Scadrial clásico]] · [[El Imperio Final (in-world)\| El Imperio Final]] · [[Catacendro\|Catacendro]] · [[Elendel\|Elendel]] · [[Scadriano del sur\|Scadriano del sur]]|
-|**Magia**|[[Artes met%C3%A1licas\|Artes metálicas]] ([[Alomancia\|Alomancia]], [[Feruquimia\|Feruquimia]], [[Hemalurgia\|Hemalurgia]]) · [[Nacido del metal\|Nacido del metal]] · [[/wiki/Alomancia#Nacido de la bruma]] · [[Brumoso\|Brumoso]] · [[Sabio\|Sabio]] · [[Ferrin\|Ferrin]] · [[Nacidoble\|Nacidoble]] · [[Composici%C3%B3n\|Composición]] · [[Atium\|Atium]] · [[Lerasium\|Lerasium]] · [[Armonium\|Armonium]] · [[Trellium\|Trellium]]|
-|**Multimedia**|[[Mistborn Adventure Game\|Mistborn Adventure Game‎‎]] · Mistborn: Birthright · [[Pel%C3%ADcula de Nacidos de la bruma\|Película de Nacidos de la bruma]] · Mistborn: House War|
+- [[Jordis]] - capitana de la aeronave *[[Brunstell]]*.[10]
 
-
-
-https://es.coppermind.net/wiki/Consorcio_Malwish
+- [[Daal]] - el embajador del Consorcio Malwish en [[Elendel]].[1]

@@ -1,23 +1,25 @@
-|**Marthin**|
+---
+url: "https://es.coppermind.net/wiki/Marthin"
+---
+|**Marthin **||
 |-|-|
-|**Spouse**|[[Peterus\|Peterus]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Cónyuge **|[[Peterus]]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
->“*How dare you! I will not stay quiet, Marthin! I am a constable of the Eighth Guard!*”
-\-Lord Peterus to Marthin[1]
+>“*¡Cómo se atreve! ¡No me quedaré quieto, Marthin! ¡Soy alguacil de la Octava Guardia!*”
+>\- Lord Peterus a Marthin[1]
 
-Lady **Marthin** is a high born lady and the wife to Lord [[Peterus\|Peterus]].
+Lady **Marthin** es una dama de alta cuna y la esposa de lord [[Peterus]].[1]
 
-## Appearance and Personality
-Marthin is a stout woman. She is a cautious or perhaps fearful person, she did not want her husband to provoke the [[Vanishers\|Vanishers]] during their attack.
+## Apariencia y personalidad
 
-## History
-Marthin and her husband, Peterus, attended the [[Yomen-Ostlin wedding dinner\|Yomen-Ostlin wedding dinner]]. When the Vanishers attacked the wedding party, she attempted to convince Peterus to stay silent and in his seat, instead of challenging the Vanishers, but he did not listen to her.
-After [[Miles Dagouter\|Miles Dagouter]] hit Peterus in the head to silence him, Marthin held a napkin to his wound to staunch the flow of blood. Peterus eventually left her at their table again when the Vanishers attempted to kidnap [[Steris Harms\|Steris Harms]] and [[Marasi Colms\|Marasi Colms]], but he was shot and killed by Miles.
+Marthin es una mujer robusta.[1] Es una persona cautelosa o quizás temerosa, no quería que su esposo provocase a los [[Desvanecedores]] durante su ataque.
 
+## Historia
 
+Marthin y su marido, Peterus, asistieron al [[Banquete nupcial Yomen-Ostlin\|banquete nupcial Yomen-Ostlin]].[1] Cuando los Desvanecedores atacaron el banquete, ella intentó convencer a Peterus de quedarse en silencio en su asiento, en lugar de desafiar a los Desvanecedores, pero él no le hizo caso.
 
-https://coppermind.net/wiki/Marthin
+Después de que [[Miles Dagouter]] golpease a Peterus en la cabeza para callarlo, Marthin sostuvo una servilleta en su herida para detener el flujo de sangre.[1] Peterus finalmente la dejó en su mesa nuevamente cuando los Desvanecedores intentaron secuestrar a [[Steris Harms]] y [[Marasi Colms]], pero Miles le disparó, acabando con su vida.

@@ -1,37 +1,30 @@
-|**Trell (Taldain)**|
+---
+url: "https://es.coppermind.net/wiki/Trell_(Taldain)"
+---
+|**Trell (Taldain) **||
 |-|-|
-||
-|**Profession**|Builder|
-|**Groups**|*[[Mason's Guild\|Mason's Guild]]*|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Nationality**|[[Lossandin\|Lossandin]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|![[attachments/200px-Trell_(Taldain).png]]||
+|**Oficio **|Constructor|
+|**Grupo **|*[[Compañía de los Constructores]]*|
+|**Residencia **|[[Kezare]]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Nacionalidad **|[[De Lossand\|de Lossand]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-For the being named Trell and its associated religion, see [[Trell (Trellism)\|Trell (Trellism)]].
-For the [[God Metal\|God Metal]] with which [[Bleeder\|Bleeder]] was pierced, see [[Trellium\|Trellium]].
-For the deity worshiped by the [[Nelazan\|Nelazan]] people in Classical [[Scadrial\|Scadrial]], see [[Trelagism\|Trelagism]].
-**Trell** is a construction foreman in [[Lossand\|Lossand]] who works under [[Kelzi\|Kelzi]] [[Karmat\|Karmat]].
-He is connected to [[Scadrial\|Scadrian]] religions.
+**Trell** es un capataz de la construcción en [[Lossand]] que trabaja a las órdenes de [[Kelzi]] [[Kar (Taldain)\|Kar]].[1]
 
-## Contents
+Está relacionado con las religiones [[Scadrial\|scadrianas]].[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+## Aspecto y personalidad
 
+Trell tiene la cabeza calva y viste las ropas holgadas y aburridas y las botas de cuero de un obrero de Lossand. Trell es un hombre desinteresado que se preocupa mucho por sus subordinados, y trata a [[Kenton]] con mucho respeto.[1]
 
-## Appearance and Personality
-Trell has a bald head and wears the dull, loose-fitting clothes and leather boots of a laborer in Lossand. Trell is a selfless man who cares deeply for his subordinates, and he treats [[Kenton\|Kenton]] with a great deal of respect.
+## Historia
 
-## History
-Kenton once saved some of Trell's crew by holding up the roof of a structure after the scaffolding collapsed, allowing them time to escape. Fearing retribution upon his crew for displeasing a [[Sand mastery\|sand master]], Trell initially acted highly subservient toward Kenton and took the blame for the collapse upon himself. Kenton's act earned Trell's trust and respect. At Kenton's command, he delightedly dismissed his crew for the day after the disaster, so that they might spend time with their families.
+En una ocasión, Kenton salvó a algunos miembros de la cuadrilla de Trell al sostener el tejado de una estructura después de que se derrumbara el andamiaje, lo que les dio tiempo a escapar. Trell, que temía que su equipo sufriera represalias por desagradar a un [[Maestro de la arena\|maestro de la arena]], actuó al principio de forma muy servil con Kenton y asumió la culpa del derrumbe. El acto de Kenton se ganó la confianza y el respeto de Trell. A las órdenes de Kenton, despidió encantado a su gente durante el día siguiente al desastre, para que pudieran pasar tiempo con sus familias.[1]
 
-## Trivia
-The naming of Trell was intentional, but the connections are a little obtuse.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Trell_(Taldain)
+- El nombre de Trell fue intencionado, pero las conexiones son un poco obtusas.[3]

@@ -1,19 +1,19 @@
-|**Tshadr**|
+---
+url: "https://es.coppermind.net/wiki/Tshadr"
+---
+|**Tshadr **||
 |-|-|
-|**Died**|Vevashev 1175|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Profession**|Highguard|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|Vevashev 1175[1]|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Oficio **|Alto guardia|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Tshadr** is a [[Thaylen\|Thaylen]] [[Shardbearer\|Shardbearer]] and [[Highguard (Roshar)\|highguard]] on [[Roshar\|Roshar]] during the [[True Desolation\|True Desolation]]. He is a wealthy man who owns a manor. He possesses a suit of [[Shardplate\|Shardplate]], and as such is a member of one of the eight Thaylen houses to own Shards.
+**Tshadr** es un [[Portador de esquirlada\|portador de esquirlada]] [[Thayleño\|thayleño]] y [[Alta Guardia (Roshar)\|alto guardia]] en [[Roshar]] durante la [[Verdadera Desolación]]. Es un hombre adinerado que posee una mansión. Posee un conjunto de [[Armadura esquirlada\|armadura esquirlada]] y, como tal, es miembro de una de las ocho casas thayleñas que poseen esquirlas.[2]
 
-## History
-Tshadr likely received his Shardplate from his father in his youth, as was the tradition among Thaylen Shardbearers. By the time of the [[True Desolation\|True Desolation]], he held a position in the highguard, protecting the Thaylen throne. During the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Tshadr led a group of soldiers and held [[Court Square\|Court Square]] in the fight against [[Amaram\|Amaram's]] corrupted soldiers and [[Odium\|Odium's]] forces. Queen [[Fen Rnamdi\|Fen Rnamdi]], having not seen the man, assumed he was either in his manor or mustering troops in one of the upper tiers of the [[Thaylen City\|city]]. [[Hrdalm\|Hrdalm]] was able to relay news of Tshadr's location to [[Adolin\|Adolin]] at a later point in time.
-Sometime after the battle in Thaylen City, Tshadr moved to [[Urithiru\|Urithiru]] and settled in rooms on the fourth floor. He was the only non-[[Knights Radiant\|Radiant]] Shardbearer in the tower when the [[Fused\|Fused]] conquered the tower. Someone, presumably [[Taravangian\|Taravangian]], told the invaders which room he was in, and the [[Shanay-im\|shanay-im]] were able to kill him and take his Plate without anyone noticing.
+## Historia
 
+Tshadr probablemente recibió su armadura esquirlada de su padre en su juventud, como era tradición entre los portadores de esquirlada thayleños. En la época de la [[Verdadera Desolación]], ocupaba un puesto en la alta guardia, protegiendo el trono de Thaylenah. Durante la [[Batalla de la Explanada Thayleña]], Tshadr lideró un grupo de soldados y mantuvo la [[Plaza Tribunal]] en la lucha contra los soldados corruptos de [[Amaram]] y las fuerzas de [[Odium]]. La reina [[Fen Rnamdi]], al no haber visto al hombre, supuso que se encontraba en su mansión o reuniendo tropas en uno de los niveles superiores de la [[Ciudad Thaylen\|ciudad]]. [[Hrdalm]] pudo transmitir la noticia de la ubicación de Tshadr a [[Adolin]] en un momento posterior.[2]
 
-
-https://coppermind.net/wiki/Tshadr
+Algún tiempo después de la batalla en Ciudad Thaylen, Tshadr se trasladó a [[Urithiru]] y se instaló en unas habitaciones de la cuarta planta. Era el único portador de esquirlada no [[Caballeros Radiantes\|Radiante]] en la torre cuando los [[Fusionado\|Fusionados]] la conquistaron. Alguien, presumiblemente [[Taravangian]], dijo a los invasores en qué habitación estaba y los [[Shanay-im\|shanay-im]] pudieron matarlo y llevarse su armadura sin que nadie se diese cuenta.[1]

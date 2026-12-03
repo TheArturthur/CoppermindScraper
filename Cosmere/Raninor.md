@@ -1,14 +1,13 @@
-|**Raninor**|
+---
+url: "https://es.coppermind.net/wiki/Raninor"
+---
+|**Raninor **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Titles**|Raninor of the Fields|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Títulos **|Raninor de los Prados|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Raninor of the Fields** is a historical [[Darkeyes\|darkeyes]] figure on [[Roshar\|Roshar]].
-[[Kaladin\|Kaladin]] thinks of them among other dark-eyed [[Shardbearer\|Shardbearers]], such as [[Evod Markmaker\|Evod Markmaker]] and [[Lanacin\|Lanacin]].
+**Raninor de los Prados** es una figura histórica [[Ojos oscuros\|ojos oscuros]] en [[Roshar]].
 
-
-
-https://coppermind.net/wiki/Raninor
+[[Kaladin]] lo recuerda entre otros [[Portador de esquirlada\|portadores de esquirlada]] de ojos oscuros, como [[Evod Marcador]] y [[Lanacin]].[1]

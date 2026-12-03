@@ -1,24 +1,28 @@
-|**Seaden**|
+---
+url: "https://es.coppermind.net/wiki/Seaden"
+---
+|**Seaden **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Ahan\|Ahan]]|
-|**Children**|[[Torena\|Torena]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Familia **||
+|**Cónyuge **|[[Ahan]]|
+|**Hijos **|[[Torena]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-Lady **Seaden** is a noble in [[Arelon\|Arelon]] on [[Sel\|Sel]]. She is Count [[Ahan\|Ahan's]] wife and the mother of [[Torena\|Torena]].
+Lady **Seaden** es una noble de [[Arelon]] en [[Sel]]. Es la esposa del conde [[Ahan]] y la madre de [[Torena]].[1]
 
-## Appearance and Personality
-She is quite overweight, but becomes noticeably thinner after participating in the fencing sessions that [[Sarene\|Sarene]] organized for the noble ladies of the court. She is strong-willed and does not defer to her husband. Her name is based on [[/wiki/Aon#Sea]], which means chastity and faithfulness.
+## Apariencia y personalidad
 
-## History
-During a needlepoint session with other noble ladies, she commented that priests were the only people that cared which of the religions one worships.
-She was quite eager to learn about fencing after hearing tales about the customs in [[Teod\|Teod]], although some of the tales were exaggerated. She and her daughter Torena both participated in Sarene's lessons.
-The fencing lessons inspired Seaden to live a healthier lifestyle, including better eating habits. Ahan preferred a full-figured woman and was disappointed by her weight loss, but Seaden was undeterred and tried to convince him that he should also eat better.
-There is no indication that Seaden was aware of Ahan's plot to betray [[Roial\|Roial]]; she was not present when Torena and a disgraced Ahan attended [[Hrathen\|Hrathen's]] funeral.
+Tiene bastante sobrepeso,[1] pero adelgaza notablemente tras participar en las sesiones de esgrima que [[Sarene]] organizaba para las nobles damas de la corte.[2] Tiene un carácter fuerte y no se somete a las órdenes de su marido.[2] Su nombre se basa en el [[Aon\|aon Sea]], que significa castidad y fidelidad.[3]
 
+## Historia
 
+Durante una sesión de bordado con otras damas nobles, comentó que los sacerdotes eran las únicas personas a las que les importaba a cuál de las religiones se adoraba.[1]
 
-https://coppermind.net/wiki/Seaden
+Tenía muchas ganas de aprender esgrima después de oír cuentos sobre las costumbres en [[Teod]], aunque algunos de los cuentos eran exagerados.[1] Tanto ella como su hija Torena participaban en las clases de Sarene.[4]
+
+Las clases inspiraron a Seaden a llevar un estilo de vida más saludable, incluyendo mejores hábitos alimenticios. Ahan prefería a una mujer rellenita y se sintió decepcionado por su pérdida de peso, pero Seaden no se dejó intimidar e intentó convencerle de que él también debía comer mejor.[2]
+
+No hay indicios de que Seaden estuviera al tanto del complot de Ahan para traicionar a [[Roial]]; no estuvo presente cuando Torena y un caído en desgracia Ahan asistieron al funeral de [[Hrathen]].[5]

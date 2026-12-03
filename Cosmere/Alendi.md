@@ -1,47 +1,43 @@
-|**Alendi**|
+---
+url: "https://es.coppermind.net/wiki/Alendi"
+---
+|**Alendi **||
 |-|-|
-||
-|**Died**|0 [[Final Empire\|FE]], killed by [[Rashek\|Rashek]]|
-|**Abilities**|[[/wiki/Bronze#Allomantic Use]], [[Hemalurgy\|Hemalurgist]]|
-|**Titles**|Alendi the Conqueror, Hero of Ages, King of Khlennium|
-|**Nationality**|[[Khlenni\|Khlenni]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Fallecido **|0 [[Imperio Final\|IF]], asesinado por [[Rashek]]|
+|**Capacidades **|[[Bronce\|Buscador]], [[Hemalurgia\|Hemalurgo]]|
+|**Títulos **|Alendi el Conquistador[1][2], el Héroe de las Eras[3], rey de [[Khlennium]][4]|
+|**Nacionalidad **|[[De Khlennium\|de Khlennium]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Alendi** is a [[Bronze\|Bronze]] [[Misting\|Misting]] (aka a [[/wiki/Bronze#Allomantic Use]]), the last ruler of [[Khlennium\|Khlennium]] on [[Scadrial\|Scadrial]], and author of [[Alendi's journal\|Alendi's journal]].
+**Alendi** es un [[Brumoso\|brumoso]] de [[Bronce\|bronce]] o [[Bronce\|buscador]],[5] el último gobernante de [[Khlennium]] en [[Scadrial]] y autor del [[Diario de Alendi]].
 
-## Contents
+## Apariencia and Personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Legacy. [[#Legacy]] 
-5 Notes. [[#Notes]] 
+Se sabe poco de la apariencia de Alendi, sin embargo, la [[Inscripción de Kwaan]] menciona algunas de sus características. [[Kwaan]] dice que supera en altura a la mayoría y que tiene un porte que reclama respeto.[6] También tiene una marca de nacimiento en el brazo, y su cabello se volvió gris cuando apenas tenía veinticinco años, detalles menores que sirvieron para convencer aún más a Kwaan de que él era el Héroe de las Eras.[7]
 
+## Atributos y Habilidades
 
-## Appearance and Personality
-Little of Alendi's appearance is known, however [[Kwaan's inscription\|Kwaan's inscription]] does mention a few of his features. [[Kwaan\|Kwaan]] says that he towers over most others and has a bearing that demands respect. He also has a birthmark on his arm and his hair turned grey when he was barely twenty five, minor details which served to further convince Kwaan that he was the Hero of Ages.
+Alendi es un Buscador, que rompió en la bruma de [[Conservación]].[5] Esto le permite detectar el uso de [[Alomancia\|alomancia]] y oir el [[Pozo de la Ascensión]]. Aun así, debido a que la alomancia era prácticamente desconocida antes de la Ascensión del [[Rashek\|lord Legislador]], probablemente usaba sus poderes inconscientemente.
 
-## Attributes and Abilities
-Alendi is a Seeker, snapping in [[Preservation\|Preservation's]] Mist. This allows him to detect the use of [[Allomancy\|Allomancy]] and hear the [[Well of Ascension\|Well of Ascension]]. However, due to the fact that Allomancy is close to unknown before the [[Rashek\|Lord Ruler's]] Ascension, Alendi probably only uses his abilities unconsciously.
-Alendi had Hemalurgic piercings, and was therefore influenced by Ruin.
-He is a skilled general with the title "the Conqueror", able to defeat and conquer several countries.
+Alendi tenía piercings hemalúrgicos y, por lo tanto, estaba influenciado por Ruina. [8]
 
-## History
-  Betrayed by Rashek at the Well of AscensionAlendi grew up as the son of a blacksmith. Certain circumstances forced him to leave his home village and led him to [[Khlennium\|Khlennium]]. It is likely that these circumstances started exactly sixteen years before the [[Well of Ascension\|Well of Ascension]] was refilled and included the first signs of the [[Deepness\|Deepness]].
-During his first months in Khlennium, Alendi met the [[Worldbringer\|Worldbringer]] [[Kwaan\|Kwaan]] and became his assistant for an unknown time. A couple of years later, Kwaan slowly became convinced that Alendi fit the Terris prophecies and must be the Hero of Ages. Initially the other Worldbringers met Kwaan with scorn when he announced this but after a while even the other Worldbringers became convinced that Alendi must be the Hero of Ages, as Alendi fueled these rumors to persuade the world of his cause, and Ruin slightly altered the prophecies to fit Alendi.
-At some point in time Alendi became king of Khlennium, possibly by marrying the previous king's daughter. Under the growing threat of the Deepness, Alendi united several nations (including Terris), some by diplomacy, and others by conquering them. Except for a few dissenters, Alendi was able to create a general unity on [[Scadrial\|Scadrial]] under reign of Khlennium.
+Es un general experto con el título de "el Conquistador", capaz de derrotar y conquistar varios paises.[9]
 
-  At the Well
-During his encounters with the Deepness, he Snapped and his [[Allomantic\|Allomantic]] powers were awakened. He believed that he had sensed the Deepness' mind, and noted that it was not hateful, but would destroy the world as part of its nature. After Alendi spent a decade leading armies, the Terris Worldbringers decided that Alendi, the assumed Hero of Ages, should set forth to the Well of Ascension and give up its power in the name of the greater good. However, Kwaan realized that some being deceived them all by altering the prophecies, but he couldn't convince Alendi and the other Worldbringers that the power at the Well should not be released. Soon Alendi departed towards the Well of Ascension, giving no heed to Kwaan's warning since Alendi surrounded himself with other counselors who told him what he wanted to hear.
-Upon arriving in [[Terris\|Terris]], Alendi replaced his normal attendants with Terris packmen who could carry his gear in the cold unforgiving mountains. They were a group of [[Feruchemy\|Feruchemists]] led by [[Rashek\|Rashek]]. Alendi started keeping a [[Alendi's logbook\|logbook]], in which he recorded his quest for the Well, describing hearing pulses coming from the Well due to his abilities as a [[Seeker\|Seeker]]. In this journal he also expressed regrets about the death and fear he has caused,, doubts about his own sanity, but also his fear of the Deepness, and his faith that it needed to be defeated.
-Unbeknownst to Alendi, [[Kwaan\|Kwaan]] had instructed [[Rashek\|Rashek]] to do everything in his power to keep Alendi away from the [[Well of Ascension\|Well of Ascension]], and if necessary even to kill Alendi to prevent him from giving up the Well's power. Since the pulses coming from the Well drew Alendi closer with each beat, Rashek could not lead him astray and was forced to kill the King of Khlennium shortly before arriving at their destination.
+## Historia
 
-## Legacy
-[[Alendi's logbook\|Alendi's logbook]] was kept by [[Rashek\|Rashek]] and, over a thousand years later, was found by [[Vin\|Vin]] in [[Kredik Shaw\|Kredik Shaw]]. It was translated by [[Sazed\|Sazed]] as part of the efforts of [[Kelsier's crew\|Kelsier's crew]] to discover the Lord Ruler's weaknesses.
-[[Alendel\|Alendel]], a city in the [[Elendel Basin\|Elendel Basin]], seems to have been named after Alendi.
+Alendi creció como hijo de un herrero.[4] Ciertas circunstancias lo obligaron a abandonar su aldea natal[10] y lo llevaron a [[Khlennium]].[11] Es probable que estas circunstancias comenzaran exactamente dieciséis años antes de que el [[Pozo de la Ascensión (in-world)\|Pozo de la Ascensión]] fuera rellenado[12] y diera los primeros signos de [[La Profundidad\|la Profundidad]].
 
+Durante sus primeros meses en Khlennium, Alendi conoció al [[Forjamundos]] [[Kwaan]] y se convirtió en su asistente por un tiempo desconocido.[13] Un par de años más tarde, Kwaan se convenció poco a poco de que Alendi se ajustaba a las profecías de Terris y debía ser el Héroe de las Eras.[14] Inicialmente, los otros forjamundos se enfrentaron a Kwaan con desprecio cuando anunció esto,[15] pero después de un tiempo los demás forjamundos también se convencieron de que Alendi debía serlo,[16] mientras Alendi alimentaba estos rumores para persuadir al mundo de su causa,[17] y Ruina alteraba ligeramente las profecías para adecuarlas a Alendi.[18]
 
+En algún momento, Alendi se convirtió en rey de Khlennium,[4] posiblemente al casarse con la hija del rey anterior.[19] Bajo la creciente amenaza de La Profundidad, Alendi unió a varias naciones (incluida Terris),[20] tanto por diplomacia[21] como por conquista.[22] A excepción de unos pocos disidentes, Alendi pudo crear una unidad general en [[Scadrial]] bajo el reinado de Khlennium.[21]
 
-https://coppermind.net/wiki/Alendi
+Durante sus encuentros con La Profundidad, Alendi rompió y sus poderes [[Alomancia\|alománticos]] se despertaron.[5] Creía haber sentido la mente de La Profundidad y notó que no era odiosa, pero que destruiría el mundo como parte de su naturaleza. Después de una década liderando ejércitos, los forjamundos Terris decidieron que Alendi, el supuesto Héroe de las Eras, debería dirigirse al Pozo de la Ascensión[23] y renunciar a su poder en nombre del bien común.[24] Sin embargo, Kwaan se dio cuenta de que algo los había engañado alterando las profecías, pero no pudo convencer a Alendi y los otros forjamundos[25] de que el poder en el Pozo no debería ser liberado.[26] Pronto Alendi partió hacia el Pozo de la Ascensión, sin prestar atención a la advertencia de Kwaan y rodeándose de otros consejeros que le decían lo que quería escuchar.[27]
+
+Una vez llegó a Terris, Alendi reemplazó a sus asistentes habituales por porteadores de [[Terris]] que podían llevar su equipo en las frías montañas implacables.[28] Estos eran un grupo de [[Feruquimia\|feruquimistas]] liderados por [[Rashek]].[29] Alendi comenzó a llevar un [[Diario de Alendi\|diario]][30] en el que registraba su viaje al Pozo, describiendo los pulsos provenientes del lugar[31] debido a sus habilidades como [[Buscador\|buscador]].[32] En este diario, mostraba remordimientos por las muertes y el miedo que había provocado[33][34] y dudas sobre su propia cordura[35], pero también su miedo a la Profundidad[36] y su fé en que debía ser derrotada.[37]
+
+Lo que Alendi no sabía era que [[Kwaan]] había instruido a [[Rashek]] para que hiciera todo lo que fuera posible para mantener a Alendi alejado del [[Pozo de la Ascensión (in-world)\|Pozo de la Ascensión]],[25] y si era necesario incluso matar a Alendi para evitar que liberara el poder del Pozo.[25] Dado que los pulsos provenientes del Pozo acercaban a Alendi con cada latido,[31] Rashek no pudo desviarlo y se vio obligado a matar al Rey de Khlennium poco antes de llegar a su destino.
+
+## Legado
+
+El [[Diario de Alendi\|diario de Alendi]] fue guardado por [[Rashek]] y, tras miles de años, encontrado por [[Vin]] en [[Kredik Shaw]][38]. [[Sazed]] lo tradujo como parte de los esfuerzos de la [[Banda de Kelsier\|banda de Kelsier]] por encontrar una debilidad en el lord Legislador.

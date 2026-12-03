@@ -1,33 +1,30 @@
-|**Turash**|
+---
+url: "https://es.coppermind.net/wiki/Turash"
+---
+|**Turash **||
 |-|-|
-|**Abilities**|[[Fused\|Fused]]|
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Fusionado]]|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Turash** is a [[Fused\|Fused]] on [[Roshar\|Roshar]].
+**Turash** es un [[Fusionado]] en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+El cuerpo de [[Cantor\|cantor]] que utiliza Turash durante la [[Batalla de la Explanada Thayleña]] es «corpulento», con una gran armadura de caparazón; [[Odium]] dice que el nuevo cuerpo le sienta bien.[1] Sus ojos brillan de color rojo.[1]
 
+Venli señala que Turash está cuerdo y es relativamente razonable, a diferencia de muchos de los Fusionados; Odium también menciona que su mente se ha mantenido firme.[1] Es tranquilo pero muy intenso, y habla a menudo de la Pasión.[1] Se dirige a cantores modernos que no tienen formación de combate con el Ritmo de la Mofa,[1] lo que indica que se mantiene firme en las tradiciones antiguas. Aunque sirve a Odium, puede tener algunas reservas sobre sus directrices.[2]
 
-## Appearance and Personality
-The [[Singer\|singer]] body that Turash uses during the [[Battle of Thaylen Field\|Battle of Thaylen Field]] is "hulking", with large carapace armor; [[Odium\|Odium]] says that the new body suits him. His eyes glow red.
-Venli notes that Turash is sane and relatively reasonable, unlike many of the Fused; Odium also mentions that his mind has held firm. He is calm but very intense, and speaks often of Passion. He addresses modern singers who do not have combat training in the Rhythm of Derision, indicating that he holds firm to ancient traditions. Although he serves Odium, he may have some reservations about his directives.
+## Atributos y habilidades
 
-## Attributes and Abilities
-Like other Fused, Turash can heal using [[Voidlight\|Voidlight]] and he cannot be killed by conventional means, as his consciousness can simply move to a new [[Singer\|singer]] body. His brand of [[Fused\|Fused]] is unknown, but the description of his large size and impressive carapace could signify that he is one of the [[Magnified One\|Magnified Ones]].
-He has some knowledge of military strategy, as he and Odium discuss the value of invading [[Thaylen City\|Thaylen City]].
+Al igual que otros Fusionados, Turash puede curarse usando [[Luz del vacío\|luz del vacío]] y no puede ser asesinado por medios convencionales, ya que su conciencia puede simplemente trasladarse a un nuevo cuerpo de [[Cantor\|cantor]]. Su marca de [[Fusionado]] es desconocida, pero la descripción de su gran tamaño e impresionante caparazón[1] podría significar que es uno de los [[Aumentados]].
 
-## History
-After [[Venli\|Venli]] arrived in [[Thaylen City\|Thaylen City]], Turash told her to accompany him to the battlefield and handed her a sword. Venli was in [[Envoyform\|envoyform]] and Turash needed her to translate as he addressed assembled [[Singer\|singers]] who did not speak his ancient language. Unlike the singers in [[Alethkar\|Alethkar]], those local to [[Thaylenah\|Thaylenah]] were apprehensive about attacking the land they considered their home and they did not bear ill will towards their former human masters. Turash did not understand their lack of Passion, and exhorted them to seek vengeance and become [[Regal\|Regals]].
-Turash then met with an avatar of Odium who called him an "old friend", indicating that Turash was a Fused of some importance. Turash expressed concern about the apparent apathy of the singers, and Odium informed him that they were only there to spectate; the army Odium planned to send into battle was primarily made up of humans led by [[Meridas Amaram\|Meridas Amaram]]. Turash was surprised to learn that Odium was able to inhabit humans under the influence of [[Nergaoul\|Nergaoul]] through dark [[Spren\|spren]]. Turash was apprehensive about Odium's order to follow a human in combat, causing Odium to strongly rebuke him with a threat to kill him permanently. Turash was presumably among a group of Fused that was mentioned as being present alongside Odium and Venli when [[Dalinar Kholin\|Dalinar Kholin]] swore the [[/wiki/Order of Bondsmiths#The Third Ideal]] of the [[Bondsmiths\|Bondsmiths]].
+Tiene algunos conocimientos de estrategia militar, ya que él y Odium discuten sobre el valor de invadir [[Ciudad Thaylen]].[1]
 
+## Historia
 
+Después de que [[Venli]] llegase a [[Ciudad Thaylen]], Turash le dijo que lo acompañase al campo de batalla y le entregó una espada.[1] Venli estaba en [[Forma emisaria\|forma emisaria]] y Turash necesitaba que ella tradujese cuando se dirigía a los [[Cantor\|cantores]] reunidos que no hablaban su antigua lengua.[1] A diferencia de los cantores de [[Alezkar]], los locales de [[Thaylenah]] se mostraban recelosos a la hora de atacar la tierra que consideraban su hogar y no sentían rencor hacia sus antiguos amos humanos.[1] Turash no entendía su falta de Pasión, y les instó a buscar venganza y convertirse en [[Regio\|Regios]].[1]
 
-https://coppermind.net/wiki/Turash
+Turash se reunió entonces con un avatar de Odium que lo llamó «viejo amigo», indicando que Turash era un Fusionado de cierta importancia.[1] Turash expresó su preocupación por la aparente apatía de los cantores, y Odium le comunicó que solo estaban allí como espectadores; el ejército que Odium planeaba enviar a la batalla estaba formado principalmente por humanos liderados por [[Meridas Amaram]].[1][2] Turash se sorprendió al saber que Odium era capaz de habitar en los humanos bajo la influencia de [[Nergaoul]] a través de [[Spren\|spren]] oscuros.[1] Turash se mostró receloso ante la orden de Odium de seguir a un humano en combate, lo que provocó que éste lo reprendiese enérgicamente con la amenaza de matarlo definitivamente.[2] Es de suponer que Turash formaba parte de un grupo de Fusionados que se mencionó que estaban presentes junto a Odium y Venli cuando [[Dalinar Kholin]] juró el [[Orden de los Forjadores de Vínculos\|Tercer Ideal]] de los [[Forjadores de Vínculos]].[3]

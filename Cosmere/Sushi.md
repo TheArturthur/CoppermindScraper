@@ -1,17 +1,18 @@
-|**Sushi**|
+---
+url: "https://es.coppermind.net/wiki/Sushi"
+---
+|**Sushi **||
 |-|-|
-|**Profession**|DDF pilots|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Piloto de la FDD|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Escuadrón]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Sunreach\|Sunreach]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Solar]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-Callsign **Sushi** is a member of [[Nightmare Flight\|Nightmare Flight]], along with [[Nose\|Nose]], [[Bog\|Bog]], [[Nord\|Nord]], [[Jager\|Jager]], and [[Tunestone\|Tunestone]].
-As part of their training, Skyward Flight were paired with Nightmare Flight for a routine debris tagging mission, during which they are attacked by the [[Varvax\|Krell]]. Sushi, and flightmate Nord, were assigned to accompany [[Jorgen\|Jorgen]] during the tagging exercise.
-Later, Nightmare Flight participated in the Second Battle of Alta.
+Identificador **Sushi** es miembro del Escuadrón Pesadilla, junto con [[Napia]], [[Lodazal]], [[Nord]], [[Jager]] y [[Afinadora]].[1][2]
 
+Como parte de su entrenamiento, el Escuadrón Cielo fue emparejado con el Escuadrón Pesadilla para una misión rutinaria de etiquetado de escombros, durante la cual son atacados por los [[Varvax\|krell]]. Sushi, y su compañero de vuelo Nord, fueron asignados para acompañar a [[Jorgen]] durante el ejercicio de etiquetado.[1]
 
-
-
-https://coppermind.net/wiki/Sushi
+Más tarde, el Escuadrón Pesadilla participó en la Segunda Batalla de Alta.[3]

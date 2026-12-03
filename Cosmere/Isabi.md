@@ -1,33 +1,30 @@
-|**Isabi**|
+---
+url: "https://es.coppermind.net/wiki/Isabi"
+---
+|**Isabi **||
 |-|-|
-|**Profession**|Scholar|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|Erudita|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Isabi** is a young scholar on [[Roshar\|Roshar]].
+**Isabi** es una joven erudita de [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Isabi es una de las más jóvenes del equipo de eruditos y [[Fervoroso\|fervorosos]] de [[Navani]] en [[Urithiru]]. Es de estatura baja y aparenta su edad. Navani la ve como una joven.[2][3] Es de mente curiosa.[4]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Isabi is one of the younger members of [[Navani\|Navani's]] team of scholars and [[Ardent\|ardents]] in [[Urithiru\|Urithiru]]. She is small in stature and looks her age; Navani thinks of her as a "girl". She has a curious mind.
+Isabi sabe usar una [[Vinculacañas\|vinculacañas]], y por lo tanto puede leer y escribir en [[Escritura femenina\|escritura femenina]]. Se ha formado en ingeniería y en el método científico.[2] A pesar de su juventud, [[Falilar]] y Navani parecen confiar en ella plenamente.[3]
 
-## Attributes and Abilities
-Isabi is able to use a [[Spanreed\|spanreed]], and can therefore read and write in [[Women's script\|women's script]]. She has received some training in engineering and the scientific method. Despite her youth, Isabi seems to have the full trust of [[Falilar\|Falilar]] and Navani.
+## Historia
 
-## History
-Isabi's early history is unknown, but she presumably moved to Urithiru at some point after the [[Battle of Narak\|Battle of Narak]]. She is the daughter of an unspecified [[Windrunner\|Windrunner]].
-She became apprenticed to Falilar as a scholar. In 1175, Falilar worked with Isabi on a method to triangulate the location of a spanreed by placing the board on a scale to measure the very slight weight changes related to an inherent decay that affects a [[/wiki/Fabrial#Conjoiners]] weight when it is in use. Isabi was tasked with monitoring a mysterious spanreed that an unknown entity was using to contact Navani, and alerted Falilar and Navani when a message was coming in. Isabi helped Falilar set up the measuring system while Navani was using the spanreed, and helped set it up again as the team rushed to a different location to take additional measurements. The experiment confirmed that the messages were coming from inside the tower; Navani suspected that the sender was a [[Spren\|spren]].
-After deliberately losing her half of the mystery spanreed, Navani waited to see if the spren would send another ruby. When [[Dabbid\|Dabbid]] showed up with a replacement, Navani intended to interrogate him, and asked Isabi to contact [[Kalami\|Kalami]] to assist her. As she sent the message, however, Isabi received news of the explosion caused by [[Talnah\|Talnah]] and [[Nem\|Nem]] experimenting with the [[Black sphere\|black sphere]] that [[Gavilar\|Gavilar]] gave to [[Szeth\|Szeth]].
-Navani eventually confirmed that she was corresponding with the [[Sibling\|Sibling]]. Isabi was with the group of scholars that accompanied Navani as she followed the Sibling's direction to a sapphire that, when infused, erected a magical barrier around the Sibling's [[/wiki/Sibling#Crystal Pillar]]. This prevented [[Raboniel\|Raboniel]] from infusing the pillar with [[Voidlight\|Voidlight]] to corrupt the spren.
+Probablemente se mudase a Urithiru en algún momento tras la [[Batalla de Narak\|batalla de Narak]], pero no se conoce nada de su vida antes de ese momento. Es hija de un [[Corredor del Viento]] sin nombrar.[2]
 
+Isabi se hizo aprendiz de erudita de Falilar. En el 1175, Falilar trabaja con ella en un método para triangular la posición de una vinculacañas, que funciona colocando la tabla en una balanza para medir la pequeña pérdida de peso que ocurre cuando un [[Fabrial\|fabrial parejo]] se está usando.[2] Se le asigna la tarea de vigilar una vinculacañas misteriosa que una entidad desconocida usa para ponerse en contacto con Navani, y avisa a Falilar y a la brillante cuando llega un mensaje.[1] Isabi ayuda a su maestro a montar el sistema de medida en varios sitios mientras que Navani usa la vinculacañas. El experimento confirma que los mensajes provienen del interior de la torre, y Navani sospecha que el emisor es un [[Spren\|spren]].[2]
 
+Tras extraviar intencionadamente su mitad de la vinculacañas misteriosa, Navani espera para ver si el spren le hace llegar otro rubí. Cuando [[Dabbid]] aparece con uno nuevo, Navani le intenta interrogar, y pide a Isabi que hable con [[Kalami]] para ayudarla. Sin embargo, cuando va a mandar el mensaje, Isabi se entera de la explosión que ocurre cuando [[Talnah]] y [[Nem]] realizan experimentos con la [[Esfera negra\|esfera negra]] que [[Gavilar]] le da a [[Szeth]].[3]
 
-https://coppermind.net/wiki/Isabi
+Finalmente Navani confirma que está hablando con [[El Hermano\|el Hermano]].[5] Isabi estaba en el grupo de eruditos que acompaña a Navani mientras siguen las indicaciones del Hermano hacia un zafiro que, al infundirlo, levanta una barrera mágica alrededor del [[El Hermano\|pilar de cristal]] del Hermano. Esto hace que [[Rabeniel]] no pueda infundirlo con [[Luz del vacío\|luz del vacío]] para corromper al spren.[4]

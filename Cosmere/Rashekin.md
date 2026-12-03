@@ -1,12 +1,12 @@
-|**Rashekin**|
+---
+url: "https://es.coppermind.net/wiki/Rashekin"
+---
+|**Rashekin **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Rashekin** is a city in the [[Elendel Basin\|Elendel Basin]] on [[Scadrial\|Scadrial]]. It is presumably named after [[Rashek\|Rashek]], the man who became the [[Lord Ruler\|Lord Ruler]]. It is overseen by either the most powerful local noble family or the most powerful religious body.
-It lies near a small river, on a railway that extends from [[Elendel\|Elendel]] northeast to the [[Faleast Range\|Faleast Range]]. It is considered to be outside of the direct influence of the government in Elendel, and was one of the cities where the [[Set\|Set]] maintained a compound for training new recruits.
+**Rashekin** es una ciudad en la [[Cuenca de Elendel]], en [[Scadrial]].[1] Llamada así presumiblemente en honor a [[Rashek]], el hombre que se convirtió en el [[Lord Legislador\|lord Legislador]].
 
-
-
-https://coppermind.net/wiki/Rashekin
+Se encuentra junto a un río pequeño, en una vía férrea[2] que va desde el noreste de [[Elendel]] a la [[Cordillera de Faleast\|cordillera de Faleast]].[1] Se considera que se encuentra fuera de la influencia directa del gobierno de Elendel, y era una de las ciudades donde [[El Grupo\|el Grupo]] mantenía un complejo para entrenar nuevos reclutas.[3]

@@ -1,46 +1,37 @@
-|**Alalan**|
+---
+url: "https://es.coppermind.net/wiki/Alalan"
+---
+|**Alalan **||
 |-|-|
-|**Children**|[[Adin\|Adin]]|
-|**Profession**|Potter|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Hijos **|[[Adin]]|
+|**Oficio **|Alfarero|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*You're going to go see what’s happening, aren’t you? In the atrium?*”
-\-Adin to his father[1]
+>“*Vas a ver qué está pasando, ¿verdad? ¿En el atrio? *”
+>\- Adin a su padre[1]
 
+**Alalan** es un alfarero de [[Urithiru]] en [[Roshar]]. Es el padre de [[Adin]].[2]
 
-**Alalan** is a potter in [[Urithiru\|Urithiru]] on [[Roshar\|Roshar]]. He is the father of [[Adin\|Adin]].
+## Apariencia y personalidad
 
-## Contents
+Alalan es un hombre [[Ojos oscuros\|ojos oscuros]] bajo y de pelo rizado. Es tranquilo, pero tiene un aire casi imperceptible de determinación y autoridad.[1] Es protector con su hijo y lo suficientemente valiente como para apoyar abiertamente a los Radiantes.[1][3]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Relationships. [[#Relationships]] 
+## Historia
 
-3. [[#Adin]] 
+Alalan llegó a [[Urithiru]] con su esposa y su hijo [[Adin]]. Trabajó como jornalero en la alfarería del maese [[Liganor]] en el mercado, y se formó como alfarero antes de trabajar allí. Trabajaba junto a [[Gub]], el otro jornalero, y también enseñaba a Adin los fundamentos de la alfarería.[1]  Cuando Adin se lesionó el tobillo, Alalan lo llevó a [[Kaladin]] para que lo revisara.[2]
 
+Durante la ocupación de [[Rabeniel]] en Urithiru, Alalan siguió trabajando con normalidad y atendiendo a los [[Cantor\|cantores]] que pasaban por allí, aconsejando a Adin que no los mirara. También ayudó a cuidar a los [[Caballeros Radiantes]] caídos y salió de su casa todas las noches en secreto por razones desconocidas. Cuando las cosas en el atrio comenzaron a gestarse antes de la pelea final de Kaladin con [[Lezian]], el maese Liganor entró en la alfarería para contárselo a Alalan y miró al hombre tranquilo en busca de aprobación antes de cerrar la tienda. Antes de que Liganor se marchara, le indicó a Alalan que siguiera haciendo ollas, ya que su suministro era escaso; sin embargo, Alalan abandonó la suya a medio terminar en el torno en cuanto el [[Ojos claros\|ojos claros]] se fue. Algunos comentarios y acciones inusuales de Alalan llevaron a Adin a deducir que había estado llevando el [[Glifo\|glifo]] *[[Shash (glifo)\|shash]]* en la frente en apoyo a los Caballeros Radiantes, y que sus salidas nocturnas estaban presumiblemente relacionadas con la vigilancia de los [[Potenciador\|potenciadores]]. Alalan permitió a regañadientes que su hijo le acompañara para comprobar la situación en la enfermería Radiante y en el atrio.[1]
 
-4 Notes. [[#Notes]] 
+Alalan tomó las armas contra los soldados de Lezian para proteger a los rebeldes heridos en el atrio. Resultó gravemente herido, pero sobrevivió al combate.[3]
 
+## Relaciones
 
-## Appearance and Personality
-Alalan is a short [[Darkeyed\|darkeyed]] man with curly hair. He is quiet but holds an almost imperceptible air of determination and authority. He is protective of his son and courageous enough to openly support the Radiants.
-
-## History
-Alalan came to [[Urithiru\|Urithiru]] with his wife and his son [[Adin\|Adin]]. He worked as a journeyman at Master [[Liganor\|Liganor's]] pottery shop in the marketplace, and was trained as a potter prior to his employment there. He worked alongside [[Gub\|Gub]], the other journeyman, and also taught Adin the basics of pottery. When Adin hurt his ankle, Alalan took him to [[Kaladin\|Kaladin]] to have it looked at.
-During [[Raboniel\|Raboniel's]] occupation of Urithiru, Alalan continued working as normal and deferred to passing [[Singers\|singers]], advising Adin not to glare at them. He also helped care for the fallen [[Knights Radiant\|Knights Radiant]] and left his home every night in secret for unknown reasons. When things in the atrium began brewing prior to Kaladin's final fight with [[Lezian\|Lezian]], Master Liganor entered the pottery shop to tell Alalan about it and looked to the calm man for approval before closing the shop. Before Liganor left, he instructed Alalan to keep making water pots, as their supply was low; however, Alalan abandoned his half-finished pot on the wheel as soon as the [[Lighteyes\|lighteyes]] was gone. A few unusual comments and actions from Alalan led Adin to deduce that he had been wearing the *[[Shash (glyph)\|shash]]* [[Glyph\|glyph]] on his forehead in support of the Knights Radiant, and that his nightly outings were presumably related to watching over the fallen [[Surgebinder\|Surgebinders]]. Alalan grudgingly allowed his son to accompany him to check on the situation in the Radiant infirmary and the atrium.
-Alalan took up arms against Lezian's soldiers to protect the wounded rebels in the atrium. He was seriously injured, but survived the fight.
-
-## Relationships
 ### Adin
->“*Men who make sloppy plates will be sloppy fighting Fused.*”
-\-Alalan to Adin[1]
 
+>“*Los hombres que hacen platos chapuceros serán unos chapuceros combatiendo a los Fusionados. *”
+>\- Alalan a Adin[1]
 
-[[Adin\|Adin]] is Alalan's son. Alalan teaches him pottery and knows about his "secret" desire to become a [[Windrunner\|Windrunner]]. He frequently has some piece of fatherly advice for Adin and directs him to act submissive around the [[Singers\|singers]] and [[Fused\|Fused]]. Through observing his father, Adin realizes that bravery can take many forms, and that Alalan only acts like nothing is out of the ordinary so he can bide his time and hide his plans for rebellion. He respects Alalan and thinks of him as a hero.
-
-
-
-https://coppermind.net/wiki/Alalan
+[[Adin]] es el hijo de Alalan. Alalan le enseña alfarería y conoce su deseo "secreto" de convertirse en [[Corredor del Viento]]. A menudo tiene algún consejo paternal para Adin y le indica que actúe con sumisión ante los [[Cantores\|cantores]] y [[Fusionado\|Fusionados]]. Observando a su padre, Adin se da cuenta de que la valentía puede adoptar muchas formas, y que Alalan sólo actúa como si no hubiera nada fuera de lo normal para poder esperar su momento y ocultar sus planes de rebelión. Respeta a Alalan y lo considera un héroe.[1]

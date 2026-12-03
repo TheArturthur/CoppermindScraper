@@ -1,32 +1,27 @@
-|**Droz**|
+---
+url: "https://es.coppermind.net/wiki/Droz"
+---
+|**Droz **||
 |-|-|
-|**Died**|*[[First Dreams\|First Dreams]]*, Jesach 1174|
-|**Profession**|Sailor|
-|**Nationality**|[[Liaforan\|Liaforan]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|*[[Primeros Sueños]]*, Jesach 1174[1]|
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Liafor\|de Liafor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Droz** is the helmsman of the ship *[[First Dreams\|First Dreams]]* on [[Roshar\|Roshar]].
+**Droz** es el timonel del barco *[[Primeros Sueños]]* en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Droz es [[Liaforano\|liaforano]]. Es larguirucho y su piel y ojos son marrones oscuros. Está interesado en la línea real de [[Kaza]] y su [[Sabio\|sabiduría]] sobre el [[Moldear almas\|moldeado de almas]], y entabla una conversación con ella antes de que lo ahuyente.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Droz is [[Liaforan\|Liaforan]]. He is lanky and has dark brown eyes and skin. He is curious about [[Kaza\|Kaza's]] royal lineage and her [[Soulcasting\|Soulcasting]] [[Savant\|savanthood]], and strikes up a conversation with her before she scares him away.
+Es un timonel de gran habilidad, ya que logra dirigir con éxito el *Primeros Sueños* a través de una tormenta furiosa.[1]
 
-## Attributes and Abilities
-He is a skilled helmsman, as he successfully steers the *First Dreams* through a raging storm.
+## Historia
 
-## History
-Droz accompanied his captain [[Vazrmeb\|Vazrmeb]] in pursuit of rumored hidden treasure on the island of [[Akinah\|Akinah]] in [[Aimia\|Aimia]]. He was eager to make the dangerous journey as he believed rumors that "generations" of [[Greatshell\|greatshells]] had left their [[Gemheart\|gemhearts]] on the island.
-*First Dreams* sailed north from [[Liafor\|Liafor]] with a mercenary crew and encountered an intense storm on the [[Aimian Sea\|Aimian Sea]] that abruptly ended near Akinah. Droz managed to keep the ship afloat, although some of the crew were swept overboard. He boarded one of the ship's dinghies in an attempt to reach the island, but he was poisoned and killed along with the rest of the crew by the ship's cook, a [[Dysian Aimian\|Dysian Aimian]] posing as a human.
+Droz acompañó a su capitán [[Vazrmeb]] en busca de un supuesto tesoro oculto en la isla de [[Akinah]] en [[Aimia]]. Está ansioso por emprender el peligroso viaje ya que creía los rumores de que "generaciones" de [[Grancaparazón\|grancaparazones]] habían dejado sus [[Gema corazón\|gemas corazón]] en la isla.[1]
 
-
-
-https://coppermind.net/wiki/Droz
+El *Primeros Sueños* navegó hacia el norte desde [[Liafor]] con una tripulación de mercenarios y se encontró con una intensa tormenta en el [[Mar de Aimia]] que terminó abruptamente cerca de Akinah.[1] Droz logró mantener el barco a flote, aunque algunos miembros de la tripulación fueron arrojados por la borda.[1] Abordó una de las balsas del barco en un intento de llegar a la isla, pero fue envenenado y asesinado junto con el resto de la tripulación por el cocinero del barco, un nativo [[Dysian aimiano\|dysian aimiano]] que se hací pasar por humano.[1]

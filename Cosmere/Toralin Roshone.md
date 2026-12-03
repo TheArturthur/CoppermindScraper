@@ -1,94 +1,91 @@
-|**Toralin Roshone**|
+---
+url: "https://es.coppermind.net/wiki/Toralin_Roshone"
+aliases:
+  - "Roshone"
+---
+|**Toralin Roshone **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Laral Roshone\|Laral Roshone]]|
-|**Children**|[[Rillir Roshone\|Rillir Roshone]]|
-|**Died**|Early 1175Killed by [[Moash\|Moash]]|
-|**Profession**|Citylord of Hearthstone|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Roshone_by_Marie_Seeberger.jpg]]||
+|**Familia **||
+|**Cónyuge **|[[Laral Roshone]][1]|
+|**Hijos **|[[Rillir Roshone]]|
+|**Fallecido **|Principios de 1175 Asesinado por [[Moash]][2]|
+|**Oficio **|Consistor de Piedralar|
+|**Residencia **|[[Piedralar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-Brightlord **Toralin Roshone** is a [[Lighteyes\|lighteyes]] in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. He is the citylord of [[Hearthstone\|Hearthstone]]. He is the father of [[Rillir Roshone\|Rillir Roshone]] and husband of [[Laral Roshone\|Laral Roshone]].
+El brillante señor **Toralin Roshone** es un [[Ojos claros\|ojos claros]] de [[Alezkar]], en [[Roshar]]. Es el consistor de [[Piedralar]]. Es el padre de [[Rillir Roshone]] y el marido de [[Laral Roshone]].
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+![[attachments/150px-Roshone_portrait.jpg|]] 
+Roshone es de mediana edad, con una barba corta y canosa y una expresión de enfado. Tiene ojos amarillo claro que parecen acusar a todo y a todos por su destierro. Lleva una espada y una [[Takama\|takama]], pero se ve demasiado viejo y flojo para ser un verdadero soldado, su peso augmenta en su tiempo en Piedralar.[3][4] Se viste pasado de moda y lleva un pie de madera en su pierna derecha.[5] Aunque se preocupa por el aspecto exterior de su mansión, hace pocas modificaciones en el interior.[6][1]
 
-3. [[#Kholinar and the Roshone Affair]] 
-3. [[#Citylord of Hearthstone]] 
-3. [[#After the Everstorm]] 
-3. [[#Occupation of Alethkar to Hearthstone Evacuation]] 
+Es vengativo hacia la familia de [[Kaladin]], y [[Dalinar Kholin]] lo considera un hombre mezquino.[7] En la época de la [[Verdadera Desolación]], parece que se ha ablandado, tal vez debido a un sentido de culpa.[5]
 
+## Atributos y habilidades
 
-4 Relationships. [[#Relationships]] 
+Roshone no tiene ninguna habilidad destacable u otro atributo aparte de ser un ojos claros menor con algunos contactos. Cuando vivía en Kholinar, era uno de los vasallos jurados del alto príncipe [[Torol Sadeas\|Sadeas]] y primo de hombres importantes cuyo apoyo era necesario para la familia Kholin por razones políticas.[7] Desde que fue exiliado a Piedralar, la influencia y riqueza de Roshone han disminuido considerablemente. Como consistor de un pueblo pequeño, Roshone no tiene resposabilidad de administración de ninguna tierra del alto príncipe siendo poco más que un primer punto de contacto para ojos claros de rangos superiores.[1]
 
-4. [[#Rillir]] 
-4. [[#Laral]] 
-4. [[#Lirin]] 
-4. [[#Kaladin]] 
+## Historia
 
+### Kholinar y el caso Roshone
 
-5 Notes. [[#Notes]] 
+Roshone era propietario de varias platerías en [[Kholinar]], y usaba sus conexiones con [[Elhokar Kholin]] para favorecer sus propios intereses. Se convirtió en un confidente de Elhokar, quien por entonces era el príncipe heredero de [[Alezkar]], que estaba a cargo de supervisar el país mientras su padre estaba en las [[Llanuras Quebradas]]. Roshone convenció al príncipe de arrestar a dos ancianos plateros [[Ojos oscuros\|ojos oscuros]], quiénes eran sus rivales comerciales y los abuelos de [[Moash]], bajo cargos falsos; murieron en prisión mientras esperaban el juicio. Al descubrir lo ocurrido, Dalinar quiso en un principio despojar a Roshone de su rango y riqueza, pero presiones políticas lo forzaron en su lugar a exiliar a Roshone a «algún lugar donde no pudiera hacer más daño».[7]
 
+### Consistor de Piedralar
 
-## Appearance and Personality
-For more images, see [[Toralin Roshone/Gallery\|/Gallery]].
- 
-Roshone is middle-aged, with a short, grey-streaked beard and an angry expression. He has light yellow eyes that seem to blame everyone and everything for his banishment. He wears a sword and a [[Takama\|takama]], but appears too old and flabby to be a true soldier, and his weight increases during his time in Hearthstone. He dresses out of fashion and wears a wooden foot on his right leg. Though he cares about the outward appearance of his manor, he makes few alterations inside.
-He is vindictive towards [[Kaladin\|Kaladin's]] family, and [[Dalinar Kholin\|Dalinar Kholin]] considers him a petty man. By the time of the [[True Desolation\|True Desolation]], he seems to soften--perhaps because of guilt.
+>“*Te amparaste en la ley, burlándote de mí, cirujano. Bueno, ahora la ley se vuelve contra ti. ¡Quédate con esas esferas! ¡La expresión de tu cara en este momento vale el precio de cada una de ellas!*”
+>\- Roshone a Lirin después de elegir a Tien para servir en el ejército[4]
 
-## Attributes and Abilities
-Roshone doesn't have any outstanding ability or attribute other than being a lesser lighteye with some connections. When he lived in Kholinar, Roshone was one of Highprince [[Torol Sadeas\|Sadeas']] sworn liegemen and cousin to important men whose support the Kholin family needed for political reasons. Since being exiled to Hearthstone, Roshone's influence and wealth are greatly diminished. As citylord of a small town, Roshone has no stewardship over any of the highprince's lands and is little more than a first point of contact for higher ranking lighteyes.
+Roshone fue enviado a Piedralar como castigo por la muerte de los abuelos de Moash a finales de 1166. Se convirtió en el nuevo consistor del pueblo, donde el anterior, llamado [[Wistiow]], había fallecido.[3] Desde el principio, sospechó que [[Lirin]] había robado esferas al consistor Wistiow. Trató mal a Lirin y su familia y, bajo la amenaza de perder el favor de Roshone, el resto de los habitantes del pueblo siguieron su ejemplo.[8] En medio de la presión social y económica ejercida sobre Lirin, Roshone lo invitó a cenar a su mansión una tarde con la esperanza de alcanzar un acuerdo para recuperar las esferas robadas. Aunque se produjo un debate entre Roshone y Lirin, este no le proporcionó un resultado satisfactorio.[6]
 
-## History
-### Kholinar and the Roshone Affair
-Roshone owned several silversmith shops in [[Kholinar\|Kholinar]], and used his connection with [[Elhokar Kholin\|Elhokar Kholin]] to further his own interests. He had become a confidant of Elhokar, who was then the crown-prince of [[Alethkar\|Alethkar]]--in charge of overseeing the country while his father was away at the [[Shattered Plains\|Shattered Plains]]. Roshone convinced the prince to arrest two elderly [[Darkeyed\|darkeyed]] silversmiths, his business rivals and [[Moash\|Moash's]] grandparents, on false charges; they died in prison awaiting trial. Upon discovering what had happened, Dalinar initially wanted to strip Roshone of his rank and wealth, but political pressures forced him to instead exile Roshone to "a place he couldn't do any more harm."
+Con el tiempo, Roshone y su hijo Rillir resultaron ambos gravemente heridos en una cacería de un [[Espinablanca\|espinablanca]]. Lirin, el cirujano de Piedralar, salvó la vida a Roshone pero no pudo ayudar a Rillir.[9] Después de la pérdida de su hijo y su pierna, Roshone se volvió un recluso y su aversión hacia Lirin aumentó.Al no tener heredero propio, planeó casarse él mismo con Laral, la hija del exconsistor Wistiow. Cuando el [[Brillante señor\|brillante señor]] [[Amaram]], un primo lejano de Roshone, pasó por el pueblo a reclutar durante el [[Llanto]] en 1168, Roshone se vengó de Lirin al decidir que [[Tien]] se uniría al ejército.[4]
 
-### Citylord of Hearthstone
->“*You hid behind the law, sneering at me, surgeon. Well, now it turns against you. Keep those spheres! The look on your face at this moment is worth the price of every one of them!*”
-\-Roshone to Lirin upon nominating Tien to serve in the army[4]
+En los años que siguieron, Roshone se casó con Laral, y su forma de tratar a Lirin y [[Hesina]] se suavizó. A medida que se hizo más mayor, dejó a Laral organizar la mayoría de los asuntos de la casa y el pueblo.[5][1]
 
-Roshone was shipped to Hearthstone as punishment for the deaths of Moash's grandparents in late 1166. He became the new citylord of the town, where the previous citylord, [[Wistiow\|Wistiow]], had died. From the very beginning, he suspected that [[Lirin\|Lirin]] stole spheres from Citylord Wistiow. He treated Lirin and his family badly, and, under threat of Roshone's bad graces, the rest of the townspeople followed suit. Amid the social and financial pressure placed on Lirin, Roshone invited the man to dine in his manor one evening, in hopes of cutting a deal to recover the stolen spheres. Though there was a debate between Roshone and Lirin, it didn't bring him a satisfying result.
-Eventually Roshone and his son Rillir were both badly injured on a [[Whitespine\|whitespine]] hunt. Lirin, Hearthstone's surgeon, saved Roshone's life but could not help Rillir. After the loss of his son and leg, Roshone became a recluse and his dislike for Lirin grew. With no heir of his own, he made plans to marry the daughter of former Citylord Wistiow, Laral, himself. When [[Brightlord\|Brightlord]] [[Amaram\|Amaram]], a distant cousin of Roshone, came through the town to recruit during the [[Weeping\|Weeping]] of 1168, Roshone took his revenge by deciding that [[Tien\|Tien]] would join the army.
-In the years that followed Roshone married Laral, and his treatment of Lirin and [[Hesina\|Hesina]] softened. As the man aged, he gave way to Laral to manage most of the house and town's affairs.
+![[attachments/300px-Punch_Out_by_Marie_Seeberger.jpg|<<Kaladin\|Kaladin>> dándole un puñetazo a Roshone]] 
 
-  <<Kaladin\|Kaladin>> punching Roshone
-### After the Everstorm
-Roshone's manor survived the [[Everstorm\|Everstorm]] with minimal damage, and he sheltered the village in it. The parlor became a surgeon's triage room, with mats laid out on the floor bearing wounded. When Kaladin arrived to their manor bearing a slave brand, Roshone's first instinct was to bully him, but after a punch to his face and a display of Kaladin's [[Shardblade\|Shardblade]], he relented. The revelation that the True Desolation had arrived caused Roshone to sink further, and Kaladin was unable to encourage him before Laral took command of the situation and he retreated to his room.
+### Después de la tormenta eterna
 
-### Occupation of Alethkar to Hearthstone Evacuation
-Under the rule of the [[Singers\|singers]] and The [[Fused\|Fused]], all lighteyes were made equal to darkeyes. Roshone was reduced to menial work and drinking. He and his wife Laral were part of [[Lirin\|Lirin's]] mission to smuggle in The [[Dieno\|Mink]], and Roshone provided the distraction on cue- engaging in drunken antics to distract the singer guards, who were particularly fond of watching a former brightlord who owned them or their likes reduced to a drunkard and a worker.
+La mansión de Roshone sobrevivió a la [[Tormenta eterna\|tormenta eterna]] con pocos daños, y este dio refugio en su interior a la aldea. La sala de recepción se convirtió en una sala de triaje de cirujano, con alfombras en el suelo que acogían a los heridos.[5] Cuando Kaladin llegó a la mansión portando una marca de esclavo, el primer instinto de Roshone fue intimidarlo, pero tras un puñetazo en la cara y una demostración de su [[Hoja esquirlada\|hoja esquirlada]], Roshone se rinde. La revelación de que la Verdadera Desolación había llegado hizo que Roshone se hundiese aún más, y Kaladin fue incapaz de consolarlo antes de que Laral tomase el control de la situación y este se retirase a su habitación.[1]
 
-## Relationships
+### Ocupación de Alezkar y evacuación de Piedralar
+
+Bajo el dominio de los [[Cantor\|cantores]] y los [[Fusionado\|Fusionados]], todos los ojos claros fueron rebajados al mismo nivel que los ojos oscuros. Roshone fue relegado a trabajos insignificantes y a beber. Él y su esposa Laral fueron parte de la misión de [[Lirin]] para introducir clandestinamente a [[Dieno\|El Visón]], y Roshone proporcionó la distracción en la señal, comportándose como un borracho para distraer a los guardias cantores, quienes disfrutaban ver a un antiguo brillante señor, que había sido propietario de ellos o de sus semejantes, reducido a un borracho y trabajador.[10]
+
+## Relaciones
+
 ### Rillir
-After Roshone's own political failures, he did what he could to secure his only son's future--arranging for Rillir to marry former Citylord Wistiow's daughter, Laral. Disappointed by his father's dark mood after their relocation to Hearthstone, Rillir convinced his father to go on a hunt for entertainment, which ended with an accident and Rillir's death. While the boy was mortally wounded, Roshone demanded that the surgeon save Rillir before tending his own life-threatening wounds.
+
+Tras sus propios fracasos políticos, Roshone hizo cuanto pudo para asegurar el futuro de su único hijo al concertar que Rillir se casara con Laral, la hija del antiguo consistor Wistiow. Decepcionado por el sombrío estado de ánimo de su padre tras el traslado de ambos a Piedralar, Rillir convenció a su progenitor para ir de caza en busca de entretenimiento, lo que concluyó con un accidente y la muerte de Rillir. Mientras el muchacho yacía herido de muerte, Roshone exigió que el cirujano salvase a Rillir antes de atender sus propias heridas, que ponían en peligro su vida.[9]
 
 ### Laral
-  Roshone and <<Laral\|Laral>>
-When Roshone was been given authority over Hearthstone, including possession of the mansion and surrounding lands, Highprince Sadeas gave Laral a dowry in compensation. Because of this, Roshone saw the need of marrying her into her family. She was originally engaged to his son, Rillir, but after his death in a hunting accident, this engagement was made to Roshone himself.
-By the time of the True Desolation, Laral and Roshone had been married for several years. She claims satisfaction with the agreement and even defends him before Kaladin when he spoke ill of her husband. She seems to have used the marriage to become politically engaged and has strong loyalty from their soldiers.
+
+![[attachments/250px-Roshone_and_Laral_by_Marie_Seeberger.jpg|Roshone y <<Laral\|Laral>>]] 
+Cuando a Roshone se le concedió autoridad sobre Piedralar, incluyendo la posesión de la mansión y las tierras circundantes, el alto príncipe Sadeas dio a Laral una dote en compensación. Debido a esto, Roshone vio la necesidad de casarla en su familia.[6] Originalmente estaba prometida con su hijo, Rillir, pero tras la muerte de este en un accidente de caza, dicho compromiso pasó a ser con el propio Roshone.[4]
+
+Por el tiempo de la Verdadera Desolación, Laral y Roshone llevaban casados varios años. Ella afirma estar satisfecha con el acuerdo y incluso lo defiende ante Kaladin cuando este habla mal de su esposo. Ella parece haber usado el matrimonio para involucrarse políticamente y cuenta con una fuerte lealtad de sus soldados.[1]
 
 ### Lirin
->“*You're the one who let old Wistiow die. In a way, it's your fault I'm in this pitiful, miserable quarter of the kingdom.*”
-\-Roshone to Lirin when they meet in Hearthstone[3]
 
+>“*Tú eres el que dejó morir al viejo Wistiow. En cierto modo, es culpa tuya que yo esté en este miserable rincón del reino. *”
+>\- Roshone a Lirin cuando se conocen en Piedralar[3]
 
-Roshone and Lirin have had a complicated relationship since they met. When Lirin welcomed their new brightlord, Roshone's reply was to blame him for letting Wistiow die. Their relationship worsened when he found that Lirin had a goblet full of spheres, claiming that it was a gift from Wistiow before his death. Roshone made it public that he believed Lirin had stolen them. This changed the relationship between Lirin and the town, and the townspeople simply stopped their donations, all at a word from Roshone. Further pressure from Roshone to recover the spheres was unsuccessful, though Roshone believed that he would eventually win.
-After a hunting accident, Lirin was able to preserve Roshone's life at the cost of his leg, but the surgeon was unable to save Roshone's son, Rillir, despite the citylord's protests. This sealed the bad relationship between them, and it culminated in Roshone choosing Tien to go to war and Kaladin following to protect him. With this, Lirin lost both his sons in one day by Roshone's doing.
-Years later, after the Everstorm came, Kaladin returned to Hearthstone and found that Lirin and Roshone had a better relationship, probably because of Roshone's guilt.
+Roshone y Lirin mantuvieron una relación complicada desde que se conocieron. Cuando Lirin dio la bienvenida a su nuevo brillante señor, la respuesta de Roshone fue acusarlo por dejar morir a Wistiow.[3] Su relación empeora cuando descubre que Lirin tenía un cáliz lleno de esferas, declarando que eran un regalo de Wistiow antes de su muerte. Roshone hizo público que creía que Lirin las había robado.[8] Esto cambió la relación entre Lirin y el pueblo, y los lugareños simplemente cesaron sus donaciones, todo por la palabra de Roshone. La presión posterior de Roshone para recuperar las esferas no dio resultado, aunque él confiaba en que terminaría venciendo.[8]
+
+Tras un accidente de caza, Lirin pudo preservar la vida de Roshone a cambio de su pierna, pero el cirujano fue incapaz de salvar al hijo de Roshone, Rillir, a pesar de las protestas del consistor. Esto selló la mala relación entre ambos, lo que culminó en que Roshone eligiera a Tien para ir a la guerra y en que Kaladin lo siguiera para protegerlo. Con esto, Lirin perdió a sus dos hijos en un solo día por acción de Roshone. [4]
+
+Años después, cuando la tormenta eterna pasó, Kaladin volvió a Piedralar y encontró que Lirin y Roshone tenían una mejor relación, probablemente debido al sentido de culpa de Roshone.[5]
 
 ### Kaladin
-[[Kaladin\|Kaladin]] was deeply influenced by Roshone in many ways, including his negative views on lighteyes. Kaladin's life changed after he met Roshone. His family was cornered to eating low cost food and were alienated from the townpeople. As Roshone and Lirin's relationship worsen, so did Kaladin's life, ending in him going after Tien to Amaram's army. Another collateral damage for Kaladin was losing [[Laral\|Laral]], both as friend and as possible love interest. After Roshone's arrival, he decided she would be married into his family.
-Kaladin finally makes peace with Roshone after the Everstorm, when he returns to Hearthstone. Though he wants revenge and punches him at their reunion, Kaladin then puts Roshone's petty actions into perspective and determines to forgive the citylord to some degree. He recognizes he doesn't have any passion on abusing him and prompts him to be a good leader to his town in time of need.
 
+[[Kaladin]] estuvo profundamente influenciado por Roshone de muchas maneras, incluidas sus opiniones negativas sobre los ojos claros.[11] La vida de Kaladin cambió tras conocer a Roshone. Su familia se vio abocada a consumir alimentos de bajo coste y fue marginada por los lugareños.[6] A medida que la relación entre Roshone y Lirin empeoraba, la vida de Kaladin también decayó, lo que culminó en su marcha tras Tien al ejército de Amaram.[4] Otro daño colateral para Kaladin fue la pérdida de [[Laral]], tanto como amiga como posible interés amoroso. Tras la llegada de Roshone, este dispuso que ella se casara con un miembro de su familia.[6]
 
-
-https://coppermind.net/wiki/Toralin_Roshone
+Kaladin acaba reconciliándose con Roshone tras la tormenta eterna, a su regreso a Piedralar. Aunque desea vengarse y lo golpea en su reencuentro, Kaladin sitúa entonces las mezquinas acciones de Roshone en perspectiva y decide perdonar al consistor hasta cierto punto. Reconoce que no siente ningún deseo de maltratarlo y lo anima a ser un buen líder para su pueblo en un momento de necesidad.[1]

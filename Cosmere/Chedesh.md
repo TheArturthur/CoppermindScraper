@@ -1,15 +1,17 @@
-|**Chedesh**|
+---
+url: "https://es.coppermind.net/wiki/Chedesh"
+---
+|**Chedesh **||
 |-|-|
-|**World**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Nalthis]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Chedesh** was a nation on ancient [[Nalthis\|Nalthis]], which had a large empire.
+**Chedesh** era una nación de la antigua [[Nalthis]], que poseía un gran imperio.[1]
 
-## Legacy
-The people of Chedesh are described as having dominated the world in their age. However, their writings are sparse, and they have long faded away in the present day, though [[Hoid\|Hoid]] says their memory remains.
-The Chedesh people are credited with discovering the tropical, jungle region that would later be [[Hallandren\|Hallandren]], along with the [[Tears of Edgli\|Tears of Edgli]], though the [[Pahn Kahl\|Pahn Kahl]] are originally native to the region. [[Vo\|Vo]] was on a Chedesh ship, and [[Returned\|Returned]] along the coast of Hallandren. The people of that ship found a kingdom, which they name Hanald, on the beach that [[T'Telir\|T'Telir]] is located. Hanald is eventually renamed to Hallandren, its modern name.
-The people of Chedesh travel the [[Bright Sea\|Bright Sea]] from the east, opposite from [[Hallandren\|Hallandren]], which is a similar description as to where [[Tedradel\|Tedradel]] is from, so Tedradel could be where Chedesh was originally.
+## Legado
 
+Se dice que el pueblo de Chedesh dominaba el mundo en aquella época. Sin embargo, sus escritos son escasos, y hace tiempo que desaparecieron en la actualidad, aunque [[Hoid]] dice que su memoria permanece.[1]
 
+Se atribuye al pueblo chedesh el descubrimiento de la región tropical y selvática que más tarde sería [[Hallandren]], junto con las [[Lágrimas de Edgli\|lágrimas de Edgli]],[1] aunque los [[Pahn Kahl\|pahn kahl]] son originarios de la región. [[Vo]] estaba en un barco de Chedesh, y [[Retornado\|Retornó]] en la costa de Hallandren. La gente de ese barco encontró un reino, al que llamaron Hanald, en la playa en la que se encuentra [[T'Telir]]. Hanald es renombrado con el tiempo a Hallandren, su nombre moderno.
 
-https://coppermind.net/wiki/Chedesh
+La gente de Chedesh viaja por el [[Mar Brillante\|mar Brillante]] desde el este, frente a [[Hallandren]], que es una descripción similar a la de donde es [[Tedradel]], por lo que este podría ser de donde esta región estaba originalmente.

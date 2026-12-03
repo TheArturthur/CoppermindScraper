@@ -1,12 +1,12 @@
-|**Holiqqil**|
+---
+url: "https://es.coppermind.net/wiki/Holiqqil"
+---
+|**Holiqqil **||
 |-|-|
-|**Nation**|[[Emul\|Emul]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Emul]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Holiqqil** is a town in northern [[Emul\|Emul]] on [[Roshar\|Roshar]], located slightly south of [[Azir\|Azir]] and west of [[Urithiru\|Urithiru]], and lies along a river that eventually flows into the river that forms part of Emul's border with Azir.
-In mid-1175, the town was under [[Coalition of monarchs\|coalition]] control, rather than [[Voidbringer\|Voidbringer]] control.
+**Holiqqil** es una población del norte de [[Emul]] en [[Roshar]], situada ligeramente al sur de [[Azir]] y al oeste de [[Urithiru]] y se encuentra a lo largo de un afluente que desemboca en el río que forma parte de la frontera de Emul con Azir.[1]
 
-
-
-https://coppermind.net/wiki/Holiqqil
+A mediados de 1175, la ciudad estaba bajo el control de la [[Coalición de monarcas\|coalición]], en vez de bajo el control de los [[Portadores del Vacío]].[1]

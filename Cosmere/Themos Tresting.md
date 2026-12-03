@@ -1,28 +1,31 @@
-|**Themos Tresting**|
+---
+url: "https://es.coppermind.net/wiki/Themos_Tresting"
+---
+|**Themos Tresting **||
 |-|-|
-||
-|**Died**|1022 [[Final Empire\|FE]]|
-|**Residence**|[[Tresting plantation\|Tresting plantation]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|![[attachments/200px-Final_Empire_Opening_Scene.jpg]]||
+|**Fallecido **|1022 [[Imperio Final\|IF]]|
+|**Residencia **|[[Plantación Tresting]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-Lord **Themos Tresting** is a [[Noble\|noble]] on [[Scadrial\|Scadrial]].
+Lord **Themos Tresting**[1] era un [[Noble\|noble]] en [[Scadrial]].
 
-## Attributes and Abilities
-Tresting is the master of a [[Tresting plantation\|plantation]] in the [[Central Dominance\|Central Dominance]], northwest of [[Luthadel\|Luthadel]]. His staff at the plantation includes other lords and at least two minor [[Obligator\|obligators]], as well as a number of taskmasters and over two dozen soldiers. His plantation is manned by a workforce of several hundred [[Skaa\|skaa]].
-He is described as efficient and productive. He keeps his skaa in line with the whips of the taskmasters and the threat of having whole families executed. Some skaa did try running away shortly after he inherited the land from his father, but the slaughter of their families discouraged any further departures.
-Tresting is a law-abiding noble, although he gets chills at the thought of the [[Canton of Inquisition\|Canton of Inquisition]] investigating his operations. He likes to "dally" with skaa women periodically, but culls those he chooses within a few weeks to avoid any mishaps. He had heard stories of the [[Steel Inquisitors\|Steel Inquisitors]], and he has no desire to meet one.
+## Historia
 
- 
-Tresting purchased a fine suit and vest from the [[Luthadel\|capital]] and had it shipped out on the canals. He is concerned with being able to present himself well; however, he also keeps a "mundane" pantry, indicating a thrifty nature.
+Tresting era el dueño de una [[Plantación Tresting\|plantación]] en el [[Dominio Central]] al noroeste de [[Luthadel]].Su personal en la plantación incluía a otros lores y al menos dos [[Obligador\|obligadores]] menores, así como también varios capataces y más de dos docenas de soldados. En su plantación había una fuerza laboral de varios cientos de [[Skaa\|skaa]].[2]
 
-## History
-Lord Tresting briefly entertained [[Straff Venture\|Straff Venture's]] personal obligator at his plantation manor, and was promised a favorable report in Tresting's upcoming contract with [[House Venture\|House Venture]]. He was distracted from his guest by a [[Skaa\|Kelsier]] in the fields staring at him and smiling, but when he called for taskmaster [[Kurdon\|Kurdon]] to take care of the problem, the offending skaa had vanished.
-This minor event did not deter him from choosing [[Jess (Scadrial)\|Jess's]] daughter as his reward for a successful day of business, and that choice became his undoing. [[Kelsier\|Kelsier]] took the opportunity to kill the entire noble population of the manor and burn the building to the ground. He killed Tresting with two knives to the chest.
-Kelsier subsequently led the skaa on the plantation to freedom.
+Fue descrito como eficiente y productivo. Tresting mantenía a los skaa bajo control con los látigos de los capataces y la amenaza de ejecutar a familias enteras. Algunos skaa intentaron huir poco después de que heredara las tierras de su padre, pero el sacrificio de sus familias desalentó cualquier huida posterior.[2]
 
+Tresting era un noble respetuoso con la ley, aunque le daba escalofríos pensar en que el [[Cantón de la Inquisición]] investigase sus operaciones. A él le gustaba "coquetear" con mujeres skaa periódicamente, pero eliminaba a aquellas que elegía en unas pocas semanas para evitar cualquier problema. Había escuchado historias de los [[Inquisidor de acero\|inquisidores de acero]], y no tenía intención de encontrarse con uno.[2]
 
+![[attachments/379px-Lord_Tresting_by_Kelly_Mai.jpg|]] 
+Tresting compró un traje y un chaleco buenos de la [[Luthadel\|capital]] y los hizo enviar por los canales. Se preocupa por tener buena apariencia; sin embargo, también mantiene una despensa "vulgar", lo que indica una naturaleza ahorrativa.[2]
 
-https://coppermind.net/wiki/Themos_Tresting
+## Eventos
+
+Lord Tresting recibió brevemente al obligador personal de [[Straff Venture]] en su mansión de la plantación, y se le prometió un informe favorable en el próximo contrato de Tresting con la [[Casa Venture]]. Tresting fue distraído de su invitado por un skaa en los campos que lo miraba y sonreía, y cuando llamó al capataz [[Kurdon]] para que se encargara del problema, el ofensivo skaa había desaparecido.[2]
+
+Este acontecimiento sin importancia no lo disuadió de elegir a la hija de [[Jess]] como su recompensa por un exitoso día de negocios, y esa elección se convirtió en su perdición. [[Kelsier]] aprovechó la oportunidad para matar a toda la población noble de la mansión y quemar el edificio hasta los cimientos.[2]

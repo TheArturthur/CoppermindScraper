@@ -1,14 +1,14 @@
-|**Dakhnah**|
+---
+url: "https://es.coppermind.net/wiki/Dakhnah"
+---
+|**Dakhnah **||
 |-|-|
-|**Profession**|Scribe|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|Escriba|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Dakhnah** is a [[Lighteyed\|lighteyed]] scribe living in [[Urithiru\|Urithiru]] on [[Roshar\|Roshar]]. She is the daughter of a general and once courted [[Adolin\|Adolin]]; Adolin considers her as a potential date for [[Kaladin\|Kaladin]].
-Dakhnah is a young woman with a curvy figure and dark skin. She wears lip paint and a tight [[Havah\|havah]], and she doesn't consider it out of place to visit a primarily [[Darkeyed\|darkeyed]] bar such as [[Jez's Duty\|Jez's Duty]], which she and a friend visit on the day of [[Jor\|Jor]] and [[Kryst\|Kryst's]] wedding party. Having scribed for her father during war meetings since the age of fourteen, she loves to talk war strategy.
+**Dakhnah** es una escriba [[Ojos claros\|ojos claros]] que vive en [[Urithiru]], en [[Roshar]]. Es la hija de un general y una vez cortejó a [[Adolin]]; Adolin la considera como una posible cita para [[Kaladin]].[1]
 
-
-
-https://coppermind.net/wiki/Dakhnah
+Dakhnah es una mujer joven de figura curvilínea y piel oscura. Lleva los labios pintados y un apretado [[Havah\|havah]], y no considera fuera de lugar visitar un bar principalmente [[Ojos oscuros\|ojos oscuros]] como [[El Deber de Jez]], que ella y un amigo visitan el día de la fiesta de bodas de [[Jor]] y [[Kryst]]. Al haber escrito para su padre durante las reuniones de guerra desde los catorce años, le encanta hablar de estrategia de guerra.[1]

@@ -1,15 +1,16 @@
-|**Augustin Tekiel**|
+---
+url: "https://es.coppermind.net/wiki/Augustin_Tekiel"
+---
+|**Augustin Tekiel **||
 |-|-|
-|**Family**|[[House Tekiel\|House Tekiel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Familia **|[[Casa Tekiel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Lord **Augustin Tekiel** is a prominent member of [[House Tekiel\|House Tekiel]] on [[Scadrial\|Scadrial]].
-Augustin Tekiel began a smuggling operation in order to avoid taxes on [[Aluminum\|aluminum]]. He claimed aluminum was other goods, such as wool, with the help of railway workers. This scam was successful and profitable for around two years. However, [[Miles Dagouter\|Miles Dagouter]] and his crew of thieves, the [[Vanishers\|Vanishers]], somehow discovered Tekiel's fraud, possibly on the advice of the [[Set\|Set]]. Miles and his Vanishers robbed a train carrying one of these fraudulent shipments in order to get enough aluminum for their weapons and to finance themselves.
-Augustin Tekiel feared that if he drew too much attention to the theft, his criminal activity would be discovered. As a result, he waited three months before he began to make a commotion about the robbery. He wrote a public letter slamming the city constables as incompetent because they had failed to stop the crime or recover his goods. The letter was printed in several broadsheets, likely including the [[Elendel Daily\|Elendel Daily]].
-Lord [[Waxillium Ladrian\|Waxillium Ladrian]] uncovered this crime via logical deduction while studying the Vanisher robberies.
+Lord **Augustin Tekiel** es un destacado miembro de la [[Casa Tekiel]] en [[Scadrial]].[1]
 
+Augustin Tekiel inició una operación de contrabando para evitar los impuestos sobre el [[Aluminio\|aluminio]].[1] Afirmó que el aluminio era otras mercancías, como lana, con la ayuda de trabajadores del ferrocarril. Esta estafa tuvo éxito y fue rentable durante unos dos años. Sin embargo, [[Miles Dagouter]] y su banda de ladrones, los [[Desvanecedores]], descubrieron de algún modo el fraude de Tekiel, posiblemente por consejo de [[El Grupo\|el Grupo]]. Miles y sus Desvanecedores asaltaron un tren que transportaba uno de estos envíos fraudulentos para conseguir suficiente aluminio para sus armas y financiarse.
 
+Augustin Tekiel temía que si llamaba demasiado la atención sobre el robo, se descubriría su actividad delictiva.[1] Como resultado, esperó tres meses antes de empezar a hacer un revuelo sobre el tema. Escribió una carta pública en la que tachaba de incompetentes a los alguaciles de la ciudad porque no habían conseguido detener el delito ni recuperar sus bienes. La carta se publicó en varios periódicos, probablemente en el [[El Diario de Elendel]].
 
-https://coppermind.net/wiki/Augustin_Tekiel
+Lord [[Waxillium Ladrian]] descubrió este crimen a través de la deducción lógica mientras estudiaba los robos de los Desvanecedores.[1]

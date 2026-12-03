@@ -1,17 +1,16 @@
-|**Aramine**|
+---
+url: "https://es.coppermind.net/wiki/Aramine"
+---
+|**Aramine **||
 |-|-|
-|**Profession**|Professor|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Oficio **|Profesor|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*Be firm. Control your surroundings.*”
-\-Professor Aramine[1]
+>“*Sé firme. Controla tus inmediaciones.*”
+>\- Profesor Aramine[1]
 
-Professor **Aramine** is an instructor at [[Elendel University\|Elendel University]] on [[Scadrial\|Scadrial]].
-Professor Aramine likely taught on the subject of legal justice or criminal behavioristics. Lady [[Marasi Colms\|Marasi Colms]] was one of Aramine's students at the university, and often thought over quotes from Aramine and her other professors when she was nervous.
+El profesor **Aramine** es un profesor de la [[Universidad de Elendel]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Aramine
+El profesor Aramine probablemente enseñase materia relacionada con la justicia legal o comportamiento criminal.[1] Lady [[Marasi Colms]] fue una de sus alumnas en la universidad y a menudo pensaba en citas de Aramine y sus otro profesores cuando estaba nerviosa.

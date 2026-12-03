@@ -1,36 +1,28 @@
-|**Resi**|
+---
+url: "https://es.coppermind.net/wiki/Resi"
+---
+|**Resi **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Titles**|Brightlord, Royal Defender|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Títulos **|Brillante señor, defensor real|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
-[[Brightlord\|Brightlord]] **Resi** is a [[Shardbearer\|Shardbearer]] from [[Thanadal princedom\|Thanadal princedom]] in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]].
+El [[Brillante señor\|brillante señor]] **Resi** es un [[Portador de esquirlada\|portador de esquirlada]] del [[Principado Thanadal\|principado Thanadal]] en [[Alezkar]] en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Es un ojos claros y porta una [[Armadura esquirlada\|armadura esquirlada]] pintada de amarillo. Se hace referencia a él como el portador de esquirlada "estrella" de Thanadal, y se frustra bastante cuando pierde un duelo.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-He is lighteyed and his [[Shardplate\|Shardplate]] is painted yellow. He is referred to as Thanadal's "star" Shardbearer, and becomes quite frustrated when he loses a duel, even going so far as to kill innocent men just to deal a blow back. He is mentioned as being vengeful, stubborn and imposing.
+Ostenta el título de [[Defensor real\|defensor real]], un cargo tradicional que autoriza al portador a llevar un equipo completo de las esquirlas del [[Alto príncipe\|alto príncipe]] [[Thanadal]]. El defensor real es el único portador de esquirlada completo en el campamento de guerra de Thanadal. Es un duelista competente.[1]
 
-## Attributes and Abilities
-He holds the title of [[Royal Defender\|Royal Defender]], a traditional post entitling the bearer to a full set of [[Highprince\|Highprince]] [[Thanadal\|Thanadal's]] Shards. The Royal Defender is the only full Shardbearer in Thanadal's warcamp. He is a competent duelist. During his ambush on a Kholin caravan, he painted his Shardplate black, believing that he could maintain plausible deniability.
+## Historia
 
-## History
-In 1173, Adolin challenged Resi to a "friendly" duel after Thanadal had criticized [[Dalinar\|Dalinar]]. Despite the seemingly low stakes, the dueling arena was full of spectators due to the political implications of the bout. Resi favored [[Stonestance\|Stonestance]], but his relatively slow movements left him open to Adolin's counterattacks using [[Windstance\|Windstance]]. Adolin increased the pressure on Resi, forcing him to take a defensive posture. Resi became unnerved by Adolin's rapid blows, and attempted another heavy strike, but Adolin blocked it with his vambrace and destroyed Resi's thigh plate, leaving him immobile and ending the duel. Resi could be heard swearing audibly after losing.
-Feeling slighted, Resi sought a way to enact his revenge of Kholin. He conspired with Brightlady [[Ralanat\|Ralanat]], a Kholin noblewoman of the third dahn who also disliked the Kholin family. It seems that he paid her a sum of money as well as promising her revenge. Several weeks' travel outside of Kholinar, the caravan, lead by Ralanat, entered a ravine just inside the Thanadal princedom. There, Resi and his men were waiting. The soldiers assaulted the camp from both the east and the west side, while raining down arrows from above. Thanadal's men found initial successes, inflicting heavy casualties on the Kholin guards. Once the attack began, Brightlady Ralanat and her servant [[Zinden\|Zinden]] quickly gathered their possessions and fled to the north side of the ravine. Resi's men, having orders not to harm them, let the pair of them through.
-As the battle progressed however, the remaining Kholin troops formed a tight line and pushed their assailants back, turning the battle into their favor. Seeing this, Resi let out a battlecry and jumped from the ravine's southern edge, crashing into the Kholin line. He had no trouble decimating the soldiers. Using his Shardblade, he destroyed a small wooden wall keeping part of the ravine intact. As a result, an avalanche of stones destroyed the last defenders. Seeing the carnage that they had wrecked, Resi and his men immediately left.
-Resi was one of the many Shardbearers that guarded a meeting of the Highprinces after the [[Assassin in White\|Assassin in White's]] attempt on [[Dalinar\|Dalinar's]] life.
+En 1173, Adolin retó a Resi a batirse en un duelo "amistoso" después de que Thanadal criticase a [[Dalinar]]. Pese al aparente poco interés, la arena de duelos estaba llena de espectadores debido a las implicaciones políticas del combate. Resi optó por la [[Posturas Básicas\|postura de la piedra]], pero su movimientos relativamente lentos lo dejaron expuestos a los contraataques de Adolin, que empleó la [[Posturas Básicas\|postura del viento]]. Adolin aumentó la presión sobre Resi, forzándole a adoptar una posición defensiva. Los rápidos ataques de Adolin enervaron a Resi, quien intentó realizar otro golpe pesado, pero Adolin lo bloqueó con el brazal de su armadura y destruyó el quijote de la armadura de Resi, dejándolo inmóvil y poniendo fin al duelo. Se pudo escuchar a Resi jurando de forma audible tras su derrota.[1]
 
-
-
-https://coppermind.net/wiki/Resi
+Resi fue uno de los muchos portadores de esquirlada que guardaron un reunión de altos príncipes después del intento del [[Asesino de Blanco]] por acabar con la vida de [[Dalinar]].[2]

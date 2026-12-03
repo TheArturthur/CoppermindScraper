@@ -1,17 +1,17 @@
-|**Wells**|
+---
+url: "https://es.coppermind.net/wiki/Wells"
+---
+|**Wells **||
 |-|-|
-|**Profession**|Law enforcement|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Oficio **|Fuerzas de la ley|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-For the Final Empire-era soldier also known as Wells, see [[Wellen\|Wellen]].
-**Wells** is a constable of the [[Elendel\|Elendel]] constabulary on [[Scadrial\|Scadrial]].
-When [[Marasi\|Marasi]] and [[Javies\|Javies]] approached a senior captain about watching Governor [[Replar Innate\|Replar Innate's]] speech so that they could report back to [[Aradel\|Aradel]], the captain told Marasi that Wells could admit her to an area reserved for the press.
+**Wells** es un alguacil de las fuerzas de la ley de [[Elendel]] en [[Scadrial]].
 
-## Trivia
-Wells may be a cameo for Brandon's friend [[Dan Wells\|Dan Wells]], similar to [[Wellen\|Wellen]].
+Cuando [[Marasi]] y [[Javies]] se acercaron a un capitán de alto rango para solicitarle que les permitiese ver el discurso del gobernador [[Replar Innate]] para poder informar a [[Aradel]], el capitán le dijo a Marasi que Wells podría introducirla en un área reservada para la prensa.[1]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Wells
+- Wells podría ser un cameo del amigo de Brandon [[Dan Wells]], similar a [[Wellen]].

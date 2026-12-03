@@ -1,11 +1,10 @@
-|**Torriqqam**|
+---
+url: "https://es.coppermind.net/wiki/Torriqqam"
+---
+|**Torriqqam **||
 |-|-|
-|**Nation**|[[Tukar\|Tukar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Tukar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Torriqqam** is a town in northern [[Tukar\|Tukar]] on [[Roshar\|Roshar]]. It is southwest of [[Sesemalex Dar\|Sesemalex Dar]], and located on a river that flows north into a bay.
-
-
-
-https://coppermind.net/wiki/Torriqqam
+**Torriqqam** es una ciudad del norte de [[Tukar]] en [[Roshar]]. Está al suroeste de [[Sesemalex Dar]], situada en un río que desemboca al norte en una bahía.[1]

@@ -1,34 +1,30 @@
-|**Artmyrn**|
+---
+url: "https://es.coppermind.net/wiki/Artmyrn"
+---
+|**Artmyrn **||
 |-|-|
-|**Profession**|Book merchant|
-|**Residence**|[[Kharbranth\|Kharbranth]]|
-|**Ethnicity**|[[Thaylen\|Thaylen]]|
-|**Nationality**|[[Kharbranthian\|Kharbranthian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Mercader de libros|
+|**Residencia **|[[Kharbranth]]|
+|**Etnia **|[[De Thaylenah\|de Thaylenah]]|
+|**Nacionalidad **|[[De Kharbranth\|de Kharbranth]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Artmyrn** is a [[Thaylen\|Thaylen]] book merchant from [[Kharbranth\|Kharbranth]] on [[Roshar\|Roshar]].
+**Artmyrn** es un mercader de libros [[Thayleño\|thayleño]] de [[Kharbranth]], en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Artmyrn tiene sobrepeso y el pelo de color gris. Peina sus largas cejas thayleñas hacia atrás, sobre sus orejas. Él y su mujer visten ropa de buena calidad, aunque su chaleco apenas puede mantener su barriga.[1]
 
+Es amable con sus clientes, fundamentalmente como estrategia de venta. Habla con [[Shallan]] con un tono condescendiente.[1]
 
-## Appearance and Personality
-Artmyrn is overweight and has graying hair. He combs his long Thaylen eyebrows over his ears. He and his wife wear fine clothing, although his vest can barely contain his paunch.
-He is friendly towards his customers, primarily as a sales tactic. He speaks to [[Shallan\|Shallan]] with a condescending tone.
+## Atributos y habilidades
 
-## Attributes and Abilities
-Artmyrn recognizes Shallan as [[Veden\|Veden]] and speaks to her in her native tongue. Although he is a slick salesman, he is actually knowledgeable about the books he sells. Shallan suspects that Artmyrn is literate (unlike most men), but hides this ability from his customers since it would be considered crass in [[Vorin\|Vorin]] culture.
+Artmyrn identifica a Shallan como [[Veden\|veden]] y le habla en su lengua materna. Aunque es un vendedor hábil, está bien informado sobre los libros que vende. Shallan sospecha que Artmyrn sabe leer (a diferencia de la mayoría de hombres), pero que esconde su habilidad ante sus clientes ya que, en la cultura [[Vorin\|vorin]], se considera vulgar.[1]
 
-## History
-After Shallan's initial rejection by [[Jasnah Kholin\|Jasnah Kholin]] in [[Kharbranth\|Kharbranth]], she sought a bookstore that was open late hoping to buy some books that might impress Jasnah. [[Yalb\|Yalb]] asked around about the best bookstore in the area, and Shallan was not surprised to see that he recommended a Thaylen merchant. Shallan met Artmyrn and his wife in their rather elegant store, and was put off by their patronizing attitude. Shallan was already frustrated by her interactions with Jasnah, and had a testy exchange with Artmyrn about questioning her taste in books.
-Artmyrn was a bit taken aback, and his attitude became more candid. He and his wife brought Shallan some historical and philosophical books that interested her, such as *[[Eternathis\|Eternathis]]* and works by [[Placini\|Placini]] and [[Shauka-daughter-Hasweth\|Shauka-daughter-Hasweth]]. After he quoted Shallan a surprisingly high price, Yalb burst into the store claiming that he worked for [[Barmest\|Barmest]], a rival merchant. He called Artmyrn a swindler and claimed that Barmest could offer a large discount on similar books she had supposedly been looking at in his store. Shallan was surprised, but managed to play along. Artmyrn was incensed, but the ruse worked, as he cursed Barmest while selling the books to Shallan for a significantly reduced price.
+## Historia
 
+Tras el rechazo inicial que sufre Shallan por parte de [[Jasnah Kholin]] en [[Kharbranth]], sale en busca de una librería que estuviera abierta hasta tarde con la esperanza de comprar algunos libros con los que impresionar a Jasnah. [[Yalb]] preguntó por la mejor librería de la zona y Shallan no se sorprendió al descubrir que le habían recomendado un mercader thayleño. Shallan conoció a Artmyrn y a su mujer en su elegante tienda, y se desanimó ante la actitud de superioridad del mercader. Shallan ya estaba frustrada por sus encuentros con Jasnah, y mantuvo una malhumorada conversación con Artmyrn sobre que le cuestionaran su gusto por los libros[1]
 
-
-https://coppermind.net/wiki/Artmyrn
+Artmyrn se quedó desconcertado y su actitud se volvió más sincera. Él y su esposa le mostraron a Shallan algunos libros históricos y filosóficos que interesaron a la joven, como *[[Eternathis]]* y obras de [[Placini]] y [[Shauka-daughter-Hasweth]]. Tras pedirle a Shallan un precio sorprendentemente alto por los libros, Yalb irrumpió en la tienda alegando que trabajaba para [[Barmest]], un librero de la competencia. Llamó a Artmyrn tramposo y afirmó que Barmest podía hacerle un gran descuento por libros similares que supuestamente había estado mirando en su tienda. Shallan se quedó sorprendida, pero logró seguirle el juego a Yalb. Artmyrn estaba indignado, pero la estratagema funcionó, ya que maldijo a Barmest mientras le vendía los libros a Shallan por un precio significativamente reducido.[1]

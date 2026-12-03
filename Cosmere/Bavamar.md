@@ -1,12 +1,10 @@
-|**Bavamar**|
+---
+url: "https://es.coppermind.net/wiki/Bavamar"
+---
+|**Bavamar **||
 |-|-|
-|**Profession**|Scholar|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Erudito|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Bavamar** is a scholar on [[Roshar\|Roshar]] who proved mathematically that the existence of the [[Reshi\|Reshi]] [[Greatshell\|greatshells]] defies the laws of physics. Their interactions with [[Luckspren\|luckspren]] seem to keep them from being crushed under their own weight. [[Shallan\|Shallan]] cites Bavamar when she explains to [[Kaladin\|Kaladin]] that [[Chasmfiend\|chasmfiends]] "kind of fly."
-
-
-
-https://coppermind.net/wiki/Bavamar
+**Bavamar** es una erudita de [[Roshar]] que demostró matemáticamente que la existencia de los [[Grancaparazón\|grancaparazones]] [[Islas Reshi\|reshi]] desafía las leyes de la física. Sus interacciones con los [[Spren\|suertespren]] parecen evitar que sean aplastados por su propio peso. [[Shallan]] cita a Bavamar cuando le cuenta a [[Kaladin]] que los [[Abismoide\|abismoides]] “casi vuelan”.[1]

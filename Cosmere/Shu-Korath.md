@@ -1,78 +1,100 @@
-|**Shu-Korath**|
+---
+url: "https://es.coppermind.net/wiki/Shu-Korath"
+aliases:
+  - "Do-Korath"
+  - "Domi"
+  - "Idos Domi"
+  - "Korathi"
+---
+|**Shu-Korath **||
 |-|-|
-|**Related to**|[[Teod\|Teod]] and [[Arelon\|Arelon]]|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Teod]] y [[Arelon]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Shu-Korath** is a sect of [[Shu-Keseg\|Shu-Keseg]] that is centered in the [[Sel\|Selish]] nation of [[Teod\|Teod]]. While once more widespread, it is now officially practiced only by the people in the nations of Teod and [[Arelon\|Arelon]]. Shu-Korath is regarded as a docile and unassuming faith, practiced in chapels designed to make its patrons feel comfortable.
+El **Shu-Korath** es una secta del [[Shu-Keseg]] centrada en la nación de [[Sel]] llamada [[Teod]].[1] Aunque antaño estaba más extendida, ahora sólo la practican oficialmente los habitantes de las naciones de Teod y [[Arelon]].[2][3] El Shu-Korath se considera una fe dócil y sin pretensiones,[4] que se practica en capillas diseñadas para que sus fieles se sientan cómodos.[5]
 
-## Contents
+## Creencias
 
-1 Beliefs. [[#Beliefs]] 
-2 Religious Texts & Iconography. [[#Religious Texts .26 Iconography]] 
-3 Organization & Hierarchy. [[#Organization .26 Hierarchy]] 
-4 Origins & History. [[#Origins .26 History]] 
+Los korathi adoran a un dios misericordioso y amoroso conocido como Domi, a menudo llamado "Domi Misericordioso". El principio central de la fe es el **poder unificador del amor**.[6]
 
-4. [[#Split from Shu-Keseg]] 
-4. [[#Establishment in Arelon and Teod]] 
-4. [[#Elantrian Influence .26 Intersections]] 
-4. [[#Conflict with Shu-Dereth]] 
+Elantris
+Mientras que los korathi denuncian la magia de los [[Elantrino\|elantrinos]] como una farsa,[7] sus sacerdotes enseñan que los propios elantrinos, incluso después del [[Reod]], son hijos de Domi y como tales deben ser tratados con respeto y amor.[5]
 
+Seones
+La postura oficial del Shu-Korath con respecto a los [[Seones\|seones]] parece ser de aversión, ya que están asociados con la magia de Elantris.[8][7] Prueba de ello es que el patriarca de la iglesia arrojó al seón [[Ashe]] de [[Sarene]] de una capilla korathi en Teod.[5] Sin embargo, tanto [[Raoden]] como Sarene ven a los seones como regalos de Domi, expresiones de su amor que se envían para proporcionar protección, consuelo y amistad.[6][7]
 
-5 Notable Members. [[#Notable Members]] 
-6 Notes. [[#Notes]] 
+Enseñanzas adicionales
 
+- Todas las personalidades son dones que disfrutar.[9]
 
-## Beliefs
-The Korathi worship a merciful, loving god known as Domi, often referred to as “Merciful Domi.” The central tenet of the faith is the **unifying power of love. **
+- La unidad puede surgir del esfuerzo[5]
 
+- Hay que ayudar a los menos afortunados[10]
 
+## Textos religiosos e iconografía
 
+- Las escrituras korathi están contenidas en el **Do-Korath**.[7]
 
-All people’s personalities are gifts to be enjoyed
-Unity can spring from strife
-Aid should be provided to those who are less fortunate
-## Religious Texts & Iconography
-Korathi scriptures are contained in the **Do-Korath**.
-The official symbol of the Korathi church is **[[Aon\|Aon]] Omi**, which means “love.”
+- El símbolo oficial de la iglesia korathi es el **[[Aon\|aon]] Omi**, que significa "amor". [11]
 
-## Organization & Hierarchy
-The Korathi church is led by the **patriarch**, a title that is currently held by [[Seinalan\|Seinalan]]. Chapels are led by priests, with “head priests” designated in each city. Additionally, an unspecified group of leaders is responsible for electing a new patriarch when necessary and presumably takes charge of interpreting and safeguarding church doctrine.
+*Se puede encontrar información adicional sobre la historia y el uso del aon Omi en el Shu-Korath en la sección [[Shu-Keseg\|«Orígenes e historia»]] de esta página. *
 
-## Origins & History
-### Split from Shu-Keseg
-Shu-Korath developed when one of Keseg’s students, Korath, set out from [[JinDo\|JinDo]] to spread Shu-Keseg’s central tenet of unity of all mankind, teaching that it should be achieved through love. These teachings were later used as the basis for the new faction of Shu-Keseg, named Shu-Korath after its founder.
+## Organización y jerarquía
 
-### Establishment in Arelon and Teod
-Korath traveled to the nation of Arelon, whose people worshipped the Elantrians, living gods who resided within its borders. Secure in their own divinity, the pre-Reod Elantrians allowed other religions to preach within their nation, even within the city of [[Elantris (city)\|Elantris]] itself. However, the religion didn’t gain a significant following in Arelon until after the Reod, when the Arelene rejected Elantrian divinity based on the Elantrians’ perceived “disease” or “curse.”
-Following Korath’s death, his follower [[ShanVen\|ShanVen]] moved the center of the religion’s operations to Teod, whose monarchy adopted Shu-Korath as the country’s official religion.
+La iglesia korathi está dirigida por el **patriarca**, título que actualmente ostenta [[Seinalan]].[12] Las capillas están dirigidas por sacerdotes, con "sacerdotes principales" designados en cada ciudad.[4] Además, un grupo no especificado de líderes se encarga de elegir a un nuevo patriarca cuando es necesario[13] y presumiblemente se encarga de interpretar y salvaguardar la doctrina eclesiástica.
 
-### Elantrian Influence & Intersections
-Prior to the Reod, Elantrian culture influenced the symbology and practices of the religion that later became known as Shu-Korath.
+## Orígenes e historia
 
+### Escisión del Shu-Keseg
 
+El Shu-Korath se desarrolló cuando uno de los estudiantes de Keseg, Korath, partió de [[JinDo]] para difundir el principio central del Shu-Keseg de la unidad de toda la humanidad, enseñando que debe lograrse a través del amor.[8] Estas enseñanzas se utilizaron más tarde como base para la nueva facción del Shu-Keseg, llamada Shu-Korath en honor a su fundador.[11]
 
+### Establecimiento en Arelon y Teod
 
+Korath viajó a la nación de Arelon, cuyo pueblo adoraba a los elantrinos, dioses vivientes que residían dentro de sus fronteras. Seguros de su propia divinidad,[14] los elantrinos anteriores al Reod permitían que otras religiones predicaran dentro de su nación, incluso dentro de la propia ciudad de [[Elantris (ciudad)\|Elantris]]. Sin embargo, la religión no obtuvo un número significativo de seguidores en Arelon hasta después del Reod, cuando los arelenos rechazaron la divinidad elantrina basándose en la "enfermedad" o "maldición" que atribuían a los elantrinos.[15]
 
+Tras la muerte de Korath, su seguidor [[ShanVen]] trasladó el centro de operaciones de la religión a Teod, cuya monarquía adoptó el Shu-Korath como religión oficial del país.[11]
 
+### Influencia elantrina e intersecciones
 
-### Conflict with Shu-Dereth
-Though Shu-Korath and Shu-Dereth have differing views on how to achieve their parent religion’s goal of unity, true conflict did not occur until Fjorden adopted Shu-Dereth as an excuse to conquer nearby nations under the guise of divine unification. This reduced the number of countries whose official religion is Shu-Korath, though citizens of those countries may continue to practice Shu-Korath despite its government’s declaration in favor of Shu-Dereth. 
+Antes del Reod, la cultura elantrina influyó en la simbología y las prácticas de la religión que más tarde se conocería como el Shu-Korath.[16]
 
-For more information, see [[Shu-Dereth\|Shu-Dereth]].
-## Notable Members
-Countries
-[[Arelon\|Arelon]]
-[[Teod\|Teod]]
-People
-[[Eventeo\|Eventeo]] – King of Teod, who later converts to Shu-Dereth to save Sarene
-[[Iadon\|Iadon]] – Late King of Arelon
-[[Omin\|Father Omin]] – head priest of Shu-Korath in Kae
-[[Raoden\|Raoden]] – Prince and later King of Arelon
-[[Sarene\|Sarene]] – Princess of Teod, later Queen of Arelon
-[[Seinalan\|Seinalan]] – Patriarch of Shu-Korath
+Aon Omi
+La principal de estas influencias fue la adopción por parte de Korath del aon Omi como representación de la iglesia y de dios, lo que chocó a sus contemporáneos, que veían los aones como símbolos de paganos y herejes. Korath, sin embargo, eligió un símbolo de lo que muchos consideraban una religión competidora para demostrar el amor de dios y la aceptación de todos los pueblos.[11]
 
+El aon Omi se convirtió más tarde en el símbolo oficial de la iglesia korathi y puede encontrarse tallado en edificios, especialmente en capillas. Los sacerdotes korathi y otros devotos seguidores de la iglesia llevan colgantes tallados con el aon Omi alrededor del cuello, y se intercambian colgantes similares durante las ceremonias de boda korathi.[11][17]
 
+Omi es también la palabra raíz del nombre del dios korathi Domi, al que antes se hacía referencia con el nombre JinDo "Dashu". [11]
 
+Capilla korathi en Elantris
+Como muestra de respeto mutuo y amistad hacia Teod, los elantrinos construyeron una gran capilla korathi, considerada la más bella de su clase, dentro de los muros de Elantris.[14] Más tarde, esta capilla se convirtió en el hogar de Raoden y en el centro de operaciones de los nuevos elantrinos.[18]
 
-https://coppermind.net/wiki/Shu-Korath
+Prácticas religiosas
+Ceremonias como la [[Prueba de Viudedad]] fueron influenciadas por la cultura elantrina. Se espera que los miembros del Shu-Korath lleven a cabo tales ceremonias a pesar de que todo lo relacionado con la ciudad de Elantris se considera tabú en la época del Reod.[5]
+
+Tras el Reod, los sacerdotes korathi preparaban a los tomados por la Shaod para entrar en Elantris. Los sacerdotes bañaban al nuevo elantrino en agua del río Aredel, lo vestían con una túnica blanca y le proporcionaban una cesta de comida con pan, verduras, cereales y vino.[19]
+
+### Conflicto con el Shu-Dereth
+
+Aunque el Shu-Korath y el Shu-Dereth tienen puntos de vista divergentes sobre cómo lograr el objetivo de unidad de su religión madre,[8] el verdadero conflicto no se produjo hasta que Fjorden adoptó el Shu-Dereth como excusa para conquistar las naciones cercanas bajo el pretexto de la unificación divina.[3][20] Esto redujo el número de países cuya religión oficial es el Shu-Korath, aunque los ciudadanos de esos países pueden seguir practicando el Shu-Korath a pesar de la declaración de su gobierno a favor del Shu-Dereth. [3]
+
+## Miembros destacados
+
+- Países
+- [[Arelon]]
+
+- [[Teod]]
+
+- Personas
+- [[Eventeo]] - Rey de Teod, que más tarde se convierte al Shu-Dereth para salvar a Sarene
+
+- [[Iadon]] - Difunto rey de Arelon
+
+- [[Omin\|Padre Omin]] - Sacerdote principal del Shu-Korath en Kae
+
+- [[Raoden]] - Príncipe y más tarde rey de Arelon
+
+- [[Sarene]] - Princesa de Teod, más tarde reina de Arelon
+
+- [[Seinalan]] - Patriarca del Shu-Korath

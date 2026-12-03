@@ -1,21 +1,24 @@
-|**Salinor Eved**|
+---
+url: "https://es.coppermind.net/wiki/Salinor_Eved"
+---
+|**Salinor Eved **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]] |
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Capacidades **|[[Portador de esquirlada]] (anteriormente)|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-[[Brightlord\|Brightlord]] **Salinor Eved** is a [[Shardbearer\|Shardbearer]] from the princedom of [[Thanadal\|Thanadal]] on [[Roshar\|Roshar]].
+El [[Brillante señor\|brillante señor]] **Salinor Eved** es un [[Portador de esquirlada\|portador de esquirlada]] del principado [[Thanadal]] en [[Roshar]].[1]
 
-## Attributes and Abilities
-Salinor is a duelist who fights in [[Flamestance\|Flamestance]]. He has a [[Shardblade\|Shardblade]], but no [[Shardplate\|Shardplate]]. While Salinor is skilled, he often boasts that he is a better duelist than the rankings show.
+## Atributos y habilidades
 
-## History
-[[Adolin\|Adolin]] and his father [[Dalinar\|Dalinar]] hoped to embarrass [[Torol Sadeas\|Torol Sadeas]] and the others in his faction by gaining all of their Shards through duels. Adolin's friend [[Jakamav\|Jakamav]] suggested Salinor as a target, due to his boasting about his skill. In order to get Salinor to agree to the duel, Adolin had to wager both his Blade and his Plate for Salinor's Blade alone, a proposal that demeaned Adolin.
-When Adolin and Salinor fought in their duel, Salinor borrowed a set of the King's Plate. Adolin abandoned his traditional [[Windstance\|Windstance]] to fight in [[Ironstance\|Ironstance]] in a brutal display of strength and skill. While Adolin broke tradition in his conduct during the duel, he did not violate any rules, so Highlady [[Istow\|Istow]] was forced to award the victory to Adolin. Salinor initially refused to give up his Blade, but after Adolin threatened him, he broke the bond and gave it to Adolin. Adolin bestowed the Blade upon his brother, [[Renarin Kholin\|Renarin Kholin]], so that he could have a complete set of Shards.
-Adolin thought that beating Salinor would make Shardbearers more inclined to duel him, which turned out to not be the case.
+Salinor es un duelista que lucha en [[Posturas Básicas\|pose de fuego]].[1] Tiene una [[Hoja esquirlada\|hoja esquirlada]], pero no una [[Armadura esquirlada\|armadura esquirlada]]. Aunque Salinor es hábil, a menudo presume de ser mejor duelista de lo que muestran las clasificaciones.[1]
 
+## Historia
 
+[[Adolin]] y su padre [[Dalinar]] esperaban avergonzar a [[Torol Sadeas]] y a los demás de su facción ganando todas sus esquirlas mediante duelos.[2] [[Jakamav]], amigo de Adolin, sugirió a Salinor como objetivo, debido a que se jactaba de su habilidad. Para conseguir que Salinor aceptase el duelo, Adolin tuvo que apostar tanto su espada como su armadura a cambio únicamente de la espada de Salinor, una propuesta que degradaba a Adolin.[1]
 
-https://coppermind.net/wiki/Salinor_Eved
+Cuando Adolin y Salinor se batieron en duelo, Salinor tomó prestado un juego de las armaduras del rey. Adolin abandonó su tradicional [[Posición de viento\|posición de viento]] para luchar en [[Posición de hierro\|posición de hierro]] en un brutal despliegue de fuerza y destreza. Aunque Adolin rompió la tradición con su conducta durante el duelo, no violó ninguna regla, por lo que la alta señora [[Istow]] se vio obligada a conceder la victoria a Adolin. Al principio, Salinor se negó a entregar su hoja, pero después de que Adolin lo amenazase, rompió el vínculo y se la dio a Adolin. Este otorgó la hoja a su hermano, [[Renarin Kholin]], para que pudiese tener un juego completo de esquirlas.[1]
+
+Adolin pensó que vencer a Salinor haría que los portadores de esquirlada se mostrasen más inclinados a batirse en duelo con él, pero resultó no ser el caso.[3]

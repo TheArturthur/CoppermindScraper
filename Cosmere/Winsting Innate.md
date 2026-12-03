@@ -1,46 +1,42 @@
-|**Winsting Innate**|
+---
+url: "https://es.coppermind.net/wiki/Winsting_Innate"
+aliases:
+  - "Winsting"
+---
+|**Winsting Innate **||
 |-|-|
-|**[[House Innate\|House Innate]]**|
-|**Siblings**|[[Replar Innate\|Replar Innate]]|
-|**Died**|342 [[Catacendre\|PC]]|
-|**Abilities**|[[/wiki/Zinc#Allomantic Use]]|
-|**Profession**|Politician|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**[[Casa Innate]] **||
+|**Hermanos **|[[Replar Innate]]|
+|**Fallecido **|342 [[Catacendro\|PC]][1]|
+|**Capacidades **|[[Cinc\|Encendedor]]|
+|**Oficio **|Político|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-Lord **Winsting Innate** is an [[Allomancer\|Allomancer]] and a member of the [[Elendel\|Elendel]] Senate on [[Scadrial\|Scadrial]]. He is the brother of [[Replar Innate\|Replar Innate]], the governor of Elendel.
+Lord **Winsting Innate** es un [[Alomante\|alomante]] y miembro del Senado de [[Elendel]] en [[Scadrial]]. Es el hermano de [[Replar Innate]], el gobernador de Elendel.[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Está bien vestido, y lleva una camisa blanca almidonada, un pañuelo y gemelos de diamantes.[2] Los diamantes están engastados en madera,[2] presumiblemente para mantener los gemelos alománticamente inertes.
 
-3. [[#Auction and Murder]] 
+No tiene escrúpulos, y vendió abiertamente su voto en el senado al mejor postor.[2] Era cínico y materialista, creyendo que los eventos históricos alrededor de la [[Ascensión Final]] eran "leyendas disparatadas" y que el miedo a las [[Brumas\|brumas]] eran "majaderías supersticiosas".[2] Es una persona precavida, y su mansión cuenta con una habitación de seguridad.[2] A veces utiliza sus habilidades como [[Encendedor\|encendedor]] incluso cuando no es necesario, y emplea a un [[Buscador\|buscador]] llamado [[Blome]] para asegurarse de que otras personas no utilizan alomancia su alrededor.[2]
 
+## Atributos y habilidades
 
-4 Notes. [[#Notes]] 
+Innate es un [[Alomante\|alomante]], un [[Brumoso\|brumoso]] de [[Cinc\|cinc]] conocidos como [[Encendedor\|encendedores]]. Puede manipular las emociones de la gente.[2] Presumiblemente es adinerado, ya que posee una mansión bien equipada en [[Elendel]] que es su residencia principal, y viste ropa cara.[2] Se toma su seguridad muy en serio;[3] emplea múltiples guardaespaldas y a al menos un alomante para su protección.[2]
 
+Es pintor y cree que está mejorando, aunque todavía no es muy hábil.[2]
 
-## Appearance and Personality
-He is well dressed, and wears a stiff white shirt, a cravat, and diamond cufflinks. The diamonds are set in wood, presumably to keep the cufflinks Allomantically inert.
-He is not scrupulous, and openly sold his senate vote to the highest bidder. He was cynical and materialistic, believing that the historical events around the [[Final Ascension\|Final Ascension]] were "fanciful legends" and that a fear of the [[Mist\|mists]] is "superstitious nonsense". He is a careful person, and his mansion contains a saferoom. He sometimes uses his [[Rioter\|Rioting]] abilities even when it is not necessary, and employs a [[Seeker\|Seeker]] named [[Blome\|Blome]] to ensure that other people do not use Allomancy around him.
+Conoce a varios señores del crimen, y es consciente de que [[Edwarn Ladrian]] utiliza el alias "Señor Conjunto".[2]
 
-## Attributes and Abilities
-Innate is an [[Allomancer\|Allomancer]], a [[Zinc\|zinc]] [[Misting\|Misting]] known as a [[Rioter\|Rioter]]. He can manipulate people's emotions. He is presumably wealthy, as he owns a well-appointed mansion in [[Elendel\|Elendel]] that was his primary residence and he wears expensive clothing. He takes his security very seriously; he employs multiple bodyguards and at least one Allomancer for protection.
-He is a painter, and believes that he is getting better, although he is still not very skilled.
-He knows several crime lords, and is aware that [[Edwarn Ladrian\|Edwarn Ladrian]] uses the alias "Mister Suit".
+## Historia
 
-## History
-Winsting Innate became a senator when his brother Replar won the governorship. Most people were not aware of his Allomantic abilities. The constabulary knew that he was corrupt, but he was afforded protection by his brother and the general popularity of his family. He had mostly pulled off small-time schemes, and Captain [[Aradel\|Aradel]] and others did not think he was worth their time. Replar helped cover up Winsting's crimes, and also may have assigned him to some politically popular tasks to try and boost his reputation.
+Winsting Innate se convirtió en senador cuando su hermano Replar ganó el gobierno.[4] La mayoría de la gente no era consciente de sus habilidades alománticas.[2] Las fuerzas de la ley sabían que era corrupto, pero fue protegido por su hermano y la popularidad general de su familia.[4] En su mayoría había llevado a cabo planes de poca monta, y el capitán [[Aradel]] y otros no pensaban que valiese la pena su tiempo.[4] Replar ayudó a encubrir los crímenes de Winsting, y también puede haberlo asignado a algunas tareas políticamente populares para tratar de aumentar su reputación.[5]
 
-### Auction and Murder
-For more information, see [[Winsting Innate's auction\|Winsting Innate's auction]].
-During an [[Winsting Innate's auction\|auction]] at his mansion where he attempted to sell his vote to other House leaders and underworld figures, the party was attacked by [[Paalm\|Paalm]]. Paalm used [[Feruchemical\|Feruchemical]] [[Steel\|steel]] to move around the ballroom at superhuman speed while firing her weapon, causing people to think that the shots were coming from rival attendees; a large firefight broke out and everyone in the ballroom was killed. Winsting fled to his saferoom. One of his bodyguards, [[Flog\|Flog]], entered, but it was actually Paalm in disguise. Paalm slit Winsting's throat, then cut out his tongue, symbolically indicating her plan to silence [[Harmony\|Harmony's]] supposed lies. She then killed the rest of the guards to cover her tracks.
-Winsting's death was reported on in a rather sensationalistic manner by the Elendel broadsheets; the many criminal elements revealed to be present at the party raised concerns about government corruption. [[Wax\|Wax]], [[Wayne\|Wayne]], and [[Marasi\|Marasi]] investigated the murder, setting them on a path that eventually led them to Paalm.
+### Subasta y asesinato
 
+Durante una [[Subasta de Winsting Innate\|subasta]] en su mansión donde intentó vender su voto a otros líderes de la cámara y figuras de los bajos fondos, el partido fue atacado por [[Paalm]]. Paalm usó [[Acero\|acero]] [[Feruquímico\|feruquímico]] para moverse por el salón de baile a velocidad sobrehumana mientras disparaba su arma, haciendo que la gente pensase que los disparos venían de asistentes rivales; un gran tiroteo tuvo lugar y todos en el salón de baile fueron asesinados.[2] Winsting huyó a su habitación de seguridad. Uno de sus guardaespaldas, [[Flog]], entró, pero era en realidad Paalm disfrazada. Paalm cortó la garganta de Winsting,[2] luego le cortó la lengua, indicando simbólicamente su plan para silenciar las supuestas mentiras de [[Armonía]].[6][7] Luego mató al resto de los guardias para cubrir sus huellas.[1]
 
-
-https://coppermind.net/wiki/Winsting_Innate
+La muerte de Winsting fue recogida de una manera bastante sensacionalista por los periódicos de Elendel; los muchos elementos criminales que se revelaron presentes en el partido plantearon preocupaciones sobre la corrupción del gobierno.[8][1] [[Wax]], [[Wayne]], y [[Marasi]] investigaron el asesinato,[4] poniéndolos en un rastro que finalmente los llevó a Paalm.

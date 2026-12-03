@@ -1,15 +1,15 @@
-|**Haws**|
+---
+url: "https://es.coppermind.net/wiki/Haws"
+---
+|**Haws **||
 |-|-|
-|**Groups**|[[Luthadel Assembly\|Luthadel Assembly]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Grupo **|[[Asamblea de Luthadel]]🐱︎|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Haws** is a [[Skaa\|skaa]] member of the [[Luthadel Assembly\|Luthadel Assembly]].
-He votes to keep [[Elend Venture\|Elend Venture]] as king of the [[Central Dominance\|Central Dominance]]. He is a strong believer in the [[Church of the Survivor\|Church of the Survivor]] which leads him to vote for Elend. He is the foremost of the skaa on the Assembly.
+**Haws** es un [[Skaa\|skaa]], miembro de la [[Asamblea de Luthadel]].[1]
 
-
-
-https://coppermind.net/wiki/Haws
+Vota a favor de mantener a [[Elend Venture]] como rey del [[Dominio Central]]. Es muy creyente en la [[Iglesia del Superviviente]], lo que le lleva a votar por Elend. Es el skaa más destacado de la Asamblea.

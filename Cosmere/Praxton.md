@@ -1,59 +1,60 @@
-|**Praxton**|
+---
+url: "https://es.coppermind.net/wiki/Praxton"
+---
+|**Praxton **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Kenton's mother\|Kenton's mother]]|
-|**Children**|[[Kenton\|Kenton]]|
-|**Died**||
-|**Abilities**|[[Sand mastery\|Sand master]]|
-|**Titles**|[[Lord Mastrell\|Lord Mastrell]]|
-|**Groups**|[[Diem\|Diem]], [[Taishin\|Taishin]]|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Nationality**|[[Lossandin\|Lossandin]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Familia **||
+|**Cónyuge **|[[Madre de Kenton]]|
+|**Hijos **|[[Kenton]]|
+|**Fallecido **|[1]|
+|**Capacidades **|[[Maestría de la arena\|Maestro de la arena]]|
+|**Títulos **|[[Lord mastrell]]|
+|**Grupo **|[[Diem]]🐱︎, [[Taishin]]🐱︎|
+|**Residencia **|[[Kezare]]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Nacionalidad **|[[De Lossand\|de Lossand]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-[[/wiki/Taishin#The Lord Mastrell]] **Praxton** is the leader of the [[Diem\|sand masters]] of Lossand on the Dayside of Taldain. 
+El [[Taishin\|lord mastrell]] **Praxton** es el líder de los [[Diem\|maestros de la arena]] de Lossand, en el Lado Diurno de Taldain.
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Quotes. [[#Quotes]] 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+Praxton es un anciano de pelo gris.[1] Tiene los ojos azules y las cejas grises.
 
+Praxton destaca como un líder fuerte, no sólo por la increíble fuerza de su [[Maestría de la arena\|maestría de la arena]], sino también por su gran fuerza de voluntad.[1]
 
-## Appearance and Personality
-Praxton is an elderly man with grey hair. He has blue eyes and gray eyebrows.
-Praxton is noted as a strong leader, not just for the incredible strength of his [[Sand mastery\|sand mastery]], but also because of his sheer willpower.
+## Atributos y habilidades
 
-## Attributes and Abilities
-Praxton is an extremely powerful sand master. He can control dozens of ribbons of sand and is able to create an explosion of sand powerful enough to take down hundreds of opponents.
+Praxton es un maestro de la arena extremadamente poderoso. Puede controlar docenas de cintas de arena y es capaz de crear una explosión de arena lo suficientemente poderosa como para derribar a cientos de oponentes.[1]
 
-## History
-Centuries before Praxton, the Lord Mastrell of the time started an account with then [[Lord Merchant\|Lord Merchant]] [[Hennin\|Hennin]]. The Lord Mastrell had Hennin put the Diem's tribute money in the account, and over the years the tributes, combined with the interest, grew to become an insurmountable debt. The Lord Mastrells of the past, and presumably Praxton as well, used this debt as a hold over the Lord Merchant to blackmail him into doing his bidding.
-Praxton married a [[Darksider\|Darksider]] woman, with whom he had a number of children, including [[Kenton\|Kenton]], his youngest son. None of his children, except for Kenton, were able to use sand mastery.
-During Kenton's entrance exam for the Diem, he was barely able to command a tiny amount of sand. Praxton publicly disparaged his own son and attempted to block Kenton's entrance into the Diem, saying that he, as Lord Mastrell, was the one who must give his approval before any sand master can be advanced. However, Kenton entered the Diem anyway by citing the law, which stated that the first rank of Acolent is the only rank over which Praxton has no authority over, and that anyone with any ability, no matter how little, has a right to join the Diem.
-Throughout Kenton's time as an acolent he and his father had many fights. On four separate occasions Praxton tried getting Kenton to accept the rank of underfen, the lowest rank, but every time he refused, not wanting to be stuck at that rank for all of his career.
-Eight years later Kenton, in an attempt at showing his father that he deserved advancement to the rank of mastrell, the highest rank, insisted on attempting the [[Mastrell's Path\|Mastrell's Path]]. His father tried to block him saying that he was not powerful enough. The two of them have another argument about Kenton's abilities. Kenton turned to undermastrell [[Elorin\|Elorin]] who allowed him to attempt the Path. Praxton tried to block Kenton from taking his sword with him, but Kenton took it anyway as it was not explicitly forbidden. Kenton succeeds in his run through the Path, finding six spheres rather than the usual five. In the process he used his sword to kill the [[Terken\|terken]] deep [[Sandling\|sandling]], specifically a Marken, that was a central part of the Path, destroying it forever. Rather than being proud of his son's accomplishment, Praxton seemed to be disappointed with what he had done.
-Shortly afterwards Praxton presided over the Diem's advancement ceremony. He, along with the rest of the sand masters present, drank from the ceremonial water bowl that Elorin had poisoned with [[KaDo\|KaDo]]. He distributed the sashes to all of the masters who were advanced. For the first time in the history of the Diem he unadvanced [[Drile\|Drile]] from the rank of mastrell to the rank of diemfen. Afterwards, for one last time he tried to offer Kenton the rank of underfen, which once again, he refused. In response, Praxton gave Kenton the golden mastrell's sash that had been Drile's. As he was explaining to Kenton that he is giving it to him out of spite, an arrow struck him in the chest, and hundreds of [[Kerztian\|Kerztian]] [[DaiKeen\|warrior-priests]] attack the weakened Diem.
-Due to the KaDo the Kerztians gained the upper hand in the fight, and were massacring the sand masters. Praxton was disabled for most of the fight as many of his fellow sand masters were being slaughtered. Praxton was able to recover enough for one final attack, and unleashed a massive wave of sand across the entire battlefield, bending his sand around friendly sand masters. Praxton was killed during this final attack, being struck by dozens of arrows, however his attack protected Kenton by burying him in sand and ended the battle.
-During Kenton's duel with Drile, he remembered his fights with Praxton, and it inspired him, giving him the courage to rise again and fight back.
+## Historia
 
-## Quotes
->“*Being my son won't change anything, you know? I won't make a mastrell, Kenton. You're not good enough. Even if you find all five spheres, I won't do it.*”
-\-Praxton.[3]
+Siglos antes de Praxton, el lord mastrell de la época inició una cuenta con el entonces [[Taishin\|lord mercader]] [[Hennin]]. El lord mastrell hizo que Hennin ingresara en la cuenta el dinero de los tributos del Diem y, con el paso de los años, los tributos, combinados con los intereses, crecieron hasta convertirse en una deuda insalvable. Los lord mastrell del pasado, y presumiblemente también Praxton, utilizaron esta deuda para controlar al lord mercader y chantajearle para que cumpliera sus órdenes.[2]
 
+Praxton se casó con una mujer [[Oscurense\|oscurense]], con la que tuvo varios hijos, entre ellos [[Kenton]], su hijo menor. Ninguno de sus hijos, excepto Kenton, pudo utilizar la maestría de la arena.[3]
 
->“*You wanted it, son, despite everything I told you. Learn what happens to those who defy--*”
-\-Praxton, granting Kenton the rank of mastrell.[1]
+Durante el examen de ingreso de Kenton en el Diem, apenas fue capaz de dominar una pequeña cantidad de arena. Praxton menospreció públicamente a su propio hijo e intentó bloquear la entrada de Kenton en el Diem, diciendo que él, como lord mastrell, era quien debía dar su aprobación antes de que ningún maestro de la arena pudiera avanzar. Sin embargo, Kenton entró en el Diem de todos modos citando la ley, que afirmaba que el primer rango de acolento es el único sobre el que Praxton no tiene autoridad, y que cualquiera con alguna habilidad, por pequeña que sea, tiene derecho a unirse al Diem.[3]
 
+A lo largo de la época en que Kenton fue acolento, él y su padre tuvieron muchas peleas. En cuatro ocasiones distintas, Praxton intentó que Kenton aceptara el rango de infrafen, el más bajo, pero siempre se negó, pues no quería quedarse atrapado en ese rango durante toda su carrera.[3]
 
-## Trivia
-In the original version of *[[White Sand Volume 1\|White Sand Volume 1]]*, Praxton implies that he can [[Slatrify\|slatrify]], but this concept was removed from the Omnibus edition.
+Ocho años después, Kenton, en un intento de demostrar a su padre que merecía ascender al rango de mastrell, el más alto, insistió en intentar la [[Senda del Mastrell]]. Su padre trató de impedírselo diciendo que no era lo bastante poderoso. Ambos volvieron a discutir sobre las habilidades de Kenton. Recurrió a [[Elorin]], que le permitió intentarlo. Praxton intentó impedir que Kenton se llevara su espada, pero la cogió de todos modos, ya que no estaba explícitamente prohibido. Tiene éxito en su recorrido por la Senda, encontrando seis esferas en lugar de las cinco habituales. En el proceso utilizó su espada para matar al [[Cavadizo\|cavadizo]] profundo [[Terken\|terken]], concretamente a un marken, que era una parte central de la Senda, destruyéndola para siempre. En lugar de sentirse orgulloso del logro de su hijo, Praxton parecía decepcionado por lo que había hecho.
 
+Poco después, Praxton presidió la Ceremonia de la Ascensión del Diem. Él, junto con el resto de maestros de la arena presentes, bebió del cuenco de agua ceremonial que Elorin había envenenado con [[KaDo]].[4] Distribuyó las fajas a todos los maestros que habían avanzado. Por primera vez en la historia del Diem, desbancó a [[Drile]] del rango de mastrell al de diemfen. Después, por última vez, intentó ofrecer a Kenton el rango de infrafen, que éste rechazó de nuevo. En respuesta, Praxton entregó a Kenton el fajín dorado de mastrell que había sido de Drile. Mientras explicaba a Kenton que se lo daba por despecho, una flecha le alcanzó en el pecho, y cientos de [[Kerzta\|kerztianos]] [[DaiKeen\|sacerdotes guerreros]] atacan al debilitado Diem.[1]
 
-https://coppermind.net/wiki/Praxton
+Debido al KaDo, los kerztianos se impusieron en el combate y masacraron a los maestros de la arena. Praxton estuvo incapacitado durante la mayor parte del combate, ya que muchos de sus compañeros maestros de la arena estaban siendo masacrados. Pudo recuperarse lo suficiente para un ataque final, y desató una enorme ola de arena por todo el campo de batalla, moldeando su arena alrededor de maestros de arena aliados. Praxton murió durante este ataque final, alcanzado por docenas de flechas, pero su ataque protegió a Kenton enterrándolo en la arena y puso fin a la batalla.[1]
+
+Durante el duelo de Kenton con Drile, recordó sus peleas con Praxton, y eso le inspiró, dándole valor para levantarse de nuevo y contraatacar.[4]
+
+## Citas
+
+>“*Aunque la completes, no pienso nombrarte mastrell, Kenton. No lo haría ni aunque encontraras las cinco esferas.  *”
+>\- Praxton.[3]
+
+>“*Tú lo has querido, hijo, y ojalá fuese de otro modo, pero no hallarás paz en este rango. *”
+>\- Praxton, granting Kenton the rank of mastrell.[1]
+
+## Curiosidades
+
+- En la versión original de *[[Arena Blanca Volumen 1]]'*, Praxton da a entender que puede [[Desaridecer\|desaridecer]], pero este concepto fue eliminado de la edición omnibus.

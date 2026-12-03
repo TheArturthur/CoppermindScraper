@@ -1,98 +1,105 @@
-|**Balat Davar**|
+---
+url: "https://es.coppermind.net/wiki/Balat_Davar"
+aliases:
+  - "Balat"
+---
+|**Balat Davar **||
 |-|-|
-||
-|**[[House Davar\|House Davar]]**|
-|**Spouse**|[[Eylita\|Eylita]]|
-|**Parents**|[[Lin Davar\|Lin]], [[Chanarach\|Chanarach]]|
-|**Siblings**|[[Helaran\|Helaran]], [[Wikim\|Wikim]], [[Jushu\|Jushu]], [[Shallan\|Shallan]]|
-|**Born**|1150|
-|**Profession**|Guardsman|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Balat.jpg]]||
+|**[[Casa Davar]] **||
+|**Cónyuge **|[[Eylita]][1]|
+|**Padres **|[[Lin Davar\|Lin]], [[Chanarach]]|
+|**Hermanos **|[[Helaran]], [[Wikim]], [[Jushu]], [[Shallan]]|
+|**Nacido en **|1150[2]|
+|**Oficio **|Guardia|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*Am I a coward, Scrak?*”
-\-Balat to his axehound[2]
+>“*¿Soy un cobarde, Scrak? *”
+>\- Balat a su sabueso-hacha[2]
 
+**Balat Davar** es un [[Ojos claros\|ojos claros]] [[Veden\|veden]] de [[Roshar]].[2] Es el segundo hijo mayor de [[Lin Davar]] y su [[Madre de Shallan\|madre]] y uno de los hermanos mayores de [[Shallan Davar]]. Como segundo heredero en la línea de sucesión de la [[Casa Davar]], es conocido originalmente como **Tet Balat Davar**. Pasa a llamarse **Nan Balat Davar** después de que su padre repudie a su hermano mayor [[Helaran Davar\|Helaran]] y lo despoje de su posición como primer hijo y heredero.[3] Está casado con [[Eylita Tavinar]].[1] Es guardia en [[Urithiru]] y amigo de [[Mraize]], aunque solo lo conoce como un guardia llamado Gobby.[1]
 
-**Balat Davar** is a [[Lighteyed\|lighteyed]] [[Veden\|Veden]] on [[Roshar\|Roshar]]. He is the second oldest child of [[Lin Davar\|Lin Davar]] and his [[Shallan's mother\|mother]] and one of [[Shallan Davar\|Shallan Davar's]] older brothers. As the second heir in the line of [[House Davar\|House Davar]], he is originally known as **Tet Balat Davar**. He becomes known as **Nan Balat Davar** after his father disowns his older brother [[Helaran\|Helaran]] and strips him of his position as first son and heir. He is married to [[Eylita Tavinar\|Eylita Tavinar]]. He is a guardsman in [[Urithiru\|Urithiru]]. He is friends with [[Mraize\|Mraize]], though only knows him as a guardsman named Gobby.
+## Apariencia y personalidad
 
-## Contents
+![[attachments/250px-Balat_by_Marie_Seeberger.jpg|]] 
+Balat es un hombre joven de veinticuatro años en 1173. Tiene la cara redonda, el pelo oscuro[4] y una mirada atormentada. Es el más alto de sus hermanos supervivientes.[5] Balat camina con bastón y sufre dolores en la pierna mala[2] debido a una herida que le causó su [[Lin Davar\|padre]] al golpearle la pierna con un atizador.[6]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Se da a entender que, de niño, a Balat le gustaba provocar incendios, uno de los cuales estuvo a punto de quemar el edificio de los criados. [7] También tenía la costumbre de ser cruel con los animales.[8] De adulto, le sigue gustando matar animales, aunque nunca personas; el dolor que sufre aquello a lo que mata parece disminuir su propio dolor. Lo hace con crueldad, por ejemplo, arrancando una a una las patas de un [[Cremlino\|cremlino]].[2] Este interés por la muerte está potenciado mágicamente.[9]
 
-3. [[#Childhood]] 
-3. [[#Becoming Nan Balat]] 
-3. [[#Confrontation with Lin Davar]] 
-3. [[#Lin.27s Death and Aftermath]] 
-3. [[#Urithiru]] 
+Está muy unido y encariñado con [[Scrak]], su mascota sabueso-hacha.[2] Sin embargo, no se vuelve a ver a Scrak con él tras su huida de [[Jah Keved]] con su familia.
 
+Balat cree que la [[Casa Davar]] está profundamente dañada y que es una «familia de tullidos» como consecuencia de la muerte de su [[Madre de Shallan\|madre]] y los sucesos posteriores. Se ve a sí mismo como el único que es normal e indemne a estos sucesos.[2]
 
-4 Relationships. [[#Relationships]] 
+## Atributos y habilidades
 
-4. [[#Shallan and brothers]] 
-4. [[#Helaran]] 
-4. [[#Lin Davar]] 
+Balat carece de habilidades mágicas y no es especialmente bueno en política, finanzas, habilidades sociales o duelos.[5] Su crueldad con los animales está potenciada mágicamente por una fuerza en movimiento en Roshar.[9]
 
+## Historia
 
-5 Notes. [[#Notes]] 
+![[attachments/400px-Davar_family_by_zoethatcher_art.jpg|Con sus padres y hermanos]] 
 
+### Infancia
 
-## Appearance and Personality
- 
-Balat is a twenty-four year old man as of 1174. He has a round face, dark hair, and a haunted look. He is the tallest among his surviving siblings. Balat walks with a cane and suffers from pain in his bad leg from an injury caused by his [[Lin Davar\|father]] smashing his leg with a poker.
-It is implied that as a boy, Balat liked starting fires, one of which almost burned down the servants' building. He also had a habit of cruelty towards animals. As an adult, he still likes killing animals, though never people; the pain of whatever he kills seems to lessen his own pain. He does so cruelly, for example ripping the legs off of a [[Cremling\|cremling]] one by one. This interest in death is magically enhanced.
-He is close to and fond of [[Scrak\|Scrak]], his pet axehound. However Scrak is nowhere to be seen with him after he fled [[Jah Keved\|Jah Keved]] with his family.
-Balat believes that [[House Davar\|House Davar]] is deeply damaged and a "family of cripples" as a result of the death of his [[Shallan's mother\|mother]] and the following events. He sees himself as the only one who is normal and unscathed by these events.
+Como Balat nació como el segundo hijo de [[Lin Davar]], creció siendo conocido como Tet Balat. Crece resentido con su padre, pues cree que éste mató a su madre y al amante de esta.[10] Aliviaba su ira torturando animales; es probable que maltratara a un cachorro de [[Sabueso-hacha\|sabueso-hacha]] que su hermano mayor [[Helaran]] le regaló.[8]
 
-## Attributes and Abilities
-Balat has no magical ability and no particular strength in politics, finance, social skills, or dueling. His animal cruelty is magically enhanced by a moving force on Roshar.
+### Convirtiéndose en Nan Balat
 
-## History
-  With his parents and siblings
-### Childhood
-As Balat was born the second son of [[Lin Davar\|Lin Davar]], he grows up known as Tet Balat. He grows up bitter towards his father, believing that he had killed [[Shallan's mother\|Balat's mother]] and her lover. He relieved his anger by torturing animals; it's likely he abused an [[Axehound\|axehound]] pup that his older brother [[Helaran\|Helaran]] gave him as a gift.
+Nan [[Helaran]] se enfrentó a Lin Davar y abandonó la casa. Aunque no hubo ningún cambio inmediato para Balat o sus hermanos, parecían lamentar constantemente su ausencia, y nadie más se atrevió a desafiar abiertamente a Lin. Cuando un representante del [[Alto príncipe\|alto príncipe]] le pidió pruebas contra Lin, Balat deseó que apresaran a su padre, pero no se atrevió a hablar.[10]
 
-### Becoming Nan Balat
-Nan [[Helaran\|Helaran]] confronted Lin Davar, and left the house. Though there was no immediate change for Balat or his brothers, they seemed to constantly grieve his absence, and no one else dared to openly challenge Lin. When asked for evidence against Lin by a representative of the [[Highprince\|highprince]], Balat wanted his father to be taken but did not dare speak.
-At one of his father's feasts, Balat met [[Eylita Tavinar\|Eylita Tavinar]], the daughter of a Brightlord of lower [[Dahn\|dahn]] than his father. With the help of Shallan, they started writing and later dating.
-Several years later, due to Helaran and Lin growing further apart, Lin started calling Balat "Nan Balat," as if he were the eldest son of the family. When Lin received a threatening message from Helaran at [[Middlefest Fair\|Middlefest Fair]], he officially disinherited Helaran and changed the title of Tet Balat to Nan Balat.
+En una de las fiestas de su padre, Balat conoció a [[Eylita Tavinar]], la hija de un brillante señor de menor [[Dahn\|dahn]] que su padre.[11] Con la ayuda de Shallan, empezaron a escribirse y, más tarde, a salir.[3]
 
-### Confrontation with Lin Davar
-The first time Balat confronted his father was when Lin decided to forbid Balat's engagement with Eylita, whom he disapproved of because of her lower station. Lin Balat preferred that Balat marry the Highprince's daughter, who was in her fifties. Balat mentioned to his father that he saw Helaran, which made Lin even more angry. As punishment, Lin sent a servant to kill Balat's beloved axehound pups.
-Looking at his dead pups, Balat confirmed to himself that he was not as strong as Helaran and wasn't capable of taking care of his family. Shallan helped him make a plan to escape with Eylita with Helaran's help, under the condition that they take their stepmother [[Malise Gevelmar\|Malise Gevelmar]] with them. When they couldn't contact Helaran, Balat decided to only take Eylita and go to the Highprince to testify against his father for his mother's death. Though his father had gained much more power and the accusation might not be as well received, Balat decided that he had to take the risk, as he couldn't be a coward anymore.
-On the day Balat was to go to the Highprince, Malise revealed Balat's plan and was beaten to death by Lin. Lin summoned Eylita before she and Balat could escape, and he sent a guard to kill Helaran.
+Varios años después, debido a que Helaran y Lin se distanciaban cada vez más, Lin empezó a llamar a Balat «Nan Balat», como si fuera el hijo mayor de la familia. Cuando Lin recibió un mensaje amenazador de Helaran en la [[Feria de la Fiesta Media]], desheredó oficialmente a Helaran y cambió el título de Tet Balat por el de Nan Balat.[3]
 
-### Lin's Death and Aftermath
-When Balat found out that his father had called for Eylita, he confronted him again. This time, however, his father was cold and aggressive. The confrontation turned to violence. Balat was not skillful enough to hurt Lin, but he broke his father's hidden [[Soulcaster\|Soulcaster]]. Lin injured Balat's leg, but before he could hurt him further, he was tricked into drinking poisoned wine by [[Shallan\|Shallan]], paralyzed, and strangled with her necklace.
-Nan Balat ran the affairs of House Davar in Lin's place while Shallan pursued [[Jasnah Kholin\|Jasnah Kholin]] for a wardship. He communicated with Shallan via [[Spanreed\|Spanreed]]. They barely managed economically, and they knew someone would discover their father's death before long. Some [[Ghostbloods\|Ghostbloods]] agents visited Balat and demanded the return of his father's Soulcaster.
-Jasnah at first stepped in to help House Davar, but everything was lost during the upheaval in [[Jah Keved\|Jah Keved]]. By the order of [[Mraize\|Mraize]], Balat and his brothers were saved and taken to [[Urithiru\|Urithiru]] as a "gift" to Shallan for her services to the Ghostbloods.
+### Confrontación con Lin Davar
+
+La primera vez que Balat se enfrentó a su padre fue cuando Lin decidió prohibir el compromiso de Balat con Eylita, a la que desaprobaba por su estatus inferior. Lin prefería que Balat se casara con la hija del alto príncipe, que tenía unos cincuenta años. Balat mencionó a su padre que había visto a Helaran, lo que enfureció aún más a Lin. Como castigo, envió a un sirviente a matar a los queridos cachorros de sabueso-hacha de Balat.[12]
+
+Al ver a sus cachorros muertos, Balat se confirmó a sí mismo que no era tan fuerte como Helaran y que no era capaz de cuidar de su familia. Shallan lo ayudó a elaborar un plan para escapar con Eylita con la ayuda de Helaran, con la condición de que se llevaran a su madrastra [[Malise Gevelmar]] con ellos.[4] Al no poder contactar con Helaran, Balat decidió llevarse solo a Eylita e ir ante el alto príncipe para testificar contra su padre por la muerte de su madre. Aunque su padre había ganado mucho más poder y la acusación podría no ser tan bien recibida, Balat decidió que tenía que correr el riesgo, pues ya no podía seguir siendo un cobarde.[6]
+
+El día en que Balat debía ir a ver al alto príncipe, Malise desveló el plan de Balat y fue golpeada y asesinada por Lin. Lin convocó a Eylita antes de que ella y Balat pudieran escapar, y envió a un guardia a matar a Helaran.[6]
+
+### Muerte de Lin y consecuencias
+
+Cuando Balat se enteró de que su padre había llamado a Eylita, volvió a enfrentarse a él. Esta vez, sin embargo, su padre se mostró frío y agresivo. El enfrentamiento se tornó violento. Balat no era lo bastante hábil para herir a Lin, pero rompió el [[Moldeador de almas\|moldeador de almas]] oculto de su padre. Lin hirió a Balat en una pierna, pero antes de que pudiera hacerle más daño, [[Shallan]] lo engañó para que bebiera vino envenenado, lo dejó paralizado y lo estranguló con su collar.[6]
+
+Nan Balat se encargó de los asuntos de la Casa Davar en lugar de Lin mientras Shallan perseguía a [[Jasnah Kholin]] por una tutela. Se comunicaba con [[Shallan]] a través de [[Vinculacañas\|vinculacañas]]. Apenas se las arreglaban económicamente, y sabían que alguien descubriría la muerte de su padre en poco tiempo. Unos hombres visitaron a Balat y exigieron la devolución del moldeador de almas de su padre.[13]
+
+Jasnah intervino al principio para ayudar a la Casa Davar,[14] pero todo se perdió durante la agitación en [[Jah Keved]]. Por orden de [[Mraize]], Balat y sus hermanos fueron salvados y llevados a [[Urithiru]] como un «regalo» a Shallan por sus servicios a los [[Sangre Espectral]].[5]
 
 ### Urithiru
-Balat, alongside his brothers and wife, are given quarters in Urithiru, by virtue of being the brothers of Shallan, the wife of a Highprince. Even though this usually means they'd have servants as well, they are distrustful of them after their history with Lin's servants, preferring only to use [[Fabrial\|fabrials]] to make their lives more convenient.
-After Eylita's encouragement Balat starts working as a guardsman for [[Turinad Sebarial\|Turinad Sebarial]]. Even though Shallan was apprehensive given his animal cruelty. He befriends Mraize, knowing him by the name Gobby, under the pretext that Gobby is a fellow guardsman of Sebarial's.
-On the trip to [[Lasting Integrity\|Lasting Integrity]], Shallan crafts a complete lie that Balat met with a masked person when she was a child in order to know if [[Pattern\|Pattern]] was the spy that used [[Ala\|Ala]] the [[Seon\|seon]], confirming the [[Cryptic\|Cryptic]] to be the "spy".
 
-## Relationships
-  With his siblings and <<Scrak\|Scrak>>
-### Shallan and brothers
-In the past, Balat resented [[Shallan\|Shallan]] for being untouched by the brutality of [[Lin Davar\|their father]], but he also knew he couldn’t truly hate her. He considered her shy, quiet and delicate. Shallan tries to help Balat, along with the rest of her brothers. She helps him get closer to [[Eylita\|Eylita]] and later encourages him to plan an escape with her. She potentially saves his life by stopping their father.
-After Shallan leaves, they keep in touch via spanreed. Balat and his other brothers are used by [[Mraize\|Mraize]] to keep Shallan on his side.
-Though Balat seems to care for his brothers, he doesn’t step up to protect or help them. This is shown when [[Jushu\|Jushu]] is taken by debtors. However, Balat gives [[Shallan\|Shallan]] his knife to help get Jushu back.
-After leaving her family for months, Shallan finds it particularly hard to not snap back to her shy, timid self that she used to be when she was with her brothers.
+Balat, junto con sus hermanos y su esposa, recibe aposentos en Urithiru por el hecho de ser hermano de Shallan, la esposa de un alto príncipe. Aunque esto suele implicar disponer también de sirvientes, desconfían de ellos debido a su pasado con el servicio de Lin, prefiriendo utilizar únicamente [[Fabrial\|fabriales]] para hacer su vida más cómoda.
+
+Cuando Eylita lo anima, Balat comienza a trabajar como guardia para [[Turinad Sebarial]], a pesar de los temores iniciales de Shallan debido a su crueldad con los animales. Se hace amigo de Mraize, a quien conoce bajo el nombre de Gobby, bajo el pretexto de que Gobby es un compañero de la guardia de Sebarial.[1]
+
+En el viaje a [[Integridad Duradera]], Shallan urde una completa mentira sobre que Balat se reunió con una persona enmascarada cuando ella era niña para averiguar si [[Patrón]] era el espía que utilizaba a [[Ala]] el [[Seon\|seon]], confirmando así que el [[Críptico\|críptico]] era el «espía».
+
+## Relaciones
+
+![[attachments/360px-Davar_Siblings_by_Marie_Seeberger.jpg|Con sus hermanos y <<Scrak\|Scrak>>]] 
+
+### Shallan y sus hermanos
+
+En el pasado, Balat estaba resentido con [[Shallan]] por no haber sido víctima de la brutalidad de su padre, pero también sabía que no podía odiarla de verdad. La consideraba tímida, tranquila y delicada.[2] Shallan intenta ayudar a Balat, junto con el resto de sus hermanos. Le ayuda a acercarse a Eylita[3] y más tarde le anima a planear una huida con ella.[12] Le salva la vida potencialmente al detener a su padre.
+Tras la marcha de Shallan, se mantienen en contacto a través de vinculacañas. Balat y sus otros hermanos son utilizados por [[Mraize]] para mantener a Shallan de su lado.[15]
+
+Aunque Balat parece preocuparse por sus hermanos, no da un paso al frente para protegerlos o ayudarlos. Esto se demuestra cuando los deudores se llevan a Jushu. Sin embargo, Balat le da a [[Shallan]] su cuchillo para que lo ayude a rescatarlo.[16]
 
 ### Helaran
-When [[Helaran\|Helaran]] leaves the house the first time, he doesn't think Balat is ready to lead their brothers. However, several years later, before leaving for a war in [[Alethkar\|Alethkar]], Helaran asks Balat to watch over the family. Balat considers Helaran to be strong and brave and doesn't consider himself to be as good as his older brother. When Helaran and Balat are together, Balat "puffs up" and acts more confident.
+
+Cuando [[Helaran]] abandona la casa por primera vez, considera que Balat no está preparado para liderar a sus hermanos.[8] No obstante, años más tarde, antes de partir a la guerra en Alezkar, Helaran pide a Balat que vele por la familia. Balat ve a Helaran como alguien fuerte y valiente, y no se considera a su altura.[12] Cuando Helaran y Balat están juntos, Balat «saca pecho» y adopta una actitud más confiada.[1]
 
 ### Lin Davar
-Balat is sure his father killed [[Shallan's mother\|his mother]] and her lover. He resents his father's cruelty, to the point where he wishes for the Highprince to take him. Balat is always afraid of stepping up to him. It is only Lin's disapproval of Eylita that pushes Balat to confront him. Lin cripples Balat with a poker.
 
+Balat está seguro de que su padre mató a su madre y al amante de ésta. Está resentido por la crueldad de su padre, hasta el punto de que desea que el alto príncipe se lo lleve.[10] Balat siempre tiene miedo de enfrentarse a él. Solo la desaprobación de Lin hacia Eylita empuja a Balat a enfrentarse a él. Lin lisia a Balat con un atizador. [6]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Balat_Davar
+- Su crueldad con los animales, que utiliza para aliviar sus dolores, está siendo potenciada mágicamente por fuerzas no especificadas de Roshar.{[9]

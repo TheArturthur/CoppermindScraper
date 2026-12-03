@@ -1,8 +1,9 @@
- 
-**RAFO** is a term [[Brandon Sanderson\|Brandon Sanderson]] uses at signings as a non-answer for prying [[17thshard.com\|17th Sharders]] and others. It means "Read and Find Out." When Brandon uses this, it is neutral, and neither means one is right or one is wrong. Many things are RAFO'd because they would spoil future books.
-Robert Jordan popularized this term in this genre, and Brandon "inherited" it, so to speak. Brandon feels bad for simply stating "No, I won't answer.", so he has the RAFO cards made physically. Instead of saying it, he hands out the cards to the fans, and as such it has become a sort of trophy hunt for them.
-RAFO can also be used as a response to questions that are meant to be discussed by fans or ones that will never be answered.
+---
+url: "https://es.coppermind.net/wiki/RAFO"
+---
+![[attachments/250px-Card_rafo.jpg|]] 
+**RAFO** es un término que [[Brandon Sanderson]] utiliza en firmas de libros como una no-respuesta para los insistentes miembros de 17th Shard y otros fans. Significa “Lee y averígualo” (*Read And Find Out* en inglés). Cuando Brandon lo usa, es neutral: no implica que uno esté en lo cierto ni equivocado. Muchas cosas reciben un “RAFO” porque revelar la respuesta arruinaría futuros libros.
 
+Robert Jordan popularizó este término en el género, y Brandon lo "heredó", por así decirlo. A Brandon no le gusta decir simplemente “No, no voy a responder”, así que mandó hacer cartas físicas con la palabra RAFO. En lugar de decirlo, les da estas cartas a los fans, y con el tiempo se han convertido en una especie de trofeo para ellos.[1]
 
-
-https://coppermind.net/wiki/RAFO
+RAFO también puede usarse como respuesta a preguntas que están pensadas para ser discutidas por los fans o que nunca recibirán una respuesta definitiva.[2]

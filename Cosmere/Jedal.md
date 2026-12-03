@@ -1,22 +1,24 @@
-|**Jedal**|
+---
+url: "https://es.coppermind.net/wiki/Jedal"
+---
+|**Jedal **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Margel\|Margel]]|
-|**Children**|[[Spook\|Spook]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hero of Ages\|The Hero of Ages]]*|
+|**Familia **||
+|**Cónyuge **|[[Margel]]|
+|**Hijos **|[[Fantasma]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Héroe de las Eras]]*|
 
-**Jedal** is a [[Skaa\|skaa]] miner from the [[Eastern Dominance\|Eastern Dominance]] of the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]]. He is the father of [[Spook\|Spook]].
+**Jedal** es un minero [[Skaa\|skaa]] del [[Dominio Oriental]] del [[Imperio Final]] en [[Scadrial]]. Es el padre de [[Fantasma]].[1]
 
-## Appearance and Personality
-Jedal is a large man, often covered with dust and dirt because of his job as a miner. He is cruel and brutal, not hesitating to kill his own son after learning of his [[Allomancy\|Allomancy]].
+## Apariencia y personalidad
 
-## History
-Jedal lived in a crowded skaa shack in the Eastern Dominance with his wife, [[Margel\|Margel]]. They had at least one son, also named Jedal, but later called Lestibournes and Spook. Jedal did not approve of Spook running around in the streets and was annoyed by his use of [[High Imperial\|eastern street slang]].
-Allomancy ran in Margel's family, and Spook [[Snapping\|Snapped]] when he was only five years old. Margel presumably soon discovered that he was a tin [[Misting\|Misting]] and sent for her brother, [[Clubs\|Clubs]], hoping that he could protect the boy from execution by the [[Steel Ministry\|Steel Ministry]]. However, Jedal and some other skaa soon learned of Spook's secret and tracked him down. Fearing further retribution from the Steel Ministry, Jedal decided to kill Spook himself to keep his powers a secret. Before he could, Clubs intervened, trading a bag of coins to Jedal for Spook's life. Jedal was angry that Margel had contacted her brother behind his back, but took the deal. He seemingly kept his word and did not betray Clubs to the Steel Ministry after he left with Spook.
+Jedal un hombre grande, que está cubierto a menudo por polvo y tierra debido a su trabajo como minero. Es cruel y salvaje, puesto que no dudó en matar a su propio hijo después de descubrir su [[Alomancia\|alomancia]].[1]
 
+## Historia
 
+Jedal vivía en una chabola de skaa abarrotada en el Dominio Oriental con su mujer, [[Margel]]. Tenían al menos un hijo, también llamado Jedal,[2] aunque después sería llamado Lestibournes y Spook. Jedal no estaba de acuerdo con que Fantasma corretease por las calles y le molestaba que emplease el [[Alto imperial\|argot callejero del este]].[1]
 
-https://coppermind.net/wiki/Jedal
+La alomancia estaba presente en la familia de Margel, y Fantasma [[Romper\|Rompió]] cuando solo tenía cinco años.[3] Margel descubrió pronto que su hijo era un [[Brumoso\|brumoso]] de estaño y mandó buscar a su hermano, [[Clubs]], con la esperanza de que este pudiera proteger al chico de la ejecución del [[Ministerio del Acero]]. Sin embargo, Jedal y algunos otros skaa descubrieron al poco tiempo el secreto de Fantasma y lo localizaron. Temiendo recibir un castigo peor por parte del Ministerio del Acero, Jedal decidió matar él mismo a Fantasma para mantener sus poderes encubierto. Antes de que pudiese, Clubs intervino y ofreció una bolsa llena de monedas a Jedal por la vida de Fantasma. Jedal se enfadó con Margel por haber contactado con su hermano sin habérselo dicho, pero aceptó el trato.[1] Aparentemente, mantuvo su palabra y no delató a Clubs al Ministerio del Acero después de que este último empezase a hacerse cargo de Fantasma.[4]

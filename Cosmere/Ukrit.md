@@ -1,13 +1,13 @@
-|**Ukrit**|
+---
+url: "https://es.coppermind.net/wiki/Ukrit"
+---
+|**Ukrit **||
 |-|-|
-|**Profession**|[[National Assembly Leader\|NAL]]|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|[[Líder de la Asamblea Nacional\|LAN]]|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Escuadrón]]*|
 
-**Ukrit** is a [[National Assembly Leader\|National Assembly Leader]].
-Ukrit confronted [[Ironsides\|Ironsides]], along with NALs [[Algernon Weight\|Weight]] and [[Valda Mendez\|Mendez]], about her leadership of the [[Defiant Defense Force\|Defiant Defense Force]], taking particular issue with the number of damaged ships that require repair. During the meeting, Ironside proposed that the DDF send their entire force of fighters to capture a falling shipyard full of acclivity rings.
+**Ukrit** es un [[Líderes de la Asamblea Nacional\|Líder de la Asamblea Nacional]].[1]
 
-
-
-https://coppermind.net/wiki/Ukrit
+Ukrit se enfrentó a [[Férrea]], junto con los LAN [[Algernon Weight\|Weight]] y [[Valda Méndez\|Méndez]], sobre su liderazgo de la [[Fuerza de Defensa Desafiante]], preocupándose especialmente por el número de naves dañadas que requieren reparación. Durante la reunión, Férrea propuso que la FDD enviara toda su fuerza de cazas a capturar un astillero en caída lleno de anillos de pendiente.[1]

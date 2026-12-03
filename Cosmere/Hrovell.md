@@ -1,16 +1,22 @@
-|**Hrovell**|
+---
+url: "https://es.coppermind.net/wiki/Hrovell"
+aliases:
+  - "De Hrovell"
+---
+|**Hrovell **||
 |-|-|
-|**Ethnicity**|Hroven|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Etnia **|Hroven|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Hrovell** is a nation under the domain of the [[Fjordell Empire\|Fjordell Empire]] located on the continent of [[Opelon\|Opelon]] on [[Sel\|Sel]] during the [[Late Era\|Late Era]]. It is located in the rural southeast of the Fjordell Empire, so they have very little knowledge of what is happening in the world outside their nation. They speak a dialect of Derethi that has evolved so much that many Fjordell have difficulty understanding them.
-Like all the nations in the Fjordell Empire, Hrovell had [[Shu-Dereth\|Shu-Dereth]] as their state religion. However, due to the nation's isolation, some places do not see a Derethi priest for months, many other religions were still practiced in secret, such as the [[Jeskeri Mysteries\|Jeskeri Mysteries]]. Priests of Shu-Dereth considered their souls to be in great danger.
-Hrovell had a standing army which was at the [[Wyrn (title)\|Wyrn's]] disposal.
-The Hroven were an oppressed people who lived in fear, likely of the Fjordell Empire.
+**Hrovell** es una nación bajo el dominio del [[Imperio Fjordell]] situada en el continente de [[Opelon]][1] en [[Sel]] durante la [[Época tardía\|época tardía]]. Se encuentra en el sureste rural del Imperio Fjordell, por lo que tienen muy poco conocimiento de lo que ocurre en el mundo fuera de su nación.[2] Hablan un dialecto del derethi que ha evolucionado tanto que muchos fjordell tienen dificultades para entenderlo.[3]
 
-## Notable Citizens
-[[Forton\|Forton]] - Capable brewing of elixirs to create incredible effects and antidotes to unstoppable poisons.
+Como todas las naciones del Imperio Fjordell, Hrovell tenía al [[Shu-Dereth]] como su religión de estado. Sin embargo, debido al aislamiento de la nación, en algunos lugares no se ve un sacerdote derethi desde hace meses,[4] muchas otras religiones se seguían practicando en secreto, como los [[Misterios Jeskeri]].[3] Los sacerdotes de Shu-Dereth consideraban que sus almas corrían un gran peligro.
 
+Hrovell tenía un ejército permanente que estaba a disposición del [[Wyrn (título)\|Wyrn]].[5]
 
-https://coppermind.net/wiki/Hrovell
+Los hroven eran un pueblo oprimido que vivía atemorizado,[6] probablemente por el Imperio Fjordell.
+
+## Ciudadanos destacados
+
+- [[Forton]] - Capaz de elaborar elixires para crear efectos increíbles y antídotos contra venenos imparables.[3]

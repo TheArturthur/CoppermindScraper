@@ -1,11 +1,10 @@
-|**Ja Dran**|
+---
+url: "https://es.coppermind.net/wiki/Ja_Dran"
+---
+|**Ja Dran **||
 |-|-|
-|**Nation**|[[Marat\|Marat]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Marat]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Ja Dran** is a town in southern [[Marat\|Marat]] on [[Roshar\|Roshar]], located along the coast of the [[Southern Depths\|Southern Depths]]. It is east of [[Rossen Dar\|Rossen Dar]] and [[Jabom\|Jabom]].
-
-
-
-https://coppermind.net/wiki/Ja_Dran
+**Ja Dran** es una localidad del sur de [[Marat]], en [[Roshar]], situada a lo largo de la costa de las [[Profundidades Meridionales]]. Se encuentra al este de [[Rossen Dar]] y [[Jabom]].[1]

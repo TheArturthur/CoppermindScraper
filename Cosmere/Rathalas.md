@@ -1,59 +1,67 @@
-|**Rathalas**|
+---
+url: "https://es.coppermind.net/wiki/Rathalas"
+aliases:
+  - "Grieta"
+  - "La Grieta"
+---
+|**Rathalas **||
 |-|-|
-||
-||
-|**Region**|[[Eastern Crownlands\|Eastern Crownlands]]|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Rathalas_locator.png]]||
+|![[attachments/200px-Rathalas_by_Connor_Chamberlain.jpg]]||
+|**Región **|[[Tierras de la Corona Orientales]]🐱︎|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Rathalas**, also known as the **Rift** and formerly called **Rathalathar**, was a city in the northern part of the [[Eastern Crownlands\|Eastern Crownlands]] near central [[Alethkar\|Alethkar]]. The city was burnt to the ground in 1163 and has not since been rebuilt. The people of Rathalas are sometimes referred to as **Rifters** and have a distinct nasally accent. Rathalas was large enough to house tens of thousands of people.
+**Rathalas**, también conocida como **la Grieta** y anteriormente llamada **Rathalathar**,[1] fue una ciudad localizada en la zona norte de las [[Tierras de la Corona Orientales]], cercana al centro de [[Alezkar]]. La ciudad fue reducida a cenizas en el año 1163 y no ha sido reconstruida desde entonces. A veces a la gente de Rathalas se la llamaba **grietanos** y tenían un acento nasal muy característico.[2] Rathalas era lo suficientemente grande como para albergar a decenas de miles de personas.[3]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 History. [[#History]] 
+Rathalas era una ciudad escalonada, construida sobre plataformas en las paredes del abismo. Se podía acceder a ella desde las llanuras en la parte superior y desde la boca del cañón por debajo de la ciudad.[3] En el pasado, la gente solía acceder a la ciudad mediante rampas a la altura de las llanuras.[4]
 
-2. [[#Unification of Alethkar .281141.29]] 
-2. [[#Rebellion of Rathalas .28.7E1151.E2.80.941163.29]] 
-2. [[#Destruction of Rathalas .281163.29]] 
-2. [[#Bandit hideout]] 
+Rathalas se ubica en la costa este del [[Mar de las Lanzas\|mar de las Lanzas]] y está cerca de los principados de [[Principado Thanadal\|Thanadal]] y [[Principado Kholin\|Kholin]].[5] Está situada cerca de la ciudad spren de [[Celebrant]], dentro del [[Reino Cognitivo]].[6] En algún lugar al sudeste se encuentra la fonda de Vedelliar, sin embargo, se desconoce si este pueblo pertenece a las Tierras de la Corona Orientales o a las [[Colinas Irreclamadas]].[7]
 
+La ciudad residía en un profundo abismo que por un extremo se estrecha y por el otro se abre al mar de las Lanzas. El desfiladero que sostenía la ciudad tiene al menos 45 metros de profundidad y modelado por la naturaleza en forma de uve.[2] La zona encima del desfiladero es llana y rocosa y la ciudad era difícil de detectar cuando se abordaba desde arriba. Una muralla rodea la abertura de la Grieta en todos sus lados excepto en el lado oeste.[2] Tras convertirla en su escondrijo, los bandidos construyeron una torre de vigía para controlar la entrada principal.[4] También fortificaron el tejado de un edificio en ruinas y construyeron una zona de carpintería sobre él. Esta zona contiene, a su vez, dos barcos en un muelle oculto.[8]
 
-3 Notable Citizens. [[#Notable Citizens]] 
-4 Notes. [[#Notes]] 
+El cauce del río cercano a la ciudad no retiene agua y solo se llena durante las tormentas.[7] Esto se debe a que los rocabrotes que rodean el lecho del río consumen grandes cantidades de agua.[7] Estos crecen hasta alcanzar tamaños enormes, con troncos que superan la altura de la cintura de un hombre y enredaderas tan gruesas como la muñeca de una persona.[7] Se sabe que unos pocos de estos rocabrotes han llegado a medir casi tres metros de alto.[9][10]
 
+## Historia
 
-## Geography
-Rathalas was a tiered city built on struts up the side of chasm walls. It could be accessed from both the plains above and the canyon mouth below the city. In the past, people generally entered the city via ramps from the plains level though.
-Rathalas is on the eastern shore of the [[Sea of Spears\|Sea of Spears]], and is near the [[Thanadal princedom\|Thanadal]] and [[Kholin princedom\|Kholin princedoms]]. It is situated close to the spren city of [[Celebrant\|Celebrant]] within the [[Shadesmar\|Cognitive Realm]]. Somewhere to the south-east is the waystop Vedelliar, however it is unknown whether this town is within the Eastern Crownlands or [[Unclaimed Hills\|Unclaimed Hills]].
-The city resided within a deep chasm that narrows at one end and opens onto the Sea of Spears at the other. The canyon that held the city is at least 150 feet deep and V shaped in nature. The area above the canyon is flat and rocky and the city was difficult to spot when approached from above. A wall enclosed the opening to the Rift on all sides except the western. After the bandits made it their hideout, they created a watchpost to guard the main entrance. They also fortiﬁed the roof of a gutted building and built a carpentry yard on top of it. The yard also houses two ships in a hidden bay.
-The riverbed near to the city does not retain water, only filling during storms. This is due to the rockbuds surrounding the riverbed consuming large quantities of water. The rockbuds grow to exceptional sizes with trunks growing as tall as a man's waist and vines as thick as a man's wrist. A few of these rockbuds are known to have grown to nine feet tall.
+### Unificación de Alezkar (1141)
 
-## History
-### Unification of Alethkar (1141)
-Rathalas was besieged by [[Gavilar\|Gavilar]] Kholin during his campaign to unite the princedoms of Alethkar. During the attack, [[Dalinar\|Dalinar]] Kholin sought out and killed Brightlord [[Tanalan's father\|Tanalan]], winning himself the [[Shardblade\|Shardblade]] [[Oathbringer (Shardblade)\|Oathbringer]]. Although he had instructions to kill Tanalan's [[Tanalan\|heir]], Dalinar spared the boy's life and he and his [[Tanalan's mother\|mother]] fled.
+Rathalas fue asediada por [[Gavilar Kholin]] durante su campaña de unificación de todos los principados de Alezkar. Durante el ataque, [[Dalinar Kholin]] localiza y mata al brillante señor [[Padre de Tanalan\|Tanalan]], ganando así la [[Hoja esquirlada\|hoja esquirlada]] [[Juramentada (hoja esquirlada)\|Juramentada]]. A pesar de que las instrucciones que tiene son las de matar al [[Tanalan\|heredero]] de Tanalan, Dalinar le perdona la vida al niño y él y su [[Madre de Tanalan\|madre]] huyen.[2]
 
-### Rebellion of Rathalas (~1151—1163)
-Years later, Tanalan's son (with whom he shared a name), returned to Rathalas and demanded the return of his father's Blade. The reappearance of Tanalan destabilized the area, leading to the threat of rebellion within the entire region of the Eastern Crownlands. Gavilar attempted to quell the region through political means but was ultimately unsuccessful, due in part to support of the rebellion from at least one of the other highprinces.
+### Rebelión de Rathalas (~1151—1163)
 
-  The burning of Rathalas
-### Destruction of Rathalas (1163)
-After twelve years of failed negotiations between Gavilar and [[Tanalan\|Tanalan]], Dalinar and [[Torol Sadeas\|Sadeas]] returned to the Rift to end the rebellion. Against his nature but at the behest of his wife, Dalinar offered Tanalan a final chance to submit to the king and save his city. Tanalan seemingly accepted Dalinar's truce, offering him information about the highprince who had supported the rebellion and naming Sadeas as traitor. Dalinar, believing that one of Sadeas' Shardbearers had recently left the city, followed in pursuit only to fall into a trap set by Tanalan, who hoped to separate Dalinar from the Kholin army and kill him. Dalinar returned to Rathalas after the attempt on his life failed and ordered the city razed to the ground and its people slaughtered in order to set an example. During the battle, Tanalan was killed by Dalinar after he watched his family die.
-[[Evi\|Evi]] Kholin was killed during the battle after secretly travelling to the city to plead with them to surrender. In order to hide the true nature of her death and as well to justify the destruction of the city, a narrative was constructed that claimed that Evi's assassination prompted the ensuing slaughter.
+Años más tarde, el hijo de Tanalan (con quien comparte el nombre) regresa a Rathalas y exige que le devuelvan la espada de su padre. Su reaparición desestabiliza toda la zona, lo que lleva a una amenaza de rebelión en toda la región de las Tierras de la Corona Orientales.[11] Gavilar intenta apaciguar la región por medios políticos, pero no consigue tener éxito, en parte debido al apoyo a la rebelión de al menos uno de los otros altos príncipes.[12]
 
-### Bandit hideout
-During the War of Reckoning, a group of bandits claimed the city as their hideout. These bandits were led by a woman known only as the [[Bandit Queen\|Bandit Queen]]. They raided caravans and took hostages, but didn’t relish bloodshed, and they killed only when they deemed it absolutely necessary. During the last year of the war, a man named [[Ylt\|Ylt]] arrived. He killed the Bandit Queen and conﬁned her trusted lieutenant, [[Teryn\|Teryn]], in the prison. As their leader, Ylt started to radicalize the bandits and promised amazing powers in exchange for their faith and worship. He later traveled with his apprentice [[Kaiana\|Kaiana]] and some converts to steal [[Taln\|Taln]]’s [[Honorblade\|Honorblade]]. Ylt’s preaching and ﬂaunting of the Honorblade has attracted new recruits and encouraged violence, escalating the brutality of the bandits’ activities in the [[Unclaimed Hills\|Unclaimed Hills]].
+![[attachments/250px-The_Rift_by_greatunknown.png|La destrucción de Rathalas]] 
 
-## Notable Citizens
-[[Bandit Queen\|Bandit Queen]]
-Brightlord [[Tanalan\|Tanalan]] (son)
-Brightlord [[Tanalan's father\|Tanalan]] (father)
-[[Ubo\|Ubo]]
-[[Tanalan's mother\|Tanalan's mother]]
-[[Teryn\|Teryn]]
+### Destrucción de Rathalas (1163)
 
+Tras doce años de negociaciones fallidas entre Gavilar y [[Tanalan]], Dalinar y [[Torol Sadeas\|Sadeas]] regresaron a la Grieta para poner fin a la rebelión. En contra de su naturaleza y a petición de su esposa, Dalinar le ofreció a Tanalan una última oportunidad para someterse al rey y salvar así su ciudad. Aparentemente, Tanalan acepta la tregua de Dalinar, y a cambio le ofrece información sobre el alto príncipe que ha apoyado la rebelión y nombra a Sadeas como el traidor.[7] Dalinar, con la creencia que uno de los portadores de esquirlada de Sadeas había abandonado la ciudad, lo persigue solo para caer en una trampa tendida por Tanalan, que tenía la esperanza de separar a Dalinar del ejército Kholin y matarlo.[13] Dalinar regresa a la ciudad después de que fracasara el atentado contra su vida y ordena que la ciudad sea arrasada hasta los cimientos y que su gente sea masacrada para dar ejemplo. Durante la batalla, Tanalan es asesinado por Dalinar después de ver morir a su familia.[3]
 
-https://coppermind.net/wiki/Rathalas
+[[Evi Kholin]] muere durante esta batalla, después de viajar en secreto a la ciudad para suplicarles que se rindieran. Con el fin de ocultar la verdadera naturaleza de su muerte y también para justificar la destrucción de la ciudad, se construye un relato que afirma que Evi fue asesinada, y que esto había sido lo que provocó la masacre.[3]
+
+### Escondrijo de los bandidos
+
+Durante la guerra de la Venganza, un grupo de bandidos reclamó la ciudad como su escondrijo. Estos bandidos estaban liderados por una mujer conocida únicamente como la reina de los bandidos. Este grupo asaltaba caravanas y tomaba rehenes, pero no se deleitaban en el derramamiento de sangre y tan sólo mataban cuando lo consideraban absolutamente necesario. Durante el último año de la guerra, llegó un hombre llamado Ylt. Este mató a la reina de los bandidos y encerró en prisión a su fiel teniente, Teryn. Como su líder, Ylt comenzó a radicalizar a los bandidos y prometió grandes poderes a cambio de su fe y veneración. Más tarde, viajó con su aprendiz Kaiana y algunos conversos a robar la [[Hoja de Honor\|hoja de Honor]] de [[Taln]]. Los pregones y alardes de Ylt sobre la hoja de Honor atrayeron a nuevos reclutas y promovieron la violencia, escalando la brutalidad de la actividad de los bandidos en las [[Colinas Irreclamadas]].[4] [NdT 1]
+
+## Ciudadanos destacados
+
+- La reina de los bandidos[NdT 2]
+
+- Brillante señor [[Tanalan]] (hijo)
+
+- Brillante señor [[Padre de Tanalan\|Tanalan]] (padre)
+
+- Ubo
+
+- [[Madre de Tanalan]]
+
+- Teryn
+
+## Notas del traductor

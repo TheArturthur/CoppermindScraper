@@ -1,13 +1,13 @@
-|**Iald**|
+---
+url: "https://es.coppermind.net/wiki/Iald"
+---
+|**Iald **||
 |-|-|
-|**Region**|[[Opelon\|Opelon]]|
-|**Nation**|[[Arelon\|Arelon]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Opelon]]🐱︎|
+|**Nación **|[[Arelon]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Iald** is a port city in [[Arelon\|Arelon]] on the planet of [[Sel\|Sel]]. It is located in the [[/wiki/Arelon#Plantations]], and is adjacent to the Nae Plantation.
-During [[Iadon\|Iadon's]] reign, Iald is the second wealthiest city in the country, behind only [[Kae\|Kae]]. [[Roial\|Roial]] is the governor of Iald before the [[Reod\|Reod]], and after the catastrophe, Roial's holdings include the city, making him fabulously wealthy.
+**Iald** es una ciudad portuaria de [[Arelon]] en el planeta de [[Sel]].[1] Se encuentra en la [[Arelon\|Plantación de Ial]], y es adyacente a la Plantación de Nae.[2]
 
-
-
-https://coppermind.net/wiki/Iald
+Durante el reinado de [[Iadon]], Iald es la segunda ciudad más rica del país, sólo por detrás de [[Kae]]. [[Roial]] es el gobernador de Iald antes del [[Reod]], y después de la catástrofe, las posesiones de Roial incluyen la ciudad, haciéndolo fabulosamente rico.[1]

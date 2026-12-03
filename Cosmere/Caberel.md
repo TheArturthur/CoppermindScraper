@@ -1,23 +1,25 @@
-|**Caberel**|
+---
+url: "https://es.coppermind.net/wiki/Caberel"
+---
+|**Caberel **||
 |-|-|
-|**Titles**|Lieutenant|
-|**Profession**|Law enforcement|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Títulos **|Teniente|
+|**Oficio **|Fuerzas de la ley|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-Lieutenant **Caberel** is a member of the [[Elendel\|Elendel]] constabulary on [[Scadrial\|Scadrial]].
+La teniente **Caberel** es miembro de la comisaría de [[Elendel]] en [[Scadrial]].[1]
 
-## Appearance and Personality
-She is stout. She rolls her eyes at [[Claude Aradel\|Claude Aradel's]] micromanaging, but [[Marasi\|Marasi]] believes that Caberel is fond of him. She is not particularly principled.
+## Apariencia y personalidad
 
-## History
-Caberel worked in the Fourth Octant precinct offices under Constable-General Aradel. Caberel was one of a small number of female constables, and one of the few people who treated Marasi with respect.
-Aradel told her that increased constabulary presence was needed at pubs during the night due to striking workers congregating nearby, and Caberel agreed to increase patrols.
-Caberel was present during the interrogation of [[Rian\|Rian]] after the attempted assassination of [[Replar Innate\|Replar Innate]]. She tried to determine whether Rian could be connected to the murder of [[Winsting Innate\|Winsting Innate]]. Since Rian was not 
-cooperating, Caberel suggested coercing information from him through physical violence or by threatening his daughter; Marasi was forced to remind her that such tactics were illegal.
+Es una mujer fornida.[2] Pone los ojos en blanco al oír a [[Claude Aradel]] intentar controlar todo en exceso, pero [[Marasi]] cree que Caberel lo estima.[1] No es una mujer especialmente de principios.[2]
 
+## Historia
 
+Caberel trabajaba en las oficinas del Cuarto Octante bajo las órdenes del alguacil general Aradel. Caberel era una de las pocas mujeres alguaciles y una de las pocas personas que trataba a Marasi con respeto.[1]
 
-https://coppermind.net/wiki/Caberel
+Aradel le dijo que debían incrementar la presencia de la comisaría en los pubs durante la noche debido a que los trabajadores en huelga se congregaban cerca y Caberel estuvo de acuerdo en incrementar las patrullas.[1]
+
+Caberel estaba presente durante el interrogatorio de [[Rian]] por el intento de asesinato de [[Replar Innate]]. Intentó determinar si Rian podría estar conectado con el asesinato de [[Winsting Innate]]. Como Rian no cooperaba, Caberel sugirió obligarlo a darles información mediante la violencia física o amenazando a su hija; Marasi se vio obligada a recordarle que tácticas así eran ilegales.[2]

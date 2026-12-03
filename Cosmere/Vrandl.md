@@ -1,33 +1,28 @@
-|**Vrandl**|
+---
+url: "https://es.coppermind.net/wiki/Vrandl"
+---
+|**Vrandl **||
 |-|-|
-|**Profession**|[[Artifabrian\|Artifabrian]]|
-|**Groups**|[[Vriztl Guild\|Vriztl Guild]]|
-|**Residence**|[[Thaylen City\|Thaylen City]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|[[Artifabriano]]|
+|**Grupo **|[[Gremio Vriztl]]🐱︎|
+|**Residencia **|[[Ciudad Thaylen]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Vrandl** is a [[Thaylen\|Thaylen]] [[Artifabrian\|artifabrian]] on [[Roshar\|Roshar]] and a member of the [[Vriztl Guild\|Vriztl Guild]].
+**Vrandl** es una [[Thayleño\|thayleña]] en [[Roshar]] y miembro del [[Gremio Vriztl]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Es una mujer bajita que prefiere [[Havah\|havahs]] a la ropa tradicional thayleña. Lleva sus cejas con ondas tensas. Es mayor a su colega [[Ulvlk]]. Es muy leal a su gremio, y questiona los motivos de [[Navani Kholin]].[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-She is a short woman who prefers [[Havah\|havahs]] to traditional Thaylen dress. She wears her eyebrows in tight curls. She is older than her colleague [[Ulvlk\|Ulvlk]]. She is very loyal to her guild, and she questions the motives of [[Navani Kholin\|Navani Kholin]].
+Como miembro del Gremio Vriztl, Vrandl conoce mucho sobre las propiedades de la [[Luz tormentosa\|luz tormentosa]] y los [[Fabrial\|fabriales]], incluyendo ciertos "secretos profesionales" que son compartidos solo entre miembros del gremio.[1] Sirve en la corte de la reina [[Fen Rnamdi]] en [[Ciudad Thaylen]].[2]
 
-## Attributes and Abilities
-As a member of the Vriztl Guild, Vrandl is knowledgeable regarding the known properties of [[Stormlight\|Stormlight]] and [[Fabrial\|fabrials]], including certain "trade secrets" that are shared only among guild members. She serves in Queen [[Fen Rnamdi\|Fen Rnamdi's]] court in [[Thaylen City\|Thaylen City]].
+## Historia
 
-## History
-In 1175, Vrandl and Ulvlk visited [[Urithiru\|Urithiru]] to listen to Navani's lectures on fabrials. During their visit, [[Raboniel\|Raboniel]] invaded the tower and fighting between the [[Singer\|singers]] and humans commenced. Navani made contact with the [[Sibling\|Sibling]] and began receiving information about Raboniel's likely plans. As an expert on fabrials, Navani was aware that the two Thaylen scholars might have confidential information that would be crucial to defending the tower, and she kept them close by.
-Acting on the Sibling's instructions, Navani sought a method to quickly transfer Stormlight between gemstones. Vrandl became suspicious since Navani needed very specific information that only she and Ulvlk could provide, and believed that Navani was trying to trick them into revealing their "trade secrets". Navani rebuked the Thaylens for withholding information that could potentially save humanity, but Vrandl remained silent. Ulvlk, however, decided to reveal the Vriztl secret of using a [[/wiki/Lights#The Tones]] created by tuning forks to transfer Light between gems. Vrandl was incensed; she maintained her position that Navani's motivation was a ruse. She told Ulvlk that she would be expelled by the guild for revealing their secret, although Navani reassured a nervous Ulvlk that she only wanted to stop the invaders. Vrandl was presumably persuaded by Navani, as the [[Coalition of monarchs\|coalition]] scholars were soon provided with two tuning forks by the Thaylens.
+En 1175, Vrandl y Ulvlk visitaron [[Urithiru]] para escuchar una presentación de Navani sobre fabriales. Durante su visita, [[Rabeniel]] invadió la torre y empezó la lucha entre los [[Cantor\|cantores]] y los humanos. Navani contactó con el [[Hermano]] y empezó a recivir información sobre los posibles planes de Rabeniel.[3] Al ser una experta en fabriales, Navani se da cuenta de que las dos eruditas thayleñas pueden tener información confidencial que podría ser crucial para defender la torre, así que las mantuvo cerca.[2]
 
-
-
-https://coppermind.net/wiki/Vrandl
+Actuando bajo las órdenes del Hermano, Navani buscó un método para transferir luz tormentosa entre gemas rápidamente. Vrandl sospecha ya que Navani necesitaba información muy concreta que solo ella y Ulvlk podían dar, y creía que Navani estaba intentando engañarlas para que revelaran sus "secretos profesionales". Navani refuta a las thayleñas por guardar información que puede potencialmente salvar a la humanidad, pero Vrandl se mantiene callada. Ulvlk, por otro lado, decide revelar el secreto del Vriztl usando una [[Luces\|frecuencia específica del sonido]] creada por un diapasón para transferir luz entre gemas. Vrandl se indignó, ya que mantenía que la motivación de Navani era un engaño. Le dijo a Ullvlk que sería expulsada del gremio por revelar sus secretos, aunque Navani aseguró a la nerviosa Ulvlk que ella solo quería detener a los invasores. Presuntamente, Vrandl acaba siendo persuadida por Navani, ya que los eruditos de la [[Coalición de monarcas\|coalición]] recibieron dos diapasones de los thayleños poco después.[1]

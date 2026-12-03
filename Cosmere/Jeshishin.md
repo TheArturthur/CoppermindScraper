@@ -1,14 +1,14 @@
-|**Jeshishin**|
+---
+url: "https://es.coppermind.net/wiki/Jeshishin"
+---
+|**Jeshishin **||
 |-|-|
-|**Abilities**|[[Fused\|Fused]] |
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Fusionado]] ([[Shanay-im]])|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Jeshishin** is a *[[Shanay-im\|shanay-im]]* [[Fused\|Fused]] on [[Roshar\|Roshar]].
-During the [[True Desolation\|True Desolation]], Jeshishin was present when [[Raboniel\|Raboniel]] proposed her plan to invade [[Urithiru\|Urithiru]] at a meeting with the [[Nine\|Nine]]. He had participated in a previous attack on the tower that was rebuffed, and demanded to know how she planned to make it into the well-protected heart of the tower. Raboniel told him that [[Taravangian\|Taravangian's]] espionage would allow her the access needed to successfully repurpose the tower's defenses.
+**Jeshishin** es un [[Fusionado]] *[[Shanay-im\|shanay-im]]* en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Jeshishin
+Durante la [[Verdadera Desolación]], Jeshishin estuvo presente cuando [[Rabeniel]] propuso su plan para invadir [[Urithiru]] en una reunión con los [[Nueve]]. Había participado en un ataque anterior a la torre que fue rechazado, y exigió saber cómo planeaba ella llegar al corazón bien protegido de la torre. Rabeniel le dijo que gracias al espionaje de [[Taravangian]] tendría el acceso necesario para reconvertir con éxito las defensas de la torre.[1]

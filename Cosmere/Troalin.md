@@ -1,20 +1,20 @@
-|**Troalin**|
+---
+url: "https://es.coppermind.net/wiki/Troalin"
+---
+|**Troalin **||
 |-|-|
-|**Family**|
-|**Siblings**|[[Aledin\|Aledin]]|
-|**Relatives**|[[Slowswift\|Slowswift]]|
-|**Groups**|[[Originators\|Originators]]|
-|**Residence**|[[Fadrex City\|Fadrex City]]|
-|**Ethnicity**|Skaa, Noble|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hero of Ages\|The Hero of Ages]]*|
+|**Familia **||
+|**Hermanos **|[[Aledin]]|
+|**Parientes **|[[Lentoveloz]]|
+|**Grupo **|[[Originadores]]🐱︎|
+|**Residencia **|[[Ciudad Fadrex]]|
+|**Etnia **|Skaa, Noble|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Héroe de las Eras]]*|
 
-**Troalin** is a young [[Noble\|noble]] from [[Fadrex City\|Fadrex City]] on [[Scadrial\|Scadrial]]. He was the cousin of [[Slowswift\|Slowswift]] and had a brother named [[Aledin\|Aledin]]. His widowed mother was executed for having a dalliance with a skaa servant.
+**Troalin** es un joven [[Noble\|noble]] de [[Ciudad Fadrex]], en [[Scadrial]]. Era el primo de [[Lentoveloz]] y tenía un hermano llamado [[Aledin]]. Su madre viuda fue ejecutada por haber tenido un romance con un sirviente skaa.[1]
 
-## History
-Slowswift quickly makes his cousins Troalin and Aledin available to [[Vin\|Vin]] when she asks him for two men that he trusts. They help Vin escape observation at a ball, concealing two of [[Aradan Yomen\|Aradan Yomen's]] spies that Vin knocked unconscious. The two brothers were implicated in assisting Vin and briefly imprisoned, but were later released when Yomen and [[Elend Venture\|Elend Venture]] formed an alliance. They survived the [[Final Ascension\|Final Ascension]] and became distinguished leaders under [[Spook\|Spook]].
+## Historia
 
-
-
-https://coppermind.net/wiki/Troalin
+Lentoveloz rápidamente pone a disposición de Vin a sus primos Troalin y Aledin cuando ella le pide dos hombres en los que confíe.[2] Ayudan a Vin a escapar de ser observada en un baile, ocultando a dos espías de [[Aradan Yomen]] que Vin dejó inconscientes.[2] Los dos hermanos fueron acusados por ayudar a Vin y estuvieron brevemente encarcelados, pero más tarde fueron liberados cuando Yomen y [[Elend Venture]] formaron una alianza. Sobrevivieron la [[Ascensión Final]] y se convirtieron en líderes distinguidos bajo el gobierno de [[Fantasma]].[1]

@@ -1,33 +1,26 @@
-|**Dio**|
+---
+url: "https://es.coppermind.net/wiki/Dio"
+---
+|**Dio **||
 |-|-|
-||
-|**Abilities**|[[Splinter\|Splinter]] of [[Devotion\|Devotion]]|
-|**Bonded With**|[[Eventeo\|Eventeo]]|
-|**Species**|[[Seon\|Seon]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|![[attachments/Aon_Dio.svg]]||
+|**Capacidades **|[[Astilla]] de [[Devoción]]|
+|**Vinculado con **|[[Eventeo]]|
+|**Especie **|[[Seon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Dio** is a [[Seon\|seon]], a magical being on [[Sel\|Sel]]. He is bonded to King [[Eventeo\|Eventeo]] of [[Teod\|Teod]] on [[Sel\|Sel]].
+**Dio** es un [[Seon\|seon]], un ser mágico de [[Sel]]. Está vinculado con el rey [[Eventeo]] de [[Teod]] en [[Sel]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Como todos los seones, Dio es como una bola de luz del tamaño de un melón,[2] con su [[Aon\|aon homónimo]] en el centro.[1] Aon Dio significa «firme» e «inamovible».[3] Dio tiene una voz «melodiosa».[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Like all seons, Dio appears as a melon-sized ball of light, with his [[/wiki/Aon#Dio]] at the center. Aon Dio means "steadfast" and "immovable". Dio has a "melodious" voice.
+Dio es consciente y tiene los poderes de volar, generar luz, habla humana y comunicación instantánea con cambio de forma.[1] Se entiende que tiene otros poderes comunes a todos los seones, como la inmortalidad. Se refiere a Eventeo como su «amo» y por ello es probable que esté vinculado con él.[1]
 
-## Attributes and Abilities
-For more information, see [[Seon\|Seon]].
-Dio is sapient, and has the powers of flight, light generation, human speech, and instant communication with shapeshifting. He presumably has other powers common to all seons, such as immortality. He refers to Eventeo as his "master" and is therefore likely bonded to him.
+## Historia
 
-## History
-When [[Sarene\|Sarene]] is in [[Arelon\|Arelon]], she uses the communication powers of her seon, [[Ashe\|Ashe]], to contact her father Eventeo in [[Teod\|Teod]]. She assumes that he is using Dio for the same purpose, although Eventeo has access to multiple seons. Ashe later notes that Dio may have information about [[Kiin\|Kiin's]] possible disinheritance, since Dio is close to the king. Eventeo later physically sends Dio to Arelon in order to contact [[Hrathen\|Hrathen]].
-
-
-
-https://coppermind.net/wiki/Dio
+Cuando [[Sarene]] está en [[Arelon]], usa los poderes de comunicación de su seon, [[Ashe]], para contactar con su padre Eventeo en [[Teod]]. Ella da por hecho que él está usando a Dio con el mismo propósito,[2] aunque Eventeo tiene acceso a múltiples seones.[4] Más tarde, Ashe se da cuenta de que Dio puede tener información sobre la posible desheredación de [[Kiin]], ya que Dio está cerca del rey.[4] Posteriormente, Eventeo envía físicamente a Dio a Arelon para contactar con [[Hrathen]].[1]

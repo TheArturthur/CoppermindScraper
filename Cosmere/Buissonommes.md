@@ -1,16 +1,14 @@
-|**Buissonommes**|
+---
+url: "https://es.coppermind.net/wiki/Buissonommes"
+---
+|**Buissonommes **||
 |-|-|
-|**Profession**|Playwright|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Oficio **|Dramaturgo|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Buissonommes** is a playwright on [[Scadrial\|Scadrial]]. They cowrote the *[[A Hero for All Ages\|A Hero for All Ages]]* operetta with [[Sablerfils\|Sablerfils]] for [[Clarvonne's Theater\|Clarvonne's Theater]].
+**Buissonommes** es un dramaturgo en [[Scadrial]]. Co-compuso la opereta *[[Un héroe para todas las eras]]* con [[Sablerfils]] para el [[Teatro Clarvonne]].[1]
 
-## Trivia
-"Sablerfils" loosely translates from French as "Sanderson" and has been confirmed as a cameo for Brandon. "Buissonommes" similarly translates as "Bushman", which is [[Emily Sanderson\|Emily Sanderson's]] maiden name. It is also the last name of Brandon's father-in-law Matt, who is a musician that has advised Brandon on lyrics and poetry in his books. Although unconfirmed, it is likely that Buissonommes is a cameo for Emily and/or Matt.
+## Curiosidades
 
-
-
-
-https://coppermind.net/wiki/Buissonommes
+- "Sablerfils" se traduce vagamente del francés como "Sanderson" y se ha confirmado como un cameo de Brandon.[2] "Buissonommes" se traduce de manera similar como "Bushman", que es el apellido de soltera de [[Emily Sanderson]]. También es el apellido del suegro de Brandon, Matt, quien es un músico que ha asesorado a Brandon sobre letras y poesía en sus libros. Aunque no está confirmado, es probable que Buissonommes sea un cameo de Emily y/o Matt.

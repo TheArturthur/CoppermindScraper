@@ -1,83 +1,56 @@
-|**Prasanva**|
+---
+url: "https://es.coppermind.net/wiki/Prasanva"
+aliases:
+  - "AlmaDoble"
+  - "Sanvith Prasanva Maahik va Sila"
+---
+|**Prasanva **||
 |-|-|
-||
-|**Abilities**|[[Aetherbound\|Aetherbound]], [[Worldhopper\|Worldhopper]]|
-|**Bonded With**|[[Silajana\|Silajana]]|
-|**Titles**|Grand Aetherbound of the twelve kingdoms, Raj of the Coriander Court|
-|**Aliases**|TwinSoul, Shri Prasanva, Pras|
-|**Groups**|[[Ghostbloods\|Ghostbloods]]|
-|**Homeworld**|[[Dhatri\|Dhatri]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|![[attachments/200px-Twinsoul.png]]||
+|**Capacidades **|[[Etervínculo]]🐱︎, [[Saltamundos]]|
+|**Vinculado con **|[[Silajana]]|
+|**Títulos **|Gran etervínculo de los doce reinos, rajá de la Corte del Cilantro[1]|
+|**Apodos **|AlmaDoble[2], Shri Prasanva[3], Pras[4]|
+|**Grupo **|[[Los Sangre Espectral]]🐱︎|
+|**Mundo natal **|[[Dhatri]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Sanvith Prasanva Maahik va Sila**, more commonly known as **Shri Prasanva** or simply **Prasanva**, and operating under the alias **TwinSoul** as a member of the [[Ghostbloods\|Ghostbloods]], is an [[Aetherbound\|aetherbound]] of [[Silajana\|Silajana]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Sanvith Prasanva Maahik va Sila**, más conocido como **Shri Prasanva** o simplemente **Prasanva**, y operando bajo el alias **AlmaDoble** como miembro de los [[Sangre Espectral]],[1][3][2] es un [[Etervínculo\|etervínculo]] de [[Silajana]].[4]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes & Abilities. [[#Attributes .26 Abilities]] 
-3 History. [[#History]] 
-4 Relationships. [[#Relationships]] 
+## Apariencia y personalidad
 
-4. [[#Silajana]] 
-4. [[#Ghostbloods]] 
+![[attachments/200px-TwinSoul_by_GrenDraws.jpg|]] 
+Aparece como un hombre octogenario[5], con una piel bronceada moteada de manchas por la edad, lleva una barba blanca corta con largos bigotes.[2]
 
-4. [[#Kelsier]] 
-4. [[#Moonlight]] 
-4. [[#Other Ghostbloods]] 
+Es un hombre amable, que incluso con aquellos que rechazan sus ofertas, como mantener una relación amistosa con [[Marasi Colms]] después de que ella rechazase su oferta de unirse a los Sangre Espectral, le permite irse sin sufrir consecuencias a pesar de lo que había descubierto sobre ellos.[6]
 
+Venera a los éteres, adorando a Silajana en particular, viéndolo a él (y a todos los éteres) como iguales a [[Adonalsium]], siendo incluso anteriores.[4] Predica abiertamente su fe a otros, lo que incluso requiere que dé a sus enemigos la oportunidad de arrepentirse antes de enfrentarse a ellos.[1]
 
-4. [[#Marasi]] 
+## Atributos y habilidades
 
+Como [[Etervínculo\|etervínculo]], Prasanva puede usar rosaíta para crear construcciones. Lo ha utilizado para hacer gafas, una pluma (para la cual necesita tinta aparte), un mapa tridimensional, varios objetos simples y una armadura de tres metros y medio de altura mientras se alimenta del [[Dor]] purificado.[2][1] No puede usarlo para hacer armas, ya que no entiende su mecánica.[4] En planetas sin ciertos campos de [[Investidura]], como [[Scadrial]], solo puede crear construcciones que estén conectadas a él; si el contacto se rompe, la construcción se desmorona en un polvo fino, y luego se desvanece como niebla.[4][5] La formación de las construcciones también toma agua de su cuerpo.[4]
 
-5 Notes. [[#Notes]] 
+## Historia
 
+![[attachments/406px-TwinSoul_Mech_by_Heatherly.jpeg|Prasanva envuelto en una armadura de rosaíta.]] 
+Una vez vivió en  [[Dhatri]], donde se vinculó con el éter [[Silajana]]. Al parecer, ocupaba una posición de autoridad elevada, siendo el rajá de la Corte del Cilantro y gran etervínculo de los doce reinos, aunque aún no se sabe qué implica exactamente esto.[1]
 
-## Appearance and Personality
- 
-He looks like an octogenarian man with liver-spotted deep tan skin, and he wears a short powder-white beard with long mustaches. By 348 [[Catacendre\|PC]], Prasanva is quite old, but he still stands tall, not the least bit bowed by age. He is a little unsteady on his feet however, often gripping nearby objects to steady himself. His age has also taken a toll on his eyes, and he often uses glasses when reading something. One of Prasanva’s palms contains a spot of roseite, the flesh and muscles being completely replaced, making his bones visible. As a member of the Ghostbloods, Prasanva has a tattoo of three interlocking diamonds somewhere on his body. During his time in Bilming, Prasanva dressed in a suit, following Bilming’s fashion trends. He also wears the clothing of his home planet however, such as a loose fitting uniform, which includes a bright yellow sash wrapped around his waist.
-He is a kindly man who remains so even to those who reject his offers, such as remaining amicable with [[Marasi Colms\|Marasi Colms]] after she turns down his offer to join the Ghostbloods and insisting that she doesn’t get harmed despite what she has learned about them. Prasanva also likes seeing people uphold their personal codes. He hates not being able to see someone’s face, due to for example a mask like those worn by the Southern Scadrians. When Prasanva is in deep thought, he tends to play with his mustaches. He is also an extremely polite man, and an excellent mathemetician. He also enjoys showing off his abilities. Like all Ghostbloods, Prasanva follows their three basic tenets, keeping their knowledge hidden from outsiders, protecting Scadrial and trusting eachother.
-He worships the aethers, giving his worship to Silajana in particular, seeing him (and all the other aethers) as being equals to [[Adonalsium\|Adonalsium]], even predating them. He will openly preach his faith to others, which even requires that he give his enemies a chance to repent before fighting them.
+En algún momento, el planeta fue golpeado por una entidad conocida como el éter oscuro, y fue enviado al exilio por Silajana para su seguridad.[4] Finalmente se unió a los Sangre Espectral en un intento de reunir aliados y recursos para luchar contra el éter oscuro y salvar a su pueblo.[7]
 
-## Attributes & Abilities
-As an [[Aetherbound\|aetherbound]] of Silajana, Prasanva can use roseite to create constructs. He has used it to make spectacles, a pen (which he needs separate ink for), a three-dimensional map, several simple items, and a twelve-foot tall suit of armor while being fueled by purified [[Dor\|Dor]]. He cannot use it to make guns, as he doesn't understand their mechanics. On planets without certain fields of [[Investiture\|Investiture]], like [[Scadrial\|Scadrial]], he can only make constructs that connect to him; if contact is broken, the construct crumbles to a fine powder, and then vanishes into mist. Forming the constructs also takes water from his body.
-He also sometimes carries a slightly curved sword inside a golden sheath, although it is unknown how familiar he is in its use. When he is out on a mission, he often wears a backpack full of water, which he needs to fuel his abilities.
+Estuvo involucrado en la lucha contra [[El Grupo\|el Grupo]] y [[Trell]] en Scadrial, trabajando junto a [[Kelsier]], [[Wan ShaiLu]], [[Kaise]], [[Dlavil]], y eventualmente [[Marasi Colms]]. Ayudó a Shai y Marasi a infiltrarse en el cuartel general del Grupo y encontrar la Comunidad; también ayudó a las personas secuestradas (que estaban siendo utilizadas como sujetos de prueba) a escapar de allí, protegiéndolos de los miembros del Grupo que los atacaban en el camino.[1]
 
-## History
-He once lived on [[Dhatri\|Dhatri]], where he bonded to the Aether [[Silajana\|Silajana]]. He was apparently in a high position of authority, being the Raj of the Coriander Court and Grand aetherbound of the twelve kingdoms, though what exactly this entails is not yet known. At some point, the planet was struck by a entity known as the dark aether, and he was sent into exile by Silajana for his safety. He eventually joined the Ghostbloods in an attempt to gather allies and resources to help fight against the dark aether and save his people.
+Después de la desaparición de Luzdeluna y la derrota del Grupo, él se ofreció a incorporar a Marasi en los Sangre Espectral y actuar como su mentor. Marasi rechazó su oferta de unirse, pero aún así ofreció su ayuda para encontrar a la desaparecida Luzdeluna; se desconoce si él aceptó su ayuda.[6]
 
-  Prasanva encased in roseite armor.
-During 348 [[Catacendre\|PC]], Prasanva was working in Bilming, trying to unravel Autonomy’s plans. After [[Moonlight\|Moonlight]] and [[Marasi Colms\|Marasi]] entered the Ghostbloods’ hideout, Moonlight asked [[Kaise\|Kaise]] to fetch him, indicating that they would need him for some calculations. After seeing Marasi, he greeted her, immediately fetching some tea and snacks for her. Moonlight asked him to use a list of underground explosions and the hotspots of enemy activity they’d been monitoring to find a likely entry point to the caverns. He did so, finding three buildings they could use. After realising that the Set had every incentive to launch their bomb as quickly as possible, TwinSoul suggested speaking to Kelsier, which they promptly did.
-Kelsier tasked TwinSoul, along with Marasi and Moonlight, to stop the Set’s plans, giving them the command for the Ghostbloods’ stores of purified [[Dor\|Dor]]. TwinSoul quickly changed outfits, changing from a suit in Bilming fashion to a loose fitting uniform with a bright yellow sash around his waist. He also strapped on a slightly curved sword and grabbed a backpack full of water, which he needs to fuel his abilities. Before going out in public however, Prasanva shrouded himself in a local fisherman’s raincloak. While travelling to their incursion point by train, Marasi questioned Prasanva about his abilities and their limits, and he shared a lot of information about what he could and couldn’t do. They also brainstormed plans to get inside the caverns, settling on using one of Moonlight’s stamps to enter the building.
+## Relaciones
 
->“*Should I try to send them to the aethers, their souls left to ruminate on their poor choices in this particular life?*”
-\-TwinSoul about two Set soldiers to Marasi and Moonlight[7]
-
-After entering, they found a room with a projector inside, after activating it, the three were surprised to find a moving image of a ruined Elendel. After seeing a painted and handcrafted model of the ruined city, Marasi realised that the projector created an image meant to support a Hoax of sorts. The three of them made their way into the caverns, climbing down an elevator shaft using a ladder created by TwinSoul. At the bottom of the shaft they found two soldiers, who they managed to trap in a speed bubble made by [[Cadmium\|Cadmium]], allowing them to slip past undetected. Dodging patrols, they moved further down into the tunnel complex, encountering a room with multiple Set scientists and soldiers, including [[Gave Entrone\|Gave Entrone]], and captives inside. They witnessed a scientist making a Hemalurgic spike without killing the victim, and after overhearing that the captives in the room were to be killed, Marasi decided that she would help them. Although Prasanva disagreed, he decided to help Marasi nonetheless, and during the following fight, he got captured in a slowness bubble made by Marasi’s allomantic grenade. After the effect had worn out, the others filled him in on what had happened, mainly that Marasi was forced to fire her rifle to save Moonlight, blowing their cover. Shortly after, the three of them freed the captives and made their way back into the tunnels. They were quickly spotted by the Set’s soldiers however, and TwinSoul asked Moonlight for a jar of Dor.
-
->“*A man made of rock, like some mythological creature, with a head on the top, broad shoulders, and trunklike legs. TwinSoul sat at its heart, legs crossed, fists pressed together in front of him. But his head rose and his eyes snapped open, glowing softly, as his creation ripped free of the lines of roseite connecting it to the ground.*”
-\-TwinSoul’s roseite construct[1]
-
-TwinSoul first made them cover, growing his roseite into a wall. He wasn’t done yet though, and made himself a large roseite construct. Prasanva gave the soldiers a chance to surrender, but after seeing that they refused, he charged down the corridor. With him at its heart, the juggernaut pushed its way through the soldiers, smashing men left and right with a roseite mace. Prasanva took the captives and made his way outside of the complex, freeing them.
-After making it out, he likely returned to the Ghostbloods’ hideout. Shortly after the Set’s defeat and Kelsier’s arrival to Elendel, Prasanva offered to induct Marasi into the Ghostbloods, and to act as her mentor. Marasi turned down his offer to join but still offered her help to find the missing Moonlight; it is unknown whether he accepted her help.
-
-## Relationships
 ### Silajana
-Prasanva worships the aethers, including Silajana. He believes them to predate [[Adonalsium\|Adonalsium]] and exist outside of his power. He also has a more personal relationship with Silajana, being one of his aetherbound. Silajana can talk directly into his mind, and often does, aiding him in making decisions and during his missions. Prasanva is incredibly respectful to Silajana, which is rooted in his belief that Silajana is a god. He also views himself as an agent for Silajana, and considers Silajana’s praise to be of the highest worth.
 
-### Ghostbloods
-#### Kelsier
-Prasanva has a good relationship with Kelsier. Kelsier considers him an old friend. Prasanva also addresses him as my Lord, and has a lot of respect for him. Kelsier in turn likes Prasanva a lot as well, and he is respectful to Silajana. Prasanva joined Kelsier for the opportunity to gain allies and resources for his eventual fight against the dark aether.
+Venera a Silajana, lo ve como un dios que antecede incluso a [[Adonalsium]] y existe al margen de su poder.[4]
 
-#### Moonlight
-Prasanva also really likes Moonlight. They have gone on multiple missions together, such as stopping [[Autonomy\|Autonomy]] in Bilming. Prasanva also often jokes with Moonlight, and he finds her wisecracks to be extraordinary. After Moonlight changed into an [[Elantrian\|Elantrian]], TwinSoul decided to try and restore her previous personality. She also offered to help him get back to his homeworld of Dhatri, but he rejected her offer, stating that it was too dangerous.
+### Sangre Espectral
 
-#### Other Ghostbloods
-Prasanva has also got a fine relationship with the other members of the Scadrian Ghostbloods. He likes [[Kaise\|Kaise]], and worked with her during his time in Bilming. He doesn’t like [[Dlavil\|Dlavil]] much though, as he disagrees with the man’s brutality and hates not being able to get a read on the man’s facial expressions. He also dislikes [[Iyatil\|Iyatil]], viewing her as running amok on [[Roshar\|Roshar]].
-
-### Marasi
-Though Prasanva didn’t know Marasi for very long, he grew fond of her. He enjoyed showing off his abilities as an aetherbound to her. They also went on a mission together. Marasi, despite liking him a lot, believed him to be a little fragile. Although finding it sad that she didn’t accept his offer of membership, Prasanva found it remarkable, as he likes seeing people uphold their personal codes, and argued against killing her because she’d seen their secrets. Marasi also offered her help with restoring Moonlight to her previous personality, but it is unknown if he accepted. Prasanva was, if Marasi had accepted his offer, going to be her mentor.
-
-
-
-https://coppermind.net/wiki/Prasanva
+Prasavana, como mínimo, tiene relación laboral con todos los miembros de los Sangre Espectral de [[Scadrial]], lo que incluye a [[Kelsier]], [[Shai]] o [[Luzdeluna]], [[Kaise]] y [[Dlavil]].[2][6] Trata tanto a Kaise como a Shai con amabilidad y desea encontrar a Shai después de su transformación y devolverla a su personalidad normal.[6]

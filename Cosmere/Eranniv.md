@@ -1,15 +1,15 @@
-|**Eranniv**|
+---
+url: "https://es.coppermind.net/wiki/Eranniv"
+---
+|**Eranniv **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]] |
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Capacidades **|[[Portador de esquirlada]] (anteriormente)|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
-**Eranniv** is a former [[Shardbearer\|Shardbearer]] on the [[Shattered Plains\|Shattered Plains]].
-He is first mentioned to [[Adolin\|Adolin]] by [[Jakamav\|Jakamav]], who describes him as being boastful and insisting that his skill is higher than his ranking would show, and that he would accept an offer which others refuse in order to stand out. Despite this [[Jakamav\|Jakamav]] still warns [[Adolin\|Adolin]] that he is actually skilled and not completely full of himself, so he should watch out when dueling him.
-He duels with [[Adolin Kholin\|Adolin Kholin]] and lost his [[Shardplate\|Shardplate]]. Desperate to reclaim his status, Eranniv borrowed a set of Shards from the [[Sons of Honor\|Sons of Honor]] and worked with the assassin  to intercept a [[Coalition of monarchs\|coalition]] group trying to recruit , a [[Truthwatcher\|Truthwatcher]]. It is unknown how the confrontation went.
+**Eranniv** es un antiguo [[Portador de esquirlada\|portador de esquirlada]] en las [[Llanuras Quebradas]].
 
+Es mencionado por primera vez a [[Adolin]] por [[Jakamav]], quien lo describe como fanfarrón e insistiendo en que su habilidad es mayor de lo que su clasificación podría mostrar, y que aceptaría una oferta que otros rechazarían para poder destacar. A pesar de esto, [[Jakamav]] le advierte a [[Adolin]] que de verdad es habilidoso y no es todo apariencia, por lo que debe tener cuidado al enfrentarse en un duelo con él.[1]
 
-
-https://coppermind.net/wiki/Eranniv
+Se bate en duelo con [[Adolin Kholin]].[2]

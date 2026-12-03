@@ -1,14 +1,15 @@
-|**Shar**|
+---
+url: "https://es.coppermind.net/wiki/Shar"
+---
+|**Shar **||
 |-|-|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Shar** is a [[Darkeyed\|darkeyed]] girl on [[Roshar\|Roshar]]. She lives in [[Urithiru\|Urithiru]] during the [[Fused\|Fused]] occupation of the tower.
-She is the daughter of a seamstress and her uncle is a [[Windrunner\|Windrunner]]. She is friends with [[Adin\|Adin]], and has a bossy personality.
-Shar glares at some warform [[Singers\|singers]] near the end of the occupation.
+**Shar** es una chica [[Ojos oscuros\|ojos oscuros]] en [[Roshar]]. Vive en [[Urithiru]] durante la ocupación de la torre por los [[Fusionado\|Fusionados]].[1]
 
+Es hija de una costurera y su tío es un [[Corredor del Viento]]. Es amiga de [[Adin]] y tiene una personalidad dominante.[1]
 
-
-https://coppermind.net/wiki/Shar
+Shar fulmina con la mirada a unos [[Cantor\|cantores]] en forma de guerra al final de la ocupación.[1]

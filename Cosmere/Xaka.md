@@ -1,11 +1,11 @@
-|**Xaka**|
+---
+url: "https://es.coppermind.net/wiki/Xaka"
+---
+|**Xaka **||
 |-|-|
-|**World**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Nalthis]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Xaka** is a nation on [[Nalthis\|Nalthis]].
-[[Siri\|Siri]] compares [[Bevalis\|Bevalis]] to the grand cities of Xaka, [[Hudres\|Hudres]], and [[Hallandren\|Hallandren]]. She imagined she would not like such places, as even Bevalis was too busy for her.
+**Xaka** es una nación en [[Nalthis]].
 
-
-
-https://coppermind.net/wiki/Xaka
+[[Siri]] compara [[Bevalis]] con las grandes ciudades de Xaka, [[Hudres]], y [[Hallandren]].[1] Cree que no le gustarían estos sitios, ya que incluso Bevalis era muy ajetreada para ella.

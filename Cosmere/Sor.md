@@ -1,38 +1,31 @@
-|**Sor**|
+---
+url: "https://es.coppermind.net/wiki/Sor"
+---
+|**Sor **||
 |-|-|
-|**Children**|[[Gret\|Gret]]|
-|**Profession**|Dockmaster|
-|**Residence**|[[Diggen's Point\|Diggen's Point]]|
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Hijos **|[[Gret]]|
+|**Oficio **|Jefe de muelle|
+|**Residencia **|[[Punta de Diggen]]|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Trenza del mar Esmeralda]]*|
 
-**Sor** is a citizen and the dockmaster of [[Diggen's Point\|Diggen's Point]] on [[Lumar\|Lumar]].
+**Sor** es un ciudadano y el jefe del muelle de [[Punta de Diggen]] en [[Lumar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+Sor es descrito como lo opuesto a su empleado [[Gremmy]]. Mientras Gremmy está en cuclillas y con la cara plana, Sor se sienta alto y recto. Sin embargo, a todos los efectos es el jefe de Gremmy; rara vez lo comenta, por si tuviese que pagar la cuenta de este.[1]
 
-2. [[#Diggen.27s Point and Tress.27 Escape]] 
-2. [[#Tress.27 Return]] 
+Aunque podría permitirse el vino en la [[Taberna de Ladrillo\|taberna de Ladrillo]], bebe cerveza, por lo que no parecerá lo suficientemente rico como para poder comprar dicho vino.[1]
 
+## Historia
 
-3 Notes. [[#Notes]] 
+### Punta de Diggen y la fuga de Trenza
 
+Sor vivió en Punta de Diggen con su hija [[Gret]] durante un periodo de tiempo desconocido. Aunque, como la mayoría de los residentes de Punta de Diggen, vivió en la Roca la mayor parte de su vida. Sin poder marcharse, por las instrucciones del [[Rey glauco\|rey glauco]] y el [[Padre de Charlie\|duque]].[2]
 
-## Appearance and Personality
-Sor is described as being the opposite of his employee [[Gremmy\|Gremmy]]. Whereas Gremmy is squat and flat-faced, Sor sits tall and straight. He is, for all intents and purposes, Gremmy's boss, however; he rarely mentions this, on the off chance that he might have to pay for Gremmy's tab.
-Though he could afford the wine at [[Brick's Tavern\|Brick's Tavern]], he sips beer, so he will not appear wealthy enough to be able purchase said wine.
+[[Lem]] sabía que Trenza necesitaría la ayuda de los tres hombres. Y así Lem cobró favores silenciosos, respaldados por libros de contabilidad invisibles. A raíz de esto, Sor; junto con [[Gremmy]] y [[Ladrillo]] llegaron a casa de [[Trenza]] y exigieron ayudarla en su huida de [[Punta de Diggen]]. Sor pudo ayudar a conseguirlo valiéndose de su posición de jefe de muelle, ordenando a Gremmy que hiciese rodar un sexto barril junto a otros cinco de cerveza, que contenía a Gret, la hija de Sor, y plumas para amortiguar su respiración. La «inspectora» pudo oír a Gret dentro del barril y le dio una patada, dejándola al descubierto en su interior. Esto hizo que Gremmy se derrumbara y empezase a llorar. Sin embargo, Gremmy, Sor, Ladrillo y Gret sabían que se trataba de una treta, ya que la [[Inspectora\|inspectora]], era en realidad Trenza disfrazada.[1]
 
-## History
-### Diggen's Point and Tress' Escape
-Sor lived on Diggen's Point with his daughter [[Gret\|Gret]] for an unknown period of time. Though, like most residents of Diggen's Point, he lived on The Rock for most of her life. Unable to leave, per the [[Verdant King\|Verdant King]] and [[Charlie's father\|The Duke's]] instructions.
-[[Lem\|Lem]] knew that Tress would need the help of all three men. And so, Lem cashed in on silent favors tailed up by invisible ledgers. As a result of this, Sor; along with [[Gremmy\|Gremmy]] and [[Brick\|Brick]] arrived at [[Tress\|Tress']] house, and demanded to assist her in her escape of [[Diggen's Point\|Diggen's Point]]. Sor was able to assist in accomplishing this by using his position as dockmaster, instructing Gremmy to roll a sixth keg alongside five other barrels of ale, which contained Gret, Sor's daughter, and feathers, to muffle her breathing. The "inspector" was able to hear Gret inside the barrel and kicked it over, revealing her inside. This caused Gremmy to break down and start crying. However, Gremmy, Sor, Brick and Gret all knew this was a ruse, as the [[Inspector\|Inspector]], was in fact Tress in disguise.
+### Regreso de Trenza
 
-### Tress' Return
-Tress returned to Diggen's Point, as captain of the *[[Two Cups\|Two Cups]]* but only for a short time, long enough to deliver the King's new instructions, along with several other letters, and retrieve her family. During her return, she took special care to thank Gremmy, Brick, Gret, and Sor for their assistance in helping her initially escape **The Rock.**
-
-
-
-https://coppermind.net/wiki/Sor
+Trenza regresó a Punta de Diggen, como capitana del *[[Dos tazas]]*, pero sólo por poco tiempo, lo suficiente para entregar las nuevas instrucciones del rey, junto con varias otras cartas, y recuperar a su familia. A su regreso, tuvo especial cuidado en agradecer a Gremmy, Ladrillo, Gret y Sor su ayuda para escapar de **la Roca**.[3]

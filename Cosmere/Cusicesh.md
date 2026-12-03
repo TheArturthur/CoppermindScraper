@@ -1,58 +1,57 @@
-|**Cusicesh**|
+---
+url: "https://es.coppermind.net/wiki/Cusicesh"
+aliases:
+  - "Cusicesh el Protector"
+---
+|**Cusicesh **||
 |-|-|
-||
-|**Abilities**|[[Splinter\|Splinter]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Cusicesh_by_EccoS.jpg]]||
+|**Capacidades **|[[Astilla]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Cusicesh, the Protector** is an extremely large magical entity in a bay neighboring the city of [[Kasitor\|Kasitor]] in [[Iri\|Iri]] on [[Roshar\|Roshar]]. Although Rosharans generally refer to him as a [[Spren\|spren]], he is actually a similar spren-adjacent being, and is presumably a species of [[Splinter\|Splinter]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Cusicesh, el Protector** es una entidad mágica extremadamente grande que se encuentra en una bahía vecina a la ciudad de [[Kasitor]] en [[Iri]], en [[Roshar]].[1] Aunque los rosharianos suelen referirse a él como un [[Spren\|spren]],[1][2] en realidad es un tipo de ser similar a un spren, posiblemente una [[Astilla]].[3]
 
-1 Attributes and Abilities. [[#Attributes and Abilities]] 
+## Atributos y habilidades
 
-1. [[#Daily Appearance]] 
-1. [[#Perpendicularity]] 
+Está compuesto por más [[Investidura]] que un spren típico, aunque no tiene la misma cantidad de Investidura que seres como el [[Padre Tormenta]] o la [[Vigilante Nocturna]].[4][fn 1] No es capaz de formar un [[Vínculo Nahel\|vínculo Nahel]] por razones no relacionadas con su nivel de Investidura.[5] Es un ser sapiente y capaz de hablar.[1]
 
+### Aparición diaria
 
-2 History. [[#History]] 
+![[attachments/400px-Cusicesh_the_Protector_by_Jordi_Rapture.jpeg|Sobre el puerto]] 
+Todos los días, exactamente a las siete y cuarenta y seis de la mañana, Cusicesh surge de las aguas de la bahía, enviando una estela ilusoria. Esto sucede sin falta, de manera que los lugareños pueden ajustar los relojes con su aparición. Adopta el aspecto de un chorro de agua en forma de columna de 30 metros de altura, con cuatro largos brazos que se extienden hacia abajo desde la columna y forman dedos y pulgares. Los brazos se forman siempre en los mismos lugares, y los habitantes de la ciudad han colocado grandes pedestales dorados donde se posan las manos. Es de un color azul marino translúcido, que va del azul profundo en el centro a un azul más claro en la superficie. Forma un rostro sobre un cuello en forma de tronco que siempre mira hacia el Este, hacia el [[Origen]]; el rostro cambia muy rápidamente a diferentes caras humanas, tanto masculinas como femeninas. Los rostros continúan su ciclo durante diez minutos, y luego Cusicesh se retira al agua, dejando otra estela ilusoria. A menudo, los testigos de su aparición diaria acaban con una sensación de agotamiento.[1]
 
-2. [[#Long Trail]] 
+### Perpendicularidad
 
+Cuando llega el momento de que los [[Iriali\|iriali]] abandonen Roshar, Cusicesh es capaz de abrir una [[Perpendicularidad\|perpendicularidad]] para ellos; especificamente, parece abrirles la [[Perpendicularidad de Honor]]. Se desconoce su manera de hacerlo, y la perpendicularidad muestra un comportamiento inusual. Tampoco está claro cómo sabía Cusicesh que el momento de que los iriali dejaran Roshar había llegado, pero la [[Decimoséptima Esquirla]] fue capaz de predecir su aparición con un alto nivel de precisión.[2]
 
-3 Origin and Role. [[#Origin and Role]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+## Historia
 
+Cusicesh ha estado presente en la bahía desde hace mucho tiempo.[6] Está arraigado en la sociedad de Kasitor hasta el punto de que dicta el sistema local de medición del tiempo.[7] Los habitantes de Kasitor han construido una plataforma de observación en la bahía para ofrecer mejores vistas de Cusicesh, y la plataforma suele llenarse de gente cuando él hace su aparición diaria. La mayoría de los iriali consideran que Cusicesh es simplemente una parte de la ciudad, aunque hay quienes lo adoran como a un dios.[1]
 
-## Attributes and Abilities
-Cusicesh is made up of more [[Investiture\|Investiture]] than a typical spren, although he does not have the same amount of Investiture as beings such as the [[Stormfather\|Stormfather]] or the [[Nightwatcher\|Nightwatcher]]. He is not capable of forming a [[Nahel bond\|Nahel bond]], for reasons unrelated to his level of Investiture. He is sapient and able to speak.
+Los notables atributos de Cusicesh le daban un nivel de renombre en otras partes de Roshar.[8] [[Axies el Coleccionista]], un ávido observador de spren, hizo un viaje a Kasitor para ver a Cusicesh. Quedó fascinado por este y no fue capaz de clasificarlo entre el resto de spren que había encontrado en sus viajes.[fn 2] Tomó nota de varias de sus cualidades únicas.[1]
 
-### Daily Appearance
-  Above the harbor
-At exactly seven forty-six in the morning every day, Cusicesh rises from the waters of the bay, sending out an illusory wake. This happens without fail such that the locals can set timepieces by his occurrence. He takes the form of a hundred-foot tall column-shaped jet of water, with four long arms that extend downward from the column and form fingers and thumbs. The arms always form in the same places, and the people in the city have placed large golden pedestals where the hands come to rest. He is a translucent sea-blue color, ranging from deep blue in the center to a lighter blue on the surface. He forms a face on a stumplike neck that always looks east toward the [[Origin\|Origin]]; the face shifts very rapidly into different human faces, both male and female. The faces continue to cycle for ten minutes, and Cusicesh then retreats into the water, leaving another illusory wake. Cusicesh often leaves people who witness his daily appearance with a feeling of being drained.
+### Largo Sendero
 
-### Perpendicularity
-When the time comes for the [[Iriali\|Iriali]] to leave Roshar, Cusicesh is able to open a [[Perpendicularity\|perpendicularity]] for them; specifically, he appears to open [[Honor's Perpendicularity\|Honor's Perpendicularity]]. The means by which he does so is not known, and the perpendicularity exhibits unusual behavior. It is also unclear how Cusicesh knew that the time had come for the Iriali to leave Roshar, but the [[Seventeenth Shard\|Seventeenth Shard]] was able to predict his emergence with a high level of precision.
+Poco antes del [[Caetormenta]], Cusicesh apareció a una hora distinta a la usual, puso las palmas de las manos hacia a la ciudad y habló directamente a los iriali con voz profunda. Esta parecía ser la primera vez que exhibía comportamientos de este tipo en la historia de Iri, que para ese momento ya llevaba existiendo varios milenios por lo menos. Les informó de que sería su guía para el Quinto Viaje en el [[Largo Sendero]], una referencia a la creencia iriali de que su gente tendría que visitar siete tierras antes de convertirse en [[El Único\|el Único]].[2]
 
-## History
-Cusicesh has been present in the bay for a very long time. He is ingrained into Kasitor society to the point that he dictates the local system of timekeeping. The people of Kasitor have constructed a viewing platform on the bay in order to provide better views of Cusicesh, and the platform can get crowded when he makes his daily appearance. Most Iriali consider Cusicesh to simply be a part of the city, although some people worship him as a god.
-Cusicesh's remarkable attributes gave him a level of renown in other parts of Roshar. [[Axies the Collector\|Axies the Collector]], an avid observer of spren, made a trip to Kasitor to see Cusicesh. He was fascinated by Cusicesh and was not able to categorize him with any other spren that he had encountered in his travels. He took notes on several of Cusicesh's unique qualities.
+Cusicesh abrió una perpendicularidad que era como una columna de luz; la [[Madre de Dyel\|madre de Dyel]] se refirió a ella como «[[Perpendicularidad de Honor\|el portal de Honor]]». Cusicesh le dijo a los habitantes de Kasitor que era el momento de marcharse a la Quinta Tierra, y los iriali se prepararon inmediatamente para dejar Roshar para siempre. [[Baon]], [[Galladon]] y [[Demoux]] estaban allí observando; se oyó a Demoux decir que la perpendicularidad tenía un «extraño comportamiento» para ser una de su tipo.[2]
 
-### Long Trail
-Shortly before [[Stormfall\|Stormfall]], Cusicesh appeared at a different time than usual, faced his palms towards the city, and spoke directly to the Iriali in a sonorous voice. This appeared to be the first time he had exhibited any of these behaviors in the history of Iri, which by that point had existed for at least several millennia. He informed them that he would be the guide for the Fifth Journey in the [[Long Trail\|Long Trail]], a reference to the Iriali belief that their people would need to visit seven lands before becoming [[One\|One]].
-He opened a perpendicularity that looked like a column of light; [[Dyel's mother\|Dyel's mother]] referred to it as "[[Honor's Perpendicularity\|Honor's Gateway]]". Cusicesh instructed the denizens of Kasitor that it was time to seek the Fifth Land, and the Iriali quickly prepared to leave Roshar forever. [[Baon\|Baon]], [[Galladon\|Galladon]], and [[Demoux\|Demoux]] of the [[Seventeenth Shard\|Seventeenth Shard]] were in the city to observe; Demoux was overheard saying that the perpendicularity "behaved oddly" for one of its type.
+## Origen y papel
 
-## Origin and Role
-> [!info] This page or section deals with theories or speculation.Please read carefully and note that this is not necessarily canonical.
+> [!info] Esta página o sección usa información basada en teorías y especulaciones
+Se recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
 
-Cusicesh accompanied the Iriali in the Fourth Land (Roshar) and is confirmed to be their guide specifically for the Fifth Journey. This is likely the origin of his nickname as "the Protector". Cusicesh is not classified as a spren, is unlike any other being on Roshar, and possesses the ability to open a perpendicularity. It is therefore plausible that he came to Roshar from another world, like the Iriali themselves.
-Golden haired people are later seen on [[Scadrial\|Scadrial]], implying that it may be the Fifth Land.
+Cusicesh acompañó a los iriali en la Cuarta Tierra (Roshar)[2] y está confirmado que  es su guía específicamente para el Quinto Viaje.[3] Este es, posiblemente, el origen de su apodo «el Protector». Cusicesh no está clasificado como un spren, es distinto a cualquier otro ser de Roshar y tiene la habilidad de abrir una perpendicularidad. Es, por tanto, plausible que viniera a Roshar de otro mundo, como los propios iriali.[9]
 
-## Trivia
-When [[Shallan Davar\|Shallan Davar]] first learned of the name "[[Odium\|Odium]]" from [[Pattern\|Pattern]], she wondered if it was another unique spren like Cusicesh or the Nightwatcher.
-In facing east towards the [[Origin\|Origin]], Cusicesh must look across the continent of Roshar. The fact that observers in Kasitor can see Cusicesh's changing faces implies that at least part of the city is situated to the east of the bay.
+Más tarde, se ve a gente con el pelo dorado en [[Scadrial]],[10] lo que implica que podría ser la Quinta Tierra.
 
+## Curiosidades
 
-https://coppermind.net/wiki/Cusicesh
+- Cuando [[Shallan Davar]] descubrió el nombre de "[[Odium]]" mediante [[Patrón]], se preguntó si sería otro spren único como Cusicesh o la Vigilante Nocturna.[8]
+
+- Al orientarse hacia el este, hacia el [[Origen]], Cusicesh debe mirar a través del continente de Roshar.[11] El hecho de que los observadores en Kasitor puedan ver las caras cambiantes de Cusicesh implica que al menos parte de la ciudad está situada al este de la bahía.

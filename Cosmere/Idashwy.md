@@ -1,23 +1,27 @@
-|**Idashwy**|
+---
+url: "https://es.coppermind.net/wiki/Idashwy"
+---
+|**Idashwy **||
 |-|-|
-|**Died**|[[Hemalurgy\|Hemalurgy]]|
-|**Abilities**|[[/wiki/Steel#Feruchemical Use]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Fallecido **|[[Hemalurgia]][1]|
+|**Capacidades **|[[Acero\|Mensajero de acero]]|
+|**Residencia **|[[Elendel]]|
+|**Etnia **|[[De Terris\|de Terris]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-**Idashwy** is a [[Terris\|Terris]] [[/wiki/Steel#Feruchemical Use]]. [[Bleeder\|Bleeder]] kills her and steals her ability to use [[Feruchemy\|Feruchemical]] steel.
-Idashwy grew up in [[The Village\|the Village]] but would often sneak out in her youth. [[Wax\|Wax]] remembers her as a shy girl with golden hair. She moved into the Bournton District and got a job as a bookkeeper for a jeweler near her apartment. According to Vwafendal, she vanished about a month before [[Lady ZoBell's party\|Lady ZoBell's party]] and had been behaving erratically and claiming that she was being visited by her dead brother's spirit. She was last seen at work over a week before the party, and no one answered when her employer sent someone to her flat. [[Wax\|Wax]] found her corpse in the kitchen of her apartment and recognized her wound as one caused by a [[Hemalurgy\|Hemalurgic]] spike from the description in the book [[Ironeyes\|Ironeyes]] had sent him. 
+**Idashwy** es una [[Acero\|mensajera de acero]] [[Terris\|terrisana]].[2] [[Sangradora]] la mata y le roba su habilidad para usar acero [[Feruquimia\|feruquímico]].[1]
 
-## Wayne's speculation about Idashwy
->“*And she left again, on account of the Village being so dull as to bore the sense out of a scribe. Our miss, she tried to remain conservative at first, so she got a job as a clerk, a good Terris occupation. She convinced herself that a nice apartment - where she was safe from the supposed horrors of lesser neighborhoods - was worth the expense. Simple stuff. But then some workers at the jeweler took her out, and she let herself drink. She liked that. Awakened memories of sneaked drinks as a youth. She wanted more, so she bought a whole mess of different kinds of spirits to try them all out. She liked port best, by the way. Now we find her with increasingly liberal dresses, showing more skin, spending most evenings out. Give her a few more months, and she’d have turned into a right proper girl to have a good time with.*”
-\-Wayne[1]
+Idashwy creció en [[La Aldea\|la Aldea]], pero solía escabullirse cuando era joven.[1] [[Wax]] la recuerda como una chica tímida con el cabello dorado.[2] Se mudó al distrito de Bournton y trabajaba llevándole las cuentas a un joyero cuya tienda se encontraba cerca de su apartamento.[1] Según Vwafendal, desapareció aproximadamente un mes antes de la [[Fiesta de lady ZoBell\|fiesta de lady ZoBell]] y se había estado comportando erráticamente y afirmaba estar recibiendo visitas del espíritu de su difunto hermano.[2] La última vez que se la vio fue una semana antes de la fiesta, y nadie respondió cuando un empleado de la joyería fue enviado a su piso.[1] [[Wax]] encontró su cuerpo en la cocina del apartamento e identificó que la herida había sido causada por un clavo [[Hemalurgia\|hemalúrgico]] por la descripción que aparecía en el libro que [[Ojos de Hierro]] le había mandado.
 
+## La especulación de Wayne sobre Idashwy
 
-## Trivia
-Her name is pronounced like the phrase "I dash wee!"
+>“*Y continuó haciéndolo. Comprensible, si tenemos en cuenta que la Aldea es tan aburrida que dejaría dormido a un escriba. Nuestra damisela al principio procuró mantenerse fiel a su naturaleza conservadora y se colocó de oficinista, una ocupación aceptablemente terrisana. Se convenció de que merecía la pena invertir en un apartamento bonito, donde estaría a salvo de los supuestos horrores de los barrios más humildes. Cosas sencillas. Pero luego algún compañero de la joyería la invitaría a salir, y probó la bebida. Le gustó. Quizá reavivara el recuerdo de los tragos que había tomado a escondidas cuando era joven. Quería más, así que se compró un caótico surtido de mejunjes de alta graduación, con la intención de probarlos todos. Su preferido era el vino dulce, por cierto. Ahora la encontramos vestida de forma cada vez más desenfadada, enseñando más carne y pasando casi todas las noches fuera de casa. Unos cuantos meses más y se habría convertido en la chica perfecta con la que pasar un buen rato. *”
+>\- Wayne[1]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Idashwy
+- Su nombre se pronuncia como la frase, en inglés, "I dash wee!"[3][NdT 1]
+
+## Notas del traductor

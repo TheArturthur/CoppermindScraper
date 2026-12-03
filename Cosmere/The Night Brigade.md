@@ -1,36 +1,34 @@
-|***The Night Brigade***|
+---
+url: "https://es.coppermind.net/wiki/The_Night_Brigade"
+---
+***(N.T. de momento mantendremos tanto el título como algunos de los términos en inglés, mientras esperamos a que salga el libro en su traducción oficial)***
+
+|***The Night Brigade* **||
 |-|-|
-|**Setting**|[[Threnody\|Threnody]]|
+|**Localización **|[[Treno]]|
 
-This article is about the unpublished novel. For the in-universe group, see [[Night Brigade\|Night Brigade]].
-***The Night Brigade*** is a tentative title for a [[Cosmere\|cosmere]] novel set on [[Threnody\|Threnody]]. The novel is considered one that Brandon will "maybe" write someday, although he does consider it integral to the overall [[Cosmere\|cosmere]] sequence. The novel is planned to take place in the [[Homeland\|Homeland]].
+***«The Night Brigade»*** es el título provisional para una novela del [[Cosmere]] que se ubicará en el planeta [[Treno]].[1][2] Brandon considera esta novela como «una de esas que quizás escriba algún día», aunque el propio autor la **considera** **esencial** dentro de la secuencia general del [[Cosmere]].[3] La idea, en principio, es que la historia se desarrolle en la [[Patria]].[4]
 
-## Contents
+## Resumen del argumento
 
-1 Plot Summary. [[#Plot Summary]] 
-2 Characters. [[#Characters]] 
-3 Setting. [[#Setting]] 
-4 Development. [[#Development]] 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+Una expedición parte de regreso hacia la [[Patria]] con la **intención de liberarla** de la [[Maldad]], pero los eventos no se desarrollan bien para ellos; el libro comienza con su barco naufragando y la gente siendo arrastrada hasta la costa.[1]
 
+Las [[Profunda\|Profundas]] estarán «muy involucradas».[5]
 
-## Plot Summary
-An expedition tries to go back to the [[Homeland\|Homeland]] and free it from the [[Evil\|Evil]] but things don't go well for them--the book starts with their ships sinking and the people washing up on shore.
-The [[Deepest One\|Deepest Ones]] will be "involved a great deal."
+## Personajes
 
-## Characters
-The story will follow the [[Admiral\|Admiral]], though while she will be the protagonist, she will not necessarily be the hero. It will also feature a number of new characters, and is unlikely to include [[Silence Montane\|Silence Montane]], except possibly as a minor cameo. The eponymous [[Night Brigade\|Night Brigade]], introduced in *[[The Sunlit Man\|The Sunlit Man]]*, is expected to feature.
+La historia seguirá a la [[Almirante\|almirante]], que aunque será la protagonista, no será necesariamente una heroína.[6] También tendrá nuevos personajes, y no es probable que incluya a [[Silencio Montane]], salvo quizás desempeñando un cameo menor.[7] Se espera que aparezca el grupo homónimo de la [[Brigada Nocturna]], introducido en *[[El Hombre Iluminado]]*.
 
-## Setting
-The story takes place on Threnody, likely on the Homeland, the former home of the [[Forescout\|Forescouts]] that was lost to the Evil. It will be the closest Brandon has ever gotten to writing in the grimdark genre.
+## Ambientación
 
-## Development
-*The Night Brigade* has been a part of Brandon's original plan for the cosmere saga for many years, since before he was a published author. The original idea for the story involved a group of refugees arriving in the [[Forests of Hell\|Forests of Hell]] after having fled the Homeland, now destroyed by the Evil. Recent years have seen Brandon grow more confident in his idea to flip the story on its head and instead focus on people attempting to take back the Homeland. He has not yet fully completed an outline for the book.
+Como se comentaba al principio del artículo, la historia se ubica en el planeta de Treno, y en concreto involucrará la Patria, el antiguo hogar de los [[Pionero\|Pioneros]] que se perdió cuando apareció la Maldad.[4] Será lo más cerca que Brandon ha estado nunca de escribir una historia enmarcada dentro del subgénero **grimdark**.[8]
 
-## Trivia
-One of the reasons Brandon wants to write this book is because there is "a group" that will be important later in the cosmere saga, and he needs to write a book about them so that readers know who they are.
-When Brandon first dropped the potential name of the novel in 2016 he called it "Dusk Brigade", but it was misheard as "Dust Brigade". The name "Dust Brigade" was then used in the fandom for years. It wasn't until 2022 when Brandon talked about changing the in-universe group's name to "Night Brigade" (due to the similarity with the character named [[Sixth of the Dusk (character)\|Sixth of the Dusk]]) that the communication error was caught.
+## Desarrollo
 
+*The Night Brigade* ha formado parte del plan original de Brandon para la saga del Cosmere durante muchos años, antes incluso de ver su primera obra publicada. La **idea inicial** para la historia involucraba a un grupo de refugiados que llegaba a los [[Bosques del infierno\|bosques del infierno]] tras huir de la Patria, destruida en aquel entonces ya por la Maldad.[9] En años más recientes, Brandon se sintió más confiado en su idea de darle la vuelta a la historia y en su lugar centrarse en un grupo de gente que intenta recuperar la Patria.[10] Hasta el momento, aún no ha completado el esquema y borrador del libro. [11]
 
-https://coppermind.net/wiki/The_Night_Brigade
+## Curiosidades
+
+- Uno de los motivos por los que Brandon quiere escribir este libro es porque en él aparece un «grupo» que será importante hacia el final de la saga del Cosmere, y necesitaba escribir un libro en el que presentarlos para que así los lectores los conociesen.[12]
+
+- Cuando Brandon dejó caer por primera vez el título potencial de la novela, allá en 2016, la llamó *«Dusk Brigade»*, pero se entendió mal y quedó como *«Dust Brigade»*.[1] El nombre de «Dust Brigade» se ha utilizado en el fandom durante años. No fue hasta 2022, cuando Brandon comentó que iba a cambiar el nombre «in-world» de este grupo a «Night Brigade»" debido a la similitud existente con el nombre del personaje [[Sexto del Ocaso (personaje)\|Sixth of the Dusk (N.T. Sexto del Ocaso en su traducción)]], que se descubrió que el fandom había malentendido el nombre años atrás.[2]

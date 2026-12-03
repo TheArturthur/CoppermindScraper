@@ -1,15 +1,16 @@
-|**Klisn**|
+---
+url: "https://es.coppermind.net/wiki/Klisn"
+---
+|**Klisn **||
 |-|-|
-|**Profession**|Sailor|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\| Dawnshard]]*|
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*Esquirla del amanecer*|
 
-**Klisn** is a [[Thaylen\|Thaylen]] sailor and a crewmember of the *[[Wandersail (1174 ship)\|Wandersail]]*.
-Klisn is skilled at cards and gets along well with [[Lopen\|Lopen]], who thinks he has a good sense of humor.
-He was a member of the [[Expedition to Akinah\|expedition to Akinah]]. After the ship made it through the unusual storm around [[Akinah\|Akinah]], Klisn was so excited that he drew an [[Awespren\|awespren]]. Lopen then asked Klisn to go tell [[Cord\|Cord]] that it was safe to come above deck.
+**Klisn** es un marinero de [[Thaylen]] y miembro de la tripulación del *[[Vela Errante (barco año 1174)\|Vela Errante]]*.[1]
 
+Es hábil con las cartas y se lleva bien con [[Lopen]], quien cree que tiene buen sentido del humor.[1]
 
-
-https://coppermind.net/wiki/Klisn
+Fue miembro de la [[Expedición a Akinah\|expedición a Akinah]]. Después de que el barco lograse atravesar la inusual tormenta en torno a [[Akinah]], Klisn estaba tan emocionado que dibujó un [[Asombrospren\|asombrospren]]. Lopen pidió entonces a Klisn que fuera a decirle a [[Cuerda]] que era seguro subir a cubierta.[1]

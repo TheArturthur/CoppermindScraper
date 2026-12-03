@@ -1,15 +1,16 @@
-|**Darriance**|
+---
+url: "https://es.coppermind.net/wiki/Darriance"
+---
+|**Darriance **||
 |-|-|
-|**Profession**|Butler|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Oficio **|Mayordomo|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-**Darriance** is [[Waxillium Ladrian\|Waxillium Ladrian's]] house butler at the Ladrian mansion in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-Darriance performs the usual duties of a butler, such as acting as a doorman and taking people's coats. He takes messages and packages for Wax when he is away from the mansion, and [[Ranette\|Ranette]] trusts him enough to leave new equipment with him. Darriance also helps Wax practice using a [[Steel\|steel]] bubble by shooting at him while Wax wears extensive padding and armor.
-[[Wayne\|Wayne]] is amused by Darriance's adherence to protocol and is perpetually trying to provoke him, but Darriance just brushes it off. Wayne jokes that Darriance will snap and try to kill everyone someday.
+**Darriance** es el mayordomo de la casa de [[Waxillium Ladrian]] en la mansión Ladrian en [[Elendel]] en [[Scadrial]].[1]
 
+Darriance realiza las tareas habituales de un mayordomo, como hacer de portero y coger los abrigos de la gente. [2] Lleva mensajes y paquetes para Wax cuando éste se ausenta de la mansión, y [[Ranette]] confía en él lo suficiente como para dejarle equipo nuevo.[2] También ayuda a Wax a practicar el uso de una [[Acero\|burbuja de acero]] disparándole mientras lleva un abundante acolchado y una armadura.[3]
 
-
-https://coppermind.net/wiki/Darriance
+A [[Wayne]] le divierte que Darriance se atenga al protocolo y trata de provocarlo continuamente, pero él se limita a quitárselo de encima.[4] Wayne bromea con que un día estallará y tratará de matar a todo el mundo.[5]

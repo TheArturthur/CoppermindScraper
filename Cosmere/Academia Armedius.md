@@ -1,102 +1,94 @@
-|**Academia Armedius**|
+---
+url: "https://es.coppermind.net/wiki/Academia_Armedius"
+---
+|**Academia Armedius **||
 |-|-|
-|**Uso**|Academy of [[Rithm%C3%A1tica\|Rithmática]]🐱︎|
-|**Ciudad**|[[Jamestown\|Jamestown]]🐱︎|
-|**Estado**|🐱︎|
-|**Nación**|[[Islas Unidas de Am%C3%A9rica\|Islas Unidas de América]]🐱︎|
-|**Mundo**|[[Tierra (Rithmatista)\|Tierra (Rithmatista)]]|
+|**Uso **|Academia de [[Rithmática]]🐱︎|
+|**Ciudad **|[[Jamestown]]🐱︎|
+|**Estado **|[[Nueva Britania]]🐱︎|
+|**Nación **|[[Islas Unidas de América]]🐱︎|
+|**Mundo **|[[Tierra (El rithmatista)]]|
 
-**Armedius Academy** is a school located in [[Jamestown\|Jamestown]] on the isle of , one of the easternmost of the . It is one of eight schools that teaches Rithmatics.
-Graduating from Armedius is considered a great accomplishment by the people of the United Isles, one that goes beyond rote learning. It produces about twenty Rithmatic Graduates every year. 
+La **Academia Armedius** es una escuela localizada en [[Jamestown]] en la isla de [[Nueva Britania]], una de las más al este de las [[Islas Unidas de América]]. Es una de las ocho escuelas que enseñan rithmática.[1]
 
-## Sumario
+Graduarse de Armedius es considerado un gran logro para la gente de las Islas Unidas, uno que va más allá de simple memorización.[2] Produce unos veinte graduados rithmáticos cada año. [3]
 
-1 Curriculum. [[#Curriculum]] 
+## Plan de estudios
 
-1. [[#Summer Electives]] 
+En la Academia Armedius se enseñan una variedad de asignaturas. Cada semetre se centra en un elemento distinto de la asignatura.[2] El campus rithmático tiene su propio plan de estudios especializado que los estudiantes rithmáticos siguen durante la primera hora del primer periodo; luego se unen al campus general para la segunda hora.[2]
 
+Historia
 
-2 Buildings. [[#Buildings]] 
+Rithmática[4], cultura europea durante la ocupación joseun[5]
 
-2. [[#Rithmatic Campus]] 
-2. [[#General Campus]] 
+Matemáticas
 
+Geometría, álgebra, trigonometría[2]
 
-3 Residents. [[#Residents]] 
+Literatura
 
-3. [[#Notable Faculty]] 
-3. [[#Notable Students]] 
+Ciencia
 
+Alquímica[4]
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+### Cursos optativos de verano
 
+A los estudiantes que no dejan la escuela durante el verano se les requiere que tomen un curso optativo de verano. A los estudiantes rithmáticos, que deben acudir a la escuela durante el año entero, toman un curso sobre rithmática. Sin embargo, si un estudiante tiene resultados pobres en una de sus clases, se le requerirá que tome un tutorial de recuperación sobre esa asignatura.[6]
 
-## Curriculum
-A variety of subjects are taught at Armedius Academy. Each semester focuses on a different element of the subject. The Rithmatic campus has its own specialized curriculum that Rithmatic students participate in for the first hour of a period; they then join the General campus for the second hour.
+## Edificios
 
+La Academia Armedius está, en su mayor parte, hecha de ladrillo, aunque el color cambia de un edificio al otro. Por ejemplo, la oficina - localizada entre el campus rithmático y el campus general - está hecha de ladrillo rojo.[6]
 
-Rithmatic, European culture during the JoSeun occupation
+### Campus rithmático
 
+El campus rithmático consiste de cuatro majestuosos edificios de ladrillo que contienen aulas magnas, cada uno con el nombre de una de las cuatro Líneas Rithmáticas básicas. Los pisos superiores se usan para las oficinas y apartamentos de los profesores rithmáticos.[3]
 
-Geometry, Algebra, Trigonometry
+Colegio de la Custodia
 
+Una aula magna de rithmática, el profesor Fitch enseña allí.[7] La oficina de Fitch también está situada en una de las esquinas del edificio.[3]
 
-Alchemics
+Colegio de la Creación
 
-### Summer Electives
-Students that did not leave the school during the summer are required to take a summer elective. Rithmatic students, who are required to attend school the entire year, take a Rithmatic elective. If, however, a student does poorly in one of their classes, then they are required to take remedial tutelage in that subject.
+Es el más nuevo de los cuatro edificios rithmáticos, y tiene muchas más ventanas que el resto. La oficina de Andrew Nalizar está situada en este edificio. También es la localización de la cámara de duelo donde tienen lugar eventos como la [[Melé\|melé]]. La sala ocupa la mayor parte del centro del edificio, tiene un suelo negro y forma de pista de patinaje sobre hielo. El techo está hecho de cristal con soportes de acero, los mejores asientos para ver la competición están situados en la sala de encima, que es desde donde observan los profesores y dignatarios locales. También hay asientos en la cámara de duelo, aunque no hay nunca suficientes para toda la gente que quiere ir a ver los eventos.[8]
 
-## Buildings
-Armedius Academy is, for the most part, made of brick, though the color varies from building to building. The office—located between the Rithmatic campus and the General campus—for example, is of red brick.
+### Campus general
 
-### Rithmatic Campus
-The Rithmatic campus consists of four stately brick buildings holding lecture halls, each named for one of the four basic Rithmatic Lines. The upper floors are used as offices and flats for the Rithmatics professors.
+El campus general está situado en la zona este de Armedius.[9]
 
+## Residentes
 
-A Rithmatic lecture hall, Professor Fitch teaches here. Fitch's office is also located in one of the corners of the building.
+### Profesorado destacados
 
+- Director [[Thomas York]]
 
-The newest of the four Rithmatic buildings, it has more windows than the others as well. Andrew Nalizar's office is located in it. Making Hall is also the location of the dueling arena where events, such as the , are held. The arena takes up much of the center of the building, has a black floor, and is the shape of a skating rink. Its ceiling is made of glass with iron supports, the room above is the prime viewing location for duels and is where professors and local dignitaries watch from. There are seats within the arena room as well, however there are never enough for the people who wish to attend.
+- Profesor [[Fitch]]
 
-### General Campus
-The General campus is located on the eastern side of Armedius.
+- Profesor [[Andrew Nalizar]]
 
-## Residents
-Para a full list see, ver :Category:Residents of Armedius Academy.
-### Notable Faculty
-Para a full list see, ver :Category:Armedius Academy Faculty.
+- Profesor [[Layton]]
 
-Principal [[Thomas York\|Thomas York]]
-Professor [[Fitch\|Fitch]]
-Professor [[Andrew Nalizar\|Andrew Nalizar]]
-Professor [[Layton\|Layton]]
-Professor [[Haberstock\|Haberstock]]
-Professor [[Kim\|Kim]]
+- Profesor [[Haberstock]]
 
-### Notable Students
-Para a full list see, ver :Category:Students of Armedius Academy.
+- Profesor [[Kim]]
 
-[[Charles Calloway\|Charles Calloway]]
-[[Charlington\|Charlington]]
-[[Davis\|Davis]]
-[[Joel Saxon\|Joel Saxon]]
-[[Lilly Whiting\|Lilly Whiting]]
-[[Michael\|Michael]]
-[[Melody Muns\|Melody Muns]]
+### Estudiantes destacados
 
+- [[Charles Calloway]]
 
-## Trivia
-Only Rithmatists are required to wear uniforms, which consist of a grey sweater with a white skirt or pants.
-## Notes
+- [[Charlington]]
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El rithmatista\|El rithmatista]]**|
-|-|-|
-|**Characters**|[[Joel Saxon\|Joel Saxon]] · [[Melody Muns\|Melody Muns]] · [[Fitch\|Professor Fitch]] · [[Andrew Nalizar\|Andrew Nalizar]] · [[Thomas York\|Principal York]] · [[Harding\|Inspector Harding]]|
-|**Places**| ·  ·  ·  · [[JoSeun\|JoSeun]]|
-|**Magic and Lore**| ·  ·  ·  ·  · [[Shadowblaze\|Shadowblaze]] · |
+- [[Davis]]
 
+- [[Joel Saxon]]
 
+- [[Lilly Whiting]]
 
-https://es.coppermind.net/wiki/Academia_Armedius
+- [[Michael]]
+
+- [[Melody Muns]]
+
+- [[Rose (Rithmatista)\|Rose]]
+
+## Curiosidades
+
+- Solo a los rithmatistas se les requiere vestir de uniforme, que consiste en un jersei gris con falda o pantalones blancos.

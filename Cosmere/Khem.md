@@ -1,14 +1,13 @@
-|**Khem**|
+---
+url: "https://es.coppermind.net/wiki/Khem"
+---
+|**Khem **||
 |-|-|
-|**Residence**|[[Hornhollow\|Hornhollow]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Residencia **|[[Cuernohueco]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Khem** is a resident of [[Hornhollow\|Hornhollow]] in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]].
-He was in town when [[Kaladin\|Kaladin]] visited the area after the coming of the [[Everstorm\|Everstorm]]. Khem was hurt when a group of around fifty [[Singer\|singers]] in [[Warform\|warform]] raided Hornhollow's grain stores, and he later complained about a ringing in his ear that wouldn't go away. He reported to a local [[Ardent\|ardent]] that he got a good view at one of the singers before being struck down, and that their eyes did not appear to be glowing red.
+**Khem** es un habitante de [[Cuernohueco]] en [[Alezkar]], [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Khem
+Estaba en la ciudad cuando [[Kaladin]] visitó la zona tras la llegada de la [[Tormenta eterna\|tormenta eterna]]. Khem resultó herido cuando un grupo de unos cincuenta [[Cantor\|cantores]] en [[Forma de guerra\|forma de guerra]] asaltaron los almacenes de grano de Cuernohueco y más tarde se quejó de un zumbido en el oído que no desaparecía. Informó a un [[Fervoroso\|fervoroso]] local de que pudo ver bien a uno de los cantores antes de ser abatido y que sus ojos no parecían brillar en rojo.[1]

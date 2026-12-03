@@ -1,16 +1,18 @@
-|**Bryn**|
+---
+url: "https://es.coppermind.net/wiki/Bryn"
+---
+|**Bryn **||
 |-|-|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Escuadrón]]*|
 
-**Bryn** is a member of the First Families. She and [[Arturo Mendez\|Arturo Mendez]] dated for a while and have known each other since before he went to flight school.
-Bryn has short hair and brown skin.
+**Bryn** es miembro de las Primeras Familias. Ella y [[Arturo Méndez]] salieron durante un tiempo y se conocen desde antes de que él fuera a la escuela de vuelo.[1]
 
-## History
-Bryn joined [[Arturo Mendez\|Arturo]], [[Nedd Strong\|Nedd]], [[Kimmalyn\|Kimmalyn]], [[FM\|FM]], and [[Spensa\|Spensa]], at an [[Alta Base\|Alta Base]] restaurant after the [[Skyward Flight\|Skyward Flight]] pilots had been ordered to take leave following the death of [[Hurl\|Hurl]].
-A few days before Arturo left for [[ReDawn (planet)\|ReDawn]] with [[Alanik\|Alanik]] and the rest of Skyward Flight, Bryn sent him a letter and broke up with him. Arturo suspected that she wanted to break up before then, but wasn't sure how to. Bryn told Arturo that he had changed a lot in flight school, and he didn't care about the same things anymore. Arturo's decision to stay with the DDF instead of coming home put the strain of distance on their relationship. Arturo agreed that they were better off apart, and didn't have hard feelings towards her. 
+Bryn tiene el pelo corto y la piel morena.[1]
 
+## Historia
 
+Bryn se unió a [[Arturo Méndez\|Arturo]], [[Nedd Strong\|Nedd]], [[Kimmalyn]], [[FM]], y [[Spensa]], en un restaurante de la [[Base Alta]] después de que los pilotos del [[Escuadrón Cielo]] recibieran la orden de retirarse tras la muerte de [[Arcada]].[1]
 
-https://coppermind.net/wiki/Bryn
+Unos días antes de que Arturo partiera hacia [[ReAlba (planeta)\|ReAlba]] con [[Alanik]] y el resto del Escuadrón Cielo, Bryn le envió una carta y rompió con él.[2] Arturo sospechaba que quería haberlo hecho antes, pero no estaba segura de cómo hacerlo. Bryn le dijo a Arturo que había cambiado mucho en la escuela de vuelo y que ya no le importaban las mismas cosas. La decisión de Arturo de quedarse en la FDD en lugar de volver a casa puso la tensión de la distancia a su relación. Arturo estaba de acuerdo en que estaban mejor separados y no le guardaba rencor. [3]

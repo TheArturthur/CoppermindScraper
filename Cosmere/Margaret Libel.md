@@ -1,13 +1,11 @@
-|**Margaret Libel**|
+---
+url: "https://es.coppermind.net/wiki/Margaret_Libel"
+---
+|**Margaret Libel **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Leland Libel\|Leland]]|
-|**Children**|[[Herman Libel\|Herman]]|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|**Familia **||
+|**Cónyuge **|[[Leland Libel\|Leland]]|
+|**Hijos **|[[Herman Libel\|Herman]]|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
 
-**Margaret Libel** is the mother of [[Herman Libel\|Herman Libel]].
-
-
-
-https://coppermind.net/wiki/Margaret_Libel
+**Margaret Libel** is the mother of [[Herman Libel]].[1]

@@ -1,16 +1,17 @@
-|**Gibsey**|
+---
+url: "https://es.coppermind.net/wiki/Gibsey"
+---
+|**Gibsey **||
 |-|-|
-|**Profession**|Pirate|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Cytonic (book)\|Cytonic]]*|
+|**Oficio **|Pirata|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Citónica (libro)\|Citónica]]*|
 
-**Gibsey** is a pirate fighter pilot in the [[Belt\|belt]] of the [[Nowhere\|nowhere]]. He is part of the [[Broadsider Faction\|Broadsider Faction]], and is a member of .
+**Gibsey** es un piloto de caza pirata en el [[Cinturón\|cinturón]] de la [[Ninguna-parte\|ninguna-parte]]. Forma parte de la [[Facción de los Costaderos]], y es miembro del [[Escuadrón Alfanje]].[1]
 
-## History
-When members of the [[Jolly Roger Faction\|Jolly Roger Faction]] raided the Broadsider base, Gibsey was one of the pilots who came out to fight. He picked up two enemy tails, but [[Spensa Nightshade\|Spensa Nightshade]] dealt with them. Later during the battle, [[Peg\|Peg]] and [[Maksim\|Maksim]] aided Gibsey, who picked up another two tails.
-Gibsey was presumably present at the duel to determine the new pirate champion along with the rest of the faction, as well as the battle to take control of [[Surehold\|Surehold]].
+## Historia
 
+Cuando miembros de la [[Facción Calavera y Tibias]] asaltaron la base Costadera, Gibsey fue uno de los pilotos que salió a luchar. Recogió dos colas enemigas, pero [[Spensa Nightshade]] se ocupó de ellas. Más tarde, durante la batalla, [[Palo (Escuadrón)\|Palo]] y [[Maksim]] ayudaron a Gibsey, que recogió otras dos colas.[1]
 
-
-https://coppermind.net/wiki/Gibsey
+Gibsey presumiblemente estuvo presente en el duelo para determinar el nuevo campeón pirata junto con el resto de la facción,[2] así como en la batalla para hacerse con el control de [[Fuerteseguro]].[3]

@@ -1,26 +1,40 @@
- 
-This article is about the fan site. For the cosmere-wide group of worldhoppers, see [[Seventeenth Shard\|Seventeenth Shard]].
-The **17th Shard** is the official [[Brandon Sanderson\|Brandon Sanderson]] fansite dedicated to all of the works of fantasy author Brandon Sanderson. 
-Founded by Eric Lake, Josh and Mi'chelle Walker as **Hoid's Compendium**, the site reopened in the summer of 2010 as the 17th Shard. The name was recommended by Brandon upon his discovery and blessing of the site.
+---
+url: "https://es.coppermind.net/wiki/17thshard.com"
+---
+![[attachments/350px-17th_shard.png|]] 
 
-## Sites
+***17th Shard*** (17ª Esquirla) es la página de fans oficial de [[Brandon Sanderson]] dedicada a todas las obras del autor de fantasía Brandon Sanderson.
 
-## External links
+Fundada por Eric Lake, Josh y Mi'chelle Walker como **Compendio de Hoid**, el sitio reabrió en el verano de 2010 como *17th Shard*. El nombre fue recomendado por Brandon tras su descubrimiento y bendición del sitio.
 
+## Páginas web
 
-This meta article is a stub. Please help The Coppermind by .
-|**Out of Universe**|
+Foros
+Para debatir y teorizar las obras de Brandon
+The Coppermind
+Un amplio recurso sobre Brandon, sus libros y el [[Cosmere]]. Versión en inglés.
+[[Arcanum]]
+Un archivo de preguntas y respuestas, entrevistas y otras *Words of Brandon*.
+Shardcast
+Un podcast presentado por *17th Shard*.
+Discord de 17th Shard
+Un servidor de Discord para discusiones generales sobre cosas relacionadas con Brandon Sanderson (nota: la Coppermind tiene un servidor separado)
+TWG
+Archivo del foro [[Timewasters Guide]]
+
+## Links externos
+
+- Página web de 17th Shard
+
+- Página «Sobre nosotros»
+
+Este meta-artículo es un demasiado pequeño. Por favor, ayuda a The Coppermind a expandirlo.
+
+|**Mundo Real **||
 |-|-|
-|**[[Dragonsteel Entertainment\|Dragonsteel Entertainment]]**|[[Brandon Sanderson\|Brandon Sanderson]] · [[Emily Sanderson\|Emily Sanderson]] · [[Peter Ahlstrom\|Peter Ahlstrom]] · [[Isaac Stewart\|Isaac Stewart]] · [[Kara Stewart\|Kara Stewart]] · [[Ben McSweeney\|Ben McSweeney]] · [[Karen Ahlstrom\|Karen Ahlstrom]] · [[Adam Horne\|Adam Horne]]|
-|**Publishing Industry**|[[Joshua Bilmes\|Joshua Bilmes]] · [[Moshe Feder\|Moshe Feder]] · [[Irene Gallo\|Irene Gallo]]|
-|**US Cover Artists**|Jon Foster · Chris McGrath · Michael Whelan · Scott Brundage · Miranda Meeks · Sam Weber · Charlie Bowater · Jahbulani Ori · Alex Allen · Marc Tauss · Kevin Keele · Danny Schlitz · Matt Taylor |
-|**International Cover Artists**|Sam Green · Dominik Broniek · Alain Brion · Federico Musetti · Jian Guo · Marc Simonetti · Sergey Shikin · Jan Patrik Krasny · Marina Vidal · Péter Kovács · Julia Lloyd · Yasen Stoilov|
-|**Interior Artists**|Dan dos Santos · Shawn Boyles · Greg Call · Hayley Lazo · Steve Argyle · Howard Lyon · Aliya Chen|
-|**Other**| · [[Arcanum\|Arcanum]] · [[Theoryland Interview Database\|Theoryland Interview Database]] · [[RAFO\|RAFO]] · [[Sanderson's Laws of Magic\|Sanderson's Laws of Magic]] · [[Crowdfunding Campaigns\|Crowdfunding Campaigns]]|
-
-
-
-
-
-
-https://coppermind.net/wiki/17thshard.com
+|**[[Dragonsteel Entertainment]] **|[[Brandon Sanderson]] · [[Emily Sanderson]] · [[Peter Ahlstrom]] · [[Isaac Stewart]] · [[Kara Stewart]] · [[Ben McSweeney]] · [[Karen Ahlstrom]] · [[Adam Horne]]|
+|**Industria Editorial **|[[Joshua Bilmes]] · [[Moshe Feder]] · [[Irene Gallo]]|
+|**Artistas de portadas de EEUU **|Jon Foster · Chris McGrath · Michael Whelan · Scott Brundage · Miranda Meeks · Sam Weber · Charlie Bowater · Jahbulani Ori · Alex Allen · Marc Tauss · Kevin Keele · Danny Schlitz · Matt Taylor   Dan dos Santos · Stephan Martinière · Alexander Nanitchkov · Christopher Gibbs · David Palumbo · Donato Giancola · Dragos Jieanu · Jorge Jacinto · Mike Bryan ·Craig Shields · Justin Gerard  · Tran Nguyen|
+|**Artista de portadas internacionales **|Sam Green · Dominik Broniek · Alain Brion · Federico Musetti · Jian Guo · Marc Simonetti · Sergey Shikin · Jan Patrik Krasny · Marina Vidal · Péter Kovács · Julia Lloyd · Yasen Stoilov|
+|**Artistas de imágenes internas **|Dan dos Santos · Shawn Boyles · Greg Call · Hayley Lazo · Steve Argyle · Howard Lyon · Aliya Chen|
+|**Otros **|17th Shard · [[Arcanum]] · [[Theoryland Interview Database]] · [[RAFO]] · [[Leyes de la magia de Sanderson]] · [[Campañas de mecenazgo]]|

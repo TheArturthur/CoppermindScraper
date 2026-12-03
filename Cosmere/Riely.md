@@ -1,12 +1,10 @@
-|**Riely**|
+---
+url: "https://es.coppermind.net/wiki/Riely"
+---
+|**Riely **||
 |-|-|
-|**Groups**|[[Phone Company\|Phone Company]]|
-|**Homeworld**|[[Earth (Cytoverse)\|Earth (Cytoverse)]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Defending Elysium\|Defending Elysium]]*|
+|**Grupo **|[[Compañía Telefónica]]|
+|**Mundo natal **|[[Tierra (Escuadrón)]]|
+|**Universo **|[[Citoverso]]|
 
-**Riely** is an operative in the [[Phone Company\|Phone Company]]. While [[Jason Write\|Jason Write]] travels to [[Evensong\|Evensong]] to retrieve [[Denise Carlson\|Denise Carlson]], he was investigating CLA labs on Jupiter Platform Seventeen. [[Aaron\|Aaron]] is his support operative for that mission
-
-
-
-https://coppermind.net/wiki/Riely
+**Riely** es un agente de la [[Compañía Telefónica]]. Mientras [[Jason Write]] viaja a [[Vísperas]] para recuperar a [[Denise Carlson]], estaba investigando los laboratorios CLA en la Plataforma Júpiter Diecisiete. [[Aaron]] es su operativo de apoyo para esa misión[1].

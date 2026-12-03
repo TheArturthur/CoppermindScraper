@@ -1,34 +1,31 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Decidores del Tiempo**|
+---
+url: "https://es.coppermind.net/wiki/Decidores_del_Tiempo"
+---
+|**Decidores del Tiempo **||
 |-|-|
-|**Mundo de origen**|[[Scadrial\|Scadrial]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Los **Decidores del Tiempo** son un movimiento político de [[Scadrial\|Scadrial]].
-Reclaman neutralidad en conflictos interplanetarios. Está compuesto por científicos que desean entender los misterios del cosmere. [[Zellion\|Zellion]] sospecha que en secreto son una rama del ejército scadriano que trabaja para desarrollar tecnología con el fin de mantenerse por delante en la acelerada carrera armamentística interplanetaria.
-Los Decidores del Tiempo llevan pequeños adornos metálicos triangulares decorados con esmalte rojo en los lados de sus caras.
+Los **Decidores del Tiempo** son un movimiento político de [[Scadrial]].
+
+Reclaman neutralidad en conflictos interplanetarios. Está compuesto por científicos que desean entender los misterios del cosmere.[1] [[Zellion]] sospecha que en secreto son una rama del ejército scadriano que trabaja para desarrollar tecnología con el fin de mantenerse por delante en la acelerada carrera armamentística interplanetaria.[1]
+
+Los Decidores del Tiempo llevan pequeños adornos metálicos triangulares decorados con esmalte rojo en los lados de sus caras.[1]
 
 ## Historia
+
 Los Decidores del Tiempo probablemente se desarrollaron en algún momento después de 348 [[Catacendro\|PC]].
-Un grupo de Decidores del Tiempo aterrizó en [[C%C3%A1ntico\|Cántico]] con el fin de estudiar su sol y el núcleo planetario, y cómo interactúan entre sí.
+
+Un grupo de Decidores del Tiempo aterrizó en [[Cántico]] con el fin de estudiar su sol y el núcleo planetario, y cómo interactúan entre sí.[1]
 
 ## Descubrimientos
+
 Mientras estaban en Cántico hicieron los siguientes hallazgos:
 
-La Investidura en la estrella es «aspirada» hacia el núcleo del planeta.
-Cómo recargar [[Sol coraz%C3%B3n\|soles corazón]].
-Cómo crear [[/wiki/Sol coraz%C3%B3n#Ascuas coraz.C3.B3n]].
-## Notas
+- La Investidura en la estrella es «aspirada» hacia el núcleo del planeta.
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El Hombre Iluminado\|El Hombre Iluminado]] (**[[C%C3%A1ntico\|Cántico]]**)**|
-|-|-|
-|**Personajes**|[[N%C3%B3mada\|Nómada]] · [[Auxiliar\|Auxiliar]] · [[Rebeke Salvamento\|Rebeke]] · [[Eleg%C3%ADa Salvamento\|Elegía]] · [[Rey Incandescente\|Rey Incandescente]] · [[Compasi%C3%B3n\|Compasión]] · [[Confianza\|Confianza]] · [[Contemplaci%C3%B3n\|Contemplación]] · [[Fervor\|Fervor]] · [[Jeffrey Jeffrey\|Jeffrey Jeffrey]]|
-|**Lugares**|[[Baliza\|Baliza]] · [[Uni%C3%B3n\|Unión]] · [[Instalaci%C3%B3n de investigaci%C3%B3n scadriana\|Instalación de investigación scadriana]]|
-|**Magia**|[[Esquirla del Amanecer\|Esquirla del Amanecer]] · [[Sol coraz%C3%B3n\|Sol corazón]] · [[Chamuscado\|Chamuscado]] · [[Coro\|Coro]]|
+- Cómo recargar [[Sol corazón\|soles corazón]].
 
+- Cómo crear [[Sol corazón\|ascuas corazón]].
 
-
-https://es.coppermind.net/wiki/Decidores_del_Tiempo
+- Otras tecnologías relacionadas con la investidura nativa del planeta, como armas lo suficientemente potentes como para destruir naves.

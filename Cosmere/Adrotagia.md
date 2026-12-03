@@ -1,95 +1,86 @@
-|**Adrotagia**|
+---
+url: "https://es.coppermind.net/wiki/Adrotagia"
+---
+|**Adrotagia **||
 |-|-|
-||
-|**Aliases**|Adro|
-|**Profession**|Scholar|
-|**Groups**|[[Diagram (group)\|Diagram]]|
-|**Residence**|[[Kharbranth\|Kharbranth]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Adrotagia_by_Marie_Seeberger.jpg]]||
+|**Apodos **|Adro|
+|**Oficio **|Erudita|
+|**Grupo **|[[Diagrama (grupo)\|Diagrama]]🐱︎|
+|**Residencia **|[[Kharbranth]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Adrotagia** is the head of King [[Taravangian\|Taravangian's]] scribes and scholars on [[Roshar\|Roshar]]. She is a member of the [[Diagram (group)\|Diagram]].
+**Adrotagia** es la líder de las escribas y eruditas del rey [[Taravangian]] en [[Roshar]]. Es miembra del [[Diagrama (grupo)\|Diagrama]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+Adrotagia es una mujer de edad avanzada de [[Kharbranth]].[1] Tiene los ojos verdes y un cabello escaso y plateado que lleva recogido en un moño.[2][3] Muestra varias señales físicas de vejez, incluyendo manchas de la edad y grandes bolsas de piel caída bajo sus ojos.[3] Adrotagia tiene un [[Reloj de tormentas\|reloj de tormentas]] que lleva puesto.[4]
 
-2. [[#Intelligence and Scholarship]] 
-2. [[#Leadership in the Diagram]] 
+Como erudita que no es creyente, Adrotagia no aprueba a la gente que se apoya en la fe en vez de en los hechos.[4] Sin embargo, aún mantiene la práctica [[Vorin\|vorin]] de quemar [[Glifoguardas\|glifoguardas]], lo que hace cada mañana por su marido fallecido.[1] Taravangian a veces la considera una «sentimental».[4]
 
+Muestra crueldad a la hora de alcanzar las metas del Diagrama, incluso cuando estos implican asesinatos, mostrando poca consideración hacia los remordimientos de Taravangian cuando está teniendo un día de poca inteligencian pero mucha compasión.[1] A pesar de esto, Adrotagia sigue algún tipo de brújula moral. Una vez se opuso a la idea de matar a niños inocentes, llamando monstruo a Taravangian por ordenarlo durante uno de sus días extremadamente inteligentes pero engreídos.[5]
 
-3 History. [[#History]] 
+## Atributos y habilidades
 
-3. [[#Early Life]] 
-3. [[#Taravangian.2C Old Magic.2C and the Diagram]] 
-3. [[#Jah Keved]] 
-3. [[#Dalinar.27s Coalition]] 
-3. [[#After Taravangian.27s Ascension]] 
+### Inteligencia y erudición
 
+>“*Es perfectamente posible. La probabilidad de que sucediera es uno, ya que sucedió. Esta es la rareza de los valores atípicos y la probabilidad, Taravangian. Un día como ese podría volver a producirse mañana. Nada lo prohíbe.*”
+>\- Adrotagia, sobre el día en que Taravangian alcanzó su máximo nivel de inteligencia[1]
 
-4 Relationships. [[#Relationships]] 
+Adrotagia es una polímata excepcionalmente inteligente. Es una experta interpretando y descifrando los puzles del [[Diagrama (literatura)\|Diagrama]], y ha llevado a cabo la traducción de complejos símbolos e idiomas que Taravangian se inventó en el acto, a veces haciendo múltiples intentos si sale a la luz nueva información.[6][7] Puede escribir en [[Escritura femenina\|escritura femenina]] y es capaz de coordinar el uso de múltiples [[Vinculacañas\|vinculacañas]] al mismo tiempo.[3] Es experta en arquitectura roshariana[1], libros antiguos y poesía.[8][5] Ha hecho un gráfico siguiendo el nivel de inteligencia de Taravangian, probando que sigue una escala logarítmica y la distribución sigue una curva de campana normal.[1] Es capaz de servir como una [[Predicetormentas\|predicetormentas]] y puede calcular la velocidad y fuerza de la [[Tormenta eterna\|tormenta eterna]].[4] También ha llevado a cabo experimentos con [[Luz tormentosa\|luz tormentosa]], incluyendo sus efectos en el crecimiento de las plantas.[5] Su edad no parece haber afectado a su habilidad para encargarse de sus diferentes tareas de erudita.
 
-4. [[#Taravangian]] 
-4. [[#Mrall]] 
-4. [[#Malata]] 
+### Liderazgo en el Diagrama
 
+Adrotagia es consciente de todas las actividades del Diagrama, incluyendo el uso de [[Szeth]] como asesino[1] y el plan para socavar la [[Coalición de monarcas\|coalición]] de [[Dalinar]].[3] Como una de las consejeras más fiables de Taravangian, ella es una de las pocas personas que sabe de la inteligencia fluctuante del rey. A través de su posición en el Diagrama, generalmente tiene un alto conocimiento sobre política y otros acontecimientos a lo largo de Roshar a través de su estrecha relación con Taravangian y [[Mrall]].[1] Las escrituras del Diagrama mismo también le dan algunas pistas sobre la importancia de ciertos individuos como [[Mraize]] y Dalinar.[6][7] Lleva a cabo actividades normales de erudita fuera de su trabajo con el Diagrama y mantiene un perfil relativamente alto; algunas personas que no conocen la condición de Taravangian sospechan que ella sostiene el verdadero poder del trono de Kharbranth.[2]
 
-5 Notes. [[#Notes]] 
+Adrotagia presumiblemente ayuda a interpretar los [[Susurro de Muerte\|Susurros de Muerte]], que se usan para aumentar el Diagrama.[1] Mantiene contacto con [[Joshor]] y [[Dova]], quienes recogen estos Susurros de Muerte. También ayuda al Diagrama a rastrear las localizaciones de los [[Deshechos]] conocidos en Roshar, incluyendo a [[Moelach]] y a [[Nergaoul]].[3][1] Tiene un alto nivel de conocimiento sobre los diferentes fenómenos mágicos en Roshar, como la [[Potenciación\|potenciación]], el [[Moldear almas\|moldeado de almas]], [[La Emoción\|la Emoción]], y la [[Tormenta eterna\|tormenta eterna]].[1][4] Supervisa a un grupo de subordinados leales al Diagrama y, a veces, les encarga que ayuden con diferentes tareas; algunas de ellas son en [[Jah Keved]] después de que Taravangian se convirtiese en su monarca.[1][3]
 
+## Historia
 
-## Appearance and Personality
-Adrotagia is an aging [[Kharbranthian\|Kharbranthian]] woman. She has green eyes and wispy, silvery hair that she wears in a bun. She shows various physical signs of her age, including liver spots and large bags under her eyes from drooping skin. Adrotagia has a [[Stormclock\|stormclock]] that she wears.
-As a scholar who is also an unbeliever, Adrotagia disapproves of people relying on faith rather than evidence. However, she still maintains the [[Vorin\|Vorin]] practice of burning [[Glyphwards\|glyphwards]], which she does each morning for her deceased husband. Taravangian sometimes thinks of her as "sentimental".
-She shows ruthlessness in seeing the goals of the Diagram achieved even when they involve murder, showing little regard for Taravangian's pangs of conscience whenever he is having a day of low intelligence but high compassion. Despite this, Adrotagia still follows some sort of moral compass. She once objected to the idea of killing innocent children, calling Taravangian a monster for ordering it during one of his extremely intelligent but conceited days.
+### Vida temprana
 
-## Attributes and Abilities
-### Intelligence and Scholarship
->“*It's perfectly possible. The likelihood of it having happened is one, as it already occurred. That is the oddity of outliers and probability, Taravangian. A day like that could happen again tomorrow. Nothing forbids it.*”
-\-Adrotagia, regarding the day of Taravangian's peak intelligence[1]
+Adrotagia creció siendo una amiga cercana de Taravangian,[1] presumiblemente en Kharbranth. Taravangian la describe como una niña traviesa y recuerda los problemas en los que solían meterse juntos.[3] Ella se refiere al rey por su mote de la infancia, **Vargo**, y él la llama **Adro**, incluso siendo adultos, aunque ella a veces se dirige a él como «su majestad».[4] En algún punto, Adrotagia estuvo casada con un individuo desconocido, pero más tarde se quedó viuda.[1] Según Taravangian se hacía con el poder, Adrotagia se convirtió en la cabeza de las eruditas y escribas. Taravangian apuntó que cuando él y Adrotagia eran jóvenes, querían conquistar el mundo; o salvarlo.[4]
 
-Adrotagia is an exceptionally intelligent . She is an expert in interpreting and deciphering the puzzles of the [[Diagram (literature)\|Diagram]], and has performed translation of complex symbols and languages that Taravangian made up on the spot, sometimes making multiple attempts if new information comes to light. She can write in [[Women's script\|women's script]] and is able to coordinate the use of multiple [[Spanreed\|spanreeds]] at the same time. She is knowledgeable regarding Rosharan architecture and ancient books and poetry. She has plotted a graph tracking Taravangian's level of intelligence, proving that it falls on a logarithmic scale and that the distribution follows a normal bell curve. She is able to serve as a [[Stormwarden\|stormwarden]] and can even calculate the speed and strength of the [[Everstorm\|Everstorm]]. She has also performed experiments with [[Stormlight\|Stormlight]], including its effects on plant growth. Her age does not seem to have affected her ability to handle her various scholarly duties.
+### Taravangian, Antigua Magia, y el Diagrama
 
-### Leadership in the Diagram
-Adrotagia is aware of all of the Diagram's activities, including the use of [[Szeth\|Szeth]] as an assassin and the plot to undermine [[Dalinar\|Dalinar's]] [[Coalition of monarchs\|coalition]]. As one of Taravangian's most trusted advisors, she is one of the few people who knows of the king's fluctuating intelligence. Through her position in the Diagram, she generally has a high level of knowledge regarding politics and other happenings across Roshar through her close relationships with Taravangian and [[Mrall\|Mrall]]. The writings of the Diagram itself also provide her some clues about the importance of certain individuals such as [[Mraize\|Mraize]] and Dalinar. She performs normal scholarly duties outside of her work with the Diagram, and maintains a relatively high profile; some people who are unaware of Taravangian's condition suspect that she holds the true power of the Kharbranthian throne.
-Adrotagia presumably helps with interpreting the [[Death Rattle\|Death Rattles]], which are used to augment the Diagram. She keeps in contact with [[Joshor\|Joshor]] and [[Dova\|Dova]], who collect these Death Rattles. She also helps the Diagram track the locations of the known [[Unmade\|Unmade]] on Roshar, including [[Moelach\|Moelach]] and [[Nergaoul\|Nergaoul]]. She has a high level of knowledge regarding the various magical phenomena on Roshar, such as [[Surgebinding\|Surgebinding]], [[Soulcasting\|Soulcasting]], the [[Thrill\|Thrill]], and the [[Everstorm\|Everstorm]]. She oversees a group of subordinate scholars loyal to the Diagram, and sometimes enlists them to help with various tasks; some of them are based in [[Jah Keved\|Jah Keved]] after Taravangian becomes its monarch.
-
-## History
-### Early Life
-Adrotagia grew up as a close personal friend of Taravangian, presumably in Kharbranth. Taravangian described her as a mischievous child, and reminisced about the trouble that they would get in together. She referred to the king by his boyhood nickname of **Vargo** and he called her **Adro**, even as adults, although she sometimes addressed him more formally as "your Majesty". At some point, Adrotagia was married to an unknown individual, but was later widowed. As Taravangian rose to power, Adrotagia became the head of his scholars and scribes. Taravangian noted that when he and Adrotagia were young, they wanted to conquer the world—or save it.
-
-### Taravangian, Old Magic, and the Diagram
-Adrotagia was among Taravangian's most trusted confidants and was presumably aware of his visit to the [[Valley\|Valley]] when he received a boon and curse through the [[Old Magic\|Old Magic]] of the [[Nightwatcher\|Nightwatcher]]. Taravangian told Adrotagia on several occasions that he asked for "capacity" to save humanity. Because of her long, close relationship with the king, she is perhaps the person most conscious of the consequences of his request. She was present on the day that Taravangian created the Diagram and was instrumental in compiling his writings as quickly as possible. She and her team created a portable annotated version of the Diagram that was painstakingly copied from the original writings that covered walls and furniture.
+Adrotagia estaba entre las personas de mayor confianza de Taravangian, y fue presumiblemente consciente de su visita al [[Valle]] cuando recibió una bendición y una maldición mediante la [[Antigua Magia]] de la [[Vigilante Nocturna]]. Taravangian le dijo a Adrotagia en varias ocasiones que había pedido la «capacidad» de salvar a la humanidad. Debido a su larga y cercana relación con el rey, ella es quizás la persona más consciente de las consecuencias de su solicitud.[1] Estaba presente el día en el que Taravangian creó el [[Diagrama y fue fundamental en la compilación de sus escrituras lo más rápido posible.[6][7] Ella y su equipo crearon una versión portable y anotada del Diagrama que fue laboriosamente copiada de las escrituras originales que cubrían las paredes y el mobiliario.[1]
 
 ### Jah Keved
-Along with Mrall, she accompanied Taravangian to Jah Keved in the wake of that country's [[Veden civil war\|civil war]]. The three of them discussed their plans, then entered the battlefield, observing the conditions and comforting some of the injured Veden soldiers. Szeth appeared, and Adrotagia demanded to know why he had failed to kill Dalinar. Szeth revealed that he had seen [[Kaladin\|a man]] perform Surgebinding in the [[Alethi\|Alethi]] [[/wiki/Shattered Plains#Warcamps]]. Taravangian found it unfortunate that the assassin had seen Adrotagia, as he did not want Szeth to be aware of her in case he turned against his master. Taravangian and Adrotagia discussed the Surgebinder, and he was able to deduce from the Diagram that it would be a [[Bridgeman\|bridgeman]].
-After the assassin was sent back to his mission, Adrotagia accompanied Taravangian to speak with King [[Valam\|Valam]] in his final moments. There, Taravangian would gain Jah Keved as his second kingdom.
 
-### Dalinar's Coalition
->“*Yes, I see this interpretation of the headboard—we must push the Blackthorn so hard that he collapses. But we'll need secrets to use against him.*”
-\-Adrotagia[5]
+Junto con Mrall, ella compañó a Taravangian a Jah Keved en el comienzo de la [[Guerra civil veden\|guerra civil]] del país. Los tres discutieron sus planes y entraron en el campo de batalla, observando las condiciones y reconfortando a algunos de los soldados veden heridos. Szeth apareció, y Adrotagia le exigió saber por qué no había matado a Dalinar. Szeth reveló que había visto a [[Kaladin\|un hombre]] [[Potenciar\|potenciar]] en los [[Llanuras Quebradas\|campamentos de guerra]] [[Alezi\|alezi]]. Taravangian encontró desafortunado que el asesino hubiese visto a Adrotagia, ya que no quería que Szeth supiese de ella en el caso de que se revelase contra su maestro. Taravangian y Adrotagia hablaron sobre la potenciación y él consiguió deducir del Diagrama que habría sido un [[Hombre del puente\|hombre del puente]].[1]
 
-Adrotagia and other Diagram members accompanied Taravangian to [[Urithiru\|Urithiru]] when the king declared that he would join Dalinar's coalition against the [[Voidbringers\|Voidbringers]]. There, she attended both the meetings of coalition scholars—including a [[Fabrial\|fabrial]] discussion alongside [[Jasnah\|Jasnah]], [[Navani\|Navani]], and [[Shallan\|Shallan]]—and (as Taravangian's head scribe) the meetings of coalition monarchs.
-All the while, Adrotagia and the rest of the Diagram members continued to meet. She and Mrall monitored Taravangian on one of his intelligent days; he made a few minor alterations to the Diagram, shifting the group's focus to replacing Dalinar with Taravangian as the leader of the coalition, as they believed that killing him would no longer be productive. Adrotagia also worked on building a relationship with the enigmatic [[Malata\|Malata]]. The group renewed their resolve to save Kharbranth over all else in the face of [[Odium\|Odium's]] attacks. Adrotagia helped plant leaked information that would undermine Dalinar's leadership.
-Despite the Diagram's efforts, Dalinar emerged victorious in the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. After returning to Urithiru, Adrotagia gave a relatively unintelligent Taravangian some letters from his grandchildren, then continued to review the Diagram to try and figure out what the group's next steps should be; she remained optimistic. She was nearby when Odium appeared to Taravangian, but it is not clear if she was able to see Odium or even knew of their conversation.
+Después de que el asesino fuese mandado de vuelta a su misión, Adrotagia acompañó a Taravangian a hablar con el rey [[Valam]] en sus últimos instantes. Allí, Taravangian conseguiría Jah Keved como su segundo reino.[1]
 
-### After Taravangian's Ascension
-Adrotagia returned to Kharbranth at some point after Taravangian appeared to die. On the sixth of the final ten days, she was in Kharbranth when Cultivation enacted a plan to assassinate her and others that Taravangian cared about, however, Taravangian sent a tidal wave to kill all in the city. Before the wave hit, Odium moved Adrotagia, along with the rest of Kharbranth, to an isolated pocket of the [[Spiritual Realm\|Spiritual Realm]], recreating Kharbranth there. Adrotagia's memory was altered so that she does not remember that Taravangian died or that she was moved to the Spiritual Realm, and thinks that the deaths caused by Cultivation's followers were due to disease. She was also made to think that peace with Odium's forces had been achieved, though she was not allowed to leave Kharbranth.
+### La coalición de Dalinar
 
-## Relationships
+>“*Sí. Comprendo esta interpretación del cabecero. Debemos apretar tanto al Espina Negra que se venga abajo. Pero necesitaremos secretos que utilizar en su contra.*”
+>\- Adrotagia[5]
+
+Adrotagia y otros miembros del Diagrama acompañaron a Taravangian a [[Urithiru]] cuando el rey declaró que se uniría a la coalición de Dalinar contra los [[Portadores del Vacío]].[2] Allí, asistió tanto a las reuniones de los eruditos de la coalición —incluyendo un debate sobre [[Fabrial\|fabriales]] junto a [[Jasnah]], [[Navani]] y [[Shallan]]— como (en calidad de escriba principal de Taravangian) a las reuniones de los monarcas de la coalición.[9][10]
+
+Durante este tiempo, Adrotagia y el resto de miembros del Diagrama continuaron reuniéndose. Ella y Mrall monitorearon a Taravangian en uno de sus días inteligentes; este hizo unas pocas modificaciones menores en el Diagrama, desplazando el enfoque del grupo hacia sustituir a Dalinar por Taravangian como líder de la coalición, ya que creían que matarlo ya no sería productivo. Adrotagia también trabajó en forjar una relación con la enigmática [[Malata]].[5] El grupo renovó su resolución de salvar Kharbranth sobre todas las cosas en vista de los ataques de [[Odium]].[5] Adrotagia ayudó a sembrar información filtrada que socavaría el liderazgo de Dalinar.[3]
+
+A pesar de los esfuerzos del Diagrama, Dalinar salió victorioso en la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]]. Tras volver a Urithiru, Adrotagia entregó a un Taravangian relativamente poco inteligente algunas cartas de sus nietos, y luego continuó revisando el Diagrama para intentar averiguar cuáles debían ser los próximos pasos del grupo; permaneció optimista. Estaba cerca cuando Odium se le apareció a Taravangian, pero no está claro si fue capaz de ver a Odium o incluso si supo de su conversación.[4]
+
+### Después de la Ascensión de Taravangian
+
+Adrotagia regresó a Kharbranth en algún momento después de que Taravangian aparentemente muriera. En el sexto de los últimos diez días, ella se encontraba en Kharbranth cuando Cultivación puso en marcha un plan para asesinarla a ella y a otras personas queridas por Taravangian, sin embargo, él envió un maremoto para matar a todos los habitantes de la ciudad.[11] Antes de que llegara la ola, Odium trasladó a Adrotagia, junto con el resto de Kharbranth, a un rincón aislado del [[Reino Espiritual]], donde recreó la ciudad. La memoria de Adrotagia fue alterada para que no recordara que Taravangian había muerto ni que había sido trasladada al Reino Espiritual, y pensara que las muertes causadas por los seguidores de Cultivación se debían a una enfermedad. También se le hizo creer que se había logrado la paz con las fuerzas de Odium, aunque no se le permitió salir de Kharbranth.[12]
+
+## Relaciones
+
 ### Taravangian
->“*He and Adrotagia had grown up together, and she still used Taravangian’s boyhood nickname. He liked that. It reminded him of days before all of this.*”
-\-Taravangian's thoughts on Adrotagia[1]
 
-Adrotagia and Taravangian have been close friends since childhood and have a very good rapport. They are generally directly aligned in their goals, as both of them believe that correctly interpreting the Diagram is the key to saving humanity. Adrotagia's skills are invaluable to furthering their organization's goals and ensuring that Taravangian cannot act unwisely when he is at either end of the intelligence spectrum. Taravangian is aware of Adrotagia's pragmatism and tries to avoid talking about "faith" in front of her. Taravangian becomes more manic and egocentric when he is super-intelligent; he tends to bluntly comment on people's flaws, even Adrotagia's. He refers to her "idiocy" at one point although he immediately regrets doing so.
+>“*Adrotagia y él habían crecido juntos, y ella todavía empleaba su apodo de la infancia. A él le gustaba. Le recordaba el pasado. *”
+>\- Pensamientos de Taravangian sobre Adrotagia[1]
+
+Adrotagia y Taravangian han sido amigos íntimos desde la infancia y mantienen una excelente sintonía. Por lo general, están directamente alineados en sus objetivos, ya que ambos creen que interpretar correctamente el Diagrama es la clave para salvar a la humanidad. Las habilidades de Adrotagia son de un valor incalculable para promover los objetivos de su organización y garantizar que Taravangian no actúe con insensatez cuando se encuentra en cualquiera de los extremos del espectro de la inteligencia.[1] Taravangian es consciente del pragmatismo de Adrotagia e intenta evitar hablar sobre «fe» delante de ella.[4] Taravangian se vuelve más maníaco y egocéntrico cuando está superinteligente; tiende a comentar sin rodeos los defectos de la gente, incluso los de Adrotagia. En un momento dado se refiere a la «idiotez» de ella, aunque se arrepiente inmediatamente de haberlo hecho.[5]
 
 ### Mrall
-Mrall is another of Taravangian's most trusted advisors, and Adrotagia often works closely with him. Although Mrall is a bodyguard rather than a scholar,they seem to have a cordial relationship; Adrotagia is not dismissive of his opinion, and is willing to explain her interpretation of the Diagram to him if he does not understand.
+
+Mrall es otro de los consejeros de mayor confianza de Taravangian, y Adrotagia a menudo trabaja junto a él. Aunque Mrall es un guardaespaldas más que un erudito, parecen tener una relación cordial; Adrotagia no es desdeñosa con sus opiniones y está dispuesta a explicarle su interpretación del Diagrama si él no lo entiende.[4][5]
 
 ### Malata
-Adrotagia attempts to take a mentor role with Malata since the Surgebinder quickly gains importance in the Diagram. Adrotagia oversees Malata's work as a spy and also talks to her about her [[Spren\|spren]], [[Spark\|Spark]]. However, as Malata's power grows, she seems to become more confident; she has an independent streak and seems to get frustrated with Adrotagia and Taravangian.
 
-
-
-https://coppermind.net/wiki/Adrotagia
+Adrotagia intenta adoptar un papel de mentora con Malata, ya que la potenciadora gana importancia rápidamente en el Diagrama.[5] Adrotagia supervisa el trabajo de Malata como espía y también habla con ella sobre su [[Spren\|spren]], [[Chispa]]. Sin embargo, a medida que el poder de Malata crece, esta parece volverse más segura de sí misma; muestra un carácter independiente y parece frustrarse con Adrotagia y Taravangian.[3]

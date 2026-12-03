@@ -1,13 +1,12 @@
-|**Stine**|
+---
+url: "https://es.coppermind.net/wiki/Stine"
+---
+|**Stine **||
 |-|-|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Stine** is a senior member of [[Meridas Amaram\|Meridas Amaram's]] staff on the [[Shattered Plains\|Shattered Plains]] of [[Roshar\|Roshar]].
-While [[Shallan Davar\|Shallan Davar]], in the guise of the maid [[Telesh\|Telesh]], was searching Amaram's house for the [[Ghostbloods\|Ghostbloods]], she was ordered by the cook to find Stine. He was in Amaram's study cleaning the Highlord's collection of flutes, and had been looking for someone to polish the mirrors in the house. Shallan disobeyed the cook's order and never saw Stine.
+**Stine** es un alto cargo del personal de [[Meridas Amaram]] en las [[Llanuras Quebradas]] de [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Stine
+Mientras [[Shallan Davar]], disfrazada de la doncella [[Telesh]], buscaba a los [[Sangre Espectral]] en la casa de Amaram, el cocinero le ordenó que encontrara a Stine. Estaba en el estudio de Amaram limpiando la colección de flautas del alto señor, y había estado buscando a alguien que puliera los espejos de la casa. Shallan desobedeció la orden del cocinero y nunca vio a Stine.[1]

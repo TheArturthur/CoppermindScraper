@@ -1,57 +1,50 @@
-|**Arclomedarian**|
+---
+url: "https://es.coppermind.net/wiki/Arclomedarian"
+aliases:
+  - "Arclo"
+---
+|**Arclomedarian **||
 |-|-|
-||
-|**Aliases**|Arclo|
-|**Species**|[[Sleepless\|Sleepless]]|
-|**Residence**|[[Yeddaw\|Yeddaw]]|
-|**Nationality**|[[Aimian\|Aimian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Edgedancer (novella)\|Edgedancer]]*|
+|![[attachments/200px-Arclo.jpg]]||
+|**Apodos **|Arclo|
+|**Especie **|[[Insomne]]|
+|**Residencia **|[[Yeddaw]]|
+|**Nacionalidad **|[[De Aimia\|de Aimia]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Danzante del Filo (novella)\|Danzante del Filo]]*|
 
-**Arclomedarian**, also known as **Arclo**, is a [[Sleepless\|Dysian Aimian]] who resides in [[Tashikk\|Tashikk]]. It is thousands of years old, having been alive since before the [[Last Desolation\|Last Desolation]].
+**Arclomedarian**, [1] también conocido como **Arclo**, es un [[Insomne\|dysian aimiano]] que reside en [[Tashikk]]. Tiene miles de años de antigüedad, ya que ha estado vivo desde antes de la [[Última Desolación]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Relationships. [[#Relationships]] 
+>“*Estoy construyendo una filosofía, una con un significado que abarque las eras. *”
+>\- Arclo a Lift en Yeddaw[2]
 
-4. [[#The Sleepless]] 
+Su verdadera forma está compuesta por muchas criaturas parecidas a [[Cremlino\|cremlinos]] a las que denomina hordinos, que encajan entre sí para formar las distintas partes de su cuerpo. Arclo suele imitar la forma de un anciano de piel oscura y bigote gris.[3] Le interesan mucho los debates filosóficos y a menudo saca a relucir algunas de estas ideas cuando habla con Lift,[3] en un momento dado incluso se sale por varias tangentes filosóficas cuando Lift se encuentra con él en el callejón donde mató a los dos acólitos de los [[Rompedores del Cielo]].[2]
 
+## Atributos y habilidades
 
-5 Notes. [[#Notes]] 
+A lo largo de muchos años, Arclo ha criado a sus hordinos para poder cambiar su apariencia a la de un humano. Hace todo lo posible por mantener una forma lo más parecida posible a la humana, pero no confía en su capacidad para engañar a los humanos, por lo que oculta la mayor parte de su cuerpo bajo una [[Shiqua\|shiqua]] bien envuelta para compensarlo. Los hordinos de Arclo pueden sentir el [[Spren\|spren]] de Lift, [[Wyndle]].[2]
 
+## Historia
 
-## Appearance and Personality
->“*I'm building a philosophy, one meaningful enough to span ages. *”
-\-Arclo to Lift in Yeddaw[2]
+![[attachments/250px-Arclo_by_Marie_Seeberger.jpg|]] 
 
+>“*Tu guerra es mi guerra, como lo ha sido desde hace milenios. Los antiguos Radiantes me llamaron amigo y aliado antes de que todo se torciera. Qué días tan maravillosos fueron aquellos, antes de la Última Desolación. Días de honor. Perdidos, perdidos desde hace mucho. *”
+>\- Arclo a Lift[2]
 
-Its true form is made of many [[Cremling\|cremling]]-like creatures it refers to as hordelings that fit together to form the different parts of its body. Arclo typically imitates the form of an elderly man with dark skin and a grey mustache. It is very interested in philosophical debates and often brings up some of these ideas when it speaks to Lift, at one point even going off on several philosophical tangents when Lift is meeting with it in the alleyway where it killed the two [[Skybreakers\|Skybreakers]] acolytes.
+Arclomedarian quedó separado[1] más de cuatro mil quinientos años antes de la [[Verdadera Desolación]], antes de la [[Última Desolación]].[2] En algún momento, dejó de proteger a la [[Esquirla del Amanecer]] en [[Akinah]] y abandonó la isla. Debido a esto, entre otras intromisiones, acabó quedando aislado de las comunicaciones con los demás enjambres.[1]
 
-## Attributes and Abilities
-Over many years Arclo has bred its hordelings to allow it to change its appearance to that of a human. It does its best to maintain as close to a human form as it can, but it is not confident in its ability to fool humans, and so it conceals most of its body in a tightly wrapped [[Shiqua\|shiqua]] to compensate for this. Arclo's hordelings can sense Lift's [[Spren\|spren]], [[Wyndle\|Wyndle]].
+Era amigo y aliado de los [[Caballeros Radiantes]] antes de la Última Desolación y de la [[Traición]].[2] Considera que aquellos días fueron maravillosos y los recuerda con nostalgia.[2]
 
-## History
- 
->“*Your war is my war, and has been for millennia. Ancient Radiants named me friend and ally before everything went wrong. What wonderful days those were, before the Last Desolation. Days of...honor. Now gone, long gone. *”
-\-Arclo to Lift[2]
+Se sabe que Arclo se sentaba en el porche del orfanato de [[Yeddaw]] y que allí se reunió varias veces con Lift. Durante sus conversaciones, le preguntó con qué parte del cuerpo se identificaba, a lo que ella respondió que era una pregunta tonta.[3][4] Más tarde, Lift buscó a Arclo cuando [[Szeth]] le dijo que era el otro [[Caballero Radiante\|Radiante]] de Tashikk que [[Nale]] estaba buscando.[5] Lo encontró en un callejón junto a los cadáveres de dos de los aprendices de Nale. Arclo le reveló su verdadera forma y la guió hacia la [[Tocón\|persona]] que buscaba en realidad.[2]
 
+## Relaciones
 
-Arclomedarian was Seperated over four-thousand-five-hundred years before the [[True Desolation\|True Desolation]], before the [[Last Desolation\|Last Desolation]]. At some point, it ceased protecting the [[Dawnshard\|Dawnshard]] in [[Akinah\|Akinah]] and left the island. Due to this, amongst some other meddling, it was eventually cut off from communications with the other swarms.
-It was a friend and ally of the [[Knights Radiant\|Knights Radiant]] before the Last Desolation and the [[Recreance\|Recreance]]. It considers these days to have been wonderful, and reminisces upon them.
-Arclo was known to sit on the porch of the orphanage in [[Yeddaw\|Yeddaw]] as of early Jes 1174, and it met with Lift there several times. During their conversations, it asked her about which body part she felt she was, which she brushed off as a dumb question. Lift later sought Arclo out when [[Szeth\|Szeth]] told her that it was the other [[Knights Radiant\|Radiant]] in Tashikk that [[Nale\|Nale]] was searching for. She found it in an alley with the corpses of two of Nale's trainees. Arclo revealed its true form to her and guided her towards the [[Stump\|person]] she was actually looking for.
+### Los Insomnes
 
-## Relationships
-### The Sleepless
->“*Arclomedarian crosses us again. It meddles more and more. It has met with these new Radiants.*”
-\-Yelamaiszin the First[1]
+>“*Arclomedarian se opone a nosotros de nuevo, dijo Yelamaiszin, el Primero. Cada vez se entromete más. Ha tenido trato con estos nuevos Radiantes. *”
+>\- Yelamaiszin, un Primero[1]
 
-
-Unlike many of the other Sleepless living on Roshar, Arclo is not participating in guarding Akinah and the Dawnshard that is being hidden there. It does not follow [[Yelamaiszin\|Yelamaiszin]] the First, the leader of most of the Sleepless on Roshar, who consider Arclo's meeting with [[Knights Radiant\|Knights Radiant]] to be dangerous. Due to this and other "meddling", the other Sleepless have cut Arclo off from their communications. However, they don't hate it the way they do the "true traitors."
-
-
-
-https://coppermind.net/wiki/Arclomedarian
+A diferencia de muchos de los otros Insomnes que viven en Roshar, Arclo no participa en la vigilancia de [[Akinah]] y de la [[Esquirla del Amanecer]] que allí se oculta. No sigue a [[Yelamaiszin]], un Primero, líder de la mayoría de los Insomnes de Roshar, que considera peligrosa la reunión de Arclo con los [[Caballeros Radiantes]]. Debido a esta y otras «intromisiones», los demás Insomnes han aislado a Arclo de sus comunicaciones.[1] Sin embargo, no lo odian como a los «verdaderos traidores». [6]

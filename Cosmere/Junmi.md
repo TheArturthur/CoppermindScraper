@@ -1,16 +1,14 @@
-|**Junmi**|
+---
+url: "https://es.coppermind.net/wiki/Junmi"
+---
+|**Junmi **||
 |-|-|
-|**Homeworld**|Unknown|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Mundo natal **|Desconocido|
+|**Universo **|[[Citoverso]]|
 
->“*The warrior cannot choose her bed; she must bless the stars if she can choose her battlefield. *”
-\-A quote from Junmi’s, The Conquest of Space.[1]
+>“*Una guerrera no puede escoger su lecho; tiene que bendecir las estrellas si se le permite escoger su campo de batalla. *”
+>\- Una cita de Junmi de La conquista del espacio.[1]
 
+**Junmi** es la autora de *La conquista del espacio*. Como su [[Becca Nightshade\|abuela]] le contó a [[Spensa]] historias sobre Junmi mientras crecía, es probable que este libro sea autobiográfico hasta cierto punto. De ser así, Junmi era una astronauta que se dedicaba a explorar y conquistar, potencialmente de forma violenta, una parte del universo. Tenía una especie de creencia en que la gente debería aceptar y agradecer lo que se les da en la vida.[1]
 
-**Junmi** is the author of *The Conquest of Space*. As [[Spensa\|Spensa]] was told stories about Junmi by her [[Becca Nightshade\|grandmother]] while growing up, it is likely that this book is autobiographical to at least some extent. If so, Junmi was a spacefarer involved in exploring and conquering, potentially violently, some amount of the universe. She held some sort of belief that people should be accepting and grateful for what they are given in life.
-Spensa thoroughly enjoyed being told stories about Junmi while she was growing up and believes that she liked these stories almost as much as she liked stories about the Vikings. The reason she likes Junmi less is because stories of Junmi contain fewer decapitations than stories of the Vikings.
-
-
-
-https://coppermind.net/wiki/Junmi
+Spensa disfrutaba mucho cuando le contaban historias sobre Junmi mientras crecía y cree que le gustaban casi tanto como las historias sobre los vikingos. La razón por la que le gustan menos las historias de Junmi es porque contienen menos decapitaciones que las de los vikingos.[1]

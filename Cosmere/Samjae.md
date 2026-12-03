@@ -1,16 +1,15 @@
-|**Samjae**|
+---
+url: "https://es.coppermind.net/wiki/Samjae"
+---
+|**Samjae **||
 |-|-|
-|**Died**||
-|**Abilities**|[[Yoki-hijo\|Yoki-hijo]], [[Cognitive Shadow\|Cognitive Shadow]]|
-|**Profession**|Yoki-hijo|
-|**Nationality**|[[Torish\|Torish]]|
-|**Homeworld**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Yumi and the Nightmare Painter\|Yumi and the Nightmare Painter]]*|
+|**Fallecido **|[1]|
+|**Capacidades **|[[Yoki-haijo]]🐱︎, [[Sombra cognitiva]]|
+|**Oficio **|Yoki-haijo|
+|**Nacionalidad **|[[De Torio\|de Torio]]|
+|**Mundo natal **|[[Komashi]]|
+|**Universo **|[[Cosmere]]|
 
-**Samjae** is a [[Torish\|Torish]] [[Yoki-hijo\|yoki-hijo]] who befriends [[Yumi\|Yumi]] when the two are young girls, still in training.
-Though forbidden by [[Liyun\|Liyun]], Samjae would secretly tell Yumi stories of yoki-hijo falling in love and running away. The two were eventually separated by Liyun, who considered their growing attachment to be detrimental. Following the activation of the [[Machine\|machine]], Samjae and the other thirteen yoki-hijo were unknowingly held in captivity.
+**Samjae** es una [[Yoki-haijo\|yoki-haijo]] de [[Torio]] que se hace amiga de [[Yumi]] cuando las dos son chicas jóvenes, aún en formación.[2]
 
-
-
-https://coppermind.net/wiki/Samjae
+Aunque se lo prohibía [[Liyun]], Samjae le contaba en secreto a Yumi historias de yoki-haijo enamorándose y huyendo.[3][4] Finalmente, Liyun las separó por considerar que su apego creciente era perjudicial.[2] Tras la activación de la [[Máquina\|máquina]], Samjae y las otras trece yoki-haijo quedaron cautivas sin saberlo.[5]

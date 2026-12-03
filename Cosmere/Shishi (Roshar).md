@@ -1,21 +1,24 @@
-|**Shishi**|
+---
+url: "https://es.coppermind.net/wiki/Shishi_(Roshar)"
+---
+|**Shishi **||
 |-|-|
-|**Related to**|[[Rira (country)\|Rira]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Rira (país)\|Rira]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-> [!info] This page or section deals with theories or speculation.Please read carefully and note that this is not necessarily canonical.
+> [!info] Esta página o sección usa información basada en teorías y especulaciones
+Se recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
 
->“* A mystery sent by Shishi.*”
-\- Evi on the origins of spren[1]
+>“* Es un misterio enviado por Shishi *”
+>\- Evi sobre los orígenes de los spren[1]
 
+**Shishi** es una entidad mencionada por [[Evi Kholin]], que atribuye a Shishi las misteriosas circunstancias por las que los [[Spren\|spren]] aparecen o no.[1]
 
-**Shishi** is an entity mentioned by [[Evi Kholin\|Evi Kholin]], who attributes the mysterious circumstances by which [[Spren\|spren]] do or do not appear to Shishi.
-It is unclear who or what Shishi is. It may be a being of [[Iri\|Iriali]] religion or folk tradition; perhaps a different name or aspect of their deity, the [[One\|One]]. Evi is [[Rira (country)\|Riran]] but she is known to believe in the Iriali concept of the One, and she considers the mysteries of the natural world to be given to humankind by Shishi. As she later states that all mysteries are resolved once people rejoin the One, it's possible that Shishi and the One are separate entities.
-Evi is also known to believe in some aspects of [[Vorin\|Vorinism]] and uses unique Riran names for the [[Herald\|Heralds]], such as "Yaysi" for [[Jezrien\|Jezrien]] and "Kellai" for [[Kalak\|Kalak]]. Additionally, [[Ishar\|Ishar]] is sometimes refered to as the Herald of Mysteries, so Shishi could refer to him. It could also refer to another Herald, such as [[Shalash\|Shalash]].
+No está claro quién o qué es Shishi. Puede ser un ser de la religión [[Iri\|Iriali]] o de la tradición popular; tal vez un nombre diferente o un aspecto de su deidad, [[El Único\|el Único]]. Evi es de [[Rira (país)\|Rira]] pero se sabe que cree en el concepto Iriali del Único, y considera que los misterios del mundo natural han sido entregados a la humanidad por Shishi. Como más tarde afirma que todos los misterios se resuelven una vez que las personas se reúnen con el Único, es posible que Shishi y el Único sean entidades separadas.[1]
 
-## Trivia
-Shishi sounds similar to the Chinese word 事实 (*Shìshí*), meaning "fact", which may or may not tie in with it being a giver of mysteries. It's also the same as the Japanese word for "lion".
+También se sabe que Evi cree en algunos aspectos del [[Vorin\|vorinismo]] y utiliza nombres únicos de Rira para los [[Heraldo\|Heraldos]], como «Yaysi» para [[Jezrien]] y «Kellai» para [[Kalak]].[2] Además, [[Ishar]] a veces es llamado Heraldo de los Misterios, por lo que Shishi podría referirse a él. También podría referirse a otro Heraldo, como [[Shalash]].
 
+## Curiosidades
 
-https://coppermind.net/wiki/Shishi_(Roshar)
+- Shishi suena parecido a la palabra china 事实 (*Shìshí*), que significa «hecho», lo que puede o no estar relacionado con su condición de dador de misterios. También es igual que la palabra japonesa para «león».

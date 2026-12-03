@@ -1,11 +1,10 @@
-|**Abrem**|
+---
+url: "https://es.coppermind.net/wiki/Abrem"
+---
+|**Abrem **||
 |-|-|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Abrem** is a man kidnapped by the [[Set\|Set]] on [[Scadrial\|Scadrial]]. The Set brought him to the [[Wayfarer\|Wayfarer]] and made him believe that the [[Ashmounts\|Ashmounts]] had erupted and the outside world was a wasteland. He had been keeping notes in the Wayfarer.  After [[Marasi Colms\|Marasi Colms]] arrived in the Wayfarer, [[Armal\|Armal]] told [[Fialia\|Fialia]] who is another resident of the Wayfarer, to fetch him. After Marasi revealed that the Set had been lying to the people of Wayfarer, it is unknown what happened to him. 
-
-
-
-https://coppermind.net/wiki/Abrem
+**Abrem** es un hombre secuestrado por [[El Grupo\|el Grupo]] en [[Scadrial]].[1] Lo llevaron a [[Peregrino]] y le hicieron creer que los [[Montes de Ceniza]] habían entrado en erupción y que el mundo de la superficie era un páramo. Había estado guardando notas en Peregrino.[1] Tras la llegada de [[Marasi Colms]] al pueblo, [[Armal]] le pidió a [[Fialia]], otra habitante del lugar, que fuera a buscar a Abrem. Después de que Marasi revelase al pueblo de Peregrino que el Grupo les había estado mintiendo, se desconoce lo que le pasó a él.[1]

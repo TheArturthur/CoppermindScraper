@@ -1,11 +1,10 @@
-|**Gmordsom**|
+---
+url: "https://es.coppermind.net/wiki/Gmordsom"
+---
+|**Gmordsom **||
 |-|-|
-|**Nation**|[[Hraggen\|Hraggen]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Hraggen]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Gmordsom** is a city in [[Hraggen\|Hraggen]]. It is possibly Hraggen's capital.
-
-
-
-https://coppermind.net/wiki/Gmordsom
+**Gmordsom** es una ciudad de [[Hraggen]].[1] Es posiblemente la capital de Hraggen.

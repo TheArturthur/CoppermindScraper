@@ -1,78 +1,76 @@
-|**Laral Roshone**|
+---
+url: "https://es.coppermind.net/wiki/Laral_Roshone"
+aliases:
+  - "Laral"
+  - "Laral Wistiow"
+---
+|**Laral Roshone **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Roshone\|Roshone]]|
-|**Parents**|[[Wistiow\|Wistiow]]|
-|**Born**|1155|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Laral_by_Marie_Seeberger.jpg]]||
+|**Familia **||
+|**Cónyuge **|[[Roshone]][1]|
+|**Padres **|[[Wistiow]]|
+|**Nacido en **|1155[2]|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*The Origin is out there. This is the stormlands. Father says we're here to be a windbreak for more timid lands to the west.*”
-\-Laral to Kaladin[2]
+>“*El Origen está ahí fuera. Estas son las tierras de tormenta. Padre dice que estamos aquí para hacer de rompevientos para las tierras más tímidas al oeste. *”
+>\- Laral a Kaladin[2]
 
+**Laral Roshone** es la consistora de [[Piedralar]],[3] hija del antiguo consistor [[Wistiow]][2] y viuda del antiguo consistor [[Roshone]] de [[Piedralar]] en [[Roshar]].[4][5]
 
-**Laral Roshone** is the citylady of [[Hearthstone\|Hearthstone]].  She is the daughter of former citylord [[Wistiow\|Wistiow]] and widow of former citylord [[Roshone\|Roshone]] in [[Hearthstone\|Hearthstone]] on [[Roshar\|Roshar]].
+## Apariencia y Personalidad
 
-## Contents
+Laral es una mujer ojos claros de un color verde pálido. Su pelo, negro con mechas doradas, demuestra que no es [[Alezkar\|alezi]] de linaje puro, lo lleva largo, y durante un tiempo se lo tiñe totalmente de negro.[2][4]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+En los años anteriores a la [[Verdadera Desolación]], su aspecto madura un poco, su rostro se vuelve firme y delgado. También empieza a llevar el pelo sin teñir en una coleta, y a vestirse con ropas mucho más útiles que las elegantes que había llevado anteriormente.[6]
 
-2. [[#Early Life]] 
-2. [[#Marriage]] 
-2. [[#The Occupation of Hearthstone]] 
+Mientras los [[Fusionado\|fusionados]] ocupaban Piedralar, Laral llevaba un sencillo vestido de sirviente, junto con la mano segura enguantada en lugar de en una manga.[7]
 
+## Historia
 
-3 Relationships. [[#Relationships]] 
+![[attachments/200px-Laral_sketches.jpg|]] 
 
-3. [[#Kaladin]] 
-3. [[#Roshone]] 
+### Primeros Años
 
+Laral era una amiga de la infancia de [[Kaladin]], y crecieron juntos en Piedralar. Jugaban juntos, y Kaladin comía a menudo con ella en las cocinas de la mansión de su padre.[4] Cuando fueron creciendo, ella empezó a coquetear con él y él empezó a corresponder a sus sentimientos. Un día, ella, Kaladin y [[Tien]] habían salido a cazar [[Lurg\|lurgs]] cuando se dieron cuenta de que un grupo de chicos se congregaba ociosamente en lugar de desparasitar los pólipos de [[Lavis\|lavis]]. Laral condujo a Kaladin hasta los demás y lo empujó a lo que fue un enfrentamiento muy confuso para él, antes de regresar a casa después de que [[Jost]] golpeara a Kaladin con su bastón.[2] Su padre, que llevaba varios días enfermo,[4] murió ese día mientras era atendido por [[Lirin]].[2] Laral heredó el resto de la riqueza de Wistiow y recibió una dote del alto príncipe [[Torol Sadeas]] en lugar de la autoridad sobre Piedralar y la antigua propiedad de su padre.[4]
 
-4 Notes. [[#Notes]] 
+### Matrimonio
 
+>“*Eres como tu padre, siempre pensando que tienes que salvar a todo el mundo, hasta a quienes preferirían que no te metieras en sus asuntos.*”
+>\- Laral a Kaladin[6]
 
-## Appearance and Personality
-Laral is a lighteyed woman with pale green eyes. Her hair, black with golden streaks, proves she is not purebred [[Alethi\|Alethi]]; she wears it long and for a while dyes it totally black.
-In the years prior to the [[True Desolation\|True Desolation]], her appearance matures somewhat, her face becoming firm and lean. She also begins to wear her undyed hair in a tail and to wear much more utilitarian clothing than the fancier clothing she had worn previously.
-While Hearthstone was occupied by the [[Fused\|Fused]], Laral wore a simple servant's dress, along with a gloved safe hand instead of a sleeve.
+Durante varios meses tras la muerte de su padre, Laral estuvo confinada en la mansión.[8] Con la llegada del brillante señor [[Roshone]], se dedicó a cortejar a su hijo y heredero, [[Rillir]]. Comenzó a vestirse como una verdadera mujer alezi ojos claros en un intento de captar la atención de Rillir, llegando a tratar a Kaladin como un chico de los recados cuando ella y Rillir se encontraron con él en la cocina de la mansión.[4]
 
-## History
- 
-### Early Life
-Laral was a childhood friend of [[Kaladin\|Kaladin's]] while they grew up together in Hearthstone; they played together, and Kaladin often ate with her in the kitchens of her father's mansion. As they both matured, she began to flirt with him and he began to return her feelings. One day, she, Kaladin, and [[Tien\|Tien]] were out hunting [[Lurg\|lurgs]] when they noticed a group of boys congregating idly instead of worming the [[Lavis\|lavis]] polyps. Laral led Kaladin down to the others and thrust him into what was a very confusing confrontation for him, before returning home after [[Jost\|Jost]] beat Kaladin with his quarterstaff. Her father, who had been ill for several days, died that day while he was tended to by [[Lirin\|Lirin]]. Laral inherited the rest of Wistiow's wealth and was given a dowry by Highprince [[Torol Sadeas\|Torol Sadeas]] in lieu of the authority over Hearthstone and her father's old property.
+Laral estuvo en la sala de operaciones de Lirin con Rillir después de que éste fuera atravesado por un [[Espinablanca\|espinablanca]], entrando en pánico y gritando antes de que sus guardias se la llevaran.[9] Tras la muerte de Rillir a causa de sus heridas, acabó comprometiéndose con el propio brillante señor Roshone. Llevaba [[Glifos\|glifos]] de plegaria de prometida en la manga el día en que el alto príncipe [[Amaram]] llegó y se llevó a Tien y Kaladin a su ejército, aunque no anunciaron formalmente su compromiso en ese momento.[1]
 
-### Marriage
->“*You take after your father. Always feeling like you need to save everyone, even those who would rather you mind your own business.*”
-\-Laral to Kaladin[6]
+En algún momento entre los años 1168 y 1174, Laral se casó con [[Roshone]].[6]
 
-For several months after her father's death, Laral was confined to the mansion. With the coming of Brightlord [[Roshone\|Roshone]], she turned to courting his son and heir, [[Rillir\|Rillir]]. She began dressing as a true Alethi lighteyed woman in an effort to capture Rillir's attention, going so far as to treat Kaladin like an errand boy when she and Rillir encountered him in the mansion's kitchen.
-Laral was at Lirin's surgery room with Rillir after he was gored by a [[Whitespine\|whitespine]], panicking and yelling before her guards took her away. After Rillir's death from his wounds, she eventually became betrothed to Brightlord Roshone himself. She wore a bride's prayer [[Glyph\|glyph]] on her sleeve the day that Highprince [[Amaram\|Amaram]] arrived and took Tien and Kaladin into his army, though they did not formally announce their engagement at the time.
-At some point during the years 1168 to 1174, Laral married [[Roshone\|Roshone]].
-When Kaladin returned to Hearthstone in 1174, Laral berated him for damaging her floor with his [[Shardblade\|Shardblade]] and, more importantly, for thinking that she needed "saving" from her marriage to Roshone. She expressed willingness to help the citizens of Hearthstone weather the new [[Everstorm\|everstorms]] and the lack of [[Parshmen\|Parshmen]], then operated a [[Spanreed\|spanreed]] for Kaladin so he could speak with [[Dalinar\|Dalinar]] before heading back to [[Urithiru\|Urithiru]].
+Cuando Kaladin volvió a Piedralar en 1174, Laral le reprochó que hubiera dañado su suelo con su [[Espada esquirlada\|espada esquirlada]] y, sobre todo, que pensara que ella necesitaba que "la salvaran" de su matrimonio con Roshone. Se mostró dispuesta a ayudar a los ciudadanos de Piedralar a sobrevivir a las nuevas [[Tormenta eterna\|tormentas eternas]] y a la falta de [[Cantor\|parshmenios]], y luego operó una [[Vinculacañas\|vinculacañas]] para que Kaladin pudiera hablar con [[Dalinar]] antes de regresar a [[Urithiru]].[6]
 
-### The Occupation of Hearthstone
-Laral conspired with [[Lirin\|Lirin]] to protect the [[Herdazian\|Herdazian]] General known as The [[Dieno\|Mink]], who was posing as a refugee. The plan is interrupted as [[Lezian\|Lezian]] arrives. [[Kaladin\|Kaladin]] is revealed to be amongst the refugees, instigating a battle. During the battle, Laral's home (the citylord's manor) is burned by [[Lezian\|Lezian]]. Laral's husband [[Roshone\|Roshone]] is killed by [[Vyre\|Vyre]] within the manor.
-Laral is evacuated via The *[[Fourth Bridge\|Fourth Bridge]]* to Urithiru. Under [[Jasnah\|Jasnah's]] new inheritance laws, [[Laral\|Laral]] gained the title of citylady of [[Hearthstone\|Hearthstone]], which entitled her to meet Queen Jasnah at [[Urithiru\|Urithiru]].
+### La Ocupación de Piedralar
 
-## Relationships
+Laral conspiró con [[Lirin]] para proteger al general [[Herdaz\|herdaziano]] conocido como [[Dieno enne Calah\|El Visón]], que se hacía pasar por un refugiado. El plan se interrumpe cuando llega [[Lezian]]. [[Kaladin]] se revela entre los refugiados, instigando una batalla.[7] Durante la batalla, [[Lezian]] quema la casa de Laral (la mansión del consistor).[10] El marido de Laral, [[Roshone]], es asesinado por [[Moash\|Vyre]] dentro de la mansión.[5]
+
+Laral es evacuada a por el *[[Cuarto Puente]]* a Urithiru. En virtud de las nuevas leyes de sucesión de [[Jasnah]], Laral obtiene el título de consistora de [[Piedralar]], lo que le permite reunirse con la reina Jasnah en [[Urithiru]].[3]
+
+## Relaciones
+
 ### Kaladin
->“*Kal, if you go to war and find a Shardblade, then you'd be a lighteyes... I mean... Oh, this is useless.*”
-\-Laral to Kaladin[2]
 
+>“*Kal, si vas a la guerra y consigues una hoja esquirlada, entonces serías un ojos claros... Quiero decir... Oh, esto es inútil. *”
+>\- Laral a Kaladin[2]
 
-Laral and Kaladin are friends while growing up together in Hearthstone, though as they grow older, she becomes Kaladin's first crush. Kaladin's parents encourage him to play with her with the hope that one day they would marry. In the meantime, Laral herself encourages Kaladin to become a soldier and win a [[Shardblade\|Shardblade]] so that, as a lighteyes, he could be her equal in a marriage. When she moves on from him and becomes romantically involved with the Roshones, Kaladin has a difficult time accepting that she is doing so of her own choice.
+Laral y Kaladin son amigos de la infancia en Piedralar, aunque a medida que crecen, ella se convierte en el primer amor de Kaladin.[2][11] Los padres de Kaladin le animan a jugar con ella con la esperanza de que algún día se casen. Mientras tanto, la propia Laral anima a Kaladin a convertirse en soldado y a ganar una [[Espada esquirlada\|espada esquirlada]] para que, como ojos claros, pudiera ser su igual en un matrimonio.[12] Cuando ella se aleja de él y se involucra sentimentalmente con la familia Roshone, a Kaladin le cuesta aceptar que lo hace por decisión propia.[1]
 
 ### Roshone
- 
-When Roshone was been given authority over Hearthstone, including possession of the mansion and surrounding lands, Highprince Sadeas gave Laral a dowry in compensation. Because of this, Roshone saw the need of marrying her into her family. She was originally engaged to his son, Rillir, but after his death in a hunting accident, this engagement was made to Roshone himself.
-By the time of the True Desolation, Laral and Roshone had been married for several years. She claims satisfaction with the agreement and even defends him before Kaladin when he spoke ill of her husband. She seems to have used the marriage to become politically engaged and has strong loyalty from their soldiers.
-Laral and Roshone's children, twins, were evacuated from Hearthstone and now reside in Urithiru. When Roshone dies, Laral inherits the title of Citylady under Jasnah's new inheritance laws.
 
+![[attachments/200px-Laral_and_roshone.jpg|]] 
+Cuando a Roshone se le concedió la autoridad sobre Piedralar, incluyendo la posesión de la mansión y las tierras circundantes, el alto príncipe Sadeas dio a Laral una dote en compensación. Debido a esto, Roshone vio la necesidad de casarla con su familia.[4] En un principio estaba comprometida con su hijo, Rillir, pero tras la muerte de éste en un accidente de caza, este compromiso se hizo con el propio Roshone.[1]
 
+En el momento de la Verdadera Desolación, Laral y Roshone llevaban varios años casados. Ella afirma estar satisfecha con el acuerdo e incluso lo defiende ante Kaladin cuando éste habló mal de su marido. Parece haber utilizado el matrimonio para comprometerse políticamente y cuenta con una fuerte lealtad por parte de sus soldados.[6]
 
-https://coppermind.net/wiki/Laral_Roshone
+Laral y, presumiblemente los hijos gemelos de Roshone, fueron evacuados de Piedralar y ahora residen en Urithiru. Cuando muere Roshone, Laral hereda el título de consitora gracias a las nuevas leyes de herencias de Jasnah.[3]

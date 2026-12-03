@@ -1,22 +1,23 @@
-|**Amark**|
+---
+url: "https://es.coppermind.net/wiki/Amark"
+---
+|**Amark **||
 |-|-|
-|**Died**|Kakahan 1173|
-|**Profession**|Miner, Bridgeman|
-|**Groups**|[[Bridge Four\|Bridge Four]], Sadeas army|
-|**Nationality**|[[Jah Keved\|Veden]] ([[Bavland\|Bav]])|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Kakahan 1173[1]|
+|**Oficio **|Minero, Hombre de los puentes|
+|**Grupo **|[[Puente Cuatro]]🐱︎, Ejército de Sadeas|
+|**Nacionalidad **|[[Jah Keved\|Veden]] ([[Bavlandia\|Bav]])|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Amark** is a [[Bavland\|Bavlander]] and a member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]].
+**Amark** es un [[Bav\|bav]] y miembro del [[Puente Cuatro]] en [[Roshar]].[1]
 
-## Appearance and Personality
-He is described as "sniffly" and speaks with a strong Bav accent. When he lives in Bavland, he wears the grimy clothing typical of mineworkers. He exhibits empathy, as he is upset by [[Took\|Took]] commanding [[Szeth\|Szeth]] to harm himself.
+## Apariencia y personalidad
 
-## History
-Amark lived in the town of [[Ironsway\|Ironsway]] in Bavland and presumably worked as a miner alongside [[Ton (Veden)\|Ton]]. He and Ton drank together in a run-down tavern with other miners, listening to [[Took\|Took]] tell fictionalized stories about his life and showing off his [[Truthless\|Truthless]], Szeth. When Took ordered Szeth to cut himself, Amark protested, and became even more upset when Took told Szeth to slit his own throat.
-During the [[War of Reckoning\|War of Reckoning]], he became a bridgeman for [[Torol Sadeas\|Torol Sadeas's]] army on the [[Shattered Plains\|Shattered Plains]] under unknown circumstances, and he was assigned to [[Bridge Four\|Bridge Four]]. Once [[Kaladin\|Kaladin]] made the decision to save Bridge Four, he drastically reduced the casualties that they suffered on bridge runs, but they still lost Amark and [[Koolf\|Koolf]]. Kaladin later thought of Amark and other people that he was unable to save after [[Maps\|Maps]] was killed.
+Se le describe como "estirado" y habla con un fuerte acento bav.[2] Cuando vive en Bavland, lleva la ropa mugrienta típica de los mineros.[2] Muestra empatía, ya que le molesta que [[Took]] le ordene a [[Szeth]] que se haga daño.[2]
 
+## Historia
 
+Amark vivía en la ciudad de [[Camino de Hierro]], en Bavland, y presumiblemente trabajaba como minero junto a [[Ton (Veden)\|Ton]]. Él y Ton bebían juntos en una taberna destartalada con otros mineros, escuchando a [[Took]] contar historias ficticias sobre su vida y presumiendo de su [[Sinverdad\|sinverdad]], Szeth. Cuando Took le ordenó a Szeth que se cortara, Amark protestó, y se enfadó aún más cuando Took le dijo a Szeth que se cortara el cuello.[2]
 
-https://coppermind.net/wiki/Amark
+Durante la [[Guerra de la Venganza]], se convirtió en un hombre del puente para el ejército de [[Torol Sadeas]] en las [[Llanuras Quebradas]] por circunstancias desconocidas, y fue asignado al [[Puente Cuatro]]. Una vez que [[Kaladin]] tomó la decisión de salvar el Puente Cuatro, redujo drásticamente las bajas que sufrían en los recorridos por el puente, pero aun así perdieron a Amark y [[Koolf]].[1] Más tarde, Kaladin pensó en Amark y en otras personas que no pudo salvar tras la muerte de [[Mapas]].[3]

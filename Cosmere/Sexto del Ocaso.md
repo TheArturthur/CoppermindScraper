@@ -1,95 +1,68 @@
-
-
-|***Sexto del Ocaso*[[Isles of the Emberdark\|>]]**|
+---
+url: "https://es.coppermind.net/wiki/Sexto_del_Ocaso"
+aliases:
+  - "Sexto del Ocaso (personaje)"
+---
+|**Sixth of the Dusk **||
 |-|-|
-||
-|**Series**|
-|**Siguiente**|*[[Isles of the Emberdark\|Isles of the Emberdark ]]*|
-|**Localización**|[[Primero del Sol\|Primero del Sol]], [[Cosmere\|Cosmere]]|
-|**Fecha original**|30 de junio de 2014|
-|**Fecha española**|18 de octubre de 2017|
-|**Editorial**|[[Dragonsteel Entertainment\|Dragonsteel Entertainment]]|
-|**Editorial en español**||
-|**ISBN**|978-1-938570-07-0|
-|**ISBN español**|978-8466662321|
-|**Número de Palabras**|17,794|
-Para el protagonista de la historia, ver [[Sexto del Ocaso (personaje)\|Sexto del Ocaso (personaje)]].
-***Sexto del Ocaso*** es una novela corta del [[Cosmere\|Cosmere]] escrita por [[Brandon Sanderson\|Brandon Sanderson]] y ambientada en el [[/wiki/Cosmere#Planetas]] [[Primero del Sol\|Primero del Sol]]. La novela se creó como parte del podcast *[[Writing Excuses\|Writing Excuses]]*, en el que Brandon, [[Dan Wells\|Dan Wells]], [[Howard Tayler\|Howard Tayler]] y  intercambiaron ideas sobre una historia y se dieron su opinión mutuamente. Estas historias se publicaron juntas como *Shadows Beneath*, que detallaba el proceso de tomar los borradores que cada uno escribió, y editarlos con los comentarios recibidos.
-Hay un extracto disponible en .
-La novela completa también se incluye ahora en *[[Arcanum ilimitado\|Arcanum ilimitado]]*.
+|![[attachments/200px-Dusk_by_Elisgardor.jpg]]||
+|**Vinculado con **|[[Kokerlii]], [[Sak]]|
+|**Etnia **|[[De las islas Eelakin\|de las islas Eelakin]]|
+|**Mundo natal **|[[Primero del Sol]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*Sexto del Ocaso*|
 
-## Sumario
+>“*Porque Patji intentaría matarlo a cada ocasión que tuviera. *”
+>\- Los pensamientos del Sexto del Ocaso sobre la isla[1]
 
-1 Resumen. [[#Resumen]] 
-2 Personajes principales. [[#Personajes principales]] 
-3 Escenario. [[#Escenario]] 
-4 Epílogo. [[#Ep.C3.ADlogo]] 
-5 Galería de portadas. [[#Galer.C3.ADa de portadas]] 
-6 Ver también. [[#Ver tambi.C3.A9n]] 
+**Sexto del Ocaso** es un [[Trampero\|trampero]] tradicional [[Eelakin\|eelakin]] en [[Primero del Sol]].[1]
 
-6. [[#Links externos]] 
+Cría [[Aviar\|aviares]] y pesca y forrajea otros bienes en la isla [[Panteón]] de [[Patji (isla)\|Patji]].
 
+## Apariencia y personalidad
 
-7 Análisis estadístico. [[#An.C3.A1lisis estad.C3.ADstico]] 
-8 Notas del traductor. [[#Notas del traductor]] 
-9 Notas. [[#Notas]] 
+>“*Era mejor dejar que Patji se encargara de los rivales en vez de ensuciarse las manos directamente. O, al menos, eso le había enseñado su tío. *”
+>\- Los pensamientos del Sexto del Ocaso sobre los otros tramperos[1]
 
+Ocaso es tranquilo y paciente, pero también está alerta en todo momento, pues cada paso en Patji debe darse con cuidado. Rara vez habla y no está acostumbrado a estar rodeado de gente debido al estilo de vida solitario de un trampero. También es una persona práctica; aunque pierde parte de las tradiciones de los tramperos al utilizar creaciones de la tecnología moderna, considera que la supervivencia es lo más importante.[1]
 
-## Resumen
-Para un resumen detallado, ver Resumen:Sexto del Ocaso.
-La historia sigue a un [[Trampero\|trampero]] llamado [[Sexto del Ocaso (personaje)\|Sexto del Ocaso]] en su esfuerzo por salvar su isla natal de un peligro catastrófico del que le han advertido, pero que no comprende.
+Tiene las creencias y filosofías únicas de un trampero. Ama a Patji y actúa como sacerdote de la tierra sagrada, pero también ve a Patji como un padre vengativo que intenta constantemente quitarle la vida. Como es habitual, rivaliza con los demás tramperos y les tiende trampas con la esperanza de matarlos. Sin embargo, cuando se encuentra con ellos, simplemente se aleja de la mayor parte de la gente.[1]
 
-## Personajes principales
+Ocaso tiene la piel oscura y el pelo largo.
 
-## Escenario
-Este libro tiene lugar en el [[Cosmere\|Cosmere]], en un planeta conocido como [[Primero del Sol\|Primero del Sol]]. La mayor parte de la historia transcurre en Patji y sus alrededores, la mayor isla de un archipiélago llamado [[Pante%C3%B3n\|Panteón]]. Patji se considera el padre de las islas del Panteón, por ser la mayor y a la que todos los aviares deben acudir para conseguir su talento. Es traicionera, con criaturas como los manseros, que son ratones que pueden ser entrenados para hacer daño a los demás, árboles que atraen a distintos animales para que, después de matarse unos a otros, su suelo se enriquezca con la sangre de los muertos, y quijanoches, que son terroríficas criaturas parecidas a pájaros que cazan encontrando las señales cognitivas de alguien.
-*Sexto del Ocaso* tiene lugar cronológicamente cerca del final de las historias ambientadas en el Cosmere, en algún momento de la época del viaje espacial.}
+## Atributos y habilidades
 
-## Epílogo
-Nota: el epílogo se encuentra en el *[[Arcanum ilimitado\|Arcanum ilimitado]]*, una colección de relatos del Cosmere*.*
-Los acontecimientos de esta historia ocurren en la línea temporal más lejana de todas las historias incluidas en el *Arcanum ilimitado*. Fue ideada en el  de [[Writing Excuses\|Writing Excuses]], y está ambientada en un nuevo planeta del Cosmere, [[Primero del Sol\|Primero del Sol]]. El escenario está inspirado por la fascinación de [[Brandon Sanderson\|Brandon]] por la cultura polinesia. Actualmente se está escribiendo una secuela.
+Como hábil trampero, Ocaso tiene un conocimiento competente de la espectacular flora y fauna de la isla. La habilidad para identificar las formas de vida mortales es lo que le permite sobrevivir en la jungla. Además, utiliza estas amenazas en su beneficio, por ejemplo, colocando diversas trampas alrededor de su campamento franco con [[Hormiga asesina\|hormigas asesinas]], hongos [[Vientonocturno\|vientonocturno]] y lianas de [[Enredadera gelatinosa\|enredadera gelatinosa]]. Es bastante hábil trabajando la madera, y es capaz de fabricar una canoa en semanas con materiales de la selva. También utiliza tecnologías modernas; entre su equipo se encuentran un machete de acero, un encendedor y ropas gruesas. Sin embargo, las habilidades más notables que posee son las asociadas a los aviares.[1]
 
-## Galería de portadas
-Para una galería de portadas de *Sexto del Ocaso*, ver [[Sexto del Ocaso/Portadas\|/Portadas]].
-## Ver también
-### Links externos
+![[attachments/300px-DuskinaBoat.png|Ocaso con su aviar en un barco hacia Patji]] 
 
+### Aviares
 
+Una de las habilidades más rentables que ha adquirido Ocaso es la cría de [[Aviar\|aviares]]. Aunque la mayoría de los que cría los comercia con los habitantes del continente para satisfacer la demanda, dos de ellos, Kokerlii y Sak, se han vinculado a él y viajan con él. **[[Kokerlii]]** tiene la típica habilidad de camuflaje cognitivo, que protege a Ocaso de los depredadores que cazan rastreando la mente. Este tipo de aviar es necesario para los tramperos eelakin, ya que la habilidad de ocultar la mente es necesaria tanto cuando se viaja por agua, donde los [[Recorrefondos\|recorrefondos]] pueden devorar un barco de un bocado, como cuando se viaja por tierra, donde ser descubierto por un quijanoche u otros depredadores significa una muerte casi segura. El otro aviar, **[[Sak]]**, tiene una habilidad rara y única: sus bendiciones, cuando son otorgadas, pueden revelar posibles peligros para su dueño creando ilusiones de cadáveres de su dueño que proporcionan pistas sobre un peligro inminente en ese lugar. Aunque a Ocaso no le gusta confiar en esta habilidad, ya que podría hacerle perder poco a poco su agudeza, ha resultado extremadamente útil en varias ocasiones para salvar vidas.[1]
 
-## Análisis estadístico
-*Sexto del Ocaso* consta de 17.794 palabras desde el punto de vista de Sexto del Ocaso.
+## Historia
 
-|**Conteo de palabras**|17,794|
-|-|-|
-|**Personajes con punto de vista**|1|
-|**Conteo de puntos de vista**|1|
+![[attachments/250px-Sixth_Vathi.jpg|Ocaso y <<Vathi\|Vathi>> explorando Patji]] 
+Se entrenó desde muy joven en la carpintería y la supervivencia en las islas del Panteón, sobre todo en [[Sori]], la más pequeña y mansa. Su mentor, el propio tío de Ocaso, murió durante un viaje a Patji, y Ocaso se convirtió en trampero exclusivo de esa isla, como era tradición en su pueblo. Pasó mucho tiempo cuidando y criando aviares para venderlos en las [[Islas natales\|islas natales]] y a los habitantes del continente. En algún momento también crió en las islas a un pájaro del continente, [[Sak]], y adquirió una habilidad mental única; el pájaro podía enviar premoniciones sobre el cadáver de Sexto, basándose en las amenazas de la zona. Junto con [[Kokerlii]], Sak viajó con Ocaso y le ayudó a sobrevivir a los peligros de Patji.[1]
 
-## Notas del traductor
+La [[Compañía Comercial Intereses Norteños]] se puso en contacto con él para pedirle consejo y ayuda en la colonización de las islas del Panteón, algo que desaprobaba totalmente. Estuvo presente en Patji cuando intentaron empezar a «domesticar la isla» mediante la puesta en marcha de un experimento científico que localizaría a todos los aviares de la isla utilizando tecnología de los [[Venidos de Arriba]]. Tras observar un breve, pero profundamente inquietante fallo en las habilidades de Sak y el pánico de todos los aviares de la isla, Ocaso interrogó a [[Vathi]] sobre las acciones actuales de la compañía y llegó a la conclusión de que una activación preliminar de la máquina de localización de aviares había provocado dicho pánico. En vista de ello, el grupo se puso en marcha para impedir la activación de la máquina mayor. En el camino, se encontraron con un [[Quijanoche\|quijanoche]] y, aunque eliminaron la amenaza inmediata con la nueva tecnología destructiva de Vathi, que entusiasmó a Ocaso por su potencial, se vieron obligados a correr a un ritmo peligroso cuando el quijanoche llamó al resto de sus hermanos. Los dos escaparon escondiéndose en el [[Ojo de Patji]], la cuenca situada en el centro de Patji en la que habita el parásito Investido que otorga a los [[Aviar\|aviares]] y a toda la vida cognitiva de [[Primero del Sol]] sus poderes. Cuando Vathi se enteró de la verdad sobre los poderes de los aviares, Ocaso temió haber provocado inadvertidamente el fin del Panteón y de su vida tal como los conocía. Cuando los quijanoches los encontraron, Ocaso estaba dispuesto a sacrificarse para alejarlos, pero en lugar de ello utilizó ingeniosamente los [[Dedo de Patji\|dedos de Patji]] y el cañón de Vathi para alejar a los depredadores.[1]
 
-## Notas
+Al llegar a la fortaleza, Ocaso y Vathi descubrieron que la máquina nunca se había activado. A pesar de las ineptas protestas de Ocaso de que algo seguía mal, Vathi le abandonó y entró en la fortaleza. Ocaso, presa de la desesperación y la ira, se ensañó con Patji mientras regresaba a su campamento, desesperado por la inminente pérdida de su mundo. Sak se alejó entonces volando, llevándole de vuelta ante una aterrorizada Vathi que también se había dado cuenta de la verdad; la máquina era una trampa. Al igual que Ocaso dejó plumas de apareamiento de aviares para conducir a los tramperos rivales a su perdición, los [[Venidos de Arriba]] estaban dejando deliberadamente semillas de su tecnología a los continentales con la esperanza de acelerar artificialmente su progreso tecnológico para que les fuera legal comerciar con los habitantes del Primer Sol y explotar todo el planeta.[1]
 
-A este meta-artículo todavía le falta información. Por favor, ayuda a The Coppermind .
-|** (**[[Primero del Sol\|Primero del Sol]]**)**|
-|-|-|
-|**Personajes**|[[Sexto del Ocaso (personaje)\|Sexto del Ocaso]] · [[Vathi\|Vathi]] · [[Primero del Cielo\|Primero del Cielo]]|
-|**Lugares**|[[Pante%C3%B3n\|Panteón]] ([[Patji (isla)\|Patji]] · [[Sori\|Sori]]) · [[Islas Eelakin\|Islas Eelakin]] · [[Continente\|Continente]]|
-|**Magia**|[[Patji (ser)\|Patji]] · [[Aviar\|Aviar]] ([[Sak\|Sak]] · [[Kokerlii\|Kokerlii]]) · [[Ojo de Patji\|Ojo de Patji]]|
-|**Grupos**|[[Compa%C3%B1%C3%ADa Comercial Intereses Norte%C3%B1os\|Compañía Comercial Intereses Norteños]] · [[Venidos de Arriba\|Venidos de Arriba]]|
+Sabiendo que los habitantes del continente necesitarían su ayuda para evitar esta terrible eventualidad, Ocaso entró en el fuerte a pesar de las advertencias de peligro de Sak y de su propio odio hacia tales lugares, con la esperanza de reunir a otros tramperos y salvar el mundo tal y como lo conocía.[1]
 
-|**Obras publicadas de [[Brandon Sanderson\|Brandon Sanderson]]**|
-|-|-|
-|**[[El archivo de las tormentas\|El archivo de las tormentas]]**|[[El camino de los reyes\|El camino de los reyes]] · [[Palabras radiantes\|Palabras radiantes]] · [[Juramentada\|Juramentada]] · [[El ritmo de la guerra\|El ritmo de la guerra]] |
-|**[[Nacidos de la bruma (saga)\|Nacidos de la bruma]]**|**[[/wiki/Nacidos de la bruma#Era 1]]:** [[El Imperio Final (libro)\|El Imperio Final]] · [[El Pozo de la Ascensi%C3%B3n (libro)\|El Pozo de la Ascensión]] · [[El H%C3%A9roe de las Eras\|El Héroe de las Eras]] **[[/wiki/Nacidos de la bruma#Era 2]]:** [[Aleaci%C3%B3n de ley\|Aleación de ley]] · [[Sombras de identidad\|Sombras de identidad]] · [[Brazales de Duelo (libro)\|Brazales de Duelo]] · [[El metal perdido\|El metal perdido]]|
-|**Otras obras del [[Cosmere\|Cosmere]]**|[[Arcanum ilimitado\|Arcanum ilimitado]] · [[Arena Blanca\|Arena Blanca]] · [[El aliento de los dioses\|El aliento de los dioses]] · [[Elantris (libro)\|Elantris]] · [[El Hombre Iluminado\|El Hombre Iluminado]] · [[Trenza del mar Esmeralda\|Trenza del mar Esmeralda]] · [[Yumi y el pintor de pesadillas\|Yumi y el pintor de pesadillas]] |
-|**[[Alcatraz contra los bibliotecarios malvados (saga)\|Alcatraz contra los bibliotecarios malvados]]**|[[Alcatraz contra los bibliotecarios malvados (libro)\|Alcatraz contra los bibliotecarios malvados]] · [[Los Huesos del Escriba\|Los Huesos del Escriba]] · [[Los Caballeros de Cristalia\|Los Caballeros de Cristalia]] · [[Las Lentes Fragmentadas\|Las Lentes Fragmentadas]] · [[El Talento Oscuro\|El Talento Oscuro]] · [[Bastille contra los bibliotecarios malvados\|Bastille contra los bibliotecarios malvados]]|
-|**[[Los Reckoners\|Los Reckoners]]**|[[Steelheart\|Steelheart]] · [[Firefight\|Firefight]] · [[Calamity\|Calamity]] · [[Lux (libro)\|Lux]]|
-|**[[Legi%C3%B3n (saga)\|Legión]]**|[[Legi%C3%B3n (libro)\|Legión]] · A flor de piel · Las mentiras del contemplador · Las múltiples vidas de Stephen Leeds · Stephen Leeds: Death & Faxes|
-|**[[Citoverso\|Citoverso]]**|[[Escuadr%C3%B3n\|Escuadrón]] · [[Estelar\|Estelar]] · [[Cit%C3%B3nica (libro)\|Citónica]] · [[Desafiante (libro)\|Desafiante]]|
-|**[[La Rueda del Tiempo\|La Rueda del Tiempo]]**|[[La tormenta\|La tormenta]] · [[Torres de Medianoche\|Torres de Medianoche]] · [[Un recuerdo de luz\|Un recuerdo de luz]] |
-|**[[Dark One (franquicia)\|Dark One]]**|[[Dark One Libro 1\|Dark One Libro 1]] · Forgotten|
-|**[[La espada infinita\|La espada infinita]]**|El despertar · Redención|
-|**Otras historias**|[[Firstborn\|Firstborn]] · [[La gu%C3%ADa del mago frugal para sobrevivir en la Inglaterra del medievo\|La guía del mago frugal para sobrevivir en la Inglaterra del medievo]] · [[I Hate Dragons\|I Hate Dragons]] · [[Heuristic Algorithm and Reasoning Response Engine\|Heuristic Algorithm and Reasoning Response Engine]] · [[El rithmatista\|El rithmatista]] [[Dreamer\|Dreamer]] · [[Perfect State\|Perfect State]] · [[Snapshot\|Snapshot]] · [[Children of the Nameless\|Children of the Nameless]] · [[The Original\|The Original]]|
+## Relaciones
 
+### Vathi
 
+Ocaso conoció a [[Vathi]] después de que un [[Recorrefondos\|recorrefondos]] asaltara el campamento de la [[Compañía Comercial Intereses Norteños]] y dispersara a la gente. Vathi huyó al campamento franco oculto de Ocaso y, a pesar de sus esfuerzos, acabó cayendo en una de las trampas de Ocaso, que la encontró. Aunque no era lo bastante competente para ocultar su rastro, su capacidad de supervivencia impresionó a Ocaso, ya que no cayó ante los peligros de la jungla. Aunque al principio no le gustaba a Ocaso, a medida que viajaban juntos para impedir que la compañía activara el escáner de aviares, se dio cuenta de que empezaba a protegerla y a tratarla como a una aprendiz. Se hirió a sí mismo al salvarla de la trampa de otro trampero e incluso se preparó para sacrificarse cuando los [[Quijanoche\|quijanoches]] se acercaron. Al final, aceptó ayudarla a luchar contra el plan de los Venidos de Arriba a pesar de los grandes peligros.[1]
 
-https://es.coppermind.net/wiki/Sexto_del_Ocaso
+### Tío
+
+El tío de Ocaso fue su mentor cuando aprendió el oficio de trampero. Su figura ha dejado a Ocaso recuerdos y una guía.[1]
+
+## Curiosidades
+
+- Ocaso ha probado la comida [[Herdaz\|herdaziana]], y la odia.[2]
+
+- La segunda historia sobre él implicará que vaya a explorar [[Shadesmar]].[3]

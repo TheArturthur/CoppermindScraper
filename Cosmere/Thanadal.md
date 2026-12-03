@@ -1,37 +1,36 @@
-|**Thanadal**|
+---
+url: "https://es.coppermind.net/wiki/Thanadal"
+---
+|**Thanadal **||
 |-|-|
-|**Ancestors**|[[Sadees\|Sadees]]|
-|**Died**|Killed by the [[Ghostblood\|Ghostbloods]]|
-|**Titles**|[[Highprince\|Highprince]] of [[Alethkar\|Alethkar]]|
-|**Groups**|[[Sons of Honor\|Sons of Honor]]|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Ancestros **|[[Sadees]][1]|
+|**Fallecido **|Asesinado por los [[Sangre Espectral]][2]|
+|**Títulos **|[[Alto príncipe]] de [[Alezkar]]|
+|**Grupo **|[[Hijos de Honor]]🐱︎[3]|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Highprince Thanadal** is a [[Highprince\|highprince]] of [[Alethkar\|Alethkar]]. His [[Thanadal princedom\| princedom]] is in central Alethkar, and his colors are red and brown. Thanadal's army has one full [[Shardbearer\|Shardbearer]], Brightlord [[Resi\|Resi]], who carries a set of Shards passed down by the royal line and usually given to a warrior who is also given the title of [[Royal Defender\|Royal Defender]]. His army also contains three other men who have either [[Shardplate\|Plate]] or [[Shardblade\|Blade]]; Thanadal himself has neither.
+El **alto príncipe Thanadal** es un [[Alto príncipe\|alto príncipe]] de [[Alezkar]].[4] Su [[Principado Thanadal\|principado]] se encuentra en el centro de Alezkar,[5] y sus colores son el rojo y el marrón.[6] El ejército de Thanadal cuenta con un [[Portador de esquirlada\|portador de esquirlada]] de pleno derecho, el brillante señor [[Resi]], que porta un conjunto de esquirlas transmitidas por la línea real y que suele entregarse a un guerrero que también recibe el título de [[Defensor real]]. En su ejército también hay otros tres hombres que tienen [[Armadura esquirlada\|armadura]] u [[Hoja esquirlada\|hoja]]; el propio Thanadal no tiene ninguno de las dos.[7]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Thanadal es un hombre grasiento,[8] y que Sadeas considera que tiene tanto la motivación como la audacia de poder contratar asesinos contra [[Elhokar]].[9]
 
+## Historia
 
-## Appearance and Personality
-Thanadal is an oily man, and one Sadeas views as having both the motivation and the audacity to be able to hire assassins against [[Elhokar\|Elhokar]].
+Mientras se encontraba en las [[Llanuras Quebradas]] durante la [[Guerra de la Venganza\|guerra de la Venganza]], Thanadal se negó a discutir el tema de un asalto conjunto a la meseta con [[Dalinar]], enviando un mensajero declinando la posibilidad sin ni siquiera reunirse en persona.[6] Como empezó a hablar de los defectos de Dalinar, [[Adolin]] invitó a Resi a un duelo y lo derrotó, rebatiendo en silencio las acusaciones.[7] Más tarde, Adolin se batió en duelo con [[Salinor Eved]], otro de los portadores de esquirladas de Thanadal, ganando su espada de una forma especialmente brutal durante la campaña de Dalinar para hacerse con las esquirlas de los demás altos príncipes.[10]
 
-## History
-While out on the [[Shattered Plains\|Shattered Plains]] during the [[War of Reckoning\|War of Reckoning]], Thanadal refused to discuss the issue of a joint plateau assault with [[Dalinar\|Dalinar]], sending a messenger declining the possibility without even meeting him in person. Because he began to be vocal about Dalinar's faults, [[Adolin\|Adolin]] invited Resi to a duel and defeated him, quietly countering the accusations. Later, Adolin dueled [[Salinor Eved\|Salinor Eved]], another of Thanadal's Shardbearers, and won his Blade in a particularly brutal manner during Dalinar's campaign to win the other highprinces' Shards.
-After the [[Battle of Narak\|Battle of Narak]] and the following settling of the tower city of [[Urithiru\|Urithiru]], most of the Alethi [[Highprince\|highprinces]] moved across the Shattered Plains with their war camps in tow. When they vacated the craters they had occupied as well as the surrounding land and resources, they left them for Highprinces Thanadal and [[Vamah\|Vamah]], who had decided not to make the move. Thanadal took advantage of the opportunity to build himself a virtual kingdom of his own in the area.
-The political implications of Thanadal's refusal to join the others in Urithiru with regards to its subsequent rising power is uncertain. However, [[Highprince of Commerce\|Highprince of Commerce]] [[Turinad Sebarial\|Turinad Sebarial]] worried over Thanadal's continued seizure of Alethi resources on the [[Shattered Plains\|Shattered Plains]], and [[Aladar\|Aladar]] expressed worry to Dalinar that without Thanadal's forces joining those at Urithiru, their armies would be too weak to establish Urithiru as the bastion of order he had envisioned. Thanadal began consolidating power by building a spanreed network capable of rivalling [[Tashikk\|Tashikk]].
-Thanadal was a member of the [[Sons of Honor\|Sons of Honor]]. During the year following the [[Battle of Thaylen Field\|Battle of Thaylen Field]] he rose up their ranks and became aware of the group's secrets. The [[Ghostbloods\|Ghostbloods]] ultimately assassinated him despite his attempt to negotiate.
-The Kholins used to think that [[Ialai Sadeas\|Ialai Sadeas]] was the one who ordered Highprinces Vamah and Thanadal to be assassinated. But, moments from her death, Ialai told [[Shallan\|Shallan]] that the [[Ghostbloods\|Ghostbloods]] were the ones who actually assassinated the two Highprinces.
+Tras la [[Batalla de Narak\|batalla de Narak]] y la posterior colonización de la ciudad torre de [[Urithiru]], la mayoría de los [[Alto príncipe\|altos príncipes]] alezi atravesaron las Llanuras Quebradas con sus campamentos de guerra a cuestas. Cuando desalojaron los cráteres que habían ocupado, así como la tierra y los recursos circundantes, se los dejaron a los altos príncipes Thanadal y [[Vamah]], que habían decidido no hacer el traslado.[11] Thanadal aprovechó la oportunidad para construirse un reino virtual propio en la zona.[12]
 
-## Trivia
-Thanadal never actually appears on-screen and is never described in the books.
+Las implicaciones políticas de la negativa de Thanadal a unirse a los demás en Urithiru con respecto a su posterior aumento de poder son inciertas. Sin embargo, el [[Alto Príncipe de Comercio]] [[Turinad Sebarial]] estaba preocupado por el continuo acaparamiento de Thanadal de los recursos alezi en las [[Llanuras Quebradas]],[12] y [[Aladar]] expresó su preocupación a Dalinar de que sin las fuerzas de Thanadal uniéndose a las de Urithiru, sus ejércitos serían demasiado débiles para establecer Urithiru como el bastión del orden que había imaginado.[11] Thanadal comenzó a consolidar su poder mediante la creación de una red de vinculacañas capaz de rivalizar con [[Tashikk]].[13]
 
+Thanadal era miembro de los [[Hijos de Honor]].[3] Durante el año siguiente a la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]] ascendió en sus filas y llegó a conocer los secretos del grupo. Los [[Sangre Espectral]] acabaron asesinándolo a pesar de su intento de negociar.[3]
 
-https://coppermind.net/wiki/Thanadal
+Los Kholin solían pensar que [[Ialai Sadeas]] fue quien ordenó asesinar a los altos príncipes Vamah y Thanadal.[2] Pero, momentos antes de su muerte, Ialai le dijo a [[Shallan]] que los [[Sangre Espectral]] fueron quienes realmente asesinaron a ambos.[3]
+
+## Curiosidades
+
+- Thanadal nunca aparece en escena y nunca es descrito en los libros.

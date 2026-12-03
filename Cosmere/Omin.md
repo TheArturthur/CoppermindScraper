@@ -1,15 +1,15 @@
-|**Omin**|
+---
+url: "https://es.coppermind.net/wiki/Omin"
+---
+|**Omin **||
 |-|-|
-|**Profession**|Priest of [[Shu-Korath\|Shu-Korath]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Oficio **|Sacerdote del [[Shu-Korath]]|
+|**Etnia **|[[Aónico]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-Father **Omin** is a [[Shu-Korath\|Korathi]] priest who lives in [[Kae\|Kae]]. He was known by the name **Elenan** in his youth. Omin is bald, and has 'strikingly blue eyes'. He is short, even for an [[Arelene\|Arelene]]; short enough to have constructed a special podium to preach from that minimizes his lack of height.
-He is a kind, fatherly figure, one of the better priests [[Sarene\|Sarene]] has ever known. When he became a Korathi priest, he took the name Omin to represent his new path in life. He is extremely absent-minded, often disappearing into his own mind in the middle of conversations. He explains the [[Widow's Trial\|Widow's Trial]] to Sarene, and she asks him to perform her weddings to both [[Roial\|Roial]] and [[Raoden\|Raoden]] He meets with [[Hrathen\|Hrathen]] on the wall of Elantris and discusses with him the fact that he preaches hatred towards the Elantrians, but does nothing other than talk. . However, he praises Hrathen's logic. He says that logic is not necessarily faith though, and questions Hrathen's faith.
+El padre **Omin** es un sacerdote [[Shu-Korath\|korathi]] que vive en [[Kae]]. En su juventud se le conocía por el nombre de **Elenan**.[1] Omin es calvo y tiene unos ojos sorprendentemente azules. Es bajo, incluso para ser un [[Arelon\|areleno]]; lo suficiente como para haberse construido un podio especial desde el que predicar que reduce al mínimo su falta de altura.[2]
 
-
-
-https://coppermind.net/wiki/Omin
+Es una figura amable y paternal, uno de los mejores sacerdotes que [[Sarene]] ha conocido. Cuando se convirtió en sacerdote korathi, adoptó el nombre de Omin para representar su nuevo camino en la vida.[1] Es extremadamente despistado, a menudo se pierde en su propia mente en medio de las conversaciones. Explica la [[Prueba de Viudedad]] a Sarene, y ella le pide que celebre su boda con [[Roial]][3] y [[Raoden]][4]. Se encuentra con [[Hrathen]] en la muralla de Elantris y discute con él el hecho de que predique el odio hacia los elantrinos, pero no hace nada más que hablar.[2]. Sin embargo, alaba la lógica de Hrathen. Dice que la lógica no es necesariamente fe, y la cuestiona.

@@ -1,17 +1,15 @@
-|**Heimline**|
+---
+url: "https://es.coppermind.net/wiki/Heimline"
+---
+|**Heimline **||
 |-|-|
-|**Profession**|DDF pilots|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Piloto de la FDD|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
->“*I’m not sure I’d wish this command on them, not even the ones I hated.*”
-\-Ironsides when asked by Cobb if she wished someone else had survived[1]
+>“*No sé si les desearía este mando. Ni siquiera a los que odiaba. *”
+>\- Férrea cuando le pregunta Cobb si desearía que otra persona hubiera sobrevivido[1]
 
+El almirante **Heimline** es un piloto de la [[FDD]]. No está claro si Heimline era un almirante subalterno o superior. Luchó contra los [[Varvax\|krell]] en la [[Batalla de Alta]]. Heimline no sobrevivió a la batalla, sin embargo, de haberlo hecho, habría sido considerado un [[Primer Ciudadano]].[1]
 
-Admiral **Heimline** is a pilot in the [[DDF\|DDF]]. It is unclear whether Heimline was a junior or senior Admiral. Heimline fought against the [[Varvax\|Krell]] in the [[Battle of Alta\|Battle of Alta]]. Heimline did not survive the battle, however, if they did, they would have been considered a [[First Citizen\|First Citizen]].
-[[Ironsides\|Ironsides]] may have greatly disliked Heimline, however, it is unclear.
-
-
-
-https://coppermind.net/wiki/Heimline
+Es posible que a [[Férrea]] no le gustara mucho, pero no está claro.[1]

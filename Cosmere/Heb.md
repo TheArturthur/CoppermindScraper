@@ -1,24 +1,26 @@
-|**Heb**|
+---
+url: "https://es.coppermind.net/wiki/Heb"
+---
+|**Heb **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Taffa\|Taffa]]|
-|**Children**|[[Seeli\|Seeli]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Familia **||
+|**Cónyuge **|[[Taffa]]|
+|**Hijos **|[[Seeli]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*This is my husband Heb, good knight. He's never seen a sword, far as I know.*”
-\-Taffa[1]
+>“*—Este es mi marido, Heb, buen caballero. Nunca ha visto una espada, por lo que yo sé. *”
+>\- Taffa[1]
 
+**Heb** fue un hombre que vivió en [[Roshar]] durante la octava [[Épocas Heráldicas\|Época Heráldica]]. Estaba casado con [[Taffa]] y tenían una hija, [[Seeli]]. Fue la persona a la que [[Dalinar]] (y, más tarde, [[Fen]]) sustituyó en las [[Visiones de Dalinar\|Visión de la Lluvia de estrellas]].[1][2]
 
-**Heb** was a man who lived on [[Roshar\|Roshar]] during the Eighth [[Heraldic Epochs\|Heraldic Epoch]]. He was married to [[Taffa\|Taffa]] and they had a daughter, [[Seeli\|Seeli]]. He was the person [[Dalinar\|Dalinar]] (and, later, [[Fen\|Fen]]) replaced in the [[Dalinar's visions\|Starfalls vision]].
+## Historia
 
-## History
-Heb lived with his family during a time of relative peace between [[Desolation\|Desolations]], in a small village in [[Natanatan\|Natanatan]]. He might've been a farmer, as he owned both a house and an adjacent barn. In the year three thirty seven of the Eight Epoch, his village was attacked by [[Midnight Essence\|Midnight Essence]]. He and his wife were separated from their daughter, and Taffa sent him to look for her. He finally managed to locate her in the barn, though at this point, they were surrounded by the Midnight Essence.
-As the Starfalls vision begins there, it's difficult to determine what happens to him after this point. In Dalinar's version of the vision, where he controls Heb, he manages to fight off the Midnight Essence and gets his family to flee the house, running towards a nearby river. On their way there, they're ambushed by the Midnight Essence, but before it can kill them, they're rescued by the [[Starfalls Windrunner\|Starfalls Windrunner]] and his companion. The two [[Knights Radiant\|Knights Radiant]] then offer to take Heb to [[Urithiru\|Urithiru]] to train him properly in the arts of war.
-In [[Fen\|Fen's]] version of the vision, Heb abandons Seeli and Taffa and runs away to organize a resistance against the Midnight Essence in the town. The group he puts together is fairly successful, and manages to hold out until the Radiants arrive to assist them, whereupon the vision is interrupted so that Dalinar can speak with Fen.
-It's difficult to say what happened in reality. Considering that Heb was a civilian who, according to Taffa, has never held a sword in his life, it's very likely he died when the Midnight Essence attacked the barn he was in.
+Heb vivió con su familia durante una época de relativa paz entre [[Desolación\|Desolaciones]], en una pequeña aldea de [[Natanatan]]. Puede que fuera granjero, ya que poseía una casa y un granero adyacente. En el año trescientos treinta y siete de la Octava Época, su aldea fue atacada por [[Esencia de Medianoche]]. Él y su mujer estaban separados de su hija, y Taffa le envió a buscarla. Finalmente consiguió localizarla en el granero, aunque en ese momento estaban rodeados por la Esencia de Medianoche.[1]
 
+Como la visión de lluvia de estrellas comienza ahí, es difícil determinar qué le ocurre después de este punto. En la versión de la visión de Dalinar, en la que controla a Heb, consigue luchar contra la Esencia de Medianoche y hace que su familia huya de la casa, corriendo hacia un río cercano. En su camino hacia allí, son emboscados por la Esencia de Medianoche, pero antes de que pueda matarlos, son rescatados por el [[Corredor del Viento de Lluvia de Estrellas]] y su compañero. Los dos [[Caballeros Radiantes]] se ofrecen entonces a llevar a Heb a [[Urithiru]] para entrenarlo adecuadamente en las artes de la guerra.[1]
 
+En la versión de la visión de [[Fen]], Heb abandona a Seeli y Taffa y huye para organizar una resistencia contra la Esencia de Medianoche en la ciudad. El grupo que reúne tiene bastante éxito y consigue resistir hasta que llegan los radiantes para ayudarles, momento en el que la visión se interrumpe para que Dalinar pueda hablar con Fen.[2]
 
-https://coppermind.net/wiki/Heb
+Es difícil decir qué ocurrió en realidad. Teniendo en cuenta que Heb era un civil que, según Taffa, no ha empuñado una espada en su vida, es muy probable que muriera cuando la Esencia de Medianoche atacó el granero en el que se encontraba.[1]

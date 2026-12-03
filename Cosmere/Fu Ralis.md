@@ -1,13 +1,14 @@
-|**Fu Ralis**|
+---
+url: "https://es.coppermind.net/wiki/Fu_Ralis"
+---
+|**Fu Ralis **||
 |-|-|
-|**Region**|[[Purelake\|The Purelake]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|El Lagopuro🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Fu Ralis** is a [[Purelake\|Purelake]] settlement on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-The buildings of the village were likely constructed so that their floors were submerged by several inches of water.
-In 1173, [[Ishikk\|Ishikk]] searched for [[Hoid\|Hoid]] in Fu Ralis for several members of the [[Seventeenth Shard\|Seventeenth Shard]].
+**Fu Ralis** es un asentamiento de [[Lagopuro]] en [[Roshar]] durante la [[Era de la Soledad]].[1]
 
+Es probable que los edificios del pueblo fuesen construidos con la intención de que sus suelos estuviesen sumergidos por varios centímetros de agua.[1]
 
-
-https://coppermind.net/wiki/Fu_Ralis
+En 1173, [[Ishikk]] buscó a [[Hoid]] en Fu Ralis para varios miembros de la [[Decimoséptima Esquirla]].[1]

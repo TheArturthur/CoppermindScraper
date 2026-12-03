@@ -1,100 +1,135 @@
-|**Shu-Dereth**|
+---
+url: "https://es.coppermind.net/wiki/Shu-Dereth"
+aliases:
+  - "Arteth"
+  - "Derethi"
+  - "Do-Dereth"
+  - "Gragdet"
+  - "Gyorn"
+  - "Monasterio Dakhor"
+  - "Monasterio de Ghajan"
+  - "Monasterio de Rathbore"
+  - "Odiv"
+  - "Shu Dereth"
+---
+|**Shu-Dereth **||
 |-|-|
-||
-|**Related to**|[[Fjorden\|Fjorden]]|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Elantris_BR_cover_art.jpg]]||
+|**Relacionado con **|[[Fjorden]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Shu-Dereth** is a religion practiced on the [[Sel\|Selish]] continent known as [[Opelon\|Opelon]] ([[Aonic\|Aonic]] term) or [[Sycla\|Sycla]] ([[Fjorden\|Fjordell]] term). During the events of [[Elantris (book)\|Elantris]], it is the official religion of all nations east of the [[Atad Mountains\|Dathreki mountains]]; [[Arelon\|Arelon]] and [[Teod\|Teod]] are the only nations within the “known world” that remain holdouts. 
+**Shu-Dereth** es una religión practicada en el continente de [[Sel]] conocido como [[Opelon]] (en su término [[Aónico\|aónico]]) o [[Sycla]] (el término [[Fjorden\|fjordell]]).[1][2][3] Durante los acontecimientos de [[Elantris (libro)\|Elantris]], es la religión oficial de todas las naciones al este de las [[Montañas Atad\|montañas Dathreki]]; [[Arelon]] y [[Teod]] son las únicas naciones dentro del "mundo conocido" que se mantienen al margen. [1][4]
 
-## Contents
+## Creencias
 
-1 Beliefs. [[#Beliefs]] 
-2 Religious texts and places of worship. [[#Religious texts and places of worship]] 
-3 Organization & Hierarchy. [[#Organization .26 Hierarchy]] 
+Los derethi adoran a un dios implacable conocido como [[Jaddeth]], que gobierna desde un trono bajo la tierra. El principio central de la fe es el logro de la **unidad de toda la humanidad bajo el gobierno de una nación**.[1]
 
-3. [[#Chain to Jaddeth]] 
-3. [[#Monasteries]] 
+Retorno de Jaddeth
+Los derethi creen que cuando todos los hombres estén unificados bajo el gobierno de una nación, Jaddeth se levantará de su letargo y regresará a la Tierra. El Wyrn Wulfden IV, en una carta atribuida a Jaddeth, llama a este acontecimiento el "Día del Imperio".[1]
 
+Elantris
+Los derethi creen que los elantrinos son viles, blasfemos y totalmente impíos.[5] Dilaf, gragdet del monasterio de Dakhor, cree que son [[Svrakiss\|svrakiss]].[6]
 
-4 Origins & History. [[#Origins .26 History]] 
+Svrakiss
+Los derethi creen que las almas de los hombres que odiaron a Jaddeth en vida se convierten en svrakiss. Se considera que son entidades malignas que no pueden entrar en el cielo y que tienen el poder de apoderarse de los cuerpos de los hombres vivos y controlar sus acciones.[7]
 
-4. [[#Split from Shu-Keseg]] 
-4. [[#Establishment in Fjorden]] 
-4. [[#Cultural Impacts]] 
+Seones
+Los seones, como resultado de su asociación con Elantris, se consideran magia pagana. Como tal, sólo a los derethi selectos que tienen más fe y autocontrol se les permite usar seones.[8]
 
+Enseñanzas adicionales
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+- Jaddeth recompensa la ambición.[6][4]
 
+- Jaddeth es intolerante con la ignorancia.[9]
 
-## Beliefs
-The Derethi worship an unforgiving god known as [[Jaddeth\|Jaddeth]], who rules from a throne beneath the earth. The central tenet of the faith is the achievement of **unity of all mankind under the rule of one nation**.
+- La única diferencia entre el hombre y el animal es la capacidad de la humanidad para adorar a Jaddeth; las bestias sólo son capaces de servir a sus lujurias, mientras que la humanidad es capaz de entregarse a un propósito más elevado.[7][6]
 
+- El servicio a Jaddeth se recompensa tanto en vida como en el más allá.[6]
 
+- El fjordell es la lengua elegida por Jaddeth, y por lo tanto es sagrada, y todas las demás equivalen a una blasfemia.[8]
 
+- Sólo un hombre, el Wyrn, sirve directamente a Jaddeth. Todos los demás sirven a través de una cadena de mando (véase la sección [[Shu-Dereth\| «Organización y jerarquía»]] para más información).
 
+## Textos religiosos y lugares de culto
 
+Las escrituras derethi están contenidas en el **Do-Dereth**, aunque también estudian el texto de su religión matriz, el Do-Kando del [[Shu-Keseg]].[1]
 
-Jaddeth rewards ambition.
-Jaddeth is intolerant of ignorance.
-The only difference between man and animal is mankind’s ability to worship Jaddeth; beasts are only capable of serving their lusts, whereas mankind is capable of devotion to a higher purpose.
-Service to Jaddeth is rewarded during life as well as in the afterlife.
-Fjordell is Jaddeth's chosen tongue, and therefore is holy, and all others are tantamount to profanity.
-Only one man – the Wyrn – serves Jaddeth directly. All others serve through a chain of command (see [[/wiki/Shu-Dereth#Organization .26 Hierarchy]] for more information).
-## Religious texts and places of worship
-Derethi scriptures are contained in the **Do-Dereth**, though they also study the text of their parent religion, the Do-Kando of [[Shu-Keseg\|Shu-Keseg]].
-The Derethi worship in chapels. These chapels are often made of stone, they are also tall and have towering spires. It is untraditional to  mill about, laughing and joking, in a chapel.
+Los derethi rezan en capillas. Estas capillas a menudo están hechas de piedra, son altas y tienen imponentes capiteles. Pasearse, reír y bromear en una capilla es poco convencional.[1]
 
-## Organization & Hierarchy
-The religion of Shu-Dereth is very regimented, and its structure has been compared to that of a feudal government system. Followers are expected to obey the commands of their superiors, and priests are expected to give orders rather than shepherd others on the path to faith.
-A formal example of this type of relationship is that of the **odivs, krondets, and hrodens**. Members of the Derethi priesthood can elect to become a hroden, or master, taking on one or more odivs and/or krondets. Krondet is the less restrictive form of servitude, where the krondet listens to the counsel of his hroden but is not bound to do as told. Odivs, however, must follow the orders of their hroden, essentially serving as a slave. Many choose the role of odiv in order to gain power through their connection to their hroden.
+## Organización y jerarquía
 
-### Chain to Jaddeth
-  Dilaf, Dakhor Gragdet
-The Derethi believe that only one man – the Wyrn, or ruler, of Fjorden – can serve Jaddeth directly. All others serve only those in the position directly above them in the chain that links all people to Lord Jaddeth. This prevents those in the lower ranks from having to worry about commands of Jaddeth that are beyond their capacity to understand.
+La religión del Shu-Dereth es muy estricta, y su estructura se ha comparado con la de un sistema de gobierno feudal.[6] Se espera que los seguidores obedezcan las órdenes de sus superiores, y que los sacerdotes den órdenes en lugar de guiar a los demás por el camino de la fe.[1]
 
-The **Wyrn ** of Fjorden is the only member of the church who serves Jaddeth directly. The Wyrn commands all followers of Shu-Dereth, and is able to consent to using what are considered "heathen magics" to further the empire, and give certain followers permission to use them as well.
-A **gragdet**, the leader of a monastery, is generally considered to be outside of the chain because gragdets generally don’t involve themselves in matters outside of their monastery. However, gragdets of the most powerful monasteries (Rathbore, Dakhor, and Fjeldor) rank above gyorn.
-**Gyorn** is the highest level of the Derethi priesthood except in cases where the gragdet of a powerful monastery elects to become active in the affairs of the church at large. The twenty gyorns of the Fjordell Empire are amongst the most noble in standing; kings bow to gyorns in nations where Shu-Dereth is practiced. They are known to serve as ambassadors to foreign nations, such as [[Arelon\|Arelon]] and the [[Rose Empire\|Rose Empire]]. They customarily wear red ornamental armor with billowing crimson cloaks. They are typically old, with even Hrathen, a man in his forties, being considered young for a gyorn. As they are deeply devoted and trusted, they are trusted by the Wyrn to use [[Seon\|seons]] for the purposes of communication with the Wyrn when on missions in other countries.
-**Ragnat** is the rank directly below gyorn; they usually oversee a region of Derethi worshippers. A priest must be of at least this level to command Rathbore-trained priests without the Wyrn’s permission.
-**Grador** is the rank below ragnat; they generally lead chapels in large cities.
-An **arteth** is a full Derethi priest. This is the lowest rank of priest that can lead a chapel on his own. Many arteths can be assigned to one chapel with a “head arteth” leading them.
-**Dorven** is the lowest level of Derethi priest; though arteths may have some authority over the dorven, they officially serve the gradors.
-**Common people** reside at the bottom of the chain and serve the arteths and the dorven, becoming a part of the chain of command by swearing themselves as odiv or krondet to one of said arteths or dorven.
-### Monasteries
->“*For centuries, the Derethi priesthood had been training its monks in war, assassination, and…other arts.*”
-\-Hrathen, reflecting on the impact Derethi monks could have on Arelon[20]
+Un ejemplo formal de este tipo de relación es el de los **odivs, krondets y hrodens**. Los miembros del sacerdocio derethi pueden elegir convertirse en hroden, o señor, asumiendo uno o más odivs y/o krondets. El krondet es la forma menos restrictiva de servidumbre, en la que el krondet escucha los consejos de su hroden pero no está obligado a hacer lo que se le dice. Los odiv, sin embargo, deben seguir las órdenes de sus hroden, sirviendo esencialmente como esclavos. Muchos eligen el papel de odiv para ganar poder a través de su conexión con su hroden.[1][10]
 
+### Cadena hasta Jaddeth
 
-Entering Derethi priests are required to join a monastery for training related to both religion and combat. Most monasteries, like **Ghajan**, the monastery Hrathen attended after leaving Dakhor, train simple soldiers. Others, however, provide more specialized training:
+![[attachments/300px-Dilaf_Shuravf.jpg|Dilaf, gragdet dakhor]] 
+Los derethi creen que sólo un hombre -el Wyrn, o gobernante, de Fjorden- puede servir directamente a Jaddeth. Todos los demás sólo sirven a los que ocupan la posición directamente superior a ellos en la cadena que une a todas las personas con el Señor Jaddeth. Esto evita que los de rango inferior tengan que preocuparse por mandatos de Jaddeth que están más allá de su capacidad de comprensión.[8]
 
-The **Fjeldor Monastery** trains spies.
-The **Rathbore Monastery** trains assassins. 
-Priests below the level of ragnat must acquire permission from the Wyrn prior to using Rathbore priests.
-Potential members may be required to kill someone before being admitted, as [[Fjon\|Fjon]] was required to kill Hrathen before being admitted.
-The **Dakhor Monastery**, also referred to as “The Order of Bone,” trains vicious warriors that Hrathen refers to as “demons.” Dakhor monks gain enhanced abilities, such as an increase in speed or strength, as a result of the bony patterns that grow under their skin.
+- El **Wyrn** de Fjorden es el único miembro de la iglesia que sirve directamente a Jaddeth.[8] El Wyrn comanda a todos los seguidores del Shu-Dereth, y es capaz de consentir el uso de lo que se consideran "magias paganas" para promover el imperio, y dar permiso a ciertos seguidores para usarlas también.[8]
 
-## Origins & History
-### Split from Shu-Keseg
-Shu-Dereth developed when one of Keseg’s students, Dereth, set out from JinDo to spread Shu-Keseg’s central tenet of unity of all mankind, teaching that it should be achieved by uniting all mankind under one nation. These teachings were later used as the basis for a new faction of Shu-Keseg, named Shu-Dereth after its founder.
+- Un **gragdet**, el líder de un monasterio, se considera generalmente fuera de la cadena porque los gragdets no suelen involucrarse en asuntos fuera de su monasterio.[8] Sin embargo, los de los monasterios más poderosos (Rathbore, Dakhor y Fjeldor) están por encima de los gyorn.[11][12]
 
-### Establishment in Fjorden
-Dereth’s ideas were originally rejected in his native [[JinDo\|JinDo]]; however, they were embraced by the Fjordell. Shu-Dereth has been the official religion of Fjorden since the reported conversion of Wyrn [[Wulfden the First\|Wulfden the First]] and has spread to all of the eastern nations. Since that time, the leader of Shu-Dereth takes the title [[Wyrn (title)\|Wyrn]] upon his ascension, which serves as both a political and a religious title.
+- **Gyorn** es el nivel más alto del sacerdocio derethi, excepto en los casos en que el gragdet de un monasterio poderoso opta por participar activamente en los asuntos de la iglesia en general. Los veinte gyorns[13] del Imperio fjordell se encuentran entre los más nobles; los reyes se inclinan ante los gyorns en las naciones donde se practica el Shu-Dereth.[14][15] Son conocidos por servir como embajadores en naciones extranjeras, como [[Arelon]] y el [[Imperio Rosa\|Imperio  Rosa]].[16] Suelen llevar armaduras ornamentales rojas con capas carmesíes ondulantes.[13] Suelen ser ancianos, e incluso Hrathen, un hombre de unos cuarenta años, se considera joven para ser un gyorn.[13] Como son profundamente devotos y de confianza, el Wyrn confía en ellos para usar [[Seon\|seones]] con el fin de comunicarse con el Wyrn cuando están en misiones en otros países.[8]
 
-### Cultural Impacts
+- **Ragnat** es el rango directamente inferior a gyorn;[8] suelen supervisar una región de adoradores derethi.[17] Un sacerdote debe tener al menos este nivel para poder utilizar a sacerdotes Rathbore sin el permiso del Wyrn.[18]
 
-All are welcome within Jaddeth’s empire, but the Fjordell are most welcome.
-Fjordell is Jaddeth’s chosen language; it is holy while others are profane.
->“*Like two plants competing for the same ground, Shu-Dereth would strangle Shu-Korath.*”
-\-Hrathen
+- **Grador** es el rango por debajo de ragnat;[8] generalmente dirigen capillas en grandes ciudades.[12]
 
+- Un **arteth** es un sacerdote derethi completo. Este es el rango más bajo de sacerdote que puede dirigir una capilla por sí mismo.[19] Muchos arteths pueden ser asignados a una capilla con un "arteth jefe" dirigiéndolos.[1]
 
+- **Dorven** es el nivel más bajo de sacerdote derethi;[8] aunque los arteths pueden tener cierta autoridad sobre los dorven, oficialmente sirven a los gradors.[1][8]
 
-## Trivia
-> [!info] This page or section deals with theories or speculation.Please read carefully and note that this is not necessarily canonical.
+- **La gente común** reside en la parte inferior de la cadena y sirve a los arteths y a los dorven, pasando a formar parte de la cadena de mando al jurar como odiv o krondet a uno de dichos arteths o dorven.[8]
 
-In the planned sequel to Elantris, Wyrn decides to reinterpret scripture to suggest that only the nations to the east of the [[Atad Mountains\|Atad Mountains]] needed to be Derethi for Jaddeth to return, so it is possible that the Day of Empire will occur during the [[Elantris sequel\|Elantris sequel]].
+### Monasterios
 
+>“*Durante siglos, el sacerdocio derethi había estado entrenando a sus monjes para la guerra, el asesinato y... otras artes. *”
+>\- Hrathen, reflexionando sobre el impacto que los monjes derethi podrían tener en Arelon[20]
 
-https://coppermind.net/wiki/Shu-Dereth
+Los sacerdotes derethi que ingresan deben unirse a un monasterio para formarse tanto en religión como en combate.[1][21] La mayoría de los monasterios, como **Ghajan**, el monasterio al que acudió Hrathen tras abandonar Dakhor, forman a simples soldados. Otros, sin embargo, forman a soldados más especializados:[18]
+
+- El **monasterio de Fjeldor** forma espías.[21]
+
+- El **monasterio de Rathbore** forma asesinos.[21]
+- Los sacerdotes por debajo del nivel de ragnat deben obtener permiso del Wyrn antes de usar sacerdotes Rathbore.[18]
+
+- Los miembros potenciales pueden ser obligados a matar a alguien antes de ser admitidos, como [[Fjon]] fue obligado a matar a Hrathen antes de ser admitido.[22]
+
+- El **monasterio Dakhor**, también conocido como «La Orden del Hueso», forma guerreros despiadados a los que Hrathen se refiere como *demonios*.[18] Los monjes dakhor obtienen habilidades mejoradas, como un aumento de la velocidad o la fuerza, como resultado de los patrones óseos que crecen bajo su piel.[11]
+
+## Orígenes e historia
+
+### Escisión del Shu-Keseg
+
+El Shu-Dereth se desarrolló cuando uno de los estudiantes de Keseg, Dereth, partió de JinDo para difundir el principio central del Shu-Keseg de la unidad de toda la humanidad, enseñando que debía lograrse uniendo a toda la humanidad bajo una sola nación.[14] Estas enseñanzas se utilizaron más tarde como base para una nueva facción del Shu-Keseg, llamada Shu-Dereth en honor a su fundador.[3]
+
+### Establecimiento en Fjorden
+
+Las ideas de Dereth fueron rechazadas originalmente en su [[JinDo]] natal; sin embargo, fueron adoptadas por los fjordell. El Shu-Dereth ha sido la religión oficial de Fjorden desde la supuesta conversión del Wyrn [[Wulfden I]] y se ha extendido a todas las naciones orientales.[3] Desde entonces, el líder del Shu-Dereth toma el título de [[Wyrn (título)\|Wyrn]] en su ascensión, que sirve como un título político y religioso.[23]
+
+### Impactos culturales
+
+Interpretación de Fjorden de las enseñanzas de Dereth
+Tras la adopción del Shu-Dereth, los fjordell se apropiaron de las enseñanzas de Dereth y las tergiversaron para sus propios fines.[24] El máximo ejemplo de esto es la transformación del Shu-Dereth en una organización militar; sin embargo, otros ejemplos incluyen:
+
+- Todos son bienvenidos en el imperio de Jaddeth, pero los fjordell son los más bienvenidos.[1]
+
+- El fjordell es el idioma elegido por Jaddeth; es sagrado mientras que los demás son profanos.[8]
+
+>“*Como dos plantas que competían por el mismo terreno, el Shu-Dereth estrangularía al Shu-Korath.*”
+>\- Hrathen
+
+Guerra Santa
+La sociedad militarista de Fjorden adoptó el Shu-Dereth como vehículo de dominio, conquistando todos los países al este de las montañas Dathreki en un intento de instaurar el Día del Imperio.[25] Los derethi lo lograron mediante el poderío militar de sus sacerdotes y el sabotaje político.[7][4]
+
+Con este fin, el Wyrn envió a [[Hrathen]] a convertir [[Arelon]] y luego [[Teod]] al Shu-Dereth; si no lograba convertir los países, Fjorden planeó una matanza genocida de todas las personas de ascendencia [[Aónico\|aónica]].[4] Esto culminó cuando Wyrn envió monjes [[Dakhor]] a Arelon y Teod para la [[Invasión de Arelon\|invasión de Arelon]] y la [[Batalla de Teoras\|batalla de Teoras]]. Ambos ataques fracasaron, sin embargo, y Arelon y Teod siguen siendo independientes.[26]
+
+## Curiosidades
+
+> [!info] Esta página o sección usa información basada en teorías y especulaciones
+Se recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
+
+- En la planeada secuela de Elantris, el Wyrn decide reinterpretar las escrituras para sugerir que sólo las naciones al este de las [[Montañas Atad\|montañas Atad]] necesitaban ser derethi para que Jaddeth regrese, por lo que es posible que el Día del Imperio ocurra durante la [[Secuela de Elantris\|secuela de Elantris]].[27]

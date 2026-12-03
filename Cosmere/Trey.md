@@ -1,16 +1,20 @@
-|**Trey**|
+---
+url: "https://es.coppermind.net/wiki/Trey"
+aliases:
+  - "Tenderete"
+---
+|**Trey **||
 |-|-|
-|**Profession**|DDF pilots|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Starsight\|Starsight]]*|
+|**Oficio **|Piloto de la FDD|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Estelar]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Sunreach\|Sunreach]]*, *[[ReDawn (novella)\|ReDawn]]*, *[[Evershore (novella)\|Evershore]]*, and *[[Defiant (book)\|Defiant]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Solar]]*, *[[ReAlba (novella)\|ReAlba]]*, *[[Perpetua]]*, y *[[Desafiante (libro)\|Desafiante]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Trey** (callsign: **T-Stall**) is a pilot in [[Skyward Flight\|Skyward Flight]] who is recruited after the [[Battle of Alta Second\|Battle of Alta Second]] to fill one of the team's empty positions, along with [[Catnip\|Catnip]]. He is in his early twenties, and despite being older than the other Skyward Flight members, tries his hardest to fit in.
-He is specialized in some area of piloting and flies either a [[Largo\|largo]], sniper, or interceptor.
-T-Stall is with Skyward Flight during the fight with the [[KRELL\|KRELL]] when the [[Delver\|delver]] came to [[Detritus\|Detritus]]. T-Stall also goes with [[Freyja Marten\|FM]] and [[Jorgen Weight\|Jorgen]] to [[Sunreach (station)\|Sunreach]], and is rescued by [[Twist\|Twist]] when the flight retreats.
+**Trey** (identificador: **Tenderete**)[1] es un piloto del [[Escuadrón Cielo]] que es reclutado tras la [[Segunda Batalla de Alta]] para ocupar uno de los puestos vacíos del equipo, junto con [[Gatero]]. Tiene poco más de veinte años y, a pesar de ser mayor que los demás miembros del Escuadrón Cielo, hace todo lo posible por encajar.[2]
 
+Está especializado en algún área del pilotaje y vuela un [[Largo\|largo]], un francotirador o un interceptor.[3]
 
-
-https://coppermind.net/wiki/Trey
+Tenderete está con el Escuadrón Cielo durante la lucha contra los [[Varvax\|krell]] cuando el [[Zapador\|zapador]] llega a [[Detritus]]. Tenderete también va con [[Freya Marten\|FM]] y [[Jorgen Weight\|Jorgen]] a [[Alcance Solar (estación)\|Alcance Solar]], y es rescatado por [[Vuelta]] cuando el escuadrón se retira.[4]

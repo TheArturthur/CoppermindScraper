@@ -1,13 +1,12 @@
-|**Dovcanti**|
+---
+url: "https://es.coppermind.net/wiki/Dovcanti"
+---
+|**Dovcanti **||
 |-|-|
-|**Profession**|Poet|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Poeta|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Dovcanti** is a poet from [[Roshar\|Roshar]] who lived approximately 1,500 years before the [[Battle of Narak\|Battle of Narak]], or about three hundred years prior to the start of the [[Vorin\|Vorin]] calendar.
-Dovcanti wrote an epic about the [[False Desolation\|False Desolation]], describing clashes between humans and [[Voidbringer\|Voidbringers]] after [[Aharietiam\|Aharietiam]]. The epic was considered pseudohistorical by the Vorin church because the [[Ardent\|ardentia]] did not believe any Voidbringers survived Aharietiam. However, recent revelations about the [[Herald\|Heralds']] abandonment of the [[Oathpact\|Oathpact]] and the restoration of the [[Singer\|singers]] by the [[Everstorm\|Everstorm]] lend more credence to Dovcanti's work.
+**Dovcanti** fue une poeta de [[Roshar]] que vivió aproximadamente 1,500 años antes de la [[Batalla de Narak]], o unos trescientos años antes del inicio del calendario [[Vorin]].[1]
 
-
-
-https://coppermind.net/wiki/Dovcanti
+Dovcanti escribió una epopeya sobre la [[Falsa Desolación]], describiendo enfrentamientos entre humanos y [[Portadores del Vacío]] tras [[Aharietiam]].[1] La epopeya era considerada pseudohistórica por la iglesia Vorin porque muchos [[Fervoroso\|fervorosos]] no creían que ningún Portador del Vacío sobreviviese Aharietiam.[1] Sin embargo, revelaciones recientes sobre el abandono del [[Juramento]] por parte de los [[Heraldo\|Heraldos]][2] y la restauración de los [[Cantor\|cantores]] por la [[Tormenta eterna]][3] dio más credibilidad al trabajo de Dovcanti.

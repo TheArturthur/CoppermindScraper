@@ -1,66 +1,61 @@
-|**Bashin**|
+---
+url: "https://es.coppermind.net/wiki/Bashin"
+---
+|**Bashin **||
 |-|-|
-|**Profession**|Huntmaster, Scoutmaster|
-|**Groups**|Kholin army|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Jefe de cacería, Jefe de exploradores|
+|**Grupo **|Ejército de Kholin|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Bashin** is a [[Darkeyes\|darkeyed]] [[Alethi\|Alethi]] of the first [[Nahn\|nahn]] on [[Roshar\|Roshar]] and a longtime associate of [[Dalinar Kholin\|Dalinar Kholin]].
+**Bashin** es un [[Alezi\|alezi]] [[Ojos oscuros\|ojos oscuros]] del primer [[Nahn\|nahn]] en [[Roshar]] y un veterano colaborador de [[Dalinar Kholin]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Abilities and Attributes. [[#Abilities and Attributes]] 
-3 History. [[#History]] 
+Es un hombre bajo, corpulento y de panza particularmente notable, que viste con ropas ajadas como unos pantalones de soldado y normalmente con un chaquetón de cuero.[1][2][3] Está especialmente orgulloso de su sombrero marrón, blando y de ala ancha, que consiguió cerca del [[Lagopuro]]. Durante más de veinte años siempre se lo ha visto usando un sombrero similar a pesar del hecho de que suele ser objeto de burla.[2][3] Cuando Bashin se retira del servicio, le deja su sombrero a [[Felt]], que lo lleva como recuerdo.[4]
 
-3. [[#Friend of Dalinar]] 
-3. [[#Chasmfiend Hunt]] 
-3. [[#Dalinar.27s Assault]] 
-3. [[#Urithiru]] 
+Bromea con sus amigos, a menudo con cierta autocrítica,[2] y normalmente es optimista.[1] Se trata de una persona respetada y capaz de proporcionar información práctica cuando es necesario.[3] Bashin parece ser alguien seguro e independiente, cosa que no se ajusta al estereotipo de un ojos oscuros. Dalinar se refiere a él como "tipo raro", ya que ha viajado más que la mayoría de los alezi y parece ansioso por seguir explorando Roshar.[2] Al servicio del ejército Kholin, no lleva uniforme[3] a pesar de la veneración que Dalinar profesa a los [[Códigos de Guerra Alezi]].[5] Además, y en almenos una ocasión, se dirige a Dalinar por su nombre (en lugar de "brillante señor").[3]
 
+## Atributos y habilidades
 
-4 Notes. [[#Notes]] 
+Bashin ha desempeñado una amplia variedad de responsibilidades y algunas de perfil muy elevado, sobre todo para un ojos oscuros. Es muy conocido entre la familia Kholin y cuenta con la confianza de Dalinar.[6][3] En su juventud, pasó mucho tiempo bebiendo y apostando, pero esto era común entre los soldados alezi y, en última instancia, contribuyó a su camaradería con Dalinar y otros [[Ojos claros\|ojos claros]].[2] En el ejército Kholin inspira respeto a pesar de no lucir uniforme ni ostentar ningún rango destacado.[3] Normalmente es competente, y aunque la cacería del abismoide acabó desastrosamente, estaba bien organizada y nada hace indicar que Bashin podría haber hecho algo para prevenir el ataque del abismoide.[3]
 
+Ha viajado mucho y está familiarizado con las tierras y los pueblos rosharianos más allá de Alezkar.[2] Posee conocimientos sobre el ciclo vital de los abismoides y sus hábitos de anidación y alimentación.[1] También ha visto las formas [[Cantor\|cantoras]] conocidas antes de la [[Verdadera Desolación]], por lo que es capaz de reconocer inmediatamente a la [[Forma tormenta\|forma tormenta]] como algo que no se ha visto con anterioridad.[3]
 
-## Appearance and Personality
-He is a short, portly man with a particularly large belly, and he wears rugged clothing such as soldier's trousers, typically with a leather overcoat. He is exceptionally proud of his wide-brimmed, floppy brown hat that he acquired near the [[Purelake\|Purelake]]; he is always seen wearing a similar hat over a span of more than twenty years despite the fact that it tends to be an object of ridicule. After Bashin retires he passes his floppy hat on to [[Felt\|Felt]], who wears it as a memento.
-He jokes with his friends, often in a self-deprecating manner, and is generally optimistic. He is well-respected and able to provide no-nonsense information when needed. Bashin seems to have a confident, independent streak and does not conform to the stereotype of a darkeyes. Dalinar calls him an "odd one" as he has traveled more extensively than most Alethi, and he seems eager to continue exploring Roshar. He does not wear a uniform while serving in the Kholin army despite Dalinar's reverence for the [[Alethi Codes of War\|Alethi Codes of War]]. He also addresses Dalinar by his first name (rather than "Brightlord") on at least one occasion.
+## Historia
 
-## Abilities and Attributes
-Bashin is given a wide variety of responsibilities, some very high-profile, particularly for a darkeyes. He is well-known among the Kholin family and he has Dalinar's trust. He commands respect in the Kholin army even though he does not wear a uniform nor hold any obvious rank. In his youth, he spent a lot of time drinking and gambling, but this was common among Alethi soldiers and ultimately contributed to his camaraderie with Dalinar and other [[Lighteyes\|lighteyes]]. He is generally competent; although the chasmfiend hunt ended in disaster, it appeared to be well-organized, and there is no indication that Bashin could have done anything to prevent the chasmfiend's attack.
-He is well-traveled, and is familiar with Rosharan lands and peoples outside of Alethkar. He is knowledgeable regarding the chasmfiend lifecycle and their nesting and feeding tendencies. He has also seen the known [[Singer\|singer]] forms prior to the [[True Desolation\|True Desolation]] and is immediately able to recognize [[Stormform\|stormform]] as something that has not been seen before.
+### Amigo de Dalinar
 
-## History
-### Friend of Dalinar
->“*Lighteyes need folks to obey them, right? I’m making certain that you got lots to serve you, at least by weight.*”
-\-Bashin, after Havar mocks his large belly[2]
+>“*Los ojos claros necesitan gente que los obedezca, ¿verdad? Pues yo me aseguro de que tengas mucho sirviéndote, por lo menos medido en peso. *”
+>\- Bashin, después de que Havar se burle de su enorme barriga[2]
 
+Bashin acompañó a [[Dalinar]] a un salón de lucha libre, en [[Kholinar]], la noche del nacimiento de [[Adolin]] en 1150.[2] Dalinar parecía disfrutar de la compañía de Bashin y [[Havar]], ya que lo trataban como un amigo y no como un alto príncipe.[2] Con ellos, Dalinar bebió mucho y consumió [[Musgoardiente\|musgoardiente]] para mantener a raya a la [[La Emoción\|Emoción]].[2] Bashin ganó una apuesta con Havar sobre uno de los combates, después de haberse apostado su sombrero.[2]
 
-Bashin accompanied [[Dalinar\|Dalinar]] to a wrestling hall in [[Kholinar\|Kholinar]] on the night of [[Adolin\|Adolin's]] birth in 1150. Dalinar seemed to enjoy the company of Bashin and [[Havar\|Havar]], as they treated him like a friend and not a highprince. Dalinar was also able to drink heavily and use [[Firemoss\|firemoss]] to stave off the [[Thrill\|Thrill]] in their company. Bashin won a bet with Havar on a wrestling match, after nervously wagering his hat.
-When Dalinar attempted to replace a sick wrestler, his potential opponent was clearly scared of him, and Bashin and Havar were forced to admit to Dalinar that he did not realize that he had maimed three people in a tavern fight a few weeks prior. [[Toh\|Toh]] arrived to tell Dalinar that [[Evi\|Evi]] went into early labor, and Bashin attempted to conceal the fact that Dalinar was using firemoss.
-Bashin was present at a meeting with the [[Parshendi\|Parshendi]] at some point during the reign of King [[Gavilar\|Gavilar]].
+Cuando Dalinar quiso reemplazar a un luchador enfermo, el que debía ser su ponente le tenía miedo, y Bahin y Havar no tuvieron más remedio que admitirle a Dalinar que no era consciente de haber mutilado a tres personas, dos semanas antes, en una pelea en una taberna.[2] [[Toh]] llegó para decirle a Dalinar que [[Evi]] se había puesto de parto de forma prematura, y Bashin intentó ocultar el hecho de que Dalinar estaba consumiendo musgoardiente.[2]
 
-### Chasmfiend Hunt
->“*Aw, Damnation.*”
-\-Bashin, as a chasmfiend attacked[1]
+Bashin estuvo presente en un encuentro con los [[Parshendi\|parshendi]] en algún momento del reinado del rey [[Gavilar]].[3]
 
-During the [[War of Reckoning\|War of Reckoning]], Bashin was the huntmaster of a [[Chasmfiend\|chasmfiend]] hunt on the [[Shattered Plains\|Shattered Plains]], leading a group that included [[Dalinar\|Dalinar]], [[Adolin\|Adolin]], [[Renarin\|Renarin]], and [[Torol Sadeas\|Torol Sadeas]]. He and his colleagues prepared for the hunt, scouting the chasmfiend's movements and preparing a small plateau for fighting the chasmfiend. They used a [[Chull\|chull]] to tow a hog carcass and hang it over the edge of the plateau as bait. They also prepared a separate viewing plateau, erecting a pavilion and refreshment station so that the scribes, attendants, guests, and soldiers accompanying the king and highprinces could watch the hunt in comfort. Bashin was optimistic that the day would be a good hunt, as the chasmfiend that they were tracking was massive.
-Bashin was also tasked with providing the nobles advice regarding the hunt, which he took seriously. Once the chasmfiend appeared, Bashin planned to add live bait hogs as an additional distraction, allowing the hunting party to use [[Grandbow\|grandbows]] to weaken it. Bashin told the party to aim for the chasmfiend's legs. He reminded them that chasmfiends tend to be more aggressive if they are not pupating.
-The chull that was towing the bait began to act erratically, and the chasmfiend appeared earlier than expected. Instead of attacking the hunting plateau, it attacked the viewing plateau, eating a chull and injuring multiple people. The [[Shardbearer\|Shardbearers]] quickly responded and Elhokar was able to kill the chasmfiend and claim its [[Gemheart\|gemheart]].
+### Cacería de abismoides
 
-### Dalinar's Assault
->“*Sir... you need to see this. Something has changed.*”
-\-Bashin to Dalinar, after discovering a singer in stormform[3]
+>“*Oh, Condenación.*”
+>\- Bashin, cuando un abismoide atacó[1]
 
+Durante la [[Guerra de la Venganza]], Bashin era el jefe de cacería de una cacería de [[Abismoide\|abismoides]] en las [[Llanuras Quebradas]], liderando un grupo que incluía a [[Dalinar]], [[Adolin]], [[Renarin]], y [[Torol Sadeas]]. Él y sus compañeros se prepararon para la cacería, explorando los movimientos del abismoide y preparando una pequeña meseta para la lucha con el abismoide. Usaron un [[Chull\|chull]] para remolcar el cadáver de un cerdo, para colgarlo del bode de la meseta y que hiciera de cebo.[1] También prepararon una meseta de observación, separada y con un pabellón y un puesto de refrigerios para que escribas, asistentes, invitados y soldados que acompañaban al rey y los altos príncipes pudieran observar la cacería cómodamente.[1] Bashin se mostró optimista con que sería una buena caza ya que el abismoide que habían estado siguiendo era enorme.[1]
 
-In 1173, Bashin joined Dalinar's offensive into the Shattered Plains. He coordinated teams scouting the plateaus prior to the [[Battle of Narak\|Battle of Narak]], reporting on sightings of the Parshendi to Dalinar. His scouts managed to kill a singer in [[Stormform\|stormform]], and he showed Dalinar and [[Shallan\|Shallan]] the corpse, realizing that it may have been a significant development. He was confused by the burn marks on the bodies of some dead Alethi scouts, as he was not aware that singers could control lightning in stormform.
+Bashin también se le encomendó la tarea de aconsejar a los nobles sobre la cacería, y se lo tomó muy en serio. Ante la aparición del abismoide, Bashin había ideado, como distracción adicional, añadir cerdos como cebo vivo, lo que permitiría al grupo de caza utilizar [[Granarco\|granarcos]] para debilitarlo. Bashin les dijo que apuntaran a las patas del abismoide. Les recordó que los abismoides tienden a ser más agresivos si no están incubando.[1]
+
+El chull que arrastraba el cebo empezó a actuar de forma errática y el abismoide apareció antes de lo previsto. En lugar de atacar la meseta de caza, atacó la meseta de observación, donde se comió un chull e hirió a varias personas.[1][7] Rápidamente, los [[Portador de esquirlada\|portadores de esquirlada]] respondieron y Elhokar consiguió matar al abismoide y reclamar su [[Gema corazón\|gema corazón]].[8]
+
+### El asalto de Dalinar
+
+>“*Señor… tienes que ver esto. Algo ha cambiado. *”
+>\- Bashin a Dalinar, tras descubrir a un cantor en forma tormenta[3]
+
+En 1173, Bashin se unió a la ofensiva de Dalinar en las Llanuras Quebradas. Coordinó los equipos que exploraron las mesetas antes de la [[Batalla de Narak]], e informó a Dalinar de los avistamientos de parshendi. Sus exploradores consiguieron matar a un cantor en [[Forma tormenta\|forma tormenta]] y se lo enseñó a Dalinar y [[Shallan]], dándose cuenta de que algo había cambiado.[3] Se mostró confundido por las quemaduras que presentaban algunos cadáveres de exploradores alezi,[3] ya que desconocía que los cantores podían controlar rayos en su forma tormenta.
 
 ### Urithiru
-Bashin lived in [[Urithiru\|Urithiru]] after the coming of the [[Everstorm\|Everstorm]]. He oversaw [[Axehound\|axehound]] kennels in the Kholin sections of the tower, even though axehounds were no longer used for hunting. Bashin retired from his duties at some point after he moved to the tower. He gave his prized floppy hat to [[Felt\|Felt]].
 
-
-
-https://coppermind.net/wiki/Bashin
+Bashin vivió en [[Urithiru]] tras la llegada de la [[Tormenta eterna\|tormenta eterna]]. Supervisaba las perreras de [[Sabueso-hacha\|sabuesos-hacha]] el las zonas Kholin de la torre, a pesar de que los sabuesos-hacha ya no se utilizaban para cazar.[6] Bashin se jubiló en algún momento después de mudarse a la torre. Le dio su amado sombrero flexible a [[Felt]].[4]

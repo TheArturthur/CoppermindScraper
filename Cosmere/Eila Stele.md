@@ -1,41 +1,38 @@
-|**Eila Stele**|
+---
+url: "https://es.coppermind.net/wiki/Eila_Stele"
+---
+|**Eila Stele **||
 |-|-|
-|**Language**|[[Dawnchant\|Dawnchant]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Idioma **|[[Canto del alba]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This article contains intellectual property reproduced with permissionPlease do not alter or reproduce without permission from the creator
+> [!info] Este artículo tiene contenido de propiedad intelectual reproducida  con permiso
+Por favor, no altere o reproduzca este contenido sin permiso del autor
 
-For the city in [[Iri\|Iri]], see [[Eila\|Eila]].
-The **Eila Stele** is the oldest known text on [[Roshar\|Roshar]], written in [[Dawnchant\|Dawnchant]]. It contains several key pieces of information about the planet's history.
+El **Eila Stele** es la obra escrita más antigua conocida en [[Roshar]], escrita en [[Canto del alba\|canto del alba]].[1] Contiene varias piezas clave de información sobre la historia del planeta.
 
-## Contents
+## Historia
 
-1 History. [[#History]] 
-2 Contents and Revelations. [[#Contents and Revelations]] 
-3 Cosmere Significance. [[#Cosmere Significance]] 
-4 Known text. [[#Known text]] 
-5 Notes. [[#Notes]] 
+Los historiadores creen que el Eila Stele es el texto más antiguo que existe en Roshar. Está en forma de tallado, probablemente en un monumento estela. Primero se creía que precedía las primeras [[Desolación\|Desolaciones]], y que posiblemente había sido escrita por los [[Heraldo\|Heraldos]].[1] El canto del alba pasó a ser una lengua muerta con el tiempo,[2] y el significado del Eila Stele se perdió. Sin embargo, [[Navani Kholin]] se dió cuenta de que fragmentos del canto del alba podían ser recuperados a partir de las [[Visiones de Dalinar\|visiones de Dalinar]].[3] Esto resultó en una avalancha de traducciones de Navani y los [[Fervoroso\|fervorosos]] del [[Palaneo]][4]  y del [[Monasterio de Jokasha\|monasterio de Jokasha]].[5] Jasnah y los [[Veristitaliano\|veristitalianos]] también tomaron interés,[6] así como [[Taravangian]] y el [[Diagrama (grupo)\|Diagrama]].[7]
 
+Con los esfuerzos de estos grupos, el canto del alba finalmente fue descifrado, permitiendo que el Eila Stele fuera traducido.[1]
 
-## History
-The Eila Stele is believed by historians to be the oldest extant document on Roshar. It is in the form of a carving, presumably on a stone . It was first thought to predate the first [[Desolation\|Desolations]], and possibly be written by the [[Herald\|Heralds]]. Dawnchant became a dead language over time, and the meaning of the Eila Stele was lost. However, [[Navani Kholin\|Navani Kholin]] realized that fragments of the Dawnchant could be recovered from [[Dalinar's visions\|Dalinar's visions]]. This resulted in a spate of translation breakthroughs by Navani and [[Ardent\|ardents]] at the [[Palanaeum\|Palanaeum]] and the [[Jokasha Monastery\|Jokasha Monastery]]. Jasnah and the [[Veristitalian\|Veristitalians]] also took an interest, as did [[Taravangian\|Taravangian]] and the [[Diagram (group)\|Diagram]].
-Through the efforts of these groups, the Dawnchant was eventually cracked, allowing the Eila Stele to be translated.
+## Contenido y revelaciones
 
-## Contents and Revelations
-After the Eila Stele was translated, it was revealed that the author was not a Herald but a [[Dawnsingers\|Dawnsinger]]. Dawnsingers were ancient ancestors of the [[Singers\|singers]] native to Roshar; they were not [[Spren\|spren]], as theorized by the [[Vorin\|Vorin]] church. The text further revealed that the first people known as [[Voidbringers\|Voidbringers]] were actually humans, who were not native to Roshar. This contradicted Vorin doctrine regarding the [[Expulsion\|Expulsion]], which held that mankind fought *against* the Voidbringers to reclaim the [[Tranquiline Halls\|Tranquiline Halls]].
-The Eila Stele indicated that humans destroyed [[Ashyn\|their own world]]. Most of the humans fled to Roshar and were taken in out of pity by the Dawnsingers and their gods. The humans were given land known as current-day [[Shinovar\|Shinovar]], explaining that region's unique flora and fauna. They later used their Surgebinding powers to conquer most of Roshar.
+Tras la traducción del Eila Stele, se reveló que el autor no era un Heraldo sinó un [[Cantores del alba\|cantor del alba]].[1] Los cantores del alba eran antiguos antepasados de los [[Cantores\|cantores]] nativos de Roshar, no eran [[Spren\|spren]], como había sido teorizado por la iglesia vorin.[1] El texto también revela que el nombre de [[Portadores del Vacío]] fue dado primero a humanos, quienes no eran nativos de Roshar.[1] Este hecho contradecía la doctrina vorin con relación a la [[Expulsión]], la cual explica que la humanidad luchó "contra" los Portadores del Vacío para reclamar los [[Salones Tranquilos]].[8]
 
-## Cosmere Significance
-The Eila Stele was the key to the refounded [[Knights Radiant\|Knights Radiant]] learning of the abandonment of the planet [[Ashyn\|Ashyn]]. Ashyn neighbors Roshar in its solar system, and it was almost destroyed through mankind's use of [[Surgebinding\|Surgebinding]] granted by [[Odium\|Odium]] and [[Honor\|Honor]]. The Heralds, sans Talenel, who was later born on Roshar, were among the humans who abandoned Ashyn.
-The [[Stormfather\|Stormfather]] tells Dalinar that during the [[False Desolation\|False Desolation]], the original Knights Radiant learned of Ashyn's fate, leading them to question the use of Surgebinding powers. They were urged on by [[Honor\|Honor]], but after [[Aharietiam\|Aharietiam]], Honor was dying and no longer cogent, which led to the events of the [[Day of Recreance\|Day of Recreance]].
-The information in the stele directly refutes several aspects of Vorin doctrine regarding the history of humanity. Further interaction with the Heralds and [[Fused\|Fused]] have led both humans and singers to gain a better understanding of the [[Rosharan system\|Rosharan system]] and the relationship between Roshar, Ashyn, and [[Braize\|Braize]]. Some Rosharans have had to reexamine their belief system in light of this information, as Vorin concepts such as the Expulsion, Voidbringers, [[Damnation\|Damnation]], and the Tranquiline Halls have proven to be incorrect or only loosely based in fact.
+El Eila Stele indica que los humanos destruyeron [[Ashyn\|su propio mundo]].[9] La mayoría de los humanos huyó a Roshar y fueron acogidos por pena por los cantores del alba y sus dioses.[9][10] A los humanos se les concedió la tierra conocida en el presente como [[Shinovar]], dando así una explicación a la flora y fauna únicas de la región.[11] Más tarde usaron sus poderes de potenciación para conquerir la mayoría de Roshar.[11]
 
-## Known text
->“*They came from another world, using powers that we have been forbidden to touch. Dangerous powers, of spren and Surges. They destroyed their lands and have come to us begging. We took them in, as commanded by the gods. What else could we do? They were a people forlorn, without a home. Our pity destroyed us. For their betrayal extended even to our gods: to spren, stone, and wind. Beware the otherworlders. The traitors. Those with tongues of sweetness, but with minds that lust for blood. Do not take them in. Do not give them succor. Well were they named Voidbringers, for they brought the void. The empty pit that sucks in emotion. A new god. Their god. These Voidbringers know no songs. They cannot hear Roshar, and where they go, they bring silence. They look soft, with no shell, but they are hard. They have but one heart, and it cannot ever live.*”
-\-Eila Stele[1]
+## Importancia en el Cosmere
 
+El Eila Stele fue la clave para que los nuevamente formados [[Caballeros Radiantes]] aprendieran sobre el abandono del planeta [[Ashyn]].[12] Ashyn es el planeta vecino de Roshar en su sistema solar,[13] y casi fue destruido por el uso por parte de la humanidad de la [[Potenciación\|potenciación]] otorgada por [[Odium]] y [[Honor]].[11][14][15][16][15] Los Heraldos, menos Talenel, estaban entre los humanos que abandonaron Ashyn.[17][14]*[Falta cita]*
 
+El [[Padre Tormenta]] le cuenta a Dalinar que durante la [[Falsa Desolación]], los Caballeros Radiantes originales se enteraron del destino de Ashyn, lo que les llevó a cuestionar el uso de los poderes de la potenciación.[11] Fueron animados por [[Honor]], pero después del [[Aharietiam]], Honor se estaba muriendo y ya no era coherente, lo que condujo a los acontecimientos del [[Día de la Traición]].[11]
 
+La información en la estela desmiente directamente varios aspectos de la doctrina vorin en respecto a la historia de la humanidad.[18][19] La continua interacción con los Heraldos y los [[Fusionado\|Fusionados]] ha llevado a ambos, humanos y cantores, a tener un mejor entendimiento del [[Sistema roshariano\|sistema roshariano]] y la relación entre Roshar, Ashyn y [[Braize]].[20][19][21] Algunos rosharianos han tenido que reexaminar sus creencias considerando esta nueva información, ya que conceptos vorin como la Expulsión, los Portadores del Vacío, [[Condenación]] y los Salones Tranquilos se ha demostrado que son incorrectos o basados solo vagamente en hechos reales.[19][21]
 
-https://coppermind.net/wiki/Eila_Stele
+## Texto conocido
+
+>“*«"Vinieron de otro mundo, empleando poderes a los que se nos ha prohibido acceder. Poderes peligrosos, de los spren y las potencias. Destruyeron sus tierras y vinieron a nosotros suplicando. Los acogimos, como ordenaban los dioses. ¿Qué otra cosa podíamos hacer? Eran un pueblo abandonado, sin hogar. Nuestra piedad nos destruyó, pues su traición se extendió incluso hasta a nuestros dioses: a spren, piedra y viento. Cuidado con los venidos de otro mundo. Con los traidores. Con los de dulces lenguas pero mentes sanguinarias. No los aceptéis en vuestras casas. No los auxiliéis. Con razón se los llamó Portadores del Vacío, pues portaban consigo el vacío, el pozo hueco que absorbe toda emoción. Un nuevo dios. Su dios. Estos Portadores del Vacío no conocen canciones. No pueden oír a Roshar y, allá donde van, llevan el silencio. Parecen blandos, sin caparazón, pero son duros. Tienen solo un corazón, y jamás podrá vivir.”»  *”
+>\- Eila Stele[1]

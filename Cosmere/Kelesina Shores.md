@@ -1,40 +1,34 @@
-|**Kelesina Shores**|
+---
+url: "https://es.coppermind.net/wiki/Kelesina_Shores"
+---
+|**Kelesina Shores **||
 |-|-|
-|**Died**|342 [[Catacendre\|PC]]|
-|**Residence**|[[New Seran\|New Seran]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Fallecido **|342 [[Catacendro\|PC]][1]|
+|**Residencia **|[[Nueva Seran]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Brazales de Duelo]]*|
 
-Lady **Kelesina Shores** is a noble resident of [[New Seran\|New Seran]]. She is a believer in the freedom of New Seran and other cities in the [[Elendel Basin\|Elendel Basin]] from Elendel, going so far as to collaborate with the [[Set\|Set]].
+Lady **Kelesina Shores** es una noble residente de [[Nueva Seran]]. Defiende la libertad de su ciudad y la de otras ciudades de la [[Cuenca de Elendel\|Cuenca]] al margen de [[Elendel]], llegando incluso a colaborar con [[El Grupo\|el Grupo]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+Lady Kelesina es una mujer madura.[3] Se la describe como una mujer escultural, y lleva anillos en todos los dedos.[4] [[Waxillium Ladrian\|Wax]] la considera una noble narcisista bastante corriente.[5] Vive en una mansión de estilo antiguo, de arquitectura y diseño evocadores de las mansiones de la época pre-[[Catacendro]].[6]
 
-2. [[#New Seranian Independence]] 
-2. [[#Kelesina.27s Party]] 
+Le gusta considerarse una especie de depredadora en la sociedad política.[4]
 
+## Historia
 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+### Independencia de Nueva Seran
 
+Lady Kelesina estaba muy interesada en la independencia de la Cuenca de la propia Elendel, por lo que llegó a un acuerdo con [[Señor Conjunto]]: a cambio de su ayuda para matar a [[ReLuur]] y distraer a Wax de los proyectos del Grupo, Conjunto destruiría Elendel y le proporcionaría un ejército.[2] Kelesina cumplió su parte y mató a ReLuur, enviando a Conjunto uno de sus clavos como prueba.[7]
 
-## Appearance and Personality
-Lady Kelesina is an older woman. She is described as "statuesque" and wears rings on all of her fingers. [[Waxillium Ladrian\|Wax]] notes that she is a fairly ordinary narcissistic noblewoman. She lives in a mansion built in an old style, with architecture and interior artwork designed to evoke pre-[[Catacendre\|Catacendre]] mansions.
-She likes to consider herself a sort of predator in polite society.
+### Fiesta en la mansión de Kelesina
 
-## History
-### New Seranian Independence
-Lady Kelesina was very invested in the independence of the Elendel Basin from Elendel itself. She made an agreement with [[Mister Suit\|Mister Suit]]: in exchange for her help killing [[ReLuur\|ReLuur]] and distracting Wax from the Set's projects, Suit would crush Elendel and would provide Kelesina with an army. Kelesina had killed ReLuur, and, assuming success, had sent back one of his spikes as proof to Suit.
+Lady Kelesina organizó una [[Fiesta de Kelesina Shores\|fiesta]] en su mansión a la que asistieron Wax y Steris.[3] En el transcurso de esta, Wax le sonsacó a Kelesina su conexión con el Grupo. Le dijo que tenía una misteriosa moneda, y que era consciente de los sucesos que estaban ocurriendo al noreste de Nueva Seran. Alarmada, huyó de la fiesta y contactó con Conjunto con un teléfono primitivo. Discutió con él, afirmando que era imposible distraer a Wax de su misión, mientras que Conjunto consideraba que otro misterio captaría su atención. Cuando Wax se enfrentó a Kelesina al saber que era la responsable del ataque de la [[Banda de los Nocturnos\|banda de los Nocturnos]], esta fue asesinada por su criada [[Peltre\|bruta]], bajo órdenes de Conjunto, con un disparo en la frente.[1] A continuación, la criada cogió una [[Oro\|menteoro]] del bolsillo de Kelesina, que Wax recuperó posteriormente.
 
-### Kelesina's Party
-Lady Kelesina threw a [[Kelesina Shores' party\|party]], attended by Wax and Steris. During the party Wax baited Kelesina into revealing her connection to the Set. He told her that he possessed a mysterious coin and knew of the happenings northeast of New Seran. Alarmed, she fled the party and contacted Suit through a primitive telephone. She argued with Suit, saying that Wax could not be successfully distracted from his mission, while Suit was convinced another mystery would catch his attention. When Wax confronted her after learning she was responsible for the [[Nightstreet Gang\|Nightstreet Gang's]] attack on their train, she was shot in the forehead by her [[/wiki/Pewter#Feruchemical Use]] maid, who was under orders from Suit. Once dead, her maid took a [[/wiki/Gold#Feruchemical Use]] out of Kelesina's pocket, which was later recovered by Wax.
+## Curiosidades
 
-## Trivia
-[[Hoid\|Hoid]] often sneaks onto the grounds of her mansion and has at least a somewhat reasonable claim that he actually owns it.
-There were at least three, maybe four worldhoppers at Kelesina's party, counting Hoid and Khriss.
+- [[Hoid]] suele colarse en los terrenos de la mansión de Kelesina, y asegura con parte de razón que él es el propietario.[6][8]
 
-
-https://coppermind.net/wiki/Kelesina_Shores
+- Había tres o incluso cuatro saltamundos en la fiesta de Kelesina, contando a Hoid y a Khriss.[9]

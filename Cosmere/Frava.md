@@ -1,32 +1,30 @@
-|**Frava**|
+---
+url: "https://es.coppermind.net/wiki/Frava"
+---
+|**Frava **||
 |-|-|
-||
-|**Titles**|Senior Arbiter|
-|**Groups**|[[Heritage Faction\|Heritage Faction]]|
-|**Nationality**|[[Grand\|Grand]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Emperor's Soul\|The Emperor's Soul]]*|
+|![[attachments/200px-TES_-_Frava.jpg]]||
+|**Títulos **|Decana de los árbitros|
+|**Grupo **|[[Facción de la Herencia]]🐱︎|
+|**Nacionalidad **|[[Grande]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El alma del emperador]]*|
 
-**Frava** is the seniormost [[Arbiter\|arbiter]] and leader of the [[Heritage Faction\|Heritage Faction]] of the [[Rose Empire\|Rose Empire]] on [[Sel\|Sel]]. During the time of [[Ashravan\|Emperor Ashravan's]] reign, she was accounted the second most powerful person in the empire.
+**Frava** es la [[Árbitro\|árbitro]] de mayor rango y líder de la [[Facción de la Herencia]] del [[Imperio Rosa]] en [[Sel]].[1] Durante el reinado del [[Ashravan\|emperador Ashravan]], se la consideraba la segunda persona más poderosa del imperio.[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Frava tiene una voz aguda y nasal, dedos largos, una cara larga, y se movía con gracia.[1][2][3][4] Rara vez sonreía.[5] Mantiene una larga rivalidad con Gaotona, y ha intentado destituirle de su cargo en el pasado.[2][6] Es conflictiva, manipuladora y tiende a tomar la iniciativa.[2][4]
 
+## Historia
 
-## Appearance and Personality
-Frava has a sharp, nasal voice, long fingers, a long face, and moved with grace. She rarely smiles. She maintains a long standing rivalry with Gaotona, and has attempted to remove him from his position in the past. She is confrontational, manipulative, and tends to take the initiative.
+Durante la enfermedad de [[Ashravan]], Frava extorsiona a [[Wan ShaiLu]] para que le proporcione notas sobre la creación del [[Sello de alma\|sello de alma]] para que sus propios forjadores intenten replicarlo.[5][7][6] Es posible que Frava tenga conexiones con los bajos fondos de la [[Sede Imperial]], y suficiente influencia para colocar a personas de su elección en puestos de influencia entre sus filas. Ofreció tal puesto a Shai, aunque se sospecha que no tenía intención de cumplir el trato.[4]
 
-## History
-During the illness of [[Ashravan\|Ashravan]], Frava extorts [[Wan ShaiLu\|Wan ShaiLu]] into providing notes on the creation of the [[Soulstamp\|Soulstamp]] for her own Soulforgers to try and replicate. It is possible that Frava has connections with the underworld of the [[Imperial Seat\|Imperial Seat]], and enough influence to put people of her choosing in positions of influence among their ranks. She offered such a position to Shai, though it is suspected she did not intend to honor the deal.
-Frava curates the [[Imperial Gallery\|Imperial Gallery]], and her offices are adjacent to it. She owns several notable pieces of artwork, one of which Shai replaces and destroys as a favor to [[Han ShuXen\|Han ShuXen]].
+Frava es comisaria de la [[Galería Imperial]], y sus oficinas están junto a ella. Posee varias obras de arte notables, una de las cuales Shai sustituye y destruye como favor a [[Han ShuXen]].[2]
 
-## Trivia
-Frava seems to be named after the concept of  from the Zoroastrian faith. This is backed by Brandon actively being influenced by ancient Zoroastrian words for Rose Empire names.
+## Curiosidades
 
+- Frava parece tomar su nombre del concepto «fravashi»[NdT 1] de la fe zoroástrica. Esto se basa en Brandon dejándose influenciar activamente por las antiguas palabras zoroástricas para los nombres del Imperio Rosa.[8]
 
-https://coppermind.net/wiki/Frava
+## Notas del traductor

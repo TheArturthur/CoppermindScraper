@@ -1,16 +1,15 @@
-|**Jedan**|
+---
+url: "https://es.coppermind.net/wiki/Jedan"
+---
+|**Jedan **||
 |-|-|
-|**Died**||
-|**Profession**|[[Trackt\|Trackt]]|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Nationality**|[[Lossandin\|Lossandin]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Fallecido **|[1]|
+|**Oficio **|[[Trackt]]🐱︎|
+|**Residencia **|[[Kezare]]|
+|**Nacionalidad **|[[De Lossand\|de Lossand]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-**Jedan** is a [[Trackt\|trackt]] on the Dayside of [[Taldain\|Taldain]] who works under the command of [[Ais\|Ais]].
-He and five other men were killed during the raid in which [[Lokmlen\|Lokmlen]] was apprehended.
+**Jedan** es un [[Trackt\|trackt]] del Lado Diurno de [[Taldain]] que trabaja bajo las órdenes de [[Ais]].[1]
 
-
-
-https://coppermind.net/wiki/Jedan
+Él y otros cinco hombres murieron durante la redada en la que [[Lokmlen]] fue detenido.[1]

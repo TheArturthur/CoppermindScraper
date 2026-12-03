@@ -1,18 +1,19 @@
-|**Kurdon**|
+---
+url: "https://es.coppermind.net/wiki/Kurdon"
+---
+|**Kurdon **||
 |-|-|
-|**Died**|1022 [[Final Empire\|FE]]|
-|**Residence**|[[Tresting plantation\|Tresting plantation]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Fallecido **|1022 [[Imperio Final\|IF]]|
+|**Residencia **|[[Plantación Tresting]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**Kurdon** is a burly taskmaster at the [[Tresting plantation\|Tresting plantation]] on [[Scadrial\|Scadrial]] during the [[Final Empire\|Final Empire]].
+**Kurdon** es un capataz fornido en la [[Plantación Tresting\|plantación Tresting]] en [[Scadrial]] durante el [[Imperio Final]].[1]
 
-## History
-In 1022 [[Final Empire\|FE]], Lord [[Themos Tresting\|Themos Tresting]] surveyed his fields and was disquieted to see a [[Skaa\|skaa]] in the southern section of the plantation give him a defiant look and then seemingly disappear ([[Kelsier\|Kelsier]]). Tresting summoned Kurdon and ordered him to work the skaa in that section harder, although he did not reveal the true reason due to the presence of a visiting [[Obligator\|obligator]]. Tresting told Kurdon to beat a few of the skaa at random, and Kurdon nonchalantly obliged, as he held no regard for skaa.
-That night, Kelsier killed Kurdon, Tresting, and the rest of the plantation's staff while rescuing [[Jess (Scadrial)\|Jess's]] daughter; he also burned the manor to the ground.
+## Historia
 
+En 1022 [[Imperio Final\|IF]], lord [[Themos Tresting]] observó sus campos y se sintió inquieto al ver a un [[Skaa\|skaa]] en la sección sur de la plantación mirándole de forma desafiante y luego desaparecer ([[Kelsier]]). Tresting llamó a Kurdon y le ordenó que hiciera trabajar más duro a los skaa de esa sección, aunque no reveló la verdadera razón debido a la presencia de un [[Obligador\|obligador]] de visita. Tresting le dijo a Kurdon que golpease a algunos de los skaa al azar, y Kurdon lo hizo sin preocupación, ya que no tenía ningún respeto por los skaa.[1]
 
-
-https://coppermind.net/wiki/Kurdon
+Esa noche, Kelsier asesinó a Kurdon, Tresting, y al resto del personal de la plantación mientras rescataba a la hija de [[Jess]]; también quemó la casa hasta los cimientos.[1]

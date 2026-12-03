@@ -1,13 +1,13 @@
-|**Khornak**|
+---
+url: "https://es.coppermind.net/wiki/Khornak"
+---
+|**Khornak **||
 |-|-|
-|**Type**|Animal|
-|**Native to**|[[Longbrow's Straits\|Longbrow's Straits]], [[Sea of Spears\|Sea of Spears]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Animal|
+|**Nativo de **|[[Estrechos de Ceño Largo]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Khornaks** are predators native to shallow coastal waters, like the [[Longbrow's Straits\|Longbrow's Straits]], on [[Roshar\|Roshar]]. Khornaks thrive in packs, and they have thick, webbed limbs protected by chunks of carapace, along with eight beady eyes, a jagged tail, and a toothy maw that sailors wisely fear. Khornaks bond with an unknown type of [[Spren\|spren]], allowing their hefty frames to skim through the water in search of prey, barely disturbing the surface despite their thick carapace jutting out.
-A khornak is most dangerous in close range, where they unveil a massive jaw lined with many rows of jagged teeth—perfect for gouging prey, latching onto skin, and dragging victims into the water where the khornak pack can descend. Should a khornak not have a pack, they often simply drown their prey. Captain [[Tozbek\|Tozbek]] was worried that the waters were shallow enough for khornaks when [[Shallan Davar\|Shallan Davar]] wanted to be lowered into the water in order to get a better look at a [[Santhid\|santhid]].
+Los **khornaks** son unos depredadores nativos de aguas costeras poco profundas, como los [[Estrechos de Ceño Largo\|estrechos de Ceño Largo]], en [[Roshar]].[1] Los khornaks viven en manadas y tienen extremidades gruesas y palmeadas protegidas por piezas de corazón, junto con ocho ojos pequeños y brillantes, una cola aserrada y unas fauces llenas de dientes que los marineros temen con razón. Los khornaks se vinculan con un tipo desconocido de [[Spren\|spren]], lo que permite que su robusto cuerpo se deslice por el agua en busca de presas sin apenas perturbar la superficie, a pesar de las protuberancias de su grueso caparazón.[2]
 
-
-
-https://coppermind.net/wiki/Khornak
+Un khornak es más peligroso a corta distancia, ya que puede dejar al descubierto una enorme mandíbula con muchas hileras de dientes puntiagudos, perfectos para desgarrar a la presa, aferrarse a la piel y arrastrar a las víctimas al agua, donde el resto de su manada puede descender. Si un khornak no tiene manada, simplemente ahoga a la presa.[2] El capitán [[Tozbek]] se preocupó de que las aguas fuesen lo suficientemente poco profundas para los khornaks cuando [[Shallan Davar]] quiso que la bajasen al agua para ver mejor a un [[Santhid\|santhid]].[1]

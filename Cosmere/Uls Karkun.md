@@ -1,11 +1,10 @@
-|**Uls Karkun**|
+---
+url: "https://es.coppermind.net/wiki/Uls_Karkun"
+---
+|**Uls Karkun **||
 |-|-|
-|**Type**|Mountains|
-|**Region**|[[Blackened Lands\|Blackened Lands]]|
-|**World**|[[Mirandus\|Mirandus]]|
+|**Tipo **|Montañas|
+|**Región **|[[Blackened Lands]]🐱︎|
+|**Mundo **|[[Mirandus]]🐱︎|
 
-**Uls Karkun** is a vast mountain range near the [[Rust Banks\|Rust Banks]] and the start of the [[Backflow\|Backflow]], in the North of the [[Blackened Lands\|Blackened Lands]].
-
-
-
-https://coppermind.net/wiki/Uls_Karkun
+**Uls Karkun** is a vast mountain range near the [[Rust Banks]] and the start of the [[Backflow]], in the North of the [[Blackened Lands]].[1]

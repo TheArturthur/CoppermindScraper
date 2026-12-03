@@ -1,20 +1,22 @@
-|**Pakson**|
+---
+url: "https://es.coppermind.net/wiki/Pakson"
+---
+|**Pakson **||
 |-|-|
-|**Died**|Impaled by [[/wiki/Aether spores#Crimson]]|
-|**Profession**|Pirate|
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Fallecido **|Empalado por [[Esporas de éter\|esporas carmesí]]|
+|**Oficio **|Pirata|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Trenza del mar Esmeralda]]*|
 
-**Pakson** is a crew member of the *[[Crow's Song\|Crow's Song]]* on [[Lumar\|Lumar]].
+**Pakson** es un miembro de la tripulación del *[[Canto del cuervo]]* en [[Lumar]].[1]
 
-## Appearance and Personality
-He is bald, though he is not of the age when that might be expected, and has an exceptionally weak chin. His legs seem too large in proportion to his torso, which makes him tall and awkward, especially on land.
-Pakson is also a kind man who always thanks [[Fort\|Fort]] for his meals, no matter how bad they are. He regrets not learning how to play an instrument, as he has always loved music.
+## Apariencia y personalidad
 
-## History
-Pakson was one of the "[[Dougs\|Dougs]]" that first pulled [[Tress\|Tress]] onto the *[[Crow's Song\|Crow's Song]]*, where he and his sister served as crew members. He checked on Tress periodically after her escape from the *[[Oot's Dream\|Oot's Dream]]* while she clung to a porthole until she fulfilled the fifteen minutes [[Crow\|Crow]] set as the point at which the crew could pull her aboard. He was later killed during their voyage into the [[Crimson Sea\|Crimson Sea]] when a wave of [[/wiki/Aether spores#Crimson]] spilled over the deck and sprouted on contact with someone's vomit. He was impaled by many of the spores, was pinned to the outside of the captain's cabin, and bled out quickly. The crew took him down and cast his corpse into the sea before continuing their voyage. His death discomforted his shipmates, and both Tress and [[Salay\|Salay]] felt personally responsible for his death.
+Es calvo, aunque no está en la edad en la que se esperaría eso, y tiene un mentón excepcionalmente débil. Sus piernas parecen demasiado grandes en proporción a su torso, lo que lo hace alto y torpe, especialmente en tierra.[1]
 
+Pakson también es un hombre amable que siempre da las gracias a [[Fortín]] por sus comidas, por muy malas que sean. Se arrepiente de no haber aprendido a tocar un instrumento, ya que siempre le ha gustado la música.[1]
 
+## Historia
 
-https://coppermind.net/wiki/Pakson
+Pakson fue uno de los "[[Dougs]]" que arrastraron por primera vez a [[Trenza]] al *[[Canto del cuervo]]*, donde él y su hermana sirvieron como miembros de la tripulación. Controló regularmente a Trenza tras su huida del *[[Sueño de Oot]]* mientras ella se aferraba a un ojo de buey hasta que llegó a los quince minutos que [[Cuervo]] fijó como punto para que la tripulación pudiese subirla a bordo.[1] Más tarde murió durante su viaje al [[Mar Carmesí\|mar Carmesí]] cuando una oleada de [[Esporas de éter\|esporas carmesí]] se derramó sobre la cubierta y brotó al entrar en contacto con el vómito de alguien. Fue empalado por muchas de las esporas, quedó clavado en el exterior del camarote del capitán y se desangró rápidamente.[2] La tripulación lo bajó y arrojó su cadáver al mar antes de continuar su viaje. Su muerte incomodó a sus compañeros, y tanto Trenza como [[Salay]] se sintieron personalmente responsables de su muerte.[1][3]

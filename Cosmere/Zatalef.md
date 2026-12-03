@@ -1,13 +1,13 @@
-|**Zatalef**|
+---
+url: "https://es.coppermind.net/wiki/Zatalef"
+---
+|**Zatalef **||
 |-|-|
-||
-|**Native to**|[[Akak\|Akak]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/Zatalef.svg]]||
+|**Nativo de **|[[Akak]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-A **zatalef** is a "bat-like cephalopod" native to [[Akak\|Akak]] on Roshar.
-The [[Alethi\|Alethi]] [[/wiki/Glyphs/Index#Zatalef]] for zatalef is relatively recent, as the animal was only discovered by the Alethi during the [[House Kholin\|Kholin]] conquest of the [[Akak Reshi\|Akak Reshi]].
+Un **zatalef** es un «cefalópodo parecido a un murciélago» nativo de [[Akak]], en Roshar.
 
-
-
-https://coppermind.net/wiki/Zatalef
+El [[Glifo\|glifo]] [[Alezi\|alezi]] para "zatalef" es relativamente reciente, ya que el animal fue descubierto por los alezi durante la conquista de [[Akak Reshi]] por la [[Casa Kholin\|casa Kholin]].[1][2]

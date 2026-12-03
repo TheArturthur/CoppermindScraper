@@ -1,15 +1,15 @@
-|**Reesh**|
+---
+url: "https://es.coppermind.net/wiki/Reesh"
+---
+|**Reesh **||
 |-|-|
-|**Died**|Ishi 1172|
-|**Profession**|Member of Kaladin's squad in Amaram's army|
-|**Groups**|Amaram's army, [[Kaladin's squad\|Kaladin's squad]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Ishi 1172[1]|
+|**Oficio **|Miembro del escuadrón de Kaladin en el ejército de Amaram|
+|**Grupo **|Ejército de Amaram, [[Escuadrón de Kaladin]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Reesh** is a soldier in [[Amaram\|Amaram's]] army in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]].
-He fights in the battle against [[Hallaw\|Hallaw]] in which [[Helaran Davar\|Helaran Davar]] is killed by [[Kaladin\|Kaladin]]. Just prior to Kaladin attacking Helaran, Reesh yells at Kaladin to stop, and is unheeded. He is executed by [[Amaram\|Amaram]]--along with [[Hab\|Hab]], [[Alabet\|Alabet]], and [[Coreb\|Coreb]]--after Kaladin gives Coreb Helaran's [[Shardblade\|Shardblade]].
+**Reesh** es un soldado del ejército de [[Amaram]] en [[Alezkar]], [[Roshar]].
 
-
-
-https://coppermind.net/wiki/Reesh
+Lucha en la batalla contra [[Hallaw]] en la que [[Helaran Davar]] es asesinado por [[Kaladin]]. Justo antes de que Kaladin ataque a Helaran, Reesh le grita a este que se detenga, pero no le hace caso.[2] Es ejecutado por [[Amaram]] (junto con [[Hab]], [[Alabet]] y [[Coreb]]) después de que Kaladin le entregue a Coreb la [[Hoja esquirlada\|hoja esquirlada]] de Helaran.[1]

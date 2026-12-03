@@ -1,16 +1,14 @@
-|**Sur**|
+---
+url: "https://es.coppermind.net/wiki/Sur"
+---
+|**Sur **||
 |-|-|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-This article is about a historical nation. For the [[Veden\|Veden]] citizen, see [[Sur Kamar\|Sur Kamar]].
->“* Eleven years of war, and nine out of ten people I once ruled are dead. Do we even have kingdoms to lead any longer? Sur is gone, I'm sure of it.*”
-\- Nohadon to Dalinar[1]
+>“* Once años de guerra, y nueve de cada diez personas a quienes una vez goberné han muerto. ¿Tenemos ya reinos que dirigir? Sur ha desaparecido, estoy seguro. *”
+>\- Nohadon a Dalinar[1]
 
+**Sur** es un reino de [[Roshar]] durante las [[Desolación\|Desolaciones]].[1] [[Nohadon]] le dijo a [[Dalinar]] en una de sus [[Visiones de Dalinar\|visiones]] que Sur había desaparecido casi con toda seguridad de la guerra.
 
-**Sur** is a kingdom on [[Roshar\|Roshar]] during the [[Desolation\|Desolations]]. [[Nohadon\|Nohadon]] said to [[Dalinar\|Dalinar]] in one of his [[Dalinar's visions\|visions]] that Sur had almost certainly vanished from the war.
-Dalinar had never heard of the place.
-
-
-
-https://coppermind.net/wiki/Sur
+Dalinar nunca había oído hablar de aquel lugar.

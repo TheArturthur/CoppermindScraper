@@ -1,24 +1,31 @@
-|**Andrew Nalizar**|
+---
+url: "https://es.coppermind.net/wiki/Andrew_Nalizar"
+aliases:
+  - "Nalizar"
+---
+|**Andrew Nalizar **||
 |-|-|
-|**Powers**|[[Rithmatics\|Rithmatics]]|
-|**Profession**|Professor|
-|**Residence**|[[Armedius Academy\|Armedius Academy]]|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|**Poderes **|[[Rithmática]]|
+|**Oficio **|Professor|
+|**Residencia **|[[Academia Armedius]]|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
 
-**Andrew Nalizar** is a professor of [[Rithmatics\|Rithmatics]] at [[Armedius Academy\|Armedius Academy]].
+**Andrew Nalizar** es un profesor en la [[Academia Armedius]].[1]
 
-## Attributes and Abilities
-He is a very powerful Rithmatist. As an experienced duelist, he draws very fast and prefers simple, offensive-oriented [[/wiki/Rithmatics#Rithmatic Defenses]] and [[Chalklings\|Chalklings]]. His power was originally granted by a [[Shadowblaze\|Shadowblaze]], but after the event in the [[Tower of Nebrask\|Tower of Nebrask]], as he was almost certainly replaced by a [[Forgotten\|Forgotten]], the source of his powers likely were as well.
+## Atributos y habilidades
 
-## History
-Nalizar got his coat three years prior to the events of [[The Rithmatist\|the Rithmatist]]  at [[Maineford Academy\|Maineford Academy]], then spent two years at fighting at [[Nebrask\|Nebrask]] until he came to Armedius Academy. He is considered a hero for his service at Nebrask; he lead the expedition to recover [[William Muns\|William Muns's]] body.
-Shortly after becoming a professor at Armedius Academy, Nalizar challenged Professor [[Fitch\|Fitch]] to a duel. By winning this duel he and Professor Fitch exchanged places in seniority: Nalizar became a tenured professor and Fitch fell back to the lowest rank, tutoring professor.
-He spent much of his time at Armedius researching books on Rithmatics, particularly Rithmatic theory, which was later speculated by [[Joel Saxon\|Joel Saxon]] to be a means of ascertaining humanity's understanding of Rithmatics.
-He was present during the defeat of the [[Scribbler\|Scribbler]], who he claimed to have tracked from Nebrask. He was inadvertently splashed with acid by Joel Saxon and knocked unconscious by one of the Scribbler's [[/wiki/Rithmatics#Line of Revocation]]. He was lauded by as a hero by Joel after the battle.
-Joel talked with Nalizar before the grand melee to apologize for suspecting him. Joel realized that Harding hadn’t attacked Nalizar, and that Nalizar hadn’t seemed suprised that Harding had been in the dormitory that night. Joel saw that Nalizar had the same blackness behind his eyes as Inspector Harding, who was possessed by a [[Forgotten\|Forgotten]], indicating that Nalizar likely is as well. He all but admitted to being one during his conversation with Joel. He convinced Joel that nobody will believe any accusations against him, given Joel's prior retracted accusation and praise following the defeat of the Scribbler.
-During the melee, he was surprised by how well Joel and Melody did and called their performance beautiful. He also said that he would watch them very closely.
+Nalizar es un rithmatista muy poderoso.[1] Al ser un duelista experimentado, dibuja muy deprisa y prefiere [[Rithmática\|defensas]] simples y ofensivas.[1] Sus poderes fueron originalmente otorgados por una [[Llamarada de Sombra]], pero después del evento en la [[Torre de Nebrask]], es casi seguro que fue reemplazado por un [[Olvidado]], así que la fuente de su poder cambió también.[2]
 
+## Historia
 
+Nalizar obtuvo su tabardo tres años antes a los eventos de [[El rithmatista]] en la [[Academia Maineford]], luego pasó dos años luchando en [[Nebrask]] hasta que vino a la Academia Armedius. Es considerado un héroe por su servicio en Nebrask; lideró la expedición para recuperar el cuerpo de [[William Muns]].[3]
 
-https://coppermind.net/wiki/Andrew_Nalizar
+Poco después de convertirse en profesor en la Academia Armedius, Nalizar reta al profesor [[Fitch]] a un duelo.[1] Al ganarlo, él y el profesor Fitch cambian posiciones en rango: Nalizar se convierte en profesor de pleno derecho y Fitch cae al rango más bajo, como profesor auxiliar para dar clases de refuerzo.[4]
+
+Pasa mucho de su tiempo en Armediu investigando libros sobre rithmática, particularmente teoría rithmática, lo que más tarde [[Joel Saxon]] especula tenía el objetivo de determinar el conocimiento de la humanidad sobre rithmática.[2]
+
+Estuvo presente durante la derrota del [[Garabatos]], a quien proclamaba haber perseguido desde Nebrask. Fue esparcido un poco con ácido por Joel Saxon y dejado inconsciente por una de las [[Rithmática\|Líneas de Revocación]].[5] Fue aclamado como héroe por Joel después de la batalla.[2]
+
+Joel habló con Nalizar justo antes de que empezara la gran melé para disculparse de sospechar de él. Joel se da cuenta entonces de que Harding no atacó a Nalizar, y de que Nalizar no parecía sorprendido de que Harding estuviera en los dormitorios esa noche. Joel vió que Nalizar tenía la misma oscuridad en los ojos que había visto en el inspector Harding, quien estaba poseído por un [[Olvidado]], indicando que Nalizar probablemente también lo está. Él pácticamente admite ser uno durante su conversación con Joel. Pero consigue convencer a Joel de que nadie le creerá si le acusa otra vez, dado que fue él mismo el que lo alabó y retiró sus previas acusaciones después de la derrota del Garabatos.[2]
+
+Durante la meté, Nalizar se sorprende de lo bien que luchan Joel y Melody juntos y llamó su actuación preciosa. También dijo que los tendría que vigilar de cerca.[2]

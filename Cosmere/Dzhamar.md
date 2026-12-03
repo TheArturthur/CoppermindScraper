@@ -1,17 +1,24 @@
-|**Dzhamar**|
+---
+url: "https://es.coppermind.net/wiki/Dzhamar"
+aliases:
+  - "De Dzhamar"
+  - "Dzhamariano"
+---
+|**Dzhamar **||
 |-|-|
-|**Ethnicity**|Dzhamarian|
-|**Region**|[[Rose Empire\|Rose Empire]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Etnia **|Dzhamariano|
+|**Región **|[[Imperio Rosa]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Dzhamar** is a swampy region of the [[Rose Empire\|Rose Empire]] on [[Sel\|Sel]]. It borders the mountains of [[Mulla'dil\|Mulla'dil]].
-Dzhamarians are very pale with milky-white (nearly translucent) skin, white hair, and red eyes. Their movements are somehow unnatural, and their appearance tends to give them an ageless quality to outsiders.
-Dzhamar is the homeland of [[Bloodsealing\|Bloodsealing]]. Their magic is generally regarded as sinister by other nations, but the [[Grand\|Grands]] are not above hiring them.
-Dzhamar was presumably once an independent nation, and it maintains a unique cultural identity as a constituent country of the empire. There is an intense hatred between the Dzhamarians and their neighbors, the [[Mulla'dil\|Strikers]].
+**Dzhamar** es una región pantanosa del [[Imperio Rosa]] en [[Sel]]. Limita con las montañas de [[Mulla'dil]].[1]
 
-## Notable Residents
-[[Weedfingers\|Weedfingers]]
+Los dzhamarianos son muy pálidos, de piel blanca como la leche (casi translúcida), pelo blanco y ojos rojos. Sus movimientos son en cierto modo antinaturales, y su aspecto tiende a conferirles una apariencia atemporal para los forasteros.[2][3]
 
+Dzhamar es la patria del [[Sellado de sangre\|sellado de sangre]].[1] Las demás naciones suelen considerar siniestra su magia, pero los [[Grande\|grandes]] no dudan en contratarlos.[2]
 
-https://coppermind.net/wiki/Dzhamar
+Se supone que Dzhamar fue una vez una nación independiente, y mantiene una identidad cultural única como país constituyente del imperio. Existe un odio intenso entre los dzhamarianos y sus vecinos, los [[Mulla'dil\|arietes]].[1]
+
+## Residentes destacados
+
+- [[Dedos de Hierba]]

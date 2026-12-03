@@ -1,29 +1,26 @@
-|**Dulsing**|
+---
+url: "https://es.coppermind.net/wiki/Dulsing"
+---
+|**Dulsing **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Dulsing** is a small settlement at the edge of the [[Elendel Basin\|Elendel Basin]] on [[Scadrial\|Scadrial]], roughly 50 miles (80km) northeast of [[New Seran\|New Seran]].
+**Dulsing** es un pequeño asentamiento en el borde de la [[Cuenca de Elendel]] en [[Scadrial]], a unos 80 kilómetros al noreste de [[Nueva Seran]].[1]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Dulsing es una remota aldea agrícola, aislada de todo.[1] Se encuentra al pie de la [[Cordillera de Seran]] y está lo suficientemente cerca de un terreno elevado como para que haya una pequeña cascada a la que se le ha instalado una turbina para suministrar electricidad.[2]
 
+## Historia
 
-## Geography
-Dulsing is a remote farming village, isolated from everything. The village is at the foot of the [[Seran Range\|Seran Range]] and is close enough to high ground that it contains a small waterfall which has been fitted with a turbine to provide electricity.
+Dulsing fue en su día escenario de un caso histórico sobre derechos de agua que [[Marasi]] leyó en uno de sus libros de texto.[1]
 
-## History
-Dulsing was once the site of a landmark water rights case that [[Marasi\|Marasi]] read about in one of her textbooks.
-Around the year 342 [[Catacendre\|PC]], the [[Southern Scadrian\|Southern Scadrian]] airship *[[Brunstell\|Brunstell]]* was searching nearby mountains for the [[Sovereign's temple\|Sovereign's temple]] when it ran into bad weather and crashed in Dulsing, killing some of its crewmembers. The villagers were initially helpful to the remaining crew, but the [[Set\|Set]] soon arrived, imprisoned the Southerners, and took over the area. The Set subsequently tore down most of the existing buildings in the village, replacing them with a heavily guarded walled compound, including a large hangar wherein they performed research on various Southern Scadrian items including the *Brunstell*, [[Ettmetal\|ettmetal]], and [[Unsealed metalminds\|unsealed metalminds]]. Professor [[Irich\|Irich]] led the research team, and hoped to make the Set so powerful that they would rule the entire [[Elendel Basin\|Elendel Basin]]. Meanwhile, the surviving crew of the *Brunstell* were presumably tortured into revealing the supposed location of the temple and the [[Bands of Mourning\|Bands of Mourning]], and most of them (including [[Jordis\|Jordis]]) were later taken into the mountains near the temple site where they nearly froze to death.
-After [[Kelesina Shores\|Kelesina Shores]] had one of ReLuur's [[Hemalurgic\|Hemalurgic]] spikes removed, [[Templeton Fig\|Templeton Fig]] sent the spike to the research center in Dulsing. [[Wayne\|Wayne]] later scared Fig into revealing this location, while [[Wax\|Wax]] also learned that the Set was working on a large building project. The team headed to Dulsing and discovered the Set's compound; [[MeLaan\|MeLaan]] and [[Marasi\|Marasi]] found the spike as well as a [[Primer cube\|primer cube]] and [[Allik Neverfar\|Allik Neverfar]]. Wax also found [[Telsin Ladrian\|Telsin Ladrian]], and the group escaped on the shuttle *[[Wilg\|Wilg]]*. The *Brunstell* remained in the Set's possession in Dulsing.
+Hacia el año 342 [[Catacendro\|PC]], la aeronave [[Scadrial del sur\|scadriana del sur]] buscaba en las montañas cercanas el [[Templo del Soberano]] cuando se encontró con mal tiempo y se estrelló en Dulsing, provocando la muerte de algunos de sus tripulantes.[1] Los habitantes de la aldea ayudaron al principio a la tripulación restante, pero [[El Grupo\|el Grupo]] no tardó en llegar, encarceló a los sureños y se apoderó de la zona.[1] Posteriormente, derribaron la mayoría de los edificios existentes en la aldea y los sustituyeron por un complejo amurallado fuertemente custodiado, que incluía un gran hangar en el que realizaban investigaciones sobre diversos objetos scadrianos del sur, como el *Brunstell*, el [[Ettmetal\|ettmetal]] y las [[Mente de metal liberada\|mentes de metal liberadas]].[2] El profesor [[Irich]] dirigía el equipo de investigación, y esperaba hacer que el Grupo fuera tan poderoso que gobernara toda la [[Cuenca de Elendel]].[3][4] Mientras tanto, la tripulación superviviente del *Brunstell* fue presuntamente torturada para que revelara la supuesta ubicación del templo y de los [[Brazales de Duelo (in-world)\|Brazales de Duelo]],[5] y la mayoría de ellos (incluyendo a [[Jordis]]) fueron llevados más tarde a las montañas cercanas al lugar del templo, donde casi murieron congelados.[6]
 
-## Trivia
-Dulsing is not shown on the Elendel Basin maps in *[[The Alloy of Law\|The Alloy of Law]]* and *[[Shadows of Self\|Shadows of Self]]*. It appears on the map in *[[The Bands of Mourning\|The Bands of Mourning]]*, and its location has been added in [[Nazh\|Nazh's]] handwriting.
+Después de que [[Kelesina Shores]] hiciera retirar uno de los clavos [[Hemalúrgico\|hemalúrgicos]] de ReLuur,[2] [[Templeton Fig]] envió el clavo al centro de investigación de Dulsing.[1] Más tarde, [[Wayne]] asustó a Fig para que revelara esta ubicación, mientras que [[Wax]] también se enteró de que el Grupo estaba trabajando en un gran proyecto de construcción.[1] El equipo se dirigió a Dulsing y descubrió el recinto del Grupo; [[MeLaan]] y [[Marasi]] encontraron el clavo, así como un [[Cubo básico\|cubo básico]] y a [[Allik Nuncalejos]].[4] Wax también encontró a [[Telsin Ladrian]], y el grupo escapó en la cápsula *[[Wilg]]*.[7][5] El *Brunstell* quedó en posesión del Grupo en Dulsing.[8]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Dulsing
+- Dulsing no aparece en los mapas de la Cuenca de Elendel en *[[Aleación de ley]]* y *[[Sombras de identidad]]*. Aparece en el mapa de *[[Brazales de Duelo (libro)\|Brazales de Duelo]]*, y se ha añadido su ubicación con la letra de [[Nazh]].

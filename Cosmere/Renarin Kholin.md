@@ -1,303 +1,311 @@
-|**Renarin Kholin**|
+---
+url: "https://es.coppermind.net/wiki/Renarin_Kholin"
+aliases:
+  - "Renarin"
+---
+|**Renarin Kholin **||
 |-|-|
-||
-|**[[House Kholin\|House Kholin]]**|
-|**Parents**|[[Dalinar\|Dalinar]], [[Evi\|Evi]]|
-|**Siblings**|[[Adolin\|Adolin]]|
-|**Relatives**|[[Gavilar\|Gavilar]], [[Jasnah\|Jasnah]], [[Elhokar\|Elhokar]], [[Navani\|Navani]], [[Toh\|Toh]], [[Gavinor\|Gavinor]]|
-|**Ancestors**|[[Dalinar's father\|Grandfather]], [[Sadees\|Sadees]]|
-|**Born**|1154|
-|**Abilities**|[[Order of Truthwatchers\|Truthwatcher]], [[Shardbearer\|Shardbearer]]|
-|**Bonded With**|[[Glys\|Glys]]|
-|**Titles**|Prince of [[House Kholin\|House Kholin]], Son of Thorns|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] [[Bridge Four\|Bridge Four]], Kholin army|
-|**Residence**|[[Kholinar\|Kholinar]] , [[/wiki/Shattered Plains#Warcamps]] , [[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Renarin_by_Elisgardor.jpg]]||
+|**[[Casa Kholin]] **||
+|**Padres **|[[Dalinar]], [[Evi]]|
+|**Hermanos **|[[Adolin]]|
+|**Parientes **|[[Gavilar]], [[Jasnah]], [[Elhokar]], [[Navani]], [[Toh]], [[Gavinor]]|
+|**Ancestros **|[[Padre de Dalinar\|Abuelo]], [[Sadees]]|
+|**Nacido en **|1154[1]|
+|**Capacidades **|[[Orden de los Vigilantes de la Verdad\|Vigilante de la Verdad]], [[Portador de esquirlada]]|
+|**Vinculado con **|[[Glys]]|
+|**Títulos **|Príncipe de la [[Casa Kholin\|casa Kholin]], Hijo de Espinas[2]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Vigilantes de la Verdad\|Vigilante de la Verdad]]) [[Puente Cuatro]]🐱︎, Ejército de Kholin|
+|**Residencia **|[[Kholinar]]🐱︎ (antiguamente), [[Las Llanuras Quebradas\|Los campamentos de guerra alezi]]🐱︎ (antiguamente), [[Urithiru]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*I am not the first hero’s son to be born without any talent for warfare. The others all got along. So shall I.*”
-\-Renarin Kholin[3]
+>“*No soy el primer hijo de héroe que nace sin ningún talento para la guerra. Los demás lo llevaron bien. Yo también lo haré. *”
+>\- Renarin Kholin[3]
 
+**Renarin Kholin** es un [[Ojos claros\|ojos claros]] príncipe de la casa [[Alezi\|alezi]] [[Casa Kholin\|Kholin]] en [[Roshar]]. Es, aparentemente, un [[Vigilante de la Verdad]], y está vinculado al [[Brumaspren\|brumaspren]] corrupto, [[Glys]].[4] Es el primer Vigilante de la Verdad corrupto/iluminado.[5] Es el segundo hijo de [[Dalinar]] y [[Evi]], y el hermano menor de [[Adolin]]. Esto lo convierte en sobrino de [[Gavilar]] y [[Navani]] y primo de [[Elhokar]] y [[Jasnah]]. Desde la abdicación de Dalinar, es el primero en la línea de sucesión de Adolin como [[Alto príncipe\|alto príncipe]] del [[Principado Kholin\|principado Kholin]].[6][7]
 
-**Renarin Kholin** is a [[Lighteyes\|lighteyed]] prince of the [[Alethkar\|Alethi]] [[House Kholin\|House Kholin]] on [[Roshar\|Roshar]]. He is ostensibly a [[Truthwatcher\|Truthwatcher]], and is bonded to the corrupted [[Mistspren\|mistspren]], [[Glys\|Glys]]. He is the first corrupted/enlightened Truthwatcher. He is the second son of [[Dalinar\|Dalinar]] and [[Evi\|Evi]], and the younger brother of [[Adolin\|Adolin]]. This makes him the nephew to [[Gavilar\|Gavilar]] and [[Navani\|Navani]] and cousin to [[Elhokar\|Elhokar]] and [[Jasnah\|Jasnah]]. Since Dalinar's abdication, he is first in line to succeed Adolin as [[Highprince\|highprince]] of the [[Kholin princedom\|Kholin princedom]].
+## Apariencia y personalidad
 
-## Contents
+![[attachments/236px-Renarin_by_Jessi_Ochse.jpg|]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+### Apariencia
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+Para ver más imágenes, véase /Galería.
 
+Renarin tiene ojos color zafiro,[8] y sus extremidades y dedos delgados le dan el aspecto de alguien que nunca ha realizado trabajos manuales ni ha luchado en una batalla.[9] Tiene el pelo mayoritariamente negro con algunos mechones rubios mezclados.[10] También se distingue por llevar gafas, aunque finalmente deja de llevarlas después de que la [[Luz tormentosa\|luz tormentosa]] le cure la vista.[4] Como todos los oficiales del ejército Kholin, Renarin lleva su uniforme cuando está en público, aunque debido a su debilidad física, nunca ha visto la batalla.[11] Después de unirse al [[Puente Cuatro]], suele llevar un uniforme del Puente Cuatro en su lugar.[12]
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+### Personalidad
 
-2. [[#Shards]] 
-2. [[#Surgebinding]] 
-2. [[#Other Abilities]] 
+Renarin tiene una voz suave y reflexiva, y suele hacer pausas y considerar las respuestas antes de hablar.[13] Esto puede hacer que ocasionalmente parezca calculador o desconcertante para quienes conversan con él, aunque quienes lo conocen de verdad saben que no es así.
 
-2. [[#Future Sight]] 
+Tiene la costumbre de juguetear cuando está nervioso, estresado o ansioso, como una forma de calmarse. Esta inquietud se manifiesta principalmente en acciones motoras repetitivas con pequeños objetos que lleva consigo, sobre todo una cajita[14] y una cadena heredada de su madre.[15]
 
+No le gusta que lo toquen de repente o sin avisar.[13] Renarin rara vez sonríe, sólo lo hace cuando está relajado y entre amigos.[13] No es conflictivo, e intenta evitar las burlas de [[Sagaz]] guardando silencio. A menudo intenta evitar que Adolin inicie peleas.[1][16] También tiende a evitar el contacto visual cuando habla con la gente.[10]
 
+Renarin se encuentra en el espectro autista,[17] lo que se refleja en los comportamientos antes mencionados, y también sufre de ansiedad.[18]
 
+A pesar de su personalidad reservada, Renarin tiene valor y quiere ser útil, incluso en situaciones en las que carece de experiencia o formación.[16] Renarin valora la vida de su familia por encima de la suya propia, y está dispuesto a ponerse en gran peligro si eso puede ayudar a la gente que quiere.[12]
 
-3 History. [[#History]] 
+Renarin tiene una vena inquisitiva, especialmente en lo que respecta a los [[Fabrial\|fabriales]].[19] A menudo inspecciona los fabriales a su alrededor y hace preguntas sobre su funcionamiento. A pesar de esto, no está interesado en unirse al [[Vorinismo\|fervor]] para convertirse en [[Artifabriano\|ingeniero]].[20] Le gusta estar bien informado sobre temas concretos, y habla de ellos si se lo preguntan. Está bien versado en los diferentes [[Roshar\|vinos]] de Roshar.[21] Su deseo de instruirse y profundizar en sus pasiones lo lleva incluso a aprender a leer y escribir, a pesar de lo que la sociedad dice sobre los hombres y la alfabetización. Esto demuestra que, aunque se siente herido por el ostracismo social por ser diferente, está dispuesto a abandonar los roles tradicionales de género en favor de sus intereses.[22]
 
-3. [[#Early Life .281154-1167.29]] 
-3. [[#War of Reckoning .281167-1174.29]] 
+Tiende a sentirse profundamente afectado por las burlas de los demás, pero debido a su naturaleza no conflictiva le resulta difícil defenderse. Esto puede verse en las burlas que recibe por no encajar en el ideal tradicional de masculinidad (según los preceptos vorin), debido a sus pasiones consideradas "femeninas", como los fabriales y la alfabetización.[15][22] Odia su naturaleza de Vigilante de la Verdad iluminado, y desearía ser como los demás Radiantes. Mantiene sus verdaderas habilidades en secreto porque cree que, debido al prejuicio cultural contra la visión del futuro, estaría marginado y se desconfiaría de él si la gente supiera lo que es capaz de hacer.[13] Esto demuestra que le preocupa mucho la opinión que los demás tienen de él, y que siente que no puede mostrarse tal como es sin enfrentarse al rechazo social. Esto se manifiesta en un malestar constante y una ansiedad generalizada en contextos sociales, y es lo que lo llevó a desarrollar una relación tan estrecha con el Puente Cuatro y a sentirse tan seguro como se siente con ellos, ya que es uno de los únicos lugares en los que siente que puede ser él mismo.[13] Pero incluso allí, tardó mucho tiempo en llegar a sentirse aceptado, ya que al principio pensaba que no encajaba por ser demasiado diferente del resto de la cuadrilla.[23]
 
-3. [[#Kholin and Sadeas]] 
-3. [[#Radiant]] 
+Renarin es gay,[24] aunque tiende a ocultarlo a los demás. Se muestra incómodo e incluso ofendido ante la idea de haber mantenido relaciones sexuales con una mujer, y se apresura a desmentir como falsas las afirmaciones de Sagaz al respecto.[1]
 
+![[attachments/300px-Renarin_and_child.jpg|Renarin usando la <<Iluminación\|iluminación>>]] 
 
-3. [[#Urithiru and Thaylen City .281174.29]] 
+## Atributos y habilidades
 
-3. [[#The Midnight Mother]] 
-3. [[#Scholar]] 
-3. [[#Thaylen City]] 
-3. [[#Battle of Thaylen Field]] 
+>“*No creo que sea un Radiante, Jasnah. No sé qué soy. *”
+>\- Renarin[25]
 
+Renarin padece una "debilidad sanguínea" (epilepsia), que le impide participar en actividades de gran esfuerzo físico, incluido el combate. La debilidad le afecta en episodios durante los cuales se pone pálido y sus miembros se debilitan, hasta el punto de temblar o incluso colapsar.[19] Kaladin cree que son síntomas de crisis mioclónicas.[26] Tras convertirse en Radiante, sus habilidades curan su epilepsia y deja de sufrir ataques ordinarios. Sin embargo, su vínculo le hace tener otro tipo de ataques en su lugar: las visiones del futuro.[13]
 
-3. [[#The War Continues .281175.29]] 
+### Esquirladas
 
-3. [[#Evacuating Hearthstone]] 
-3. [[#War in Emul]] 
+Después de entregar su [[Espada esquirlada\|espada esquirlada]] a [[Torol Sadeas]] a cambio de los [[Cuadrilla del puente\|hombres de los puentes]], Dalinar le da su [[Armadura esquirlada\|armadura esquirlada]] a Renarin,[6] y más tarde Adolin le da la hoja esquirlada que gana en su duelo con [[Salinor Eved]].[27] [[Zahel]] lo instruye en el uso adecuado de sus esquirlas. Renarin también se entrena como miembro del Puente Cuatro bajo el liderazgo de Kaladin, aunque no está claro si se entrena con lanza ni si llega a portar una. Renarin utiliza la hoja esquirlada que le dio Adolin sólo bajo gran presión o cuando se lo piden directamente, porque, como manifestación de su [[Vínculo Nahel\|vínculo Nahel]], oye los gritos del spren muerto de la espada cada vez que la sostiene. Después de la [[Batalla de Narak\|batalla de Narak]], devuelve la hoja esquirlada que le dio Adolin, ya que aprende a manifestar a Glys como hoja esquirlada y puede utilizarlo en su lugar.[28]
 
+![[attachments/270px-Renarin_by_Gar_leyva.jpeg|Renarin con <<Glys\|Glys>>]] 
 
-3. [[#Spiritual Realm .281175.29]] 
-3. [[#Night of Sorrows .281175-.29]] 
+### Potenciación
 
+>“*Renarin no podia hacerlo. Solo podia invocar luces, que a veces hacían cosas extrañas, antinaturales… *”
+>\- Navani sobre la Iluminación de Renarin[29]
 
-4 Relationships. [[#Relationships]] 
+Renarin es un [[Potenciación\|potenciador]] y miembro de los [[Caballeros Radiantes]]. Afirma ser un [[Vigilante de la Verdad]], vinculado a un [[Brumaspren\|brumaspren]] corrupto llamado [[Glys]],[4] pero no es un verdadero miembro de la orden debido a la corrupción de su spren.[30] Renarin se vinculó a Glys en algún momento antes del duelo final, en desventaja, de Adolin.[31] Debido a la naturaleza corrupta de Glys, los juramentos de Renarin son diferentes a los habituales en los Vigilantes de la Verdad.[32]
 
-4. [[#Adolin]] 
-4. [[#Dalinar]] 
-4. [[#Evi]] 
-4. [[#Bridge Four]] 
-4. [[#Rlain]] 
+Como Vigilante de la Verdad tendría acceso a las [[Potenciación\|Potencias]] de [[Progresión]] e [[Iluminación]], sin embargo, el uso que hace Renarin de esta última potencia es notablemente diferente. Mientras que los Vigilantes de la Verdad pueden usar la Iluminación para crear ilusiones de la misma manera que un [[Tejedor de luz]], Renarin sólo puede invocar luces. Estas actúan a veces de forma extraña y antinatural.[29] Sin embargo, la corrupción de [[Glys]] no ha impedido a Renarin utilizar la Progresión para curarse a sí mismo y a otros, como pueden hacer otros Vigilantes de la Verdad.[33][34] Renarin no puede curar las heridas de otras personas si ha pasado demasiado tiempo y la persona ha interiorizado y aceptado completamente su lesión..[35][36][37]
 
+### Otras habilidades
 
-5 Quotes. [[#Quotes]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+El vínculo de Renarin con Glys le ha otorgado varias habilidades que difieren de las que poseería un Vigilante de la Verdad ordinario. No está claro si estas habilidades son una versión modificada de la Potenciación, una [[Potenciación del Vacío]] estándar o una combinación de ambas.[38][39]
 
+Es capaz de utilizar una Potencia mediante luz tormentosa para desterrar la fuerza vital y animadora de un [[Tronador\|tronador]].[40] También puede mostrar a una persona una versión alternativa de sí misma, en un efecto similar al del [[Oro\|oro]] o el [[Malatium\|malatium]] [[Alomancia\|alománticos]]. Esto se manifiesta como una imagen ilusoria del yo alternativo del objetivo, envuelta en una nube de luz blanca brillante.[41]
 
-## Appearance and Personality
- 
-### Appearance
-For more images, see [[Renarin Kholin/Gallery\|/Gallery]].
-Renarin has sapphire eyes and his slender limbs and fingers give him the appearance of someone who has never done manual labor or fought in battle. He has mostly black hair with some blond hair mixed in. He is also distinct in that he wears spectacles, though he eventually stops wearing them after [[Stormlight\|Stormlight]] heals his eyesight. Like all officers in the Kholin army, Renarin wears his uniform while out in public, though because of his physical weakness, it has never seen battle. After he joins [[Bridge Four\|Bridge Four]] he usually wears a Bridge Four uniform instead.
+![[attachments/241px-Visions_of_the_Future.jpg|Renarin viendo el futuro]] 
 
-### Personality
-Renarin is soft-spoken and thoughtful, and tends to pause and consider responses before speaking up. This can occasionally make him seem calculating or unnerving to those with whom he speaks, though those close to him know him to be otherwise.  
-He has a tendency to fidget when nervous, stressed, or anxious as a way to calm himself down. This fidgeting primarily manifests as repeated motor actions with small objects he carries around with him. Most notably, a small box, and a chain inherited from his mother.
-He does not like when people touch him quickly or unexpectedly. Renarin rarely smiles, only doing so when he is relaxed and among friends. He is non-confrontational, and attempts to avoid [[Wit\|Wit's]] mockery through silence. He often attempts to keep Adolin from starting fights. He also tends to avoid eye contact when talking to people.
-Renarin is on the , which is reflected in the aforementioned behaviors, and also suffers from .
-Despite his subdued personality, Renarin has courage and wants to be useful, even in situations where he does not have experience or extensive training. Renarin values the lives of his family over his own, and is willing to put himself in great danger if it might help the people he loves.
-Renarin has an inquisitive streak, especially in regards to [[Fabrial\|fabrials]]. He often inspects fabrials around him and asks questions about their functions. Despite this, he is not interested in joining the [[Ardent\|ardentia]] to become an [[Artifabrian\|engineer]]. He enjoys being knowledgeable upon specific subjects, and will speak about them if asked. He is well versed in the different [[/wiki/Roshar#Wines]] of Roshar. His desire to learn and further look into his passions even lead him to learn how to read and write, despite what society says about men and literacy. This shows that, while he is hurt by societal ostraication for being different, he is willing to oust off traditional gender roles for the sake of his passions.
-He tends to be deeply affected by the mockery of others, but due to his non-confrontational nature he finds it difficult to stand up for himself. This can be seen in the mockery he faces for not being traditionally masculine (according to Vorin ideals), due to his "feminine" passions, such as Fabrials and literacy. He hates his nature as an Enlightened Truthwatcher, and wishes that he could be like the other ordinary Radiants. He keeps his true abilities secret from others because he believes that, due to the cultural bias against seeing the future, he would be cast out and distrusted if people knew what he is able to do. This shows that he cares deeply about the way that others think of him, and feels that he can't truly be himself without facing ostracization by society. This manifests as a general discomfort and anxiety in society that follows him around, and it is what led him to develop such a close relationship with Bridge Four and feel as safe as he does with them, as it is one of the only places he feels he can be himself. But even then, it took a long time for him to finally feel that he belonged, as he initially felt as if he didn't belong due to being too different from the rest of the crew.
-Renarin is gay, though tends to hide this from others. He seems to get offended at and embarrassed over the prospect of him having sex with a woman, being quick to dismiss Wit's claims that he has as lies.
+#### Visión del futuro
 
-  Renarin using <<Illumination\|Illumination>>
-## Attributes and Abilities
->“*I don't think I’m a Radiant, Jasnah. I don’t know what I am.*”
-\-Renarin[25]
+>“*¿Qué me pasa? ¿Por qué veo estas cosas? Creía que estaba hacienda algo bien, con Glys, pero no sé por qué, todo está mal… *”
+>\- Renarin a Jasnah[42]
 
+El más notable de estos poderes especiales es su capacidad para ver visiones del futuro. Esta habilidad es la que lo lleva a escribir mensajes en [[Glifo\|glifos]] y números con la cuenta atrás para la llegada de la [[Tormenta eterna\|tormenta eterna]].[43][44] Debido a que está viendo el futuro, una acción explícitamente prohibida por la iglesia vorin por los lazos con los Portadores del Vacío, Renarin cree al principio estar maldito por el Todopoderoso.[43]
 
-Renarin has a "blood weakness" (epilepsy), which prevents him participating in activities of great physical stress, including combat. The weakness affects him in episodes, during which he grows pale and his limbs go weak, to the point of trembling or possible collapse. Kaladin believes that these are symptoms of . After becoming Radiant his abilities cure his epilepsy and he no longer has ordinary seizures. However, his bond causes him to have a different type of fit, the visions of the future, instead.
+Las visiones son el resultado de la corrupción de [[Glys]] por parte de [[Sja-anat]], antes de la formación de su [[Vínculo Nahel\|vínculo Radiante]]. Esto cambió la apariencia de Glys de la típica forma de mancha de luz a la de un copo de nieve rojo,[45] y posiblemente ha permitido a [[Odium]] influir en su vínculo de forma sutil.[13]
 
-### Shards
-After giving his [[Shardblade\|Shardblade]] to [[Torol Sadeas\|Torol Sadeas]] in exchange for the [[Bridgemen\|bridgemen]], Dalinar gives his [[Shardplate\|Shardplate]] to Renarin, and Adolin later gives him the Shardblade he wins in his duel with [[Salinor Eved\|Salinor Eved]]. [[Zahel\|Zahel]] trains him how to use his Shards properly. Renarin also trains as a member of Bridge Four under Kaladin's leadership, though it is unclear if he is trained with or carries a spear. Renarin uses the Shardblade Adolin gave him only under great duress or when asked directly, because, as a manifestation of his [[Nahel bond\|Nahel bond]], he hears the screams of the Blade's dead spren whenever he holds it. After the [[Battle of Narak\|Battle of Narak]], he returns the Shardblade Adolin gave him, as he learns to manifest Glys as a Shardblade and can use him instead.
+Las visiones de Renarin se manifiestan como ataques que le sobrevienen contra su voluntad. Mientras que los ataques golpean a Renarin de forma involuntaria, Glys es capaz de capturar y grabar una visión cuando le sucede, lo que le permite volver a invocarla de nuevo cuando quiera. Mantener la visión reconstruida requiere luz tormentosa y esfuerzo por parte de Glys. Esto limita la cantidad de tiempo que se puede invocar la visión, ya que Glys se fatiga.[13]
 
-  Renarin with <<Glys\|Glys>>
-### Surgebinding
->“*Renarin couldn't do that. He could only summon lights, and they did strange, unnatural things sometimes.…*”
-\-Navani on Renarin's Illumination[29]
+>“*Lo que yo veo interfiere con la capacidad de Odium. Dado que percibo posibilidades en el futuro, mi conocimiento cambia lo que hare. Por tanto, su capacidad de ver mi future esta emborronada. Cualquiera a quien tenga cerca será difícil de interpreter para él."*”
+>\- Renarin a Dalinar[13]
 
+Las visiones comienzan con un cristal oscuro que cubre el suelo bajo sus pies. Una luz fantasmal brilla detrás del cristal y, si Renarin lo pisa, hace que una luz roja lo atraviese. Después de extenderse por el suelo, el cristal se resquebraja y adquiere la forma de lo que se está representando, y después cambia de color. Este estado final es comparable al de una vidriera.[13] A veces las imágenes están remarcadas con números y palabras.[40] Otras personas no pueden ver este cristal.[13]
 
-Renarin is a [[Surgebinder\|Surgebinder]] and member of the [[Knights Radiant\|Knights Radiant]]. He claims to be a [[Truthwatcher\|Truthwatcher]], bonded to a corrupted [[Mistspren\|mistspren]] named [[Glys\|Glys]], but is not a true member of that order due to the corruption of his spren. Renarin bonded Glys at some point before Adolin's final, disadvantaged, duel. Due to the corrupted nature of Glys, Renarin's oaths are different than the standard Truthwatcher oaths.
-As a Truthwatcher he would have access to the [[Surge\|Surges]] of [[Progression\|Progression]] and [[Illumination\|Illumination]], however, his use of the latter surge is markedly different. Where standard Truthwatchers can use Illumination to create illusions in much the same way as a [[Order of Lightweavers\|Lightweaver]], Renarin can only summon lights. These lights sometimes act in strange and unnatural ways. However, [[Glys\|Glys's]] corruption has not barred Renarin from using Progression to heal himself and others like other Truthwatchers can. Renarin is not able to heal other people's wounds if too much time has passed and the person has fully internalized and accepted their injury.
+Estas visiones pueden mostrar tanto eventos pasados como futuros, incluso de situaciones en las que Renarin no estaría presente en el momento en que el evento representado sucede.[46] Sin embargo, las imágenes del futuro muestran únicamente posibles desenlaces,[13] por lo que no siempre son precisas, y lo que realmente sucede puede diferir de lo que Renarin ve.[42] Según Glys, las visiones no provienen específicamente de Odium, pero como sus poderes provienen de él, es posible que sus deseos influyan en lo que las visiones muestran.[13]
 
-### Other Abilities
-Renarin's bond with Glys has granted him several abilities that are different from the abilities an ordinary Truthwatcher would possess. It is not clear if these abilities are a modified version of Surgebinding, simply standard [[Voidbinding\|Voidbinding]], or some combination of the two.
-He is able to use a surge of Stormlight to banish the life and animating force out from a [[Thunderclast\|Thunderclast]]. He is able to show a person an alternate version of themselves, similar to the effect of [[Allomancy\|Allomantic]] [[Gold\|gold]] or [[Malatium\|malatium]]. This manifests as an illusory image of the target's alternate self standing within a cloud of bright white light.
+El hecho de que Renarin vea el futuro lo convierte en un punto negro dentro de la visión futura de Odium.[7][47] Esto se debe a que esta capacidad de Renarin provoca un conflicto en la [[Fortuna]] similar a la forma en que el [[Electrum\|electrum]] [[Alomancia\|alomántico]] y el [[Atium\|atium]] interactúan entre sí.[48][49] Este efecto también afecta a otras personas cuyas acciones se ven influenciadas por la visión futura de Renarin al ser informados, como Dalinar y [[Szeth]].[47][10] Este efecto se manifiesta en las visiones de Renarin como una negrura a lo largo de los bordes de la ventana.[13]
 
-  Renarin seeing the future
-#### Future Sight
->“*What's wrong with me? Why do I see these things? I thought I was doing something right, with Glys but somehow, it’s all wrong.*”
-\-Renarin to Jasnah[42]
+## Historia
 
+![[attachments/200px-Small_Bottle_by_ToastSamurai.png|Un Renarin joven intentando ayudar a su <<Dalinar\|padre>> borracho]] 
 
-The most notable of these special powers is his ability to see visions of the future. This ability is what causes him to write [[Glyph\|glyph]] messages and numbers counting down to the arrival of the [[Everstorm\|Everstorm]]. Because he is seeing the future, an action explicitly forbidden by the Vorin church for ties with the Voidbringers, Renarin initially believes himself to be cursed by the Almighty.
-The visions are the result of [[Glys\|Glys's]] corruption by [[Sja-anat\|Sja-anat]] prior to the formation of their [[Nahel bond\|Radiant bond]]. This changed Glys's appearance from the typical light-spot shape to that of a red snowflake, and has possibly enabled [[Odium\|Odium]] to influence their bond in small ways.
-Renarin's visions manifest as fits that come upon him against his will. While the fits strike Renarin involuntarily, Glys is able to capture and record a vision as it comes upon him, allowing him to re-summon it whenever he wants. Maintaining the reconstructed vision requires Stormlight and effort from Glys. This limits the amount of time the vision can be summoned for, since Glys will become fatigued.
+### Vida temprana (1154-1167)
 
->“*What I see interferes with Odium’s ability. Because I can see possibilities of the future, my knowledge changes what I will do. Therefore, his ability to see my future is obscured. Anyone close to me is difficult for him to read."*”
-\-Renarin to Dalinar[13]
+Renarin creció con su familia en [[Kholinar]] como segundo hijo del alto príncipe. Nació mientras su padre, Dalinar, estaba de viaje en una campaña militar contra los [[Veden\|veden]]. [[Evi]] pidió un nombre a Dalinar a través de una petición por [[Vinculacañas\|vinculacañas]], pero no recibió respuesta, por lo que nombró a su hijo ella misma. Renarin era una combinación del nombre rirano *Re*, y las palabras alezi *Nar* ("como") e *In* ("nacer de"), que ella interpretaba como “Re, nacido de Dalinar”.[50] Cuando Dalinar se enteró de esto, no le gustó el nombre, interpretándolo como "parecido a uno que nació para sí mismo".[50]  Curiosamente, la traducción de Evi resultó similar al título que Sja-Anat le dio, "Hijo de Espinas".[2]
 
-The visions begin with dark glass covering the ground beneath his feet. A phantom light shines from behind the glass and if Renarin steps upon the glass it causes a red light to pulse through. After spreading across the ground the glass cracks into the shape of what is being depicted, and afterwards changes colors to match. This final state is comparable to a stained-glass window. Sometimes the images are underlined with numbers and words. Other people are not able to see this glass.
-These visions can show both past and future events, even of situations where Renarin would not be present at the time the event depicted happens. However, the images of the future are merely showing possible future outcomes, and therefore they are not always accurate, and what actually happens can diverge from what Renarin sees. According to Glys the visions are not coming specifically from Odium, but since their powers come from him it is possible that his desires influence what the visions will show.
-Renarin's future sight causes him to be a black spot in Odium's future sight. This is due to the fact that Renarin's ability to see the future causes a conflict in [[Fortune\|Fortune]] similar to the way [[Allomancy\|Allomantic]] [[Electrum\|electrum]] and [[Atium\|atium]] interact with each other. This effect also spreads to other people who can be affected by Renarin's future sight informed actions, such as Dalinar and [[Szeth\|Szeth]]. This effect manifests in Renarin's visions as a blackness along the edges of the window.
+Renarin está ligeramente dentro del espectro autista,[17], y de pequeño desarrolló una "debilidad sanguínea", la epilepsia.[26] Esta condición lo incapacitaba para el combate, a diferencia de su hermano, que había sido entrenado con la espada desde los seis años.[51] Su madre le contó el [[Mito de Parasaphi y Nadris\|mito de Parasaphi y Nadris]] cuando era joven.[52]
 
-## History
-  Young Renarin trying to help his drunken <<Dalinar\|father>>
-### Early Life (1154-1167)
-Renarin grew up with his family in [[Kholinar\|Kholinar]] as the second son of the highprince. He was born while his father, Dalinar, was away on a military campaign against the [[Veden\|Vedens]]. [[Evi\|Evi]] asked Dalinar via [[Spanreed\|spanreed]] request for a name, but received no reply, and so she named her son herself. *Renarin* was a combination of the Riran name Re, and the Alethi words *Nar* ("like unto," final syllable in "Dalinar") and *In* ("to be born unto"), which she intended to mean "Re, born unto Dalinar." When Dalinar learned of this, he disliked the name, interpreting it as *Like one who was born unto himself*.  Curiously, Evi's translation proved similar to Sja-anat's later title for him, "Son of Thorns."
-Renarin is slightly on the autistic spectrum, and developed a "blood weakness", epilepsy, as a child. His epilepsy made him unfit for combat, unlike his brother who had been undergoing sword training from the age of six. His mother told him the [[Myth of Parasaphi and Nadris\|myth of Parasaphi and Nadris]] when he was young.
-After Evi's death Renarin would often burn incense in his rooms. This smell reminded Dalinar of Evi and would often drive him further into his addiction. When Dalinar was in the depths of his alcoholism Renarin used the [[Spheres\|spheres]] Gavilar gave him to buy bottles of wine for his father. Renarin was bullied as a child, which often angered Adolin.
+Tras la muerte de Evi, Renarin solía quemar incienso en sus habitaciones. Dalinar asociaba ese olor con Evi y a menudo lo empujaba aún más a su adicción.[53] Cuando Dalinar estaba en lo más profundo de su alcoholismo, Renarin utilizaba las [[Esferas\|esferas]] que Gavilar le daba para comprar botellas de vino para su padre.[54] Renarin sufrió acoso de niño, lo que a menudo enfurecía a Adolin.[55]
 
-### War of Reckoning (1167-1174)
-After the [[Assassination of Gavilar\|Assassination of Gavilar]] Renarin went to the [[Shattered Plains\|Shattered Plains]] with Dalinar and Adolin to fulfill the [[Vengeance Pact\|Vengeance Pact]].
+### Guerra de la Venganza (1167-1174)
 
->“*Those who 'deserve’ my mockery are those who can benefit from it, Brightlord Dalinar. That one is less fragile than you think him.*”
-\-Wit about Renarin[1]
+Tras el [[Asesinato de Gavilar\|asesinato de Gavilar]], Renarin fue a las [[Llanuras Quebradas]] con Dalinar y Adolin para cumplir el [[Guerra de la Venganza\|Pacto de Venganza]].[56]
 
-#### Kholin and Sadeas
-He rode with Adolin to [[Elhokar\|Elhokar's]] [[Chasmfiend\|chasmfiend]] hunt and tried to calm Adolin down when he was upset by [[Torol Sadeas\|Sadeas's]] treatment of their father. As they waited on the plateau for the chasmfiend to arrive [[Wit\|Wit]] joined them and tried to tease Renarin but Dalinar told him to go find someone deserving his mockery instead. Wit told Dalinar that Renarin was someone who deserved it as he could benefit from it. When the chasmfiend emerged from the chasm and Dalinar, Adolin, and Elhokar were fighting the beast Renarin rode his horse onto the plateau to help them but Dalinar became angry with him and shouted at him to go back to safety. At a feast later that night Renarin held back Adolin from attacking Sadeas, who had been insulting their father, and seeing what he was doing Sadeas insulted him, calling him incompetent and ridiculing what he had done during the fight earlier in the day.
+>“*Los que “merecen” mis burlas son aquellos que pueden beneficiarse de ellas, brillante señor Dalinar. El muchacho es menos frágil de los que crees.*”
+>\- Sagaz sobre Renarin[1]
 
->“*The firebrand I can understand, [...] but the other one? You saw how he ran out onto the field today. He even forgot to draw his sword or bow! He's useless!*”
-\-Sadeas insulting Renarin[16]
+#### Kholin y Sadeas
 
-Dalinar asked Sadeas if he meant what he had said. He told Sadeas that if he had truly called his son useless, he would be forced to summon his Shardblade and kill him for the insult. He said that this would break the Vengeance Pact and that he hoped he had misheard what Sadeas had been saying. Sadeas hesitated and said that indeed Dalinar had misheard what he had said. Later on that night, when Wit was insulting Sadeas, Renarin surprised Wit with a clever response to one of his taunts. Wit said that if Sadeas gave in to his temptation and killed him, Renarin could be the King's Wit in his place. Later, Dalinar told Renarin that he should not have put himself in harm's way before the chasmfiend. Renarin tried to tell him that he was not a soldier and could not fight due to his epilepsy, but Dalinar misinterpreted what he was saying. He reassured Renarin, telling him that he could be a warrior even with his sickness. He promised him that the next time he won a suit of Shardplate and a Shardblade he would give them to Renarin. He told Renarin that the strength of the Plate would be enough to overcome his weakness.
+Acompañó a Adolin a la cacería de [[Abismoide\|abismoides]] de [[Elhokar]] y trató de calmarlo cuando se enfadó por el trato de [[Sadeas]] a su padre. Mientras esperaban en la meseta a que llegara el abismoide, [[Sagaz]] se unió a ellos e intentó burlarse de Renarin, pero Dalinar le dijo que fuera a buscar a alguien que mereciera sus burlas. Sagaz le dijo a Dalinar que Renarin era alguien que se lo merecía, ya que podía beneficiarse de ello.[1] Cuando el abismoide salió de la sima y Dalinar, Adolin y Elhokar luchaban contra la bestia, Renarin montó en su caballo hacia la meseta para ayudarlos, pero Dalinar se enfadó con él y le gritó que volviera a la zona segura.[57] En un festín que tuvo lugar más tarde esa noche, Renarin sujetó a Adolin para impedir que atacara a Sadeas, que había estado insultando a su padre, y al ver lo que estaba haciendo, Sadeas lo insultó a él, llamándolo incompetente y ridiculizando su actuación durante la lucha de aquel mismo día.[16]
 
->“*You see the past, Father, that is not forbidden. And if the Almighty sends them, then how could men question?*”
-\-Renarin[52]
+>“*Puedo comprender al instigador, […] ¿Pero el otro? Viste cómo salió corriendo del campo hoy. ¡Incluso se olvidó de desenvainar su espada o traer su arco! ¡Es un inútil!*”
+>\- Sadeas insultando a Renarin[16]
 
-Renarin was with Dalinar during many of his visions that he experienced during the highstorms. After Navani used the visions to translate the [[Dawnchant\|Dawnchant]] she wanted to share the visions with the other scholars, but Dalinar was hesitant, saying that the visions were too close to seeing the future, which was forbidden. Renarin told Dalinar this was not a problem since he was seeing visions of the past and not the future.
-During the [[Battle of the Tower\|Battle of the Tower]] Sadeas betrayed Dalinar, leaving him and his men stranded on the [[Tower (Roshar)\|Tower]] while he and his army returned to camp unscathed. Renarin, seeking news of his father's fate, followed Navani to Sadeas's warcamp where she was interrogating the highprince. After Navani burned her [[/wiki/Glyphs/Index#Thath]] [[Glyph\|glyph]] Renarin thanked her for the prayer. When Dalinar and Adolin returned safely Renarin embraced them, the first time Dalinar had seen true joy within him in a while. After Dalinar gave his Shardblade, [[Oathbringer (Shardblade)\|Oathbringer]], to Sadeas in exchange for [[Kaladin\|Kaladin]] and the [[Bridgemen\|bridgemen]], Dalinar gave his Plate to Renarin, fulfilling half of his promise.
+Dalinar le preguntó a Sadeas si hablaba en serio. Le dijo a Sadeas que, si realmente había llamado inútil a su hijo, se vería obligado a invocar su hoja esquirlada y matarlo por el insulto. Afirmó que eso rompería el Pacto de Venganza y que esperaba haber escuchado mal lo que Sadeas había dicho. Sadeas dudó y dijo que, efectivamente, Dalinar había escuchado mal sus palabras. Más tarde, esa misma noche, cuando Sagaz estaba insultando a Sadeas, Renarin sorprendió a Sagaz con una inteligente respuesta a una de sus burlas. Sagaz dijo que si Sadeas cedía a su tentación y lo mataba, Renarin podría ser el Sagaz del Rey en su lugar.[16] Más tarde, Dalinar le dijo a Renarin que no debería haberse puesto en peligro ante el abismoide. Renarin intentó decirle que no era un soldado y que no podía luchar debido a su epilepsia, pero Dalinar malinterpretó lo que decía. Tranquilizó a Renarin, diciéndole que podía ser un guerrero incluso con su enfermedad. Le prometió que la próxima vez que ganara una armadura esquirlada y una hoja esquirlada, se las daría a él. Le dijo que la fuerza de la armadura sería suficiente para compensar su debilidad.[3]
 
->“*He'll surprise you, I gave him the whole ‘I’m your master and you do what I say’ talk, and he actually listened. [...] I thought a nineteen-year-old like him would be insufferable.*”
-\-Zahel to Kaladin[58]
+>“*Ves el pasado, padre. Eso no está prohibido. Y si el Todopoderoso las envía, ¿cómo pueden cuestionarlas los hombres?*”
+>\- Renarin[52]
 
-#### Radiant
-Shortly after receiving his Shardplate Renarin began writing numbers on the wall during highstorms counting down to the coming of the [[Everstorm\|Everstorm]]. This was due to the visions of the future that [[Glys\|Glys]], whom he had bonded a while earlier, was granting him.
-After Adolin defeated [[Salinor Eved\|Salinor Eved]] in a duel he gave his newly acquired Shardblade to Renarin. The next day [[Zahel\|Zahel]] began training Renarin how to use his Shards. Zahel was impressed by Renarin's obedience and had him repeatedly jump off of the roof of the dueling grounds in his Shardplate to make him confident in the armor's protection.
-During his joint plateau assault with [[Jakamav\|Jakamav]] Dalinar had Renarin brought to the battle surrounded by an honor guard with orders not to allow him to fight in order that he would see what battle was like. During the battle Renarin wanted to help defend one of the bridges, but when he summoned his blade, he heard the voice of its spren screeching in his mind and froze up. After the battle Renarin told Adolin that he needed to be ready for what was coming. Adolin assumed he was referring to the numbers that had been appearing in the walls during highstorms counting down to a new storm that was coming. However, Renarin, who had been the one writing those numbers, was thinking of the visions his bond with [[Glys\|Glys]] had given him that predicted the coming of the [[Everstorm\|Everstorm]]. Around this time Renarin stopped wearing his spectacles since his eyes had been healed by his Stormlight.
+Renarin estuvo con Dalinar durante muchas de las visiones que experimentó durante las altas tormentas. Después de que Navani utilizara las visiones para traducir el [[Canto del alba]], quiso compartir las visiones con los otros eruditos, pero Dalinar dudó, alegando que las visiones estaban demasiado cerca de ver el futuro, lo cual estaba prohibido. Renarin le dijo a Dalinar que eso no era un problema, ya que estaba viendo visiones del pasado y no del futuro.[52]
 
-  Renarin speaking to Adolin before the duel
-When the [[Szeth\|Assassin in White]] attacked them during a highstorm Dalinar ordered Renarin to take Elhokar to safety while he, Adolin, and Kaladin fought with the assassin. The next day Renarin went to [[Bridge Four\|Bridge Four's]] barracks and begged Kaladin to let him join him and his men. After an argument, Kaladin gave in and instructed him to wash the bowls and help [[Rock\|Rock]] clean up from the night's stew. At first he made the other members of Bridge Four uncomfortable, but eventually they became good friends with him. Several days later Renarin continued his training with Zahel who had him eat a meal in his Shardplate to teach him how to use it for delicate things, and then began training him how to fight with his Shards.
-When Adolin went to meet with [[Eshonai\|Eshonai]] in Dalinar's place he borrowed Renarin's Shardplate, which used to belong to Dalinar, to disguise the fact that he was not actually Dalinar.
-During Adolin's duel with the four Shardbearers Renarin, without his Plate, joined the fray to try and help his brother. As [[Abrobadar\|Abrobadar]] engaged with him, batting away Renarin's Shardblade with ease, Renarin heard his Shardblade screeching and froze where he stood. Soon after, Kaladin joined the fray to help defend the two brothers. After Kaladin and Adolin defeated Abrobadar and [[Jakamav\|Jakamav]] together, [[Relis\|Relis]] turned and dashed away to attack Renarin, who had been staying off to one side. As Relis approached Renarin dismissed his blade, causing Relis to hesitate. Moments later, Kaladin arrived, and Relis turned to swing his blade at him instead. Kaladin succeeded in performing a [[Lastclap\|lastclap]], which caused Relis to hear his Blade screech in his mind, and he fled from the arena. After the duel was over, Renarin helped Kaladin remove Adolin's Plate, which had been drained of its Stormlight.
-By the time Kaladin was released from prison Renarin was fully integrated into Bridge Four and he began learning to carry their bridge with [[Lopen\|Lopen's]] cousins and the other new recruits. He did his first full bridge carry during Shallan's expedition to explore the Plains.
+Durante la [[Batalla de la Torre\|batalla de la Torre]], Sadeas traicionó a Dalinar, dejándolo a él y a sus hombres desamparados en la [[Torre (Roshar)\|Torre]], mientras él y su ejército regresaban al campamento ilesos. Renarin, en busca de noticias sobre el destino de su padre, siguió a Navani hasta el campamento de guerra de Sadeas, donde estaba interrogando al alto príncipe. Después de que Navani quemara su [[Glifo\|glifo]] de Thath, Renarin le agradeció la oración. Cuando Dalinar y Adolin regresaron sanos y salvos, Renarin los abrazó, siendo la primera vez que Dalinar veía verdadera alegría en su interior desde hacía tiempo. Después de que Dalinar entregara su hoja esquirlada, [[Juramentada (hoja esquirlada)\|Juramentada]], a Sadeas a cambio de [[Kaladin]] y los [[Cuadrilla del puente\|hombres de los puentes]], Dalinar entregó su armadura a Renarin, cumpliendo la mitad de su promesa.[6]
 
->“*Prince Renarin, would you kindly slay this rock for me?*”
-\-Shallan to Renarin[66]
+>“*Te sorprenderá —replicó Zahel—. Le di la charla completa de «soy tu maestro y harás lo que yo te diga» y me escuchó. [...] Creí que un muchacho de diecinueve años como él sería insoportable.*”
+>\- Zahel a Kaladin[58]
 
-Renarin went with Dalinar, Adolin, Shallan, and the rest of the Kholin, Sebarial, Roion, and Aladar warcamps on the expedition to the center of the Shattered Plains to look for [[Urithiru\|Urithiru]]. During the [[Battle of Narak\|Battle of Narak]] when Shallan determined the location of the [[Oathgate\|Oathgate]] Renarin gathered a group of soldiers and escorted her and her group of scholars to the plateau. When Shallan located the Oathgate's control building Renarin, ignoring the screams, used his Shardblade to cut an opening into the chamber within. Shallan tried using Renarin's Shardblade to unlock the portal, but since it was a [[Deadeye\|deadeye]], it did not work.
+#### Radiante
 
->“*It's come, it’s come, it’s come, it’s come. We’re dead. We’re dead. We’re dead. . . .*”
-\-Renarin's mantra[43]
+Poco después de recibir su armadura esquirlada, Renarin empezó a escribir números en la pared durante las altas tormentas, en una cuenta atrás para la llegada de la [[Tormenta eterna\|tormenta eterna]]. Esto se debía a las visiones del futuro que le concedía [[Glys]], con quien se había vinculado un tiempo antes.[59][4]
 
-As Shallan and the scholars tried to figure out how to operate the Oathgate Renarin crouched on the floor of the building writing zeros all over the floor as he mumbled repeatedly about how he had seen the Everstorm coming and that they were doomed. Shallan threatened to gag him if he would not quiet down and he listened to her.
-After Dalinar bonded with the [[Stormfather\|Stormfather]] he met with Kaladin and Shallan, a meeting of Radiants. Renarin walked in and joined them, revealing that he too was a Knight Radiant. He told them that he was a [[Truthwatcher\|Truthwatcher]] and that his ability was that he saw the truth of things. Dalinar realized that this was why he had stopped wearing his eyeglasses, and that the reason he froze every time he summoned his Shardblade was because of the screams he was hearing.
+Después de que Adolin derrotara a [[Salinor Eved]] en un duelo, le dio su recién adquirida hoja esquirlada a Renarin.[27] Al día siguiente, [[Zahel]] empezó a entrenar a Renarin en el uso de sus esquirladas. Zahel quedó impresionado por la obediencia del muchacho y le hizo saltar repetidamente desde el tejado del campo de duelos con su armadura esquirlada, para que confiara en la protección que esta ofrecía.[60][58]
 
-  Fighting Re-Shephir with Shallan and Adolin.
-### Urithiru and Thaylen City (1174)
-#### The Midnight Mother
-After Sadeas's body was found lying in the hallways of Urithiru when Dalinar was giving orders to his generals and the other highprinces he told Renarin and Shallan to train and master their powers so they could be leaders and teachers for the coming Radiants. Renarin came to Adolin while he was with their father's [[Ryshadium\|Ryshadium]], [[Gallant\|Gallant]], in one of the tower's stables. Renarin told Adolin that he had to return the Shardblade he had been given since the screams made it unusable for him. Adolin protested that it would leave him defenseless and after some prodding Renarin summoned Glys as a Blade to show him. While they were talking afterwards Renarin used his Surge of [[Progression\|Progression]] to heal Adolin's hand.
+Durante su asalto conjunto a una meseta con [[Jakamav]], Dalinar ordenó que llevaran a Renarin al campo de batalla escoltado por una guardia de honor, con órdenes de no permitirle luchar, para que viera cómo era la batalla. Durante la batalla, Renarin quiso ayudar a defender uno de los puentes, pero cuando invocó su hoja, oyó la voz de su spren chillando en su mente y se quedó paralizado. Después de la batalla, Renarin le dijo a Adolin que debía estar preparado para lo que se avecinaba. Adolin supuso que se refería a los números que habían aparecido en las paredes durante las altas tormentas, marcando la cuenta regresiva hacia una nueva tormenta. Sin embargo, Renarin, quien había sido el autor de esos números, estaba pensando en las visiones que su vínculo con [[Glys]] le había dado y que predecían la llegada de la [[Tormenta eterna\|tormenta eterna]]. Por aquel entonces, Renarin dejó de llevar sus gafas, ya que sus ojos habían sido curados por su luz tormentosa.[51][4]
 
->“*There's something down there, something … ancient. You’ve felt it, haven’t you? This place is weird; this whole tower is weird. You’ve noticed it too, right?*”
-\-Renarin[72]
+![[attachments/240px-Renarin_and_Adolin_by_Jessica_Liu.jpg|Renarin hablando con Adolin antes del duelo]] 
+Cuando el [[Asesino de Blanco]] los atacó durante una alta tormenta, Dalinar ordenó a Renarin que llevara a Elhokar a un lugar seguro mientras él, Adolin y Kaladin luchaban con el asesino.[61]  Al día siguiente, Renarin fue al cuartel del [[Puente Cuatro]] y le rogó a Kaladin que le dejara unirse a él y a sus hombres. Tras una discusión, Kaladin cedió y le indicó que lavara los cuencos y ayudara a [[Roca]] a limpiar del guiso de la noche. Al principio incomodó a los demás miembros del Puente Cuatro, pero con el tiempo se hicieron buenos amigos.[26] Varios días después, Renarin continuó su entrenamiento con Zahel, que le hizo comer con su armadura esquirlada para enseñarle a usarla para cosas delicadas, y luego empezó a instruirlo en el combate con sus esquirladas.[62]
 
-When Shallan discovered [[Re-Shephir\|Re-Shephir]] in the lower levels of the tower, Renarin came with Adolin and the rest of [[Bridge Four\|Bridge Four]] in his Shardplate to help her fight off the [[Unmade\|Unmade]]. He was the one who discovered the slow-moving blackness of the Unmade, although it was [[Lyn\|Lyn]] who announced it. He was extremely unsettled by the sight, and did not respond when Adolin tried to pull him back to the rest of the group. Only when [[Teft\|Teft]] called him into formation like a superior officer did he respond and move. During the fight he healed Bridge Four as they were injured. He covered Adolin's back when they charged into the room with the gemstone pillar and he held his own while Shallan confronted Re-Shephir.
+Cuando Adolin fue a reunirse con [[Eshonai]] en lugar de Dalinar, tomó prestada la armadura esquirlada de Renarin, que antes había pertenecido a Dalinar, para disimular que no era él realmente.[63]
 
-#### Scholar
-After Kaladin returned from his trip through Alethkar Renarin went with the other members of Bridge Four back to the Shattered Plains for a training session. Rock invited Renarin to help him bake the bread for the rest of the squad. As they worked together, they discussed Renarin's role in Bridge Four now that most of the members were becoming [[Windrunner\|Windrunner]] [[Squire\|squires]]. Later, caravan carrying Rock's family was being attacked by Fused and the bridgemen raced to defend it. Renarin went and brought Adolin and two companies of troops to the scene. While the soldiers he brought arrived too late to help, Renarin's healing saved several men's lives.
+Durante el duelo de Adolin con los cuatro portadores de esquirlada, Renarin, sin su armadura, se unió a la lucha para intentar ayudar a su hermano. Cuando [[Abrobadar]] se enfrentó a él, desvió con facilidad la hoja esquirlada de Renarin,[12] y este oyó el chillido de su espada, quedándose  paralizado.[4] Poco después, Kaladin se unió a la lucha para ayudar a defender a los dos hermanos.[12] Después de que Kaladin y Adolin derrotaran juntos a Abrobadar y [[Jakamav]], [[Relis]] se giró y se alejó corriendo para atacar a Renarin, que se había quedado a un lado. Cuando Relis se acercó, Renarin desechó su hoja, haciendo que Relis dudara. Momentos después llegó Kaladin, y Relis se volvió para blandir su espada contra él. Kaladin consiguió realizar una [[Palmada\|palmada]], lo que hizo que Relis oyera el chillido de su espada en su mente, y huyera de la arena. Una vez finalizado el duelo, Renarin ayudó a Kaladin a quitarle la armadura de Adolin, que había quedado drenada de su luz tormentosa.[64]
 
-  Discovering the <<Urithiru gem archive\|Gem Archive>>
-After Jasnah's return, Renarin attended a meeting of scholars, [[Stormwarden\|stormwardens]], and artifabrians talking about the function of Urithiru and how the gemstone pillar might work. He shared the idea that the city might be one big fabrial rather than several, and was insulted by [[Janala\|Janala]], who called him feminine. Navani started to come to his defense, but Shallan, already vexed by Janala, jumped in instead to defend him. Renarin later thanked Shallan and had a conversation with her about Jasnah, in which he gave her the idea to go to Kholinar as part of the strike team as a spy. When the meeting resumed, Dalinar arrived and sat down to observe the proceedings. This gave Renarin the confidence to actively watch the rest of the proceedings. At a later meeting with the scholars Renarin, with the help of his visions, discovered and opened the [[Urithiru gem archive\|Gem Archive]] revealing hundreds of gemstones containing recordings from the Knights Radiant of the past.
+Cuando Kaladin fue liberado de la prisión, Renarin ya estaba totalmente integrado en el Puente Cuatro y empezó a aprender a llevar su puente con los primos de [[Lopen]] y los demás nuevos reclutas. Realizó su primer transporte completo del puente durante la expedición de Shallan para explorar las Llanuras.[65]
 
-#### Thaylen City
-When Dalinar went to [[Thaylen City\|Thaylen City]] and saw the hospitals full of people wounded by the Everstorm he sent for Renarin who came and healed many of the injured. When the Thaylens he healed tried thanking him, he directed them to Dalinar, who he gave credit for the healing. He also tried to heal [[Rysn\|Rysn's]] legs, but was unable to do so since too much time had passed since her accident.
-Renarin continued to attend meetings with the other scholars. He tried to find a pattern in the way the stones in the gem archive were stored but he was unsuccessful. Jasnah wanted him to stay with the scholars for longer, but Navani noticed how happy he was with the other bridgemen and encouraged him to spend more time with his fellow squad members instead. Navani had Renarin try to push Stormlight into the heart of the tower in an attempt at restoring the tower's full functions, but he was not able to make it stick.
-Renarin went with Dalinar, Jasnah, and Navani to Thaylen City for a meeting of all the members of the coalition. On their way to the meeting room Renarin asked [[Kdralk\|Kdralk]] if the [[Thaylen Gemstone Reserve\|Thaylen Gemstone Reserve]] contained any large gemstones. This was likely due to Glys showing him a vision about how [[Perfect gem\|perfect gems]] would be important in the coming battle, but he did not tell Kdralk why he wanted to know. During the meeting Kdralk made a point of sitting next to Renarin and talking with him. Soon before the news of the translation of the [[Eila Stele\|Eila Stele]] arrived Renarin excused himself from the meeting and left the room.
+>“*Príncipe Renarin, ¿quieres ser tan amable de partirme esta roca?*”
+>\- Shallan a Renarin[66]
 
->“*"I saw you kill me."*
-\-"It's all right, Renarin. I’m not going to."
-"But don’t you see? Don’t you understand what that means?"
-Jasnah shook her head.
+Renarin fue con Dalinar, Adolin, Shallan y el resto de los campamentos de guerra de Kholin, Sebarial, Roion y Aladar en la expedición al centro de las Llanuras Quebradas para buscar [[Urithiru]]. Durante la [[Batalla de Narak\|batalla de Narak]], cuando Shallan determinó la ubicación de la [[Puerta Jurada]], Renarin reunió a un grupo de soldados y escoltó a la erudita y a su séquito hasta la meseta.[67] Cuando Shallan localizó el edificio de control de la Puerta Jurada, Renarin, haciendo caso omiso de los gritos, utilizó su hoja esquirlada para abrir una brecha hacia la cámara que había en su interior.[66] Shallan intentó utilizar la hoja esquirlada de Renarin para desbloquear el portal, pero como era un [[Ojomuerto\|ojomuerto]], no funcionó.[68]
 
+>“*Ha venido —susurró Renarin—. Ha venido, ha venido, ha venido. Estamos muertos. Estamos muertos. Estamos muertos...*”
+>\- Mantra de Renarin[43]
 
-#### Battle of Thaylen Field
-During the [[Battle of Thaylen Field\|Battle of Thaylen Field]] Renarin sat in the temple of [[Pailiah\|Pailiah]] seeing visions of the future, which manifested as panes of stained glass combining and melting together. Jasnah realized that something was not right with him and came to the temple intending to kill him and end the threat he, as a corrupted Radiant, posed to the rest of mankind. When she saw Glys floating in the air above Renarin's back she compared it to the sketch [[Jochi\|Jochi]] had given her and concluded that Renarin was not an actual Truthwatcher. She summoned [[Ivory\|Ivory]] as a Shardblade and prepared herself to do what she thought was necessary.
+Mientras Shallan y los eruditos trataban de averiguar cómo hacer funcionar la Puerta Jurada, Renarin se agachó en el suelo del edificio, escribiendo ceros por todo el suelo mientras murmuraba repetidamente que había visto venir la tormenta eterna y que estaban condenados.[43] Shallan lo amenazó con amordazarlo si no se callaba[69] y él le hizo caso.[70]
 
-  Renarin running towards <<Dalinar\|Dalinar>> with <<Jasnah\|Jasnah>>.
-While she stood over him, Renarin watched his father give in and become Odium's champion. He saw himself coming to the city with Dalinar and the betrayal that happened at the meeting. He saw himself kneeling in another pane of glass as Jasnah killed him, burning his eyes out. Renarin accepted his impending death, thinking that it would be better to die than to live in a world where Dalinar Kholin, the Blackthorn, was Odium's champion. He whispered out loud that Dalinar had fallen and was no more. As Jasnah moved in to strike Renarin turned to look at her and nodded. Jasnah saw his tear streaked face and hesitated. She dismissed her Blade and embraced her cousin. She told him that they would find a way to fix what was wrong with him and that everything would be fine in the end. Seeing that Jasnah was not going to kill him, as his vision had foretold would happen, Renarin realized that his visions were not always accurate and that sometimes they were wrong.
-Jasnah took Renarin's hand and pulled him through the city in a mad rush, jumping from building to building as she raced towards Dalinar and the column of [[Gloryspren\|gloryspren]] forming around him. Renarin complained that he couldn't keep up, but Jasnah told him that as a Radiant he was fully capable of doing so. As they neared some of [[Amaram\|Amaram's]] troops Renarin warned Jasnah that he had seen in a vision that they had changed sides, but she kept going towards them. When she was close enough, she [[Soulcast\|Soulcast]] the soldiers into [[Ten Essences\|crystal]]. She then turned the wall of a nearby building into smoke, trapping some soldiers behind the rubble, and conjured a set of stairs out of the air for them to climb onto the next building. By the time they reached where Dalinar was standing outside the city he had closed the [[Honor's Perpendicularity\|perpendicularity]] and the other Radiants had started gathering around him. Dalinar ordered Renarin to go to the Oathgate and fight off the [[Thunderclast\|Thunderclast]] defending it so he could bring in troops from Urithiru to help them fight the battle.
+Después de que Dalinar se uniera al [[Padre Tormenta]], se reunió con Kaladin y Shallan; una reunión de Radiantes. Renarin entró y se unió a ellos, revelando que él también era un Caballero Radiante. Les dijo que era un [[Vigilante de la Verdad]] y que su habilidad consistía en ver la verdad de las cosas. Dalinar se dio cuenta de que esa era la razón por la que había dejado de llevar sus gafas, y que la razón por la que se congelaba cada vez que invocaba su hoja esquirlada era por los gritos que oía.[4]
 
-  Renarin fighting the <<Thunderclast\|Thunderclast>>
-When Renarin saw that Adolin, who had just emerged from the perpendicularity, had been injured he rushed over to him and healed his wounds. As Renarin made his way to the Oathgate he was slowed down by the crowds of people clogging the streets and Adolin went to help him. By the time Renarin had reached the Thunderclast Adolin and [[Hrdalm\|Hrdalm]] had begun fighting the monster. Renarin healed his brother and told them that he could take care of the Thunderclast on his own and that they should leave and go somewhere safer. As Renarin charged towards the monstrosity it slammed one of its fists on top of him, but Renarin was not fazed by this and simply used his Shardblade to cut the hand off at the wrist as his Stormlight healed his body. Renarin worked with Hrdalm to cut off the Thunderclast's limbs and then, at Glys's instruction, used Stormlight to drive the life out of its body. Renarin then instructed Hrdalm to go help with the fighting elsewhere and went to unlock the Oathgate. Renarin was surprised by this victory as his visions had predicted that he would die while fighting it.
+![[attachments/200px-Face_the_Unmade_by_Artem_Demura.jpg|Shallan y Renarin enfrentándose a Re-Shephir]] 
 
->“*I think I used up all my Radianting for the day. Um, I'll work the Oathgate and get more troops here. Maybe you two could go down and help on the city wall, pull wounded out of the front lines?*”
-\-Renarin after Bridge Four arrived in Thaylen City[40]
+### Urithiru y Ciudad Thaylen (1174)
 
-As he approached the platform, he saw that there were twelve Fused hovering above it, guarding the Oathgate. A child motioned Renarin to go into a small building on the side where he found [[Teshav\|Teshav]] and several scribes. They told him that there had been an attack by the singers on Urithiru and they were unable to contact [[Malata\|Malata]] to have her open the portal. Renarin then went outside, summoned his Shardblade, and continued toward the Oathgate. As he neared the ramp onto the platform the Fused descended towards him. As four of the Fused saluted him Renarin had a vision predicting that [[Teft\|Teft]] would become Radiant and activate the Oathgate from Urithiru. He smiled at the Fused standing at attention before him, confusing them, and moments later this occurred as the Oathgate exploded with Light and an entire division of Kholin troops, led by Teft holding a glowing Shardspear, emerged from the Oathgate.
-When the Fused saw this they flew away and Renarin told Lopen and the other members of Bridge Four not to chase them away from the Oathgate, but rather they should stay near it and protect it from further attacks. [[Lyn\|Lyn]] tried asking him for commands, but Renarin told her that he was not in command but suggested that she and Rock could help with the wounded near the city's wall. He told them that was done being Radiant for the day and needed a break from all of the action. Before he flew off Rock surprised Renarin with a warm hug, and Renarin thanked him again for coming before sitting and resting. After the battle Renarin used his Stormlight to heal the wounded who were in most dire need of his help.
+#### La Madre Medianoche
 
-  Renarin confronting <<Moash\|Moash>>
-### The War Continues (1175)
-#### Evacuating Hearthstone
-When the *[[Fourth Bridge\|Fourth Bridge]]* was evacuating the people of [[Hearthstone\|Hearthstone]] Renarin used his Illumination to create a ball of light which he used to calm down some frightened children as they were boarding the airship. During the evacuation Renarin worked with [[Dabbid\|Dabbid]] to bring food and water to the townspeople. When [[Moash\|Moash]] was taunting Kaladin in [[Roshone\|Roshone's]] house, causing Kaladin to freeze up, Renarin came and saved him. He used his powers to summon an image of an alternate, Radiant, version of Moash which frightened him and caused him to run away. Afterwards Renarin helped Kaladin walk back to the Fourth Bridge, and told Teft and the other members of Bridge Four what he had seen.
-The [[Coalition of monarchs\|coalition]] decided to send the [[Stump\|Stump]] with Shallan and Adolin on their trip through [[Shadesmar\|Shadesmar]] to [[Lasting Integrity\|Lasting Integrity]] instead of Renarin because they were worried about what the [[Honorspren\|honorspren]] would think of Glys's corruption.
+Después de que el cuerpo de Sadeas fuera encontrado tirado en los pasillos de Urithiru, cuando Dalinar estaba dando órdenes a sus generales y a los demás altos príncipes, les dijo a Renarin y a Shallan que entrenasen y dominasen sus poderes para que pudiesen ser líderes y maestros de los Radiantes venideros.[71] Renarin se acercó a Adolin mientras estaba con el [[Ryshadio\|ryshadio]] de su padre, [[Galante]], en uno de los establos de la torre.  Renarin le dijo a Adolin que tenía que devolver la hoja esquirlada que le habían regalado, ya que los gritos la hacían inservible para él. Adolin protestó porque eso lo dejaría indefenso y, tras algo de insistencia, Renarin invocó a Glys como hoja para mostrársela. Mientras hablaban, Renarin utilizó su Potencia de [[Progresión]] para curar la mano de Adolin.[28]
 
-#### War in Emul
-Renarin was part of Jasnah's plot to remove [[Ruthar\|Ruthar]] from his position as highprince. She had him wait outside of the tent they were in and called for him to come inside and heal Ruthar after she stabbed him through the throat. Afterwards, Renarin apologized to Dalinar for not telling him about the plan. Renarin also told Dalinar that he had had another vision, and they agreed to meet the next day to discuss it.
+>“*Hay algo ahí abajo. Algo… Antiguo. Lo has sentido, ¿verdad? Este sitio es raro. Toda la torre es rara. Tú también te has dado cuenta, ¿verdad que sí?*”
+>\- Renarin[72]
 
->“*Does it strike you as cruel of fate, Father? My blood sickness gets healed, so I can finally be a soldier like I always wanted. But that same healing has given me another kind of fit. More dangerous than the other by far.*”
-\-Renarin to Dalinar[13]
+Cuando Shallan descubrió a [[Re-Shephir]] en los niveles inferiores de la torre, Renarin acudió con Adolin y el resto del [[Puente Cuatro]], enfundado en su armadura esquirlada, para ayudarla a luchar contra el [[Deshecho]]. Fue él quien descubrió la negrura lenta del Deshecho, aunque fue [[Lyn]] quien lo anunció. Se sintió muy perturbado por la visión, y no respondió cuando Adolin trató de llevarlo de vuelta con el resto del grupo. Sólo cuando [[Teft]] lo llamó a la formación como su oficial superior, respondió y se movió.[72] Durante el combate, curó a los miembros del Puente Cuatro a medida que resultaban heridos.[73] Cubrió la espalda de Adolin cuando cargaron contra la sala con la columna de gemas y se mantuvo firme mientras Shallan se enfrentaba a Re-Shephir.[72]
 
-The next night, while Renarin was eating the nightly stew with the [[Windrunner\|Windrunners]] listening to [[Sigzil\|Sigzil]] tell a story, Dalinar arrived to discuss his vision. Renarin told him that he was reconsidering whether or not it was wise to share what he had seen with anyone else, since he suspected that Odium could influence what he saw. Dalinar told him that even if Odium was influencing the visions, it would still be worth knowing what was shown in the vision. Renarin relented and they left the circle of Windrunners to discuss.
-When they had reached a quieter area outside the [[Laqqi\|village]], Renarin resummoned the vision so he could describe what he had seen with greater accuracy. He told Dalinar that he appeared in the vision in stark white Shardplate and was pierced by a black arrow, facing away from the image of Odium, who was depicted as a yellow and white light spreading to eternity. Renarin told Dalinar that he thought the vision was saying that Dalinar would keep on fighting small battles and never be given the chance to have an actual confrontation with Odium. He said that Odium had no reason to ever commit to an actual contest of champions, and would instead delay their confrontation indefinitely. Dalinar told Renarin that Odium had agreed to have the contest, but Renarin replied that since they had not agreed to a definite date and terms Odium would be able to push it off for as long as he wanted to. They then discussed how Odium's future sight was similar to Renarin's, in that they both only saw possibilities, not definite outcomes.
+#### Erudito
 
-  Showing <<Dalinar\|Dalinar>> his vision
-Dalinar asked him if he could see anything else in the vision, and Renarin told him that there was a blackness between Dalinar and Odium. Renarin told him that this represented himself. He explained that since his future sight affected what he will do, it made it difficult for Odium to see his future and the futures of the people around him. Dalinar thanked Renarin for this information and told him that he did not need to hide his abilities from others. Renarin thanked him for the vote of confidence, but inside he knew that since the Vorin and [[Azish\|Azish]] peoples had been told for thousands of years that seeing the future was evil they would never accept him if they knew what he could do.
+Después de que Kaladin regresara de su viaje por Alezkar, Renarin fue con los demás miembros del Puente Cuatro a las Llanuras Quebradas para una sesión de entrenamiento. Roca invitó a Renarin a ayudarlo a hornear pan para el resto del escuadrón. Mientras trabajaban juntos, discutieron el papel de Renarin en el Puente Cuatro ahora que la mayoría de los miembros se estaban convirtiendo en [[Escudero\|escuderos]] de [[Corredor del Viento]]. Más tarde, la caravana que transportaba a la familia de Roca estaba siendo atacada por los fusionados y los hombres del puente corrieron a defenderla. Renarin fue y trajo a Adolin y dos compañías de tropas al lugar. Aunque los soldados que trajo llegaron demasiado tarde para ayudar, la curación de Renarin salvó la vida de varios hombres.[23]
 
->“*If I'm a blessing, Father, how can we reject the others? How can we condemn the one who made them? Sja-anat isn’t human, and doesn’t think like one, but I believe she is trying to find a path toward peace between singers and humans. In her own way.*”
-\-Renarin to Dalinar[13]
+![[attachments/415px-At_Urithiru_-_Library_by_Marie_Seeberger.jpg|Descubriendo el <<Archivo de gemas de Urithiru\|Archivo de gemas de Urithiru>>]] 
+Tras el regreso de Jasnah, Renarin asistió a una reunión de eruditos, [[Predicetormentas\|predicetormentas]] y artifabrianos que hablaban de la función de Urithiru y de cómo podría funcionar la columna de gemas. Compartió la idea de que la ciudad podría ser un único fabrial gigante en lugar de varios, y fue insultado por [[Janala]], que lo tildó de femenino. Navani empezó a salir en su defensa, pero Shallan, que ya estaba enfadada con Janala, intervino en su lugar para defenderlo. Más tarde, Renarin dio las gracias a Shallan y mantuvo una conversación con ella sobre Jasnah, en la que le dio la idea de ir a Kholinar como parte del equipo de asalto, actuando como espía. Cuando se reanudó la reunión, Dalinar llegó y se sentó para observar los procedimientos. Esto dio a Renarin la confianza para observar activamente el resto de los acontecimientos.[15] En una reunión posterior con los eruditos, Renarin, con la ayuda de sus visiones,[46] descubrió y abrió el [[Archivo de gemas de Urithiru\|archivo de gemas]] revelando cientos de gemas que contenían grabaciones de los Caballeros Radiantes del pasado.[74]
 
-At Glys's prompting Renarin asked Dalinar what he thought about additional Radiants bonding corrupted spren, since that would increase their access to future sight. Dalinar told him that he would have to consider it since he was not comfortable yet with the idea of Sja-anat corrupting more spren. Dalinar told Renarin that he should talk to him if he has any more visions, since he also had some experience with seeing visions. Glys asked Renarin who would be good fit for another spren like himself, and Renarin recommended Rlain.
-Later Renarin had a vision concerning Taravangian and visited him to ask him about it. He told Taravangian that something had changed about him and asked why, but Taravangian gave no answer. Renarin told him that in his vision he was shrouded in darkness, with small point of light breaking through. He said that this meant that there was a way to redeem him, if he chose to do so. Before he left, Renarin told Taravangian that he would let him know if he found a way to help him come to a decision. Sometime in the following weeks, Renarin gave Taravangian a note saying the words "I'm sorry" alongside two gemstones containing corrupted [[Windspren\|windspren]], allowing Taravangian to summon Rayse to his house so he would able to use [[Nightblood\|Nightblood]] to kill him and take up his [[Shard\|Shard]]. It is unclear of how much of the plot Renarin was aware.
+#### Ciudad Thaylen
 
-### Spiritual Realm (1175)
+Cuando Dalinar fue a [[Ciudad Thaylen]] y vio los hospitales llenos de heridos por la tormenta eterna, mandó llamar a Renarin, que acudió y curó a muchos de los heridos. Cuando los thayleños a los que había curado intentaron darle las gracias, los dirigió a Dalinar, a quien atribuyó el mérito de la curación.[34] También intentó curar las piernas de [[Rysn]], pero no pudo hacerlo, ya que había pasado demasiado tiempo desde su accidente.[35]
 
+Renarin siguió asistiendo a las reuniones con los demás eruditos. Intentó encontrar un patrón en la forma en que estaban almacenadas las piedras del archivo de gemas, pero no tuvo éxito. Jasnah quería que se quedara más tiempo con los eruditos, pero Navani se dio cuenta de lo contento que estaba con los otros hombres del puente y lo animó a pasar más tiempo con sus compañeros de escuadrón.[44] Navani hizo que Renarin tratara de inyectar luz tormentosa en el corazón de la torre en un intento de restablecer las funciones completas de la torre, pero no pudo conseguirlo.[75]
 
-### Night of Sorrows (1175-)
+Renarin fue con Dalinar, Jasnah y Navani a Ciudad Thaylen para una reunión de todos los miembros de la coalición. De camino a la sala de reuniones, Renarin preguntó a [[Kdralk]] si la [[Reserva Thayleña de Gemas]] contenía alguna gema grande. Esto se debió probablemente a que Glys le mostró una visión sobre la importancia que tendrían las [[Gema perfecta\|gemas perfectas]] en la próxima batalla, pero no le dijo a Kdralk por qué quería saberlo. Durante la reunión, Kdralk hizo un esfuerzo por sentarse junto a Renarin y hablar con él. Poco antes de que llegara la noticia de la traducción del [[Eila Stele]], Renarin se excusó de la reunión y abandonó la sala.[76]
 
+>“*“Te he visto matarme.” *
+>\- “Tranquilo, Renarin. No voy a hacerlo”
+“Pero, ¿no lo ves? ¿No entiendes lo que significa?”
+Jasnah negó con la cabeza
 
-## Relationships
-  Renarin with <<Adolin\|Adolin>>
+#### Batalla de la Explanada Thayleña
+
+Durante la [[Batalla de la Explanada Thayleña]], Renarin estaba sentado en el templo de [[Pailiah]] teniendo visiones del futuro, que se manifestaban como vidrieras que se combinaban y fundían entre sí.[45][46] Jasnah se dio cuenta de que algo no iba bien con él y acudió al templo con la intención de matarlo y acabar con la amenaza que, como Radiante corrupto, suponía para el resto de la humanidad. Cuando vio a Glys flotando en el aire por encima de la espalda de Renarin, lo comparó con el boceto que le había dado [[Jochi]] y concluyó que Renarin no era un verdadero Vigilante de la Verdad. Invocó a [[Marfil]] como hoja esquirlada y se preparó para hacer lo que consideraba necesario.[45]
+
+![[attachments/262px-Unity_by_Marie_Seeberger.jpg|Renarin corriendo hacia <<Dalinar\|Dalinar>> con <<Jasnah\|Jasnah>>.]] 
+Mientras ella estaba de pie ante él, Renarin vio cómo su padre cedía y se convertía en el campeón de Odium.[30] Se vio a sí mismo llegando a la ciudad junto a Dalinar y presenció la traición ocurrida durante la reunión. Se vio a sí mismo arrodillado en otro cristal mientras Jasnah lo mataba, quemándole los ojos.[46] Renarin aceptó su inminente muerte, pensando que sería mejor morir que vivir en un mundo en el que Dalinar Kholin, el Espina Negra, fuera el campeón de Odium. Susurró en voz alta que Dalinar había caído y ya no existía. Cuando Jasnah se acercó a golpear, Renarin se volvió para mirarla y asintió. Jasnah vio su rostro cubierto de lágrimas y dudó. Desechó su hoja y abrazó a su primo. Le dijo que encontrarían la forma de arreglar lo que le pasaba y que al final todo iría bien. Al ver que Jasnah no iba a matarlo, como su visión había predicho que sucedería, Renarin se dio cuenta de que sus visiones no siempre eran precisas y que a veces se equivocaban.[42]
+
+Jasnah cogió la mano de Renarin y tiró de él a través de la ciudad en una loca carrera, saltando de edificio en edificio mientras corría hacia Dalinar y la columna de [[Glorispren\|glorispren]] que se formaba a su alrededor. Renarin se quejó de que no podía seguir su ritmo, pero Jasnah le dijo que, como Radiante, era totalmente capaz de hacerlo. Cuando se acercaron a algunas de las tropas de [[Amaram]], Renarin advirtió a Jasnah que había visto en una visión que habían cambiado de bando, pero ella siguió avanzando hacia ellas. Cuando estuvo lo suficientemente cerca, hizo [[Moldear almas\|moldeado de almas]], conviertiendo a los soldados en [[Diez Esencias\|cristal]]. A continuación, convirtió en humo la pared de un edificio cercano, atrapando a algunos soldados tras los escombros, y creó un conjunto de escaleras en el aire para que subieran al siguiente edificio. Cuando llegaron a donde estaba Dalinar, fuera de la ciudad, éste había cerrado la [[Perpendicularidad\|perpendicularidad]] y los demás Radiantes habían empezado a reunirse a su alrededor. Dalinar ordenó a Renarin que fuera a la Puerta Jurada y combatiera al [[Tronador\|tronador]] que la defendía para poder traer tropas desde Urithiru que les ayudaran a librar la batalla.[25]
+
+![[attachments/250px-Thunderclast_Bota.jpg|Renarin combatiendo el <<Tronador\|tronador>>]] 
+Cuando Renarin vio que Adolin, que acababa de salir de la perpendicularidad, estaba herido, se apresuró a acercarse a él y curar sus heridas. Mientras Renarin se dirigía a la Puerta Jurada se vio frenado por la multitud de gente que atascaba las calles y Adolin fue a ayudarlo. Cuando Renarin llegó al tronador, Adolin y [[Hrdalm]] habían empezado a luchar contra el monstruo. Renarin curó a su hermano y les dijo que podía ocuparse del tronador por sí mismo y que debían marcharse a un lugar más seguro. Cuando Renarin cargó contra la criatura, ésta lo golpeó con uno de sus puños, pero Renarin no se inmutó y se limitó a utilizar su hoja esquirlada para cortarle la mano a la altura de la muñeca mientras su luz tormentosa sanaba su cuerpo. Renarin trabajó con Hrdalm para cortar las extremidades del tronador y luego, siguiendo las instrucciones de Glys, utilizó la luz tormentosa para expulsar la vida de su cuerpo. A continuación, Renarin ordenó a Hrdalm que fuera a ayudar en la lucha a otro lugar y fue a desbloquear la Puerta Jurada. Renarin se sorprendió por esta victoria, ya que sus visiones habían predicho que moriría mientras luchaba contra él.[40]
+
+>“*Creo que ya he irradiado todo lo que tenía que irradiar hoy. Esto… Operaré la Puerta Jurada y traeré más tropas. Vosotros dos podríais ir abajo y ayudar en la muralla. ¿Quizá sacar heridos del frente?*”
+>\- Renarin después de que el Puente Cuatro llegase a Ciudad Thaylen[40]
+
+Al acercarse a la plataforma, vio que había doce fusionados revoloteando sobre ella, vigilando la Puerta Jurada. Un niño le indicó a Renarin que entrara en un pequeño edificio lateral, donde encontró a [[Teshav]] y a varios escribas. Le dijeron que había habido un ataque de los cantores a Urithiru y que no habían podido contactar con [[Malata]] para que abriera el portal. Renarin salió entonces, invocó su hoja esquirlada y continuó hacia la Puerta Jurada. Cuando se acercó a la rampa de acceso a la plataforma, los fusionados descendieron hacia él. Mientras cuatro de ellos le saludaban, Renarin tuvo una visión en la que predecía que [[Teft]] se convertiría en Radiante y activaría la Puerta Jurada desde Urithiru. Sonrió a los Fusionados que se encontraban en posición firme ante él, confundiéndolos, y momentos después, lo que había visto ocurrió. La Puerta Jurada explotó en luz y una división entera de tropas Kholin, liderada por Teft, que sostenía una brillante lanza esquirlada, emergió de la Puerta.[40]
+
+Al ver esto, los Fusionados salieron volando y Renarin les dijo a Lopen y a los demás miembros del Puente Cuatro que no los persiguieran para alejarlos de la Puerta Jurada, sino que debían permanecer cerca de ella y protegerla de nuevos ataques. [[Lyn]] intentó pedirle órdenes, pero Renarin le dijo que él no estaba al mando, pero sugirió que ella y Roca podían ayudar con los heridos cerca de la muralla de la ciudad. Les dijo que ya había terminado de ser Radiante por ese día y que necesitaba un descanso de tanta acción. Antes de salir volando, Roca sorprendió a Renarin con un cálido abrazo, y este le agradeció de nuevo su visita antes de sentarse a descansar.[40] Después de la batalla, utilizó su luz tormentosa para curar a los heridos que más necesitaban su ayuda.[77]
+
+![[attachments/250px-Renarin_confronting_Moash_by_rspixart.jpeg|Renarin enfrentándose a <<Moash\|Moash>>]] 
+
+### La guerra continúa (1175)
+
+#### Evacuando Piedralar
+
+Cuando el [[Cuarto Puente]] estaba evacuando a los habitantes de [[Piedralar]], Renarin utilizó su Iluminación para crear una bola de luz que utilizó para calmar a unos niños asustados mientras subían a la aeronave.[29] Durante la evacuación, Renarin trabajó con [[Dabbid]] para llevar comida y agua a los habitantes del pueblo.[78] Cuando [[Moash]] se mofaba de Kaladin en la casa de [[Roshone]], provocando que éste se quedara helado, Renarin acudió a salvarlo. Utilizó sus poderes para invocar una imagen de una versión alternativa, Radiante, de Moash, que lo asustó y lo hizo huir. Después, Renarin ayudó a Kaladin a volver al Cuarto Puente,[41] y les contó a Teft y a los demás miembros del Puente Cuatro lo que había visto.[79]
+
+La [[Coalición de monarcas\|coalición]] decidió enviar a [[Arshqqam\|la Tocón]] con Shallan y Adolin en su viaje por [[Shadesmar]] a [[Integridad Duradera]] en lugar de a Renarin porque les preocupaba lo que pensaran los [[Honorspren\|honorspren]] sobre la corrupción de Glys.[80]
+
+#### Guerra en Emul
+
+Renarin formaba parte del complot de Jasnah para destituir a [[Ruthar]] de su posición de alto príncipe. La hizo esperar fuera de la tienda en la que se encontraban y la llamó para que entrara y curara a Ruthar después de apuñalarlo en la garganta. Después, Renarin se disculpó con Dalinar por no haberle contado el plan. Renarin también le dijo a Dalinar que había tenido otra visión, y acordaron reunirse al día siguiente para hablar sobre ella.[81]
+
+>“*¿No te parece un giro cruel del destino, padre? La enfermedad en mi sangre se cura para que al fin pueda ser soldado como siempre quise. Pero esa misma curación me provoca otro tipo de ataques. Muchísimo más peligrosos que los anteriores.*”
+>\- Renarin a Dalinar[13]
+
+La noche siguiente, mientras Renarin comía el guiso nocturno con los [[Corredor del Viento\|Corredores del Viento]] escuchando a [[Sigzil]] contar una historia, Dalinar llegó para hablar de su visión. Renarin le dijo que estaba reconsiderando si era prudente o no compartir lo que había visto con alguien más, ya que sospechaba que Odium podía influir en lo que veía. Dalinar le dijo que aunque Odium influyera en las visiones, seguiría siendo conveniente saber lo que se mostraba en la visión. Renarin cedió y abandonaron el círculo de Corredores del Viento para discutirlo en privado.[13]
+
+Cuando llegaron a una zona más tranquila fuera de la [[Laqqi\|aldea]], Renarin volvió a invocar la visión para poder describir lo que había visto con mayor precisión. Le dijo a Dalinar que en la visión aparecía con una armadura esquirlada de color blanco y atravesada por una flecha negra, de espaldas a la imagen de Odium, que se representaba como una luz amarilla y blanca que se extendía hasta la eternidad. Renarin le dijo a Dalinar que creía que la visión decía que Dalinar seguiría luchando en pequeñas batallas y nunca tendría la oportunidad de tener un enfrentamiento real con Odium. Dijo que Odium no tenía ninguna razón para comprometerse a un duelo real de campeones, y que en su lugar retrasaría su enfrentamiento indefinidamente. Dalinar le dijo a Renarin que Odium había accedido a celebrar el combate, pero Renarin replicó que, como no habían acordado una fecha y unos términos definitivos, Odium podría aplazarlo todo lo que quisiera. Luego discutieron cómo la visión futura de Odium era similar a la de Renarin, en el sentido de que ambos sólo veían posibilidades, no resultados definitivos.[13]
+
+![[attachments/439px-Renarin's_Dalinar_vision_by_Nozomi.png|Enseñando a <<Dalinar\|Dalinar>> su visión]] 
+Dalinar le preguntó si podía ver algo más en la visión, y Renarin le respondió que había una negrura entre Dalinar y Odium. Renarin le dijo que eso lo representaba a él mismo. Le explicó que, dado que su visión del futuro afectaba sus propias acciones, eso dificultaba que Odium pudiera ver su futuro ni el de las personas que lo rodeaban. Dalinar agradeció a Renarin esta información y le dijo que no necesitaba ocultar sus habilidades a los demás. Renarin le agradeció el voto de confianza, pero en su interior sabía que, dado que a los pueblos vorin y [[Azishiano\|azishiano]] se les había dicho durante miles de años que ver el futuro era malo, nunca lo aceptarían si supieran lo que podía hacer.[13]
+
+>“*Si yo soy una bendición, padre, ¿cómo podemos rechazar a los demás? ¿Cómo Podemos condenar a quien los creó? Sja-anat no es humana y no piensa como tal, pero creo que de verdad intenta hallar un camino hacia la paz entre los cantores y humanos. A su propia manera.*”
+>\- Renarin a Dalinar[13]
+
+A instancias de Glys, Renarin le preguntó a Dalinar qué pensaba de que otros Radiantes se unieran a los spren corruptos, ya que eso aumentaría su acceso a la visión del futuro. Dalinar le dijo que tendría que considerarlo, ya que aún no se sentía cómodo con la idea de que Sja-anat corrompiera más spren. Dalinar le dijo a Renarin que debería hablar con él si tenía más visiones, ya que él también tenía experiencia en verlas. Glys preguntó a Renarin quién sería un buen candidato para otro spren como él, y Renarin le recomendó a Rlain.[13]
+
+Más tarde, Renarin tuvo una visión relacionada con Taravangian y lo visitó para preguntarle al respecto. Le dijo a Taravangian que algo había cambiado en él y le preguntó por qué, pero Taravangian no dio ninguna respuesta. Renarin le dijo que en su visión estaba envuelto en la oscuridad, con pequeños puntos de luz que se abrían paso. Le dijo que eso significaba que había una forma de redimirlo, si decidía hacerlo. Antes de marcharse, Renarin le dijo a Taravangian que lo avisaría si encontraba una forma de ayudarlo a tomar una decisión.[10] En algún momento de las semanas siguientes, Renarin le dio a Taravangian una nota con las palabras «Lo siento» junto a dos gemas que contenían [[Vientospren\|vientospren]] corruptos. Estos spren fueron los que permitieron a Taravangian atraer a Rayse a su casa para poder usar a [[Sangre Nocturna]] para matarlo y tomar su [[Esquirla]].[82] No está claro cuánto sabía Renarin del plan.
+
+### Reino Espiritual (1175)
+
+*[expandir]*
+
+### Noche de las Penas (1175-)
+
+*[expandir]*
+
+## Relaciones
+
+![[attachments/325px-Kholin_Brothers_by_clarinking.jpg|Renarin con <<Adolin\|Adolin>>]] 
+
 ### Adolin
-Renarin is very close to [[Adolin\|Adolin]], and respects him greatly almost to the point of hero-worship. The brothers share a high level of trust and friendship. Renarin occasionally acts as a mediator when his brother and father have disagreements, and he often restrains Adolin from acting rashly towards Sadeas and others who insult Dalinar. Adolin often encourages Renarin, and he helps him to learn how to use his Shards. While other people see Renarin as awkward and slow-thinking, Adolin knows that this is actually because Renarin is thoughtful and takes time to consider his words before speaking. Renarin often worries about Adolin's safety and will intervene, often at great danger to himself, to try and help his brother.
+
+Renarin está muy unido a [[Adolin]], y lo respeta mucho, casi hasta el punto de adorarle como a un héroe.[3] Los hermanos comparten un alto grado de confianza y amistad. Renarin actúa ocasionalmente como mediador cuando su hermano y su padre tienen desacuerdos, y a menudo impide que Adolin actúe precipitadamente con Sadeas y otros que insultan a Dalinar.[1][16] Adolin suele animar a Renarin,[51] y lo ayuda a aprender a usar sus esquirladas.[62][28] Mientras que otras personas ven a Renarin como torpe y de pensamiento lento, Adolin sabe que en realidad esto se debe a que Renarin es reflexivo y se toma su tiempo para considerar sus palabras antes de hablar.[28] Renarin a menudo se preocupa por la seguridad de Adolin e interviene, a menudo con gran riesgo para sí mismo, para tratar de ayudar a su hermano.[57][12][40]
 
 ### Dalinar
-Renarin has a very strong relationship with his father, [[Dalinar\|Dalinar]], and he wishes to be a son whom Dalinar can be proud of. He is highly respectful towards his father and tries to do what he asks of him. Renarin is a legitimate child of Dalinar and Evi. Dalinar is not as strict with Renarin as he is with his older brother. Dalinar is very supportive of Renarin and tries to encourage him to fulfill his potential. He will often reassure him that he is more skilled than he thinks, occasionally to the point of exaggeration. When Renarin goes to the meetings of the scholars in Urithiru, Dalinar sometimes joins the meetings to show support for his son and to dispel the notion that he is acting unmasculine. Dalinar and Renarin share a bond over the fact that both of them experience visions against their will. After he learns about what happened to his mother Renarin chooses to blame Odium for her death instead of Dalinar so he would not lose him as well.
+
+Renarin tiene una relación muy estrecha con su padre, [[Dalinar]], y desea ser un hijo del que pueda estar orgulloso. Es muy respetuoso con su padre y trata de hacer lo que le pide.[19][61] Es hijo legítimo de Dalinar y Evi.[83] Dalinar no es tan estricto con Renarin como lo es con su hermano mayor.[84] Dalinar apoya mucho a Renarin y trata de animarlo a desarrollar su potencial. A menudo le asegurará que es más hábil de lo que cree,[71] en ocasiones hasta la exageración.[3] Cuando Renarin acude a las reuniones de los eruditos en Urithiru, Dalinar a veces se une a ellas para mostrar su apoyo a su hijo y disipar la idea de que actúa de forma poco masculina.[15] Dalinar y Renarin comparten un vínculo por el hecho de que ambos experimentan visiones en contra de su voluntad. Después de enterarse de lo que le ocurrió a su madre, Renarin opta por culpar a Odium de su muerte en lugar de a Dalinar, para no perder también a su padre.[13]
 
 ### Evi
-Renarin is very close with his mother, [[Evi\|Evi]]. She told him myths and stories about Roshar when he was a young boy. She also tells him what a great man his father is, making him believe that Dalinar is the perfect Alethi officer.  After her death, he burns incense, likely to remember her scent or carry on her Riran religious tradition.  He and Adolin keep a piece of her jewelry--a length of chain--as a good luck token, and Renarin sometimes uses it as a stim.
 
-  Renarin with <<Rlain\|Rlain>>
-### Bridge Four
-After Renarin joins [[Bridge Four\|Bridge Four]], the other members, especially [[Moash\|Moash]], are hostile and unwelcoming towards him, but he quickly develops a very close relationship with the other [[Bridgemen\|bridgemen]]. After he reveals to everyone that he is a Truthwatcher and the other members of Bridge Four become [[Windrunner\|Windrunner]] [[Squire\|squires]], Renarin begins to feel that he is too different from the other men and considers leaving the squad, but Rock reassures him that he belongs in the group. When Renarin starts attending meetings with the other scholars and begins learning how to read, the other members of Bridge Four, notably [[Skar\|Skar]] and [[Drehy\|Drehy]], are made uncomfortable by what he is doing, but [[Kaladin\|Kaladin]] and Rock reassure them. Renarin is most comfortable when he is around the men of Bridge Four and the other Windrunners. Even after Bridge Four drifts apart and transitions into its new role as the leaders of the expanded Order of Windrunners, Renarin still attends their nightly stew and it is one of the only times that he is fully relaxed.
+Renarin está muy unido a su madre, [[Evi]]. De niño, ella le contaba mitos e historias sobre Roshar.[52] También le contaba lo gran hombre que es su padre,[54] haciéndole creer que Dalinar es el perfecto oficial alezi.[13]  Después de su muerte, Renarin quema incienso,[53] probablemente para recordar su aroma o continuar con su tradición religiosa rirana.[85] Él y Adolin conservan una pieza de su joyería, una cadena, como un amuleto de buena suerte,[27][12] y Renarin a veces la utiliza como objeto para calmarse.[15]
+
+![[attachments/300px-Renarin_and_Rlain_by_rspixart.jpg|Renarin con <<Rlain\|Rlain>>]] 
+
+### Puente Cuatro
+
+Después de que Renarin se una al [[Puente Cuatro]], los otros miembros, especialmente [[Moash]], se muestran hostiles y poco acogedores con él,[26] pero rápidamente desarrolla una relación muy estrecha con los otros [[Cuadrilla del puente\|hombres del puentes]].[65] Después de revelar a todos que es un Vigilante de la Verdad y de que los otros miembros del Puente Cuatro se conviertan en [[Escudero\|escuderos]] de [[Corredor del Viento\|Corredores del Viento]], Renarin empieza a sentir que es demasiado diferente de los otros hombres y considera abandonar el grupo, pero Roca le asegura que pertenece al grupo.[23] Cuando Renarin empieza a asistir a las reuniones con los otros eruditos y comienza a aprender a leer, los otros miembros del Puente Cuatro, especialmente [[Cikatriz]] y [[Drehy]], se sienten incómodos por lo que está haciendo, pero [[Kaladin]] y Roca los tranquilizan.[22] Renarin se siente más cómodo cuando está rodeado de los hombres del Puente Cuatro y de los otros Corredores del Viento.[13] Incluso después de que el Puente Cuatro se separe y pase a desempeñar su nuevo papel como líder de la ampliada Orden de los Corredores del Viento, Renarin sigue asistiendo a su guiso nocturno y es uno de los únicos momentos en los que se encuentra totalmente relajado.[13]
 
 ### Rlain
-Renarin is very friendly with [[Rlain\|Rlain]] and often goes out of his way to speak with him. He has romantic feelings towards [[Rlain\|Rlain]], though he has not yet told anyone else about it. Renarin is the one that recommends to [[Sja-anat\|Sja-anat]] that she send [[Tumi\|Tumi]] to bond with Rlain.
 
-## Quotes
->“*What of you, young Prince Renarin? Your father wishes me to leave you alone. Can you speak, yet say nothing ridiculous?*
-\-“Nothing ridiculous,” Renarin said slowly.
+Renarin es muy amigable con [[Rlain]] y a menudo se desvía de su camino para hablar con él.[22] Tiene sentimientos románticos hacia [[Rlain]], aunque todavía no se lo ha contado a nadie más.[86][87] Renarin es quien recomienda a [[Sja-anat]] que envíe a [[Tumi]] a vincularse con él.[2]
 
+## Citas
 
->“*Kid, you're the expert on what’s weird. We’ll trust your word.*”
-\-Teft on Renarin[72]
+>“*¿Y tú, joven príncipe Renarin? Tu padre desea que te deje en paz. ¿Puedes hablar y decir algo que no sea ridículo?   *
+>\- Algo que no sea ridículo…
 
+>“*Chaval, el experto en cosas raras eres tú. Confiamos en tu criterio. *”
+>\- Teft a Renarin[72]
 
 ## Trivia
-In the original draft of [[The Way of Kings Prime\|The Way of Kings Prime]], Renarin was the one who wrote the [[Diagram (literature)\|Diagram]].
-Renarin will be the flashback character in the seventh book of the Stormlight Archive at which point he would be in his thirties, but this is not a guarantee that Renarin will be alive at the time of that book.
-The scene with Jasnah and Renarin at the end of *[[Oathbringer\|Oathbringer]]* is [[Brandon\|Brandon's]] favorite scene in the book.
 
+- En el borrador original de [[El camino de los reyes Prime]], Renarin fue quien escribió el [[Diagrama (literatura)\|Diagrama]].[88]
 
-https://coppermind.net/wiki/Renarin_Kholin
+- Renarin será el protagonista de los flashbacks en el séptimo libro del *Archivo de las tormentas*,[89] cuando tenga más de treinta años,[90] pero esto no garantiza que vaya a estar vivo cuando se llegue a ese libro.[91]
+
+- La escena con Jasnah y Renarin al final de [[Juramentada]] es la escena favorita de [[Brandon Sanderson\|Brandon]] en el libro.[92]

@@ -1,39 +1,31 @@
-|**Rittle**|
+---
+url: "https://es.coppermind.net/wiki/Rittle"
+---
+|**Rittle **||
 |-|-|
-|**Profession**|Guard|
-|**Religion**|[[Survivorism\|Survivorism]]|
-|**Groups**|[[Yeden\|Yeden's]] army Venture army|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hero of Ages\|The Hero of Ages]]*|
+|**Oficio **|Guardia|
+|**Religión **|[[Supervivencialismo]]|
+|**Grupo **|Ejercito de [[Yeden]](anteriormente) Ejército de Venture|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Héroe de las Eras]]*|
 
-**Rittle** is a guard in [[Luthadel\|Luthadel]] on [[Scadrial\|Scadrial]].
+**Rittle** era un guardia de [[Luthadel]], en [[Scadrial]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+No le gustan las charlas triviales. Lleva un colgante de una lanza de plata, ya que es miembro de la [[Iglesia del Superviviente]].[1][2]
 
-2. [[#The Skaa Rebellion]] 
-2. [[#The New Empire]] 
+## Historia
 
+### La revuelta Skaa
 
-3 Notes. [[#Notes]] 
+Rittle fue reclutado para el ejército de [[Kelsier]], y estuvo presente en la lucha de [[Demoux]] contra [[Bilg]].[2]
 
+### El Nuevo Imperio
 
-## Appearance and Personality
-He is not much for small talk. He wears a pendant of a silver spear, as he is a member of the [[Church of the Survivor\|Church of the Survivor]].
+Él estaba de guardia con [[Wellen]] en la noche en la que [[TenSoon]] se hizo pasar por [[Kelsier]].[1] Se sorprendió y tuvo miedo de ver a "Kelsier",  aunque preguntó por qué había enviado las [[Bruma\|brumas]] para matarlos y no quería revelar información sobre el rey [[Penrod]].[1] Le dijo a TenSoon que nadie sabía el paradero de [[Vin]].[1] TenSoon le dijo a Rittle y Wellen que sacasen a la gente de la ciudad debido al desastre inminente.[1]
 
-## History
-### The Skaa Rebellion
-Rittle was recruttied to [[Kelsier\|Kelsier's]] army, and was present to watch [[Demoux\|Demoux]] fight against [[Bilg\|Bilg]].
-
-### The New Empire
-He was on guard with [[Wellen\|Wellen]] on the night that [[TenSoon\|TenSoon]] impersonated [[Kelsier\|Kelsier]]. He was shocked and afraid to see "Kelsier", although he asked him why had sent the [[Mist\|mists]] to kill them and he did not want to divulge information about King [[Penrod\|Penrod]]. He told TenSoon that no one knew [[Vin\|Vin's]] whereabouts. TenSoon went on to tell Rittle and Wellen to lead people out of the city due to impending disaster.
-Rittle, Wellen, and a small group of other people that saw TenSoon set an evacuation into motion that resulted in hundreds of thousands of refugees heading to the [[Pits of Hathsin\|Pits of Hathsin]]. Rittle and Wellen were asked to speak to [[Demoux\|Demoux]] and [[Elend\|Elend]] to verify their account of Kelsier. Rittle told Elend that he was certain they had seen Kelsier, although Elend noted that he had not left his best soldiers behind when he left Luthadel, and that Rittle did not look like a reliable witness. However, Rittle was insistent that he recognized Kelsier; he had converted to the Church of the Survivor on the day of Kelsier's death and he had seen him in person at the [[Arguois caverns\|Arguois caverns]] on the day that Demoux fought [[Bilg\|Bilg]]. Elend was still somewhat skeptical of his account, but believed that Rittle and Wellen were heroes anyway given the turmoil in Luthadel.
-
-
-
-https://coppermind.net/wiki/Rittle
+Rittle, Wellen y un pequeño grupo de otras personas que vieron a TenSoon pusieron en marcha una evacuación que resultó en cientos de miles de refugiados dirigiéndose a los [[Pozos de Hathsin]].[2] Pidieron a Rittle y Wellen que hablasen con [[Demoux]] y [[Elend]] para confirmar su relato sobre Kelsier. Rittle le dijo a Elend que estaba seguro de haber visto a Kelsier, aunque Elend observó que no había dejado atrás a sus mejores soldados cuando dejó Luthadel, y que Rittle no parecía ser un testigo fiable. Sin embargo, Rittle insistió en que reconoció a Kelsier; se había convertido a la Iglesia del Superviviente en el día de la muerte de Kelsier y lo había visto en persona en las [[Cuevas de Arguois]] el dia de Demoux luchó con [[Bilg]].[3][1] Elend seguía siendo un tanto escéptico de su relato, pero creía que Rittle y Wellen eran héroes de todas maneras dada la confusión en Luthadel.[1]

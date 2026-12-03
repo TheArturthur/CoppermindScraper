@@ -1,37 +1,37 @@
-|**Shin Kak Nish**|
+---
+url: "https://es.coppermind.net/wiki/Shin_Kak_Nish"
+---
+|**Shin Kak Nish **||
 |-|-|
-||
-|**Era**|[[Heraldic Epochs\|Heraldic Epochs]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-SK_Shin_kak_Nish_locator.png]]||
+|**Era **|[[Épocas Heráldicas]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Shin Kak Nish** was one of the [[Silver Kingdoms\|Silver Kingdoms]] of [[Roshar\|Roshar]].
+**Shin Kak Nish** era uno de los [[Reinos Plateados]] de [[Roshar]].[1]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 Culture. [[#Culture]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Shin Kak Nish se situaba en la costa occidental del continente roshariano y limitaba con los Reinos Plateados de [[Iri]], [[Sela Tales]] y [[Makabakam]]. El territorio del reino era en esencia el mismo que el que ahora ocupa el país moderno llamado [[Shinovar]].[1][2] Estaba aislado de los reinos colindantes por las [[Montañas Brumosas]]. Su litoral junto al [[Mar de Aimia\|mar de Aimia]] era largo y montañoso.[1]
 
+El reino era el hogar de una [[Puerta Jurada]], aunque se desconoce su localización exacta. Parece ser la única Puerta Jurada que [[Nazh]] no ubicó en una ciudad en concreto durante sus investigaciones.[3]
 
-## Geography
-Shin Kak Nish was situated on the west coast of the Rosharan continent, bordering the Silver Kingdoms of [[Iri\|Iri]], [[Sela Tales\|Sela Tales]] and [[Makabakam\|Makabakam]]. The kingdom's territory was essentially the same as the modern country of [[Shinovar\|Shinovar]]. It was separated from the bordering kingdoms by the [[Misted Mountains\|Misted Mountains]], and it had a long, mountainous coastline on the [[Aimian Sea\|Aimian Sea]].
-The kingdom contained an [[Oathgate\|Oathgate]], but its exact location is not known. It appears to be the only Oathgate that [[Nazh\|Nazh]] did not narrow down to a particular city in his research.
+## Cultura
 
-## Culture
-Shin Kak Nish was the original land given to humans when they arrived on Roshar as refugees from a (possibly self-inflicted) cataclysm on [[Ashyn\|Ashyn]]. The humans brought non-native flora and fauna with them, giving Shin Kak Nish a unique ecosystem that has persisted into the modern day. The ground is generally covered in soil and grass, rather than bare stone as in most of Roshar. Additionally, [[Highstorm\|highstorms]] are quite weak by the time they reach Shin lands,  and [[Spren\|spren]] are relatively rare. The Shin people also have a distinct physical appearance compared to other Rosharans, with pale skin and large, round eyes with no epicanthic folds.
-Due to their isolation, the Shin people also developed unique food and drink. They are the only culture that makes wine from actual grapes, as grapes are not otherwise native to Roshar and "wine" is typically made from other fruits. In one of [[Dalinar's visions\|Dalinar's visions]], [[Nohadon\|Nohadon]] mentioned that he planned to bake Shin loaf bread, and that it was notably fluffier than bread made from other grains on Roshar.
-The Shin people typically append one of their parent's names to their given name (e.g. [[Szeth-son-Neturo\|Szeth-son-Neturo]]) and this tradition dates to the Silver Kingdoms era, if not earlier.
-Like the other Silver Kingdoms, the name Shin Kak Nish is a palindrome, considered holy in [[Vorinism\|Vorinism]]. The Shin have their own names for each [[Herald\|Herald]] of the [[Almighty\|Almighty]], such as [[Nale\|Nin-son-God]] and [[Ishar\|Ishu-son-God]]. "Kak" may derive from [[Kalak\|Kalak]], one of the Heralds, or the number 8. Modern Shin people have their own religious traditions such as [[Stone Shamanism\|Stone Shamanism]], but it is not clear when these traditions began.
+Shin Kak Nish era la tierra original que se les cedió a los humanos cuando llegaron como refugiados a Roshar después de un (posiblemente autoinfligido) cataclismo en [[Ashyn]].[4][5][6] Los humanos trajeron consigo flora y fauna que no eran originarias de Roshar, dotando a Shin Kak Nish de un ecosistema único que aún persiste a día de hoy.[5] Por lo general, el suelo está cubierto de tierra y césped, en vez de piedra desnuda como en la mayor parte de Roshar.[7] Adicionalmente, las [[Alta tormenta\|altas tormentas]] son bastante débiles en el momento en el que alcanzan tierra shin,[8]  y los [[Spren\|spren]] son relativamente poco comunes.[9] Los shin tienen también una apariencia física distintiva en comparación con otros rosharianos: su piel es pálida y sus ojos redondos y carentes de pliegue epicántico.[10][11]
 
-## History
-For more information, see [[Shinovar\|Shinovar]].
-According to the [[Eila Stele\|Eila Stele]], the humans who had been accepted into Roshar by the [[Singer\|singers]] later turned on them using the power of [[Surgebinding\|Surgebinding]]; the singers began calling the humans "[[Voidbringer\|Voidbringers]]".
-During the [[Heraldic Epochs\|Heraldic Epochs]], Shin Kak Nish seemed to have a working relationship with the other kingdoms. Because of its geographic isolation, use of their [[Oathgate\|Oathgate]] was likely key to their interaction with other peoples. Although records are spotty, some Shin people were either [[Knights Radiant\|Knights Radiant]] or fought alongside them in the [[Desolation\|Desolations]], such as [[Naze-daughter-Kuzodo\|Naze-daughter-Kuzodo]] and [[Malad-son-Zent\|Malad-son-Zent]].
-Despite its location surrounded by nearly impenetrable mountains, the kingdom did have some conflicts with its neighbors. [[Nohadon\|Nohadon]] spoke to [[Dalinar\|Dalinar]] about an ancient conflict near the Shin Kak Nish border after a Desolation. At some point, a Shin leader named [[Shubreth-son-Mashalan\|Shubreth-son-Mashalan]] led a campaign known as the Shin invasion and presumably took over a large portion of the continent behind the might of his cavalry, since horses were among the animals that humans had brought to Shin Kak Nish. However, Shubreth's empire is thought to have collapsed because it expanded too quickly.
-A Shin man appeared to be the first person to find the abandoned [[Honorblade\|Honorblades]] after the [[Recreance\|Recreance]] and most of them remained with the Shin for millenia. In the modern day, the Shin people are generally thought of as pacifistic isolationists. Because of their secretive nature, it is not clear how or why Shin society may have changed after significant events in their history such as the Shin invasion or the end of the Heraldic Epochs.
+Debido a su aislamiento, los shin también idearon platos y bebidas únicos. Su cultura es la única en la que el vino se prepara a partir de uvas normales,[12] ya que las uvas no son nativas de Roshar y el «vino» se suele elaborar a partir de otras frutas.[13] En una de las [[Visiones de Dalinar\|visiones de Dalinar]], [[Nohadon]] menciona que tenía previsto preparar hogazas de pan shin, y que era notablemente más mullido que el pan preparado a partir de otros granos de Roshar.[10]
 
+Normalmente, los shin añaden el nombre de uno de sus padres a su propio nombre (p. ej.: [[Szeth-hijo-Neturo]]); esta tradición se remonta a la época de los Reinos Plateados, o incluso antes.[14]
 
+Al igual que el resto de Reinos Plateados, el nombre Shin Kak Nish es un palíndromo, algo sagrado para el [[Vorinismo\|vorinismo]]. Los shin tienen sus propios nombres para cada [[Heraldo]] del [[Todopoderoso]], como [[Nale\|Nin-hijo-Dios]][15] e [[Ishar\|Ishu-hijo-Dios]].[16] «Kak» podría venir de [[Kalak]], uno de los Heraldos, o del número ocho.[17] Los shin modernos tienen sus propias tradiciones religiosas, como el [[Chamanismo de la piedra]], aunque no está claro cuándo comenzaron dichas tradiciones.
 
-https://coppermind.net/wiki/Shin_Kak_Nish
+## Historia
+
+Según el *[[Eila Stele]]*, los humanos que fueron aceptados en Roshar por los [[Cantor\|cantores]] se volvieron más tarde en su contra empleando el poder de la [[Potenciación\|potenciación]]. A partir de ese momento, los cantores empezaron a llamar a los humanos «[[Portadores del Vacío]]».[18]
+
+Durante las [[Épocas Heráldicas]], Shin Kak Nish parecía mantener una buena relación con el resto de reinos. Es probable que, debido a su aislamiento geográfico, el uso de su [[Puerta Jurada]] fuera clave para la interacción con otros pueblos.[19] Aunque los registros no son claros, había shin que o bien eran [[Caballeros Radiantes]], o bien luchaban a su lado durante las [[Desolación\|Desolaciones]], como [[Naze-hija-Kuzodo]][20] y [[Malad-hijo-Zent]].[14]
+
+A pesar de su localización, rodeada por montañas prácticamente impenetrables,[21] el reino tenía conflictos con los reinos vecinos. [[Nohadon]] le habló a [[Dalinar]] de un antiguo conflicto cerca de la frontera de Shin Kak Nish tras una Desolación.[10] En algún momento, un líder shin llamado [[Shubreth-hijo-Mashalan]] lideró una campaña conocida como la invasión Shin y presumiblemente invadió una gran parte del continente gracias a la fuerza de su caballería,[22][23][24] pues los caballos eran una de las especies de animales que los humanos habían llevado a Shin Kak Nish.[5] Sin embargo, se cree que el imperio de Shubreth colapsó debido a que se expandió demasiado rápido.[22]
+
+Fue un hombre shin el primero en encontrar las [[Hoja de Honor\|hojas de Honor]] abandonadas tras la [[Traición]][14], la mayoría de las cuales permanecieron con los shin durante milenios.[25][26] Actualmente, se suele considerar a los shin como aislacionistas pacíficos.[27][7] Dada su naturaleza reservada,[25] no está claro de qué manera o por qué motivos la sociedad shin podría haber cambiado después de eventos significativos de su historia como la invasión shin o el final de las Épocas Heráldicas.[28]

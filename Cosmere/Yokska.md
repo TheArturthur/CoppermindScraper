@@ -1,41 +1,39 @@
-|**Yokska**|
+---
+url: "https://es.coppermind.net/wiki/Yokska"
+---
+|**Yokska **||
 |-|-|
-|**Spouse**|Husband|
-|**Profession**|Tailor|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Ethnicity**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Cónyuge **|Marido[1]|
+|**Oficio **|Sastra|
+|**Residencia **|[[Kholinar]]|
+|**Etnia **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Yokska** is a [[Thaylen\|Thaylen]] tailor in [[Kholinar\|Kholinar]] on [[Roshar\|Roshar]].
+**Yokska** es una sastra [[Thayleño\|thayleña]] en [[Kholinar]], [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Yokska es bajita, rolliza y a la moda. Tiene las tradicionales cejas largas y blancas de Thaylen, que lleva formando tirabuzones. Es educada y respeta la monarquía alezi. Sigue las [[Pasiones]] thayleñas.[1]
 
+Tras la ocupación de Kholinar por parte de los [[Cantores\|cantores]], Yokska adelgaza, se vuelve flaca y viste ropas de obrera.[2]
 
-## Appearance and Personality
-Yokska is short, plump and fashionable. She has traditional long white Thaylen eyebrows, which she wears in ringlets. She is polite, and she respects the Alethi monarchy. She follows the Thaylen [[Passions\|Passions]].
-After the [[Singer\|singers]] occupy Kholinar, Yokska becomes thin and scrawny and wears lowly worker's clothes.
+## Atributos y habilidades
 
-## Attributes and Abilities
-Yokska speaks [[Alethi\|Alethi]] and is able to write in [[Women's script\|women's script]]. She is quite attuned to the goings-on in the city. She is a skilled tailor who attracts demanding clients, and she travels to places such as [[Liafor\|Liafor]] to stay informed about the latest fashion trends. She is well known as a tailor skilled at creating new designs of clothing.
+Yokska habla [[Alezi\|alezi]] y sabe escribir en [[Escritura femenina\|escritura femenina]]. Está muy al tanto de lo que ocurre en la ciudad.[1] Es una hábil sastra que atrae a clientes exigentes, y viaja a lugares como [[Liafor]] para mantenerse informada sobre las últimas tendencias de la moda.[3][4] Es conocida como sastra experta en crear nuevos diseños de ropa.[2]
 
-## History
-Yokska and her husband ran a tailor shop in Kholinar that catered to wealthy male customers; the shop had a showroom, a workroom, and separate living quarters. She had presumably lived in Kholinar for some time, as [[Adolin Kholin\|Adolin Kholin]] was a dedicated customer. Yokska employed at least one maid in the shop.
+## Historia
 
->“*But oh! When that new storm came, the one with the red lightning, it left a gloom over the palace. So nasty! Dark times. I suppose … suppose those haven't ended.*”
-\-Yokska[1]
+Yokska y su marido regentaban una sastrería en Kholinar que atendía a clientes masculinos adinerados; la tienda tenía una sala de exposición, una sala de trabajo y viviendas separadas.[4][1] Es de suponer que llevaba algún tiempo viviendo en Kholinar, ya que [[Adolin Kholin]] era un cliente asiduo. Yokska empleaba al menos a una criada en la tienda.[1][5]
 
-During the [[Siege of Kholinar\|Siege of Kholinar]], Adolin brought [[Elhokar\|Elhokar's]] rescue party to Yokska's shop; he trusted Yokska and thought it would be an inconspicuous place to hide. [[Elhokar\|Elhokar]], [[Kaladin\|Kaladin]], and Adolin interviewed Yokska regarding the recent events in the city. Although she was a bit scattered, she was able to provide a significant amount of information regarding [[Aesudan\|Aesudan's]] strange behavior, the execution of [[Pai\|Pai]], the arrival of the [[Everstorm\|Everstorm]], the [[Screamers\|screamers]], and the disappearance of the [[Palace Guard\|Palace Guard]]. She provided some hope when she mentioned that some [[Lighteyes\|lighteyes]] and the [[Kholinar Wall Guard\|Wall Guard]] had resisted Aesudan's orders. The three men kept asking questions until [[Shallan\|Shallan]] noticed that Yokska needed a break. While the interview was happening, [[Ishnah\|Ishnah]] searched Yokska's bedroom and did not find anything incriminating.
-The shop was in an area of the city that had remained relatively unscathed by the events of the siege. It remained the rescue party's base of operations, and they held several meetings there. Yokska continued to provide information about the city—including Brightlord [[Velalant\|Velalant]], the food shortage, and the [[Cult of Moments\|Cult of Moments]]—while Elhokar and his party formulated their plan to open the [[Oathgate\|Oathgate]] adjacent to the palace. She also made Adolin a flamboyant suit to use as part of his disguise while in public.
-Just before the [[Voidbringer\|Voidbringer]] assault on the palace, Adolin thanked Yokska for her help and instructed her to flee towards the [[Shattered Plains\|Shattered Plains]] if the city fell. Yokska was already unsettled by the recent turns of events in the city, and was shocked that she and her husband would have to travel so far.
-After the [[Singer\|singers]] took over Kholinar Yokska was not able to continue working as a tailor, but she was able to maintain her reputation. When Lady [[Leshwi\|Leshwi]] needed an expert tailor to design new robes for her, she asked her [[Voice\|Voice]], [[Venli\|Venli]], to find an expert tailor to do it for her. Venli found Yokska and brought her before Leshwi, but the [[Fused\|Fused]] refused to have a human work for her and insisted on using a singer. Leshwi told Venli to have Yokska teach an [[Artform\|artform]] singer who could then do the job Leshwi needed done.
+>“*Pero ¡ah! Cuando llegó la tormenta nueva, esa de los relámpagos rojos, dejó una tiniebla sobre palacio. ¡Qué horror! Fueron tiempos oscuros. Supongo... que aún no han terminado.*”
+>\- Yokska[1]
 
+Durante el [[Asedio a Kholinar]], Adolin llevó al grupo de rescate de [[Elhokar]] a la tienda de Yokska; confiaba en ella y pensó que sería un lugar discreto para esconderse.[3] [[Elhokar]], [[Kaladin]] y Adolin preguntaron a Yokska sobre los últimos acontecimientos en la ciudad. Aunque estaba un poco dispersa, pudo proporcionar una cantidad significativa de información sobre el extraño comportamiento de [[Aesudan]], la ejecución de [[Pai]], la llegada de la [[Tormenta eterna\|tormenta eterna]], los [[Chilladores\|chilladores]] y la desaparición de la [[Guardia de palacio\|guardia de palacio]]. Aportó algo de esperanza cuando mencionó que algunos [[Ojos claros\|ojos claros]] y la [[Guardia de la Muralla de Kholinar\|Guardia de la Muralla]] se habían resistido a las órdenes de Aesudan. Los tres hombres siguieron haciendo preguntas hasta que [[Shallan]] se dio cuenta de que Yokska necesitaba un descanso. Mientras se producía la entrevista, [[Ishnah]] registró el dormitorio de Yokska y no encontró nada incriminatorio.[1]
 
+La tienda estaba en una zona de la ciudad que había permanecido relativamente intacta a los acontecimientos del asedio.[6] Siguió siendo la base de operaciones del grupo de rescate, que celebró allí varias reuniones.[4][7] Yokska continuó proporcionando información sobre la ciudad (incluyendo al brillante señor [[Velalant]], la escasez de alimentos y el [[Culto de los Momentos]]) mientras Elhokar y su grupo formulaban su plan para abrir la [[Puerta Jurada]] adyacente al palacio.[5] También le hizo a Adolin un llamativo traje para que lo usase como parte de su camuflaje cuando estuviese en público.[4]
 
-https://coppermind.net/wiki/Yokska
+Justo antes del asalto de los [[Portadores del Vacío]] al palacio, Adolin agradeció a Yokska su ayuda y le indicó que huyese hacia las [[Llanuras Quebradas]] si la ciudad caía. Yokska ya estaba intranquila por los recientes acontecimientos en la ciudad, y se sorprendió de que ella y su marido tuviesen que viajar tan lejos.[7]
+
+Después de que los [[Cantores\|cantores]] se hiciesen con el control de Kholinar, Yokska no pudo seguir trabajando como sastra, pero pudo mantener su reputación. Cuando la dama [[Leshwi]] necesitó un sastre experto que le diseñase nuevas túnicas, le pidió a su [[Voz]], [[Venli]], que encontrase un sastre experto que lo hiciese por ella. Venli encontró a Yokska y la llevó ante Leshwi, pero la [[Fusionado\|Fusionada]] se negó a que un humano trabajase para ella e insistió en utilizar a un cantor. Leshwi le dijo a Venli que hiciese que Yokska enseñase a un cantor en [[Forma artística\|forma artística]] que pudiese hacer el trabajo que Leshwi necesitaba.[2]

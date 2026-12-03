@@ -1,58 +1,61 @@
-|**Braize**|
+---
+url: "https://es.coppermind.net/wiki/Braize"
+---
+|**Braize **||
 |-|-|
-||
-|**[[Shard\|Shards]]**|[[Odium\|Odium]]|
-|**[[Investiture\|Investitures]]**|*Unknown*|
-|**System**|[[Rosharan system\|Rosharan system]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Braize.png]]||
+|**[[Esquirla\|Esquirlas]] **|[[Odium]]|
+|**[[Investidura\|Investiduras]] **|*Desconocido*|
+|**Sistema **|[[Sistema roshariano]][1]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*The place is barren, devoid of life, merely a dark sky, endless windswept crags, and a broken landscape. And a lot of souls, a lot of not particularly sane souls.*”
-\-Raboniel to Navani about Braize.[2]
+>“*[...] ese lugar es baldío, desprovisto de vida. Solo hay un cielo oscuro, inacabables riscos barridos por el viento y un paisaje roto. Y muchas almas. Muchas almas no demasiado cuerdas. *”
+>\- Rabeniel a Navani acerca de Braize.[2]
 
+**Braize** es un [[Cosmere\|planeta]] ubicado en el [[Sistema roshariano\|sistema roshariano]].[3] Es el tercer planeta de su sistema solar, después de [[Ashyn]] y [[Roshar]].
 
-**Braize** is a [[/wiki/Cosmere#Planets]] in the [[Rosharan system\|Rosharan system]]. It is the third planet from the sun, after [[Ashyn\|Ashyn]] and [[Roshar\|Roshar]].
+## Etimología
 
-## Contents
+Braize recibe su nombre de [[Rayse]].[4] Actualmente se desconocen más detalles sobre su origen.
 
-1 Etymology. [[#Etymology]] 
-2 Ecology and Geography. [[#Ecology and Geography]] 
-3 History. [[#History]] 
-4 Prison. [[#Prison]] 
-5 Culture. [[#Culture]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+## Ecología y geografía
 
+>“*Obviamente, iba a tener que devolverlos a Braize de todas maneras. El planeta tenía sus propiedades extrañas y atraía las almas, pero necesitaba que ellos... hicieran las veces de cerradura, por así decirlo. Sus almas actuaban en cierto modo igual que la mía, que mantenía a Odium atrapado en el sistema, pero con los Fusionados. Era una solución maravillosa. Les permitía experimentar, a un nivel inferior, lo que significaba ser una divinidad.*”
+>\- Tanavast sobre Braize y el Juramento[5]
 
-## Etymology
-Braize is named after [[Rayse\|Rayse]]. Further details of its derivation are currently unknown.
+Braize es un mundo frío, estéril e inhóspito que está más alejado del sol que Roshar. No hay vida biológica en su superficie.[2] A pesar de esto, es habitable, aunque a duras penas.[6] En su lugar, el planeta está lleno de nada más que un roto paisaje rocoso lleno de riscos y abismos sin fuentes de luz disponibles. Incluso el cielo se describe como oscuro en todo momento.[2][7] Durante su visión del planeta, [[Kaladin]] experimenta fuertes vientos, así como destellos de luz, potencialmente rayos, pero no está claro cuánto de esto era cierto y cuánto fue añadido por [[Odium]] para asustarlo.[7] El planeta tiene atmósfera, aunque débil.[2][7]
 
-## Ecology and Geography
->“*Of course, I would need to send them back to Braize anyway. The planet had its strange properties, attracting souls, but I needed them to … act as a lock, so to speak. Their souls worked after the fashion of my own—which trapped Odium in this system—upon the Fused. This was a wonderful solution. It let them experience, in a small way, what it was to be divine.*”
-\-Tanavast on Braize and the Oathpact[5]
+Debido a la naturaleza extrema de su paisaje, la única vida en el planeta es la de los [[Spren\|spren]] conscientes de sí mismos, así como la de los [[Fusionado\|Fusionados]].[2][8] A pesar de esto, sólo los spren de Odium son bienvenidos; para aquellos que no están alineados con él, la visita es difícil y peligrosa.[8][9] Uno de esos peligros de los que hablaba [[Rabeniel]] mientras desalentaba a [[Navani]] de visitarlo era el de una «tormenta» que aparentemente rodea el planeta en [[Shadesmar]], aunque no está claro sin embargo a qué se refería con esto.[2]
 
-Braize is a cold, barren and inhospitable world that is farther out from the sun than Roshar. It contains no biological life on its surface. Though it is habitable, albeit barely. Instead, the planet is full of nothing more than a broken, rocky landscape full of crags and chasms with no sources of light available. Even the sky is described as being dark at all times. During [[Kaladin\|Kaladin's]] vision of the planet he experiences strong winds as well as flashes of light, potentially lightning strikes, but it is unclear how much of this was accurate and how much was added by [[Odium\|Odium]] to frighten him. The planet does contain an atmosphere, albeit a weak one.
-Due to the extreme nature of its landscape the only life on the planet is that of self-aware [[Spren\|spren]], as well as the [[Fused\|Fused]]. Despite this however only Odium's spren are welcomed; for those not aligned with him visiting is both difficult and dangerous. One such danger that [[Raboniel\|Raboniel]] spoke of while discouraging [[Navani\|Navani]] of ever visiting was that of a "storm" that apparently surrounds the planet in [[Shadesmar\|Shadesmar]], though it is unclear however what she meant by this.
-Braize possesses a metallic core, and the metal at its core inherently attracts Investiture and souls to itself. Through this attractive force applied to Investiture and souls, it is stated to create a "well of souls." This was a key aspect of why it was chosen as the place to seal away the Fused, as it is able to attract them to the planet. Even Vessels, with their increased knowledge and understanding of reality, find its properties strange and fascinating.
+El núcleo de Braize es metálico y el metal del núcleo atrae inherentemente Investidura y almas hacia él.[5][6][10][11][12] A través de esta fuerza atractiva aplicada a la Investidura y a las almas, se afirma que se crea un «pozo de almas».[12] Este fue un aspecto clave de por qué fue elegido como el lugar para sellar a los Fusionados, dado que es capaz de atraerlos hacia el planeta.[5][11] Incluso los Recipientes, con sus conocimientos y la comprensión del mundo aumentados, encuentran estas propiedades únicas y fascinantes.[4][5]
 
-## History
-Prior to the [[Shattering\|Shattering]], Braize was formed in the [[Rosharan system\|Rosharan system]] by [[Adonalsium\|Adonalsium]]. For the majority of its history the planet was inhospitable and uninhabited.
-Honor showed great interest in the planet when he arrived at the Rosharan system, intrigued by the Investiture-attracting properties of its metallic core.
-It was during the initial clashes between [[Honor\|Honor]] and [[Odium\|Odium]] on its closest neighbor, [[Roshar\|Roshar]], that its first inhabitants would arrive to Braize. As part of an effort to halt the rival [[Shard\|Shard]], Honor deliberately bound Odium to the planet in order to stop his conquest of the [[Cosmere\|Cosmere]]. As part of this the [[Oathpact\|Oathpact]] was formed which also bound the [[Herald\|Heralds]] and [[Fused\|Fused]] to the planet. As per the pact so long as the Heralds did not choose to leave the planet the Fused would also be unable to escape; however, once even a single Herald broke and chose to return to Roshar the Fused would follow suit causing a [[Desolation\|Desolation]] on Roshar. After many years of torture the Heralds began losing their sanity and decided to abandon the Oathpact at the [[Last Desolation\|Last Desolation]], leaving only [[Taln\|Taln]] behind. This exile from Roshar lasted 4500 years before the [[True Desolation\|True Desolation]] began -- allowing the Fused to permanently live on Roshar.
-Braize primarily served as a prison planet for the Fused and holds no inhabitants besides them; this makes it the third of the three planets in the Rosharan system to hold sentient life. The only type of [[Spren\|spren]] that are welcomed on world are Voidspren. Because of its inhabitants and the presence of Odium the world is considered unsafe by outsiders. Despite the native population being bound on Braize they can still influence Roshar and [[Ashyn\|Ashyn]] due to their proximity and the way [[Connection\|Connection]] and [[Identity\|Identity]] works between the three worlds.
+## Historia
 
-## Prison
-For more information on Braize's role as a prison, see [[Oathpact\|Oathpact]].
-Braize's most important function is that of a prison. After every [[Desolation\|Desolation]], the [[Fused\|Fused]] are forced to return to Braize, and are locked into it through the process of Isolation. They are kept sealed by the presence of the [[Herald\|Heralds]], who are able to create a "lock" exploiting their strong [[Connection\|Connection]] to Odium. As long as the Heralds remain on Braize, Odium's forces cannot travel to [[Roshar\|Roshar]]. To counteract this, Fused hunt them down and torture them until at least one gives up, restarting the cycle. Because of this, [[Talenel\|Talenel]] has spent the past four and a half thousand years there. Dead [[Knights Radiant\|Knights Radiant]], on the other hand, do not go to Braize.
-Even following a Herald breaking, departing from Braize is difficult, and grows more so the more Invested the prisoner is. Some smaller [[Voidspren\|voidspren]], like [[Ulim\|Ulim]], are capable of sneaking out even while the torture remains ongoing; the [[Fused\|Fused]] and [[Thunderclast\|thunderclasts]] can only come out once the Heralds leave; and Odium's most powerful servants take a long time to cross over even after a Desolation is already in full swing.
+[[Adonalsium]] creó Braize en el [[Sistema roshariano\|sistema roshariano]] antes de la [[Fragmentación]].[13][14] A lo largo de la mayoría de su existencia, el planeta ha sido inhabitable y, por lo tanto, ha permanecido deshabitado.
 
-## Culture
-In the [[Vorin\|Vorin]] religion, Braize is known as [[Damnation\|Damnation]], although it is referred to by its proper name in older songs. Those who have committed particularly grave sins are supposed to go there after death. It's unclear how much it figures into other Rosharan cultures -- the Shin know about it, but the [[Iri\|Iriali]] Long Trail does not include it.
-Unlike the rest of [[Rosharan system\|Rosharan system]], Braize is based around the number nine rather than ten. Like all other planets in the cosmere, it has a representation in [[Shadesmar\|Shadesmar]], although its nature is unknown.
+Honor mostró un gran interés en el planeta cuando llegó al sistema roshariano, intrigado por las propiedades de su núcleo metálico que atraían la Investidura.[6]
 
-## Trivia
-Some people on Roshar believe that Braize is inhabited with people.
+Braize recibió a sus primeros habitantes durante las primeras batallas entre [[Honor]] y [[Odium]] en su vecino más próximo, [[Roshar]]. Como parte del intento de [[Honor]] para evitar que su Esquirla rival conquistase el Cosmere, el primero ató a Odium a este planeta.[15][16][17] Este intento incluye la formación del [[Juramento]], que también ata al planeta a los [[Heraldo\|Heraldos]] y a los [[Fusionado\|Fusionados]]. Según el Juramento, y mientras que los Heraldos no decidan abandonar Braize, los Fusionados tampoco pueden dejar el planeta. Sin embargo, una vez que un único Heraldo cede y decide volver a Roshar, los Fusionados podrán hacer lo mismo, dando lugar a una [[Desolación]] en Roshar.[16][17] Tras muchos años de tortura, la mayoría de los Heraldos empezaron a perder la cordura y optarón por abandonar el Juramento en la [[Última Desolación]], dejando a [[Taln]] en Braize[18] durante 4500 años.[19] A continuación, empezó la [[Verdadera Desolación]], durante la cual los Fusionados pueden permanecer en Roshar sin restricciones.
 
+Braize sirve sobre todo de cárcel para los Fusionados, y no tiene más habitantes que estos;[8][20] lo que lo hace el tercer planeta en el [[Sistema roshariano\|sistema roshariano]] en albergar vida inteligente.[21] El único tipo de [[Spren\|spren]] que tiene permiso para entrar al planeta son los vacíospren.[9] Debido a sus habitantes y a la presencia de Odium, los forasteros lo consideran peligroso.[8] A pesar de que estén atrapados en Braize, sus habitantes nativos pueden, tanto por proximidad como por la forma en la que funcionan la [[Conexión]] y la [[Identidad]] entre los tres planetas, influir en Roshar y [[Ashyn]].[22][23]
 
-https://coppermind.net/wiki/Braize
+## Cárcel
+
+La función más importante de Braize es ser una cárcel.[20][11][5] Tras cada [[Desolación]], los [[Fusionado\|Fusionados]] son forzados a volver a Braize y se les encierra allí mediante un proceso de Aislamiento.[17] Estos son sellados por la presencia de los [[Heraldo\|Heraldos]], que son capaces de crear una «cerradura» aprovechándose de su fuerte [[Conexión]] con Odium.[5][11][24] Mientras los Heraldos permanezcan en Braize, las fuerzas de Odium no pueden viajar a [[Roshar]]. Para contrarrestar esto, los Fusionados los cazaban y torturaban hasta que al menos uno de ellos se rendía, reiniciando el ciclo. A causa de esto, [[Talenel]] ha pasado los últimos cuatro mil quinientos años allí.[16] Por otra parte, los [[Caballeros Radiantes]] muertos no van a Braize.[25]
+
+Incluso después de que un Heraldo se rompiese, salir de Braize es difícil, y es más difícil cuanto más Investido esté el prisionero. Algunos [[Vacíospren\|vacíospren]] más pequeños, como [[Ulim]], son capaces de escaparse incluso cuando sigue el proceso de tortura; los [[Fusionado\|Fusionados]] y los [[Tronador\|tronadores]] solo pueden salir una vez que los Heraldos se marchan; y los sirvientes más poderosos de Odium tardan mucho en cruzar incluso después de que una Desolación esté en su apogeo.[26][27]
+
+## Cultura
+
+En la religión [[Vorin]], Braize es conocido como [[Condenación]], aunque se refieren a él por su nombre propio en las canciones antiguas.[28] Aquellos que han cometido pecados, especialmente graves, se supone que van allí tras morir.[29] No está del todo claro cómo esto se representa en otras culturas rosharianas; los Shin tienen conocimientos de ello, pero en el Largo Sendero de los [[Iri\|iriali]] no se incluye.[30][31]
+
+Al contrario que el resto del [[Sistema roshariano\|sistema roshariano]], Braize está basado alrededor del número nueve en lugar del diez.[32] Como los demás [[Cosmere\|planetas del Cosmere]], tiene una representación en [[Shadesmar]], sin embargo su naturaleza es desconocida.[33]
+
+## Curiosidades
+
+- Algunos habitantes de Roshar creen que hay personas viviendo en Braize.[34]
+
+- Los [[Iri\|iriali]] nunca han estado en Braize.[31]

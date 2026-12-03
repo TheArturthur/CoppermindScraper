@@ -90,6 +90,7 @@ function App() {
     })
 
     nodesData.forEach(node => {
+      !node.neighbors && (node.neighbors = [])
       node.val = node.neighbors.length
       
       if (node.tags.mainTag == "mistborn"){

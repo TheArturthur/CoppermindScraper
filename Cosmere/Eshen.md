@@ -1,48 +1,45 @@
-|**Eshen**|
+---
+url: "https://es.coppermind.net/wiki/Eshen"
+---
+|**Eshen **||
 |-|-|
-|**[[Arelene Royal Family\|Arelene Royal Family]]**|
-|**Spouse**|[[Iadon\|Iadon]]|
-|**Relatives**|[[Raoden\|Raoden]] (stepson)|
-|**Died**|[[Invasion of Arelon\|Invasion of Arelon]]|
-|**Titles**|Queen of [[Arelon\|Arelon]] |
-|**Residence**|[[Kae\|Kae]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**[[Familia real arelena]] **||
+|**Cónyuge **|[[Iadon]]|
+|**Parientes **|[[Raoden]] (hijastro)|
+|**Fallecido **|[[Invasión de Arelon]]|
+|**Títulos **|Reina de [[Arelon]] (antiguamente)|
+|**Residencia **|[[Kae]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Eshen** is the former Queen of [[Arelon\|Arelon]] on [[Sel\|Sel]]. She is King [[Iadon\|Iadon's]] second wife and Prince [[Raoden\|Raoden's]] stepmother.
+**Eshen** es la antigua reina de [[Arelon]] en [[Sel]]. Es la segunda esposa del rey [[Iadon]] y madrastra del príncipe [[Raoden]].
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Relationships. [[#Relationships]] 
+Eshen es "bajita y de complexión delgada" y tiene el pelo rubio castaño que empieza a encanecer. Su voz es aguda. [1]
 
-3. [[#Iadon]] 
+Eshen es muy doméstica, huidiza y nada inteligente. Siempre habla para llenar un silencio, y es más propensa a balbucear tonterías que a discutir seriamente.[1][2] Es alegre y jovial en casi todas las situaciones.[2] [[Roial]] la llama "cabeza hueca".[3]
 
+## Historia
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Eshen se casó con Iadon poco después del [[Reod]] y la ascensión de este al trono, unos años después de la muerte de la madre de [[Raoden]].[1] Su matrimonio con Iadon fue probablemente impulsado por la riqueza de su familia, ya que sus donaciones le ayudaron a establecer su gobierno inicial.[2] Eshen era probablemente más joven que Iadon, ya que aún estaba en edad fértil cuando Raoden fue tomado por la Shaod.[4]
 
+Eshen recibió a Sarene cuando ésta llegó a [[Kae]] tras la "muerte" de Raoden. Aunque era conocida por ser despistada, [[Sarene]] teorizó que su nerviosismo y su tendencia a saltar aleatoriamente de un tema a otro en la conversación eran el resultado de sus intentos por evitar hablar de la verdad tras la muerte de Raoden.[1] Acompañó a Sarene a sus aposentos y le proporcionó ropa extra. También organizó el funeral de Raoden.[1]
 
-## Appearance and Personality
-Eshen is "short and slight of frame" with brownish-blonde hair beginning to grey. She has a high-pitched voice.
-Eshen is highly domestic, flighty, and far from intelligent. She will always talk to fill a silence, and she is more prone to inane babble than serious discussion. She is cheerful and bubbly in nearly every situation. [[Roial\|Roial]] calls her "empty-headed".
+Formó parte del círculo de mujeres bordadoras al que Sarene se unió en Kae. A través este, Eshen participó posteriormente en las clases de esgrima de Sarene durante un breve periodo de tiempo.[5] También acompañó a Iadon a un baile organizado por [[Roial]].[6]
 
-## History
-Eshen married Iadon shortly after the [[Reod\|Reod]] and Iadon's ascension to the throne, a few years after [[Raoden's mother\|Raoden's mother]] died. Her marriage to Iadon was likely prompted by her family's wealth, as their donations helped him set up his initial government. Eshen was presumably younger than Iadon, as she was still of childbearing age when Raoden was taken by the [[Shaod\|Shaod]].
-Eshen received Sarene when she arrived in [[Kae\|Kae]] after Raoden's "death". Although she was known to be scatterbrained, [[Sarene\|Sarene]] theorized that her nervousness and tendency to jump randomly between subjects in conversation were a result of her attempts to avoid talking about the truth behind Raoden's death. She showed Sarene to her quarters and provided her with some extra clothing. She also set up the funeral service for Raoden.
-She was part of the women's knitting circle that Sarene joined in Kae. Through the knitting circle, Eshen subsequently participated in Sarene's fencing lessons for a short time. She also accompanied Iadon to a ball held by [[Roial\|Roial]].
-Eshen was not aware of her husband's involvement with the [[Jeskeri Mysteries\|Jeskeri Mysteries]]. After his disgrace and death, Eshen was left a shell of her former self.
-During the [[Invasion of Arelon\|Invasion of Arelon]], when the citizens of [[Kae\|Kae]] were rounded up for execution, Eshen and several of the other female fencers picked up weapons and attacked the Fjordell fighters. Eshen was able to put up a decent fight, using the soldiers' shock at the women attacking to their advantage, before a soldier stabbed her through the chest. Her death demotivated the other women who quickly surrendered.
+Eshen desconocía la relación de su marido con los [[Misterios Jeskeri]]. Tras su desgracia y muerte, Eshen se convirtió en una sombra de sí misma.[7]
 
-## Relationships
+Durante la [[Invasión de Arelon\|invasión de Arelon]], cuando los ciudadanos de [[Kae]] fueron acorralados para ser ejecutados, Eshen y varias de las demás mujeres esgrimistas cogieron armas y atacaron a los combatientes fjordell.[8] Eshen pudo oponer una resistencia decente, aprovechando la conmoción de los soldados ante el ataque de las mujeres, antes de que un soldado la apuñalara en el pecho. Su muerte desmotivó a las demás mujeres, que se rindieron rápidamente.[8]
+
+## Relaciones
+
 ### Iadon
-Eshen's marriage to Iadon was thought to be one of convenience rather than love, and Sarene noted that their personalities were completely different. Eshen's vapid nature and her propensity to focus on things like fashion and food served to reinforce [[Iadon\|Iadon's]] prejudices regarding women. She tended to keep her distance from Iadon, as he was openly dismissive of her. Possibly owing to their relatively distant relationship, Iadon was able to keep many secrets from her.
 
-## Trivia
-Brandon has noted that readers do not seem to care much about Eshen's death; he thinks she gets on their nerves.
+Se pensaba que el matrimonio de Eshen con Iadon era más por conveniencia que por amor, y Sarene señaló que sus personalidades eran completamente diferentes.[2] La naturaleza insípida de Eshen y su propensión a centrarse en cosas como la moda y la comida sirvieron para reforzar los prejuicios de [[Iadon]] respecto a las mujeres.[1] Solía mantener las distancias con Iadon, que se mostraba abiertamente despectivo hacia ella.[9] Posiblemente debido a su relación relativamente distante, Iadon pudo ocultarle muchos secretos.[7]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Eshen
+- Brandon ha señalado que a los lectores no parece importarles mucho la muerte de Eshen; cree que les pone de los nervios.[10]

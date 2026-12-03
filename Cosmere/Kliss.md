@@ -1,57 +1,45 @@
-|**Kliss**|
+---
+url: "https://es.coppermind.net/wiki/Kliss"
+---
+|**Kliss **||
 |-|-|
-|**Family**|[[House Gardre\|House Gardre]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
->“* A foolish gossip? Why, yes I am. It's fascinating, the kinds of things you can learn when you're known as the court gossip.*”
-\- Lady Kliss to Vin[1]
+>“* ¿Una chismosa tonta? Bueno, sí, lo soy. Es fascinante, las cosas de las que te enteras cuando te conocen como a la chismosa de la corte. *”
+>\- Lady Kliss a Vin[1]
 
+Lady **Kliss** es una [[Noble\|noble]] en [[Scadrial]] durante el [[Imperio Final]].[2] Ella actúa como una simple chismosa de la corte, usando esa personalidad para ayudarla en su papel como informante política.[1]
 
-Lady **Kliss Gardre** is a [[Noble\|noblewoman]] on [[Scadrial\|Scadrial]] during the [[Final Empire\|Final Empire]]. She acts as a simple court gossip, using that persona to help her in her role as a political informant.
+## Apariencia y personalidad
 
-## Contents
+>“* Además, niña ¿No te acaba de rechazar el muchacho? ¿Qué le debes? *”
+>\- Kliss a Valette sobre Elend Venture [1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+Kliss es una joven de baja estatura[3] , de pelo rubio[3] y una aparente falta de sentido de la moda,[2] solía vestir vestidos bajos y llamativos.[1] A menudo llevaba su cabello recogido en un gran moño que se tambaleaba[2] y caminaba con una especie de balanceo.[3]
 
-2. [[#Early Life]] 
-2. [[#Before the House War]] 
-2. [[#Later Life]] 
+Kliss es en realidad una mujer inteligente y astuta,[1] quien ha cultivado cuidadosamente un personaje vacío y desagradable.[3] Como miembro de la corte de [[Luthadel]], se creía que no era más que una chismosa de la corte.[2] Utilizaba eso como una tapadera y una fuente de información para su verdadero trabajo como informante a sueldo.[1] Cuando está en su personaje, parece demasiado entusiasta y ansiosa,[3] con ojos brillantes y una sonrisa preparada.[2] Su ropa poco elegante también forma parte de su disfraz.[1] Cuando abandona el personaje, la actitud de Kliss cambia, su voz adopta un tono extraño y parece tener más control sobre sí misma. A menudo aprovecha el hecho de que la gente acude a ella para difundir mentiras para discernir más acerca de las motivaciones de los demás. También puede ser despectiva, tratando a aquellos a los que está manipulando o extorsionando como niños.[1] Está muy motivada por el dinero, dispuesta a vender información o mantener el silencio por un precio, pero sus tarifas son bastante elevadas y no parece ofrecer mucha información de forma gratuita. Kliss también es severa y fría, dispuesta a ofrecer su lealtad a quien pueda ofrecerle más. Es una mujer que se preocupa principalmente por sí misma y no está dispuesta a ayudar a los demás si no le beneficia a ella misma.
 
+## Historia
 
-3 Notes. [[#Notes]] 
+### Primeros años de vida
 
+Kliss vivía en [[Luthadel]] y era un miembro activo, aunque aparentemente poco importante, de la corte.[2] Fue una asistente asidua de los bailes organizados por las Grandes Casas, desarrollando una reputación como chismosa. En realidad, utilizó su reputación como una tonta despreocupada para convertirse en una informante profesional.[1]
 
-## Appearance and Personality
->“* Besides, child, didn't the boy just spurn you? What do you owe him?*”
-\- Kliss to Valette about Elend Venture [1]
+### Antes de la guerra de casas
 
+Kliss conoció a Vin, disfrazada de Valette Renoux, y las dos mujeres se convirtieron en conocidas casuales.[2] En un baile organizado por la Casa Hasting, Kliss acompañó a [[Rene]] y le contó a Vin y a sus otros acompañantes que creía que la [[Casa Tekiel]] había asesinado a [[Ardous Geffenry\|Ardous]] y [[Callins Geffenry]] en respuesta a la muerte del lord [[Charrs Entrone]]. Mientras Vin se dirigía a su mesa, Kliss también le informó de que los [[Inquisidor de acero\|inquisidores de acero]] habían atacado al doble de bandas de [[Skaa\|skaa]] ladronas de lo normal en los últimos meses.
 
-Kliss is a short young woman, with blonde hair and an apparent lack of fashion sense, She typically dressed in squat, gaudy gowns. She often wore her hair up in a massive wobbling bun and walks with a sort of waddle.
-Kliss is actually an intelligent and crafty woman, who has carefully cultivated a vapid and obnoxious persona. As a member of the [[Luthadel\|Luthadel]] court, she was believed to be nothing but a courtly gossip. She used that as a cover and source of information for her actual work as an informant-for-hire. When in character, she appears to be over-eager and enthusiastic, with twinkling eyes and a ready smile. Her unfashionable outfits are also a part of her disguise. When she drops the persona, Kliss's attitude changes, her voice takes on an odd tone and she appears more in control of herself. Kliss often makes use of the fact that people come to her to spread lies to discern more about others' motivations. She can also be dismissive, treating those that she is manipulating or extorting like children. Kliss is heavily motivated by money, willing to sell information or keep silent for a price, but her rates are quite expensive and she does not seem to give away much information for free. Kliss is also severe and cold, willing to offer her allegiance to whoever can offer her the most. She is a woman who is out for herself and is not willing to help others if it does not benefit herself.
-Vin later reflected on Kliss and how she had made herself appear to be someone that she was not.
+>“*Entrégale un mensaje a tu tío de mi parte, ¿quieres, querida? Dile que un hombre como él, sin alianzas de casas, podría tener problemas para recopilar información en los meses venideros. Si necesita una buena fuente de información, dile que me llame. Sé un montón de cosas interesantes.*”
+>\- Kliss a Valette[1]
 
-## History
-### Early Life
-Kliss lived in [[Luthadel\|Luthadel]] and was an active if seemingly unimportant member of the court. She was an active attendee of the balls thrown by the Great Houses, developing a reputation as a gossip. In actuality, Kliss used her reputation as an air-headed fool to become a professional informant.
+En un baile posterior organizado por la [[Casa Lekal]], Kliss habló con Vin de nuevo, preguntándole por su ausencia en el baile anterior.[3] Kliss informó a Vin que el padre de [[Tren-Pedri Delouse]] estaba considerando una unión con la [[Casa Aime]] en contra de los deseos de Tren-Pedri. Vin, a su vez, le dijo a Kliss que había oído a lord Renoux hablar sobre la [[Casa Hasting]] retirándose de sus contratos mientras se preparaba para huir de la ciudad. Kliss reconoció esto como la mentira que era, pero fingió creer a Vin. En algún momento después, Kliss se dio cuenta de que lady [[Shan Elariel]] planeaba asesinar a [[Elend Venture]] durante una de sus reuniones de filosofía, junto con [[Telden Hasting]] y [[Jastes Lekal]]. También se enteró de que lord [[Straff Venture]] era consciente del asesinato y tenía la intención de permitirlo, para que su sobrino pudiese heredar.
 
-### Before the House War
-Kliss met Vin, in the guise of Valette Renoux, and the two women became casual acquaintances. At one ball thrown by House Hasting, Kliss accompanied [[Rene\|Rene]] and confided in Vin and their other companions that she believed [[House Tekiel\|House Tekiel]] had assassinated [[Ardous Geffenry\|Ardous]] and [[Callins Geffenry\|Callins Geffenry]] in response to the death of Lord [[Charrs Entrone\|Charrs Entrone]]. As Vin went to return to her table, Kliss also informed her that the [[Steel Inquisitor\|Steel Inquisitors]] had hit twice as many [[Skaa\|skaa]] thieving bands as normal in the last few months.
+Una semana después, en el último baile organizado por la [[Casa Venture]], Kliss habló con Vin después de que esta última fuese rechazada por Elend. Le dijo a Vin que pronto recibiría lo que merecía. Kliss le pidió a Vin que ofreciese sus servicios como informante a lord Renoux. También le dijo que había descubierto su mentira sobre la Casa Hasting y sospechaba que la Casa Renoux estaba detrás de los recientes ataques a los barcos de Hasting. Kliss ofreció su silencio a cambio de un pago. Vin le preguntó sobre lo que había dicho acerca de Elend, pero Kliss se negó a decir nada más sin un pago. A cambio del collar de Vin, Kliss explicó que se planeaba asesinar a Elend. Kliss se negó a proporcionar más información a Vin sin pago, pero Vin utilizó la alomancia emocional para interrogar a Kliss y descubrir que Elend iba a ser asesinado esa misma noche. Kliss llamó a Vin cuando se marchaba, preguntándose por qué se molestaba en ayudar. Más tarde, la banda pagó por el silencio de Kliss sobre la Casa Renoux.[4]
 
->“*Deliver a message to your uncle for me, will you dear? Tell him that a man such as himself— without house alliances—might have a difﬁcult time gathering intelligence in the upcoming months. If he needs a good source of information, tell him to send for me. I know lots of interesting things.*”
-\-Kliss to Valette[1]
+### Vida posterior
 
-At a later ball hosted by [[House Lekal\|House Lekal]], Kliss spoke to Vin again, wondering after her absence at the previous ball. Kliss informed Vin that [[Tren-Pedri Delouse\|Tren-Pedri Delouse's]] father was considering a union with [[House Aime\|House Aime]] against Tren-Pedri's wishes. Vin in turn told Kliss that she had overheard Lord Renoux speaking about [[House Hasting\|House Hasting]] withdrawing from its contracts as it prepared to flee the city. Kliss recognized this for the lie that it was, but pretended to believe Vin. At some point afterward, Kliss became aware that Lady [[Shan Elariel\|Shan Elariel]] was planning to assassinate [[Elend Venture\|Elend Venture]] during one of his philosophy meetings, along with [[Telden Hasting\|Telden Hasting]] and [[Jastes Lekal\|Jastes Lekal]]. She also learned that Lord [[Straff Venture\|Straff Venture]] was aware of the assassination and intended to allow it, so that his nephew could inherit.
-A week later, at the final ball held by [[House Venture\|House Venture]], Kliss spoke to Vin after Vin had been rebuffed by Elend. She told Vin that Elend would soon get what he deserved. Kliss asked Vin to offer her services as an informant to Lord Renoux. She also told Vin that she had caught Vin's lie about House Hasting and suspected that House Renoux had been behind the recent attack's on Hasting's barges. Kliss offered her silence in exchange for payment. Vin questioned her about what she had meant about Elend, but Kliss refused to say anything further without payment. In exchange for Vin's necklace Kliss explained that Elend was to be assassinated. Kliss refused to tell Vin any more information without payment, but Vin used emotional [[Allomancy\|Allomancy]] to question Kliss and learn that Elend was to be killed that very night. Kliss called after Vin as she left, wondering why Vin bothered to help. The crew paid later for Kliss's silence about House Renoux.
-
-### Later Life
-Kliss attended a secret ball in [[Fellise\|Fellise]], where she spoke to  crew.
-
-
-
-https://coppermind.net/wiki/Kliss
+Se desconoce el destino de Kliss después de la muerte del [[Lord Legislador\|lord Legislador]] y el [[Colapso]] del Imperio Final, aunque Vin más tarde reflexiona sobre Kliss y cómo ella se había hecho pasar por alguien que no era.[5]

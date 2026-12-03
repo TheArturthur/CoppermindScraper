@@ -1,19 +1,24 @@
-|**Hraggen**|
+---
+url: "https://es.coppermind.net/wiki/Hraggen"
+---
+|**Hraggen **||
 |-|-|
-|**Ethnicity**|Hraggish|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Etnia **|Hraggish|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Hraggen** is a nation under the dominion of the Fjordell Empire on the continent of Opelon during the [[Late Era\|Late Era]]. The Hraggish has been under [[Fjorden\|Fjorden's]] control for a long period of time, possibly because they were just to the southeast of Fjorden. Hraggen is a relatively small nation, adjacent to [[Jaador\|Jaador]], [[Hrovell\|Hrovell]], and [[Geant\|Geant]]. Many of their words are in Fjordish, so it's likely that their ethnicity is Fjordell.
-One city in Hraggen is [[Gmordsom\|Gmordsom]], perhaps its capital.
+**Hraggen** es una nación bajo el dominio del Imperio Fjordell en el continente de Opelon durante la [[Época tardía\|época tardía]].[1][2] Su gente ha estado bajo el control de [[Fjorden]] durante un largo periodo de tiempo, posiblemente porque se encontraban justo al sureste de Fjorden. Hraggen es una nación relativamente pequeña, adyacente a [[Jaador]], [[Hrovell]], y [[Geant]].[1] Muchas de sus palabras están en fjordell, por lo que es probable que su etnia sea la misma.
 
-## Cuisine
-Hraggish chefs are excellent, well-known throughout Sel.
+Una ciudad de Hraggen es [[Gmordsom]], quizá su capital.[1]
 
-### Foods
-[[Kathari\|Kathari]] - A large pink fruit grown in Hraggen
-[[Weed soup\|Weed soup]] - Very healthy, supposedly tastes awful
-Meatwraps - Served cold
+## Cocina
 
+Sus chefs son excelentes, muy conocidos en toda Sel.
 
-https://coppermind.net/wiki/Hraggen
+### Comida
+
+- [[Kathari]] - Una gran fruta rosa cultivada en Hraggen[3]
+
+- [[Sopa de algas]] - Muy sana, supuestamente sabe fatal[4]
+
+- Rollos de carne - Se sirven fríos[5]

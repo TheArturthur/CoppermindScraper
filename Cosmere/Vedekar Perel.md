@@ -1,25 +1,29 @@
-|**Vedekar Perel**|
+---
+url: "https://es.coppermind.net/wiki/Vedekar_Perel"
+---
+|**Vedekar Perel **||
 |-|-|
-|**Died**|? 1174|
-|**Profession**|Military officer|
-|**Groups**|Sebarial army|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
-For the field commander under [[Adolin\|Adolin]] during the [[Battle of Narak\|Battle of Narak]], see [[Perel\|Perel]].
-**Vedekar Perel** is a [[Lighteyed\|lighteyed]] [[Alethi\|Alethi]] officer in the [[Sebarial\|Sebarial]] army on [[Roshar\|Roshar]]. He moves to [[Urithiru\|Urithiru]] after the [[Battle of Narak\|Battle of Narak]] and is murdered by [[Re-Shephir\|Re-Shephir]].
+|**Fallecido **|? 1174[1]|
+|**Oficio **|Oficial militar|
+|**Grupo **|Ejército de Sebarial|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-## Appearance and Personality
-He has bulbous features. His build is similar to that of [[Torol Sadeas\|Torol Sadeas]], who is described as "stout".
-He is quiet and well-liked. Although he is in the military, he is known as an administrator and not a soldier. He is not a particularly prominent member of the Sebarial army, as he is not known to either [[Shallan\|Shallan]] or [[Adolin\|Adolin]] before he is murdered.
+**Vedekar Perel** es un oficial [[Alezi\|alezi]] [[Ojos claros\|ojos claros]] en el ejército de [[Sebarial]], en [[Roshar]].[1] Se traslada a [[Urithiru]] tras la [[Batalla de Narak\|batalla de Narak]] y es asesinado por [[Re-Shephir]].[2]
 
-## History
-Perel presumably lived at the [[Shattered Plains\|Shattered Plains]] during the [[War of Reckoning\|War of Reckoning]], as he was present in Urithiru shortly after the [[Oathgate\|Oathgate]] at [[Stormseat\|Stormseat]] was activated.
-Not long after the move to Urithiru, his body was discovered by a scouting party that included several members of [[Bridge Four\|Bridge Four]]. He was found in a bathing chamber in a remote part of the second level of Urithiru, close to where the corpse of Torol Sadeas had been found a few days earlier. Perel's corpse was found with a bloodied face, positioned in the exact same way that Sadeas was found. He was stabbed through the eye, also paralleling Sadeas, and his clothing was disheveled and showed signs of a struggle. Several people (including [[Navani\|Navani]] and Shallan) assumed that the same person killed both men.
-In the absence of [[Niter\|Niter]] and [[Malan\|Malan]], [[Dalinar\|Dalinar]] assigned Adolin to oversee the investigation of the murders. Adolin enlisted [[May Aladar\|May Aladar]] and others to interview Perel's family and friends, but was unable to find any connection between the two victims. After a series of other copycat murders, Shallan reviewed her sketches and came to the realization that a twisted spren killed Perel because of his physical resemblance to Sadeas; this led to a confrontation between Shallan and the [[Unmade\|Unmade]] known as [[Re-Shephir\|Re-Shephir]] after Shallan realized that Re-Shephir had been trying to gain a better understanding of human behavior by mimicking their violence.
+## Apariencia y personalidad
 
+Tiene rasgos abultados.[3] Su complexión es similar a la de [[Torol Sadeas]],[3] al que se describe como «corpulento».[4]
 
+Es tranquilo y muy querido.[5] Aunque es militar, se lo conoce como administrador y no como soldado.[5] No es un miembro especialmente destacado del ejército de Sebarial, ya que no es conocido ni por [[Shallan]] ni por [[Adolin]] antes de ser asesinado.[1]
 
-https://coppermind.net/wiki/Vedekar_Perel
+## Historia
+
+Perel probablemente vivió en las [[Llanuras Quebradas]] durante la [[Guerra de la Venganza]], ya que estuvo presente en Urithiru poco después de que se activase la [[Puerta Jurada]] en [[Sedetormenta]].
+
+Poco después de su traslado a Urithiru, su cuerpo fue descubierto por un grupo de exploración que incluía a varios miembros del [[Puente Cuatro]]. Fue encontrado en una cámara de baño en una parte remota del segundo nivel de Urithiru,[1] cerca de donde se había encontrado el cadáver de Torol Sadeas unos días antes.[5] El cadáver de Perel fue encontrado con la cara ensangrentada, colocado exactamente de la misma forma que Sadeas. Tenía una puñalada en el ojo, también coincidente con la de Sadeas, y su ropa estaba desaliñada y mostraba signos de lucha. Varias personas (incluidas [[Navani]] y Shallan) supusieron que la misma persona mató a ambos hombres.[1][5]
+
+En ausencia de [[Niter]] y [[Malan]], [[Dalinar]] asignó a Adolin la supervisión de la investigación de los asesinatos.[1] Adolin reclutó a [[May Aladar]] y otros para entrevistar a la familia y amigos de Perel,[6] pero fue incapaz de encontrar ninguna conexión entre las dos víctimas.[5] Tras una serie de otros asesinatos por imitación, Shallan revisó sus bocetos y llegó a la conclusión de que un spren malicioso había matado a Perel por su parecido físico con Sadeas; esto llevó a un enfrentamiento entre Shallan y el [[Deshecho]] conocido como [[Re-Shephir]] después de que Shallan se diese cuenta de que Re-Shephir había estado intentando comprender mejor el comportamiento humano imitando su violencia.[3][7]

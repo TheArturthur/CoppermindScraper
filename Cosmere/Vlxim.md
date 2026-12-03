@@ -1,21 +1,24 @@
-|**Vlxim**|
+---
+url: "https://es.coppermind.net/wiki/Vlxim"
+---
+|**Vlxim **||
 |-|-|
-|**Profession**|Sailor|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\|Dawnshard]]*|
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Esquirla del Amanecer (novella)\|Esquirla del Amanecer]]*|
 
-**Vlxim** is a [[Thaylen\|Thaylen]] sailor and a helmsman of the [[Wandersail (1174 ship)\|Wandersail]] on [[Roshar\|Roshar]].
+**Vlxim** es un marinero [[Thayleño\|thayleño]] y timonel del [[Vela Errante (barco año 1174)\|Vela Errante]] en [[Roshar]].[1]
 
-## Appearance and Personality
-Vlxim has the long white eyebrows characteristic of his people. He is bald, and is known to play the mouth harp.
+## Apariencia y personalidad
 
-## History
-Vlxim and the others received training on how to sail the Wandersail through highstorms, and Vlxim claimed to have sailed through one.
-For many months, Vlxim was part of a crew trained under captain [[Drlwan\|Drlwan]] to sail the [[Wandersail (1174 ship)\|Wandersail]], owned by merchant [[Vstim\|Vstim]]. When Vstim retired, the ship was inherited by Vstim's apprentice, [[Rysn Ftori\|Rysn Ftori]], who assumed command of it and its crew.
-In a [[Expedition to Akinah\|mission]] led by Rysn, Vlxim sailed to [[Akinah\|Akinah]] as part of the crew of the *Wandersail*. Vlxim was the helmsman of the ship when it penetrated through the terrible [[/wiki/Akinah#Protection Storm]], and he successfully brought the ship safely to the other side. Vlxim had three other sailors standing by to help him with the wheel during the storm, even though it had a mechanism built in to help the helmsman. When the ship approached their mythical destination, Vlxim and the ship's captain, [[Drlwan\|Drlwan]], were the first to stare at the distant island in awe.
+Vlxim tiene las cejas largas y blancas características de su gente. Es calvo, y se sabe que toca el arpa de boca.[1]
 
+## Historia
 
+Vlxim y los otros recibieron entrenamiento en como navegar el Vela Errante a través de altas tormentas, y Vlxim dice haber navegado a través de una.[1]
 
-https://coppermind.net/wiki/Vlxim
+Durante muchos meses, Vlxim fue parte de la tripulación entrenada bajo la capitana [[Dlrwan]] para navegar el [[Vela Errante (barco año 1174)\|Vela Errante]], siendo el propietario el mercader [[Vstim]].[2] Cuando Vstim se retiró, el barco fue heredado por la aprendiz de Vstim, [[Rysn Ftori]], quién asumió el comando del barco y su tripulación.[2]
+
+En una [[Expedición a Akinah\|misión]] liderada por Rysn, Vlxim navegó a [[Akinah]] como parte de la tripulación del *Vela Errante*. Vlxim era el timonel del barco cuando este entró en la terrible [[Akinah\|tormenta alrededor de la isla]], y llevó el barco al otro lado con éxito. Vlxim tenía otros tres marineros preparados para ayudarle con el timón durante la tormenta, aunque tiene ya un mecanismo montado para ayudar al timonel. Cuando el barco se acercó a la mítica destinación, Vlxim y la capitana del barco, [[Dlrwan]], fueron los primeros en quedarse mirando, asombrados, la distante isla.[1]

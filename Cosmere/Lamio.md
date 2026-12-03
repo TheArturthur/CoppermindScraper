@@ -1,11 +1,11 @@
-|**Lamio**|
+---
+url: "https://es.coppermind.net/wiki/Lamio"
+---
+|**Lamio **||
 |-|-|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Lamio** is an ancient nation on [[Sel\|Sel]].
-Their artistic skill is lauded by the [[Heritage Faction\|Heritage Faction]]; the corridors of the Imperial Wing of the [[Rose Palace\|Rose Palace]] are worked to appear as Lamio stonework, covered in reliefs, and are adorned with Lamio pottery. The [[Ashravan\|Emperor's]] bed is worked in an ancient Lamio style, carved in the shape of a rising phoenix.
+**Lamio** es una antigua nación de [[Sel]].
 
-
-
-https://coppermind.net/wiki/Lamio
+Su destreza artística es alabada por la [[Facción de la Herencia]]; los pasillos del ala imperial del [[Palacio Rosa]] están tallados en piedra de Lamio, cubiertos de relieves y adornados con cerámica de Lamio.[1] La cama del [[Ashravan\|emperador]] está labrada en un antiguo estilo lamio, con la forma de un ave fénix naciente.[1]

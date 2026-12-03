@@ -1,15 +1,15 @@
-|**Tibon**|
+---
+url: "https://es.coppermind.net/wiki/Tibon"
+---
+|**Tibon **||
 |-|-|
-|**Profession**|Soldier|
-|**Groups**|[[Cobalt Guard\|Cobalt Guard]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Soldado|
+|**Grupo **|[[Guardia de Cobalto]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Tibon** is a lighteyed [[Alethi\|Alethi]] soldier on [[Roshar\|Roshar]].
-He was a member of the [[Cobalt Guard\|Cobalt Guard]]. He--along with [[Marks (Roshar)\|Marks]], another member of the Cobalt Guard--guarded [[Adolin\|Adolin]] during his date with [[Janala\|Janala]], and waited with [[Falksi\|Falksi]] outside the tent of the leatherworkers [[Yis\|Yis]] and [[Avaran\|Avaran]].
+**Tibon** es un soldado [[Alezi\|alezi]] de ojos claros en [[Roshar]].
 
-
-
-https://coppermind.net/wiki/Tibon
+Era miembro de la [[Guardia de Cobalto]].[1] Custodió a [[Adolin]] (junto con [[Marks (Roshar)\|Marks]], otro miembro de la Guardia de Cobalto) durante su cita con [[Janala]], y esperó con [[Falksi]] fuera de la tienda de los peleteros [[Yis]] y [[Avaran]].

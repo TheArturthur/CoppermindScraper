@@ -1,70 +1,67 @@
-|**Yesteel**|
+---
+url: "https://es.coppermind.net/wiki/Yesteel"
+---
+|**Yesteel **||
 |-|-|
-|**Siblings**|[[Arsteel\|Arsteel]]|
-|**Abilities**|[[Returned\|Returned]], [[Awakener\|Awakener]]|
-|**Groups**|[[Five Scholars\|Five Scholars]]|
-|**Homeworld**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Warbreaker\|Warbreaker]]*|
+|**Hermanos **|[[Arsteel]]|
+|**Capacidades **|Retornados, [[Despertante]]|
+|**Grupo **|[[Los Cinco Sabios]]🐱︎|
+|**Mundo natal **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El aliento de los dioses]]*|
 
-**Yesteel** is one of the [[Five Scholars\|Five Scholars]] on [[Nalthis\|Nalthis]], and a master of [[Lifeless\|Lifeless]] [[/wiki/Awakening#Awakening Commands]]. He is [[Arsteel\|Arsteel's]] brother. His most well-known achievement is his discovery of [[Ichor-alcohol\|ichor-alcohol]].
+**Yesteel** es uno de [[Los Cinco Sabios\|los Cinco Sabios]] de [[Nalthis]], y maestro de los [[Despertar\|Mandatos]] de los [[Sinvida\|sinvida]].[1] Es hermano de [[Arsteel]]. Su logro más conocido es el descubrimiento del [[Ícoralcohol\|ícoralcohol]].[2]
 
-## Contents
+## Atributos y habilidades
 
-1 Attributes and Abilities. [[#Attributes and Abilities]] 
-2 History. [[#History]] 
+>“*No eres mejor que Vasher. ¡No sabéis ser sibilinos! Yesteel se sentiría muy decepcionado con vosotros. *”
+>\- Sangre Nocturna a Vivenna.[3]
 
-2. [[#Return and Scholar]] 
-2. [[#Involvement in the Manywar]] 
-2. [[#Post-Manywar]] 
+Como Retornado, Yesteel puede tener la Quinta Elevación siempre que lo desee, y todos los efectos que ello implica, como la falta de envejecimiento.[4][5] Al igual que Vasher y Denth, Yesteel probablemente sabe muy bien cómo ocultar su Aliento Divino y aparentar lo que desea.[6]
 
+Yesteel es muy hábil escabulléndose, un hecho que Sangre Nocturna conoce y menciona a [[Vivenna]].[3] Esto podría significar que Yesteel es especialmente bueno suprimiendo su Aliento Divino y amoldándose a lo que necesite. Como mínimo, es mucho mejor sigiloso que Vasher y [[Vivenna]].[7]
 
-3 Relationships. [[#Relationships]] 
+Como uno de los Cinco Sabios, Yesteel es un gran conocedor del [[Despertar\|despertar]] y un experto en Mandatos para [[Sinvida\|sinvida]]. Joyas parece creer que Yesteel podría traer de vuelta los recuerdos del cuerpo sinvida de Arsteel, que está mucho más allá de las capacidades de Vasher de trabajar con sinvidas.[1] Inventa el [[Ícoralcohol\|ícoralcohol]] durante la Multiguerra,[2] y alrededor de la época de la [[Rebelión Pahn Kahl\|rebelión Pahn Kahl]], ha ideado una fórmula más fuerte de la sustancia.[2] A pesar de los conocimientos de Yesteel sobre los sinvida, él no creó el Mandato original para hacerlos con un solo aliento: lo hizo Shashara.[8]
 
-3. [[#Arsteel and Vasher]] 
-3. [[#Shashara]] 
+Conoce el secreto de Shashara sobre cómo fabricar espadas despertadas.[9] Sin embargo, no está claro si él sabe cómo hacer espadas en el nivel de poder de Sangre Nocturna, o más en el nivel de la [[Espada de Vivenna\|espada de Vivenna]].
 
+La Elevación actual de Yesteel no está clara, pero si descubrió Mandatos sinvida avanzados, tuvo que haber alcanzado al menos la Sexta Elevación en algún momento.[5]
 
-4 Notes. [[#Notes]] 
+## Historia
 
+### Retornado y erudito
 
-## Attributes and Abilities
->“*You're not any better at this than Vasher is. You people can't sneak at all! Yesteel would be so disappointed in you.*”
-\-Nightblood to Vivenna[3]
+Como todos los Cinco Sabios, Yesteel fue un [[Retornado]].[10] No está claro cómo tanto él como su hermano, Arsteel, Retornaron y cómo saben que son hermanos. Desde que lo hicieron, carecen de recuerdos de su vida pasada.
 
+Se unió a los Cinco Sabios, y hubo una edad de oro en el descubrimiento de Mandatos para [[Despertar\|despertar]] durante varios años. Entre ellos, Yesteel era considerado un maestro de los Mandatos sinvida.[1] Desgraciadamente, estos descubrimientos fueron parte de la causa de [[La Multiguerra\|la Multiguerra]], como el descubrimiento por parte de [[Shashara]] de un Mandato que podía crear un sinvida con un solo [[Aliento\|aliento]].[11][8]
 
-As a Returned, Yesteel can have the Fifth Heightening whenever he desires, and all the effects that implies, such as agelessness. Like Vasher and Denth, Yesteel probably is well aware how to hide his divine Breath and appear as he wishes.
-Yesteel is very skilled at sneaking around, a fact which Nightblood knows of and mentions to [[Vivenna\|Vivenna]]. This could mean that Yesteel is especially good at surpressing his divine Breath and shaping himself to whatever he needs. At the very least, he is much better at stealth than Vasher and [[Vivenna\|Vivenna]].
-As one of the Five Scholars, Yesteel is extremely knowledgable about [[Awakening\|Awakening]], and he is an expert in [[Lifeless\|Lifeless]] Commands. Jewels seems to believe that Yesteel could bring back the memories of Arsteel's Lifeless body, which is far beyond Vasher's capabilities of working with Lifeless. He invents [[Ichor-alcohol\|ichor-alcohol]] during the Manywar, and around the time of the [[Pahn Kahl rebellion\|Pahn Kahl rebellion]], he has devised a stronger form of the substance. Despite Yesteel's knowledge of Lifeless, he didn't create the original Command to make Lifeless with a single Breath--Shashara did.
-He knows Shashara's secret on how to make Awakened swords. However, it's unclear if he knows how to make swords on the power level of Nightblood, or more on the level of [[Vivenna's Blade\|Vivenna's Blade]]. 
-Yesteel's current Heightening is unclear, but if he discovered advanced Lifeless Commands, he had to have at least attained the Sixth Heightening at some point.
+### Participación en la Multiguerra
 
-## History
-### Return and Scholar
-Like all of the Five Scholars, Yesteel was a [[Returned\|Returned]]. It's unclear how both he and his brother, Arsteel, Returned and how they know that they are brothers. Since Returning, they lack memories of their past life.
-He joined the Five Scholars, and there was a golden age in discovering [[Awakening\|Awakening]] Commands for several years. Among them, Yesteel was considered a master of Lifeless Commands. Unfortunately, these discoveries were part of the reason for the [[Manywar\|Manywar]], such as [[Shashara\|Shashara's]] discovery of a Command that could create a Lifeless with a single [[Breath\|Breath]].
+>“*Shashara había sido impulsada por el conocimiento recibido de Yesteel y el desarrollo del ícoralcohol. Había estudiado, experimentado y practicado. Y lo había logrado. Había aprendido a forjar el aliento de mil personas en una pieza de acero, despertarla y darle una orden.*”
+>\- Vasher sobre lo que llevó a Shashara a hacer a Sangre Nocturna[12]
 
-### Involvement in the Manywar
->“*Shashara had been spurred on by the knowledge that she'd been shown up by Yesteel and the development of ichor-alcohol. She had studied, experimented, practiced. And she'd done it. She'd learned to forge the Breath of a thousand people into a piece of steel, Awaken it to sentience, and give it a Command.*”
-\-Vasher on what drove Shashara to make Nightblood[12]
+Durante la Multiguerra, Los Cinco Sabios se separaron, uniéndose a diferentes bandos.[11] [[Vasher]] persuadió a [[Denth]] para que se uniera a su bando de [[Hanald]],[13] y parece probable que Shashara también se uniera a Vasher. Es probable que Yesteel y Arsteel fueran a diferentes reinos y se opusieran a Hanald, pero se desconoce a qué reinos fueron. Podrían haber ido a [[Kuth]] y [[Huth]], el principal enemigo de Hanald en la Multiguerra, [2] o a una de las muchas naciones de la [[Unidad Pahn]], que también se opusieron a Hanald.[14]
 
-During the Manywar, The Five Scholars split, joining different sides. [[Vasher\|Vasher]] persuaded [[Denth\|Denth]] to join his side of [[Hanald\|Hanald]], and it seems likely that Shashara also joined Vasher. It is likely that Yesteel and Arsteel went to different kingdoms and opposed Hanald, but it's unknown which kingdoms they went to. They could have gone to [[Kuth\|Kuth]] and [[Huth\|Huth]], Hanald's primary enemy in the Manywar, or one of the many nations in the [[Pahn Unity\|Pahn Unity]], who also opposed Hanald.
-During the Manywar, Yesteel developed [[Ichor-alcohol\|ichor-alcohol]] for Lifeless, blood for a Lifeless that meant a Lifeless could stay active longer without requiring additional Breath. It also made it so Awakening them was cheaper. The discovery of ichor-alcohol drove Shashara to research a way to make an Awakened sword--a [[Shardblade\|Shardblade]]--eventually resulting in [[Nightblood\|Nightblood]]. Somehow, Yesteel learned how Shashara and Vasher created Nightblood, and was "so upset" about it.
-Nightblood hastened the end of the Manywar, but Yesteel's involvement in the war's finale is unclear.
+Durante la Multiguerra, Yesteel desarrolló el [[Ícoralcohol\|ícoralcohol]] para los sinvida,[2] sangre para los sinvidas que significaba que podía permanecer activo más tiempo sin requerir aliento adicional.[15] También hizo que despertarlos fuera más barato. El descubrimiento del ícoralcohol llevó a Shashara a investigar una forma de hacer una espada despertada (una [[Hoja esquirlada\|hoja esquirlada]]) que finalmente resultó en [[Sangre Nocturna]].[12] De alguna manera, Yesteel se enteró de cómo Shashara y Vasher crearon a Sangre Nocturna,[9]{[16] y estaba «muy disgustado» por ello.
 
-### Post-Manywar
-At some point, Yesteel went in hiding, his whereabouts unknown to [[Vasher\|Vasher]]. This could be because of Yesteel's skill in stealth.
-Three hundred years after the Manywar, an unknown tyrant recruited Yesteel to restore [[Kuth\|Kuth]] and [[Huth\|Huth]], an action which finally revealed Yesteel's whereabouts to Vasher. Yesteel had created a stronger form of ichor-alcohol, and could be helping the tyrant to cause conflict on Nalthis.
-If, during the [[Pahn Kahl rebellion\|Pahn Kahl rebellion]], the Hallandren Lifeless army had not been stopped, Yesteel would have brought Kuth and Huth to [[Idris\|Idris's]] aid, revealing the secret of the Awakened swords to them. He would have pressed towards Hallandren and destroyed [[T'Telir\|T'Telir]].
-In the aftermath of the Pahn Kahl rebellion, [[Jewels\|Jewels]] sought out Yesteel, bringing Arsteel's Lifeless corpse. Jewels hoped that Yesteel, with his mastery of Lifeless, could help bring back some of Arsteel's personality and memories.
+Sangre Nocturna aceleró el final de la Multiguerra, pero la implicación de Yesteel en el final de la guerra no está clara.
 
-## Relationships
-### Arsteel and Vasher
-Little is known about Yesteel and his brother's relationship. It seems likely that he and Arsteel joined each other during the Manywar. It's unknown how Yesteel feels about Vasher killing his brother, but the murder probably doesn't endear Vasher to Yesteel.
+### Post-Multiguerra
+
+En algún momento, Yesteel se escondió y su paradero es desconocido para [[Vasher]].[2] Esto podría deberse a la habilidad de Yesteel para el sigilo.[3]
+
+Trescientos años después de la Multiguerra, un tirano desconocido reclutó a Yesteel para restaurar [[Kuth]] y [[Huth]], acción que finalmente reveló el paradero de Yesteel a Vasher. Yesteel había creado una forma más fuerte de ícoralcohol, y podría estar ayudando al tirano a causar conflictos en Nalthis.[2]
+
+Si durante la [[Rebelión Pahn Kahl\|rebelión Pahn Kahl]] no se hubiera detenido al ejército sinvida de Hallandren, Yesteel habría llevado a Kuth y Huth en ayuda de [[Idris]], revelándoles el secreto de las espadas despertadas. Habría presionado hacia Hallandren y destruido [[T'Telir]].[9][17]
+
+Tras la rebelión Pahn Kahl, [[Joyas]] buscó a Yesteel y le trajo el cadáver sinvida de Arsteel. Joyas esperaba que Yesteel, con su dominio de los sinvida, pudiera ayudar a recuperar parte de la personalidad y los recuerdos de Arsteel.[1]
+
+## Relaciones
+
+### Arsteel y Vasher
+
+Poco se sabe de la relación entre Yesteel y su hermano. Parece probable que él y Arsteel se unieran durante la Multiguerra. No se sabe qué opina Yesteel de que Vasher matara a su hermano,[18] pero es probable que el asesinato no le haya hecho mucha gracia.
 
 ### Shashara
-It seems as though Shashara and Yesteel had a competitive relationship when it came to their scholarship. Shashara came up with the first Command for creating Lifeless with a single Breath, but since Yesteel is referred to as a master of Lifeless Commands he was likely spurred forward to do more with Lifeless. He eventually created ichor-alcohol, and the creation of the substance made Shashara want to show up Yesteel. She did this by researching and creating Awakened swords, resulting in [[Nightblood\|Nightblood]], which made Yesteel "so upset".
 
-
-
-https://coppermind.net/wiki/Yesteel
+Parece que Shashara y Yesteel tenían una relación competitiva en lo que respecta a su erudición. A Shashara se le ocurrió el primer Mandato para crear sinvida con un solo aliento,[8] pero como Yesteel es considerado un maestro de los Mandatos sinvida[1] probablemente se sintió estimulado a hacer más con ellos. Con el tiempo creó el ícoralcohol, [2] y la creación de la sustancia hizo que Shashara quisiera poner en evidencia a Yesteel. Lo hizo investigando y creando espadas despertadas, lo que dio lugar a [[Sangre Nocturna]],[12] lo que hizo que Yesteel estuviera «muy disgustado».[16]

@@ -1,67 +1,44 @@
-|**Guyn**|
+---
+url: "https://es.coppermind.net/wiki/Guyn"
+---
+|**Guyn **||
 |-|-|
-|**Profession**|Scholars|
-|**Residence**|[[Silverlight\|Silverlight]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Arcanum Unbounded\|Arcanum Unbounded]]*|
+|**Oficio **|Eruditos|
+|**Residencia **|[[Luzdeplata]]|
+|**Universo **|[[Cosmere]]|
 
-**Guyn** is a scholar and celestial mapmaker from [[Silverlight\|Silverlight]] mentioned by [[Khriss\|Khriss]] in her essays on the cosmere.
-Khriss's essay on the [[Scadrian system\|Scadrian system]] mentions that Guyn's maps show multiple orbits for [[Scadrial\|Scadrial]] due to the movements by [[Rashek\|Rashek]], [[Vin\|Vin]] and [[Sazed\|Sazed]] during their ascensions.
+**Guyn** es un erudito y cartógrafo celestial de [[Luzdeplata]] mencionado por [[Khriss]] en sus ensayos sobre el Cosmere.
 
-## Known works
+El ensayo de Khriss sobre el [[Sistema de Scadrial\|sistema de Scadrial]] menciona que los mapas de Guyn muestran múltiples órbitas para [[Scadrial]] debido a los movimientos que provocaron [[Rashek]], [[Vin]] y [[Sazed]] durante sus ascensiones.[1]
 
-Maps
+## Obras conocidas
 
+- Mapas
 
+- ![[attachments/286px-Starchart_roshar_color.jpg]] 
 
-[[Rosharan system\|Rosharan system]]
+[[Sistema roshariano]]
 
+- ![[attachments/286px-Starchart_scadrial_color.jpg]] 
 
+[[Sistema de Scadrial]]
 
+- ![[attachments/286px-Starchart_sel_color.jpg]] 
 
+[[Sistema de Sel]]
 
+- ![[attachments/286px-Starchart_taldain_color.jpg]] 
 
-[[Scadrian system\|Scadrian system]]
+[[Sistema de Taldain]]
 
+- ![[attachments/286px-Starchart_threnody_color.jpg]] 
 
+[[Sistema de Treno]]
 
+- ![[attachments/286px-Starchart_drominad_color.jpg]] 
 
+[[Sistema Drominad]]
 
+- ![[attachments/283px-Starchart_nalthis_color.jpg]] 
 
-[[Selish system\|Selish system]]
-
-
-
-
-
-
-[[Taldain system\|Taldain system]]
-
-
-
-
-
-
-[[Threnodite system\|Threnodite system]]
-
-
-
-
-
-
-[[Drominad system\|Drominad system]]
-
-
-
-
-
-
-[[Nalthian system\|Nalthian system]]
-
-
-
-
-
-
-https://coppermind.net/wiki/Guyn
+[[Sistema nalthiano]]

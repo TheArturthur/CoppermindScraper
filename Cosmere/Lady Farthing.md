@@ -1,12 +1,10 @@
-|**Lady Farthing**|
+---
+url: "https://es.coppermind.net/wiki/Lady_Farthing"
+---
+|**Lady Farthing **||
 |-|-|
-|**Residence**|[[New Seran\|New Seran]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Residencia **|[[Nueva Seran]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Lady Farthing** is a noblewoman from [[New Seran\|New Seran]] on [[Scadrial\|Scadrial]]. She owns [[Farthing Mansion\|Farthing Mansion]]. Some of Lady Farthing's jewelry was stolen by the [[Set\|Set]] in 342 [[Catacendre\|PC]] during a robbery of her mansion, and she subsequently coordinated with the Uptown Precinct to offer a reward for its return. These details were published in an edition of *[[The New Ascendancy\|The New Ascendancy]]*.
-
-
-
-https://coppermind.net/wiki/Lady_Farthing
+**Lady Farthing** es una noble de [[Nueva Seran]] en [[Scadrial]]. Es propietaria de la [[Mansión Farthing]]. Parte de las joyas de lady Farthin fueron robadas por [[El Grupo\|el Grupo]] en el 342 [[Catacendro\|PC]] durante un asalto a su mansión, y ella se coordinó con la comisaría del centro para ofrecer una recompensa por su devolución. Estos detalles fueron publicados en una edición de *El nuevo Ascendiente*.[1][2]

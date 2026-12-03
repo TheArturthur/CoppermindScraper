@@ -1,14 +1,14 @@
-|**Dok**|
+---
+url: "https://es.coppermind.net/wiki/Dok"
+---
+|**Dok **||
 |-|-|
-|**Profession**|Sailor|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\| Dawnshard]]*|
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Esquirla del Amanecer (novella)\|Esquirla del Amanecer]]*|
 
-**Dok** is an [[Alethi\|Alethi]] sailor on [[Roshar\|Roshar]]. At the order of Queen [[Jasnah Kholin\|Jasnah Kholin]], he and many other Alethi enlist to serve on [[Thaylen\|Thaylen]] ships to learn sailing traditions. [[Yalb\|Yalb]] notes that Dok is a competent sailor compared to most other Alethi, although he occasionally got seasick.
-In late 1174, he joined the crew of Captain [[Smta\|Smta]]. After Yalb took him under his wing, Dok was victim to a prank commonly played on new sailors as a hazing ritual. First, he was tricked into pretending to see a nonexistent "sailorspren" to win a small bet. Yalb expected Dok to "see" more sailorspren and eventually place a larger bet that he could catch one, resulting in Dok losing his [[Sphere\|spheres]] to Yalb. Before the prank could continue, Yalb spotted the ship *[[First Dreams\|First Dreams]]* on the horizon.
+**Dok** es un marinero [[Alezi\|alezi]] en [[Roshar]]. Bajo la orden de la reina [[Jasnah Kholin]], él y muchos otros alezi se alistan para servir en barcos [[Thayleño\|thayleños]] para aprender las tradiciones de navegación. [[Yalb]] nota que Dok es un marinero competente en comparación con la mayoría de los alezi, aunque a veces se marea.[1]
 
-
-
-https://coppermind.net/wiki/Dok
+A finales de 1174, se une a la tripulación del Capitán [[Smta]]. Después de que Yalb lo tomara bajo su protección, Dok fue víctima de una broma comúnmente realizada a los nuevos marineros como un ritual de iniciación. Primero, lo engañaron para que fingiera ver un "marinerospren" inexistente para ganar una pequeña apuesta. Yalb esperaba que Dok "viera" más marinerospren y en un momento dado hiciese una apuesta más grande de que podría atrapar uno, lo que resultaría en que Dok perdiese sus [[Esfera\|esferas]] a favor de Yalb. Antes de que pudiese continuar la broma, Yalb avistó el barco *[[Primeros Sueños]]* en el horizonte.[1]

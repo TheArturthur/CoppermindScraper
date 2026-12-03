@@ -1,25 +1,28 @@
-|**Mennis**|
+---
+url: "https://es.coppermind.net/wiki/Mennis"
+---
+|**Mennis **||
 |-|-|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
->“*Some of us can't fight, so we do other things.*”
-\-Mennis about his role in the skaa rebellion.[1] 
+>“*Algunos no podemos combatir, así que hacemos otras cosas. *”
+>\- Mennis sobre su papel en la revuelta skaa.[1]
 
-**Mennis** is an elderly [[Skaa\|skaa]] from the [[Tresting plantation\|Tresting plantation]] on [[Scadrial\|Scadrial]].
+**Mennis** es un [[Skaa\|skaa]] anciano de la [[Plantación Tresting\|plantación Tresting]], en [[Scadrial]].
 
-## Appearance and Personality
-He has a bald skull and leathery skin. As one of the oldest workers on the plantation he feels responsible for the skaa there, and that is the only reason he hasn't given up living yet. He had trouble walking on his own and sometimes got assisted by younger men like [[Shum\|Shum]].
-When he joined the [[Skaa rebellion\|skaa rebellion]], he felt like his life had purpose again. Mennis never expected that the rebellion would be able to overthrow the [[Final Empire\|Final Empire]], resisting the [[Lord Ruler\|Lord Ruler]] was more important for him than actually winning.
+## Apariencia y personalidad
 
-## History
-[[Kelsier\|Kelsier]] meets him just before he kills [[Themos Tresting\|Themos Tresting]], but Mennis warns him not to cause too much trouble because he thinks that Kelsier will only make things worse. The next day, after the plantation skaa find out that Kelsier has killed all of Tresting's men, Mennis leads most of them to the [[Arguois caverns\|Arguois caverns]] where other [[Skaa rebellion\|skaa rebels]] were already hiding.
-Later on, after the remnants of the skaa rebellion have left the caves, Kelsier finds Mennis again in the group of two thousand skaa soldiers that refused to follow [[Yeden\|Yeden]] in the battle against the [[Holstep\|Holstep]] Garrison.
-Mennis reveals to Kelsier that he is the one who urged the remaining rebels to be prepared for a sudden departure.
-He then advises Kelsier to give up his dreams, because he already accomplished more than the skaa had managed in decades and that was something to be proud of.
+Tiene la cabeza calva y piel curtida. Como uno de los trabajadores más antiguos de la plantación, siente responsabilidad por los skaa allí, y esa es la única razón por la que aún no ha renunciado a vivir. Tenía dificultades para caminar por sí solo y, a veces, era asistido por hombres más jóvenes como [[Shum]].[2]
 
+Cuando se unió a la [[Revuelta skaa\|revuelta skaa]], sintió que su vida tenía un nuevo propósito. Mennis nunca esperó que la revuelta pudiese derrocar al [[Imperio Final]], para él resistir al [[Lord Legislador\|lord Legislador]] era en realidad más importante que ganar.[1]
 
+## Historia
 
-https://coppermind.net/wiki/Mennis
+[[Kelsier]] se encuentra con él antes de matar a [[Themos Tresting]], pero Mennis le advierte que no cause demasiados problemas porque cree que Kelsier solo empeorará las cosas. "Al día siguiente, después de que los skaa de la plantación descubren que Kelsier ha matado a todos los hombres de Tresting, Mennis lleva a la mayoría de ellos a las [[Cuevas de Arguois\|cuevas de Arguois]], donde otros [[Revuelta skaa\|rebeldes skaa]] estaban ya escondiéndose.[2]
+
+Más tarde, después de que los restos de la revuelta skaa hubiesen dejado las cuevas, Kelsier encuentró de nuevo a Mennis en el grupo de dos mil soldados skaa que se negaron a seguir a [[Yeden]] en la batalla contra la Guarnición de [[Holstep]].
+Mennis revela a Kelsier que fue él quien instó a los rebeldes restantes a estar preparados para una partida repentina.
+Luego aconseja a Kelsier que abandone sus sueños, porque ya había logrado más de lo que los skaa habían logrado en décadas, y eso era algo de lo que sentirse orgulloso.[1]

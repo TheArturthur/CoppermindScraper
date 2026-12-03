@@ -1,16 +1,18 @@
-|**Westweather Cett**|
+---
+url: "https://es.coppermind.net/wiki/Westweather_Cett"
+aliases:
+  - "Westweather"
+---
+|**Westweather Cett **||
 |-|-|
-|**[[House Cett\|House Cett]]**|
-|**Relatives**|[[Aving\|Aving]], [[Darlin\|Darlin]]|
-|**Ancestors**|[[Ashweather\|Ashweather]], [[Allrianne's mother\|Allrianne's mother]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Bands of Mourning\|Bands of Mourning]]*|
+|**[[Casa Cett]] **||
+|**Parientes **|[[Aving]], [[Darlin]]|
+|**Ancestros **|[[Ashweather]], [[Madre de Allrianne]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Lord **Westweather Cett** is the heir to the Cett fortune in [[Elendel\|Elendel]], circa 342 [[Catacendre\|PC]].
-[[Wax\|Wax]] headbutts him at a party and breaks his nose, after Cett demands to duel him.
-Wax later refers to him "that smarmy little man with the ridiculous mustache", though this may not be a fully accurate description of his appearance.
+Lord **Westweather Cett** es el heredero de la fortuna Cett en [[Elendel]], hacia 342 [[Catacendro\|PC]].[1]
 
+[[Wax]] le da un cabezazo en una fiesta y le rompe la nariz, después de que Cett le exijiese un duelo.[1]
 
-
-https://coppermind.net/wiki/Westweather_Cett
+Wax se refiere a él más tarde como "un fulano que lucía un bigotito ridículo", aunque esto puede no ser una descripción completamente precisa de su apariencia.[1]

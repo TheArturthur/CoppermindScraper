@@ -1,13 +1,13 @@
-|**Luten**|
+---
+url: "https://es.coppermind.net/wiki/Luten"
+---
+|**Luten **||
 |-|-|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Residencia **|[[Piedralar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Luten** is a resident of [[Hearthstone\|Hearthstone]] on [[Roshar\|Roshar]].
-He, [[Horl\|Horl]], [[Balsas\|Balsas]] and others try to forcefully persuade [[Lirin\|Lirin]] to hand over the spheres he got from Brightlord [[Wistiow\|Wistiow]]. His leg had previously been saved through surgery by [[Lirin\|Lirin]]. He had a limp after his surgery. 
+**Luten** es un habitante de [[Piedralar]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Luten
+Él, [[Horl]], [[Balsas]] y otros intentan persuadir por la fuerza a [[Lirin]] para que les entregue las esferas que obtuvo del brillante señor [[Wistiow]]. Anteriormente, [[Lirin]] le había salvado la pierna gracias a una operación. Cojeaba después de la operación.

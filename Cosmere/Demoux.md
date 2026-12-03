@@ -1,69 +1,68 @@
-|**Demoux**|
+---
+url: "https://es.coppermind.net/wiki/Demoux"
+---
+|**Demoux **||
 |-|-|
-|**Spouse**|[[Aslydin\|Aslydin]]|
-|**Abilities**|[[/wiki/Atium#Allomantic Use]], [[Worldhopper\|Worldhopper]]|
-|**Aliases**|Thinker|
-|**Profession**|Captain , Preacher , General |
-|**Religion**|[[Survivorism\|Survivorism]]|
-|**Groups**|[[Preservers\|Preservers]], Venture army, [[Originators\|Originators]], [[Seventeenth Shard\|Seventeenth Shard]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Cónyuge **|[[Aslydin]][1]|
+|**Capacidades **|[[Atium\|Vidente]], [[Saltamundos]]|
+|**Apodos **|Pensador|
+|**Oficio **|Capitán (de la [[Rebelión skaa]]), Predicador (de la [[Iglesia del Superviviente]]), General (en el [[Nuevo Imperio]])|
+|**Religión **|[[Supervivencialismo]]|
+|**Grupo **|[[Preservadores]]🐱︎, Ejército de Venture, [[Originadores]]🐱︎, [[Decimoséptima Esquirla]]🐱︎|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
-This article is about the character. For the city named after him, see [[Demoux (city)\|Demoux (city)]].
-**Demoux** was originally a captain in [[Kelsier\|Kelsier's]] rebellion and a general in [[Elend Venture\|Elend Venture's]] army after the [[Siege of Luthadel\|Siege of Luthadel]]. He is an [[Atium\|atium]] [[Misting\|Misting]] (aka a [[Seer\|Seer]]). He later becomes a worldhopper, travelling to [[Roshar\|Roshar]] in search of [[Hoid\|Hoid]].
+**Demoux** fue inicialmente un capitán en la rebelión de [[Kelsier]] y un general en el ejército de [[Elend Venture]] tras el [[Asedio de Luthadel]]. Es un [[Brumoso\|brumoso]] de [[Atium\|atium]] (también denominado [[Vidente (Scadrial)\|vidente]]). Más tarde se volvió un saltamundos, viajando a [[Roshar]] en busca de [[Hoid]].
 
-## Contents
+## Apariencia y Personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Demoux tiene poco más de veinte años durante los eventos que conducen al [[Catacendro]].[2] Al principio es un chico joven con disciplina militar,[3] que se convierte en un veterano canoso y curtido tras un periodo dirigiendo las tropas de [[Elend Venture]].[4] Tiene la piel ligeramente morena, y una distintiva cicatriz en el cuero cabelludo después de que lo hiriesen en la batalla contra los [[Koloss\|koloss]]. Debido a la naturaleza de su lesión original, no esta claro si en realidad se está quedando calvo o si la zona en la que le falta pelo es la herida curada.[4][5][6]
 
-3. [[#The Skaa Rebellion]] 
-3. [[#The Siege of Luthadel]] 
-3. [[#The New Empire]] 
-3. [[#Search for Hoid]] 
+Demoux habla honesta y formalmente, y es un notorio devoto de la [[Iglesia del Superviviente]].[4][7] Es reflexivo y analitico,[5][6] al igual que paciente y cauteloso.[8]
 
+## Atributos y habilidades
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Demoux es un [[Brumoso\|brumoso]] de [[Atium\|atium]].[9] Es más un líder que un guerrero. Fue general del ejército de [[Elend]] y lo dirigió con bastante destreza.[4]
 
+Demoux tiene además algún método para retrasar su edad, lo que resulta muy útil en sus actividades con la [[Decimoséptima Esquirla]].[6]
 
-## Appearance and Personality
-Demoux is in his early twenties during the events leading up to the [[Catacendre\|Catacendre]]. He is a youthful man with military decorum at first, growing into a grizzled, callused man after a stint leading [[Elend Venture\|Elend Venture's]] army. He has light tan skin, and a distinctive scar across a balding scalp after he is wounded in battle against the [[Koloss\|koloss]]. Whether he is actually balding or the bald spot is the healed wound, is unclear due to the nature of his original injury.
-Demoux speaks honestly and formally and is an exceptionally devout believer in the [[Church of the Survivor\|Church of the Survivor]]. He is thoughtful and analytical, as well as patient and prudent.
+## Historia
 
-## Attributes and Abilities
-Demoux is an [[Atium\|atium]] [[Misting\|Misting]]. He is more of a leader than a warrior. He was a general in [[Elend\|Elend's]] army and commanded it quite capably.
-Demoux further has some method of slowing his age, which proves quite useful in his activities with the [[Seventeenth Shard\|Seventeenth Shard]].
+### La Revuelta skaa
 
-## History
-### The Skaa Rebellion
-Demoux was loyal to [[Kelsier\|Kelsier]] and a terrific leader. Among the first recruits of Kelsier's rebellion, [[Hammond\|Hammond]] quickly promoted him to the rank of captain after Ham assumed leadership in light of Kelsier's absence. When Kelsier came to inspect the caves, it was Demoux who led him around. Immediately stepping forward to answer Kelsier's call for a man who would defend the honor of the rebellion, Demoux was singled out by Kelsier to fight the dissenter [[Bilg\|Bilg]].
-Before the fight, Hammond confided to Kelsier that while he was a trustworthy man, Demoux's fighting abilities were not great; Ham thought he was no match for Bilg in a fair fight. Assisted by Kelsier's [[Allomancy\|Allomancy]], which he used to [[Steel\|Push]] and [[Iron\|Pull]] on Demoux's weapon, Demoux won the fight, and Kelsier seized the moment to invigorate his troops by proclaiming that Demoux had the arcane arts the [[Lord Ruler\|Lord Ruler]] possessed - arts that they all might possess. Though Kelsier attempted to use him to kill Bilg, Demoux resisted, and Kelsier soon changed his mind and allowed Bilg to live.
-When [[Yeden\|Yeden]] decided to attack a fortified position, two thousand troops stayed back at the cave under Demoux's command, believing that the attack was not Kelsier's wish.
+Demoux era leal a [[Kelsier]] y un gran líder. Entre los primeros reclutas de la rebelión, [[Hammond]] pronto lo ascendió al rango de capitán después de que este se hiciera con el liderazgo en ausencia de Kelsier. Cuando Kelsier visitó las cuevas, fue Demoux quien le hizo de guía. Este se ofreció rápidamente cuando el nacido de la bruma pidió que un hombre defendiera su honor, y fue escogido para luchar contra el disidente [[Bilg]].[2]
 
-### The Siege of Luthadel
-Demoux is suspect to the investigation of an impostor conducted by [[Vin\|Vin]]. Believing he is a [[Kandra\|kandra]] disguised as Demoux, she followed him through the streets of [[Luthadel\|Luthadel]] when he snuck out of [[Keep Venture\|Keep Venture]]. Demoux was revealed to be a devout preacher for the [[Church of the Survivor\|Church of the Survivor]].
-Demoux was sent by Elend to mediate and seek a fair deal for the workers of .
+Antes de la pelea, Hammond le confesó a Kelsier que, aunque Demoux fuera un hombre de fiar, su habilidad en la lucha no era la mejor; en su opinión, no sería rival para Bilg en una pelea justa. Con la ayuda de la [[Alomancia\|alomancia]] de Kelsier, la cual utilizó para [[Acero\|empujar]] y [[Hierro\|tirar]] del arma de Demoux, este ganó la pelea, y Kelsier aprovechó el momento para animar a sus tropas proclamando que Demoux poseía las mismas artes arcanas que el [[Lord Legislador\|lord Legislador]] –artes que todos ellos podrían tener–. A pesar de que Kelsier intentó utilizarle para matar a Bilg, Demoux se resistió, haciendo que Kelsier cambiara de opinión y dejara vivir al disidente.[2]
 
-### The New Empire
-Demoux was promoted to general under [[Elend\|Elend]] in the [[New Empire\|New Empire]] some time after [[Ruin\|Ruin's]] release from the [[Well of Ascension\|Well of Ascension]].
-When he ventured into the mists for the first time, he was stricken down by them, becoming one of the [[Mistfallen\|mistfallen]]. The mistfallen were sorted into their own company due to the superstition and hatred directed towards them by the other soldiers, resulting in a brawl where Bilg -- the man whom Demoux fought before with the aid of Kelsier's Allomancy- punched the general and was executed for it.
-Demoux and his troops of mistfallen arrived at the [[Pits of Hathsin\|Pits of Hathsin]] where the [[Terris\|Terris]] survivors had settled. They restored order and lent organization to the Terris people, who had been flooded with refugees. Demoux and his soldiers maintained law and order and essentially took command, though he showed a respect for the Terris elders; he became romantically involved with [[Aslydin\|Aslydin]], the daughter of one of the elders, who fell in love with him for his honor and respectability.
-When Elend arrived, he discovered that the mistfallen had not been stricken down by the mists for nothing -- they had been [[Snapping\|Snapped]], awakening the Allomantic powers of a Seer (an [[Atium\|atium]] misting) in all of them, including Demoux. Demoux and his men then charged the incoming koloss forces with Elend, fighting with the power and determination of an army of Allomancers ablaze with atium. Although many Seers fell in the [[Battle of Hathsin\|Battle of Hathsin]], Demoux survived the [[Final Ascension\|Final Ascension]].
+Cuando [[Yeden]] decidió atacar una posición fortificada, dos mil soldados se quedaron atrás en las cuevas bajo el mando de Demoux, creyendo que el ataque no era el deseo de Kelsier.[8]
 
-### Search for Hoid
-Demoux eventually joined the [[Seventeenth Shard\|Seventeenth Shard]]. He interacted with the [[Ghostbloods\|Ghostbloods]] at some point, and knows both [[Iyatil\|Iyatil]] and her brother [[Dlavil\|Dlavil]], though it's not clear if he knew them before they left [[Silverlight\|Silverlight]] and the Seventeenth Shard to join the Ghostbloods.
-Demoux was searching for [[Hoid\|Hoid]] in the [[Purelake\|Purelake]] region on [[Roshar\|Roshar]] in the company of [[Galladon\|Galladon]] and [[Baon\|Baon]]. [[Ishikk\|Ishikk]] referred to him as **Thinker** for his contemplative and reserved manner, and noted that he spoke the [[Selay\|Selay]] language more poorly than his associates. When his companions began to argue, he noticed Ishikk listening in and directed the others to move their discussion to another language.
-By 1175, the group had given up on finding Hoid and had left Roshar. Within the same year, the three returned to Roshar and traveled to [[Iri\|Iri]] shortly before the Fifth Journey. They collected a letter from Hoid and the three decided to leave the planet again.
+### El asedio de Luthadel
 
-## Trivia
-Demoux was named for a personal friend of Brandon Sanderson's, Micah DeMoux, who also took the photographs of Brandon for the book jackets. Brandon promised him that the character would survive and get a girl.
+Demoux fue sospechoso de ser un impostor durante la investigación que llevó a cabo [[Vin]]. Creyendo que se trataba de un [[Kandra\|kandra]] haciéndose pasar por él, ella lo siguió por las calles de [[Luthadel]] cuando se escabulló de la [[Mansión Venture]]. Así se descubrió que Demoux era un predicador devoto de la [[Iglesia del Superviviente]].[10]
 
+### El Nuevo Imperio
 
-https://coppermind.net/wiki/Demoux
+Demoux fue ascendido a general a las órdenes de [[Elend]] en el [[Nuevo Imperio]], poco después de que [[Ruina]] fuera liberado del [[Pozo de la Ascensión]].[11][4]
+
+Cuando se aventuró en las brumas por primera vez, fue golpeado por estas, convirtiéndose así en uno de los [[Caído por la bruma\|caídos por la bruma]].[7] Estos fueron recolocados formando su propia compañía a causa de las supersticiones y el odio que les dirigía el resto del ejército, resultando en varias reyertas. En una de estas, Bilg (el hombre con quien ya tuvo ciertos problemas con anterioridad) pegó al general y acabó siendo ejecutado por ello.[12]
+
+Demoux y sus tropas de caídos por la bruma llegaron a los [[Pozos de Hathsin]], donde los supervivientes de [[Terris]] se habían asentado.[13] Restablecieron el orden y ayudaron a los terrisanos a organizarse, ya que estos estaban desbordados por los refugiados. Demoux y sus soldados mantuvieron la ley y el orden (tomaron el control en esencia), aunque mostró respeto a los terrisanos ancianos; tuvo una relación romántica con [[Aslydin]], la hija de uno de los ancianos, que se enamoró de él por su honor y respetabilidad.[14]
+
+Cuando Elend llegó, descubrió que los caídos por la bruma habían sido golpeados por las mismas por una razón: habían [[Romper\|Roto]], despertando así los poderes alománticos de un vidente (un brumoso de [[Atium\|atium]]) en todos ellos, incluido Demoux. Él y sus hombres cargaron contra las fuerzas koloss junto a Elend, luchando con la fuerza y determinación de un ejército de alomantes quemando atium.[9] A pesar de que muchos de los videntes murieron en la [[Batalla de Hathsin]], Demoux sobrevivió a la [[Ascensión Final]].[15]
+
+### Busqueda de Hoid
+
+Demoux acabaría por unirse a la [[Decimoséptima Esquirla]]. Interactuó con los [[Sangre Espectral]] en algún punto y conoce tanto a [[Iyatil]] y su hermano [[Dlavil]], aunque no está claro si los conocía antes de que abandonaran [[Luzdeplata]] y la Decimoséptima Esquirla para unirse a los [[Sangre Espectral]].[16]
+
+Demoux aparece buscando a [[Hoid]] en la región del Lagopuro en [[Roshar]] en compañía de [[Galladon]] y [[Baon]].[17][6] [[Ishikk]] se refiere a él como Pensador por su actitud contemplativa y reservada, y señala que hablaba el idioma [[Selay\|selay]] peor que sus compañeros. Cuando estos empezaron a discutir, se dió cuenta de que Ishikk estaba escuchando y avisó a los otros para que cambiaran a otro idioma.[6]
+
+Para el año 1175, el grupo se rinde en su intento de encontrar a Hoid y se marcha de Roshar.[18] Ese mismo año, los tres vuelven a Roshar y se dirigen a [[Iri]] poco antes del Quinto Viaje.[19] Obtienen una carta de Hoid y deciden marcharse del planeta de nuevo.
+
+## Curiosidades
+
+Demoux lleva el nombre de un amigo íntimo de Brandon Sanderson, Micah DeMoux, quien también sacó las fotos para las cubiertas de los libros.[20] Brandon le prometió que el personaje sobreviviría y encontraría una chica.[21]

@@ -1,9 +1,17 @@
 name: Update Nodes for webpage
 
-on: 
+# Builds the graph web app and publishes the compiled site to gh-pages, the
+# way upstream (Malthemester/CoppermindScraper) does with `npm run deploy`.
+# The crawl itself (CosmereWiki.py) runs locally: Coppermind blocks GitHub
+# runners with a Cloudflare challenge.
+
+on:
   workflow_dispatch:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -12,37 +20,33 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Use Python 3.10
-        uses: actions/setup-python@v5.1.0
+      - name: Use Python 3.12
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: "3.12"
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-
-      - name: Run python to update Wiki Nodes
+      - name: Rebuild graph data from the markdown pages
         run: python WikiToNodes.py
 
-      - name: Push changed files to main
-        run: |
-          git config --global user.name 'Arturo Vidal'
-          git config --global user.email 'arturo.vidal.96@gmail.com'
-          git commit -am "Recreated pages and nodes"
-          git push
+      - name: Use Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
 
-      - name: Execute scripts
+      - name: Build the web app
         working-directory: ./NodeGraphCoppermind
+        env:
+          CI: "false"
+          NODE_OPTIONS: --openssl-legacy-provider
         run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "github-actions@github.com"
-          git init
-          git add -A
-          git commit -m "deploy"
-          
-      - name: Force push to gh-pages branch
-        uses: ad-m/github-push-action@v0.6.0
+          npm ci || npm install
+          npm run build
+          touch build/.nojekyll
+
+      - name: Publish build/ to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          branch: gh-pages
-          force: true
-          directory: ./NodeGraphCoppermind
+          publish_dir: ./NodeGraphCoppermind/build
+          publish_branch: gh-pages
+          force_orphan: true

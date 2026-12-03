@@ -1,16 +1,16 @@
-|**Thurts**|
+---
+url: "https://es.coppermind.net/wiki/Thurts"
+---
+|**Thurts **||
 |-|-|
-|**Siblings**|[[Jasten\|Jasten]]|
-|**Groups**|[[Luthadel Assembly\|Luthadel Assembly]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Hermanos **|[[Jasten]]|
+|**Grupo **|[[Asamblea de Luthadel]]🐱︎|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Thurts** is a skaa member of the [[Luthadel Assembly\|Luthadel Assembly]], and is [[Jasten\|Jasten's]] brother.
-Both he and his brother [[Jasten\|Jasten]] vote for [[Ferson Penrod\|Ferson Penrod]] in the vote for king during the [[Siege of Luthadel\|Siege of Luthadel]]. According to [[Elend Venture\|Elend Venture]], neither of them liked the [[Church of the Survivor\|Church of the Survivor]], and so weren't swayed by Elend's devotion to the Church.
+**Thurts** es un skaa miembro de la [[Asamblea de Luthadel]], y es el hermanmo de [[Jasten]].[1]
 
-
-
-https://coppermind.net/wiki/Thurts
+Ambos votaron por [[Ferson Penrod]] en la votación para elegir rey durante el [[Asedio de Luthadel\|asedio de Luthadel]]. De acuerdo con [[Elend Venture]], a ninguno de los dos les gustaba la [[Iglesia del Superviviente]], y por eso no fueron influenciados por la devoción de Elend a la Iglesia.[1]

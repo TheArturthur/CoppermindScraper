@@ -1,18 +1,19 @@
-|**Ivanar Ruthar**|
+---
+url: "https://es.coppermind.net/wiki/Ivanar_Ruthar"
+aliases:
+  - "Ivanar"
+---
+|**Ivanar Ruthar **||
 |-|-|
-|**Family**|
-|**Parents**|[[Ruthar\|Highprince Ruthar]], [[Jayla Ruthar\|Jayla]]|
-|**Siblings**|[[Relis Ruthar\|Relis Ruthar]]|
-|**Relatives**|[[Elit Ruthar\|Elit Ruthar]]|
-|**Ancestors**|[[Sadees\|Sadees]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Familia **||
+|**Padres **|[[Ruthar\|Alto príncipe Ruthar]], [[Jayla Ruthar\|Jayla]]|
+|**Hermanos **|[[Relis Ruthar]]|
+|**Parientes **|[[Elit Ruthar]]|
+|**Ancestros **|[[Sadees]][1]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Ivanar Ruthar** is the son of the former [[Highprince\|Highprince]] [[Ruthar\|Ruthar]] on [[Roshar\|Roshar]].
-His father was abusive and broke his arm about a month before the [[Coalition of monarchs\|coalition of monarchs]] recaptured [[Emul\|Emul]]. Ivanar confided in [[Wit\|Wit]] about this. Wit later used that information to get Ruthar angry enough to demand trial by combat, enabling [[Jasnah Kholin\|Jasnah Kholin]] to rid her rule of the last opposing highprince.
+**Ivanar Ruthar** es el hijo del anterior [[Alto príncipe\|alto príncipe]] [[Ruthar]] en [[Roshar]].[2]
 
-
-
-https://coppermind.net/wiki/Ivanar_Ruthar
+Su padre sufrió malos tratos y se rompió el brazo aproximadamente un mes antes de que la [[Coalición de monarcas\|coalición de monarcas]] reconquistase [[Emul]]. Ivanar le confió esto a [[Sagaz]]. Más tarde, este utilizó esa información para enfadar a Ruthar lo suficiente como para exigir un juicio por combate, lo que permitió a [[Jasnah Kholin]] deshacerse del último alto príncipe opositor.[2]

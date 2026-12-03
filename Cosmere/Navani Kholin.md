@@ -1,418 +1,425 @@
-|**Navani Kholin**|
+---
+url: "https://es.coppermind.net/wiki/Navani_Kholin"
+aliases:
+  - "Navani"
+---
+|**Navani Kholin **||
 |-|-|
-||
-|**[[House Kholin\|House Kholin]]**|
-|**Spouse**|[[Gavilar\|Gavilar]], [[Dalinar\|Dalinar]]|
-|**Children**|[[Jasnah\|Jasnah]], [[Elhokar\|Elhokar]]|
-|**Relatives**|[[Adolin\|Adolin]], [[Renarin\|Renarin]]|
-|**Descendants**|[[Gavinor\|Gavinor]]|
-|**Born**|c. ? 1120|
-|**Abilities**|[[Order of Bondsmiths\|Bondsmith]]|
-|**Bonded With**|the [[Sibling\|Sibling]]|
-|**Titles**|Queen mother of Alethkar, Queen of Urithiru, Queen consort of Alethkar (former), The Mother of Machines, Queen Blackthorn, Voice of Lights|
-|**Skills**|Scholar, [[Artifabrian\|Artifabrian]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] |
-|**Residence**|[[Kholinar\|Kholinar]], [[/wiki/Shattered Plains#Warcamps]], [[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Artifabrian_by_Ari_Ibarra.jpg]]||
+|**[[Casa Kholin]] **||
+|**Cónyuge **|[[Gavilar]], [[Dalinar]]|
+|**Hijos **|[[Jasnah]], [[Elhokar]]|
+|**Parientes **|[[Adolin]], [[Renarin]]|
+|**Descendientes **|[[Gavinor]]|
+|**Nacido en **|c. ? 1120[1][2]|
+|**Capacidades **|[[Orden de los Forjadores de Vínculos\|Forjador de Vínculos]]|
+|**Vinculado con **|El [[Hermano]]|
+|**Títulos **|Reina madre de Alezkar, Reina de Urithiru[3], Reina consorte de Alezkar (antiguamente), Madre de máquinas[4], Reina Espina Negra[5], Voz de las Luces[6]|
+|**Habilidades **|Erudita, [[Artifabriano]]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Forjadores de Vínculos\|Forjadora de Vínculos]])|
+|**Residencia **|[[Kholinar]]🐱︎ (antiguamente), [[Las Llanuras Quebradas\|Los campamentos de guerra alezi]]🐱︎ (antiguamente), [[Urithiru]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
-**Navani Kholin** is an [[Alethi\|Alethi]] [[Lighteyes\|lighteyes]] living on [[Roshar\|Roshar]]. She is a member of the [[Order of Bondsmiths\|Order of Bondsmiths]] and bonded to the [[Sibling\|Sibling]]. She is the widow of [[Gavilar Kholin\|Gavilar Kholin]] and the mother of [[Jasnah\|Jasnah]] and [[Elhokar Kholin\|Elhokar Kholin]]. She was the sister-in-law to [[Dalinar Kholin\|Dalinar Kholin]] and aunt to [[Adolin\|Adolin]] and [[Renarin Kholin\|Renarin Kholin]] until she married Dalinar. She is also a renowned scholar and [[Artifabrian\|artifabrian]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Navani Kholin** es una [[Alezi\|alezi]] [[Ojos claros\|ojos claros]] que vive en [[Roshar]].[1] Es la viuda de [[Gavilar Kholin]] y la madre de [[Jasnah]] y [[Elhokar Kholin]].[7] Era la cuñada de [[Dalinar]][8] y tía de [[Adolin]] y [[Renarin Kholin]][7] hasta que se casó con Dalinar.[9] También es una afamada erudita y [[Artifabriano\|artifabriana]].[7]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+## Apariencia y personalidad
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+![[attachments/300px-Navani.jpg|]] 
 
+### Apariencia
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+Navani tiene un porte majestuoso y, en cierto modo, es la imagen de la mujer vorin perfecta: labios exuberantes, ojos color violeta claro, pelo negro plateado en trenzas perfectas, curvas acentuadas por el ajustado havah de seda.[10] Tiene una voz cálida y femenina. Prefiere los perfumes con un aroma menos floral que la mayoría de las mujeres alezi.[10] Suele pintarse los labios de rojo y llevar un vestido rojo con rubíes en el pelo.[11] Al igual que su hija, es conocida como una de las mujeres más bellas de Alezkar.[1]
 
-2. [[#Surgebinding]] 
+### Personalidad
 
+>“*Orden a partir del caos. Encuentra la estructura subyacente y empieza a construir sobre ella. *”
+>\- Navani[12]
 
-3 History. [[#History]] 
+Como reina viuda, Navani suele desafiar el protocolo alezi.[1] Es conocida por su capacidad para enterarse de todo lo importante a través de los cotilleos, sin importar a dónde viaje.[1] No es demasiado crítica, pero no deja de señalar lo obvio.[13] Es conocida por su confianza en sí misma, hasta el punto de que no tiene miedo de enfrentarse a las palabras de [[Hoid\|Sagaz]].[7] Cree en la franqueza, sobre todo cuando trabaja con eruditos.[14] A pesar de esto, Navani también es conocida por su discreción. Es una erudita de corazón, toma notas exactas y es muy organizada.[15]
 
-3. [[#Early Life .281120-1140.29]] 
-3. [[#Gavilar.27s Reign .281140-1167.29]] 
+Al haber vivido gran parte de su vida como reina, Navani es una criatura política. Es capaz de moverse con destreza en la esfera política alezi cuando lo desea.[1] Sin embargo, a medida que envejece, Navani se ha ido desilusionando con la política y ha empezado a irritarse por el lugar tradicional que ocupa una dama brillante.[16] Como reina viuda, cree que a nadie le importan sus acciones y que cualquier acción extrema se considerará una excentricidad.[14]
 
-3. [[#Unification of Alethkar]] 
-3. [[#Gavilar.27s Assassination]] 
+A pesar de su talento para la política, el verdadero amor de Navani se encuentra en sus actividades académicas. Cree que una dama brillante debe tener varias aficiones.[14] Es una reconocida erudita, especializada en el desarrollo de nuevos [[Fabrial\|fabriales]]. Persigue su pasión con entusiasmo y entre pocas y ninguna artimaña.[17] Además, le gustan las soluciones sencillas.[18] Navani cree que el alma del arte es la creación. La creación pone orden en una pizarra en blanco o en un lienzo vacío y se convierte en arte. Utiliza esta creencia para estimular sus actividades académicas.[19] También le gustan los campamentos de guerra porque no son desordenados como las ciudades y porque los militares valoran el orden y la racionalidad.[14]
 
+## Atributos y habilidades
 
-3. [[#War of Reckoning .281167-1173.29]] 
+![[attachments/300px-Navani_by_Elisgardor.jpg|Navani con un reloj fabrial, <<Vinculacañas\|vinculacañas>> y el <<Brazalete emocional\|brazalete emocional>>]] 
 
-3. [[#Beginning of the War]] 
-3. [[#Return to the Shattered Plains]] 
-3. [[#Recording Dalinar.27s Visions]] 
-3. [[#Re-uniting the Alethi Princedoms]] 
-3. [[#Battle of Narak]] 
+>“*Ella siempre aseguraba que no era una erudita, sino una patrona de eruditos. (…) Cualquiera que viese la luz de sus ojos mientras sacaba otro papel y bosquejaba su idea con más detalle sabría que estaba siendo demasiado modesta. *”
+>\- Dalinar[20]
 
+Navani es una reconocida artifabriana. Dirige la creación de fabriales que su equipo de artesanos [[Fervoroso\|fervorosos]] crea mediante la ciencia fabrial. Dirigió la investigación para desarrollar los [[Granarco\|granarcos]].[7]  También ha participado en la construcción de un nuevo [[Dolorial\|dolorial]] del que está especialmente orgullosa, aunque sólo es un modelo inicial. Cree que tiene mucho potencial.[17] Muchos de sus inventos, como el [[Dolorial\|dolorial]], se utilizan en la guerra contra los [[Parshendi\|parshendi]], lo que la hace increíblemente valiosa para los alezi.
 
-3. [[#Forming the Coalition .281174.29]] 
+Navani se apresura a subestimar sus propias capacidades académicas, pero en realidad es una brillante ingeniera de sistemas. No suele profundizar en un solo componente, sino que dirige equipos de científicos e ingenieros en proyectos multidisciplinares que producen resultados de gran calado.
 
-3. [[#Urithiru]] 
-3. [[#Battle of Thaylen Field and Aftermath]] 
+Cuanto más entiende los secretos de la tecnología y el poder de los [[Spren\|spren]] encerrados en las [[Piedrabase\|piedrabases]], más cerca está de encontrar lo que busca: cosas que puede hacer para proteger a su familia, como crear una [[Armadura esquirlada\|armadura esquirlada]].[14]
 
+Navani creó una plataforma con ciencia fabrial que desafía la gravedad. Su objetivo es llevar una de ellas a las Llanuras Quebradas para elevar a los arqueros por encima del campo de batalla y obtener así una ventaja táctica. Su posición es la de patrona de los [[Fervoroso\|fervorosos]] que hacen los diagramas y las figuras y diseñan los fabriales.[14]
 
-3. [[#The War Continues .281174-1175.29]] 
+Navani y su equipo de fervorosos hicieron un gran avance con las hojas esquirladas al darse cuenta de que las gemas de las hojas (utilizadas para [[Vínculo Nahel\|vincularlas]]) podrían no haber sido originalmente parte de las armas. De ser cierto, significa que las hojas no son alimentadas por las piedras. [[Rushu]] había preguntado por qué una hoja esquirlada podía ser invocada y desechada aunque su gema se hubiera apagado. De ser cierto, los artifabrianos vuelven a no saber absolutamente nada de cómo se fabrican las hojas esquirladas. Parece que el propósito de la gema es únicamente vincular inicialmente la hoja, algo que los [[Caballeros Radiantes\|Radiantes]] no necesitaban hacer.[21]
 
-3. [[#Orchestrating the Aimian Expedition]] 
-3. [[#Evacuation of Hearthstone]] 
-3. [[#Return to Urithiru]] 
-3. [[#Further Studies]] 
+Tras aceptar a Shallan, Navani decidió dirigir el equipo de investigación que estudiaba las citas que Shallan le había proporcionado de la investigación de Jasnah sobre la [[Puerta Jurada]], los Caballeros Radiantes y [[Urithiru]].[22] Navani se valió de las escribas y cartógrafos de Dalinar para localizar la Puerta Jurada, lo que llevó a Dalinar a comentárselo a Shallan. Ella, por su parte, afirma que en realidad sólo estaba allí cuando Navani cambió de opinión.[23]
 
+![[attachments/300px-Bonding_the_Sibling_by_jurassicpencil.png|Navani vinculando al <<Hermano\|Hermano>>]] 
+En la batalla de Narak durante el Llanto, Navani supervisa el despliegue de fabriales para que los arqueros alezi puedan unirse a la batalla. Se instalan fabriales luminosos para iluminar el campo de batalla y se levantan medias tiendas para proteger a los arqueros de la lluvia.[24][25] Para combatir la humedad del aire, autoriza el uso de un fabrial de reciente desarrollo llamado extractor, que fue diseñado para absorber el agua del aire.[25] A Navani la preocupaba un poco que el dispositivo chupara la sangre de los cuerpos de los arqueros.
 
-3. [[#Occupation of Urithiru .281175.29]] 
+Una vez en Urithiru, Navani descubre un ascensor fabrial. Habla de contrapesos y de gemas unidas, y parece asombrada por la tecnología de los antiguos.[26]
 
-3. [[#The Sibling Makes Contact]] 
-3. [[#Singer Invasion]] 
-3. [[#Defending the Tower and Studying Lights]] 
-3. [[#Radiant]] 
+### Potenciación
 
+Al final del asedio de [[Urithiru]], Navani forma un [[Vínculo Nahel\|vínculo Nahel]] con el Hermano, convirtiéndose en una [[Caballero Radiante]] de la [[Orden de los Forjadores de Vínculos]]. Esto le otorga la capacidad de unir las [[Potencias]] de Tensión y Adhesión. Ha jurado al menos el Primer Ideal, y puede haber jurado más de un ideal durante su vinculación inicial con el [[Hermano]].[27][28]
 
-3. [[#Spiritual Realm .281175.29]] 
+Trabajando junto con el Hermano, Navani puede generar grandes cantidades de [[Luz de torre\|luz de torre]], suficientes para alimentar completamente la ciudad-fabrial de [[Urithiru]]. También es capaz de controlar y comprender intuitivamente el funcionamiento de Urithiru y de los fabriales que lo componen.
 
-3. [[#Making Plans]] 
-3. [[#Traveling to the Spiritual Realm]] 
-3. [[#First Humans on Roshar]] 
-3. [[#Founding of the Oathpact]] 
-3. [[#The Desolations]] 
-3. [[#The False Desolation and the Recreance]] 
-3. [[#Escaping the Spiritual Realm]] 
+## Historia
 
+![[attachments/200px-Young_Jasnah_and_Navani_by_Audrey_Hotte.jpg|Navani sosteniendo a una joven <<Jasnah\|Jasnah>>]] 
 
-3. [[#Night of Sorrows .281175.29]] 
+### Vida temprana (1120-1140)
 
-3. [[#Defending the Tower]] 
+*[expandir]*
 
+### Reinado de Gavilar (1140-1167)
 
+#### Unificación de Alezkar
 
+Antes de casarse con Gavilar Kholin, Navani dudó entre elegirlo a él o a su hermano menor, Dalinar. Finalmente, se decantó por el futuro rey.[1] Con él tuvo dos hijos: una hija, Jasnah, y un hijo, Elhokar.[7]
 
-4 Relationships. [[#Relationships]] 
+Durante la unificación de Alezkar, Navani e Ialai Sadeas se codeaban en las cenas; conspiraban sobre cómo estabilizar el reino que sus maridos intentaban conquistar.[12]. Eran muy amigas. Navani e Ialai se encargaron de encontrarle a [[Dalinar]] una esposa que les proporcionara ventaja política.[29]
 
-4. [[#Gavilar]] 
-4. [[#Dalinar]] 
-4. [[#Jasnah]] 
-4. [[#Elhokar]] 
-4. [[#Shallan]] 
-4. [[#Adolin]] 
-4. [[#Raboniel]] 
-4. [[#The Sibling]] 
+Durante sus últimos días, Gavilar se había vuelto extraño. Mientras él se distraía cada vez más, la propia Navani se esforzaba por evitar que los ojos claros en disputa desintegraran el reino.[30] No se sabe con certeza cuánto sabía de los planes de Gavilar, pero era consciente de que tenía una pequeña gema que brillaba con una extraña luz de algún modo oscura, similar a la que Dalinar utiizó para atrapar a [[Nergaoul]].[31]
 
+#### Asesinato de Gavilar
 
-5 Quotes. [[#Quotes]] 
-6 Trivia. [[#Trivia]] 
-7 See Also. [[#See Also]] 
-8 Notes. [[#Notes]] 
+La noche del asesinato de Gavilar, Navani estaba organizando los preparativos de la fiesta cuando se encontró con Aesudan, en los jardines del palacio, hablando con dos fervorosos. Aesudan utilizó la presencia de Navani como excusa para interrumpir la conversación. Navani se acercó entonces al mayordomo de palacio, que le dijo que Gavilar había desaparecido de la celebración. A pesar de su irritación con su marido, se hizo cargo de las preocupaciones de los invitados durante la fiesta para cubrir la ausencia del rey.
 
+Finalmente se excusó para encontrar a Gavilar, a quien descubrió en su estudio hablando con Nale y Kalak. Navani observó un conjunto de esferas de color negro violáceo que Gavilar había colocado sobre la mesa. Después de que Gavilar despidiera a [[Nale]] y [[Kalak]], Navani expresó su interés en las esferas. La reprimenda de Gavilar inició una discusión entre ellos, en la que hablaron del fallido compromiso de Jasnah con Amaram, del desprecio de Gavilar hacia ella y de sus planes para Alezkar. Cuando Navani amenazó con empañar su legado, Gavilar la insultó y dijo que no era una verdadera erudita. Cuando se marchó, una Navani enfadada inscribió un glifo rezando por su muerte y lo quemó. Volvió al festín para cumplir con su papel de reina.
 
-## Appearance and Personality
- 
-### Appearance
-For more images, see [[Navani Kholin/Gallery\|/Gallery]].
-Navani has a stately bearing and, in some ways, is the picture of a perfect Vorin woman: lush lips, light violet eyes, silvering black hair in perfect braids, curves accentuated by the tight silk havah. She has a warm, feminine voice. She prefers perfume with a less floral scent than most Alethi women. Navani often paints her lips red and wears a red dress with rubies in her hair. Like her daughter, she is known as one of the most beautiful women in Alethkar. She prefers wearing a glove on her safehand.
+Tras el final del banquete, Navani se enteró de que los parshendi habían asesinado a Gavilar. Aunque Navani no creía lo sucedido, la verdad se asentó cuando vio el cuerpo roto de Gavilar. Sintió una punzada de culpabilidad por el glifo. Sin embargo, pronto se dio cuenta de que se compadecía de Gavilar en lugar de llorar por él. Navani se juró a sí misma que guardaría silencio y dejaría que Gavilar tuviera su legado.[32]
 
-### Personality
->“*Order from chaos. Find the structure here and start building upon it.*”
-\-Navani[13]
+### Guerra de la Venganza (1167-1173)
 
+#### Inicio de la guerra
 
-As the dowager queen, Navani often challenges [[Alethi\|Alethi]] protocol. She is known for her ability to learn everything of significance through gossip, no matter where she travels. She is not overly judgmental, but is not above pointing out the obvious. She is known for her confidence, to the point that she is not afraid to match words with [[Hoid\|Wit]]. She believes in being blunt, especially when working with scholars. Despite this, Navani is also known for her discretion. A scholar at heart, she keeps exacting notes and is well organized. She comforts those she sees in pain or need. Navani is fond of a particular vintage of [[Amosztha\|amosztha]].
-Having lived much of her life as a queen, Navani is a creature of politics. She is deftly able to navigate the Alethi political sphere when she chooses to. In the past, she thought that men lacked the mind for details but has come to see this position as flawed and related to the inability to write. As she has grown older, Navani has also become disillusioned with politics and has begun to chafe at the traditional place for a brightlady. As the dowager queen, she believes that no one cares about her actions and would pass off any extreme actions as eccentricity.
-Despite her talent at politics, Navani's true love is found in her scholarly pursuits. It is part of her belief that a brightlady should have a variety of hobbies. She is a renowned scholar, specializing in the development of new [[Fabrial\|fabrials]]. She pursues her passion with enthusiasm and little to no guile. In addition, she is fond of simple solutions. Navani believes that soul of art is creation. Creation brings order to a blank slate or empty canvas and becomes art. She uses that belief to fuel her scholarly pursuits. Additionally, she believes that asking questions is important to gaining knowledge and will focus on learning from her surroundings when in unfamiliar situations. She likes the warcamps because they are not messy like cities, and because military men and women valued order and rationality. She places a high value on experimentation and repeatable trials. For this reason, she looks down on the work of the [[Stormwarden\|stormwardens]]. She hates leaving tasks unfinished.
+Tras la muerte de Gavilar a manos de [[Szeth]], Navani se quedó sin una posición definida en la sociedad alezi, ya que su hijo asumió el trono.[8] En respuesta a la muerte de Gavilar, los alezi iniciaron una guerra contra los [[Parshendi\|parshendi]], que se atribuyeron la responsabilidad del asesinato. Gran parte de la sociedad alezi se trasladó a las [[Llanuras Quebradas]] para luchar contra ellos.[8]  Pasó gran parte de la guerra guiando a Elhokar,[33] aunque en algún momento volvió a Kholinar para ayudar a la esposa de este, [[Aesudan]], a gobernar el reino.[7] Tras algún tiempo, cerca del fin de la guerra, se trasladó de nuevo a las Llanuras Quebradas, al darse cuenta de que la sede del poder se había trasladado allí al continuar la [[Guerra de la Venganza\|guerra de la Venganza]].[21]
 
-## Attributes and Abilities
-  Navani with fabrial watch, <<Spanreed\|spanreed>> and the <<Emotion bracelet\|emotion bracelet>>
->“*She always claimed that she wasn't a scholar, but a patron of scholars. (...) Anyone who saw the light in her eyes as she took out another sheet and sketched her idea further knew she was being too modest.*”
-\-Dalinar[25]
+![[attachments/250px-Fervent_Prayer_by_Antti_Hakosaari.jpg|Quemando una <<Glifoguarda\|glifoguarda>> durante la <<Batalla de la Torre\|batalla de la Torre>>]] 
 
+#### Vuelta a las Llanuras Quebradas
 
-Navani is a renowned artifabrian. She engineers the creation of fabrials that her team of artisan [[Ardent\|ardents]] create through fabrial science. She led the research to develop the [[Grandbow\|grandbows]]. She also had a hand in the construction of a new [[Painrial\|painrial]], and of it she's particularly proud, though it's only an early model. She thinks it has a lot of potential. Many of her inventions, such as the [[Painrial\|painrial]], are used in the war against the [[Parshendi\|Parshendi]], making her incredibly valuable to the Alethi.
-Navani is quick to discount her own scholarly abilities but is actually a brilliant systems engineer. She doesn't tend to delve deep into any single component but leads teams of scientists and engineers in multi-disciplinary projects that produce profound results.
-The more she understands the secrets of technology and the power of [[Spren\|spren]] locked within the [[Polestone\|polestones]], the closer she grows to finding what she seeks: things she can do to protect her family, like creating [[Shardplate\|Shardplate]].
-Navani created a platform with fabrial science that defies gravity. Her goal in so doing is to deliver one such to the Shattered Plains to elevate archers above the battlefield for a tactical advantage. Her position is patron to the [[Ardentia\|ardents]] who make the diagrams and figures and engineer the fabrials.
-Navani and her crew of ardents made a breakthrough with [[Shardblade\|Shardblades]] in realizing that the gemstones used to bond the Blades might not have originally been part of the weapons. [[Rushu\|Rushu]] asked why a Shardblade could be summoned or dismissed when its gemstone has lost Stormlight. This led to the discovery that [[Knights Radiant\|Radiants]] did not require a gemstone to bond Shardblades.
-After accepting Shallan, Navani decided to lead the research team studying the quotes Shallan had provided her from Jasnah's research regarding the [[Oathgate\|Oathgate]], Knights Radiant, and [[Urithiru\|Urithiru]]. Navani co-opted Dalinar's scribes and cartographers to locate the Oathgate, leading Dalinar to remark upon it to Shallan. She, in turn, states that she was really just there when Navani changed her mind.
+El regreso de Navani a las Llanuras desde Alezkar se debió a tres motivos: trajo la noticia de que los [[Veden\|veden]] habían perfeccionado las [[Semiesquirla\|semiesquirlas]], deseaba que su hijo estuviera protegido y necesitaba hablar con Dalinar.[1] También se dio cuenta de que abandonar las Llanuras había sido un error político porque los campos de guerra se habían convertido en el verdadero centro de su reino. Mientras estaba en [[Kholinar]], determinó que Aesudan estaba suficientemente dotada de las habilidades necesarias para mantener la ciudad. (El mismo argumento que había convencido originalmente a Navani de volver a Kholinar era que la ausencia de los alezi de su tierra natal era peligrosa).[1]
 
-  Navani bonding the <<Sibling\|Sibling>>
-During the Battle of Narak during the Weeping, Navani oversees the deployment of fabrials to allow the Alethi archers to join the battle. Light fabrials are set up to illuminate the battlefield while half-tents are raised to provide shelter from the rain for the archers. To combat the moisture in the air, she authorizes the use of a recently-developed fabrial called an attractor, that was designed to draw water out of the air; Navani was half worried the device would suck the blood out of the archers' bodies.
-Once in Urithiru, Navani discovers a fabrial lift. She speaks of counterweights and conjoined gemstones, sounding awed by the technology of the ancients. She continues studying the fabrial systems of Urithiru and makes improvements using modern inventions. Despite these breakthroughs, she is still irritated by not understanding how [[Soulcaster\|Soulcasters]] work.
-Navani is one of few humans who can find the [[/wiki/Roshar#Soul and Tones]].
+Más tarde, le confesó a Dalinar que la verdadera razón de su regreso era la sensación de no tener un hogar. La corte esperaba que se quedara fuera de los eventos importantes porque su marido había muerto. La gente creía que iba a holgazanear, mimada pero ignorada, incomodándolos con su presencia.[34]
 
-### Surgebinding
-At the end of the siege of [[Urithiru\|Urithiru]], Navani forms a [[Nahel bond\|Nahel bond]] with the [[Sibling\|Sibling]], becoming a [[Knight Radiant\|Knight Radiant]] of the [[Order of Bondsmiths\|Order of Bondsmiths]]. This grants her the ability to bind the [[Surges\|Surges]] of Tension and Adhesion. She has sworn at least the First Ideal, and may have sworn more than one ideal during her initial bonding of the [[Sibling\|Sibling]]. Due to her bond with the Sibling, other spren are drawn to her.
-By working in conjunction with the Sibling, Navani can generate vast quantities of [[Towerlight\|Towerlight]], enough to fully power the city-fabrial of [[Urithiru\|Urithiru]]. She is also able to control and intuitively understand the functioning of Urithiru and its constituent fabrials and function without sleep.
+#### Registro de las visiones de Dalinar
 
-## History
-  Navani holding young <<Jasnah\|Jasnah>>
-### Early Life (1120-1140)
-At a young age, she travelled to [[Shulin\|Shulin]] with her father to aid with their business. While she was trained to ride and hunt on their ranch, she had not been extensively educated in court life and was mocked by other women for her appearance. Her mother left her family despite it being considered improper. At the age of seventeen, her father was killed in a duel.
+![[attachments/200px-Dalinar_visions.jpg|Navani vigilando a Dalinar durante una de sus visiones]] 
+Dado que Navani era tan exigente en sus palabras y pensamientos, además de ser la única mujer en los campamentos de guerra en la que sabía que podía confiar, Dalinar la eligió para documentar sus visiones. Escribía con maestría, captando detalles de él y sabiendo cuándo debía pedirle más. Era una mujer muy profesional y cuidadosa[15] y registraba sus visiones sin quejarse.[35]
 
-### Gavilar's Reign (1140-1167)
-#### Unification of Alethkar
-Prior to her marriage to Gavilar Kholin, Navani wavered between choosing Gavilar and his younger brother, Dalinar. Ultimately, she chose the future king. With him, she had two children, a daughter, Jasnah, and a son, Elhokar.
-During the unification of Alethkar, Navani and Ialai Sadeas huddled together at dinners; conspiring on how to stabilize the kingdom their husbands were trying to conquer.. They were very close friends. Navani and Ialai were responsible for finding [[Dalinar\|Dalinar]] a wife which would give them political advantage.
+Mientras escuchaba las visiones de Dalinar, se dio cuenta de que lo que decía tenía demasiado orden para ser un galimatías.[17] Descubrió una frase de la *[[Analéctica]]* que coincidía con lo que Dalinar balbuceaba durante sus ataques. Le dijo que era una línea de una canción, un canto de los [[Vanrial\|vanrial]], escrito en el [[Canto del alba\|canto del alba]] por los [[Heraldos]]. Navani pudo utilizar las visiones de Dalinar como guía para ayudar a sus estudiosos a traducir el canto del alba.[17][11]
 
-#### Gavilar's Assassination
-During Gavilar’s last days, he had gone strange. As he had grown more and more distracted, Navani herself had worked to keep squabbling lighteyes from sundering the kingdom. It is uncertain how much she knew of Gavilar's plans, but she was aware that he had a small gemstone that glowed with a strange light that was somehow dark, similar to the one that Dalinar trapped [[Nergaoul\|Nergaoul]] in.
-On the night of Gavilar's assassination, Navani was organizing the preparations for the feast, She encountered Aesudan in the palace gardens, speaking to two ardents. Aesudan used Navani's presence as an excuse to cut the conversation short. Navani then approached the palace steward, who told her that Gavilar was missing from the celebration. Despite her irritation with Gavilar, she dealt with the guests' concerns during the feast to cover the king's absence. 
-She eventually excused herself to find Gavilar, whom she discovered in her study, speaking to [[Nale\|Nale]] and [[Kalak\|Kalak]]. Navani glimpsed an array of violet-black spheres, which Gavilar had arranged on the table. After Gavilar dismissed Nale and Kalak, Navani expressed an interest in the spheres. Gavilar's rebuke initiated an argument between them, where they discussed Jasnah's failed betrothal to Amaram, Gavilar's disregard for her, and his plans for Alethkar. When Navani threatened to tarnish his legacy, Gavilar insulted her and said she was no true scholar. Once he left, an angry Navani inscribed a glyphward praying for his death and burned it. She returned to the feast to fulfill her role as queen. 
-Following the end of the feast, Navani heard that the Parshendi had assassinated Gavilar. Although Navani didn't believe what happened, the truth sank in when she saw Gavilar's broken body. She felt a pang of guilt over the glyphward. However, she soon realized she pitied Gavilar instead of grieving for him. Navani vowed to herself that she would stay silent and let Gavilar have his legacy.
+Navani relató el [[Mito de Parasaphi y Nadris]] a Dalinar en un esfuerzo por proporcionarle una visión de las [[Desolación\|Desolaciones]], con respecto a su visión con Nohadon, relevante para los [[Portadores del Vacío]], la humanidad en Roshar, [[Condenación]], los Heraldos, los [[Salones Tranquilos]] y los [[Caballeros Radiantes]].
 
-### War of Reckoning (1167-1173)
-#### Beginning of the War
-After Gavilar's death at the hands of [[Szeth\|Szeth]], Navani was left without a defined position in Alethi society as her son assumed the throne. In retaliation for Gavilar's death, the Alethi started a war against the [[Parshendi\|Parshendi]], who claimed responsibility for the assassination. Much of Alethi society moved to the [[Shattered Plains\|Shattered Plains]] to fight them. She spent much of the war guiding Elhokar, although she at some point returned to Kholinar to aid Elhokar's wife, [[Aesudan Kholin\|Aesudan]], in ruling the kingdom. After some time, near the end of the war, she moved back to the Shattered Plains, realizing that the seat of power had transferred there as the [[War of Reckoning\|War of Reckoning]] continued.
+Ella había guardado el secreto y era de confianza, sin embargo, finalmente deciden publicarlos. Antes de hacerlo, ella eliminó las líneas en las que él mencionaba temas delicados, como la muerte del Todopoderoso. También buscaba referencias históricas que coincidieran con sus descripciones. A Navani le gustaban las cosas ordenadas y cuantificadas. Preparó una línea de tiempo de todas sus visiones, tratando de unirlas en una sola narración.[11]
 
-  Burning a <<Glyphward\|glyphward>> during the <<Battle of the Tower\|Battle of the Tower>>
-#### Return to the Shattered Plains
-Navani's return to the Plains from Alethkar was three-fold: she brought word that the [[Veden\|Vedens]] had perfected the [[Half-shard\|half-shards]], she wishes her son to be protected, and she needs to speak with Dalinar. She also realized that leaving the Plains had been a political mistake because the warcamps became the true center of their kingdom. While in [[Kholinar\|Kholinar]], she determined that that Aesudan was sufficiently endowed with the requisite skills needed to hold the city. (The very argument that had originally convinced Navani to return to Kholinar was that the Alethi absence from their homeland was dangerous.)
-Later, she confessed to Dalinar that the real reason of her return was the feeling of not having a home. The court expected her to sit out of important events because her husband was dead. People believed that she would lounge around, pampered but ignored, making people uncomfortable with her presence.
+Ella creía que las visiones eran una bendición porque demostraban que Dalinar no se estaba volviendo loco.[34] Tras recopilar varias de sus visiones, Dalinar y Navani aprendieron a confiar el uno en el otro y se confesaron sus sentimientos mutuos. Navani dejó claro que no se detendría por la tradición, ya que su unión no estaba explícitamente prohibida.[36]
 
-#### Recording Dalinar's Visions
-  Navani watching over Dalinar during one of his visions
-Because Navani was so exacting in her words and thoughts, as well as the only woman in the warcamps he knew he could trust, Dalinar chose her to record his visions. She scribed expertly, picking out details from him, and knowing when to prod him for more. She was business-like and careful and recorded his visions without complaint.
-While she listened to Dalinar's visions she realized that what he was saying had too much order to be gibberish. She discovered a phrase from the *[[Analectics\|Analectics]]* that matched what Dalinar was babbling during his fits. She told him that it was a line from a song, a chant by the [[Vanrial\|Vanrial]], written in the [[Dawnchant\|Dawnchant]] by the [[Herald\|Heralds]]. Navani was able to use Dalinar's visions as a guide to help her scholars translate the Dawnchant.
-Navani related the [[Myth of Parasaphi and Nadris\|Myth of Parasaphi and Nadris]] to Dalinar in effort to afford some insight into the [[Desolation\|Desolations]], with regard to his vision with Nohadon, relevant to the [[Voidbringers\|Voidbringers]], mankind on Roshar, [[Damnation\|Damnation]], the Heralds, the [[Tranquiline Halls\|Tranquiline Halls]], and the [[Knights Radiant\|Knights Radiant]]. 
-She had kept the secret and was very reliable, however they eventually decide to publish them. Before doing so, she removed the lines where he mentioned sensitive issues, such as the Almighty’s death. She’d also search for historical references to match his descriptions. Navani liked things neat and quantified. She’d prepared a timeline of all of his visions, trying to piece them into a single narrative.
-She believed the visions were a blessing because they proved that Dalinar was not going mad. After recording several of his visions, Dalinar and Navani learned to trust each other and confessed their feelings for one another. Navani made it clear that she would not stop for tradition, as their union wasn't explicitly forbidden.
+#### Reunir los principados alezi
 
-#### Re-uniting the Alethi Princedoms
-Navani helped Dalinar build their first plan for unification and strength of the crown. They decided to attack on different fronts: economical (changes to the manner of collection and distribution of gemhearts on the Shattered Plains), fear (Adolin would duel to earn Shardblades) and political ([[Dalinar\|Dalinar]] and Navani would try to persuade the benefits of a unified Alethkar). It is clear she suggested having allies that would unite based on loyalty and not fear.
-Later on, with the help of the glyphs and visions, they tried to make peace with the Parshendi by meeting with Eshonai. Navani was part of the failed mission which sent Adolin instead of his father for this task; she was also writing the script for Adolin sending it via spanreed to their scribe Inadara, who accompanied and translated to him.
-Regardless of the war and internal Alethi plotting; Navani never stopped her research on fabrials. Among other works, she looked to make warcamps more sustainable (trying to build water pumps), creating possible weapons (moving plates) and even working on history (finding the gemstones on Shardblades are not part of the original piece).
-They faced a setback when the visions were published with the tone changed to imply mockery; though Navani was furious with the outcome, Dalinar took it better saying he would not hide from the truth despite the damage to his image.
-Shortly after that, upon Shallan’s return from the chasm with a very detailed drawing of the Shattered Plains, they all go in search for the Oathgate to Urithiru and to make, what they hoped would be, the final strike towards the Parshendi.
+Navani ayudó a Dalinar a elaborar su primer plan de unificación y fortalecimiento de la corona. Decidieron atacar en diferentes frentes: el económico (cambios en la forma de recolección y distribución de gemas corazón en las Llanuras Quebradas), el del miedo (Adolin se batiría en duelo para ganar hojas esquirladas) y el político ([[Dalinar]] y Navani intentarían persuadir de los beneficios de un Alezkar unificado).[37] Está claro que ella sugirió tener aliados que se unieran en base a la lealtad y no al miedo.[38]
 
-#### Battle of Narak
-On the way to battle, Navani became close to Shallan and her work. Confirming she would not take the project from her, but would participate and get her scholars to work for her as well. Once Navani commits to the research, Shallan reveals to her that Jasnah's [[Soulcaster\|Soulcaster]] was a fake; that her daughter could [[Soulcasting\|Soulcast]] on her own, without any fabrial, and that she'd seen her do it. This means that her daughter was a Knight Radiant.
-A couple of days before the battle itself, she was part of the questioning done to [[Rlain\|Rlain]] when he came back to Bridge Four to support their cause. She was the one to transcribe all he had said.
-During the battle itself, Navani fought with fabrials leading her scholars to use them in battle. She helped the Alethi to see during the night as one of her fabrials bathed the battlefield in an extraordinarily even white light. Next she asked for the "Attractors" to clear the rain for the arrows. Water quickly started to pool around the fabrial. It was pulling moisture from the air. Roion’s archers were able to hit the Parshendi and make an immediate difference which was enough to save part of his army.
-At the same time, her scholars led by [[Inadara\|Inadara]], were key in helping Shallan find, reach and open the Oathgate, which eventually gave the Alethi an escape..
+Más tarde, con la ayuda de los glifos y las visiones, intentaron hacer la paz con los parshendi reuniéndose con Eshonai. Navani formó parte de la misión fallida que envió a Adolin en lugar de su padre para esta tarea; también escribió el guion para Adolin, enviándolo a través de vinculacañas a su escriba Inadara, que le acompañó y tradujo.[39]
 
-### Forming the Coalition (1174)
-  Marrying <<Dalinar\|Dalinar>>
+Independientemente de la guerra y de las conspiraciones internas de los alezi, Navani nunca dejó de investigar sobre los fabriales. Entre otros proyectos, buscó hacer más sostenibles los campamentos de guerra (intentando construir bombas de agua), creó posibles armas (plataformas móviles) e incluso investigó en la historia (descubriendo que las gemas de las espadas esquirladas no son parte de la pieza original).[21]
+
+Sufrieron un revés cuando las visiones fueron publicadas con un tono que insinuaba burla; aunque Navani se mostró furiosa por el resultado, Dalinar lo aceptó con mayor serenidad, diciendo que no se ocultaría de la verdad a pesar del daño a su imagen.[21]
+
+Poco después, a la vuelta de Shallan del abismo con un dibujo muy detallado de las Llanuras Quebradas, todos van en busca de la Puerta Jurada a Urithiru y a dar, lo que esperaban que fuera, el golpe final contra los parshendi.[40]
+
+#### Batalla de Narak
+
+De camino a la batalla, Navani se volvió más cercana a Shallan y a su trabajo. Le confirmó que no le quitaría el proyecto, sino que participaría y haría que sus estudiosos trabajaran también para ella. Una vez que Navani se compromete con la investigación, Shallan le revela que el [[Moldeador de almas\|moldeador de almas]] de Jasnah era falso: su hija podía [[Moldear almas\|moldear almas]] por sí misma, sin necesidad de fabriales, y la había visto hacerlo. Esto significa que su hija era un Caballero Radiante.[22]
+
+Un par de días antes de la batalla propiamente dicha, ella formó parte del interrogatorio realizado a [[Rlain]] cuando éste volvió al Puente Cuatro para apoyar su causa. Ella fue la encargada de transcribir todo lo que había dicho.[24]
+
+Durante la propia batalla, Navani luchó con fabriales dirigiendo a sus eruditos para que los utilizaran en la batalla. Ayudó a los alezi a ver durante la noche, ya que uno de sus fabriales bañó el campo de batalla con una luz blanca extraordinariamente uniforme.[25] A continuación, pidió los «extractores» para que despejaran la lluvia para las flechas. El agua comenzó a acumularse rápidamente alrededor de los fabriales. Atraía la humedad del aire. Los arqueros de Roion pudieron golpear a los parshendi y marcar una diferencia inmediata que fue suficiente para salvar a parte de su ejército.[25]
+
+Al mismo tiempo, sus eruditos, liderados por [[Inadara]], fueron clave para ayudar a Shallan a encontrar, alcanzar y abrir la Puerta Jurada, lo que finalmente permitió a los alezi escapar.[41].
+
+### Formando la coalición (1174)
+
+![[attachments/250px-First_Kiss_by_Marie_Seeberger.jpg|Matrimonio con <<Dalinar\|Dalinar>>]] 
+
 #### Urithiru
-Once at Urithiru, she continued to transcribe the visions in much more detail now that Dalinar could replay them at will. After Odium manifested in one vision, he decided his next action would be to unite all of Roshar and asked Navani to help him. He believed that his tenacity and her brilliance together would convince the other kingdoms to join with them.
-She and Dalinar got married with the Stormfather officiating the ceremony.
-While working with Dalinar on plans to bring the kingdoms together, she continued to write her memoirs, work on large-scale civic project at Urithiru including sewage, and research and develop several types of fabrials, like pain or time-related ones.
-The unification of Roshar did not go as they expected. Only Taravangian from Kharbranth answered back with support. Navani was the main political voice talking to each leader.
-When Dalinar found out that he could bring people into his visions, Navani, along with Jasnah were the first ones to go in. They arrived at the Aharietiam, the Last Desolation. In the beginning Navani was mostly wondering of the place, how real it looked and even bullied a radiant to show him his fabrial. Later however, when they started to see more about that day, she started asking about the Parshmen and later the Honorblades. The Stormfather finally confided in them the truth about that day and how the Heralds decided not to go back and stop the Desolations, at least for a time. In future visits, she was decided to find the [[Feverstone Keep\|Feverstone Keep]] and what happened at the [[Recreance\|Recreance]].
-Navani led also the research of Urithiru itself and found the patters on the gemstones, which opened the code for understanding recorded phrases of the last Radiants who lived at Urithiru. At some point during the True Desolation, though it is unknown when exactly this happened, Navani organised the first ever [[Urithiru Grand Showcase\|Urithiru Grand Showcase]] and invited [[Yrstyn\|Yrstyn]] to showcase a fabrial.
-Eventually, after playing different strategies like setting leaders/key people into visions, writing essays, or helping Queen Fen with the wounded and reconstructions; Dalinar and Navani were able to get several of the Kings in Roshar to agree on meeting and fighting together. Unfortunately, by the time they arrived, Dalinar was fragile with the return of most of his memories and the fall of Kholinar. Navani had to deal with them with some help from Taravangian.
-On the day of the first meeting of monarchs at Urithiru, Navani made each person—no matter how important—carry their own chair. The old Alethi tradition symbolized each chief bringing important wisdom to a gathering. She was able keep her mind clear enough from her worries of Elhokar to analyze the other Kings, their companions and the Highprinces. Ialai Sadeas notably ignored the chair request.
-She welcomed everyone and started with an inspirational speech of making history and uniting for a cause. The meeting however went out of control very fast as each kingdom started making requests on territory, trade, half-shards, and war. Navani was able to get them to agree by listening what each Kingdom did best and giving them tasks that were in line with that. She complimented the Azish´s laws and were given the task to create codes of how kingdoms are to interact and share resources. Thaylenah was asked to oversee trade and supplies. The Alethi would help the Emuli at securing the remaining territory, but not more. Then, they moved to guessing where they would be attacked next, they decided it would be Jah Keved and support from other kingdom came. Navani had done it.
-When Dalinar was recovering and well enough to join a meeting, he figured out the target would be Thaylenah and not Jah Keved. This meeting however, was abruptly ended by Taravangian’s treason, who leaked several of Dalinar’s secrets in a targeted way which caused distrust. They were not able to hold the coalition together.
 
-#### Battle of Thaylen Field and Aftermath
-Though the coalition broke, Thaylen accepted the Alethi help to aid on the possible invasion from [[Odium\|Odium]] and his forces. Navani traveled to that city to support the queen.
-During the battle itself, she and Queen Fen were attacked by a huge rock monster who destroyed the tower they were in. Navani and Fen were able to go down the surviving steps. From there Navani was able to see that Amaram had switched sides and Dalinar facing the unmade alone.
-Navani, Fen and her consort Kmakl were then captured by one of Amaram’s troops who still blamed the Kholins for the killing of [[Torol Sadeas\|Torol Sadeas]]. As they were going to execute [[Kmakl\|Kmakl]], Navani pulled out her painrial and knocked their enemies down.
-They were later joined by Adolin, who gave her the news on Elhokar’s death and provided comfort. Later Jasnah came in to ask her to clear the center of the city and save citizens. They looked after them until Dalinar came back and Navani went to take care of him.
-Dalinar gave her the gem that imprisoned [[Nergaoul\|Nergaoul]] and asked her to study it. He also requested her to teach him how to read. Navani not only taught him to read and write, but helped him with his autobiography: [[Oathbringer (in-world)\|Oathbringer, My Glory and My Shame]].
+Una vez en Urithiru, continuó transcribiendo las visiones con mucho más detalle ahora que Dalinar podía reproducirlas a voluntad. Después de que Odium se manifestara en una visión, decidió que su siguiente acción sería unir todo Roshar y pidió a Navani que le ayudara. Creía que su tenacidad y la brillantez de ella juntas convencerían a los demás reinos de unirse a ellos.[10]
 
-### The War Continues (1174-1175)
-#### Orchestrating the Aimian Expedition
-After the Thaylen military discovered the *[[First Dreams\|First Dreams]]*, Navani published a request for another ship to investigate a region of Aimia.
-Navani was paid a visit by [[Rysn\|Rysn]], who had indicated an interest in the mission. Navani started confused until she had read the notes her assistant handed her. They shortly discussed Rysn's inspection of the ghost ship, with Rysn assuring Navani her disabilities were no hindrance to the mission. There was no trace of the Soulcaster, [[Kaza\|Kaza]], or her device, on the ship that had been found. The queen indicated that she had heard from the prince of [[Liafor\|Liafor]] that the ship had likely gone to Aimia, to the hidden island of [[Akinah\|Akinah]]. In reply, Rysn said that [[Akinah\|Akinah]] was only a legend. Navani pointed out the same was said of Urithiru.
-The conversation drifted to mythical creatures that fed on Stormlight, and resulted in Navani inspecting [[Chiri-Chiri\|Chiri-Chiri]], who immediately went to eat the Stormlight out of the lamp. Rysn explained she got her on the [[Reshi\|Reshi]]-Isles. Navani steered the conversation to practical matters discussing the ship. She offered Rysn a generous compensation for the mission. At Rysn's request, Navani would arrange an endorsement of the mission from Queen [[Fen\|Fen]] and ensure the ardent on the mission would experiment with new Fabrial technology that could help Rysn deal with her disability.
-Navani sent [[Rushu\|Rushu]] on the expedition with fabrial technology to experiment. It should allow for a seat hover in the air, and test the effects of aluminum. Moreover, Navani intentionally send Windrunners on the mission that did not have access to their Shardblades yet, to prevent sending a key to the gate should the enemy hold it. However, she did allow Rushu to take a Soulcaster to help access underground caverns.
+Ella y Dalinar se casaron con el Padre Tormenta oficiando la ceremonia.[9]
 
-#### Evacuation of Hearthstone
-  Navani aboard the *[[Fourth Bridge\|Fourth Bridge]]*
-During the battle between [[Kaladin\|Kaladin]] and the Fused at [[Hearthstone\|Hearthstone]], Navani was aboard the *[[Fourth Bridge\|Fourth Bridge]]*, an airship that she designed with her team of engineers. While speaking with Dalinar about the mysterious crystal pillar at Urithiru, [[Dieno enne Calah\|Dieno enne Calah]], the Mink, snuck onto the *Fourth Bridge*. Despite the Mink's hostility towards Dalinar for the war between Alethkar and Herdaz, Dalinar and the Mink made a deal to let the Mink's remaining forces onto the *Fourth Bridge*.
-As the evacuation commenced, Navani collaborated with the crew and engineers to secure the Hearthstone refugees. When Dalinar opened a perpendicularity to replenish stormlight, Navani and Rushu made some observations about the nature of Shadesmar. The conversation turned to the subject of Urthiru. Navani, though frustrated about her inability to discover the tower's secrets, told Rushu that their discoveries might help improve future airship designs. While Rushu was writing down her thoughts, she told Navani that she saw a strange man on a hill, standing aside from the battle. Navani recognized the man as [[Moash\|Moash]]. She alerted the Windrunners to Moash's presence.
-On the way back to Urithiru, Navani reviewed her notes on fabrials. She studied the strange [[Suppression fabrial\|suppression fabrial]] that Kaladin and Lift had found while fighting the Fused. Navani observed that the gemstones in the suppression fabrial were the same as the gemstones in Urithiru's central pillar. Confused by this revelation, she compared the pillar and the fabrial to the layout of a Soulcaster. The dilemma of the Soulcasters grabbed her attention, since they didn't adhere to any laws or mechanics of fabrial science. Although she wanted to look deeper into the mysteries of these devices, she found no concrete answers in her research.
-As the Windrunners and the *Fourth Bridge* neared the Shattered Plains, Navani glimpsed a conjoined ruby inside her flying chamber. She attached it to a spanreed. The person on the other end of the spanreed accused Navani of being a monster who imprisoned spren. The spanreed then ceased writing, despite Navani's attempts to re-establish contact.
+Mientras trabajaba con Dalinar en los planes para unir los reinos, siguió escribiendo sus memorias,[9] trabajando en un proyecto cívico a gran escala en Urithiru que incluía el alcantarillado e investigando y desarrollando varios tipos de fabriales, como los relacionados con el dolor o el tiempo.[42]
 
-  Holding <<Gavinor\|Gavinor>>
-#### Return to Urithiru
-Upon returning to Urithiru, Navani interrogated an imprisoned Szeth about the strange dark sphere that he'd possessed. She noted that the sphere had similar visual properties to ones infused with Voidlight, but was not the same. Szeth recounted the night of Gavilar's assassination to her. However, he had no answers as to what the sphere was. All he knew was that Gavilar had given him the sphere right before he died. When he asked Navani if she hated him, Navani told him that she did.
-Later on, she paid a visit to the Cloudwalk. She met with Gavinor and his nursemaid on the Cloudwalk. Navani embraced her grandson and listened to him talk excitedly about his recent adventures. Though she was concerned about how his trauma in Kholinar was affecting his development, she said nothing. Gavinor asked her why Dalinar wasn't teaching him the sword, since he wanted to take revenge on the man that killed his father. Navani deflected the question, promising to discuss it further with Dalinar.
-She went over some strange barometric and temperature readings with her research team. Strangely enough, the temperature and pressure rose in front of a storm. Navani theorized that Urthiru's elevation could be affecting the readings, then advised them to dedicate further observation to the matter. She also gave Gavilar's strange sphere to the engineers [[Talnah\|Talnah]] and [[Nem\|Nem]] for further study. 
-Afterwards, she met with her family and the Mink to discuss further action against Odium's forces. For most of the discussion, Navani remained a silent observer, watching Jasnah and Dalinar discuss strategy with the Mink. Though she was surprised when the Mink proposed that the coalition retake Emul, she and Jasnah eventually persuaded Dalinar to agree with the plan.
+La unificación de Roshar no fue como esperaban. Sólo Taravangian de Kharbranth respondió con su apoyo. Navani era la principal voz política que hablaba con cada líder.[43]
 
-#### Further Studies
->“*As always, questions teased her. Questions were disorder awaiting organization. The more you understood, the more the world aligned. The more the chaos made sense, as all things should.*”
-\-Navani
+Cuando Dalinar descubrió que podía llevar a la gente a sus visiones, Navani y Jasnah fueron las primeras en entrar. Llegaron al Aharietiam, la Última Desolación. Al principio Navani se maravillaba del lugar, de lo real que parecía e incluso intimidó a un Radiante para que le mostrara su fabrial. Sin embargo, más tarde, cuando empezaron a ver más sobre ese día, empezó a preguntar sobre los parshmenios y más tarde sobre las hojas de Honor. El Padre Tormenta finalmente les confió la verdad sobre ese día y cómo los Heraldos decidieron no volver y detener las Desolaciones, al menos por un tiempo.[44] En futuras visitas, se decidió a encontrar la [[Fortaleza de la Fiebre de Piedra]] y descubrir lo que sucedió en la [[Traición]].
 
+Navani dirigió también la investigación del propio Urithiru y encontró los patrones en las gemas, lo que abrió el código para entender las frases grabadas de los últimos Radiantes que vivieron en Urithiru.[45]
 
-Navani resumed her studies on the crystal pillar beneath Urithiru, but reached another dead end in her research. Attempting to focus her attention elsewhere, she paid a visit to [[Falilar\|Falilar]] and [[Tomor\|Tomor]], who presented her with a lifting fabrial that enabled the redirection of force. Navani wore the device and participated in some experiments that tested its practical applications. Falilar showed her a shaft in Urithiru that was rigged with pulleys and weights, which would provide the manpower for the device. Inspired, Navani encouraged him to refine the design and experiment with the pulley system.
-At a meeting of the coalition of monarchs, Navani encountered [[Taravangian\|Taravangian]]. She coldly criticized his takeover of Jah Keved. Taravangian asserted that both Gavilar and Dalinar had committed worse crimes. When the meeting  began, she expected Taravangian to oppose the proposal for an Emuli offensive. However, Taravangian agreed, much to everyone's surprise. The coalition made significant progress in organizing their forces to prepare for Emul, as well as designating people to lead an envoy to the honorspren. Despite this, Navani felt uneasy at Taravangian's swift agreement to the proposal.
-Later, in private, she eventually voiced her concerns to Dalinar about Taravangian. Dalinar told her that he had similar worries, likening Taravangian's betrayal to Sadeas's treachery on the Shattered Plains. He insisted that Navani stay at Urithiru in case something went awry in Emul. Navani promised that she would.
+Finalmente, tras jugar con diferentes estrategias como poner a los líderes/personas clave en las visiones,[45] realizar ensayos,[46] o ayudar a la Reina Fen con los heridos y las reconstrucciones,[47] Dalinar y Navani consiguieron que varios de los monarcas de Roshar se pusieran de acuerdo para reunirse y luchar juntos. Desgraciadamente, para cuando llegaron, Dalinar se encontraba en un estado delicado tras el regreso de la mayoría de sus recuerdos y la caída de Kholinar. Navani tuvo que lidiar con ellos con algo de ayuda de Taravangian.[48]
 
-### Occupation of Urithiru (1175)
-  Working with <<Raboniel\|Raboniel>>
-#### The Sibling Makes Contact
-During the departure of the coalition's forces, Navani bade Dalinar goodbye as she warned him about Taravangian's potential schemes. Thought it troubled her that Dalinar wanted to take Gavinor to the front lines in Emul, she permitted him to do so, since Dalinar argued that he wanted to be more involved with their grandson. She asked Jasnah to watch over Dalinar on the battlefield and keep him out of the fighting.
-With the help of [[Sebarial\|Sebarial]] and [[Anesa\|Anesa]], she began coordinating the day-to-day running of Urithiru in Dalinar's absence. She checked on a team of Radiants and engineers, who were studying a crack in the wall that her scribes found. Falilar told her that the crack concealed a hidden room, which contained a scale model of Urithiru. As Navani was leaving the room, her scribe [[Isabi\|Isabi]] brought her a blinking spanreed. Navani immediately dropped her current task to answer the mysterious person's request.
-Navani's scribes set up her spanreed. The engineers rigged a system that would allow them to determine the location of the person on the spanreed's opposite end. After a terse back-and-forth conversation over spanreed, Navani ordered her team to move her and the spanreed to a different place. She contacted the person again, and she and [[Kalami\|Kalami]] deduced that the person must be a spren. Falilar noted that he could tell the spren was writing from inside the tower. Spontaneously, Navani decided to break her spanreed to see if she could lure out the spren in the future.
-Despite her destruction of the spanreed, Navani's team was no closer to pinpointing the spren. She remained preoccupied while running Urithiru and working with her scholars. Tomor showed her his new design for the lifting fabrial, which Navani wore and tested. She suggested that Tomor refine the controls to enable more precise descent and ascent.
-Following her conversation with Tomor, her guards brought [[Dabbid\|Dabbid]] forwards, since they found him hiding a spanreed ruby at her workstation. Navani tried to interrogate him, but to no avail. Though Navani didn't recognize Dabbid, her soldiers told her that he was a servant for the Windrunners. As they took Dabbid to Navani's audience chamber, Navani noticed that Isabi was receiving a spanreed message.
-The message relayed news of an explosion, which had killed Talnah and Nem and destroyed scholarly equipment. When she arrived at the scene, Navani surveyed the damage, then ordered Rushu to secure the area. She returned to her audience chamber to interrogate a number of Radiants stationed at Urithiru. [[Red (Roshar)\|Red]], one of the Lightweavers, told her about Dabbid and his disability. Navani ordered her scribes to set up a spanreed with the ruby that Dabbid had delivered. The spanreed began to write frantically about the singers that had infiltrated Urithiru. It stated that it was the Sibling, the spren of the tower.
+El día de la primera reunión de monarcas en Urithiru, Navani hizo que cada persona (por importante que fuera) llevara su propia silla. La antigua tradición alezi simbolizaba que cada jefe aportaba una sabiduría importante a la reunión. Pudo mantener su mente lo suficientemente despejada de sus preocupaciones de Elhokar para analizar a los otros reyes, a sus acompañantes y los altos príncipes. En concreto, Ialai Sadeas ignoró la petición de la silla.[12]
 
-#### Singer Invasion
-As Red and the other Radiants began to collapse, Navani tried to reestablish contact with the Sibling. She asked her soldiers to run messages to the nearby garrisons, since the spanreeds stopped functioning. While ordering her scribes to move to the map room, she learned from Dabbid that the Sibling spoke to him through veins of crystal in the tower walls.
-In the map room, Navani found Kholin forces gathered around a map of the tower. The officers reported that every Radiant in the tower was unconscious, with singers invading from the lowest and highest levels of the tower. Navani told them that their best hope was fighting their way to the pillar room in the basement. On her orders, Battalionlord [[Teofil\|Teofil]] mobilized his soldiers and sent them to the lower floors. As he began relaying Navani's commands to the soldiers, Navani found a vein of crystal in the wall. She spoke directly to the Sibling, who reported that [[Raboniel\|Raboniel]] had corrupted the tower's defenses. Though the Sibling expressed their distaste for Navani and her experiments, they told her how to activate a final line of defense against the singers.
-Navani's contingent made their way down to the pillar room, using a fake rout and an ambush to lure away the Fused. Accompanied by her attendants, she made her way to the bottom floors of Urithiru. Dabbid helped her find a vein of crystal that the Sibling could send messages through. The Sibling ordered Navani to infuse the topaz connected to the crystal vein. With the help of two Thaylen scholars, [[Vrandl\|Vrandl]] and [[Ulvlk\|Ulvlk]], she used a tuning fork and strategic vibrations to siphon stormlight into the uninfused topaz. The infused topaz opened a hidden chamber with another large gemstone.
-With her team's help, Navani began siphoning stormlight into the second gemstone. She communicated with the Sibling, who reported that Teofil and his men had fallen to the Fused. The fully infused gemstone activated a shield around the gemstone pillar that formed the Sibling's heart. Navani then surrendered to the singers and negotiated the terms with Raboniel. Though Raboniel offered to hire her as a research assistant, Navani said she would deliberate it with her scholars first.
+Dio la bienvenida a todos y comenzó con un discurso inspirador sobre hacer historia y unirse por una causa. Sin embargo, la reunión se descontroló rápidamente, ya que cada reino empezó a hacer peticiones sobre territorio, comercio, semiesquirlas y guerra. Navani consiguió que se pusieran de acuerdo escuchando lo que cada reino quería y dándoles tareas que estuvieran en consonancia con ello. Ella complementó las leyes de los Azish y se les dio la tarea de crear códigos de cómo los reinos debían interactuar y compartir recursos. A Thaylen se le pidió que supervisara el comercio y los suministros. Los alezi ayudarían a Emul a asegurar el territorio restante, pero no más. Entonces, pasaron a adivinar dónde serían atacados a continuación, decidieron que sería Jah Keved y los otros reinos mostraron su apoyo. Navani lo había conseguido.[12]
 
-  Journey before destination, you bastard
-#### Defending the Tower and Studying Lights
-On the first day of the occupation, Navani told Raboniel that she and her scholars would accept their offer. Pleased, Raboniel asked Navani to sketch the schematics of Fourth Bridge's flying platform. While sketching, Navani realized with help from Raboniel that Soulcasters, the tower's elevators, and other abnormal fabrials were comprised directly of spren, instead of powered by spren trapped in gemstones.
-Under the watchful eye of singer guards, Navani directed her scholars to occupy themselves with busy work and revisions as a stalling tactic. When Raboniel cut her off from direct contact with her scholars, she instructed them to continue researching Voidlight fabrials and sent them nonsense ciphered messages to occupy Raboniel's spies. She continued to communicate with the Sibling, using the Sibling's awareness of the tower to get information on Raboniel and deciding that her most important goal was to protect the Sibling. They were distrustful of her, both because of her use of fabrials and her human ability to twist words convincingly, but helped her contact Kaladin, updating him on their situation. However, this method of communication was turned against her when she convinced the Sibling to give her the location of the node in the well, only to discover that Raboniel had been listening in on their conversations. Kaladin managed to destroy the node, but the Sibling felt betrayed and refused to talk to Navani for a while. Raboniel brought her food and wine, and they had a conversation about the history of the conflict between humans and singers and Raboniel's desire to end the war at any cost. 
-When Navani mentioned no longer wishing to do research under Raboniel, Raboniel appealed to her curiosity and convinced her to continue. They began collaborating, and Navani came to a realization about how using Honor's, Odium's, and Cultivation's rhythms could affect the Light. Raboniel taught her Honor's rhythm, and with Raboniel singing Odium's rhythm at the same time as Navani sang Honor's, they were able to create Warlight, the combination of Stormlight and Voidlight, for the first time, as well as a rhythm that Raboniel titled the Rhythm of War. Navani then realized Raboniel's true desire for the experiments - to find anti-Light - and knew that Gavilar's strange sphere was an example of this anti-Light, although she did not reveal that. As a thank you for the breakthrough of the production of Warlight Raboniel had two singer musicians play the tones of Honor and Odium on plates temporarily affixed to Navani's desk she also granted Navani the title "Voice of Lights". Afterward, Raboniel seemingly ended their collaboration stating that she needed to focus on finishing the corruption of the Sibling. Raboniel also gave Navani free reign to continue experiments on her own and provided any resource requested.
-With Raboniel distancing herself to focus on defeating the Sibling's shield Navani toils for days on the concept of anti-Voidlight. Utilizing the same plates that Raboniel rewarded her for she begins to conceptualize sound waves and the patterns that the distinct lights create. Further delving into music theory she theorizes that the anti-Voidlight rhythm would sound identical to the ear as the regular Voidlight rhythm. Eventually she is successful at creating a plate that produces the correct rhythm. Raboniel returns and upon realizing what Navani is working on forces her to reveal her research. The two are then successful at creating an anti-Voidlight gem utilizing a vacuum tube to isolate the light from the Rhythms of Roshar. Raboniel, understanding the implications of the breakthrough betrays Navani once again and begins to manufacture anti-Stormlight with the intention of killing the incapacitated Radiants along with their spren. 
+Cuando Dalinar se recuperó y estuvo lo suficientemente bien como para unirse a una reunión, se imaginó que el objetivo sería Thaylen y no Jah Keved. Sin embargo, esta reunión terminó abruptamente por la traición de Taravangian, que filtró varios de los secretos de Dalinar de forma selectiva, lo que causó desconfianza. No fueron capaces de mantener la coalición unida.[49]
 
-#### Radiant
-A day later she is visited by Moash, who has every intention of killing her but is redirected by Raboniel who sends him to deal with Kaladin first. Navani, left to her own devices once again, finds the dagger Raboniel used to kill her daughter with, some anti-Voidlight still left in its gem. She plans and prepares fabrial traps, and is able to get the jump on Raboniel, gravely injuring her with the anti-Voidlight dagger, but fails to kill her on the spot. This failure proves fortuitous because when Moash comes back for Navani, Raboniel is able to hold him off just long enough for Navani to negotiate a bond with the Sibling. A freshly bonded Bondsmith, Navani drives Moash away, restores the Tower, and sends the invaders running for their lives.
-Navani approaches Raboniel and thanks her. She is shocked to find the Fused still alive. Raboniel tells Navani not to cry and that she would have killed Navani to complete her plans. Raboniel tells Navani if she were to return, she would not remember Navani due to the damage Moash caused to her soul. She asks Navani to use anti-Voidlight to end her life. The two sing the [[/wiki/Roshar#Soul and Tones]] of Honor and Odium before Navani drives the knife in, promising to end the war.
-Dalinar praises Navani for finding a solution to protect the tower on her own. She admits that she herself had been unconvinced of her abilities. While Dalinar worries about making the deal without discussing with Navani, she is pleased with it and the peace it may bring. Navani assumes that the champion will be Kaladin, but Dalinar says they need a warrior rather than a soldier. The two enjoy each others company before Navani is dragged away to her duties.
+#### Batalla de la Explanada Thayleña y sus consecuencias
 
-### Spiritual Realm (1175)
-#### Making Plans
-In the aftermath of the Occupation, Navani is able to start more the fabrials throughout Urithru warming the city and equalizing its pressure. She explores previously unexplored areas of Urithru thanks to her bond with the Sibling. She is with the other leaders of the Coalition when Wit reveals that the Shard of Odium has a new vessel. The Stormfather and Sibling confirm this news to her and Dalinar by examining the tones of Roshar. On hearing that Odium is not respecting the spirit of the contract by assaulting Coalition land, Navani asks if the Coalition could similarly exploit loopholes by attempting to change capitals, but is told by Wit this would break the contract. She wonders how the generals will plan for the assault based on her reading of tactics to Dalinar. She then asks the Sibling to explain the fortifications of the tower to the generals. She is worried about Adolin winning over other generals, and pushes Dalinar to reconcile with his son before he goes to [[Azir\|Azir]].
-She discusses going into the [[Spiritual Realm\|Spiritual Realm]] with Jasnah, Fen, Dalinar, and Wit to learn about the history of the conflict with Odium. Navani asks for clarification on the power of Shards being present in the Physical Realm and how it differs in the Spiritual Realm. As the meeting breaks up, she returns to her duties as administrator for the tower. She meets with Sebarial and [[Palona\|Palona]] about supplying the tower, then with [[Aladar\|Aladar]] about the lighteyes frustration with the emancipation of slaves. She and the Sibling debate the plan to have Dalinar ascend to Honor and question why the power of Honor has not gained sentience. She then catches up with Rushu on the research they are doing trying to domesticate [[Flamespren\|flamespren]]. Navani encourages the Sibling to speak with Rushu and then leaves to find Dalinar.
+Aunque la coalición se rompió, Thaylen aceptó la ayuda alezi para ayudar en la posible invasión de Odium y sus fuerzas. Navani viajó a esa ciudad para apoyar a la reina.[50]
 
-#### Traveling to the Spiritual Realm
->“*I don't want to be selfish, and we will do what the world needs. But I have to ask. What will it mean, Dalinar? And does it have to be you?*”
-\-Navani questioning Dalinar about his potential ascension[94]
+Durante la propia batalla, ella y la reina Fen fueron atacadas por un enorme monstruo de roca que destruyó la torre en la que se encontraban. Navani y Fen pudieron bajar los escalones supervivientes. Desde allí, Navani pudo ver que Amaram había cambiado de bando y que Dalinar se enfrentaba solo al Deshecho.[51]
 
+Navani, Fen y su consorte Kmakl fueron entonces capturados por una de las tropas de Amaram, que seguía culpando a los Kholin del asesinato de [[Torol Sadeas]]. Cuando iban a ejecutar a [[Kmakl]], Navani sacó su dolorial y derribó a sus enemigos.[52]
 
-She finds Dalinar and the two sit and discuss his plan to ascend. She worries about losing him to his ascension and questions why he must be the one to ascend. Wit joins the pair and talks about the plan to enter the Spiritual Realm. The group discusses reliving events to find why Honor died and what the Stormfather may be hiding from them. Wit admits to Dalinar that it will be hard to give up the power once he takes it. Navani tells Dalinar that she will travel with him to help interpret the visions. Wit suggests moving down in case the experiment goes awry, so the group descends down the elevator. Navani brings Gavinor with them and tells the boy that the Sibling is a good spren who helps their lives. When Wit casually mentions his knowledge of human history on [[Ashyn\|Ashyn]], she chastises him for not sharing this information with others. Wit explains that they will travel to a vision he has knowledge of to confirm that the visions will be accurate when they attempt to see others. He has the pair tether themselves to the Physical Realm to make their return easier. Dalinar creates a perpendicularity and Navani hears the tones of Roshar echoing as the two enter.
+Más tarde se les unió Adolin, que le dio la noticia de la muerte de Elhokar y la consoló. Posteriormente llegó Jasnah para pedirle que despejara el centro de la ciudad y salvara a los ciudadanos.[53] Cuidaron de ellos hasta que Dalinar regresó y Navani fue a cuidar de él.
 
-#### First Humans on Roshar
-She and Dalinar are able to navigate to a vision of the arrival of humans on Roshar. She disapproves of Dalinar's direct method to get information from the singers they encounter. She recognizes that the Spiritual Realm is translating the words for her. While one singer says that Honor is their god, a different singer informs them that the [[Adonalsium\|Origin-of-Songs]] gave them spren and will return. A storm comes and the singers pray. The [[Wind\|Wind]] whispers to Navani and Dalinar and informs them that Szeth and Kaladin have also arrived in [[Shinovar\|Shinovar]] and that the arrival of humans on Roshar in the vision is soon.
-Navani sees Ashyn through the portal and the arrival of the humans. [[Ishar\|Ishar]] opens the portal letting through humans and animals. She spots Wit before Dalinar approaches the portal. She resolves to figure out some secrets from history like how the Haralds are accessing surges before the Oathpact and how they arrived on Roshar. She notes that the refugees have no carts or wagons, likely because they have not been invented. She recognizes [[Jezrien\|Jezrien]], [[Chanaranach\|Chanaranach]], and [[Shalash\|Shalash]]. Dalinar attempts to Connect to Jezrien to learn his language, but the man refuses to be touched. Navani suggests going to Wit in the vision to learn the language. The vision Wit is distressed as it realizes it is not real and only an imitation. Dalinar fails to Connect to the vision Wit and then goes to talk to the Stormfather.
-As she observes the portal from Ashyn, she feels someone watching her from the Spiritual Realm. She approaches the portal, hoping to learn about it as Jasnah has claimed it is possible via [[Order of Elsecallers\|Elsecalling]] to create a similar portal. She notices that Ishar must continually maintain the portal and that he uses Elsecalling to create a portal despite being the Herald of Bondsmiths. As she attempts to touch the portal, she is warned by Jezrien and Wit to back away. Wit tells her that the portal cannot be entered because the memory is tied to Roshar and trying to leave will unravel the vision. She approaches Ash as Wit informs her that Dalinar has rejected the Stormfather's offer to return them to the Physical Realm. Navani tells the Wind they need a guide and is told to take Ash’s ribbon as an anchor for the next vision.
+Dalinar le dio la gema que aprisionaba a [[Nergaoul]] y le pidió que la estudiara. También le pidió que le enseñara a leer.[31] Navani no sólo le enseñó a leer y escribir, sino que le ayudó con su autobiografía: *[[Juramentada (in-world)\|Juramentada, Mi Gloria y Mi Vergüenza]]*.[54]
 
-#### Founding of the Oathpact
-In the next vision, she takes the place of [[Pralla\|Pralla]]. She is impressed by Dalinar getting information out of the Heralds. She and Dalinar are shocked to see [[Vedel\|Vedel]] Surgebinding prior to the founding of the Oathpact. The Heralds discuss humanity pushing against the boundaries of their land and the prospect of war. To delay making a decision immediately, she asks to get some air. She tells Dalinar that making short hops from the Oathpact to the Recreance rather than one long jump is a better plan. After Gavinor is pulled into the vision by Dalinar, she comforts the child and explains to him that they are part of a story like a [[/wiki/Surgebinding#Illumination]]. [[Elodi\|Elodi]] approaches Navani and Dalinar and is confronted by Jezrien. The Herald argues with the singer until Dalinar suggests making a pact with Honor which shocks Ishar and ends the discussion. She listens as Elodi tells the group that the Wind and the [[Stone\|Stone]] encourage him to leave before war breaks out.
+### La guerra continúa (1174-1175)
 
->“*She'd always imagined this happening in some grand hall or magnificent palace. In a temple or shrine. Not in an old leather tent, with rain pattering outside.*”
-\-Navani on seeing the founding of the Oathpact[98]
+#### Organización de la expedición a Aimia
 
-Navani tells Gavinor that they are trying to find secrets. She asks the Wind why it is no longer present on Roshar. The Wind informs her that it changed due to human worship of the Stormfather and that it is preparing a champion to protect the spren should Dalinar fail to ascend. After stealing the next anchor in the form of an ox-debt from Nale to Jezrien, Dalinar grabs Navani and Gavinor as the vision falls apart.
-Taking the place of Wit in the next vision, she recognizes that humanity has moved over the mountains since the last vision and is now at war. She theorizes that having a single anchor to move through the visions will speed up the process. The Wind informs her that in this era, the highstorm could be made calmer for devotees of Honor. When the storm arrives, a warm wind blows over the group. Navani successfully gets information from Jezrien that forty-three years have passed since the arrival of the humans. Navani admires Vedel who is important to scholars and who gave immortality to the Heralds.
-Navani see Honor appear in the vision and listens to him speak to the Heralds about Ashyn. She is awed to be witnessing a discussion between the Heralds and Honor and thinks about how a simple tent is not what she imagined as the setting of this historic event. Jezrien tells the group they must volunteer to be one of the ten. Ishar agrees to let Jezrien swear the first oath, and Navani is amazed by the Bondsmithing that Ishar is able to perform. She watches as the Heralds swear their oaths and are Connected to Honor. She is tempted to join the Oathpact but recognizes Wit did not join the Heralds and rejects the offer. She travels with a group to recruit Taln for the Oathpact. After Dalinar receives an Honorblade as part of the Oathpact, the vision begins to fall apart.
+Después de que los militares de Thaylen descubrieran el *[[Primeros Sueños]]*,[55] Navani publicó una solicitud para que otra nave investigara una región de Aimia.[3]
 
-#### The Desolations
-She travels with Dalinar from Desolation to Desolation, determining the time and then moving forward. Before the Final Desolation, she is separated from Dalinar. After discussing the Oathpact with Jezrien and Honor, Dalinar brings Navani and Gavinor to him in the vision. Gavnior reveals to them that [[Battar\|Battar]] had been visiting Aesudan. The other Heralds see her as a spren which makes it impossible to gather more information herself. She forms a tether of Connection between herself and Dalinar to avoid being lost in future visions. Dalinar brings them to Urithru where he recognizes [[Garith\|Garith]] as the first to give up his blade during the Recreance.
+Navani recibió la visita de [[Rysn]], que había manifestado su interés por la misión, y al principio estuvo confusa hasta que leyó las notas que le entregó su asistente. Hablaron brevemente de la inspección del barco fantasma por parte de Rysn, quien le aseguró que su discapacidad no eran un obstáculo para la misión. No había rastro de la moldeadora de almas, [[Kaza]], ni de su dispositivo, en la nave que se había encontrado. La reina indicó que había escuchado del príncipe de [[Liafor]] que el barco probablemente había ido a Aimia, a la isla oculta de [[Akinah]]. En respuesta, Rysn dijo que [[Akinah]] era sólo una leyenda. Navani señaló que lo mismo se decía de Urithiru.[56]
 
-#### The False Desolation and the Recreance
-In a new vision, Navani recognizes that Urithru is being abandoned by the Radiant forces. She, Dalinar, and Gavinor wait to transfer via Oathgate, but she notices a group of Windrunners and Skybreakers facing each other in a line. Dalinar, without warning her, manipulates Connection which causes Navani to take the place of the Bondsmith of that time, [[Melishi\|Melishi]], in the vision. The two groups discuss singers who have Surges and the use forms of power. The [[Order of Skybreakers\|Skybreaker]] accuses the leader of the Windrunners, Garith, of lying to the other Radiants and reports they have told the truth of from where the humans came. After this, the two groups disperse.
-Navani tries to understand why the tower is shutting down despite the lack of a Desolation. She reaches out and contacts the Sibling. The Sibling reveals that the discovery of fabrials partly led to a division between them and Melishi. She and Dalinar contemplate the reveal of humans being from another planet and how despite this revelation, the Recreance appears to be years away based on Garith's age. She teasingly mocks Dalinar for his appreciation for timelines but supports his growth, telling him she knows he will find a solution without regressing to his previous forceful methods. She informs him that perception is able to change Investiture and how the Stormfather and Roshar know the events they need to see. This helps Dalinar create a path to a new vision.
-She finds herself in a vision during a parley between singers and humans with Dalinar. Nale, Kalak, Melishi, and Regals are all present. The parley ends when the humans refuse to give up more land to the singers while the singers insist that their god, [[Ba-Ado-Mishram\|Ba-Ado-Mishram]], requires the land for a treaty to be made. She is abruptly swept to a new vision at night where a group hides in secret. She gasps at seeing a Radiant and Regal kiss and then watches as Ba-Ado-Mishram is imprisoned by Melishi. After the imprisonment, she and all of the Radiants receive a vision of Roshar burning from Honor. However, this interference draws the attention of Odium who separates her from Dalinar and Gavinor.
+La conversación derivó hacia las criaturas míticas que se alimentan de luz tormentosa, y dio lugar a que Navani inspeccionara a [[Chiri-Chiri]], que inmediatamente fue a comerse la luz tormentosa de la lámpara. Rysn explicó que la había conseguido en las Islas [[Reshi]]. Navani desvió la conversación hacia asuntos prácticos para hablar de la nave. Ofreció a Rysn una generosa compensación por la misión. A petición de Rysn, Navani se encargaría de que la reina [[Fen]] respaldara la misión y se aseguraría de que los fervorosos de la misión experimentaran con la nueva tecnología fabrial que podría ayudar a Rysn a lidiar con su discapacidad.[56]
 
-#### Escaping the Spiritual Realm
-She is shown a vision from her childhood where she is mocked for her appearance and inability to serve as a scribe. Navani recognizes the vision for what it is and commands it to end. Recognizing that she is intentionally being shown humiliating visions, she begins to think about how she can control the visions herself. While in a vision depicting a past argument with Gavilar, Navani tests her control over the vision due to her knowledge of the events. She reasons that Gavinor is being similarly tortured by spren at the [[Siege of Kholinar\|Siege of Kholinar]], so she asks the vision to show her Elhokar dying.
+Navani envió a [[Rushu]] a la expedición con tecnología fabrial para experimentar, la cual debería hacer posible que un asiento flotara en el aire, así como probar los efectos del aluminio.[57]  Además, Navani envió intencionadamente a Corredores del Viento que aún no tenían acceso a sus espadas esquirladas para evitar enviar una llave a la puerta en caso de que el enemigo la tuviera.[58] Sin embargo, permitió a Rushu llevar un moldeador de almas para ayudar a acceder a las cavernas subterráneas.[59]
 
->“*This seed was buried deep, wasn't it? Grew into a weed that snarled and choked me for decades, watered by Gavilar once he recognized it. I've pulled that weed. Its power withered as its roots died. Begone.*”
-\-Navani ending a vision in the Spiritual Realm[39]
+#### Evacuación de Piedralar
 
-She is transported to a vision of the siege of Kholinar. She hears the fighting in Kholinar, but is able to walk towards Aesudan's chambers. Using the tones of Roshar, she contacts the Sibling and questions them about escaping the Spiritual Realm. She learns there is less than a day until the Contest of Champions and begins to devise a plan to escape the Spiritual Realm using a point of transition. She loses contact with her spren but sees Elhokar and Kaladin in the vision fighting towards her. She asks them to aid her in freeing Gavinor which they successfully do. Odium takes control of vision Elhokar and questions Navani about her plans. Navani attempts to Connect to Dalinar, but is stopped by Odium. Navani agrees to continue the vision, trusting that Dalinar will find a way out on his own. She ignores the cries of her son as she carries her grandson to the Kholinar Oathgate. She commands vision Kaladin to open the Oathgate which momentarily allows her to find the tones of Roshar, allowing the Sibling to pull her and Gavinor back to the Physical Realm.
+![[attachments/250px-Fourth_Bridge_by_Esther_Shrader.jpg|Navani a bordo del *<<Cuarto Puente\|Cuarto Puente>>*]] 
+Durante la batalla entre Kaladin y los Fusionados en [[Piedralar]], Navani estaba a bordo del [[Cuarto Puente]], una aeronave que diseñó con su equipo de ingenieros. Mientras hablaba con Dalinar sobre el misterioso pilar de cristal de Urithiru, [[Dieno enne Calah]], el Visón, se coló en el Cuarto Puente. A pesar de la hostilidad del visón hacia Dalinar por la guerra entre Alezkar y Herdaz, Dalinar y el Visón hicieron un trato para dejar entrar en el *Cuarto Puente* a las fuerzas restantes del Visón.[60]
 
-### Night of Sorrows (1175)
-#### Defending the Tower
-Upon her return to Urithru, Navani is worried about Dalinar but is resolved to take his place as Champion if needed. She is surprised to see herself in her office, but she quickly recognizes the mannerisms of Lift. Wit arrives and asks her if Shallan and her group have also returned.
-She discusses with Wit the plan for the Contest and saving Dalinar. Wit reveals to her that Taravangian has ascended as the new Vessel of Odium. She realizes that this gives him the knowledge to destroy the Coalition and Dalinar. Wit encourages her to wait, believing that Odium will allow Dalinar to return on time to avoid violating the contract, but he worries that Dalinar may be champion for both Honor and Odium.
-When Dalinar arrives back to Urithru, the two kiss, and Navani apologizes for leaving him. After a discussion of how he has changed in the Spiritual Realm, Navani kisses him again despite the presence of many people. She encourages him to act not based on what others think, but on his own beliefs and philosophy.
-After receiving Dalinar’s final message of love, Navani resolves to grieve him later. Navani encourages the Sibling to create defenses against [[Retribution\|Retribution]] to protect the tower. This freezes her in crystal, alive but appearing asleep and unable to communicate with anyone.
+Al comenzar la evacuación, Navani colaboró con la tripulación y los ingenieros para asegurar a los refugiados de Piedralar. Cuando Dalinar abrió una perpendicularidad para reponer luz tormentosa, Navani y Rushu hicieron algunas observaciones sobre la naturaleza de Shadesmar. La conversación giró en torno al tema de Urithiru. Navani, aunque frustrada por su incapacidad para descubrir los secretos de la torre, le dijo a Rushu que sus descubrimientos podrían ayudar a mejorar los diseños de futuras aeronaves. Mientras Rushu anotaba sus pensamientos, le dijo a Navani que había visto a un hombre extraño en una colina, apartado de la batalla. Navani reconoció al hombre como [[Moash]] y alertó a los Corredores del Viento de su presencia.[61]
 
-## Relationships
+De vuelta en Urithiru, Navani repasó sus notas sobre fabriales. Estudió el extraño [[Fabrial supresor\|fabrial supresor]] que Kaladin y Lift habían encontrado mientras luchaban contra los Fusionados. Navani observó que las gemas del fabrial de supresión eran las mismas que las del pilar central de Urithiru. Confundida por esta revelación, comparó el pilar y el fabrial con la disposición de un moldeador de almas. El dilema de los moldeadores de almas le llamó la atención, ya que no se ajustaban a ninguna ley o mecánica de la ciencia fabrial. Aunque quiso profundizar en los misterios de estos dispositivos, no encontró respuestas concretas en su investigación.[62]
+
+Mientras los Corredores del Viento y el *Cuarto Puente* se acercaban a las Llanuras Quebradas, Navani vislumbró medio rubí dentro de su cámara de vuelo. Lo unió a una vinculacañas. La persona que estaba en el otro extremo del vinculacañas acusó a Navani de ser un monstruo que aprisionaba spren. El vinculacañas dejó de escribir, a pesar de los intentos de Navani por restablecer el contacto.[62]
+
+![[attachments/420px-Navani_and_Gavinor_by_Elisgardor.jpg|Con <<Gavinor\|Gavinor>> en brazos]] 
+
+#### Vuelta a Urithiru
+
+Al regresar a Urithiru, Navani interrogó a un Szeth encarcelado sobre la extraña esfera oscura que había poseído. Observó que la esfera tenía propiedades visuales similares a las infundidas con luz del vacío, pero no eran lo mismo. Szeth le volvió a narrar la noche del asesinato de Gavilar. Sin embargo, no tenía respuestas sobre lo que era la esfera. Todo lo que sabía era que Gavilar se la había dado justo antes de morir. Cuando le preguntó a Navani si le odiaba, ésta le dijo que sí.[63]
+
+Más tarde, visitó el Paseo de las Nubes. Se encontró con Gavinor y su niñera allí. Navani abrazó a su nieto y le escuchó hablar con entusiasmo de sus recientes aventuras. Aunque le preocupaba cómo su trauma en Kholinar estaba afectando a su desarrollo, no dijo nada. Gavinor le preguntó por qué Dalinar no le enseñaba a usar la espada, ya que quería vengarse del hombre que mató a su padre. Navani esquivó la pregunta, prometiendo discutirlo más a fondo con Dalinar.[63]
+
+Repasó con su equipo de investigación unas extrañas lecturas barométricas y de temperatura. Extrañamente, la temperatura y la presión aumentaron ante una tormenta. Navani teorizó que la elevación de Urthiru podía estar afectando a las lecturas, y les aconsejó que siguieran pendientes del asunto. También entregó la extraña esfera de Gavilar a los ingenieros [[Talnah]] y [[Nem]] para que la estudiaran.
+
+Después, se reunió con su familia y el Visón para discutir nuevas acciones contra las fuerzas de Odium. Durante la mayor parte de la discusión, Navani permaneció como observadora silenciosa, viendo cómo Jasnah y Dalinar discutían la estrategia con el Visón.[63] Aunque se sorprendió cuando el Visón propuso que la coalición retomara Emul, ella y Jasnah acabaron convenciendo a Dalinar para que aceptara el plan.[64]
+
+#### Estudios adicionales
+
+>“*Como siempre, las preguntas la tentaban. Las preguntas eran desorden aguardando una organización. Cuanto más se sabía, más alineado quedaba el mundo. Más sentido tenía el caos, como deberían tenerlo todas las cosas. *”
+>\- Navani[65]
+
+Navani reanudó sus estudios sobre el pilar de cristal bajo Urithiru, pero llegó a otro callejón sin salida en su investigación.[66] Intentando centrar su atención en otro lugar, hizo una visita a [[Falilar]] y [[Tomor]], que le presentaron un fabrial elevador que permitía redirigir la fuerza. Navani usó el dispositivo y participó en algunos experimentos que probaban sus aplicaciones prácticas. Falilar le mostró un pozo en Urithiru que estaba aparejado con poleas y pesas y que proporcionarían la fuerza de trabajo para el dispositivo. Inspirada, Navani le animó a perfeccionar el diseño y a experimentar con el sistema de poleas.[66]
+
+En una reunión de la coalición de monarcas, Navani se encontró con [[Taravangian]]. Criticó fríamente su toma de posesión de Jah Keved. Taravangian afirmó que tanto Gavilar como Dalinar habían cometido crímenes peores. Cuando comenzó la reunión, ella esperaba que Taravangian se opusiera a la propuesta de una ofensiva en Emul. Sin embargo, Taravangian aceptó, para sorpresa de todos. La coalición hizo importantes progresos en la organización de sus fuerzas para prepararse para Emul, así como en la designación de personas para dirigir un enviado a los honorspren. A pesar de ello, Navani se sintió incómoda ante la rápida aceptación de la propuesta por parte de Taravangian.[66]
+
+Más tarde, en privado, le expresó a Dalinar su preocupación por Taravangian. Dalinar le dijo que tenía preocupaciones similares, comparando la traición de Taravangian con la de Sadeas en las Llanuras Quebradas. Insistió en que Navani se quedara en Urithiru por si algo salía mal en Emul. Navani prometió que lo haría.[66]
+
+### Ocupación de Urithiru (1175)
+
+![[attachments/300px-Navani_and_Raboniel_by_Esther_Schrader.jpg|Trabajando con <<Rabeniel\|Rabeniel>>]] 
+
+#### El Hermano contacta
+
+Durante la partida de las fuerzas de la coalición, Navani se despidió de Dalinar mientras le advertía de los posibles planes de Taravangian. Aunque le preocupaba que Dalinar quisiera llevar a Gavinor al frente de batalla en Emul, le permitió hacerlo, ya que Dalinar argumentó que quería estar más involucrado con su nieto. Le pidió a Jasnah que vigilara a Dalinar en el campo de batalla y lo mantuviera alejado de los combates.[67]
+
+Con la ayuda de [[Sebarial]] y [[Anesa]], comenzó a coordinar el funcionamiento diario de Urithiru en ausencia de Dalinar. Comprobó que un equipo de Radiantes e ingenieros estaba estudiando una grieta en la pared que sus escribas habían encontrado. Falilar le dijo que la grieta escondía una sala oculta que contenía un modelo a escala de Urithiru. Cuando Navani salía de la habitación, su escriba [[Isabi]] le trajo una vinculacañas parpadeante. Navani abandonó inmediatamente su tarea actual para responder a la petición del misterioso personaje.[67]
+
+Los escribas de Navani prepararon su «vinculacañas». Los ingenieros instalaron un sistema que les permitía determinar la ubicación de la persona que se encontraba en el extremo opuesto de la vinculacañas. Después de una conversación con un tenso toma y daca por vinculacañas, Navani ordenó a su equipo que la trasladara a ella y a la vinculacañas a otro lugar. Volvió a ponerse en contacto con la persona, y ella y [[Kalami]] dedujeron que debía tratarse de un spren. Falilar hizo notar que el spren estaba escribiendo desde el interior de la torre. Espontáneamente, Navani decidió romper su vinculacañas para ver si podía atraer al spren en el futuro.[68]
+
+A pesar de la destrucción de la vinculacañas, el equipo de Navani no logró avanzar en su búsqueda del spren. Seguía preocupada mientras gobernaba Urithiru y trabajaba con sus eruditos. Tomor le mostró su nuevo diseño para el fabrial de elevación, que Navani usó y probó. Sugirió que Tomor perfeccionara los controles para permitir un descenso y un ascenso más precisos.[69]
+
+Tras su conversación con Tomor, sus guardias trajeron a [[Dabbid]], ya que lo encontraron escondiendo un rubí para vinculacañas en su puesto de trabajo. Navani intentó interrogarlo, pero fue en vano. Aunque Navani no reconoció a Dabbid, sus soldados le dijeron que era un sirviente de los Corredores del Viento. Mientras llevaban a Dabbid a la sala de audiencias de Navani, esta se dio cuenta de que Isabi estaba recibiendo un mensaje a través de la vinculacañas.[69]
+
+El mensaje transmitía la noticia de una explosión, que había matado a Talnah y Nem y destruido el equipo de los eruditos. Cuando llegó al lugar de los hechos, Navani inspeccionó los daños y ordenó a Rushu que asegurara la zona.[70] Volvió a su sala de audiencias para interrogar a varios Radiantes apostados en Urithiru. [[Rojo (Roshar)\|Rojo]], uno de los Tejedores de Luz, le habló de Dabbid y de su discapacidad. Navani ordenó a sus escribas que prepararan una vinculacañas con el rubí que Dabbid había entregado. La vinculacañas comenzó a escribir frenéticamente sobre los cantores que se habían infiltrado en Urithiru. Afirmó que se trataba del Hermano, el spren de la torre.[71]
+
+#### La invasión cantora
+
+Mientras Rojo y los demás Radiantes empezaban a desmayarse, Navani trató de restablecer el contacto con el Hermano. Pidió a sus soldados que enviaran mensajes a las guarniciones cercanas, ya que las vinculacañas habían dejado de funcionar. Mientras ordenaba a sus escribas que se trasladaran a la sala de mapas, se enteró por Dabbid de que el Hermano le hablaba a través de venas de cristal en las paredes de la torre.[71]
+
+En la sala de mapas, Navani encontró a las fuerzas Kholin reunidas en torno a un mapa de la torre. Los oficiales informaron de que todos los Radiantes de la torre estaban inconscientes, con cantores invadiendo desde los niveles más bajos y más altos de la torre. Navani les dijo que su mejor esperanza era abrirse paso hasta la sala de pilares del sótano. Siguiendo sus órdenes, el jefe de batallón [[Teofil]] movilizó a sus soldados y los envió a los pisos inferiores. Mientras empezaba a transmitir las órdenes de Navani a los soldados, ésta encontró una veta de cristal en la pared. Habló directamente con el Hermano, que le informó de que [[Rabeniel]] había corrompido las defensas de la torre. Aunque el Hermano expresó su desagrado por Navani y sus experimentos, le dijo cómo activar una última línea de defensa contra los cantores.[72]
+
+El contingente de Navani se dirigió a la sala del pilar, utilizando una falsa huida y una emboscada para atraer a los Fusionados.[73]  Acompañada por sus ayudantes, se dirigió a los pisos inferiores de Urithiru. Dabbid la ayudó a encontrar una veta de cristal a través de la cual el Hermano podía enviar mensajes. El Hermano ordenó a Navani que infundiera el topacio conectado a la vena de cristal. Con la ayuda de dos eruditos de Thaylen, [[Vrandl]] y [[Ulvlk]], utilizó un diapasón y vibraciones estratégicas para desviar la luz tormentosa hacia el topacio no infundido. El topacio infundido abrió una cámara oculta con otra gran gema.[5]
+
+Con la ayuda de su equipo, Navani comenzó a desviar la luz tormentosa hacia la segunda gema. Se comunicó con el Hermano, que le informó de que Teofil y sus hombres habían caído ante los Fusionados. La gema totalmente infundida activó un escudo alrededor del pilar de gemas que formaba el corazón del Hermano. Navani se rindió entonces a los cantores y negoció las condiciones con Rabeniel. Aunque Rabeniel se ofreció a contratarla como asistente de investigación, Navani dijo que primero lo deliberaría con sus estudiosos.[74]
+
+![[attachments/300px-Navani_by_Charneco.jpg|Viaje antes que destino, malnacido]] 
+
+#### Defensa de la torre y estudio de las luces
+
+El primer día de la ocupación, Navani le dijo a Rabeniel que ella y sus becarios aceptarían su oferta. Complacida, Rabeniel pidió a Navani que dibujara los esquemas de la plataforma voladora del Cuarto Puente. Mientras dibujaba, Navani se dio cuenta de que los moldeadores de almas, los ascensores de la torre y otros fabriales anormales estaban compuestos directamente por spren, en lugar de funcionar por spren atrapados en gemas.[75]
+
+Bajo la atenta mirada de los guardias cantores, Navani pidió a sus eruditos que se ocupasen de trabajos y revisiones como táctica evasiva. Cuando Rabeniel le cortó el contacto directo con sus eruditos, les ordenó que siguieran investigando los fabriales de luz del vacío y les envió mensajes cifrados sin sentido para entretener a los espías de Rabeniel. Siguió comunicándose con el Hermano, utilizando el conocimiento que éste tenía de la torre para obtener información sobre Rabeniel y decidiendo que su objetivo más importante era proteger al Hermano. El spren desconfiaba de ella, tanto por su uso de fabriales como por su habilidad humana para tergiversar las palabras de forma convincente, pero la ayudó a contactar a Kaladin y ponerle al día de su situación.[76] Sin embargo, este método de comunicación se volvió en su contra cuando convenció al Hermano de que le diera la ubicación del nodo en el pozo, sólo para descubrir que Rabeniel había estado escuchando sus conversaciones. Kaladin consiguió destruir el nodo, pero el Hermano se sintió traicionado y se negó a hablar con Navani durante un tiempo. Rabeniel le llevó comida y vino, y mantuvieron una conversación sobre la historia del conflicto entre humanos y cantores y el deseo de Rabeniel de acabar con la guerra a cualquier precio.
+
+Cuando Navani mencionó que no deseaba seguir investigando bajo las órdenes de Rabeniel, esta apeló a su curiosidad y la convenció de que continuara. Empezaron a colaborar, y Navani llegó a comprender cómo el uso de los ritmos de Honor, Odium y Cultivación podía afectar a la luz. Rabeniel le enseñó el ritmo de Honor, y con esta cantando el ritmo de Odium al mismo tiempo que Navani cantaba el de Honor, pudieron crear por primera vez la luz de guerra, la combinación de luz tormentosa y luz del vacío, así como un ritmo que Rabeniel tituló el ritmo de la guerra. Navani se dio cuenta entonces del verdadero deseo de Rabeniel respecto a los experimentos (encontrar la antiluz) y supo que la extraña esfera de Gavilar era un ejemplo de esta antiluz, aunque no lo reveló.[65] Como agradecimiento por el avance en la producción de luz de guerra, Rabeniel hizo que dos cantores tocaran los tonos de Honor y Odium en planchas colocadas temporalmente en el escritorio de Navani, a quien también concedió el título de «Voz de las Luces». Después, Rabeniel dio por terminada su colaboración, afirmando que debía centrarse en acabar con la corrupción del Hermano. Rabeniel también dio libertad a Navani para continuar los experimentos por su cuenta y le suministró cualquier recurso que solicitara.
+
+Con Rabeniel distanciándose para centrarse en derrotar el escudo del Hermano, Navani se afana durante días en el concepto de la antiluz del vacío. Utilizando las mismas planchas con las que Rabeniel la recompensó, empieza a conceptualizar las ondas sonoras y los patrones que crean las distintas luces. Profundizando en la teoría musical, teoriza que el ritmo de la antiluz del vacío sonaría al oído idéntico al ritmo regular de la luz del vacío. Con el tiempo, consigue crear una plancha que produce el ritmo correcto. Rabeniel volvió y, al darse cuenta de en qué estaba trabajando Navani, la obligó a revelar su investigación. Ambas consiguen crear una gema con antiluz del vacío utilizando un tubo de vacío para aislar la luz de los ritmos de Roshar. Rabeniel, comprendiendo las implicaciones del avance, traiciona a Navani una vez más y comienza a fabricar antiluz tormentosa con la intención de matar a los Radiantes incapacitados junto con sus spren.
+
+#### Radiante
+
+Un día después, recibe la visita de Moash, que tiene la intención de matarla, pero Rabeniel lo desvía y lo envía a ocuparse primero de Kaladin. Navani, abandonada a su suerte una vez más, encuentra la daga con la que Rabeniel mató a su hija, en cuya gema aún queda algo de antiluz del vacío. Planea y prepara trampas fabriales, y es capaz de saltar sobre Rabeniel, hiriéndola gravemente con la daga de antiluz del vacío, pero no consigue matarla en el acto. Este fracaso resulta fortuito porque cuando Moash vuelve a por Navani, Rabeniel es capaz de retenerlo el tiempo suficiente para que Navani negocie un vínculo con el Hermano. Como Forjadora de Vínculos recién vinculada, Navani ahuyenta a Moash, restaura la Torre y hace huir a los invasores.
+
+*[expandir]*- matando a Rabeniel, hablando con Dalinar
+
+### Reino Espiritual (1175)
+
+#### Haciendo planes
+
+*[expandir]*
+
+#### Viaje al Reino Espiritual
+
+*[expandir]*
+
+#### Primeros humanos en Roshar
+
+*[expandir]*
+
+#### Creación del Juramento
+
+*[expandir]*
+
+#### Las Desolaciones
+
+*[expandir]*
+
+#### La Falsa Desolación y la Traición
+
+*[expandir]*
+
+#### Escapando del Reino Espiritual
+
+*[expandir]*
+
+### Noche de las Penas (1175)
+
+#### Defendiendo la torre
+
+*[expandir]*
+
+## Relaciones
+
 ### Gavilar
->“*My husband was an excellent king -- an inspiring leader, an unparalleled duelist, and a genius of battlefield tactics. But he didn't have a single scholarly finger on his left hand. He never showed an interest in the accounting of highstorms, was bored by talk of science, and ignored fabrials unless they had an obvious use in battle. He was a man built after the classical masculine ideal.*”
-\-Extract from Navani on her book[112]
 
+>“*Mi esposo fue un rey excelente, un líder inspirador, un duelista sin par y un genio de las tácticas de batalla. Pero no tenía un solo dedo erudito en su mano izquierda. Nunca mostró interés en la explicación de las alta tormentas, le aburría oír hablar de ciencia e ignoraba los fabriales a menos que tuvieran un uso militar. Era un hombre que seguía el ideal masculino clásico. *”
+>\- Extracto de Navani en su libro.[77]
 
-During the Unification of Alethkar, Navani was a good partner to Gavilar, helping him with the strategy and creating/executing plots that would help their cause.
-Though Navani had been interested in fabrials her entire life, Gavilar shared with his brother a lack of interest in the mechanics, only caring about the function. However, this was a ruse and her scholarship on fabrials was crucial to Gavilar's plans.
-At first, Navani and Gavilar were close, but they grew apart as time went by, with Gavilar doing things such as inviting renowned artifabrians to feasts and not speaking a word of it to Navani. This culminated in an argument between them on the night of his death after which Navani burnt a glyphward praying for his death, one of the finest she had ever created. When she heard of the news of his death, she first thought that he had disappeared somewhere with [[Nale\|Nale]] and [[Kalak\|Kalak]], only believing that he was dead after seeing his corpse for herself. Although she worried that her lack of grief would gain her a reputation for callousness, it instead provided a solid foundation for the grieving royal staff. Though she threatened to tell the entire world the truth about him in her biography of him, she instead told the story that was expected, as the truth would fracture the country.
-Navani recognizes that Gavilar used her insecurities against her. He did not abuse her physically but resorted to carefully chosen words or ignoring her. She now thinks that he never deserved her attention.
+Durante la Unificación de Alezkar, Navani fue una buena compañera de Gavilar. Le ayudó en la estrategia y en la creación/ejecución de tramas que ayudaran a su causa.[78]
+
+Aunque Navani se había interesado por los fabriales toda su vida, Gavilar compartía con su hermano la falta de interés por la mecánica, preocupándose sólo por la función.[79]
+
+Al principio, Navani y Gavilar estaban muy unidos, pero se distanciaron con el paso del tiempo, ya que Gavilar hacía cosas como invitar a artifabrianos de renombre a las fiestas sin decirle ni una palabra a ella. Esto culminó en una discusión entre ellos la noche de su asesinato, tras la cual Navani quemó una glifoguarda rezando por su muerte, una de las más bonitas que había creado. Cuando se enteró de la noticia de su fallecimiento, primero pensó que había desaparecido en algún lugar con [[Nale]] y [[Kalak]], y sólo creyó que estaba muerto después de ver su cadáver por sí misma. Aunque le preocupaba que su falta de dolor le granjeara una reputación de insensibilidad, en su lugar proporcionó una base sólida para el afligido personal real. A pesar de haber amenazado con contar al mundo entero la verdad sobre él en su biografía, acabó contando la historia que se esperaba, ya que la realidad fracturaría al país.[80]
 
 ### Dalinar
-  Marrying <<Dalinar\|Dalinar>>
->“*Your fire is still there, Dalinar, but I know it better now. It is not the fire of destruction, but the fire that spreads, shares its warmth. The fire that envelops my heart, but leaves me breathless.*”
-\-Navani to Dalinar before the Contest of Champions[109]
 
+![[attachments/250px-True_Love_by_Artur_Mosca.jpg|Casándose con <<Dalinar\|Dalinar>>]] 
+Navani y Dalinar eran amigos antes de que él le presentara a Gavilar. En ese momento parece que ambos estaban interesados en ella. Navani eligió a Gavilar en vez de a Dalinar porque este le daba miedo.[13]
 
-Navani and Dalinar were friends before he introduced her to Gavilar. At that point it seems they were both interested in her. Navani chose Gavilar over Dalinar because she found Dalinar to be frightening.
-When Navani returns to the Shattered Plains from Kholinar, she frequently speaks with Dalinar, and later becomes romantically involved with him, which is unusual, because in the eyes of Alethi society, she is now considered to be Dalinar's sister. Part of what Navani finds intriguing about him is that he's begun to *be* the person the others all *claim* to be. She now finds Dalinar's intensity, which frightened her when they both were younger, to be fascinating because he's now wrapped it in emotional armor.
-Navani believes Dalinar to be a kind man, and a bit overprotective. She never mocks Dalinar, never acts skeptical of that which he reveals in his visions.
-When she learns of his "death" at the [[Battle of the Tower\|Battle of the Tower]], upon receipt of the news of [[Torol Sadeas\|Sadeas's]] betrayal, Navani worried about Dalinar, as he had no daughters and no wife, meaning he had no one to pray for him. So, Navani endeavors to paint a prayer in [[Glyph\|glyph]] format upon the stones of the Plains. She creates a wish out of despair, a plea out of anguish: *Thath*: Justice.
-After he came back, he decided not to keep the relationship a secret, and they became a couple; not only personally but as leaders of the war and kingdom. She had a way with him, translating scholarship into battle tactics, that helped them understand each other. She also made sure he did not hate the other Alethi princes, but to see them as his people. Their wedding ceremony was carried out by the Stormfather.
-He believes he loves her the most for being open and genuine in a society that prided itself on secrets. She’d been breaking taboos, and hearts, since their youth.
-Dalinar confided in Navani all he remembered of her visit to the Nightwatcher, she was very supportive. When he started to get his memories back she researched the Old Magic to try to understand why it was happening; but in more than three hundred cases all effects lasted till death.
-After the battle of Thaylen, he requests Navani to teach him how to read and write. She does and also helps him with the writing of his autobiography.
-Navani encourages Dalinar to make peace with Adolin but is unsuccessful.. She is hesitant for Dalinar to ascend and worries about how it will change their relationship.  She is proud of his development as a thinker and scholar. Navani fully trusts him.
+Cuando Navani regresa a las Llanuras Quebradas desde Kholinar, habla frecuentemente con Dalinar y más tarde se involucra románticamente con él, lo cual es inusual porque, a ojos de la sociedad alezi, ahora se la considera hermana de Dalinar.[1] Parte de lo que Navani encuentra intrigante en él es que ha empezado a *ser* la persona que todos los demás *dicen ser*.[13] Ahora encuentra fascinante la intensidad de Dalinar, que la asustaba cuando ambos eran jóvenes, porque ahora la ha envuelto en una armadura emocional.[13]
+
+Navani cree que Dalinar es un hombre bondadoso[13] y un poco sobreprotector.[14] Nunca se burla de Dalinar ni actúa con escepticismo ante lo que revela en sus visiones.[35]
+
+Cuando se entera de su «muerte» en la [[Batalla de la Torre\|batalla de la Torre]], al recibir la noticia de la traición de [[Sadeas]], Navani se esfuerza por pintar una oración en formato de [[Glifo\|glifo]] sobre las piedras de las Llanuras. Crea un deseo desde la desesperación, una súplica desde la angustia: *Thath*: Justicia.[16]
+
+A su regreso, él decidió no mantener la relación en secreto y se convirtieron en pareja; no sólo en lo personal, sino como líderes de la guerra y del reino. Ella tenía buena mano con él, traduciendo la erudición en tácticas de batalla (lo cual les ayudaba a entenderse). También se aseguró de que él no odiara a los otros príncipes alezi, sino que los viera como su pueblo.[81] Su ceremonia de boda fue llevada a cabo por el Padre Tormenta.[9]
+
+Cree que la quiere más por ser abierta y genuina en una sociedad que se enorgullece de los secretos. Ella lleva rompiendo tabúes, y corazones, desde su juventud.[10]
+
+Dalinar le confió a Navani todo lo que recordaba de su visita a la Vigilante Nocturna; ella le apoyó mucho. Cuando empezó a recuperar sus recuerdos, ella investigó la Vieja Magia para tratar de entender por qué ocurría; pero, en más de trescientos casos, todos los efectos duraron hasta la muerte.[43]
+
+Tras la batalla de Thaylen, pide a Navani que le enseñe a leer y escribir. Ella lo hace y también le ayuda a escribir su autobiografía.[54]
 
 ### Jasnah
-Jasnah believes her mother has a tendency toward the overwhelming. She does not let her mother 'mother' her. Navani knows it. She would try to get close to her daughter, and there was a *coldness*, like even being near her mother reminded Jasnah that she had once been a child. She wonders what happened to her little girl, so full of questions. Navani kept a book of stories and poems written by Jasnah hidden in her study in Kholinar.
-Navani knows Jasnah better that anyone else, but wishes she had some sense to go with her intelligence. She believes that Jasnah never did have the decency to be *wrong* an appropriate amount of the time. 
-When she thought Jasnah was dead, Navani considers it to be her *first* time mourning, implying there difficulties between her and Gavilar before his assassination. Her journals tell of just how deeply Navani felt the loss of her daughter. That also affected Navani's relationship with [[Shallan\|Shallan]], who she first sent away.
-Once Jasnah returned to Urithiru, they start working closely both in research and politics. Jasnah would lecture her mother sometimes, but she is still respectful enough to apologize to Navani afterwards.
-Despite Jasnah's knowledge and Radiant abilities, Navani still worries about her.
+
+Jasnah cree que su madre tendencia a ser abrumadora.[82] No deja que actúe como madre con ella.[37] Navani lo sabe. Intentaba acercarse a su hija y se topaba con *frialdad*, como si incluso estar cerca de su madre le recordara a Jasnah que una vez fue una niña. Se pregunta qué ha sido de su niña, tan llena de preguntas.[21]
+
+Navani conoce a Jasnah mejor que nadie, pero desearía que su inteligencia fuera acompañada de algo de sentido común.[83] Cree que Jasnah nunca tuvo la decencia de *equivocarse* una cantidad adecuada de veces.
+
+Cuando pensó que Jasnah había muerto, Navani consideró que era la *primera vez* que estaba de luto, lo que implica que había dificultades entre ella y Gavilar antes de su asesinato.[21][8] Sus diarios cuentan lo profundamente que sintió Navani la pérdida de su hija.[38] Eso también afectó a la relación de Navani con [[Shallan]], a la que al principio rechazó.
+
+Una vez que Jasnah regresó a Urithiru, comienzan a trabajar estrechamente tanto en la investigación como en la política. Jasnah sigue sermoneando a Navani a veces, pero sigue siendo lo suficientemente respetuosa como para disculparse después con ella.[30]
 
 ### Elhokar
-Navani loves her son, but doesn't consider him a capable king; she calls him her "poor distracted, oblivious boy". She acknowledges that he is seen as weak, and intends to see him protected despite himself, if necessary. In spite of Elhokar's feeling towards Dalinar, he gives them his blessing for the wedding and a sincere hug as he knows it will make his mother happy. Navani kept a woodcarving of a [[Skyeel\|skyeel]] that Elhokar made in her study in Kholinar.
-Navani discouraged Elhokar from marrying [[Aesudan\|Aesudan]].
-Despite her concerns with Elhokar's ability as a king during his life, she does not feel terrible pain seeing him in a vision as she realizes that he died a "hero" and a "king".
+
+Navani quiere a su hijo, pero no lo considera un rey capaz; lo llama su «pobre muchacho distraído y olvidadizo».[84] Reconoce que se le considera débil y pretende que se le proteja a su pesar si es necesario.[1] A pesar del sentimiento de Elhokar hacia Dalinar, éste les da su bendición para casarse y un abrazo sincero, pues sabe que hará feliz a su madre.[9]
 
 ### Shallan
-Before meeting [[Shallan\|Shallan]], through Jasnah, Navani had offered to look into Shallan's Soulcaster to try fix it. She was also very supportive on her engagement towards Adolin.
-To Shallan, Navani looks like a version of Jasnah twenty years older; still pretty, though with a motherly air.
-After learning of her daughter's death from Shallan, Navani refuses to see her, or have anything to do with her. She even accused her of dooming her when she burned the ship with her "unconscious".
 
->“* Shallan was apparently no longer an outsider, but one of Navani’s clutch - and Chana help the man or woman who stood between Navani and one of her own.*”
-\-Dalinar after Shallan emerged from the chasms[51]
+Antes de conocer a [[Shallan]], a través de Jasnah, Navani se había ofrecido a investigar el moldeador de almas de Shallan para intentar arreglarlo. También la apoyó en su compromiso con Adolin.[82]
 
+Para Shallan, Navani parece una versión de Jasnah veinte años mayor; sigue siendo guapa, aunque con un aire maternal.[85] Tras enterarse mediante Shallan de la muerte de su hija, Navani se niega a verla o a tener algo que ver con ella. Incluso la acusó de condenarla cuando quemó el barco con ella «inconsciente».[86]
 
-Their relationship changed dramatically after she survived the fall to the chasms. Upon her return, Navani became motherly and protective of her. She became one of her own. This is further strengthened when Shallan takes the Kholin name and sees Navani and Dalinar as parents.
-Navani admits to Shallan that she's been ignoring things, things that she should not, because they bring her pain. Shallan apologizes to her, but Navani insists that Shallan has nothing to apologize for. Navani finds Shallan's organization of her notes on Jasnah's findings interesting. Navani acknowledges to Shallan that she thinks like an artist, that she can see it in the way Shallan put her notes together.
+>“*Al parecer Shallan ya no era una desconocida, sino un miembro del grupo de Navani... y que Chana ayudara al hombre o la mujer que se interpusiera entre Navani y uno de los suyos. *”
+>\- Dalinar después de que Shallan saliera de los abismos[40]
+
+Su relación cambió radicalmente después de que ella sobreviviera a la caída a los abismos. A su regreso, Navani se volvió maternal y protectora con ella. Se convirtió en una de las suyas.[40]
+
+Navani admite a Shallan que ha estado ignorando cosas, cosas que no debería, porque le producen dolor. Shallan se disculpa con ella, pero Navani insiste en que Shallan no tiene nada por lo que disculparse. Navani considera interesante la organización que hace Shallan de sus notas sobre los hallazgos de Jasnah, y le reconoce que piensa como una artista, que puede verlo en la forma en que Shallan ha organizado sus notas.[22]
 
 ### Adolin
-Navani and [[Adolin\|Adolin]] are very close. He is very polite with asking questions on her fabrials, though he is bored by the scholarship, he usually enjoys the military use he can use for them.
-She burned prayers for him when dueling and made fun of his superstitious rituals before the duel. She also persuaded Adolin to at least consider an engagement with Shallan. Though she was cold to Shallan after Shallan brought news of Jasnah's death, Navani never stopped supporting the relationship between Adolin and Shallan.
-At first, Adolin was not very happy with the relationship between his father and Navani, mostly because it would place his father in an inconvenient position when it came to enforcing the codes. He later becomes supportive of the wedding, shown by his whooping and the joyspren he trailed as he ran.
-At the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Adolin seeks Navani to protect her and give her the news on Elhokar's death. He provided her comfort.
-Navani encourages Adolin to reconcile with his father, but he refuses.
 
- 
-### Raboniel
-Navani agrees, when pressured, to work under Raboniel and research the different types of Light. She calls Raboniel Ancient One as directed when they first meet, and although she does not trust her, shares her findings in the name of scientific discovery. She is interested in the scientific and historical insights Raboniel has to offer, but understands that they are enemies. However, this distinction becomes more difficult for her to remember as their relationship progresses and they spend more time together. Navani gains a deeper understanding of Raboniel's motivations and emotions, especially when she sees Raboniel grieve over [[Essu\|Essu]], and even begins to recognize her rhythms.
-Raboniel respects Navani and her scientific mind, saying she is in debt to Navani and giving her the title Voice of Lights as a sign of respect. She often compliments Navani on her intelligence and scientific discoveries, but Navani is uncomfortable with this praise as she does not believe herself deserving of it.
-Navani attempts to kill Raboniel, but it is a very difficult decision for her. When she ends up killing Raboniel out of mercy, she comforts her by humming the Rhythm of War one final time and holding her hand. Navani genuinely mourns Raboniel after her death.
+Navani y [[Adolin]] están muy unidos. Es muy educado al hacer preguntas sobre sus fabriales; aunque le aburre la erudición, suele disfrutar del uso militar que puede hacer de ellos.[14]
 
-### The Sibling
-In their first communication, the Sibling distrusts Navani for her imprisonment of spren and urges her to stop fabrial research. However, the Sibling later reveals themselves to Navani and alerts the Radiant forces to the Singer invasion. The Sibling is impressed by what Navani has learned about fabrials and is willing to be aided by Navani despite their misgivings.
-Navani works with the Sibling and Kaladin to protect the Tower during the Singer invasion.
-Despite their earlier distrust of Navani, the Sibling accepts Navani's swearing of the first ideal and forms a Nahel bond with her.
-Through their bond, Navani is able to communicate mind to mind with The Sibling while in Urithru.
-The pair disagree about modern fabrial usage and the privacy of occupants of Urithru. However, the Sibling sees that Navani is trying to respect their wishes and improve how spren are treated.. The Sibling is not able to use the entire extent of their powers without Navani present.
+Quemaba oraciones para él cuando se batía en duelo y se burlaba de sus rituales supersticiosos antes de ellos.[83] También convenció a Adolin para que al menos considerara un compromiso con Shallan.[82] Aunque se mostró fría con Shallan después de que ésta le diera la noticia de la muerte de Jasnah, Navani nunca dejó de apoyar la relación entre ambos.[87]
 
-## Quotes
->“*You two are a pair of nails in the same doorframe. Stern, hard, and storming annoying to pull free.*”
-\-Navani to Dalinar on him and Jasnah[14]
+Al principio, Adolin no estaba muy contento con la relación entre su padre y Navani, sobre todo porque pondría a su padre en una posición incómoda a la hora de hacer cumplir los códigos.[88] Más tarde, se convierte en partidario de la boda, lo que se demuestra con sus gritos y con los alegrespren que arrastró mientras corría.[9]
 
+En la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], Adolin busca a Navani para protegerla y darle la noticia de la muerte de Elhokar. También le proporcionó consuelo.[53]
 
->“*You loathe their excess, and you are close to applying that emotion to them as well. They live the lives they have known, the lives that society has taught them are proper. You won’t change them with contempt. You aren’t Wit; it isn’t your job to scorn them. Your job is to enfold them, encourage them. Lead them, Dalinar.*”
-\-Navani to Dalinar on the Highprinces of Alethkar[128]
+![[attachments/250px-Raboniel_and_Navani_by_Starling_Illu.jpeg|]] 
 
+### Rabeniel
 
->“*Journey before destination, you bastard!*”
-\-Navani to Moash[35]
+Al ser presionada, Navani acepta trabajar bajo las órdenes de Rabeniel e investigar los diferentes tipos de luz. Llama a Rabeniel «Antigua» como se le indica cuando se conocen y, aunque no confía en ella, comparte sus descubrimientos en nombre del progreso científico. Está interesada en los conocimientos científicos e históricos que Rabeniel puede ofrecer, pero entiende que son enemigas. Sin embargo, esta distinción le resulta más difícil de recordar a medida que su relación avanza y pasan más tiempo juntas. Navani comprende mejor las motivaciones y emociones de Rabeniel, sobre todo cuando la ve afligida por [[Essu]], e incluso empieza a reconocer sus ritmos.
 
+Rabeniel respeta a Navani y su mente científica, diciendo que está en deuda con ella[65] y dándole el título de Voz de las Luces como señal de respeto. A menudo la elogia por su inteligencia y sus descubrimientos científicos, pero Navani se siente incómoda con estos elogios porque no se cree merecedora de ellos.
 
-## Trivia
-Navani is an orthodox theist. She’s a traditionalist, who wants the old religion to really work, who is trying to reconcile this with newer discoveries.
-She is a few months older than Dalinar.
-Navani would make a better Amyrlin than Jasnah for most of the history of Tar Valon.
-## See Also
-[[Navani's notebook\|Navani's notebook]]
-[[Navani's journal\|Navani's journal]]
+Navani intenta matar a Rabeniel, pero es una decisión muy difícil para ella. Cuando acaba matándola por piedad, la consuela tarareando el ritmo de la guerra por última vez mientras sostiene su mano. Navani lamenta sinceramente la muerte de Rabeniel.
 
+## Citas
 
-https://coppermind.net/wiki/Navani_Kholin
+>“*Los dos sois una pareja de clavos en la misma Puerta. Recios, duros y molestos de arrancar. *”
+>\- Navani a Dalinar sobre él y Jasnah[13]
+
+>“*Te repugna su exceso, y estás a punto de extender esa emoción a ellos también. Viven las vidas que han conocido, las vidas que la sociedad les ha enseñado que son adecuadas. No los cambiarás con desdén. No eres Sagaz: tu trabajo no es despreciarlos. Tu trabajo es abrazarlos, animarlos. Liderarlos, Dalinar. *”
+>\- Navani a Dalinar sobre los altos príncipes de Alezkar[89]
+
+>“*Viaje antes que destino, malnacido. *”
+>\- Navani a Moash[27]
+
+## Curiosidades
+
+- Navani es una teísta ortodoxa.[90] Es una tradicionalista que quiere que la vieja religión funcione de verdad, que intenta conciliar esto con los nuevos descubrimientos.[91]
+
+- Es unos meses mayor que Dalinar.[92]
+
+- Navani sería mejor Amyrlin que Jasnah durante la mayor parte de la historia de Tar Valon.[93]
+
+- A Navani le habría bastado con que un friegaplatos despistado la casara con Dalinar.[9]
+
+## Ver también
+
+- [[Cuaderno de Navani]]
+
+- [[Diario de Navani]]

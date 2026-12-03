@@ -1,128 +1,128 @@
-|**Duladel**|
+---
+url: "https://es.coppermind.net/wiki/Duladel"
+aliases:
+  - "De Duladel"
+  - "Dula"
+  - "Duladen"
+  - "República de Duladel"
+---
+|**Duladel **||
 |-|-|
-|**Ethnicity**|Dula|
-|**Region**|[[Opelon\|Opelon]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Etnia **|De Duladel|
+|**Región **|[[Opelon]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Duladel** is a kingdom on [[Opelon\|Opelon]] along the southern border of [[Arelon\|Arelon]] on [[Sel\|Sel]]. People from Duladel are called Dula. Its people are mostly of mixed blood, generally half [[Aonic\|Aonic]] and half [[JinDo\|JinDo]]. Because of their Aonic heritage, the Dula can be taken by the [[Shaod\|Shaod]] and become [[Elantrian\|Elantrians]].
+**Duladel** es un reino de [[Opelon]] situado en la frontera sur de [[Arelon]] en [[Sel]]. A los habitantes de Duladel se les llama dula. Su gente es en su mayoría de sangre mestiza, generalmente mitad [[Aónico\||aónica]] y mitad [[JinDo]].[1] Debido a su herencia aónica, los dula pueden ser tomados por la Shaod y convertirse en elantrinos.[2]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
+### Geografía
 
-1. [[#Geography 2]] 
+#### Ubicación
 
-1. [[#Location]] 
-1. [[#Climate]] 
-1. [[#Capital]] 
+Duladel se encuentra en el continente de [[Opelon]]. El reino limita con [[Arelon]], [[Fjorden]] y [[JinDo]].[3] Tiene un río principal que lo atraviesa, el [[Río Kalomo\|río Kalomo]].[4] Duladel también contiene los únicos pasos seguros a través de las montañas Atad.[5]
 
+#### Clima
 
-
-
-2 Government. [[#Government]] 
-
-2. [[#Republic]] 
-2. [[#Monarchy]] 
-
-
-3 Culture. [[#Culture]] 
-
-3. [[#People]] 
-
-3. [[#Fashion]] 
-3. [[#Fencing]] 
-
-
-3. [[#Religion]] 
-
-3. [[#Jesker]] 
-3. [[#Shu-Dereth]] 
-
-
-3. [[#Language and script]] 
-
-3. [[#Known words]] 
-3. [[#Script]] 
-
-
-
-
-4 History. [[#History]] 
-
-4. [[#Duladel Republic]] 
-4. [[#Occupation by the Fjordell Empire]] 
-
-
-5 Notable Dula. [[#Notable Dula]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
-
-
-## Geography
-### Geography
-#### Location
-Duladel lies on the continent of [[Opelon\|Opelon]]. The kingdom is bordered by [[Arelon\|Arelon]], [[Fjorden\|Fjorden]] and [[JinDo\|JinDo]]. It has one major river running through it, the [[Kalomo River\|Kalomo River]]. Duladel also contains the only safe passes through the Atad mountains.
-
-#### Climate
-Duladel is made up of a number of climates. A part of Duladel is made up of the Dula Steppes, these Steppes have many caves. Duladel also has many swamps.
+Duladel se compone de varios climas. Una parte está formada por las estepas dula, con muchas cuevas. Duladel también tiene muchos pantanos.[6]
 
 #### Capital
-Duladel’s capital is a city called [[Fellavoo\|Fellavoo]]. Fellavoo is located in the north of Duladel, close to the borders of [[Arelon\|Arelon]] and [[Fjorden\|Fjorden]]. Due to the city’s status as the Dula capital it is likely that the Dula royal family resides in this city.
 
-## Government
-### Republic
-Before its violent revolution and eventual occupation by the [[Fjorden\|Fjordell Empire]] Duladel was a republic. This republic was ruled by a group of citizens known as the Republican class. The members of the Republican class were elected by the Dula people. The people who belonged to the Republican class carried the title ‘Citizen’. After the revolution the Republican class was killed in its entirety, with only a handful of survivors. This revolution was also the end of the republic.
+La capital de Duladel es una ciudad llamada [[Fellavoo]]. Se encuentra en el norte de Duladel, cerca de las fronteras de [[Arelon]] y [[Fjorden]].[4] Debido al estatus de la ciudad como capital dula es probable que la familia real resida en esta ciudad.
 
-### Monarchy
-After the collapse of the republic a contingent of Derethi priests, led by the gyorn [[Hrathen\|Hrathen]], fomented a revolution. After this revolution ended a Derethi monarchy was established. This allowed the Fjordell priests to convert the Dula population on a far larger scale them previously possible. The monarchs, as Derethi, bow to the whims of [[Wyrn (title)\|Wyrn]]. This essentially makes Duladel a Fjordell puppet.
+## Gobierno
 
-## Culture
-### People
-The Dula are of mixed blood, with most of them being a mix of the [[Aonic\|Aonic]] peoples and the [[JinDo\|JinDo]], although there are also Dula with Fjordell ancestry.
-Dula aristocrats typically have creamy brown skin. Their skin color is darker then the average Aonic person, but lighter then the average [[JinDo\|JinDo]]. Dula of lower birth generally have darker skin then the aristocrats, most of them also tend to be massive and bulky. The Dula have round features, they tend to have a foppish, unconcerned air.
-The Dula are known as the "most light-hearted, easygoing people in Opelon". They generally have a lack of decorum. The Dula are also notoriously slow to act. It is said that the moment you invite a Dula to stay, you will never get rid of him—or his family. The ideal Dula aristocrat is foolishly haughty, overdressed and overmannered.
-The Dula don’t just talk with their mouths, they use their entire bodies. The best way to deal with a talking Dula is to simply smile and occasionally nod.
+### República
 
-#### Fashion
-The Dula are highly fashionable. The aristocratic segment of the population is fond of garish and bright clothing. The common people are less fond of bright colors however. The Dula are also known to wear large feathered hats.
+Antes de su violenta revolución y posterior ocupación por el Imperio [[Fjorden\|fjordell]], Duladel era una república. Esta estaba gobernada por un grupo de ciudadanos conocidos como la clase republicana. Los miembros eran elegidos por el pueblo dula.[7] Las personas que pertenecían a la clase republicana llevaban el título de "ciudadano".[6] Tras la revolución, la clase republicana fue asesinada en su totalidad, quedando sólo un puñado de supervivientes. Esta revolución fue también el fin de la república.
 
-#### Fencing
-Dula citizens are said to be the finest fencers in all of Opelon, being even better then the Jaadorians. The Dula aristocrats are extremely skilled, with on average three out of four defeating [[Sarene\|Sarene]], a skilled Teo fencer.
+### Monarquía
 
-### Religion
+Tras el colapso de la república, un contingente de sacerdotes derethi, liderados por el gyorn [[Hrathen]], fomentó una revolución.[8] Tras el fin de esta se estableció una monarquía derethi. Esto permitió a los sacerdotes fjordell convertir a la población dula a una escala mucho mayor de lo que antes era posible. Los monarcas, como derethi, se someten a los caprichos de [[Wyrn (título)\|Wyrn]].[9] Esto convierte a Duladel en una marioneta de los fjordell.
+
+## Cultura
+
+### Población
+
+Los dula son mestizos, siendo la mayoría una mezcla de los pueblos [[Aónico\|aónicos]] y [[Jindo\|jindo]],[1] aunque también hay dula con ascendencia fjordell.[2]
+
+Los aristócratas de Dula suelen tener la piel de color marrón crema. El color de su piel es más oscuro que el de un aónico medio, pero más claro que el de un [[JinDo]] corriente. Los dula de baja cuna suelen tener la piel más oscura que los aristócratas, la mayoría de ellos también tienden a ser macizos y voluminosos. Tienen rasgos redondos, tienden a tener un aire despreocupado y pomposo.[10]
+
+Los dula son conocidos como "la gente más desenfadada y despreocupada de Opelon".[11] Por lo general, carecen de decoro. También son notoriamente lentos para actuar.[12] Se dice que en el momento en que invitas a un dula a quedarse, nunca te librarás de él... ni de su familia.[12] El aristócrata ideal dula es tontamente altivo, demasiado elegante y con demasiados modales.[10]
+
+Los dula no sólo hablan con la boca, sino que utilizan todo el cuerpo. La mejor forma de tratar con un dula parlante es simplemente sonreír y, de vez en cuando, asentir con la cabeza.[10]
+
+#### Moda
+
+Los dula van muy a la moda. El segmento aristocrático de la población es aficionado a la ropa chillona y brillante.[13][6] Sin embargo, el pueblo llano es menos aficionado a los colores llamativos.[13] También son conocidos por llevar grandes sombreros de plumas.[10]
+
+#### Esgrima
+
+Se dice que los ciudadanos dula son los mejores esgrimistas de todo Opelon, incluso mejores que los jaadorianos. Los aristócratas son extremadamente hábiles, con una media de tres de cada cuatro derrotando a [[Sarene]], una experta esgrimista de Teo.[10]
+
+### Religión
+
 #### Jesker
-Before the revolution the state religion was [[Jesker\|Jesker]], a religion that worships the [[Dor\|Dor]] as a sort of overspirit. Many people outside of Duladel call Jesker a 'primitive' religion, though saying this was considered offensive to its followers. It is likely that even after the revolution many people still believe in Jesker.
-The followers of the Jesker religion strive to bring themselves in harmony with the Dor, the overspirit, and subsequently with nature, they also taught that everything knew of the Dor, except humans, who could be oblivious to it. Jesker ascribed importance to the heaven's movements, and according to [[Hrathen\|Hrathen]], worshipped the moon.
+
+Antes de la revolución, la religión del estado era [[Jesker]], una religión que rinde culto al [[Dor]] como una especie de superespíritu. Mucha gente fuera de Duladel llama a Jesker una religión "primitiva", aunque decir esto se consideraba ofensivo para sus seguidores.[14] Es probable que incluso después de la revolución mucha gente siga creyendo en Jesker.
+
+Los seguidores de la religión Jesker se esfuerzan por ponerse en armonía con el Dor, el supraespíritu, y posteriormente con la naturaleza,[15] también enseñaban que todo sabía del Dor, excepto los humanos, que podían ser ajenos a él.[1] Jesker atribuía importancia a los movimientos del cielo y, según [[Hrathen]], adoraba a la luna.[16]
 
 #### Shu-Dereth
-After the Fjordell occupation of Duladel the state religion was changed into [[Shu-Dereth\|Shu-Dereth]]. This is a monotheistic religion, worshipping a deity called [[Jaddeth\|Jaddeth]].
-Shu-Dereth has a strict chain of command, with [[Wyrn (title)\|Wyrn]] at the top. Due to this chain of command the Dula, regardless of social rank, are subjected to the whims of the Fjordell priesthood. Wyrn uses this to further expand his empire across [[Opelon\|Opelon]].
 
-### Language and script
->“* *Alavanta kamaloo kayana.**”
-\- Galladon to himself[18]
+Tras la ocupación fjordell de Duladel, la religión del estado pasó a ser el [[Shu-Dereth]]. Se trata de una religión monoteísta, que rinde culto a una deidad llamada [[Jaddeth]].[17]
 
+El Shu-Dereth tiene una estricta cadena de mando, con el [[Wyrn (título)\|Wyrn]] a la cabeza. Debido a esta, los dula, independientemente de su rango social, están sometidos a los caprichos del sacerdocio fjordell.[9] Wyrn utiliza esto para expandir aún más su imperio a través de [[Opelon]].
 
-The Dula people speak Duladen. This language reflects the "laid back, loose culture" of Duladel. Many Dula, including the Republic citizens, speak Aonic fluently, especially if they live near the country’s border with [[Arelon\|Arelon]]. Some of these people don’t even have accents. Unlike the aristocrats however, most of the low-born Dula have strong accents when speaking Arelene.
+### Lengua y escritura
 
-#### Known words
+>“* *Alavanta kamaloo kayana.* *”
+>\- Galladon para sí mismo[18]
 
-#### Script
-When [[Sarene\|Sarene]] discovers a group of practitioners of the [[Jeskeri Mysteries\|Jeskeri Mysteries]], she notes that many of them wear robes emblazoned with "Duladen runes".
+Los dula hablan duladen. Este idioma refleja la "cultura relajada y suelta" de Duladel.[19] Muchos Dula, incluidos los ciudadanos de la república, hablan aónico con fluidez, especialmente si viven cerca de la frontera del país con [[Arelon]]. Algunos de ellos ni siquiera tienen acento.[10] Sin embargo, a diferencia de los aristócratas, la mayoría de los dula de baja cuna tienen acentos fuertes cuando hablan areleno.[2]
 
-## History
-#### Duladel Republic
-The Duladel Republic was one of the major nations on Opelon during the time before the Reod. Duladel was on good terms with [[Arelon\|Arelon]], the [[Elantrian\|Elantrians]] and [[Teod\|Teod]], they were on worse terms with the [[Fjorden\|Fjordell]].
+#### Palabras conocidas
 
-#### Occupation by the Fjordell Empire
-About six months prior to the restoration of Elantris, the Duladel Republic collapsed. During a chaotic period a contingent of Derethi priests, led by the gyorn [[Hrathen\|Hrathen]], fomented a revolution. The Duladel Revolution was even more violent than the Arelene Revolution following the Fall of Elantris; the Republican Class was killed in its entirety, leaving only a handful of survivors. A monarchy was then instituted and [[Shu-Dereth\|Shu-Dereth]] replaced [[Jesker\|Jesker]] as the state religion. A few men, mostly republicans who survived the massacre, continued to fight against the Fjordell, although the only reason that they were still alive is because Fjorden was to lazy to destroy them. These rebels hid in the Dula swamps and in the caves of the Dula Steppes. The collapse of Duladel prompted the engagement of Prince [[Raoden\|Raoden]] of Arelon to Princess [[Sarene\|Sarene]] of [[Teod\|Teod]]; their marriage would signify unity between the two remaining non-Derethi nations south of the [[Rose Empire\|Rose Empire]].
+Alavanta
+*Desconocido*[18]
+Sule
+Amigo
+Kamaloo
+*Desconocido*[18]
+Kolo
+Una coletilla, análoga a "¿Entiendes?".[20]
+Rulo
+Tonto
+Kayana
+Loco[2]
+Doloken
+Infierno
+Hama
+Abuela[21]
+Dor
+Supraespíritu
 
-## Notable Dula
-[[Galladon\|Galladon]]
-## Trivia
-Although a Duladel-specific magic system has not been introduced, it is possible that one exists.
-Due to the [[JinDo\|JinDo]] heritage of the Dula they might be able to practice [[ChayShan\|ChayShan]], although this has not been confirmed.
+#### Escritura
 
+Cuando [[Sarene]] descubre a un grupo de practicantes de los [[Misterios Jeskeri\|misterios Jeskeri]], observa que muchos de ellos llevan túnicas blasonadas con "runas de Duladen".[22]
 
-https://coppermind.net/wiki/Duladel
+## Historia
+
+#### República de Duladel
+
+La República de Duladel fue una de las principales naciones de Opelon durante la época anterior al Reod. Duladel mantenía buenas relaciones con [[Arelon]], los [[Elantrino\|elantrinos]] y [[Teod]], pero tenía peores relaciones con [[Fjorden]].[7][13]
+
+#### Ocupación por el Imperio fjordell
+
+Unos seis meses antes de la restauración de Elantris, la República de Duladel se derrumbó. Durante un periodo caótico, un contingente de sacerdotes derethi, liderados por el gyorn [[Hrathen]], fomentó una revolución.[8] La Revolución de Duladel fue aún más violenta que la revolución arelena tras la caída de Elantris; la clase republicana fue asesinada en su totalidad, quedando sólo un puñado de supervivientes. Se instauró entonces una monarquía y el [[Shu-Dereth]] sustituyó a [[Jesker]] como religión del estado. Unos pocos hombres, en su mayoría republicanos que sobrevivieron a la masacre, continuaron luchando contra los fjordell, aunque la única razón por la que seguían vivos era porque los fjordell eran demasiado perezosos para destruirlos. Estos rebeldes se escondieron en los pantanos dula y en las cuevas de las estepas.[6] El colapso de Duladel provocó el compromiso del príncipe [[Raoden]] de Arelon con la princesa [[Sarene]] de [[Teod]]; su matrimonio significaría la unidad entre las dos naciones no derethi que quedaban al sur del [[Imperio Rosa]].[7]
+
+## Dulas destacados
+
+- [[Galladon]]
+
+## Curiosidades
+
+- Aunque no se ha introducido un sistema de magia específico de Duladel, es posible que exista uno.[23]
+
+- Debido a la herencia [[JinDo]] de los dula podrían ser capaces de practicar el [[ChayShan]], aunque esto no ha sido confirmado.

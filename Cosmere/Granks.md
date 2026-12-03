@@ -1,14 +1,14 @@
-|**Granks**|
+---
+url: "https://es.coppermind.net/wiki/Granks"
+---
+|**Granks **||
 |-|-|
-|**Abilities**|[[Hemalurgy\|Hemalurgist]]|
-|**Groups**|[[Set\|Set]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Capacidades **|[[Hemalurgia\|Hemalurgo]]|
+|**Grupo **|[[El Grupo]]🐱︎|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Granks** is a Cycle in the [[Set\|Set]] on [[Scadrial\|Scadrial]].
-[[VenDell\|VenDell]] impersonated him in order to get into a Set hideout.
+**Granks** es un ciclo del [[El Grupo\|Grupo]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Granks
+[[VenDell]] se hizo pasar por él para entrar en un escondite del Grupo.[1]

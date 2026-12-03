@@ -1,10 +1,9 @@
-|**Benru**|
+---
+url: "https://es.coppermind.net/wiki/Benru"
+---
+|**Benru **||
 |-|-|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Benru** is a town on [[Roshar\|Roshar]] that is on the western edge of the part of the border of [[Azir\|Azir]] and [[Yulay\|Yulay]] that is not mountainous. It is west of [[Berqq\|Berqq]]. It is unclear if Benru is under Azir's or Yulay's jurisdiction.
-
-
-
-https://coppermind.net/wiki/Benru
+**Benru** es un pueblo de [[Roshar]] situado en el extremo occidental de la zona fronteriza que no es montañosa entre [[Azir]] y [[Yulay]]. Está al oeste de [[Berqq]]. No está claro si Benru está bajo la jurisdicción de Azir o Yulay.[1]

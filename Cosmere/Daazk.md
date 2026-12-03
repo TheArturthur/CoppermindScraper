@@ -1,26 +1,27 @@
-|**Daazk**|
+---
+url: "https://es.coppermind.net/wiki/Daazk"
+---
+|**Daazk **||
 |-|-|
-||
-|**Died**|Killed by [[Flennid\|Flennid]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Fallecido **|Asesinado por [[Flennid]][1]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-**Daazk** is a guide on Dayside. He was hired by [[Khriss\|Khriss]] and was killed by [[Flennid\|Flennid]].
+**Daazk** es un guía de Lado Diurno. Fue contratado por [[Khriss]] y asesinado por [[Flennid]].[2][1]
 
-## Appearance and Personality
->“*Ahoy!*”
-\-Daazk[3]
+## Apariencia y personalidad
 
+>“*¡Saluda! *”
+>\- Daazk[3]
 
-Daazk is an upbeat young [[Kerztian\|Kerztian]] who has not yet joined a [[DaiKeen\|DaiKeen]] and does not wear a symbol. He has a warm brown skin tone and wears a white kaffiyeh with a yellow shirt, mauve robes and a tan vest.
+Daazk es un joven [[Kerzta\|kerztiano]] optimista que aún no se ha unido a un [[DaiKeen]] y no lleva símbolo. Tiene un tono de piel marrón cálido y viste un kaffiyeh blanco con camisa amarilla, túnica malva y chaleco color canela.[3]
 
-## History
-Daazk met Duchess Khrisalla's party while they were negotiating with his uncle, the only merchant in [[Dosha-Har'Ken\|Dosha-Har'Ken]] to learn [[Dynastic\|Dynastic]] and specialize in outfitting [[Darkside\|Darksider]] parties travelling across the [[Kerla\|Kerla]]. His uncle recommended him as a guide for travelling to the [[Lossand\|Lossandin]] capital, [[Kezare\|Kezare]].
-While travelling the Kerla, near [[Esh'Ker'Losh\|Esh'Ker'Losh]], he tried to show Khriss how to find [[Dorim vine\|dorim vines]], but did not know enough Dynastic to explain the process, and she ignored his apparant waste of water and asked him to take them to the base of Mount [[KraeDa\|KraeDa]].
-Upon arriving at the [[Diem\|Diem's]] tents near Mount KraeDa, they discovered the massacre of the [[Diem\|sand masters]]. When [[Torth\|Torth]] showed him one of the sashes, Daazk panicked and fled, shouting the Kerztian word for sand masters—Ry'Kensha. Flennid, not understanding the situation, thought he was yelling to summon an ambush and shot him in the back as he rode away.
+## Historia
 
+Daazk conoció al grupo de la duquesa Khrisalla mientras negociaban con su tío, el único mercader de [[Dosha-Har'Ken]] que sabía [[Dinastía\|dinástico]] y se especializaba en equipar a los grupos del [[Lado Oscuro]] que viajaban por el [[Kerla]]. Su tío lo recomendó como guía para viajar a la capital de [[Lossand]], [[Kezare]].[2]
 
+Mientras viajaba por el Kerla, cerca de [[Esh'Ker'Losh]], intentó mostrar a Khriss cómo encontrar [[Parra dorim\|parras dorim]], pero no sabía suficiente dinástico para explicar el proceso, y ella ignoró su aparente derroche de agua y le pidió que los llevara a la base del monte [[KraeDa]].[3]
 
-https://coppermind.net/wiki/Daazk
+Al llegar a las tiendas del [[Diem]] cerca del monte KraeDa, descubrieron la masacre de los [[Diem\|maestros de la arena]]. Cuando [[Torth]] le mostró uno de los fajines, Daazk entró en pánico y huyó, gritando la palabra kerztiana para designar a los maestros de la arena: Ry'Kensha. Flennid, sin entender la situación, pensó que estaba gritando para invocar una emboscada y le disparó por la espalda mientras se alejaba.[1]

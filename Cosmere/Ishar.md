@@ -1,211 +1,227 @@
-|**Ishar**|
+---
+url: "https://es.coppermind.net/wiki/Ishar"
+aliases:
+  - "Tezim"
+---
+|**Ishar **||
 |-|-|
-||
-|**Abilities**|[[Cognitive Shadow\|Cognitive Shadow]], [[Shardbearer\|Shardbearer]]|
-|**Titles**|[[Herald\|Herald]] of the [[Almighty\|Almighty]], Herald of Luck, Herald of Mysteries, Herald of Oaths, Herald of Wisdom Binder of Gods, Patron of the [[Bondsmiths\|Bondsmiths]], Creator of the [[Oathpact\|Oathpact]], Tezim the Great, Herald of Heralds, God of Gods, Binder of the World|
-|**Aliases**|Ishi, Tashi, Tezim, Ishu-son-God, The Voice|
-|**Homeworld**|[[Ashyn\|Ashyn]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Ishar_Endsheet.jpg]]||
+|**Capacidades **|[[Sombra cognitiva]], [[Portador de esquirlada]], [[Saltamundos]]|
+|**Títulos **|[[Heraldo]] del [[Todopoderoso]], Heraldo de la Suerte,[1] Heraldo de los Misterios,[2][1] Heraldo de los Juramentos, Heraldo de la Sabiduría,[3] Vinculador de Dioses, Patrón de los [[Forjadores de Vínculos]], Creador del [[Juramento]], Tezim el Grande, Heraldo de Heraldos,[4] Dios de Dioses, Vinculador del Mundo|
+|**Apodos **|Ishi, Tashi, Tezim, Ishu-hijo-Dios, la Voz|
+|**Mundo natal **|[[Ashyn]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*I… have seen Ishar. He curses me at night, even as he names himself a god. He seeks death. His own. Perhaps that of every man.*”
-\-The Stormfather[5]
+>“*He visto a Ishar. Me maldice de noche, incluso mientras se llama dios a sí mismo. Busca la muerte. La suya propia. Quizá la de todos los hombres. *”
+>\- El Padre Tormenta[5]
 
+**Ishar**, también conocido como **Ishi'Elin**, **Tashi**, **Tezim** e **Ishu-hijo-Dios** es uno de los diez [[Heraldo\|Heraldos]] del [[Todopoderoso]] en [[Roshar]], que sirvió como protector de la humanidad contra las Desolaciones de 7000 a 4500 años rosharianos antes de la [[Verdadera Desolación]],[6][7][4] y como líder de [[Tukar]] a partir de alrededor de 1167 en el calendario [[Roshariano\|roshariano]] bajo el nombre de Tezim.[5] Ha estado influyendo en los [[Portador de Honor\|portadores de Honor]] [[Shin\|shin]] durante generaciones.[8] Es una figura religiosa importante en muchas religiones del mundo.[5][9] Se le conoce como el Heraldo de la Suerte y es el patrón de la [[Orden de los Forjadores de Vínculos]].
 
-**Ishar**, also known as **Ishi'Elin**, **Tashi**, **Tezim** and **Ishu-son-God**, is one of the ten [[Herald\|Heralds]] of the [[Almighty\|Almighty]] on [[Roshar\|Roshar]], who served as a protector of humanity against the Desolations from 7000 to 4500 Rosharan years before the [[True Desolation\|True Desolation]], and as a leader of [[Tukar\|Tukar]] starting circa 1167 in the [[Vorin\|Vorin]] calendar under the guise of Tezim. He has been influencing the [[Shin\|Shin]] [[Honorbearer\|Honorbearers]] for generations. He serves as a major religious figure in many world religions. He's known as the Herald of Luck, and serves as the patron of the [[Order of Bondsmiths\|Order of Bondsmiths]]. 
-He is the current bearer of his own [[Honorblade\|Honorblade]].
+Es el actual portador de su propia [[Hoja de Honor\|hoja de Honor]].[4]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+![[attachments/250px-Ishar_by_Shuravf.jpg|]] 
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+>“*Nadie es Radiante salvo él. Vuestras lastimeras afirmaciones encienden su ira, y vuestra captura ilegal de su ciudad sagrada constituye un acto de rebelión, depravación y maldad. *”
+>\- Ishar, escribiendo como Tezim[10]
 
+### Apariencia
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+Ishar es un hombre de aspecto fuerte, con pinta de guerrero, ataviado con túnica y barba de fervoroso y calvo.[4][11] Las ilustraciones rosharianas suelen presentarlo con un aspecto mucho mayor que el de otros Heraldos, con barba poblada y pelo gris.[12][13] Los rosharianos modernos considerarían que tiene aspecto de [[Shin\|shin]], sugiriendo que es de piel pálida y carece de los pliegues epicánticos comunes a la mayoría de los habitantes del planeta.[14][15][4]
 
-2. [[#Herald of the Almighty]] 
-2. [[#Binder of Gods]] 
-2. [[#Well of Control]] 
+### Personalidad
 
-2. [[#Human Fused]] 
+Se sabe que es increíblemente carismático, capaz de influir en naciones enteras para que le sigan, así como de convencer a los demás Heraldos de sus opiniones y de su cordura.[9][5] También parece ser un erudito, y está profundamente interesado en el funcionamiento interno del [[Juramento]] y en la mecánica que lo rodea.[6] Además, Ishar es un excelente duelista, que derrota fácilmente a cinco Corredores del Viento del Tercer Ideal con un uso mínimo de la [[Potenciación\|potenciación]]. El [[Padre Tormenta]] señala que entre los [[Heraldo\|Heraldos]] sólo tenía una habilidad media, aunque no era un guerrero al principio del [[Juramento]].[4]
 
+En la actualidad, Ishar, como otros Heraldos, está loco. Su particular tipo de locura parece reflejar su naturaleza de líder espiritual. También soportó parte del dolor de los otros Heraldos y fue parcialmente corrompido por el [[Pozo de Control]].[16][17] Alternativamente se cree por encima de todos los demás hombres, y odia lo que es y desea morir.[5][10] Esto último no le impide presentarse como la máxima autoridad y exigir el máximo respeto como dios-sacerdote de [[Tukar]].[10] Ishar le dice a Dalinar que su locura podría curarse temporalmente si un Radiante jurara un Ideal cerca de él.[4]
 
-2. [[#God-Priest Tezim]] 
+Esta megalomanía y carisma juntos forman una combinación muy peligrosa, ya que incluso ahora los otros Heraldos tienen a Ishar en especial alta estima. [[Nale]] afirma que Ishar siempre ha sido el más sabio de todos ellos, y [[Shalash]] cree que sabría cómo curar la locura de [[Taln]].[18] Además, Shalash lo presenta como un hombre confiado y ansioso; enérgico, y más como comandante en el campo de batalla que como sabio. Es más audaz que astuto, un hombre que arrastró a otros tras él con ideas aparentemente descabelladas que acabaron funcionando.[4]
 
+Desea combinar las Esquirlas y convertirse en [[Adonalsium]] renacido.[4] Se ve a sí mismo como un aspecto del Todopoderoso.[19][4]
 
-3 History. [[#History]] 
+## Atributos y habilidades
 
-3. [[#Life on Ashyn and the Expulsion]] 
-3. [[#Herald of the Almighty 2]] 
-3. [[#The Era of Solitude]] 
-3. [[#Lead-up to The True Desolation]] 
+![[attachments/Herald_Glyph_Ishi.svg|<<Glifo\|Glifo>> de Ishar]] 
 
-3. [[#Campaign in Emul]] 
-3. [[#The Cleansing of Shinovar]] 
+### Heraldo del Todopoderoso
 
+Como [[Heraldo]], Ishar es inmortal. Cuando muere, viaja a [[Braize]] y puede regresar a Roshar, aunque a costa de desencadenar una [[Desolación]].[5] Empuña una [[Hoja de Honor\|hoja de Honor]], habiéndola recuperado de los Shin tras abandonarla en el [[Aharietiam]].[4] Le otorga las [[Potenciación\|potenciaciones]] de los [[Forjadores de Vínculos]], concretamente las [[Potencias\|potencias]] de [[Adhesión]] y [[Tensión]].
 
+Ishar ha dominado sus habilidades de combate a lo largo de los años, y es capaz de luchar contra varios portadores de esquirlada con facilidad.[4] Es capaz de invocar la perpendicularidad de Honor, drenar la luz tormentosa de los Radiantes vinculándolos al suelo e incluso robar un vínculo Radiante. El Padre Tormenta da a entender que, sin Honor para restringirlo, se desconoce el alcance de sus habilidades.[4]
 
+### Vinculador de Dioses
 
-4 Relationships. [[#Relationships]] 
+>“*Pero ten cuidado: la habilidad de Ishar como duelista es el peligro menor. Ha recuperado su hoja de Honor. Es un Forjador de Vínculos desencadenado. *”
+>\- El Padre Tormenta a Dalinar[4]
 
-4. [[#Nale]] 
-4. [[#The Stormfather]] 
-4. [[#Szeth]] 
+Ishar poseía poderes incluso antes de ser conocido como Heraldo y, como la mayoría de los demás Heraldos del futuro, tenía acceso a las potencias.[20][21][22] Sus poderes particulares parecen estar relacionados con el fenómeno de [[Conexión]] en todo el Cosmere y, en un momento dado, tuvo acceso a poderes similares a los de los Nominadores de lo Otro.[23][20] Sus poderes particulares parecen estar relacionados con el fenómeno de la [[Conexión]] en todo el [[Cosmere]]. A menudo se le describe como el fundador del [[Juramento]], y se cree que fue el fundador de los [[Caballeros Radiantes]], obligándoles a organizarse y a adoptar preceptos para vivir, para evitar otra catástrofe como la de [[Ashyn]].[24][5] Incluso entre los otros Heraldos, los Radiantes eran conocidos a veces como «los Caballeros de Ishar».[25]
 
+Con la ayuda de [[Honor]], Ishar desarrollaría la idea del Juramento y sería el encargado de Conectar a cada Heraldo con Honor y sería el último en unirse al vinculo. También tenía el poder de añadir gente al Juramento, como se ve cuando convierte a [[Kaladin]] en Heraldo.[26][27]
 
-5 Culture. [[#Culture]] 
-6 Known Names and Titles. [[#Known Names and Titles]] 
-7 Quotes. [[#Quotes]] 
-8 Trivia. [[#Trivia]] 
-9 Notes. [[#Notes]] 
+Tal vez debido a sus habilidades, parece haber sido el experto de los Heraldos en materia de Conexión y vínculos. Estudió el Juramento, y fue quien se dio cuenta de que un Heraldo era suficiente para mantenerlo en funcionamiento.[6] También buscó una forma de preservar la información entre las [[Desolación\|Desolaciones]], y en el presente, convenció a Nale para que cazara a los [[Potenciador\|potenciadores]] en ciernes, alegando que así se evitaría una nueva invasión.[28][9]
 
+Cuando fue visitado por Dalinar tras el final de la campaña de Emul, en su duelo contra cinco Corredores del Viento, utilizó sus poderes para conectarlos al suelo, haciendo que su luz tormentosa se agotara. También demostró la capacidad de robar el vínculo de Dalinar con el Padre Tormenta, en contra de la voluntad tanto de Dalinar como del Padre Tormenta, así como de tomar la Conexión de Dalinar como oponente de Odium en el duelo de campeones, aunque ninguna de las dos acciones se completó.[4]
 
-## Appearance and Personality
- 
-For more images, see [[Ishar/Gallery\|/Gallery]].
->“*None are Radiant but him. His fury is ignited by your pitiful claims, and your unlawful capture of his holy city is an act of rebellion, depravity, and wickedness.*”
-\-Ishar, writing as Tezim[10]
+### Pozo de Control
 
+Ishar obtuvo algunos de los poderes de Odium tras absorber una parte del Pozo del Control.[17] Esto le permite Conectarse con [[Shinovar]] y convertirse en un dios para la gente de allí.[2] Es capaz de comunicarse telepáticamente con aquellos conectados con Shinovar, e incluso puede leer sus mentes después de cierto tiempo.[29][30] También puede curar a aquellos con los que se ha Conectado.[29] Ishar no necesita permanecer en Shinovar para mantenerse Conectado con los habitantes.[31] Si una persona lo rechaza, pierde la capacidad de hablar con ella telepáticamente y de ver lo que está haciendo.[32]
 
-### Appearance
-Ishar is a strong-looking man with the look of a warrior, outfitted in robes and wearing an ardent's beard and bald head. Rosharan artwork typically presents him as looking much older than other Heralds, with a full beard and grey hair. Modern Rosharans would consider him to look [[Shin\|Shin]], suggesting he's pale-skinned and lacks the epicanthic folds common to most people on the planet.
+Los poderes corrompieron parcialmente a Ishar,[16][17] y se podía sentir una oscuridad a su alrededor.[31] Con el tiempo, esto se extendió a Shinovar, provocando la marcha de los spren.[33] También infectó a los demás Heraldos a través de su Conexión con Ishar y el Juramento.[34]
 
-### Personality
-He is known to be incredibly charismatic, capable of swaying entire nations to follow him, as well as to convince the other Heralds of his opinions and his sanity. He also seems to be scholarly, and deeply interested in the inner working of the [[Oathpact\|Oathpact]] and the mechanics surrounding it. In addition, Ishar is an excellent duelist, easily defeating five Windrunners of the Third Ideal with minimal use of [[Surgebinding\|Surgebinding]]. The [[Stormfather\|Stormfather]] notes that among the [[Heralds\|Heralds]] he was only average in skill, though he was not a warrior at the beginning of the [[Oathpact\|Oathpact]].
-In the present day Ishar, like other Heralds, is insane. His particular brand of madness seems to reflect his nature as a spiritual leader. He also bore part of the pain of the other Heralds and was partly corrupted by the [[Well of Control\|Well of Control]]. He alternately believes himself to be above all other men, and hates who he is and wishes to die. The latter does not stop him from presenting himself as the ultimate authority and demanding utter respect as the god-priest of [[Tukar\|Tukar]]. Ishar tells Dalinar that his insanity could be temporarily cured by a Radiant swearing an Ideal near him.
-This megalomania and charisma together make for a highly dangerous combination, as even now the other Heralds hold Ishar in particularly high esteem. [[Nale\|Nale]] claims that Ishar has always been the wisest of them all, and [[Shalash\|Shalash]] believes that he would know how to cure [[Taln\|Taln's]] madness. Additionally, Shalash presents him as a confident, eager man; energetic, and more of a battlefield commander than a wise scholar. He is bold rather than crafty, a man who pulled others after him on seemingly crazed ideas that ended up working.
-He wishes to combine together the Shards and become [[Adonalsium\|Adonalsium]] reborn. He sees himself as an aspect of the Almighty.
+#### Humanos Fusionados
 
-## Attributes and Abilities
-  Ishar's <<Glyph\|glyph>>
-### Herald of the Almighty
-For a general description of Heraldic powers, see [[/wiki/Herald#Abilities]].
-As a [[Herald\|Herald]], Ishar is immortal. When he dies, he travels to [[Braize\|Braize]] and can return to Roshar, though at the cost of triggering a [[Desolation\|Desolation]]. He wields an [[Honorblade\|Honorblade]], having retrieved it from the Shin after abandoning it at [[Aharietiam\|Aharietiam]]. It grants him [[Surgebinding\|Surgebinding]] of the [[Bondsmiths\|Bondsmiths]], namely the [[Surge\|Surges]] of [[Adhesion\|Adhesion]] and [[Tension\|Tension]].
-Ishar has mastered his fighting skills throughout the ages, and is capable of fighting multiple Shardbearers with ease. He is capable of summoning Honor's perpendicularity, draining Stormlight from Radiants by bonding them to the ground and even stealing away a Radiant bond. The Stormfather implies that without Honor to restrict him, the extent of his abilities is unknown.
+Usando los poderes del Pozo, Ishar fue capaz de crear su propia versión de los [[Fusionado\|Fusionados]].[35][3][36] Al igual que los Fusionados normales, solo se puede usar a participantes voluntarios.[37][35] Cuando mueren, sus cuerpos se convierten en un humo negro y desaparecen, y pueden renacer.[38] Para renacer, los Fusionados humanos se apoderan de un cuerpo. Sin una tormenta, el proceso lleva días y es mucho más doloroso.[35] Pueden ser asesinados permanentemente por [[Sangre Nocturna]].[39]
 
-### Binder of Gods
->“*But take care; Ishar's skill as a duelist is a lesser danger. He has recovered his Honorblade. He is a Bondsmith unchained. *”
-\-The Stormfather to Dalinar[4]
+Ishar tiene cierto control sobre los Fusionados humanos, e incluso puede controlar sus movimientos.[40] Ishar puede decidir matar a sus Fusionados cuando lo desee.[41] Los Fusionados humanos reaccionan a las emociones de Ishar y actúan como si las estuvieran experimentando.[39]
 
+### Dios-sacerdore Tezim
 
-Ishar possessed powers even before he became known as a Herald, and like most of the other future Heralds had access to the Surges. His particular powers are seemingly tied to the [[Cosmere\|cosmere]]-wide phenomenon of [[Connection\|Connection]] and at one point had access to the powers akin to Elsecalling. He is often described as the founder of the [[Oathpact\|Oathpact]], and is believed to have been the founder of the [[Knights Radiant\|Knights Radiant]], forcing them to organize and adopt precepts to live by, to prevent another [[Ashyn\|Ashyn]]-like catastrophe. Even among the other Heralds, the Radiants were sometimes known as "Ishar's Knights".
-With the help of [[Honor\|Honor]], Ishar would develop the idea of the Oathpact and would be the one to Connect each Herald to Honor and would be the last to join the bond. He also had the power to add people to the Oathpact, as seen when he makes [[Kaladin\|Kaladin]] a Herald.
-Perhaps due to his abilities, he appears to have been the Heralds' expert on Connection and bonds. He studied the Oathpact, and was the one who realized that one Herald was enough to keep it working. He also sought a way to preserve information between the [[Desolation\|Desolations]], and in the present day, convinced Nale to hunt down budding [[Surgebinder\|Surgebinders]], claiming it would prevent a new invasion.
-When he was visited by Dalinar after the end of the Emuli campaign, in his duel against five Windrunners, he used his powers to Connect them to the ground, causing their Stormlight to drain away. He also demonstrated the ability to steal Dalinar's bond with the Stormfather, against both Dalinar's and the Stormfather's wills, as well as take Dalinar's Connection as Odium's opponent in the contest of champions, although neither taking was completed.
+>“*Tezim el Grande, último y primer hombre, Heraldo de Heraldos y portador del Juramento. Loados sean su grandeza, su inmortalidad y poder. *”
+>\- Carta de Ishar a Dalinar[10]
 
-### Well of Control
-Ishar gained some of the powers of Odium after absorbing a fraction of the [[Well of Control\|Well of Control]]. This allows him to Connect to [[Shinovar\|Shinovar]] and become a god to the people there. Ishar is able to communicate to those Connected to Shinovar telepathically, and can even read their minds after a certain amount of time. He can also heal those he has Connected with. Ishar does not need to stay in Shinovar to stay Connected to those in Shinovar. If a person rejects him, he loses the ability to speak with them telepathically and to see what they are doing.
-The powers partly corrupted Ishar, and a darkness could be felt around him. This eventually spread to Shinovar, causing the spren to leave. It also infected the other Heralds via their Connection to Ishar and the Oathpact.
+En la época actual, Ishar actúa como líder de [[Tukar]], haciéndose llamar el dios-sacerdote Tezim. Los Tukari son celosamente religiosos, y de hecho parecen creer que es un dios.[10] Durante los últimos seis años, han estado en guerra con los vecinos [[Emul]] por la ciudad portuaria de [[Sesemalex Dar]], en el conflicto conocido como [[La Guerra de los Ochenta\|la Guerra de los Ochenta]].[42] Las razones de Ishar para liderar a los Tukari en Sesemalex Dar no están claras, aunque los dos países siempre han estado envueltos en un conflicto.[43] También es incierto el tiempo que Ishar ha estado influyendo en la política de Tukar, aunque su ascenso oficial al poder ocurrió en algún momento alrededor del comienzo de la Guerra de los Ochenta.[44]
 
-#### Human Fused
-Using the powers from the Well, Ishar was able to create his own version of [[Fused\|Fused]]. Like regular Fused, only willing participants can be used. When they die, their bodies turn to a black smoke and disappear, and can be reborn. To be reborn, human Fused take over a body. Without a storm, the process takes days and is far more painful. They can be permanently killed by [[Nightblood\|Nightblood]].
-Ishar has some degree of control over the human Fused, and can even control their movements. Ishar can choose to kill his Fused whenever he wishes. Human Fused will react to Ishar's emotions, and act as if they are experiencing them.
+Como Tezim, Ishar se niega a participar en la alianza de [[Dalinar]] y exige que los [[Alezi\|alezi]] le entreguen [[Urithiru]].[10] Queda por ver si tiene el poder para respaldar su demanda.
 
-### God-Priest Tezim
->“*Tezim the Great, last and first man, Herald of Heralds and bearer of the Oathpact. His grandness, immortality, and power be praised.*”
-\-Ishar's letter to Dalinar[10]
+## Historia
 
+![[attachments/400px-Ending_the_Oathpact_by_Katie_Payne.jpg|Abandonando el <<Juramento\|Juramento>> con los otros <<Heraldo\|Heraldos>>]] 
 
-In the current era, Ishar acts as the leader of [[Tukar\|Tukar]], calling himself the god-priest Tezim. The Tukari are zealously religious, and indeed seem to believe him to be a god. For the past six years, they've been at war with the neighboring [[Emul\|Emul]] over the port city of [[Sesemalex Dar\|Sesemalex Dar]], in the conflict known as [[Eighty's War\|Eighty's War]]. Ishar's reasons for leading the Tukari on Sesemalex Dar are unclear, though the two countries have always been embroiled in conflict. It's also uncertain how long Ishar's been influencing Tukari politics, though his official rise to power occurred somewhere around the start of Eighty's War.
-As Tezim, Ishar refuses to participate in [[Dalinar\|Dalinar's]] alliance and demands that the [[Alethi\|Alethi]] turn [[Urithiru\|Urithiru]] over to him. Whether he has the power to back up his claim remains to be seen.
+### La vida en Ashyn y la Expulsión
 
-## History
-  Abandoning the <<Oathpact\|Oathpact>> with the other <<Herald\|Heralds>>
-### Life on Ashyn and the Expulsion
-Like most of the Heralds, Ishar was born on [[Ashyn\|Ashyn]] prior to mankind's arrival on [[Roshar\|Roshar]], over seven-thousand Rosharan years before the [[True Desolation\|True Desolation]]. He was either a king, scholar, or general.
-Ishar was the first to be tricked by Odium into experimenting with the Surges, that eventually left Ashyn uninhabitable and desolate outside of a few hospitable areas, and forced the population to flee to Roshar, and forcing those that remained on Ashyn into floating cities. He was also the first human on Ashyn to discover how to [[Worldhop\|worldhop]], enabling humanity to leave the planet when they needed to flee. He used these abilities to open a portal to Roshar, following the tones of the planet.
+Como la mayoría de los Heraldos, Ishar nació en [[Ashyn]] antes de la llegada de la humanidad a [[Roshar]], más de siete mil años rosharianos antes de la [[Verdadera Desolación]].[7][45] Fue rey, erudito o general.[46]
 
-### Herald of the Almighty
->“*Before he was Herald of Luck, they called him Binder of Gods.*”
-\-The Stormfather[5]
+Ishar fue el primero en ser engañado por Odium para experimentar con las potencias,[47][4] que, con el tiempo, dejaron Ashyn inhabitable y desolada fuera de unas pocas zonas habitables, y obligaron a la población a huir a Roshar,[2][22][4] forzando a los que permanecieron en Ashyn a vivir en ciudades flotantes.{book ref|tsm|2}}[48] También fue el primer humano de Ashyn en descubrir cómo [[Saltamundos\|saltar mundos]], lo que permitió a la humanidad abandonar el planeta cuando necesitaban huir.[49][50][22] He used these abilities to open a portal to Roshar, following the tones of the planet.[23][50]
 
+### Heraldo del Todopoderoso
 
-He, along with the rest of humanity, were granted modern-day [[Shinovar\|Shinovar]] as territory by the native [[Singer\|singer]] population. When relations with the singers broke down, due to humanity trying to push eastward for more fertile land, and the [[Fused\|Fused]] started to appear, Ishar, along with nine other people, was raised to a Herald by [[Honor\|Honor]], creating the [[Oathpact\|Oathpact]]. Ishar's part in the Oathpact was larger than that of the other Heralds, as he worked with Honor to design it and he would be the one to connect each Herald to Honor using his powers over [[Connection\|Connection]].
-The Oathpact demanded that to stop the [[Desolation\|Desolations]], the Heralds had to travel to [[Braize\|Braize]], the planet that collected souls, after each one ended. This led to them being tortured until at least one broke, sending them all -- and a Desolation -- back to Roshar. It was during one of those cycles that [[Surgebinder\|Surgebinders]] began appearing. Ishar was instrumental in transforming this scattered group into the [[Knights Radiant\|Knights Radiant]], although what precisely he used, other than threats of death and destruction upon those who wouldn't obey, is unknown. During that time, he also sought a way to preserve information between the Desolations.
+>“*Antes de ser el Heraldo de la Suerte, lo llamaban Vinculador de Dioses. *”
+>\- El Padre Tormenta[5]
 
->“*We defeat them each time, we drive them back to Braize. Then we follow… we follow….*”
-\-Ishar to Honor[54]
+Junto con el resto de la humanidad, la población nativa [[Cantor\|cantora]] le concedió el actual [[Shinovar]] como territorio. Cuando las relaciones con los cantores nativos de Roshar se rompieron, debido a que la humanidad trató de empujar hacia el este en busca de tierras más fértiles, y empezaron a aparecer los [[Fusionado\|Fusionados]], Ishar, junto con otras nueve personas, fue elevado a Heraldo por [[Honor]], creando el Juramento.[46][20] El papel de Ishar en el Juramento fue mayor que el de los otros Heraldos, ya que trabajó con Honor para diseñarlo y sería él quien conectaría a cada Heraldo con Honor usando sus poderes sobre la [[Conexión]].[5][51][27]
 
+El Juramento exigía que, para detener las [[Desolación\|Desolaciones]], los Heraldos tuvieran que viajar a [[Braize]], el planeta que recogía almas, después de que cada una terminara. Esto les llevó a ser torturados hasta que al menos uno se rompió, enviándolos a todos (y una Desolación) de vuelta a Roshar.[52][46] Fue durante uno de esos ciclos cuando empezaron a aparecer los [[Potenciador\|potenciadores]]. Ishar fue decisivo en la transformación de este grupo disperso en los [[Caballeros Radiantes]], aunque se desconoce qué utilizó precisamente, aparte de las amenazas de muerte y destrucción sobre aquellos que no obedecieran.[24] Durante ese tiempo, también buscó una forma de preservar la información entre las Desolaciones.[28]
 
-After around two thousand five hundred years, however, the Heralds had had enough of their endless torture and Ishar was worried that they would lose their nerve before the enemy did. When Ishar voiced these concerns to Honor, the Shard realized what immortality was doing to them and let them chose if they wanted to abandon the fight. After this Desolation in which only [[Taln\|Taln]] died in battle, Ishar suggested that one person may be enough to keep the following Desolations at bay. And so, the nine agreed to abandon the Oathpact, leaving Taln to suffer alone for over four and a half thousand years. This Desolation came to be known as the [[Last Desolation\|Last Desolation]], or Aharietiam.
+>“*Los derrotamos cada vez. Los expulsamos a Braize. Y después los seguimos… los seguimos y… *”
+>\- Ishar a Honor[53]
 
-### The Era of Solitude
->“*Tashi doesn't care much for what you do here. In fact, I'd pray that he doesn't reach your city, as I doubt you'd like the consequences.*”
-\-Nale[56]
+Después de unos dos mil quinientos años,[4] finalmente los Heraldos se hartaron de su interminable tortura e Ishar temía que perdieran los nervios antes que el enemigo. Cuando Ishar expresó estas preocupaciones a la Esquirla Honor, ésta se dio cuenta de lo que la inmortalidad les estaba haciendo y les dejó elegir si querían abandonar la lucha.[4][53] Tras esta Desolación en la que sólo [[Taln]] murió en la batalla, Ishar sugirió que una persona podría ser suficiente para mantener a raya las siguientes Desolaciones. Y así, los nueve acordaron abandonar el Juramento, dejando que Taln sufriera solo durante más de cuatro mil quinientos años.[54][53] Esta Desolación llegó a conocerse como la [[Última Desolación]], o Aharietiam.
 
+### La Era de la Soledad
 
-Ishar's activities after the Aharietiam are largely unknown. Some three thousand years before the True Desolation, Ishar met with an elderly [[Derethil\|Derethil]] and wrote down the story of the [[Wandersail\|Wandersail]] and tried to find the islands mentioned by Derethil. Some thousand years before the Desolation, Ishar took up the power of the [[Well of Control\|Well of Control]], which affected both Ishar’s sanity and the other Heralds. Using the Well of Control, he Connected to the land of Shinovar.
-At some point, he met with Nale and convinced him to hunt down and destroy all nascent [[Surgebinder\|Surgebinders]], believing that the return of the [[Knights Radiant\|Knights Radiant]] would unleash a new Desolation. He would begin to command the [[Honorbearers\|Honorbearers]] of Shinovar hoping to find replacement Heralds, though only [[Szeth\|Szeth]] would be acceptable to him. He would try to make an army of [[Spren\|spren]] brought to the [[Physical Realm\|Physical Realm]] and would make the most of the Honorbearers into Fused. This caused the spren to leave Shinovar During this time, he also insinuated himself into the politics of [[Tukar\|Tukar]] and became its leader, the god-priest, under the assumed identity of Tezim. As Tezim, he waged [[Eighty's War\|Eighty's War]] against [[Emul\|Emul]].
+>“*A Tashi no le preocupa mucho lo que hagan aquí. De hecho, yo en su lugar rezaría para que no venga a su ciudad, ya que dudo que le gustaran mucho las consecuencias. *”
+>\- Nale[55]
 
-### Lead-up to The True Desolation
-  One of the spren, a <<Cryptic\|Cryptic>>, Ishar has experimented on
-After the [[True Desolation\|True Desolation]] began near the end of 1173, [[Dalinar\|Dalinar]] contacted Tukar around the middle of Jes 1174, hoping for it to join the fledgling alliance. Ishar refused, and instead demanded ownership of [[Urithiru\|Urithiru]] and fealty from the newly refounded [[Knights Radiant\|Knights Radiant]]. He was denied. Shortly after, [[Nale\|Nale]] visited him again, hoping to gain more understanding as to why the [[Everstorm\|Everstorm]] still happened, despite his efforts. What they talked about is unknown, but Nale later decided to abandon mankind and side with the singers.
+Las actividades de Ishar después del Aharietiam son en gran parte desconocidas. Unos tres mil años antes de la Verdadera Desolación, Ishar se reunió con un anciano [[Derethil]] y escribió la historia del *[[Vela Errante]]* e intentó encontrar las islas que mencionaba.[56] Unos mil años antes de la Desolación, Ishar tomó el poder del [[Pozo de Control]], que afectó tanto a la cordura de Ishar como a la de los demás Heraldos. Usando el Pozo de Control, se conectó a la tierra de Shinovar.[17][35]
 
-  Map of the war in Emul
-#### Campaign in Emul
-During the [[Coalition of monarchs\|coalition of monarchs']] campaign in Emul in Vev 1175, Dalinar had a crew of [[Windrunners\|Windrunners]] fly himself, [[Szeth\|Szeth]], and [[Nightblood\|Nightblood]] to Ishar's camp in an attempt to learn more about his own [[Bondsmith\|Bondsmith]] abilities. While still in the air, Dalinar noted that he already had a [[Connection\|Connection]] to the Herald, allowing him to identify him on sight. Ishar accused Dalinar of being [[Odium\|Odium's]] champion, and refused his pleas for aid, though he did acknowledge that his "lies" were reasonable.
-He summoned his own [[Honorblade\|Honorblade]], which he claimed to have received from Szeth's father before he thanked Ishar for letting him die. Ishar attacked Dalinar, easily defeating the five Windrunners. As Dalinar opened a [[Perpendicularity\|perpendicularity]], Ishar approached him and created a Connection with Dalinar, meaning to steal his bond with the [[Stormfather\|Stormfather]] as well as Dalinar's Connection to Odium, in which he sensed Odium's and Dalinar's opposition to each other. At the last moment, Szeth used Nightblood to sever Ishar's new Connection and then collapse the perpendicularity, which Ishar had been holding open against Dalinar's will. Nightblood was then able to chip a piece from Ishar's Honorblade. Shocked by the damage to his Blade, Ishar opened his own perpendicularity, which the Stormfather was unable to sense, and fled into [[Shadesmar\|Shadesmar]] with his men. Once Ishar was gone, Dalinar heard the Herald's voice through the perpendicularity. Sounding much more sane, he informed Dalinar that he could be restored temporarily if a Radiant swore an oath near him. Ishar claimed to know a way of resetting the Oathpact, and asked Dalinar to meet him in Shinovar, before reverting to madness.
-Ishar had been experimenting on Radiant spren, somehow bringing their cognitive forms into the physical realm and measuring how long they were able to survive—usually mere seconds—and then performing autopsies. The Stormfather was extremely distraught at this revelation and called it an abomination.
+En algún momento, se reunió con Nale y le convenció para que diera caza y destruyera a todos los [[Caballeros Radiantes]] nacientes, creyendo que el regreso de los estos desataría una nueva Desolación.[57][58] Comenzaría a mandar a los [[Portador de Honor\|portadores de Honor]] de Shinovar con la esperanza de encontrar Heraldos de reemplazo, aunque sólo [[Szeth]] sería aceptable para él.[8][59] Intentaría hacer un ejército de [[Spren\|spren]] traídos al [[Reino Físico]] y convertiría a la mayoría de los Portadores de Honor en Fusionados.[35] Esto provocó que los spren abandonaran Shinovar[33]. Durante este tiempo, también se infiltró en la política de [[Tukar]] y se convirtió en su líder, el dios-sacerdote, bajo la supuesta identidad de Tezim.[5] Como Tezim, libró la Guerra de los Ochenta contra [[Emul]].[42]
 
-#### The Cleansing of Shinovar
-He first appeared to Szeth and [[Kaladin\|Kaladin]] on their first night in Shinovar and told them to go on a pilgrimage to the various monasteries across Shinovar.
-Ishar next encountered Szeth and Kaladin, who were traveling with [[Nale\|Nale]] on the day of the [[Contest of champions\|Contest of champions]], at the [[Bondsmith monastery\|Bondsmith monastery]]. He had Szeth fight all of the Fused Honorbearers all at once. During the fight, he ignored Kaladin who was trying to help Ishar overcome his insanity, and stop his plans with Szeth. Szeth would swear the Fifth Ideal near him, hoping for him to gain his sanity back due to the release of power on swearing, but it did not work as Ishar had placed protections against being healed by sworn Ideals. 
-He made Kaladin feel the darkness of the Heralds to explain what he had been enduring for the others. Kaladin managed to convince Ishar that he would feel better eventually and swore the Fifth Ideal of the Windrunners unexpectedly to Ishar, forcing the power of Odium out of Ishar.
-Ishar remade the Oathpact in order to protect the spren from [[Retribution\|Retribution]] at the request of the [[Wind\|Wind]] who had been pushing towards this. The Wind suggested that they create a place for their minds to go separate to their bodies, like the visions from the [[Stormfather\|Stormfather]]. Kaladin choose to become a Herald instead of Szeth to facilitate it with Jezrien no longer being around to fulfil his position. Ishar used his abilities to send the Heralds, including himself and Kaladin, to Braize.
-When Szeth awoke, he believed that Ishar had killed Kaladin, as Kaladin's body was left behind. Ishar, like the other Heralds, ended up in a vision where their minds were preserved while their souls were tortured on Braize.
+### Antes de la Verdadera Desolación
 
-## Relationships
+![[attachments/350px-Ishar's_Cryptic_by_Nozomi.png|Uno de los spren, un <<Críptico\|críptico>>, con el que Ishar había experimentado]] 
+Tras el comienzo de la [[Verdadera Desolación]] en torno al 1173, [[Dalinar]] cerca de la mitad del año Jes 1174, se puso en contacto con Tukar, esperando que se uniera a la incipiente alianza. Ishar se negó, y en su lugar exigió la propiedad de [[Urithiru]] y la lealtad de los recién refundados [[Caballeros Radiantes]]. Se le negó.[10] Poco después, [[Nale]] volvió a visitarlo, con la esperanza de comprender mejor por qué la [[Tormenta eterna\|tormenta eterna]] seguía produciéndose, a pesar de sus esfuerzos. Se desconoce de qué hablaron, pero Nale decidió más tarde abandonar a la humanidad y ponerse del lado de los cantores.[18]
+
+![[attachments/250px-Map_of_Eastern_Makabak.jpg|Mapa de la guerra en Emul]] 
+
+#### Campaña en Emul
+
+Durante la campaña de la [[Coalición de monarcas\|coalición de monarcas]] en Emul en Vev 1175, Dalinar hizo que una tripulación de [[Corredores del Viento]] les llevara a él, a [[Szeth]] y a [[Sangre Nocturna]] al campamento de Ishar en un intento de aprender más sobre sus propias habilidades de [[Forjador de Vínculos]]. Mientras estaba en el aire, Dalinar observó que ya tenía una [[Conexión]] con el Heraldo, lo que le permitía identificarlo a primera vista. Ishar acusó a Dalinar de ser el campeón de [[Odium]] y rechazó sus peticiones de ayuda, aunque reconoció que sus «mentiras» eran razonables.[4]
+
+Invocó su propia [[Hoja de Honor\|hoja de Honor]], que dijo haber recibido del padre de Szeth antes de agradecer a Ishar que le dejara morir. Ishar atacó a Dalinar, derrotando fácilmente a los cinco Corredores del Viento. Mientras Dalinar abría una [[Perpendicularidad\|perpendicularidad]], Ishar se acercó a él y creó una Conexión con Dalinar, con la intención de robar su vínculo con el [[Padre Tormenta]], así como la Conexión de Dalinar con Odium, en la que percibía la oposición de Odium y Dalinar entre sí.[4] En el último momento, Szeth utilizó a Sangre Nocturna para cortar la nueva Conexión de Ishar y, a continuación, colapsar la perpendicularidad, que Ishar había estado manteniendo abierta contra la voluntad de Dalinar. Sangre Nocturna pudo entonces arrancar un trozo de la hoja de Honor de Ishar. Sorprendido por el daño sufrido en su hoja, Ishar abrió su propia perpendicularidad, que el Padre Tormenta no pudo percibir, y huyó hacia [[Shadesmar]] con sus hombres. Una vez que Ishar se fue, Dalinar escuchó la voz del Heraldo a través de la perpendicularidad. Sonando mucho más cuerdo, informó a Dalinar de que podría recuperarse temporalmente si un Radiante hacía un juramento cerca de él. Ishar afirmó conocer una forma de restablecer el Juramento, y pidió a Dalinar que se reuniera con él en Shinovar, antes de volver a la locura.[4]
+
+Ishar había estado experimentando con los spren radiantes, trayendo de alguna manera sus formas cognitivas al reino físico y midiendo cuánto tiempo eran capaces de sobrevivir (normalmente unos segundos) y luego realizando autopsias. El Padre Tormenta se sintió extremadamente perturbado por esta revelación y la calificó de abominación.[4]
+
+#### La purga de Shinovar
+
+Se apareció por primera vez a Szeth y [[Kaladin]] en su primera noche en Shinovar y les dijo que fueran en peregrinación a los distintos monasterios de Shinovar.[11]
+
+La siguiente vez que Ishar se encontró con Szeth y Kaladin, que viajaban con [[Nale]] el día del [[Duelo de campeones\|duelo de campeones]], fue en el [[Monasterio del Forjador de Vínculos]].[2] Hizo que Szeth luchara contra todos los Fusionados portadores de Honor a la vez.[33] Durante la lucha, ignoró a Kaladin que intentaba ayudar a Ishar a superar su locura, y detener sus planes con Szeth.[39] Szeth juraría el Quinto Ideal cerca de él, con la esperanza de que recuperara la cordura debido a la liberación de poder al jurarlo,[2] pero no funcionó ya que Ishar había puesto protecciones para no ser curado por los Ideales jurados.
+
+Hizo que Kaladin sintiera la oscuridad de los Heraldos para explicar lo que había estado soportando por los demás.[40][60][61][62] Kaladin logró convencer a Ishar de que se sentiría mejor con el tiempo y juró el Quinto Ideal de los Corredores del Viento inesperadamente a Ishar, forzando al poder de Odium a salir de Ishar.[62][34]
+
+Ishar rehizo el Juramento para proteger a los spren de [[Represalia]] a petición de [[Viento]] que había estado presionando para ello.[26] Viento sugirió que crearan un lugar para que sus mentes fueran separadas de sus cuerpos, como las visiones del [[Padre Tormenta]]. Kaladin eligió convertirse en Heraldo en lugar de Szeth para que fuera posible, ya que Jezrien ya no estaba para desempeñar su cargo.[26] Ishar utilizó sus habilidades para enviar a los Heraldos, incluidos él mismo y Kaladin, a Braize.[63]
+
+Cuando Szeth despertó, creyó que Ishar había matado a Kaladin, ya que el cuerpo de éste había quedado atrás.[64] Ishar, como los otros Heraldos, acabó en una visión donde sus mentes fueron preservadas mientras sus almas eran torturadas en Braize.[65]
+
+## Relaciones
+
 ### Nale
-Ishar is greatly respected by Nale, who believes him to be the only one who hasn't succumbed to madness. It was likely at Ishar's suggestion that Nale began his crusade against [[Surgebinder\|Surgebinders]], and when the [[Everstorm\|Everstorm]] comes, Nale goes to Ishar for comfort and advice. Ishar believes that Nale is weak.
 
-### The Stormfather
-Ishar has a negative view of the Stormfather, cursing him at night.
+Ishar es muy respetado por Nale, que cree que es el único que no ha sucumbido a la locura. Probablemente fue por sugerencia de Ishar por lo que Nale comenzó su cruzada contra la [[Potenciación\|potenciación]], y cuando llega la [[Tormenta eterna\|tormenta eterna]], Nale acude a Ishar en busca de consuelo y consejo.[9] Ishar cree que Nale es débil.[33]
+
+### El Padre Tormenta
+
+Ishar tiene una opinión negativa del Padre Tormenta, maldiciéndolo por las noches.[5]
 
 ### Szeth
-Ishar spent decades grooming Szeth to become a Herald by talking to him since his youth.
 
-## Culture
-  Ishar's chapter capstone
-As one of the Heralds, Ishar is venerated throughout [[Roshar\|Roshar]]. In the [[Vorin\|Vorin]] tradition, he is known as **Ishi'Elin**, and associated with number 10 (Ishi), the [[Ten Essences\|Essence]] of Sinew, and the divine attributes of Pious and Guiding. He is often listed alongside [[Jezrien\|Jezrien]] and [[Kelek\|Kelek]] as one of the most important Heralds, and is even thought to be the leader of the Heralds in the west of the continent.
-"Ishi be praised" is a common phrase. However, unlike with most Heralds, Ishar's true name remained in use among the Vorins, with places like [[Ishar's Field\|Ishar's Field]], and the curse of "Ishar's soul". Names such as [[Ishal\|Ishal]], [[Ishnah\|Ishnah]] and [[Ishikk\|Ishikk]] are likely derived from his. 
-Unlike in the East, where Jezrien is placed as the most important, in the West Ishar is often considered the leader of the Heralds. In [[Makabak\|Makabaki]] nations, he's called **Tashi**, and is titled the God of Gods and the Binder of the World. The people of [[Tashikk\|Tashikk]] in particular -- which itself may be named after Tashi -- place him as equal, though opposed to [[Odium\|Odium]], or Nun Raylisi, and believe that as long as they stay in their homeland, Tashi protects them from evil. In [[Yeddaw\|Yeddaw]], the tenth of the traditional ten pancakes of the [[Weeping\|Weeping]] is dedicated to Tashi, and is imagined rather than actually made. [[Tashi's Light Orphanage\|Tashi's Light Orphanage]] is named after him, and "Tashi above" is a commonly-used phrase.
-Further west, in [[Shinovar\|Shinovar]], he's known as **Ishu-son-God**.
+Ishar pasó décadas preparando a Szeth para convertirse en un Heraldo hablando con él desde su juventud.[33]
 
-## Known Names and Titles
+## Cultura
 
-Herald of the Almighty
-Herald of Honor
-Herald of Luck
-Herald of Mysteries
-Herald of Oaths
-Herald of Wisdom
-Herald of Truth
-Binder of Gods
-Patron of the [[Bondsmiths\|Bondsmiths]]
-Creator of the [[Oathpact\|Oathpact]]
-Tezim the Great
-Herald of Heralds
-God of Gods
-Binder of the World
-The Voice
-Ishi'Elin
-Tashi
-Tezim
-Ishu-son-God
+![[attachments/Ishar.jpg|Imagen de inicio de capítulo de Ishar]] 
+Como uno de los Heraldos, Ishar es venerado en todo [[Roshar]]. En la tradición [[Vorin\|vorin]], se le conoce como Ishi'Elin, y se le asocia con el número 10 (Ishi), la [[Diez Esencias\|Esencia]] del Tendón y los atributos divinos de Piadoso y Guía.[66] A menudo se le incluye en la lista junto a [[Jezrien]] y [[Kelek]] como uno de los Heraldos más importantes,[67] e incluso se cree que es el líder de los Heraldos en el oeste del continente.[68]
 
-## Quotes
- 
->“*A warning, from Tezim the Great, last and first man, Herald of Heralds and bearer of the Oathpact. His grandness, immortality, and power be praised. Lift up your heads and hear, men of the east, of your God’s proclamation.*
-\-None are Radiant but him. His fury is ignited by your pitiful claims, and your unlawful capture of his holy city is an act of rebellion, depravity, and wickedness. Open your gates, men of the east, to his righteous soldiers and deliver unto him your spoils.
-Renounce your foolish claims and swear yourselves to him. The judgment of the final storm has come to destroy all men, and only his path will lead to deliverance. He deigns to send you this single mandate, and will not speak it again. Even this is far above what your carnal natures deserve.
+«Ishi sea loado» es una frase común.[69] Sin embargo, a diferencia de la mayoría de los Heraldos, el verdadero nombre de Ishar se mantuvo en uso entre los vorin, con lugares como el [[Campo de Ishar]], y la maldición «por el alma de Ishar».[70][71] Nombres como [[Ishal]], [[Ishnah]] e [[Ishikk]] son probablemente derivados del suyo.
 
+A diferencia de en el Este, donde se sitúa a Jezrien como el más importante, en el Oeste Ishar suele ser considerado el líder de los Heraldos.[55] En las naciones [[Makabaki]], se le llama **Tashi**, y se le titula el Dios de Dioses y el Encuadernador del Mundo.[72] El pueblo de [[Tashikk]] en particular (que a su vez puede llevar el nombre de Tashi) lo sitúa como igual, aunque opuesto a [[Odium]], o Nun Raylisi, y cree que mientras permanezcan en su tierra natal, Tashi les protege del mal.[44] En [[Yeddaw]], el décimo de los diez panes tradicionales del [[Llanto]] está dedicado a Tashi, y es imaginado en lugar de hecho.[73] El [[Orfanato Luz de Tashi\|orfanato Luz de Tashi]] lleva su nombre, y «por Tashi que está en lo alto» es una frase de uso común.[44][74]
 
-## Trivia
-Ishar is featured as one of the *[[Oathbringer\|Oathbringer]]* endpapers.
-The phrase "Ishar's soul" has so far only been used by [[Adolin Kholin\|Adolin Kholin]].
-Ishar's portrait used in the chapter arches is called the Priest by the [[Dragonsteel Entertainment\|Dragonsteel Entertainment]] staff.
+Más al oeste, en [[Shinovar]], se le conoce como **Ishu-hijo-Dios**.[9]
 
+## Nombres y títulos conocidos
 
-https://coppermind.net/wiki/Ishar
+- Heraldo del Todopoderoso
+
+- Heraldo de Honor[75]
+
+- Heraldo de la Suerte[1][5][69]
+
+- Heraldo de los Misterios[1][4]
+
+- Heraldo de los Juramentos[2]
+
+- Heraldo de la Sabiduría[3][17]
+
+- Heraldo de la Verdad[76]
+
+- Vinculador de Dioses[1][5]
+
+- Patrón de los [[Forjadores de Vínculos]]
+
+- Creador del [[Juramento]][1]{[76]
+
+- Tezim el Grande[10]
+
+- Heraldo de Heraldos[4]
+
+- Dios de Dioses[72]
+
+- Vinculador del Mundo[72]
+
+- La Voz
+
+- Ishi'Elin
+
+- Tashi[72]
+
+- Tezim[10]
+
+- Ishu-hijo-Dios[9][77]
+
+## Citas
+
+![[attachments/200px-Ishar_by_Caio_Santos.jpg|]] 
+
+>“*Una advertencia de Tezim el Grande, último y primer hombre, Heraldo de Heraldos y portador del Juramento. Loados sean su grandeza, su inmortalidad y su poder. Alzad las cabezas y escuchad, hombres del este, la proclamación de vuestro Dios. *
+>\- Nadie es Radiante salvo él. Vuestras lastimeras afirmaciones encienden su ira, y vuestra captura ilegal de su ciudad sagrada constituye un acto de rebelión, depravación y maldad. Abrid vuestras puertas, hombres del este, a sus rectos soldados y entregadle vuestros tesoros.
+Renunciad a vuestras necias afirmaciones y juradle lealtad. El juicio de la tormenta final ha llegado para destruir a toda la humanidad, y solo seguir su camino llevará a la salvación. Se ha dignado a enviaros este único mandato y no lo repetirá. Incluso esto está muy por encima de lo que merecen vuestras naturalezas carnales.
+
+## Curiosidades
+
+- Ishar aparece como uno de las sobrecubiertas de *[[Juramentada]]*.[12]
+
+- La frase «por el alma de Ishar» sólo ha sido utilizada hasta ahora por [[Adolin Kholin]].[71][78][79]
+
+- El retrato de Ishar que se utiliza en los arcos capitulares recibe el nombre de Sacerdote por el personal de [[Dragonsteel Entertainment]].[80]

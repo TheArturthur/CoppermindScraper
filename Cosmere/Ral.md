@@ -1,20 +1,18 @@
-|**Ral**|
+---
+url: "https://es.coppermind.net/wiki/Ral"
+---
+|**Ral **||
 |-|-|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Residencia **|[[Piedralar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“* Master Ral likes things you can use. Things to sit on, things to put clothes in. But I think I can make a good chair tomorrow, something that will make him proud.*”
-\- Tien[1]
+>“* Al maestro Ral le gustan las cosas que pueden utilizarse. Cosas para sentarse, o donde poner la ropa. Pero creo que podré hacer una buena silla mañana, algo que lo satisfaga. *”
+>\- Tien[1]
 
+**Ral** es un carpintero [[Ojos oscuros\|ojos oscuros]] de [[Piedralar]], en [[Alethkar]]. Tiene una tienda en la ciudad y emplea a varios aprendices.
 
-**Ral** is a [[Darkeyed\|darkeyed]] carpenter from [[Hearthstone\|Hearthstone]] in [[Alethkar\|Alethkar]]. He has a shop in the town and employs several apprentices.
+## Historia
 
-## History
-Ral learned carpentry from his father, whom he succeeded as the town's carpenter in 1166. He eventually hired two apprentices, and in the second year of citylord [[Roshone\|Roshone's]] governance, Ral hired [[Tien\|Tien]] as well--likely in an act of aid to [[Lirin\|Lirin's]] family, as Ral had little need of additional help. Later that year, he expressed disappointment in Tien's poor productivity, as the young boy would often get distracted with projects which did not prove useful or profitable.
-
-
-
-https://coppermind.net/wiki/Ral
+Ral aprendió carpintería de su padre, a quien sucedió como carpintero del pueblo en 1166.[2] Con el tiempo contrató a dos aprendices, y en el segundo año de gobierno del consistor [[Roshone]], Ral contrató también a [[Tien]], probablemente en un acto de ayuda a la familia de [[Lirin]], ya que Ral tenía poca necesidad de ayuda adicional.[3][1] Más tarde, ese mismo año, expresó su decepción por la escasa productividad de Tien, ya que el joven se distraía a menudo con proyectos que no resultaban útiles ni rentables.[1]

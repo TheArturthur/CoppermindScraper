@@ -1,108 +1,101 @@
-|**Hesina**|
+---
+url: "https://es.coppermind.net/wiki/Hesina"
+---
+|**Hesina **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Lirin\|Lirin]]|
-|**Children**|[[Kaladin\|Kaladin]], [[Tien\|Tien]], [[Oroden\|Oroden]]|
-|**Relatives**|[[Aesudan\|Aesudan]], [[Gavinor\|Gavinor]]|
-|**Ancestors**|Grandfather|
-|**Born**|1133|
-|**Residence**|[[Hearthstone\|Hearthstone]] , [[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Hesina_portrait.png]]||
+|**Familia **||
+|**Cónyuge **|[[Lirin]]|
+|**Hijos **|[[Kaladin]], [[Tien]], [[Oroden]]|
+|**Parientes **|[[Aesudan]],[2] [[Gavinor]]|
+|**Ancestros **|Abuelo[1]|
+|**Nacido en **|1133[3]|
+|**Residencia **|[[Piedralar]]🐱︎ (antiguamente), [[Urithiru]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Hesina** is a female [[Darkeyes\|darkeyed]] [[Alethi\|Alethi]] of the second [[Nahn\|nahn]] on [[Roshar\|Roshar]]. She lives in [[Urithiru\|Urithiru]] with her husband, [[Lirin\|Lirin]] and her youngest son, [[Oroden\|Oroden]]. She is also the mother of [[Kaladin\|Kaladin]] and [[Tien\|Tien]].
-Hesina used to live in a home built on the outskirts of [[Hearthstone\|Hearthstone]], larger than the normal household building due to the inclusion of her husband's surgery room. She now lives in Urithiru, near the other former residents of Hearthstone.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Hesina** es una mujer [[Ojos oscuros\|ojos oscuros]] [[Alezi\|alezi]] del segundo [[Nahn\|nahn]][4] en [[Roshar]]. Vive en [[Piedralar]] con su marido, [[Lirin]]  y su hijo menor, [[Oroden]].[3] También es la madre de [[Kaladin]] y [[Tien]].[5]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+La casa de Hesina está construida a las afueras de Piedralar y es más grande que las casas familiares normales debido a la inclusión de la sala de operaciones de su marido.[4]
 
-1. [[#Beliefs]] 
+## Apariencia y personalidad
 
+![[attachments/300px-Hesina_and_Oroden_by_Shuravf.jpg|Sosteniendo a <<Oroden\|Oroden>>]] 
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Hesina es una bella mujer ojos oscuros, con labios carnosos, rostro estrecho y barbilla pronunciada.[5] Es alta y mide varios dedos más que de su marido[6][7] Tiene el pelo oscuro, que suele llevar en una coleta y envuelto en un pañuelo.[6] Hesina suele llevar ropa marrón, a veces con un toque de color.[6][8]Durante los meses más fríos, lleva un gorro de punto sobre el pañuelo y un largo abrigo marrón para abrigarse.[6] Como muchas mujeres [[Ojos oscuros\|ojos oscuros]],[9] cubre su [[Mano segura\|mano segura]] con un guante, ya que es más práctico.[10]
 
-3. [[#The Butcher]] 
-3. [[#Torment of the Family]] 
-3. [[#The Weeping of 1168]] 
-3. [[#True Desolation]] 
+Hesina es ingeniosa y de lengua afilada.[6] Es de mente abierta[11] y desea que sus hijos tengan la posibilidad de elegir sus futuras [[Llamada\|Llamadas]].[11] Es una oradora elocuente y espera lo mismo de sus hijos.[6] A diferencia de las demás madres de la Piedralar, Hesina rara vez reprende a sus hijos por comportamientos extraños y a veces se une a ellos[11]  Le gusta trabajar en la ciudad, limpiando edificios y retirando [[Crem\|crem]], ya que le resulta una forma útil de despejarse.[6]
 
+### Creencias
 
-4 Relationships. [[#Relationships]] 
+>“*Los spren aparecen cuando algo cambia: cuando aparece el miedo, o cuando empieza a llover. Son el corazón del cambio, y por tanto el corazón de todas las cosas.. *”
+>\- Hesina[12]
 
-4. [[#Hesina.27s Parents]] 
-4. [[#Lirin]] 
-4. [[#Kaladin]] 
+Hesina sigue la religión [[Vorin\|vorin]] y es más religiosa que su marido.[12] Tiene fe en el poder las [[Glifoguarda\|glifoguardas]], quemándolas a menudo por su familia o dándoselas a sus hijos.[12] Tiene preferencia por los glifos simples y sencillos.[13]
 
+Hesina cree que todas las cosas, a excepción de las personas, tienen un [[Spren\|spren]] viviendo dentro de ellas.[8] Cuando se consumen objetos como la comida, los spren de su interior se liberan para volver a su hogar.[8] Las personas, por el contrario, tienen almas en lugar de spren; sin embargo, Hesina cree que pequeños spren pueden residir en partes del cuerpo.[8] Un pensamiento similar tiene [[Syl]], cuando discute los géneros de las armas de Kaladin con él.[3]
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+Aunque no es cirujana como su marido, Hesina ayuda ocasionalmente a Lirin en sus operaciones. Su papel en el trabajo de su marido disminuye a medida que Lirin contrata aprendices, primero Kaladin y luego [[Mara (Roshar)\|Mara]]; sin embargo, Hesina asiste ocasionalmente si se necesitan varios ayudantes.[14][7]
 
-## Appearance and Personality
-  Holding <<Oroden\|Oroden>>
-For more images, see [[Hesina/Gallery\|/Gallery]].
-Hesina is a pretty darkeyed woman, with full lips, a narrow face and a bold chin. She is tall and stands several fingers above her husband. She has dark hair that is usually in a tail and wrapped in a kerchief. Hesina often wears brown clothing, sometimes with a hint of color. During the colder months, she wears a knitted hat over her kerchief and a long brown coat to keep warm. Like many [[Darkeyed\|darkeyed]] women, she covers her [[Safehand\|safehand]] with a glove as it is more practical.
-Hesina is quick witted and sharp tongued. She is open minded and wishes for her children to have a choice over their future [[Calling\|Callings]]. She is an eloquent speaker and expects the same of her children. Unlike the other mothers in Hearthstone, Hesina rarely chastises her sons for odd behaviour and sometimes joins them.  She enjoys working around the town, cleaning buildings and removing [[Crem\|crem]], as she finds it a useful way to clear her head.
+Hesina sabe leer y escribir en la [[Escritura femenina\|escritura femenina]] alezi. Es la única mujer ojos oscuros en Piedralar que sabe leer, aunque esta habilidad no es rara entre las mujeres ojos oscuros de mayor rango.[15]
 
-### Beliefs
->“*Spren appear when something changes—when fear appears, or when it begins to rain. They are the heart of change, and therefore the heart of all things.*”
-\-Hesina[13]
+## Historia
 
+Aunque se desconoce su parentesco exacto y su lugar de nacimiento, al menos uno de los padres de Hesina no era un ojos oscuros.[16] Cuando tenía diecisiete años, vivía con su familia en [[Tomat]], donde su padre era era un empresario privilegiado y pudo intimidar al señor de la ciudad para que siguiera sus deseos. [1] Tras conocer a [[Lirin]], Hesina se alejó de su familia para vivir en Piedralar, y formó una familia, lo que supuso un descenso de su estatus social.[15][17] Dos años después del nacimiento de su primer hijo, [[Kaladin]], Hesina fue bendecida con el nacimiento de su segundo hijo, [[Tien]].[4] Hay una gran diferencia de edad de dieciocho años entre Tien y su tercer hijo, [[Oroden]].[4][3]
 
-Hesina follows the [[Vorin\|Vorin]] religion and is more religious that her husband. She has faith in the power of [[Glyphward\|glyphwards]], often burning them for her family or giving them to her sons. She has a preference for simple and straightforward glyphs.
-Hesina believes that all things, with the exception of people, have a [[Spren\|spren]] living within them. When objects such as food are consumed, the spren within them are freed to return to their home. People, by contrast, have souls instead of spren, however, Hesina believes that small spren can reside in parts of the body. A similar thought is echoed by [[Syl\|Syl]], when she discusses the genders of Kaladin's weapons with him.
+![[attachments/150px-Lirin_and_hesina.jpg|Lirin y Hesina]] 
+Debido a sus estrechos lazos con el brillante señor local, Hesina y su marido esperaban asegurar una alianza entre las dos familias a través del matrimonio.[6] Cuando el Brillante Señor [[Wistiow]] cayó gravemente enfermo, haciendo improbable la unión, Hesina y su marido conspiraron para robar una importante cantidad de riqueza al Brillante Señor para asegurar el pasaje de su hijo para continuar sus estudios en [[Kharbranth]].[8]La familia afirmó que los [[Esferas\|broams de diamante]][4] habían sido legados a Lirin por Wistiow en su lecho de muerte, afirmación que apoyaron con documentación falsificada.[6] A pesar de sus esfuerzos por legitimar el acuerdo, los rumores de robo persistieron entre los demás habitantes de la ciudad.
 
-## Attributes and Abilities
-While not a surgeon like her husband, Hesina will occasionally assist Lirin with his surgeries. Her role in her husband's work diminishes as Lirin takes on apprentices, first Kaladin, then [[Mara (Roshar)\|Mara]]--however, Hesina occasionally assists if multiple helpers are required.
-Hesina is able to both read and write in the Alethi [[Women's script\|women's script]]. She is the only darkeyed woman in Hearthstone who is able to read, though this skill isn't uncommon among higher ranking darkeyed women.
+### El carnicero
 
-## History
-Although her exact parentage and place of birth are unknown, at least one of Hesina's parents was not a darkeyes. By the time Hesina was seventeen, they lived in [[Tomat\|Tomat]], where Hesina's father was a privileged business owner and was able to bully the citylord into following his wishes. After meeting [[Lirin\|Lirin]], Hesina moved away from her family to live in Hearthstone and started a family, leading to a drop in her social status. Two years after the birth of her first son, [[Kaladin\|Kaladin]], Hesina was blessed with the birth of her second child, [[Tien\|Tien]]. There is a large age gap of eighteen years between Tien and her third child, [[Oroden\|Oroden]].
+Tras su muerte, Wistiow fue reemplazado por el Brillante Señor [[Roshone]] como Señor de Piedralar.[6] El día de su llegada, Hesina fue encontrada por Kaladin, limpiando y trabajando en el ayuntamiento. Frustrado por los cotilleos de la gente del pueblo, Kaladin habló con su madre sobre los rumores que rodeaban a su familia y sobre su lugar en la ciudad. Mientras hablaban, Hesina admitió que esperaba que Kaladin pudiera casarse con [[Laral]], la hija del Brillante Señor Wistiow.  La llegada de Roshone apartó a Hesina de su trabajo, ya que el pueblo se reunió para saludar a su nuevo Señor. Junto a su segundo hijo, Tien, que había guardado sitio para la familia en la plaza de la ciudad, Hesina y su familia esperaron para saludar al nuevo señor de la ciudad. La llegada de Roshone no auguraba nada bueno para la familia, ya que el Brillante Señor mostró una inmediata antipatía por su marido, a pesar de los intentos de Lirin por darle la bienvenida a Piedralar.[6]
 
-  Lirin and Hesina
-Due to their close ties to the local Brightlord, Hesina and her husband had hoped to secure an allegiance between the two families through marriage. When Brightlord [[Wistiow\|Wistiow]] fell gravely ill, making the likelihood of the union improbable, Hesina and her husband conspired to steal a significant amount of wealth from the Brightlord to secure passage for their son to continue his studies in [[Kharbranth\|Kharbranth]]. The family claimed that the [[/wiki/Spheres#currency]] had been bequeathed to Lirin by Wistiow on his deathbed, a claim that they supported with forged documentation.  Despite their best efforts to legitimize the agreement, rumors of theft persisted amongst the other townsfolk.
+### Tormento de la familia
 
-### The Butcher
-After his death, Wistiow was replaced by Brightord [[Toralin Roshone\|Toralin Roshone]] as the lord of Hearthstone. On the day of his arrival, Hesina was found by Kaladin, cleaning and working at the town hall. Frustrated with the gossiping townsfolk, Kaladin spoke to his mother about the rumors surrounding their family as well as his place within the town. While talking, Hesina admitted that she had hoped for Kaladin to be able to marry [[Laral\|Laral]], the daughter of Brightlord Wistiow. The arrival of Roshone pulled Hesina away from her work, as the town gathered to greet the new Brightlord. Joining her second son Tien, who had saved places for the family in the town square, Hesina and her family waited to greet the new citylord.  Roshone's arrival did not bode well for the family, with the Brightlord taking an immediate disliking towards her husband, despite Lirin's attempts to welcome him to Hearthstone.
+Roshone, consciente de las esferas heredadas y de la posibilidad de su obtención ilegítima, exigió su devolución, a lo que Lirin se negó.  Roshone siguió alimentando los rumores de que las esferas habían sido robadas y el acuerdo falsificado, a la vez que conducía a la familia hacia la indigencia.[8] A pesar de sus esfuerzos, Hesina y su familia no sufrieron tanto como Roshone suponía, ya que la gente del pueblo continuó donando a la familia en secreto, dejando comida por la ciudad para que Hesina la encontrara.[8] Cuando las posibilidades de trabajo para Hesina se agotaron debido a la intromisión de Roshone, Lirin se reunió con el Brillante Señor para discutir las esferas en disputa y la situación de la familia. En un intento de ocultar la reunión entre Lirin y Roshone, Hesina reclutó a sus hijos para que la ayudaran con las tareas domésticas, con la esperanza de mantenerlos distraídos y ocupados. Al final, su plan no tuvo éxito, y Kaladin escapó de sus obligaciones, uniéndose a su padre en la reunión de Lirin con Roshone. Tras la reunión, Kaladin descubrió los planes de su padre para engañar a Roshone, así como la verdad que había detrás de la adquisición de la riqueza de Wistiow. Kaladin se sorprendió no sólo al saber que los rumores de que las esferas habían sido robadas eran ciertos, sino también que su madre había participado en su robo.[8]
 
-### Torment of the Family
-Roshone, aware of the inherited spheres and the possibility of their illegitimate procurement, demanded their return, of which Lirin refused. Roshone continued to fuel the rumors that the spheres had been stolen and the agreement forged, whilst also driving the family towards destitution. Despite his best efforts, Hesina and her family did not suffer as much as Roshone assumed, as the townsfolk continued donating to the family in secret, leaving food around the town for Hesina to find. When the possibilities of work for Hesina dried up due to Roshone's meddling, Lirin met with the Brightlord to discuss the disputed spheres and the family's situation. In an attempt to hide the meeting between Lirin and Roshone, Hesina recruited her sons to help her with housework, hoping to keeping them distracted and occupied. Ultimately, her plan was unsuccessful, and Kaladin escaped his duties, joining his father in Lirin's meeting with Roshone. After the meeting, Kaladin discovered his father's plans to deceive Roshone, as well as the truth behind the acquisition of Wistiow's wealth. Kaladin was shocked not only to learn that the rumors that the spheres were stolen were true, but also that his mother had taken part in their theft.
-Following the death of Roshone's son [[Rillir\|Rillir]], the family fell further towards poverty and Hesina and her husband began to slowly spend the stolen spheres. This was done deliberately; while the family indeed struggled, the spheres were spent, not because it was required, but instead as a way to deceive Roshone and deflect his attention.
+Tras la muerte de [[Rillir]], el hijo de Roshone, la familia cayó aún más en la pobreza y Hesina y su marido comenzaron a gastar lentamente las esferas robadas. Esto se hizo de forma deliberada; mientras la familia pasaba apuros, las esferas se gastaban, no porque fuera necesario, sino como una forma de engañar a Roshone y desviar su atención.[11]
 
-  Watching the <<Weeping\|Weeping>> with her sons
-### The Weeping of 1168
-Despite their attempts to curb Roshone's anger, Hesina and her husband were ultimately unsuccessful. After spending time with her sons in the rain, Hesina and her family joined the townsfolk of Hearthstone to welcome Highmarshal [[Amaram\|Amaram]]--a general for the Highprince and cousin of Roshone. Amaram, who had gone to Hearthstone to visit his cousin, used his visit as a recruitment opportunity for the princedom's army. After only six men volunteered, Amaram began conscripting men from the village, including Hesina's son Tien. Unlike his father and brother, Tien wasn't exempt from conscription on the basis of his duties, a fact that Roshone exploited, impressing the boy as retribution for Lirin's inability to save his own son's life. Kaladin, unable to let his brother face the battlefield alone, volunteered to join, promising his parents that he would keep his younger sibling safe from harm.
-Less than four months later, Tien was killed. After his death, Hesina received a short message from Kaladin, informing them of his brother's death and that he would not be returning to Hearthstone. They did not send him a reply. Years later, after Kaladin was sold into slavery, Hesina and Lirin received word that he had also been killed. Roshone's guilt over what he had done lessened his hostility towards Hesina and her husband, with life quieting down somewhat after the departure of their children.
+![[attachments/200px-Weeping_by_Marie_Seeberger.jpg|Observando <<El Llanto\|el Llanto>> con sus hijos]] 
 
-### True Desolation
-After the coming of the [[Everstorm\|Everstorm]], Hesina was reunited with Kaladin when he returned to Hearthstone. After arriving at the battered manor, Kaladin located his mother and father in the parlor, tending to those who were wounded by the Everstorm. While her husband argued with Roshone's guards, Hesina saw to her son, feeding him and filling him in on their family's situation. Later, after he spoke privately with Roshone and Laral, Hesina introduced Kaladin to his younger brother, [[Oroden\|Oroden]]. When Kaladin departed to track down the transformed [[Parshmen\|parshmen]], Hesina stayed behind with her husband in Hearthstone to aid the townsfolk and care for her son Oroden.
-Singer armies invaded Hearthstone shortly afterwards, and Lirin began working as a surgeon under their command, checking refugees for disease. Hesina assisted him, and the town was overseen by [[Abiajan\|Abiajan]]. Kaladin visited on occasion, and kept his family updated on his life. It was during these visits that Hesina and Lirin were introduced to [[Sylphrena\|Sylphrena]]. When [[Dieno\|The Mink]] came to Hearthstone, Hesina helped him hide until Kaladin arrived to speak to him. The people of Hearthstone were then relocated to [[Urithiru\|Urithiru]], flown to the [[Shattered Plains\|Shattered Plains]] on the [[Fourth Bridge\|Fourth Bridge]].
-In Urithiru, Hesina helped with the rehabilitation of Kaladin's battle shock patients, and met some of her son's friends such as [[Teft\|Teft]] and [[Rlain\|Rlain]]. When the tower was [[Occupation of Urithiru\|occupied by the Fused]], Hesina delivered supplies to the people of Hearthstone. After Kaladin killed a singer, Lirin and Hesina were to be executed, but [[Venli\|Venli]] managed to prevent this. Instead, the two were assigned to care for the comatose Radiants.
-Rlain brought Hesina maps of the tower that he had stolen, and they tried to find a way to use them to help Kaladin. [[Dabbid\|Dabbid]] informed them that Kaladin was dying of his injuries following a fight with [[Lezian\|The Pursuer]], and Hesina suggested that she treat his wounds, as Lirin would not do so unless Kaladin surrendered himself to the [[Fused\|Fused]]. This did not end up being necessary. Hesina and Lirin argued about Kaladin's resistance against the occupation, and she convinced him to see all the good in what Kaladin was doing. Hesina, Lirin and Oroden were then tied up in the infirmary by [[Moash\|Moash]] as part of a trap for Kaladin and Teft.
-In the aftermath of Teft's death, Hesina explained the situation to Rlain and Dabbid, and took over leading the triage. She joined in the fighting in the atrium of Urithiru, which lasted until Kaladin returned.
-Hesina and her sons spent the morning together in peace after Teft's funeral, and Hesina still mothered Kaladin, though she was beginning to accept that he was no longer a child. Hesina told Syl embarrassing stories from Kaladin's childhood. Lirin returned from a meeting with [[Dalinar\|Dalinar]], and Kaladin said his goodbyes to his parents before setting off for [[Shinovar\|Shinovar]].
+### El Llanto de 1168
 
-## Relationships
-### Hesina's Parents
-One of Hesina's parents is not [[Darkeyed\|darkeyed]], and since Hesina describes her father as "stubborn as a lighteyes" rather than actually lighteyed, it is likely that this refers to her mother. They are of a higher social standing than their daughter.
-The initial meeting between Lirin and Hesina's parents goes quite poorly. Hesina's parents are rarely mentioned, particularly around her children. However, she is still in contact with them, and when the family falls on tough times after the arrival of Roshone, Hesina's parents offer aid to the family. During the [[True Desolation\|True Desolation]], Hesina worries about her father and checks scout maps of [[Tomat\|Tomat]] to make sure he is still alive.
+A pesar de sus intentos por frenar la ira de Roshone, Hesina y su marido no tuvieron éxito. Después de pasar un rato con sus hijos bajo la lluvia, Hesina y su familia se unieron a los habitantes de Piedralar para dar la bienvenida al alto mariscal [[Amaram]], un general del Alto Príncipe y primo de Roshone. Amaram, que había ido a Piedralar a visitar a su primo, utilizó su visita como una oportunidad de reclutamiento para el ejército del principado. Después de que sólo seis hombres se ofrecieran como voluntarios, Amaram comenzó a reclutar hombres de la aldea, incluido el hijo de Hesina, Tien. A diferencia de su padre y de su hermano, Tien no estaba exento del reclutamiento por sus deberes, un hecho que Roshone aprovechó, forzando el reclutamiento del muchacho como venganza por la incapacidad de Lirin de salvar la vida de su hijo. Kaladin, incapaz de dejar que su hermano se enfrentara solo al campo de batalla, se alistó como voluntario, prometiendo a sus padres que mantendría a su hermano menor a salvo de cualquier daño.[11]
 
-  Hesina and her family
+Menos de cuatro meses después, Tien fue asesinado.[18] Tras su muerte, Hesina recibió un breve mensaje de Kaladin, informándoles de la muerte de su hermano y de que no volvería a Piedralar. No le enviaron respuesta.[19] Años más tarde, después de que Kaladin fuera vendido como esclavo, Hesina y Lirin recibieron la noticia de que también había sido asesinado.[7] La culpa de Roshone por lo que había hecho disminuyó su hostilidad hacia Hesina y su marido, y la vida se calmó un poco tras la partida de sus hijos.[7]
+
+### Tras la tormenta eterna
+
+Tras la llegada de la [[Tormenta eterna\|tormenta eterna]], Hesina se reunió con Kaladin cuando éste regresó a Piedralar. Tras llegar a la maltrecha mansión, Kaladin localizó a su madre y a su padre en el salón, atendiendo a los heridos por la tormenta eterna. Mientras su marido discutía con los guardias de Roshone, Hesina se ocupó de su hijo, alimentándolo y poniéndolo al corriente de la situación de su familia. Más tarde, tras hablar en privado con Roshone y Laral, Hesina presentó a Kaladin a su hermano menor, [[Oroden]]. Cuando Kaladin partió en busca de los [[Parshmenios\|parshmenios]], transformados, Hesina se quedó con su marido en Piedralar para ayudar a la gente del pueblo y cuidar de su hijo Oroden.[7][3]
+
+## Relaciones
+
+### Padres de Hesina
+
+Uno de los padres de Hesina no es [[Ojos oscuros\|ojos oscuros]][16], y dado que Hesina describe a su padre como "cabezota como un ojos claros" y no como un verdadero ojos claros, es probable que esto se refiera a su madre.Son de una posición social más alta que su hija.[17] 
+El encuentro inicial entre Lirin y los padres de Hesina no fue muy bueno.[6] Los padres de Hesina apenas se mencionan, sobre todo delante de sus hijos. Sin embargo, Hesina sigue en contacto con ellos y cuando la familia pasa por momentos difíciles tras la llegada de Roshone, los padres de Hesina ofrecen ayudarles.[11]
+
+![[attachments/350px-Stormblessed_Family_by_Elisgardor.jpg|Hesina y su familia]] 
+
 ### Lirin
-Hesina and Lirin meet and fall in love during his travels, after which Hesina moves with Lirin to Hearthstone. They have a loving relationship, though they don't see eye to eye over Kaladin's study habits when he is young or over religion. Later, they disagree sharply over Kaladin's actions as a Knight Radiant, with Hesina trying to persuade Lirin to accept their son's decision to fight rather than to be a surgeon.
+
+Hesina y Lirin se conocieron y se enamoraron durante los viajes de él, tras lo cual Hesina se trasladó con Lirin a Piedralar.[15] Tienen una relación afectiva, aunque no coinciden en los hábitos de estudio de Kaladin cuando es joven[4] o sobre la religión.[12] Más adelante, discrepan fuertemente sobre las acciones de Kaladin como Caballero Radiante, siendo Hesina la que intenta persuadir a Lirin para que acepte la decisión de su hijo de luchar en vez de ser cirujano.[1]
 
 ### Kaladin
-Hesina and her husband hope that one day their son Kaladin would be able to marry Laral, the daughter of the Brightlord Wistiow. During his earlier years, his parents often encourage both Kaladin and his brother to play with Laral to help strengthen the bond between the two families. Hesina often banters with her son, Kaladin, who inherits her tendency towards clever wordplay.
-As a child, Kaladin remembers his parents being at odds with each other over the importance of his commitment to study. While his father wishes for him to focus on his future and the chance to study and learn in Kharbranth, his mother wishes for him to be able to enjoy his childhood. Whether due to or despite these disagreements, Kaladin is granted two hours a day by his father where he is not required to study. After the arrival of Roshone, Kaladin's parents try and get him to Kharbranth earlier than normally allowed, writing to the surgeons and requesting for their son to take the entry tests early. Their request is denied.
-When they are reunited, Kaladin finds that his mother still treats him like a child despite their many years apart. She is delighted to find out that her son is a Knight Radiant.
 
-## Trivia
-She was originally named Hessica, but this was changed before the release of *[[The Way of Kings\|The Way of Kings]]* to better align with Alethi naming conventions. Brandon sometimes still writes her name as Hessica in drafts.
+Hesina y su marido tenían la esperanza de que algún día su hijo Kaladin pudiera casarse con Laral, la hija del Señor Brillante Wistiow.[4] Durante sus primeros años, sus padres habían animado a menudo tanto a Kaladin como a su hermano a jugar con Laral para ayudar a fortalecer los lazos entre las dos familias.[6] Hesina bromea a menudo con su hijo Kaladin, que ha heredado su tendencia a los juegos de palabras inteligentes.[6]
 
+De niño, Kaladin recuerda que sus padres estaban en desacuerdo sobre la importancia de su compromiso con los estudios. Mientras que su padre deseaba que se centrara en su futuro y en la posibilidad de estudiar y aprender en Kharbranth, su madre deseaba que pudiera disfrutar de su infancia. Ya sea debido a estos desacuerdos o a pesar de ellos, su padre le concede dos horas al día en las que no está obligado a estudiar.[4] Tras la llegada de Roshone, los padres de Kaladin intentan que llegue a Kharbranth antes de lo que normalmente se permite, escribiendo a los cirujanos y solicitando que su hijo se presente a las pruebas de ingreso antes de tiempo. Su petición es denegada.[15]
 
-https://coppermind.net/wiki/Hesina
+Cuando se reencuentran, Kaladin descubre que su madre sigue tratándolo como a un niño a pesar de los muchos años que llevan separados.[7]  Está encantada de saber que su hijo es un Caballero Radiante.[3]
+
+## Curiosidades
+
+- Originalmente se llamaba Hessica, pero se cambió antes de la publicación de *[[El camino de los reyes]]* para adaptarse mejor a las convenciones de nombres alezi. Brandon a veces sigue escribiendo su nombre como Hessica en los borradores.[20]

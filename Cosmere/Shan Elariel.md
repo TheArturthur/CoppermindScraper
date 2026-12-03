@@ -1,68 +1,57 @@
-|**Shan Elariel**|
+---
+url: "https://es.coppermind.net/wiki/Shan_Elariel"
+---
+|**Shan Elariel **||
 |-|-|
-||
-|**[[House Elariel\|House Elariel]]**|
-|**Relatives**|[[Idren Seeris\|Idren Seeris]], |
-|**Died**|c. 1022 [[Final Empire\|FE]]|
-|**Abilities**|[[Allomancy\|Mistborn]]|
-|**Groups**||
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|![[attachments/200px-Shan_Elariel_by_Egilde_Art.jpeg]]||
+|**[[House Elariel]] **||
+|**Parientes **|[[Idren Seeris]][1]|
+|**Fallecido **|c. 1022 [[Imperio Final\|IF]][1]|
+|**Capacidades **|[[Alomancia\|Nacido de la bruma]]|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
-**Shan Elariel** is a [[Noble\|noble]] of [[House Elariel\|House Elariel]] on [[Scadrial\|Scadrial]]. She is a [[Allomancy\|Mistborn]] and the former fianceé of [[Elend Venture\|Elend Venture]]. She is also a member of the .
+**Shan Elariel** es una [[Noble\|noble]] de la [[Casa Elariel]] en [[Scadrial]].[2] Es una [[Alomancia\|nacida de la bruma]][1] y la antigua prometida de [[Elend Venture]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+![[attachments/300px-Shan_Elariel_by_Hayley_Lazo.jpg|]] 
 
-3. [[#Gilded Few]] 
-3. [[#Failed Engagement to Elend]] 
-3. [[#Holding Court]] 
-3. [[#Assassination Plot and Death]] 
+>“*Si crees que cualquier otro noble importante te prestará atención alguna vez, estás muy equivocada. A Elend le gusta escandalizar a la corte... así que, naturalmente, eligió para hacerlo a la mujer más pueblerina y simple que pudo hallar. Aprovecha esta oportunidad: no encontrarás a otro pronto. *”
+>\- Shan, a "Valette"[3]
 
+Shan es alta y llamativa, con un pelo largo y oscuro de color castaño.[2][3] Tiene unos ojos oscuros y expresivos y una figura atractiva.[2][3] Su aspecto es generalmente inmaculado, y lleva vestidos y joyas finas.[2][3] Cuando lucha como nacida de la bruma, se echa el pelo hacia atrás y lleva pantalones y camisa negros, junto con una [[Capa de brumas\|capa de brumas]].[1]
 
-4 Notes. [[#Notes]] 
+Shan es inteligente y excepcionalmente segura de sí misma.[2][3] Está acostumbrada a salirse con la suya en todo momento, en parte debido a su habilidad para [[Latón\|aplacar]] a los que la rodean.[2]{{book ref|mb1|19} Como miembro de una gran casa, se considera superior a la mayoría de la gente, incluso a otros nobles. Mantiene una actitud denigrante hacia aquellos que considera por debajo de su posición, amenazándolos e insultándolos abierta y tranquilamente.[2][4] A pesar de que muchos en la corte la temen, Elend la considera "inofensiva".[5] [[Vin]] cree que personifica a la mujer ideal entre la élite de [[Luthadel]].[3]
 
+## Atributos y habilidades
 
-## Appearance and Personality
- 
-For more images, see [[Shan Elariel/Gallery\|/Gallery]].
->“*If you think any other important nobleman will ever pay any attention to you, then you are mistaken. Elend likes to shock the court—and so, naturally, he chose to do so with the most homely and lumpish woman he could find. Take this opportunity; you shall not soon find another.*”
-\-Shan, to "Valette"[5]
+Aunque Shan es egocéntrica, su belleza y carisma atraen a la gente hacia ella.[2] Está muy informada sobre los demás miembros de la corte, y es hábil y agresiva en la política de las casas.[2] Los leales a la Casa Elariel, entre ellos un [[Mayordomo de Shan Elariel\|mayordomo terrisano]] y varios alomantes, están dispuestos a realizar subterfugios o incluso a matar bajo su dirección.[1]
 
+Shan es una nacida de la bruma y es capaz de quemar todos los metales conocidos durante el [[Imperio Final]]. Utiliza el [[Latón\|latón]] más a menudo, pero también utiliza otros metales como el [[Acero\|acero]], el [[Peltre\|peltre]], el [[Hierro\|hierro]], el [[Atium\|atium]] y el [[Cobre\|cobre]] durante su lucha con Vin.[1] Es rica y tiene más de una cuenta de atium cuando se enfrenta ella.[1] Está totalmente entrenada tanto en alomancia como en combate cuerpo a cuerpo.[1][6] Varios años más tarde, Vin recuerda su lucha con Shan como algo difícil.[7]
 
-Shan is tall and striking, with long, dark auburn hair. She has dark, expressive eyes and an attractive figure. Her appearance is generally immaculate, and she wears fine dresses and jewelry. When she fights as a Mistborn, she pulls her hair back and wears black trousers and a black shirt, along with a [[Mistcloak\|mistcloak]].
-Shan is clever and exceptionally confident. She is used to getting her way at all times, partly due to her ability to [[Brass\|Soothe]] those around her. As a member of a great house, she considers herself superior to most other people, even other nobles. She maintains a demeaning attitude towards those she considers below her station, openly and calmly threatening and insulting them. Despite the fact that many in the court fear her, Elend calls her "harmless". [[Vin\|Vin]] believes that she personifies the ideal woman among the [[Luthadel\|Luthadel]] elite.
+## Historia
 
-## Attributes and Abilities
-Although Shan is self-centered, her beauty and charisma attract people to her. She is highly informed about other members of the court, and she is both skilled and aggressive in house politics. Those loyal to House Elariel, including a [[Shan Elariel's steward\|Terrisman steward]] and a number of Allomancers, are willing to perform subterfuge or even kill at her direction.
-Shan is a Mistborn and is able to burn all of the metals known during the [[Final Empire\|Final Empire]]. She uses [[Brass\|brass]] most often, but she also uses other metals such as [[Steel\|steel]], [[Pewter\|pewter]], [[Iron\|iron]], [[Atium\|atium]], and [[Copper\|copper]] during her fight with Vin. She is wealthy, and has more than one bead of atium when confronted by Vin. She is fully trained in both Allomancy and hand-to-hand combat. Several years later, Vin recalls her fight with Shan as a difficult one.
+![[attachments/250px-Shan_Elariel_by_Jove.jpg|]] 
 
-## History
- 
-### Gilded Few
-Shan was a member of the , and was one of several nobles mentored by  to become the next [[Lord Ruler\|Lord Ruler]]. She was his favorite student and his first candidate to receive the .
+### Compromiso fallido con Elend
 
-### Failed Engagement to Elend
-Shan became engaged to [[Elend Venture\|Elend Venture]] around 1021 [[Final Empire\|FE]]. It was presumably a political engagement between the two houses, as no movement was made towards a marriage for a year. Although they technically never broke off the engagement, Shan became known as Elend's "former fiancée". Elend was flippant about the situation, but Shan seemed to hold some personal bitterness about the fact that he did not seem to care about marrying her.
-Despite this setback, she was a budding master of house politics, and kept an eye on Elend since he was the heir to House Venture, one of the few houses that had more power than her own. Shan's desire to keep tabs on Elend was the reason that she was willing to interact with Vin in her disguise as Valette Renoux, after she was seen talking to Elend. At one point, Shan even sent her [[Shan Elariel's steward\|Terrisman steward]] to covertly look at some books that Elend left on his table to try and learn what he had been reading about, likely because she suspected that he had rebellious leanings.
+Shan se comprometió con [[Elend Venture]] alrededor de 1021 [[Imperio Final\|IF]].[2] Es de suponer que se trató de un compromiso político entre las dos Casas, ya que durante un año no se produjo ningún movimiento hacia el matrimonio.[2] Aunque técnicamente nunca rompieron el compromiso, Shan pasó a ser conocida como la "ex prometida" de Elend.[8][4] Elend se mostraba indiferente ante la situación, pero Shan parecía guardar cierta amargura personal por el hecho de que a él no parecía importarle casarse con ella.[3][5]
 
-### Holding Court
-Shan met Vin at her second ball as Valette Renoux, and Vin was struck by her haughty attitude. Shan mercilessly insulted Valette and attempted to subtly Soothe her emotions in order to control her, but Vin noticed it thanks to training that she received from [[Breeze\|Breeze]]. [[Kelsier\|Kelsier]] received further confirmation that Shan was a Soother from a disguised [[Hoid\|Hoid]], who also told him that Shan kept some spare brass in her glove.
+A pesar de este contratiempo, era una maestra en ciernes de la política de la Casa, y mantenía vigilado a Elend, ya que era el heredero de la Casa Venture, una de las pocas Casas que tenía más poder que la suya.[2] El deseo de Shan de vigilar a Elend fue la razón por la que estuvo dispuesta a interactuar con Vin en su disfraz de Valette Renoux, después de que la vieran hablando con él. [2] En un momento dado, Shan incluso envió a su [[Mayordomo de Shan Elariel\|mayordomo terrisano]] a mirar de forma encubierta algunos libros que Elend dejó sobre su mesa para intentar saber qué había estado leyendo, [2] probablemente porque sospechaba que tenía inclinaciones rebeldes.[8]
 
-  Shan (top), fighting <<Vin\|Vin>>
-Vin continued to subject herself to Shan's abuse in order to maintain her Valette persona. As "Valette" gained confidence, Shan became even more insulting towards her and made stronger use of her [[Allomancy\|Allomancy]], eventually tasking Valette with digging up more dirt on Elend. Vin tried to warn Elend about Shan, but he did not share her concern. Shan realized that Valette's allegiance was with Elend, and no longer wanted anything to do with her. Vin was frustrated that she could no longer learn more about whatever Shan was plotting.
+### El alma de la fiesta
 
-### Assassination Plot and Death
-Shan's plans soon took a darker turn; Vin learned from [[Kliss\|Kliss]] that Shan planned to have Elend assassinated in his quarters after a ball at [[Keep Venture\|Keep Venture]]. Kliss's scuttlebutt indicated that Shan had confirmed that Elend was reading forbidden books and hoped to damage House Venture's reputation by revealing this fact to the [[Steel Ministry\|Steel Ministry]]. Meanwhile, [[Straff Venture\|Straff Venture]] was said to be complicit in the plot, as he saw it as a chance to eliminate his "unworthy" heir alongside two young noblemen from rival houses who would be meeting with Elend—[[Jastes Lekal\|Jastes Lekal]] and [[Telden Hasting\|Telden Hasting]]. Vin immediately left to try and save Elend and found Shan, who was revealed to be a full Mistborn. Shan was accompanied by another Mistborn and several other Allomancers who served House Elariel. Vin was able to find them immediately by piercing Shan's [[Coppercloud\|coppercloud]].
-Shan was shocked when she recognized "Valette"; a fight commenced, and Vin was able to take on the entire group of Elariel Allomancers. Eventually, Vin and Shan fought one-on-one, and Shan exhibited a surprising level of skill with both Allomancy and glass daggers. Both Shan and Vin used [[Atium\|atium]] during the fight, but Shan had a larger supply, giving her an advantage. However, Shan was tricked into believing that Vin's atium had run out; she was hit in the chest by an arrow in her confusion when Vin burned the last bit of her reserves. Vin broke off the shaft of the arrow and stabbed Shan in the heart with it, killing her.
+Shan conoció a Vin en su segundo baile como Valette Renoux, y a Vin le llamó la atención su actitud altiva.[2] Shan insultó sin piedad a Valette e intentó aplacar sutilmente sus emociones para controlarla, pero Vin se dio cuenta gracias al entrenamiento que recibió de [[Brisa]].[2] [[Kelsier]] recibió una nueva confirmación de que Shan era una aplacadora por parte de un [[Hoid]] disfrazado, que también le dijo que Shan guardaba algo de latón de repuesto en su guante.[2]
 
+![[attachments/250px-Vin_fighting_Shan_by_Elizabeth_Peiro.jpeg|Shan (arriba), luchando contra <<Vin\|Vin>>]] 
+Vin continuó sometiéndose a los abusos de Shan para mantener su personaje de Valette.[4][3] A medida que "Valette" ganaba confianza, Shan se volvió aún más insultante hacia ella e hizo un uso más fuerte de su [[Alomancia\|alomancia]], encargando finalmente a Valette que sacara más trapos sucios de Elend.[3] Vin trató de advertir a Elend sobre Shan, pero éste no compartió su preocupación.[5] Shan se dio cuenta de que la lealtad de Valette estaba con Elend, y ya no quería tener nada que ver con ella.[5] Vin estaba frustrada por no poder saber más sobre lo que ella estaba tramando.[9]
 
+### Complot de asesinato y muerte
 
-https://coppermind.net/wiki/Shan_Elariel
+Los planes de Shan pronto tomaron un giro más oscuro; Vin se enteró por [[Kliss]] de que Shan planeaba hacer asesinar a Elend en sus aposentos después de un baile en la [[Mansión Venture]].[1] Los rumores de Kliss indicaban que Shan había confirmado que Elend leía libros prohibidos y esperaba dañar la reputación de la Casa Venture revelando este hecho al [[Ministerio del Acero]]. Mientras tanto, se decía que [[Straff Venture]] era cómplice del complot, ya que lo veía como una oportunidad para eliminar a su "indigno" heredero junto a dos jóvenes nobles de casas rivales que se reunirían con Elend:[[Jastes Lekal]] y [[Telden Hasting]].[1] Vin partió inmediatamente para intentar salvar a Elend y encontró a Shan, que se reveló como una nacida de la bruma completa.[1] Shan estaba acompañada por otro nacido de la bruma y varios otros alomantes que servían a la Casa Elariel. [1] Vin pudo encontrarlos inmediatamente al atravesar la [[Nube de cobre\|nube de cobre]] de Shan.[6]
+
+Shan se sorprendió al reconocer a "Valette"; se inició un combate, y Vin fue capaz de enfrentarse a todo el grupo de alomantes de Elariel. Con el tiempo, Vin y Shan lucharon uno contra uno, y Shan exhibió un sorprendente nivel de habilidad tanto con la alomancia como con las dagas de cristal.[1] Tanto Shan como Vin utilizaron [[Atium\|atium]] durante el combate, pero Shan tenía un mayor suministro, lo que le daba ventaja.[1] Sin embargo, Shan fue engañada haciéndole creer que el atium de Vin se había agotado; fue alcanzada en el pecho por una flecha en su confusión cuando Vin quemó lo último de sus reservas. Vin rompió el asta de la flecha y apuñaló a Shan en el corazón con ella, matándola.[1]

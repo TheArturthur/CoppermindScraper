@@ -1,61 +1,69 @@
-
-
-|**Fragmentación**|
+---
+url: "https://es.coppermind.net/wiki/Fragmentaci%C3%B3n"
+aliases:
+  - "Fragmentación de Adonalsium"
+  - "Shattering"
+---
+|**Fragmentación **||
 |-|-|
-||
-|**Mundo**|[[Yolen\|Yolen]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Shattering_by_Connor_Chamberlain.jpg]]||
+|**Mundo **|[[Yolen]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Esquirla del Amanecer (novella)\|Esquirla del Amanecer (novella)]]*, *[[El ritmo de la guerra\|El ritmo de la guerra]]*, y *[[Trenza del mar Esmeralda\|Trenza del mar Esmeralda]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Esquirla del Amanecer (novella)]]*, *[[El ritmo de la guerra]]*, *[[Trenza del mar Esmeralda]]*, y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*Dieciséis personas, todas juntas, mataron a Adonalsium, lo descuartizaron y se repartieron su esencia entre ellos, convirtiéndose en los primeros en [[/wiki/Esquirla#Recipiente]].*”
-\-Khriss hablando de la Fragmentación.[1]
+>“*Dieciséis personas, todas juntas, mataron a Adonalsium, lo descuartizaron y se repartieron su esencia entre ellos, convirtiéndose en los primeros en [[Esquirla\|Ascender]]. *”
+>\- Khriss hablando de la Fragmentación.[1]
 
-
-La **Fragmentación de [[Adonalsium\|Adonalsium]]** (o sencillamente, la **Fragmentación**) fue un momento crucial en la historia del [[Cosmere\|Cosmere]] cuando Adonalsium fue asesinado usando las [[Esquirla del Amanecer\|Esquirlas del Amanecer]]. Antes de esto no había [[Esquirla\|Esquirlas]], las cuales han sido la influencia predominante en lo que hemos visto del Cosmere hasta ahora. Ocurre aproximadamente unos diez mil años antes de la [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]].
+La **Fragmentación de [[Adonalsium]]** (o sencillamente, la **Fragmentación**) fue un momento crucial en la historia del [[Cosmere]]. Adonalsium, una entidad de inmenso poder considerada la creadora del Cosmere,[2] fue asesinado usando las [[Esquirla del Amanecer\|Esquirlas del Amanecer]].[1][3][4] Fue Fragmentado en lo que se acabó conociendo como las [[Esquirla\|Esquirlas]] de Adonalsium, dieciséis poderes similares a dioses que llevan siendo la influencia dominante en el Cosmere desde que fueron tomadas por co-conspiradores de [[Yolen]] en el golpe.[5] La Fragmentación tuvo lugar más de diez mil años antes de la [[Verdadera Desolación]].[6][7][8]
 
 ## Antes de la Fragmentación
-No se sabe a ciencia cierta cuán diferente era el Cosmere antes de la Fragmentación, pero se sabe que este evento tuvo un efecto en la magia. Un ejemplo son las [[Alta tormenta\|altas tormentas]], fenómenos naturales que son centrales en el ciclo de vida de muchos habitantes nativos de Roshar; las altas tormentas fueron más tarde imbuidas por el poder de Honor.
+
+No se sabe a ciencia cierta cuán diferente era el Cosmere antes de la Fragmentación, pero se sabe que este evento tuvo un efecto en la magia.[9] Un ejemplo son las [[Alta tormenta\|altas tormentas]],[10] fenómenos naturales que son centrales en el ciclo de vida de muchos habitantes nativos de Roshar; las altas tormentas fueron más tarde imbuidas por el poder de Honor.
 
 ## Participantes y consecuencias
-|**Esquirla**|**Recipiente**|
+
+|**Esquirla**|**Recipiente **|
 |-|-|
-|[[Odium\|Odium]]|[[Rayse\|Rayse]]|
-|[[Honor\|Honor]]|[[Tanavast\|Tanavast]]|
-|[[Cultivaci%C3%B3n\|Cultivación]]|[[Koravellium Avast\|Koravellium Avast]]|
-|[[Ruina\|Ruina]]|[[Ati\|Ati]]|
-|[[Conservaci%C3%B3n\|Conservación]]|[[Leras\|Leras]]|
-|[[Devoci%C3%B3n\|Devoción]]|[[Aona\|Aona]]|
-|[[Dominio\|Dominio]]|[[Skai\|Skai]]|
-|[[Dotaci%C3%B3n\|Dotación]]|[[Edgli\|Edgli]]|
-|[[Autonom%C3%ADa\|Autonomía]]|[[Bavadin\|Bavadin]]|
-|[[Ambici%C3%B3n\|Ambición]]|[[Uli Da\|Uli Da]]|
-|[[Invenci%C3%B3n\|Invención]]|Desconocido|
-|[[Piedad\|Piedad]]|Desconocido|
-|[[Valent%C3%ADa\|Valentía]]|Desconocido|
-|[[Capricho\|Capricho]]|Desconocido|
-|[[Virtuosismo\|Virtuosismo]]|Desconocido|
-|[[Esquirla de Supervivencia\|Esquirla de Supervivencia]]|Desconocido|
-|Ninguna|[[Hoid\|Hoid]]|
+|[[Odium]]|[[Rayse]]|
+|[[Honor]]|[[Tanavast]]|
+|[[Cultivación]]|[[Koravellium Avast]]|
+|[[Ruina]]|[[Ati]]|
+|[[Conservación]]|[[Leras]]|
+|[[Devoción]]|[[Aona]]|
+|[[Dominio]]|[[Skai]]|
+|[[Dotación]]|[[Edgli]]|
+|[[Autonomía]]|[[Bavadin]]|
+|[[Ambición]]|[[Uli Da]]|
+|[[Invención]]|[[Chan Ko Sar]]|
+|[[Piedad]]|Desconocido|
+|[[Valentía]]|[[Medelantorius]]|
+|[[Capricho]]|Desconocido|
+|[[Virtuosismo]]|Desconocido|
+|[[Raciocinio]]|[[Euridrius]]|
+|Ninguna Esquirla|[[Hoid]] (co-conspirador)[11]|
+|*Ninguna Esquirla*|[[Escarcha]] (rol desconocido)[12]|
 
-Para la lista de todas las Esquirlas que incluye los Recipientes actuales y los pasados, ver [[/wiki/Esquirla#Esquirlas conocidas]].
-Cada una de las personas que mataron a Adonalsium en Yolen tenían distintas motivaciones, incluyendo el ansia de poder y la creencia de que esta acción era necesaria. [[Hoid\|Hoid]] estaba allí cuando ocurrió la Fragmentación y se le fue ofrecida una Esquirla, pero la rechazó. Hoid participó en el plan para matar a Adonalsium.
-Toda la Investidura del Cosmere se dividió y se asoció a una Esquirla, con algunas excepciones como los [[%C3%89ter\|éteres]] y las [[Esquirla del Amanecer\|Esquirlas del Amanecer]]. Las dieciséis Esquirlas se crearon a la vez, y todas empezaron con la misma cantidad de [[Investidura\|Investidura]].
-No fue aleatorio qué Esquirla obtuvo cada Recipiente; algunos eligieron Esquirlas con las que estaban particularmente Conectados, mientras que otros eligieron Esquirlas que creían que podían controlar bien. Es posible que Adonalsium se hubiera Fragmentado en Esquirlas distintas de las que existen actualmente.
-Tras la Fragmentación, los Recipientes se extendieron por todo el Cosmere, invistiendo diversos planetas, con la propia Ruina y Conservación creando el planeta de [[Scadrial\|Scadrial]].
-Varias Esquirlas lucharon entre sí por diversos motivos, lo que provocó la muerte de Recipientes y la Astillación de alguns. En particular, esto se aplica a Devoción, Dominio, Honor y Ambición. Todas estas divisiones tuvieron efectos fuertes y duraderos en los planetas en los que estaban Investidas, y también son en gran medida el resultado de que Odium haya ido a matar a todas las Esquirlas que ha podido. Más tarde, Ruina y Conservación también se fusionaron en una sola Esquirla tras la muerte de sus anteriores poseedores, creando la primera Esquirla híbrida, [[Armon%C3%ADa\|Armonía]].
+>“*Las palabras que proclaman con descarada arrogancia: «No confío en ti para que tomes tus propias decisiones». (...) Las pronuncié con otras dieciséis personas, de hecho. *”
+>\- Midius[13]
 
+Cada una de las personas que mataron a Adonalsium en Yolen[14] tenían distintas motivaciones, incluyendo el ansia de poder y la creencia de que esta acción era necesaria.[1] [[Hoid]] estaba allí cuando ocurrió la Fragmentación y se le fue ofrecida una Esquirla, pero la rechazó.[15][16] Hoid participó en el plan para matar a Adonalsium,[11] aunque en un momento dado [[Tanavast]] afirmó que sólo él y otros quince participantes hicieron «algo terrible» en Yolen.[17] [[Escarcha]] también estuvo presente;[12] se desconoce el papel que jugó (si lo tuvo), aunque más tarde expresa arrepentimiento ante la destrucción que han causado en una carta a Hoid.[18]
 
-## Notas
+Según [[Tanavast]], Adonalsium no se defendió y se dejó Fragmentar. Supuso que lo hizo para evitar la destrucción que podría producirse si contraatacaba.[19]
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**El [[Cosmere\|Cosmere]]**|
-|-|-|
-|**[[Esquirla\|Esquirlas]]**|[[Ambici%C3%B3n\|Ambición]] · [[Armon%C3%ADa\|Armonía]] · [[Autonom%C3%ADa\|Autonomía]] · [[Capricho\|Capricho]] · [[Conservaci%C3%B3n\|Conservación]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Devoci%C3%B3n\|Devoción]] · [[Dominio\|Dominio]] · [[Dotaci%C3%B3n\|Dotación]] · [[Honor\|Honor]] · [[Invenci%C3%B3n\|Invención]] · [[Odium\|Odium]] · [[Piedad\|Piedad]] · [[Ruina\|Ruina]] · [[Valent%C3%ADa\|Valentía]] · [[Virtuosismo\|Virtuosismo]] · *[[Esquirla de Supervivencia\|Esquirla de Supervivencia]]*|
-|**[[Reino F%C3%ADsico\|Planetas]]**|[[Ashyn\|Ashyn]] · [[Bjendal\|Bjendal]] · [[Braize\|Braize]] · [[C%C3%A1ntico\|Cántico]] · [[Dhatri\|Dhatri]] · [[Komashi\|Komashi]] · [[Lumar\|Lumar]] · [[Mythos\|Mythos]] · [[Nalthis\|Nalthis]] · [[Obrodai\|Obrodai]] · [[Primero del Sol\|Primero del Sol]] · [[Roshar\|Roshar]] · [[Scadrial\|Scadrial]] · [[Sel\|Sel]] · [[Taldain\|Taldain]] · [[Treno\|Treno]] · [[UTol\|UTol]] · [[Vax\|Vax]] · [[Yolen\|Yolen]]|
-|**Términos**|[[Adonalsium\|Adonalsium]] ·  · [[Esquirla del Amanecer\|Esquirla del Amanecer]] · [[Astilla\|Astilla]] · [[%C3%89ter\|Éter]] · [[Teor%C3%ADa Realm%C3%A1tica\|Teoría Realmática]] · [[Investidura\|Investidura]] · [[Arte Investida\|Arte Investida]] · [[Intenci%C3%B3n\|Intención]] · [[Conexi%C3%B3n\|Conexión]] · [[Identidad\|Identidad]] · [[Fortuna\|Fortuna]] · [[Redesp%C3%ADritu\|Redespíritu]] · [[Eje\|Eje]] · [[Perpendicularidad\|Perpendicularidad]] · Saltamundos · [[Lasca\|Lasca]] · [[Iniciaci%C3%B3n\|Iniciación]] · [[Resonancia\|Resonancia]]|
-|**Otros**|[[Hoid\|Hoid]] · [[Khrissalla\|Khriss]] · [[Cartas\|Cartas]] · [[Ire\|Ire]] · [[Sangre Espectral\|Sangre Espectral]] · [[Decimos%C3%A9ptima Esquirla\|Decimoséptima Esquirla]] · [[Luzdeplata\|Luzdeplata]]|
+Casi toda la Investidura del Cosmere se dividió y se asoció a una Esquirla,[20] con algunas excepciones como los [[Éter\|éteres]] y las [[Esquirla del Amanecer\|Esquirlas del Amanecer]].[21][3][22] Las dieciséis Esquirlas se crearon a la vez, y todas empezaron con la misma cantidad de [[Investidura]].[23][24][25]
 
+No fue aleatorio qué Esquirla obtuvo cada Recipiente;[26] algunos eligieron Esquirlas con las que estaban particularmente Conectados, mientras que otros eligieron Esquirlas que creían que podían controlar bien.[27] Es posible que Adonalsium se hubiera Fragmentado en Esquirlas distintas de las que existen actualmente.[28]
 
+Tras la Fragmentación, los Recipientes se extendieron por todo el Cosmere, invistiendo diversos planetas, con la propia Ruina y Conservación creando el planeta de [[Scadrial]].[29]
 
-https://es.coppermind.net/wiki/Fragmentaci%C3%B3n
+Varias Esquirlas lucharon entre sí por diversos motivos, lo que provocó la muerte de Recipientes y la Astillación de algunos. En particular, esto se aplica a Devoción, Dominio y Ambición.[23][30][31] Todas estas divisiones tuvieron efectos fuertes y duraderos en los planetas en los que estaban Investidas, y también son en gran medida el resultado de que Odium haya ido a matar a todas las Esquirlas que ha podido.[23][30][32][33][34] Más tarde, Ruina y Conservación también se fusionaron en una sola Esquirla tras la muerte de sus anteriores poseedores, creando la primera Esquirla híbrida, [[Armonía]].*[Falta cita]*[35] Honor y Odium también fueron fusionados más tarde en un Recipiente creando la Esquirla híbrida, [[Represalia]].
+
+### Razonamiento
+
+El razonamiento para la Fragmentación difiere entre cada individuo involucrado.Algunos querían el poder de Adonalsium, mientras que otros lo consideraban necesario.[36]
+
+- **Koravellium Avast** participó en la Fragmentación debido a la creencia de que un dios no podía satisfacer las necesidades de todos, por lo que era necesaria la existencia de una plétora de deidades para satisfacer realmente las necesidades de todos.[37]
+
+- **Tanavast** creía que la Fragmentación fue por el propio bien de Adonalsium.[8]

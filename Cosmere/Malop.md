@@ -1,23 +1,26 @@
-|**Malop**|
+---
+url: "https://es.coppermind.net/wiki/Malop"
+---
+|**Malop **||
 |-|-|
-|**Died**|[[Battle of the Tower\|Battle of the Tower]], Tanatashev 1173|
-|**Profession**|Bridgeman|
-|**Groups**|[[Bridge Four\|Bridge Four]], Sadeas army|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|[[Batalla de la Torre]], Tanatashev 1173[1]|
+|**Oficio **|Hombre del puente|
+|**Grupo **|[[Puente Cuatro]]🐱︎, Ejército de Sadeas|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Malop** is a member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]].
+**Malop** es un miembro del [[Puente Cuatro]] en [[Roshar]].[2]
 
-## Appearance and Personality
-He has thick, black hair and a bushy beard. His hands are both tattooed with a [[Glyphward\|glyphward]]. He isn't considered very smart, and he has limited knowledge of the world beyond [[Alethkar\|Alethkar]].
+## Apariencia y personalidad
 
-## History
-During [[Kaladin\|Kaladin's]] first run leading Bridge Four, Malop was one of the last men to get into position.
-He was killed by the [[Parshendi\|Parshendi]] during the [[Battle of the Tower\|Battle of the Tower]]. He suffered a severe axe wound to the arm and subsequently lost too much blood. Kaladin regretted being unable to save Malop, [[Jaks\|Jaks]], and [[Narm\|Narm]] during the battle.
-Malop was one of the many people that Kaladin remembered being unable to protect while he was trying to swear the [[Immortal Words\|Fourth Ideal]] of the [[Windrunners\|Windrunners]].
+Tiene el pelo negro y espeso y una barba poblada. Tiene ambas manos tatuadas con un [[Glifo\|glifo]]. No se le considera muy inteligente y tiene un conocimiento limitado del mundo más allá de [[Alezkar]].[3]
 
+## Historia
 
+Durante la primera carrera de [[Kaladin]] al frente del Puente Cuatro, Malop fue uno de los últimos hombres en colocarse en posición.[2]
 
-https://coppermind.net/wiki/Malop
+Fue asesinado por los [[Parshendi\|parshendi]] durante la [[Batalla de la Torre\|batalla de la Torre]]. Sufrió una grave herida de hacha en el brazo y posteriormente perdió demasiada sangre.[1] Kaladin lamentó no haber podido salvar a Malop, [[Jaks]] y [[Narm]] durante la batalla.[4]
+
+Malop era una de las muchas personas que Kaladin recordaba no haber podido proteger mientras intentaba jurar el [[Palabras Inmortales\|Cuarto Ideal]] de los [[Corredores del Viento]].[5]

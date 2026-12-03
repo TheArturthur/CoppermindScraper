@@ -1,56 +1,50 @@
-|**Yalb**|
+---
+url: "https://es.coppermind.net/wiki/Yalb"
+---
+|**Yalb **||
 |-|-|
-||
-|**Profession**|Sailor|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Yalb-Bowing.jpg]]||
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*Merchants are like fish. Where you find one, you’ll find others.*”
-\-Yalb to Shallan in Kharbranth when looking for a bookstore[1]
+>“*...los mercaderes son como los peces. Donde encuentras uno, encuentras a los demás. *”
+>\- Yalb a Shallan en Kharbranth mientras buscaba una librería[1]
 
+**Yalb** es un marinero [[Thayleño\|thayleño]] de [[Roshar]]. Es miembro de la tripulación del *[[Placer del Viento]]*.[2]
 
-**Yalb** is a [[Thaylen\|Thaylen]] sailor on [[Roshar\|Roshar]]. He is a crew member of the *[[Wind's Pleasure\|Wind's Pleasure]]*.
+## Apariencia y personalidad
 
-## Contents
+Yalb es un joven marinero que suele llevar un chaleco abierto y un pantalón holgado.[3]  
+Yalb tiene una alegría perezosa y una sonrisa de satisfacción.[4] Habla con un dialecto rural Thaylen fuerte, tiene una voz afable[4] y habla con la coquetería suave de un marinero.[2] 
+Yalb cree en las [[Pasiones]] hasta cierto punto.[1]
+Yalb se encarga de cuidar a los nuevos marineros, pero disfruta ganando esferas de ellos.[5]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Relationships. [[#Relationships]] 
+## Atributos y habilidades
 
-4. [[#Shallan]] 
+Tiene un talento para hacer trampas al [[Kabers\|kabers]] y lo utiliza para vencer a los agentes de la ley, como los guardias de la ciudad de Kharbranth.[1] También es capaz de detectar barcos en el horizonte a una distancia inusualmente larga.[6]
 
+![[attachments/300px-Yalb_and_Shallan_by_Graeme_Brandham.jpg|Con Shallan]] 
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+## Historia
 
+Viajó en el *[[Placer del Viento]]* con [[Shallan]] y fue seleccionado por el [[Tozbek\|capitán]] para acompañarla al Cónclave de [[Kharbranth]], donde se encontraría con [[Jasnah]] por primera vez. Se gana su confianza, y ella le pide que la espere, dándole un marco de rubí.[2] Cuando sale del Cónclave y le hace saber que Jasnah la ha rechazado, él la convence de que lo intente por tercera vez y la ayuda a encontrar un comerciante de libros. Mientras ella estaba comprando, él entra en la tienda y la ayuda a conseguir un precio mucho mejor por los libros.[1]
 
-## Appearance and Personality
-Yalb is a young sailor who usually wears an open-fronted vest and a pair of loose trousers.  
-Yalb has a lazy contentedness and a smirk. He speaks with a thick rural Thaylen dialect, has an affable voice and speaks with the gentle flirtation of a sailor. 
-Yalb believes in the [[Passions\|Passions]] to some extent.
-Yalb takes it upon himself to look after new sailors, but enjoys winning spheres off of them.
+Su tripulación es seleccionada por Jasnah para llevarla a ella y a Shallan a las [[Llanuras Quebradas]]. Yalb ayuda a esta última a sumergirse para ver un [[Santhid\|santhid]], un raro animal marino.[3] El *Placer del Viento* recogió más tarde a un [[Novato\|nuevo miembro]] para la tripulación en [[Amydlatn]],[7] que en realidad fue contratado por [[Tyn]] para matar a Jasnah.[8] Durante un ataque llevado a cabo por los asesinos de [[Tyn]], varios marineros murieron y el resto probablemente se ahogó cuando Shallan moldeó el barco en agua para intentar salvarlos.[9] Como resultado, se da por muerto a Yalb.[9] Sin embargo, poco después del hundimiento del *Placer del Viento*, Shallan dibuja a [[Shalash]] destruyendo una estatua suya, a pesar de no tener conocimiento de las acciones de Shalash después del [[Aharietiam]]; al mismo tiempo, también hace un boceto que muestra a Yalb y a otros miembros de la tripulación ayudándose a salir del agua cerca de una costa rocosa. Sin embargo, Shallan descarta este boceto como simple producto de una mente preocupada,[10] y, cuando se deprime por su papel en la muerte de [[Grund]], piensa que Yalb está muerto.[11]
 
-## Attributes and Abilities
-He has a talent to cheat at [[Kabers\|kabers]] and uses it to beat lawmen like the city guards of Kharbranth. He is also able to detect ships on the horizon at an unusually long distance.
+Tras el hundimiento del *Placer del Viento*, Yalb sobrevivió junto con otros dos marineros. No pudo navegar con los demás supervivientes, ya que corrió el rumor de que el *Placer del Viento* era un barco fantasma y los marineros se sentían incómodos navegando con ellos. Yalb se encontró trabajando en un barco a las órdenes del Capitán [[Smta]] junto a marineros [[Alezkar\|alezi]]. Le dio la tradicional bienvenida marinera, con novatadas, a [[Dok]], uno de esos marineros alezi. Mientras convencía a Dok de la existencia de los [[Marinerospren\|marinerospren]], Yalb divisó el *[[Primeros Sueños]]* sin tripulación. Yalb fue encargado de abordar este barco debido a su experiencia con los barcos fantasma. La búsqueda no dio lugar a nada de valor, pero Yalb cree que el valor de la propia nave en la guerra significa que el capitán le pondrá en ella para llevarla a casa.[6]
 
-  With Shallan
-## History
-He traveled on the *[[Wind's Pleasure\|Wind's Pleasure]]* with [[Shallan\|Shallan]] and was selected by the [[Tozbek\|captain]] to accompany her to the [[Kharbranth\|Kharbranth]] Conclave where she would meet [[Jasnah\|Jasnah]] for the first time. He earns her trust, and she asks him to wait for her, giving him a ruby mark. When she comes out of the Conclave and lets him know Jasnah rejected her, he convinces her to try a third time and helps her find a book merchant. While she was shopping, he came into the shop and helped her get a much better price for the books.
-His crew is selected by Jasnah for taking her and Shallan to the [[Shattered Plains\|Shattered Plains]]. Yalb helps the latter go underwater to see a [[Santhid\|santhid]], a rare sea animal. The *Wind's Pleasure* later picked up a [[New kid\|new member]] for the crew at [[Amydlatn\|Amydlatn]], who was actually hired by [[Tyn\|Tyn]] to kill Jasnah. During an attack carried out by [[Tyn\|Tyn's]] assassins, a number of sailors were killed and the rest likely drowned when Shallan soulcast the ship into water to try to save them. As a result, Yalb is presumed dead. However, shortly after the sinking of the *Wind's Pleasure*, Shallan sketches [[Shalash\|Shalash]] destroying a statue of herself, despite having no knowledge of Shalash's actions post-[[Aharietiam\|Aharietiam]]; at the same time, she also does a sketch that shows Yalb and a few other crew members helping each other out of the water near a rocky shoreline. Shallan dismisses this sketch as simply the product of a worried mind, however, and, when depressed by her role in the death of [[Grund\|Grund]], thinks of Yalb as dead.
-After the sinking of the *Wind's Pleasure*, Yalb survived along with two other sailors. He was not able to sail with the other survivors as rumors have spread that the *Wind's Pleasure* was a ghost ship and sailors were uncomfortable sailing with them. Yalb found himself working on a ship under Captain [[Smta\|Smta]] alongside [[Alethi\|Alethi]] sailors. He gave a traditional sailor's welcome, complete with hazing, to [[Dok\|Dok]], one such Alethi sailor. As he was convincing Dok of the existence of [[Sailorspren\|sailorspren]], Yalb spotted the crewless *[[First Dreams\|First Dreams]]*. Yalb was tasked to board this ship due to his experience with ghost ships. A search returned with nothing of value but Yalb believes that the value of the ship itself in war means the captain will put him on it to bring it home.
+## Relaciones
 
-## Relationships
 ### Shallan
-Like many sailors, he has a flirting way with Shallan that makes her blush, even though she is of much higher rank than he is.
-He translated the driver’s city information for her and later confronts the driver for wanting to increase the price and split the earnings with him. She treated him as a master servant, and instead of being offended he laughed. She gave him a ruby mark out of gratitude and asked him to wait for her.
-He later convinces her to try one more time to become Jasnah's ward and helped her find a bookstore and a good price for the books. She pays him with a portrait of him with the porter. By the end they do seem to be fond of each other.
-She kept a sketch of him and his figure was used by her when creating the army to fight [[Odium\|Odium]]; he was displayed with a glowing Shardspear.
+
+Como muchos marineros, tiene una forma de coquetear con Shallan que la hace sonrojar, a pesar de que ella tiene un rango mucho más alto que él.[2]
+Le tradujo la información del conductor  de la ciudad y más tarde se enfrentó a él por querer aumentar el precio y dividir las ganancias con él. Ella le trató como a un maestro de sirvientes, y en lugar de ofenderse se rió. Ella le dio un marco de rubí como agradecimiento y le pidió que la esperara.[2]
+Más tarde la convence de que intente una vez más convertirse en la pupila de Jasnah y la ayuda a encontrar una librería y un buen precio para los libros. Ella le paga con un retrato de él con el porteador. Al final parece que se encariñan.[1]
+Ella guardó un boceto de él y su figura fue utilizada por ella al crear el ejército para luchar contra [[Odium]]; fue mostrado con una brillante lanza esquirlada.[12]
 
 ## Trivia
-Chapter 8 of *[[The Way of Kings\|The Way of Kings]]* is written to make Yalb shine. In another type of story, he'd be one of the main characters.
 
-
-https://coppermind.net/wiki/Yalb
+- El capítulo 8 de *[[El camino de los reyes]]* está escrito para hacer brillar a Yalb. En otro tipo de historia, sería uno de los personajes principales.[13]

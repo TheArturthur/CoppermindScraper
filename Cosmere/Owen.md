@@ -1,12 +1,13 @@
-|**Owen**|
+---
+url: "https://es.coppermind.net/wiki/Owen"
+---
+|**Owen **||
 |-|-|
-|**Groups**|[[Aspect\|Aspect]]|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
+|**Grupos **|[[Aspecto\|Aspectos]]|
+|**Mundo natal **|[[Tierra (Legión)]]|
 
-**Owen** is one of [[Stephen Leeds\|Stephen Leeds']] [[Aspect\|aspects]].
-They are a fan of golf, and convince another of Stephen's aspects [[Clive\|Clive]] to take up the sport. After the [[White Room\|White Room]] meeting, [[Tobias\|Tobias]] concludes that Owen's theory is one of the more plausible.
-They have a theory about ghosts which Stephen thinks is outlandish, potentially a theory about what the aspects are. 
+**Owen** is one of [[Stephen Leeds]]' aspects.[1]
 
+They are a fan of golf, and convince another of Stephen's aspects [[Clive]] to take up the sport. After the White Room meeting, [[Tobias]] concludes that Owen's theory is one of the more plausible.
 
-
-https://coppermind.net/wiki/Owen
+They have a theory about ghosts which Stephen thinks is outlandish, potentially a theory about what the aspects are.

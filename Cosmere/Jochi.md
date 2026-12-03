@@ -1,34 +1,30 @@
-|**Jochi**|
+---
+url: "https://es.coppermind.net/wiki/Jochi"
+---
+|**Jochi **||
 |-|-|
-|**Profession**|Baker & Scholar|
-|**Groups**|[[Veristitalian\|Veristitalians]]|
-|**Residence**|[[Thaylen City\|Thaylen City]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Panadero y erudito|
+|**Grupo **|[[Veristitaliano\|Veristitalianos]]🐱︎[1]|
+|**Residencia **|[[Ciudad Thaylen]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Jochi** is the pen name of a scholar from [[Thaylen City\|Thaylen City]] on [[Roshar\|Roshar]].
+**Jochi** es el seudónimo de un erudito de [[Ciudad Thaylen]] en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+El mundo conoce a Jochi como una filósofa, pero en realidad es un panadero barrigón de unos sesenta años que regenta una pastelería en la Ciudad Thaylen. Ni su verdadero nombre ni la motivación de su anonimato han sido revelados. Tiene una personalidad jocosa, pero también puede ser solemne.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Jochi is known to the world as a female philosopher, but in reality he is a potbellied baker in his sixties who runs a pastry shop in Thaylen City. Neither his true name nor the motivation for his anonymity have been revealed. He has a jocular personality, but can also be solemn.
+Jochi es un [[Veristitaliano\|veristitaliano]] y amigo de [[Jasnah Kholin]] y [[Ethid]]. Jasnah señala que Jochi es extremadamente inteligente; es una de las pocas personas que la iguala en erudición histórica.[1][2]
 
-## Attributes and Abilities
-Jochi is a [[Veristitalian\|Veristitalian]] and a friend of [[Jasnah Kholin\|Jasnah Kholin]] and [[Ethid\|Ethid]]. Jasnah notes that Jochi is extremely intelligent; he is one of the few people that is her equal as a historical scholar.
+## Historia
 
-## History
-It is not clear how long Jochi has known Ethid and Jasnah, but the three of them studied under the same master and seem to have a close relationship. They stay in regular contact using [[Spanreed\|spanreeds]], using passcodes to identify themselves.
-After arriving in [[Urithiru\|Urithiru]], Jasnah contacted both Jochi and Ethid through intermediaries at a spanreed hub in [[Tashikk\|Tashikk]]. It was the first time that they had heard from her after her disappearance during the sinking of the *[[Wind's Pleasure\|Wind's Pleasure]]*, as she lost her spanreeds at the time. Jochi was happy to hear from Jasnah and expressed a desire to visit Urithiru, although he did not want to risk revealing his true identity. The three colleagues discussed current events; Jochi was skeptical of Ethid's claim that [[Nale\|Nale]] was still alive and active on Roshar. Jochi mentioned a sighting of [[Axies the Collector\|Axies the Collector]] and reported on the state of Thaylenah, including the fact that [[Singer\|singers]] had stolen most of their fleet. He also gave Jasnah a description of the unnamed [[Spren\|spren]] of the [[Order of Truthwatchers\|Order of Truthwatchers]]. This later became relevant at the [[Battle of Thaylen Field\|Battle of Thaylen Field]] when Jasnah saw [[Glys\|Glys]] and knew that something was wrong with his appearance.
-Upon meeting some of the [[Herald\|Heralds]] in person, Jasnah noted that her many historical debates with Jochi had been rendered irrelevant since the Heralds had actually lived through the entire known history of Roshar.
+No está claro cuánto tiempo hace que Jochi conoce a Ethid y Jasnah, pero los tres estudiaron con el mismo maestro y parecen mantener una estrecha relación. Mantienen un contacto regular mediante [[Vinculacañas\|vinculacañas]], utilizando claves para identificarse.[1]
 
+Tras llegar a [[Urithiru]], Jasnah contactó con Jochi y Ethid a través de intermediarios en un centro de vinculacañas en [[Tashikk]]. Era la primera vez que tenían noticias de ella tras su desaparición durante el hundimiento del *[[Placer del Viento]]'*, ya que perdió sus vinculacañas en aquel momento. Jochi se alegró de tener noticias de Jasnah y expresó su deseo de visitar Urithiru, aunque no quería arriesgarse a revelar su verdadera identidad. Los tres compañeros discutieron los acontecimientos actuales; Jochi se mostró escéptico ante la afirmación de Ethid de que [[Nale]] seguía vivo y activo en Roshar. Jochi mencionó un avistamiento de [[Axies el Coleccionista]] e informó sobre el estado de Thaylenah, incluido el hecho de que los [[Cantor\|cantores]] habían robado la mayor parte de su flota. También dio a Jasnah una descripción de los [[Spren\|spren]] sin nombre de la [[Orden de los Vigilantes de la Verdad]].[1] Esto cobró relevancia más tarde, en la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], cuando Jasnah vio a [[Glys]] y supo que algo andaba mal con su aspecto.[3]
 
-
-https://coppermind.net/wiki/Jochi
+Al conocer a algunos de los [[Heraldo\|Heraldos]] en persona, Jasnah observó que sus numerosos debates históricos con Jochi habían perdido relevancia, ya que los Heraldos habían vivido realmente toda la historia conocida de Roshar.[2]

@@ -1,310 +1,211 @@
-
-
-|**Investidura**|
+---
+url: "https://es.coppermind.net/wiki/Investidura"
+aliases:
+  - "Infundir"
+  - "Investir"
+  - "UEA"
+  - "Unidad Equivalente al Aliento"
+---
+|**Investidura **||
 |-|-|
-|**Relacionado con**|[[Esquirla\|Esquirlas]], [[Teor%C3%ADa Realm%C3%A1tica\|Teoría Realmática]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Esquirla\|Esquirlas]], [[Teoría Realmática]]|
+|**Universo **|[[Cosmere]]|
 
-> [!warning] ¡Esta página o sección contiene spoilers de *[[El Hombre Iluminado\|El Hombre Iluminado]]*!Esta información destripa elementos de la trama.  Ándese con ojo si no ha leido este libro.
+>“*La Investidura. La esencia de los dioses.  *”
+>\- VenDell a Wax[1]
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra\|El ritmo de la guerra]]*, *[[El metal perdido\|El metal perdido]]*, *[[Trenza del mar Esmeralda\|Trenza del mar Esmeralda]]*, *[[Yumi y el pintor de pesadillas\|Yumi y el pintor de pesadillas]]*, y *[[El Hombre Iluminado\|El Hombre Iluminado]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+La **Investidura**, junto con la materia y la energía, es una de las tres esencias que componen el [[Cosmere]]. La Investidura puede considerarse un tipo de energía Espiritual. Aunque todo en el Cosmere tiene un componente Investido en el [[Reino Espiritual]], conocido como [[Redespíritu\|redespíritu]], esa Investidura suele ser inaccesible. Los sistemas mágicos proporcionan el acceso más común a la Investidura, que permite a la gente hacer proezas increíbles utilizando el poder.[1]
 
->“*La Investidura. La esencia de los dioses.*”
-\-VenDell a Wax[1]
+## Naturaleza
 
+### Leyes de la Investidura
 
-**Investidura** es un término que describe la energía que da poder al [[Cosmere\|Cosmere]] y da base a cada uno de los diferentes sistemas de magia.
+> [!info] Esta página o sección usa información basada en teorías y especulaciones
+Se recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
 
-## Sumario
+En el Cosmere, la materia, la energía y la Investidura son intercambiables y juntas componen el universo.[1][2] Como resultado, la Investidura se rige por una variación de las Tres Leyes de la Termodinámica, más una cuarta ley que es exclusiva del Cosmere.[3]
 
-1 Terminología. [[#Terminolog.C3.ADa]] 
-2 Naturaleza de la Investidura. [[#Naturaleza de la Investidura]] 
+>“*La Investidura, la energía y la materia eran una misma cosa, por la Segunda Ley de Khriss. No podía crearse ni destruirse, solo cambiar de un estado a otro.*”
+>\- Explicación de Nómada sobre la Segunda Ley de la Investidura[4]
 
-2. [[#Anti-Investidura]] 
+La Primera Ley de la Investidura
+La Primera Ley es desconocida, y de alguna manera se relaciona con Adonalsium.[3]
 
+La Segunda Ley de la Investidura
+También conocida como **Segunda Ley de Khriss**, la Segunda Ley establece que la Investidura no puede crearse ni destruirse, solo cambiar de forma.[5][1][6][7][8]
 
-3 Acceder a la Investidura. [[#Acceder a la Investidura]] 
+La Tercera Ley de la Investidura
+La Tercera Ley se asemeja a la Segunda Ley de la Termodinámica.[3] Esto se refiere al hecho de que, en términos sencillos, la energía fluye de una zona de mayor concentración a otra de menor concentración. 
 
-3. [[#Invested Arts]] 
+Esta ley puede observarse en cómo la Investidura tiende a salirse de los cuerpos que la contienen (ya sean gemas o seres),[9] y cómo tiende a fluir hacia recipientes que no están Investidos. Por ejemplo, cuando la luz tormentosa se extrae rápidamente de una gema, atrae a la Investidura y a los spren de la zona circundante.[10][11] Otra prueba de ello es que cuanta más luz tormentosa absorbe un potenciador y, por lo tanto, cuanta más concentración de Investidura hay en su interior, más rápido se escapa de su cuerpo. Esto podría ser una muestra más del flujo de Investidura desde un sistema con mayor concentración (el cuerpo del potenciador) a otro de menor concentración (el mundo que rodea a dicho potenciador).[12]
 
+La Cuarta Ley de la Investidura
+La Cuarta Ley es desconocida, aunque es probable que sea una variación de la Tercera Ley de la Termodinámica.[3]
 
-4 Intención de uso. [[#Intenci.C3.B3n de uso]] 
-5 Categorías de Investidura. [[#Categor.C3.ADas de Investidura]] 
+### Interacciones Realmáticas
 
-5. [[#Investidura de fin positivo]] 
-5. [[#Investidura de fin neutral]] 
-5. [[#Investidura de fin negativo]] 
+La Investidura trasciende los tres reinos: Físico, Cognitivo y Espiritual que componen la mayor parte del Cosmere. Sin embargo, es más espiritual que otra cosa.[13][14] En el Reino Físico, se sabe que la Investidura existe en forma sólida (por ejemplo, [[Atium\|atium]] y [[Lerasium\|lerasium]]), líquida (muchas [[Perpendicularidad\|perpendicularidades]]) y gaseosa ([[Bruma\|brumas de Conservación]], [[Luz\|luz]], [[Aliento biocromático\|aliento biocromático]]). Por alguna razón, toda Investidura sólida es metálica, resultado de una de las leyes que rigen el Cosmere.[15][16] Algunas Investiduras sólidas, como el atium, rompen las reglas generales sobre cómo interactúan los objetos Investidos con la Investidura.[17]
 
+Grandes cantidades de Investidura concentradas en un lugar específico tienden a abrir un agujero en los tres reinos (Espiritual, Cognitivo y Físico) y crear una perpendicularidad. Este efecto es similar a la gravedad generada por grandes cantidades de materia.[18] Al igual que la materia, la Investidura causa dilatación del tiempo en cualquier cantidad, siendo el grado de dilatación del tiempo proporcional a la cantidad de Investidura en un área determinada, pero este efecto suele ser relativamente leve incluso cerca de [[Perpendicularidad\|perpendicularidades]].[19][20][21][22] Sin embargo, la cantidad de Investidura condensada en Esquirlas es capaz de causar un grado de dilatación temporal que sería prácticamente imposible en el mundo real.[22]
 
-6 Color. [[#Color]] 
+### Intención
 
-6. [[#Esquirlas]] 
-6. [[#El color en la Investidura]] 
+>“* Si la luz es Investidura y toda Investidura es deidad, y si la deidad tiene Intención, entonces la luz debe tener Intención. *”
+>\- De El Ritmo de la Guerra, página final[23]
 
-6. [[#Nalthis]] 
-6. [[#Sistema de Roshar]] 
-6. [[#Otros]] 
+Toda la Investidura del Cosmere está asociada a una de las dieciséis Esquirlas de Adonalsium.[24] Esta asociación no es una elección activa de la Esquirla, sino una propiedad fundamental de la propia Investidura. Las asociaciones con las Esquirlas son anteriores a la [[Fragmentación]] de [[Adonalsium]], a pesar de que las Esquirlas no eran entidades individuales en manos de varios individuos en aquel momento. Una vez que se produjo la Fragmentación, cada una de las nuevas Esquirlas adquirió un nivel de influencia sobre la Investidura que compartía su intención. Una vez que una Esquirla es consciente de una reserva de Investidura con su Intención, puede modificarla e influir en ella de varias formas. La creación de un [[Avatar]] es una aplicación especialmente destacada de este proceso.[25]
 
+### Percepción
 
+La Investidura, en particular la Investidura en estado puro, responde a la percepción y los pensamientos de los seres sapientes. La Investidura pura puede remodelarse para adaptarse a los pensamientos y percepciones de las personas.[2] Esto puede ocurrir de forma activa, como con las [[Pesadilla\|pesadillas]] en [[Komashi]],[2] o puede ocurrir de forma más pasiva como en la creación de [[Spren\|spren]].[26] Si un ser tiene algún nivel de autoconciencia sobre quién es y qué es, eso impide que los cambios más drásticos ocurran solo a nivel de percepción. Una [[Sombra cognitiva\|sombra cognitiva]] que una vez estuvo viva y tiene su propio sentido de sí misma puede experimentar ligeros cambios en el transcurso de cientos de años, de forma similar a como un Recipiente puede ser transformado por la Intención de su Esquirla.[27] La influencia de una Esquirla también puede evitar que los seres hechos totalmente de Investidura se vean fuertemente alterados por las percepciones de la gente.[28] Los seres muy Investidos tienen un mayor grado de influencia sobre la Investidura pura que los seres menos Investidos.[29]
 
+Durante un periodo de tiempo suficientemente largo, una cantidad suficientemente grande de Investidura en bruto se volverá consciente de sí misma.[30] Además, la Investidura sin algún tipo de vínculo se siente atraída por los seres vivos.[31] La relación entre esta propiedad de la Investidura y las limitaciones de la percepción descritas anteriormente no está clara, aunque indica que la Investidura pura es más difícil de moldear con la percepción cuanto más tiempo se haya mantenido aislada.
 
-7 Curación. [[#Curaci.C3.B3n]] 
+### Color
 
-7. [[#Curar el alma]] 
-7. [[#Limitaciones]] 
-7. [[#La percepci.C3.B3n de uno mismo]] 
-7. [[#Tipos de curaci.C3.B3n con Investidura conocidos]] 
+>“*El color es como el sabor para los spren. Forma parte del alma de un objeto. *”
+>\- Hermano[11]
 
-7. [[#Artes Met.C3.A1licas]] 
-7. [[#El Dor]] 
-7. [[#Sistema de Roshar 2]] 
-7. [[#Otros 2]] 
+El color es una parte importante del [[Cosmere]] y sus magias,[32][33] y es relevante para todas las manifestaciones de la Investidura.[34] Algunos sistemas mágicos están conectados a través de cómo funciona el color en ellos.[35][36] Ciertos colores están vinculados a un cambio en la Investidura, por ejemplo, la Investidura corrupta es roja.[37] Cómo se ve el color y, por tanto, cómo afecta a la Investidura se debe principalmente a la percepción que tiene la gente de él.[38] Mantener grandes cantidades de Investidura durante periodos prolongados, como con [[Aliento\|alientos]] y [[Esquirla del Amanecer\|Esquirlas del Amanecer]], dará a una persona una percepción mejorada de los colores.[39]
 
+Cada [[Esquirla]] está asociada a ciertos colores.[37][40] Sus [[Perpendicularidad\|perpendicularidades]] también están asociadas a sus colores.[41]
 
+- **[[Cultivación]]**: La Investidura de Cultivación se asocia normalmente con el color verde.[37]
 
+- **[[Devoción]]**: La Investidura de Devoción podría asociarse con los colores del zafiro.[42][41]
 
-8 Vínculos. [[#V.C3.ADnculos]] 
+- **[[Honor]]**: La Investidura de Honor se asocia típicamente con el color azul blanquecino.[37]
 
-8. [[#Tipos de entidades vinculables]] 
-8. [[#V.C3.ADnculos por mundo esquirlado]] 
+- **[[Odium]]**: La Investidura de Odium suele asociarse con colores dorados «ardientes» o negro violáceos,[43] aunque también suele ser rojo, el color que significa Investidura corrupta.[37]
 
-8. [[#V.C3.ADnculos en Roshar]] 
-8. [[#V.C3.ADnculos en Sel]] 
-8. [[#V.C3.ADnculos en Primero del Sol]] 
-8. [[#V.C3.ADnculos en Nalthis]] 
-8. [[#V.C3.ADnculos en Scadrial]] 
-8. [[#V.C3.ADnculos en Lumar]] 
-8. [[#V.C3.ADnculos en Komashi]] 
+- **[[Conservación]]**: La Investidura de Conservación suele asociarse al color blanco.[44][45]
 
+- **[[Ruina]]**: La Investidura de Ruina suele asociarse con el color negro.[46][47][45]
 
-8. [[#Efectos conocidos de v.C3.ADnculos en otros planetas esquirlados]] 
+- **[[Armonía]]**: La Investidura de Armonía no suele asociarse con los colores de Conservación y Ruina.[48]
 
-8. [[#Roshar]] 
-
-
-
-
-9 Investidura en humanos. [[#Investidura en humanos]] 
-10 Investidura en objetos. [[#Investidura en objetos]] 
-11 Investidura en fenómenos naturales. [[#Investidura en fen.C3.B3menos naturales]] 
-12 Notas. [[#Notas]] 
-
-
-## Terminología
-El término **Investidura** solo ha sido utilizado por individuos o grupos conscientes del Cosmere. La mayoría se refiere a la Investidura usando la terminología que les corresponde a su planeta; los [[Feruquimia\|feruquimistas]] se refieren al proceso de Investir una [[Mente de metal\|mente de metal]] como “almacenar”, los [[Corredores del Viento\|Corredores del Viento]] llaman “infundir” al proceso mediante el que crean [[Enlace\|enlaces]]… La mayoría de las personas que utilizan este término son más conscientes del [[Cosmere\|Cosmere]] y de los diferentes mundos y sistemas de magia además del suyo.
-**Investidura cinética** es un término utilizado para referirse a la Investidura que se está utilizando o expresando. Es la forma de Investidura que pueden detectar los [[Bronce\|buscadores]] o que puede absorber la [[Arena (Taldain)\|arena blanca]].
-**Investidura estática** es un término utilizado para la Investidura que se mantiene dentro de un recipiente (como una gema), por lo que no está en uso. Se dice que un objeto que contiene o está formado por Investidura estática está *Investido*. Los objetos Investidos, como las mentes de metal o las armaduras esquirladas, resisten los efectos de las .
-**Investidura innata** es un término utilizado para referirse a la Investidura añadida a un ser desde su nacimiento, sin incluir la Investidura natural que constituye el alma. Ejemplos de Investidura Innata son el fragmento de [[Conservaci%C3%B3n\|Conservación]] y [[Ruina\|Ruina]] en todos los [[Scadrial\|scadrianos]], o el [[Aliento biocrom%C3%A1tico\|aliento biocromático]] en [[Nalthis\|Nalthis]].
-La **Investidura sin sellar** se refiere a la Investidura que está libre de cualquier [[Conexi%C3%B3n\|Conexión]] o [[Identidad\|Identidad]] a cualquier [[Esquirla\|Esquirla]]. Esto permite a cualquiera con los poderes pertinentes acceder a ella como combustible para sus habilidades.
-La **Unidad Equivalente al Aliento** (**UEA**) es una unidad de medida de la Investidura.  La unidad se basa en la cantidad de Investidura de un [[Aliento biocrom%C3%A1tico\|aliento biocromático]] común. La Investidura innata de una persona equivale aproximadamente a una UEA. Los habitantes de mundos muy Investidos no suelen tener más de tres UEAs de Investidura.
-
-## Naturaleza de la Investidura
->“*La Investidura es de lo que están hechas las almas. Bueno, en realidad todo es Investidura, porque la materia, la energía y la Investidura son lo mismo. Pero las almas, como vosotros las llamáis, son la parte de nuestro ser que está compuesta de Investidura pura. Por ejemplo… el fuego es energía. Esta barra es materia. ¿El alma? Investidura.*”
-\-Diseño[26]
-
-
-La Investidura trasciende a los tres reinos: [[Reino F%C3%ADsico\|Físico]], [[Reino Cognitivo\|Cognitivo]] y [[Reino Espiritual\|Espiritual]] (que representa la mayor parte del Cosmere). Sin embargo, tiene un componente más espiritual que los otros. En el Reino Físico, la Investidura existe en estado sólido (ej. [[Atium\|atium]] y [[Lerasium\|lerasium]]), líquido (como muchas [[Perpendicularidad\|perpendicularidades]]), y en estado gaseoso (las brumas de Conservación, las [[Luces\|luces]], el [[Aliento biocrom%C3%A1tico\|aliento biocromático]]). Por algún motivo, toda Investidura sólida es metálica, resultado de una de las leyes que rigen el Cosmere. Habitualmente se generan por la influencia del [[Recipiente\|Recipiente]] de Esquirla, pero puede generarse de forma natural en algunos casos. Algunas de las Investiduras sólidas, como el caso del atium, rompen algunas leyes sobre cómo la Investidura se relaciona con objetos Investidos.
-Las grandes cantidades de Investidura concentradas en un lugar concreto tienden a abrir un agujero en los tres reinos (Espiritual, Cognitivo y Físico) y crear una [[Perpendicularidad\|perpendicularidad]]. Este efecto es similar a la gravedad generada por grandes cantidades de materia. Al igual que la materia, la Investidura causa dilatación del tiempo en cualquier cantidad, siendo el grado de dilatación del tiempo proporcional a la cantidad de Investidura en un área determinada, pero ésta es relativamente leve incluso para las [[Perpendicularidad\|perpindicularidades]]. La cantidad de Investidura condensada en [[Esquirla\|Esquirlas]] es capaz de causar un grado de dilatación temporal que sería prácticamente imposible de cualquier otra forma.
-Cuando una Esquirla está «corrompiendo otra, o a otro tipo de magia», el color rojo tiene tendencia a manifestarse.  Toda Investidura genera alguna reacción emocional en las personas. La Investidura tiene sabor para seres como [[Sangre Nocturna\|Sangre Nocturna]], y diferentes Investiduras tendrían diferentes sabores. La Investidura en bruto responde a pensamientos, emociones e Intención, especialmente de seres muy Investidos.
-La Investidura funciona de forma similar a la energía, en el sentido de que sigue su propia versión de las leyes de la termodinámica. No es posible crear ni destruir Investidura; sólo puede redistribuirse o cambiar de forma. Por consiguiente, la Investidura puede convertirse directamente en masa o energía, y viceversa.
-La Investidura funciona de una forma muy similar a la energía y tiene sus propias leyes de la termodinámica. No es posible destruirla, solo se puede redistribuir. Hay al menos cuatro leyes que rigen la Investidura, la última haciendo referencia a Adonalsium.  Una gran cantidad de Investidura concentrada en un mismo sitio suele perforar y formar un agujero a través de los tres reinos (Espiritual, Cognitivo y Físico) generando así una perpendicularidad. Esto es parecido a la gravedad que se genera por objetos con gran masa. Una gran cantidad de Investidura también puede provocar una dilatación temporal.
-
-> [!info] Esta página o sección usa información basada en teorías y especulacionesSe recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
-
-Hay al menos cuatro leyes que rigen la Investidura.
-
-
-
-
-
-Del hecho de que la Investidura sigue la Ley de Conservación de la Masa y la Energía, y que la Ley de Conservación del Momento se cumple en el Cosmere, se puede postular razonablemente que la Investidura líquida sigue las , que rigen el movimiento de los fluidos, y se deriva de estas dos leyes.
+- **[[Virtuosismo]]**: Los colores de Virtuosismo parecen ser el cian y el magenta.[49]
 
 ### Anti-Investidura
-Se sabe que la materia física tiene un opuesto llamado antimateria, materia compuesta por partículas opuestas que comparten muchas propiedades con la materia normal, pero manifestada de forma opuesta. (ej. Un protón y un antiprotón tienen la misma masa pero cargas eléctricas y campos magnéticos opuestos).La erudita [[Fusionado\|fusionada]] [[Rabeniel\|Rabeniel]] describe esto como un eje con polaridades opuestas. Ocurre de forma similar con la Investidura y la anti-Investidura en el Cosmere. Cuando la Investidura se combina con su correspondiente anti-Investidura, se destruyen mutuamente liberando una gran cantidad de energía. La reacción parece ser más violenta cuando se mezclan bajo presión.
-Khriss comenta que la existencia de la anti-Investidura se había teorizado durante un tiempo, pero que las antiluces generadas por [[Navani Kholin\|Navani Kholin]] y Rabeniel son su primera prueba de que la misma exista.
 
-## Acceder a la Investidura
-Se han podido observar muchas formas de acceder al poder de las Esquirlas a lo largo del [[Cosmere\|Cosmere]], pero todas comparten ciertas similitudes; una [[Conexi%C3%B3n\|Conexión]] o habilidad para Conectarse a una fuente de poder y un método para controlarlo. A grandes rasgos, la forma de acceder a la Investidura puede dividirse en dos tipos: física y mecánica; la fuente de la misma dependiendo de su fin (positivo, negativo o neutral) también influye en cómo se accede al poder.
-La mayoría de magias con fin positivo coinciden en necesitar de algún tipo de cambio espiritual; los [[Elantrino\|elantrinos]] están más cercanos al [[Reino Espiritual\|Reino Espiritual]] (a propósito de esto, este es el motivo por el cual la [[Hemalurgia\|hemalurgia]] consigue obtener más de un elantrino completo), los [[Alomante\|alomantes]] en el [[Scadrial cl%C3%A1sico\|Scadrial clásico]] y el [[Imperio Final\|Imperio Final]], tenían que romper para tener acceso al poder, y los [[Potenciador\|potenciadors]] “se conectan” a un [[Spren\|spren]] directamente. Una vez se ha establecido una vía, una llave (como los aones), un metal o un Mandato suelen indicar cómo actuar.
-Aunque se suele utilizar esta llave, las [[Esquirla\|Esquirlas]] pueden usar su propia Investidura para potenciar la magia. [[Dotaci%C3%B3n\|Dotación]] se rompe pedazos de sí misma para resucitar a los [[Retornado\|Retornados]], [[Conservaci%C3%B3n\|Conservación]] potencia la alomancia de [[Vin\|Vin]] con las [[Bruma\|brumas]], y algunas magias, como el [[Biocroma\|biocroma]] y la [[Feruquimia\|feruquimia]], trabajan con el poder que ya existe dentro de la propia persona (ya sea naturalmente o mediante la intervención de una Esquirla). Otros no tienen esta llave; en lugar de tirar directamente del poder de la Esquirla, los potenciadores absorben Investidura de las [[Alta tormenta\|altas tormentas]] y lo dirigen mediante su vínculo con su spren, de manera similar a los [[Fabrial\|fabriales]].
+Se sabe que la materia física tiene una opuesta llamada antimateria: materia compuesta por antipartículas que comparten muchas propiedades con las partículas de la materia ordinaria, pero manifiestan algunas de ellas de forma opuesta (por ejemplo, un protón y un antiprotón tienen la misma masa, pero cargas eléctricas y momentos magnéticos opuestos). La erudita [[Fusionado\|Fusionada]] [[Rabeniel]] describe esto como un eje con polaridades opuestas.[8] Existe una relación similar entre la Investidura y la anti-Investidura en el Cosmere. Cuando la Investidura se combina con su correspondiente anti-Investidura, ambas se aniquilan, lo que provoca la liberación de una gran cantidad de energía.[8] La reacción parece ser más violenta cuando ambas se juntan a la fuerza.[8]
 
-### Invested Arts
-Para más información, ver .
-Invested Arts are manifestations of Investiture that allow practitioners to use their abilities to manipulate Investiture. Planets, Shards, and the fundamental forces that make up the cosmere all affect an Invested Art's function and powers.
+[[Khriss]] señala que la existencia de la anti-Investidura ha sido teorizada durante algún tiempo, pero que las antiluces desarrolladas por [[Navani Kholin]] y Rabeniel son su primera evidencia de que realmente existe.[50]
 
-## Intención de uso
-La [[Intenci%C3%B3n\|Intención]] de un usuario es muy importante para varios sistemas mágicos; estos sistemas mágicos requieren un componente mental para funcionar. Algunos, como la [[Hemalurgia\|hemalurgia]], simplemente requieren que alguien tenga la intención de hacer un clavo cuando lo hace, y otros, como el [[Despertar\|despertar]], requieren complejas imágenes creadas en su mente con el Mandato hablado para funcionar.
-La hemalurgia sólo tiene un componente mental conocido: que el usuario o [[Esquirla\|Esquirla]] debe estar intentando usar la hemalurgia (esta es la Intención de [[Ruina\|Ruina]] cuando [[Fantasma\|Fantasma]] gana temporalmente la habilidad de quemar peltre). Este componente mental, si no está presente, convierte el clavo en un clavo de metal normal y simplemente daña a la víctima. Cuando está presente, controla lo que se ha robado cuando se utiliza junto con el punto de unión correcto. También se puede, con la Intención adecuada (junto con otros preparativos), realizar la hemalurgia sin matar a la víctima.
-El despertar es casi tan mental como hablado. Si la visualización del Mandato no es firme, el objeto despertado puede comportarse de manera desconocida o no hacerlo. Cuanto más complejo es el Mandato, más importante es ese componente mental.
-En la [[Potenciaci%C3%B3n\|potenciación]], el componente mental tiene diversos grados de necesidad dependiendo de la [[Potencia\|Potencia]] utilizada. El [[/wiki/Potenciaci%C3%B3n#Iluminaci.C3.B3n]] requiere una imagen extremadamente clara en la mente del usuario para crear una ilusión con la apariencia apropiada, pero con Potencias como la Gravitación el usuario no tiene que tener ninguna idea de lo que está haciendo; la Potencia hará lo mismo. Algunas Potencias requieren simplemente que el usuario desee que ocurra. A menudo, con la potenciación, esto puede lograrse empujando instintivamente la luz tormentosa hacia algo.
-La creación de la anti-Investidura, y la replicación de los anti-tonos de las Esquirlas, requiere una Intención activa para que funcione correctamente.
+## Formas
 
-## Categorías de Investidura
-En el Ars Arcanum de *[[Aleaci%C3%B3n de ley\|Aleación de ley]]*, [[Khriss\|la autora]] categoriza las tres [[Artes Met%C3%A1licas\|Artes Metálicas]]. Cada tipo de investidura se puede clasificar en tres categorías.
+### El Reino Espiritual
 
-### Investidura de fin positivo
-Cuando se practica una investidura de fin positivo, el practicante obtiene poder de una fuente externa. La Investidura es positiva en el sentido de que añade, en la mayoría de los casos temporalmente, poder al practicante. La mayoría de los tipos de investidura son de fin positivo.
-La alomancia extrae la Investidura de [[Conservaci%C3%B3n\|Conservación]] de forma similar a como el [[AonDor\|AonDor]] extrae el poder del [[Dor\|Dor]]; ambas se consideran de fin positivo ya que añaden poder al alomante o elantrino. El alomante de [[Atium\|atium]] extrae poder de la forma física concentrada de [[Ruina\|Ruina]], pero sigue considerándose de fin positivo, ya que el poder proviene de una fuente externa. La [[Luz tormentosa\|luz tormentosa]] actúa como una fuente externa para las [[Potencias\|Potencias]], por lo que el sistema también es de final positivo.
+#### Redespíritus
 
-### Investidura de fin neutral
-Para que un acto de investidura se considere de fin neutro, el poder no se gana ni se pierde. Un practicante manipula el poder que ya existe o el poder que proviene de sí mismo.
-La [[Feruquimia\|feruquimia]] es neutral, ya que la cantidad de Investidura permanece constante. El Despertar también se considera de final neutro, aunque se pierde el color.
+>“* Las almas, como vosotros las llamáis, son la parte de nuestro ser que está compuesta de Investidura pura. *”
+>\- Diseño a Yumi y Pintor[2]
 
-### Investidura de fin negativo
-En la práctica de una investidura de final negativo, se pierde algo de poder. La investidura de fin negativo es muy rara.
-La [[Hemalurgia\|Hemalurgia]] es de final negativo. La Investidura contenida en un clavo fuera del cuerpo decae.
+Todo en el Cosmere tiene un componente Espiritual hecho enteramente de Investidura y Conexiones, conocido como [[Redespíritu\|redespíritu]].[51] Ese componente Espiritual es la versión ideal del objeto o ser. Los humanos también pueden tener un elemento de **Investidura innata** en su interior, que forma parte de su redespíritu. La Investidura Innata es la Investidura adicional más allá de lo que es habitual para una redespíritu que permite acceder al Reino Espiritual y realizar Artes Investidas.[52][53] Sin embargo, los humanos pueden nacer con distintos niveles de Investidura innata. Por ejemplo, todos los scadrianos nacen con Investidura innata debido a la influencia de [[Conservación]]. Sin embargo, aquellos capaces de realizar [[Alomancia\|alomancia]] tienen un mayor grado de Investidura innata en ellos que los scadrianos sin poderes. La mayoría de los humanos del Cosmere tienen algún nivel de Investidura innata, siendo los [[Apagado\|apagados]], que han regalado deliberadamente sus alientos, una notable excepción.[52]
 
-## Color
->“*El color es como el sabor para los spren. Forma parte del alma de un objeto.*”
-\-El Hermano[43]
+#### Esquirlas
 
+Las [[Esquirla\|Esquirlas]] son seres de gran Investidura controlados por la mente de un Recipiente que existen principalmente en el Reino Espiritual. Como es un lugar de Investidura más allá del tiempo y el espacio, los efectos de las grandes cantidades de Investidura que existen en un lugar no se aplican en las Esquirlas en el Reino Espiritual.[54] El poder de una Esquirla engulle toda la Investidura con esa Intención en el Cosmere. Sin embargo, las limitaciones de la mente de un Recipiente hacen que gran parte de ese poder no esté bajo el control directo de una Esquirla en un momento dado.[24] A pesar de existir principalmente en el Reino Espiritual, una Esquirla puede Investir un planeta, lo que dificulta el viaje a otros lugares, pero no inhibe su presencia en el Reino Espiritual, donde todos los lugares existen como uno solo. Esto puede ser un proceso pasivo, cuando la Esquirla reside en un planeta y su Investidura comienza a filtrarse en el Reino Físico, o una elección activa de la Esquirla.[55][56]
 
-El color es una parte importante del [[Cosmere\|Cosmere]] y sus magias, y es relevante para cada manifestación de la Investidura. Algunos sistemas mágicos están conectados a través del funcionamiento del color en ellos. Ciertos colores están vinculados a un cambio en la Investidura, como que la Investidura corrompida sea roja.  La forma en que se ve el color y, por tanto, cómo afecta a la Investidura se debe principalmente a la percepción que tiene la gente de él.  Mantener grandes cantidades de Investidura durante periodos prolongados, como con los [[Aliento\|alientos]] y las [[Esquirla del Amanecer\|Esquirlas del Amanecer]], hará que una persona tenga una mayor percepción de los colores.
+### El Reino Cognitivo
 
-### Esquirlas
-Todas las [[Esquirla\|Esquirlas]] están asociadas a algunos colores. Sus [[Perpendicularidad\|perpendicularidades]] también:
+Al igual que el Reino Espiritual, el [[Reino Cognitivo]] está compuesto de Investidura.[57] Los habitantes del Reino Cognitivo, como los [[Spren\|spren]] nativos, también están formados por Investidura, pero han desarrollado sapiencia.[58] Cuando los seres físicos entran y salen completamente del Reino Cognitivo, el cuerpo físico se convierte en Investidura y luego retorna a su forma original.[59] Un componente de cómo se manifiesta el Reino Cognitivo en un planeta es la forma que adopta la Investidura en él. Por ejemplo, [[Scadrial]] aparece como [[Bruma\|bruma]] y [[Roshar]] como un mar de [[Esferas\|cuentas]]. Sin embargo, como todo lo relacionado con el Reino Cognitivo, la percepción es el factor que más influye en su apariencia.[60]
 
+### El Reino Físico
 
+Aunque Investidura es el término científico que abarca todas las variaciones, la gente en el Cosmere generalmente no lo utiliza en su habla cotidiana, a menos que provengan de un trasfondo de [[Saltamundos\|saltamundos]].[61] La mayoría de los planetas del Cosmere tienen una terminología única para referirse tanto a la variación de Investidura de ese planeta como al proceso de utilizarla. Por ejemplo, los [[Feruquimista\|feruquimistas]] se refieren al proceso de Investir una [[Mente de metal\|mente de metal]] como «rellenar» o «almacenar» y los [[Corredores del Viento]] se refieren al proceso por el que crean [[Enlace\|enlaces]] como «infundir».[62] La Investidura en diferentes planetas también se caracteriza por comportamientos y propiedades ligeramente diferentes que pueden hacer útil la distinción en la terminología. [[Aliento\|Alientos]], [[Bruma\|brumas]], y [[Luz\|luces]] son todas formas de Investidura gaseosa en diferentes planetas que están asociadas a diferentes Esquirlas, y todas tienen propiedades ligeramente diferentes que las hacen útiles en diferentes aplicaciones.[63]
 
+## Acceso
 
+### Artes Investidas
 
+Un [[Arte Investida]], a veces denominada arcano, es un sistema de magia en el [[Cosmere]].[64] Las Artes Investidas pueden variar enormemente en su apariencia, mecánica y efectos, pero todas implican que los practicantes sean [[Iniciación\|Iniciados]] y utilicen sus habilidades para manipular la Investidura.[65] Planetas, [[Esquirla\|Esquirlas]], y las fuerzas fundamentales que componen el Cosmere, afectan a la función y los poderes de un arcano.[66] Lo que diferencia a un Arte Investido de otros métodos de acceso a la Investidura es el hecho de que los practicantes deben estar Iniciados. La Iniciación puede implicar la genética, la decisión de una Esquirla u otros métodos desconocidos.[67]
 
+También pueden utilizar la Investidura de un practicante o de una fuente externa. Pueden clasificarse como de fin positivo, de fin neutro o de fin negativo, dependiendo de la ganancia o pérdida neta de Investidura en su uso.[68] La mayoría de los sistemas mágicos no ganan o no tienen ningún cambio neto en la cantidad de Investidura que se utiliza en el proceso de usar el Arte Investido.[69] La [[Hemalurgia\|hemalurgia]] destaca por ser el único Arte Investido conocido actualmente en el que se pierde la Investidura al usarla.[70]
 
+### Acceso mecánico
 
+>“*Así, nos hallamos ante otra imitación mecánica de algo que una vez estuvo solo disponible para unos pocos elegidos dentro de los límites de un Arte Investido. *”
+>\- Khriss sobre la creación de fabriales[71]
 
+Los efectos de algunas Artes Investidas pueden imitarse utilizando la tecnología. El ejemplo más destacado son los [[Fabrial\|fabriales]].[72] Se crean atrapando spren en gemas y colocándolos en carcasas metálicas de distintos tipos.[73] La combinación del metal y el spren utilizados en la creación de un fabrial crea diferentes efectos que cualquiera que posea uno es capaz de utilizar.[74] La otra imitación mecánica son las [[Mente de metal\|mentes de metal]] liberadas de [[Scadrial]], que cualquiera puede aprovechar a pesar de no tener los poderes [[Feruquímico\|feruquímicos]] pertinentes.[75]
 
+![[attachments/300px-Chiri-Chiri_unmasking_by_Marie_Seeberger.jpg|<<Chiri-Chiri\|Chiri-Chiri>> alimentándose de un <<Potenciación\|tejido de luz>>]] 
 
-### El color en la Investidura
-#### Nalthis
+### Manifestaciones naturales
 
+Es posible que una fuerza natural sea Investida. En [[Roshar]], las [[Alta tormenta\|altas tormentas]] lo están.[76] El [[Padre Tormenta]] también afirma que durante una alta tormenta, el poder de [[Honor]] se concentra en esta a medida que se desplaza por la tierra, uniendo temporalmente los tres [[Reinos]].[77] La luz solar también está Investida tanto en [[Taldain]] como en [[Cántico]]. En la actualidad no está claro hasta qué punto estos fenómenos se producen de forma natural o son Investidos activamente por una Esquirla o [[Adonalsium]].
 
+Las plantas y los animales han evolucionado para aprovechar la Investidura que existe de forma natural en estos planetas. Ésta potencia de forma natural el crecimiento y la salud de plantas y animales. En Cántico, las plantas tienen una ventana extremadamente limitada durante la cual se dan las condiciones necesarias para crecer antes de morir. La luz solar altamente Investida permite que las plantas alcancen la madurez y produzcan semillas antes de que las mate, permitiendo que el ciclo vital continúe en futuras rotaciones del planeta.[78] La alta tormenta de Roshar produce un efecto similar, aunque menos extremo, en la flora y la fauna, haciéndolas más resistentes y menos susceptibles a las enfermedades.[79] El [[Larkin\|larkin]], un animal de Roshar, se alimenta exclusivamente de Investidura para obtener la energía necesaria para vivir.[80] Aunque estos no son los únicos animales que han evolucionado para alimentarse de la Investidura, pudiendo encontrar a estos animales en planetas más allá de Roshar.[81] La [[Arena\|arena]] del [[Lado Diurno]] de Taldain está cubierta de un liquen que puede absorber la Investidura, volviéndose blanco cuando está Investido y negro cuando la Investidura se agota.[82]
 
-#### Sistema de Roshar
+Algunos animales también han evolucionado de forma natural para tener una relación simbiótica con las [[Astilla\|Astillas]]. En Roshar, las [[Gema corazón\|gemas corazón]] facilitan estos vínculos que permiten a las criaturas crecer más allá de los tamaños que normalmente serían posibles con la gravedad del planeta y permite a algunos animales volar.[83][84] En particular, los [[Ryshadio\|ryshadios]], que descienden de caballos traídos a Roshar en un momento más tardío de la historia del planeta, han evolucionado para vincularse con Astillas que les dan una cierta capacidad de sapiencia.[84] Los [[Aviar\|aviares]] forman una relación simbiótica con los parásitos Investidos.[85] Solo estos han desarrollado la capacidad de obtener poderes a través de este parásito.[86]
 
+### Vínculos
 
+Formar un vínculo con otra entidad es una de las formas más comunes de acceder a la Investidura. Los vínculos son conexiones entre entidades del [[Cosmere]] que existen fuera del [[Reino Físico]]. Todos los vínculos son básicamente iguales, con poderes y funciones que dependen de los poseedores del vínculo.[87] La naturaleza del [[Cosmere\|planeta]] también puede tener un efecto sobre lo que hace el vínculo. Los vínculos suelen formarse entre entidades con una Investidura superior a la normal (por ejemplo, [[Spren\|spren]]) y otras entidades, lo que les permite obtener mejoras. Se desconoce si una persona que solo tenga Investidura innata es capaz de crear un vínculo.[52] No se limitan a conexiones de entidades con una Investidura superior a la normal con entidades con una Investidura innata; también pueden establecerse entre dos entidades con una Investidura superior a la normal.[88] Actualmente se han denominado dos tipos de vínculos: el [[Vínculo Nahel\|vínculo Nahel]] y el [[Vínculo Luhel\|vínculo Luhel]]. El vínculo Nahel intercambia conciencia y un anclaje en el Reino Físico a cambio de acceso a la Investidura y a un Arte Investido. El vínculo Luhel intercambia materia física por acceso al uso de la Investidura. El agua es la única forma de materia física conocida hasta ahora que se intercambia.[89]
 
-#### Otros
+## Usos
 
+### Categorías de Investidura
 
-## Curación
-Muchos sistemas de magia en el [[Cosmere\|Cosmere]] cuentan con la capacidad de curar a una persona de cierto daño. Esto incluye tanto heridas físicas o esguinces, , e incluso daños críticos. Los pulmones y otras partes del cuerpo pueden regenerarse. Se puede utilizar esta curación para contrarrestar un veneno, enfermedades como un resfriado o el cáncer,  enfermedades crónicas como mala vista,  fatiga, e incluso daños en la propia [[Redesp%C3%ADritu\|alma]]. Curar constantemente heridas puede dejar al usuario insensible al dolor. La mayoría de formas de curación extrema no dependen del estado físico del cuerpo siempre y cuando el espíritu tenga poder en ese momento. Algunos sistemas de magia son mejores curando que otros, y la curación total puede ocurrir si una persona está lo suficientemente Investida.
-Los recuerdos pueden restaurarse mediante la curación, ya que se almacenan en la versión cognitiva de una persona y se codifican en su Investidura. Por eso las sombras cognitivas conservan sus recuerdos.
+#### Investidura cinética
 
-### Curar el alma
-Cuando se cura el alma, como una parte cortada de una [[Espada esquirlada\|espada esquirlada]], una nueva parte del alma se genera. Curar heridas del alma está más orientado al [[Reino Espiritual\|Reino Espiritual]]. Si un sistema de magia es suficientemente fuerte como para regenerar partes del cuerpo, curará desde la parte más grande. Si el cuerpo está cortado perfectamente por la mitad, comenzará desde una parte aleatoria. No todos los sistemas de magia son capaces de curar heridas del alma. Si el alma deja el cuerpo y después se cura, el alma no volverá al cuerpo curado, quedando inerte. Si un alma se cura pero no se vuelve a fijar correctamente al cuerpo, la persona dejará una estela residual cuando se mueva, solamente visible para las personas muy Investidas o conectadas al [[Reino Cognitivo\|Reino Cognitivo]].
+**Investidura cinética** es un término utilizado para referirse a la Investidura que se está utilizando o expresando.[90][53][91][92] Es la forma de Investidura que puede ser detectada por [[Bronce\|Buscadores]] o absorbida por [[Arena (Taldain)\|arena blanca]].[93][90][91] La investidura que está en uso activo es aparentemente más difícil de consumir para los humanos,[94] lo que no ocurre con todos los organismos que consumen Investidura.[92]
 
-### Limitaciones
-Existen ciertas limitaciones a la hora de curar mediante magia. Trastornos como la depresión que forman parte de la personalidad de una persona no se curarán. Una estimulación eléctrica a los músculos no podrá ser curada ya que no se está haciendo ningún daño al funcionamiento habitual de los músculos. El envejecimiento y algunas enfermedades genéticas tampoco se pueden curar.
-La gran mayoría de los procesos curativos se pueden interrumpir con [[Aluminio\|aluminio]]. Si hay aluminio en la herida, es imposible curar las zonas cercanas al mismo hasta que sea retirado del cuerpo.
+#### Investidura estática
 
-### La percepción de uno mismo
-La curación funciona en base a las tres versiones del usuario; Física, Cognitiva y Espiritual. La curación física se basa en el ideal de la persona en su versión Espiritual, que se filtra a través de su mente(versión Cognitiva). Casi todas las formas de curación del cosmere están filtradas por la percepción del usuario. Esto funciona con la curación tanto externa como interna. Cuando se cura a una persona externamente, se tienen en cuenta ambas percepciones. Si una persona no ha aceptado una herida como parte de sí misma, aún puede ser curada sin importar el tiempo que tenga. Sin embargo, si una herida es reciente, si la persona ha cambiado su forma de verse a sí misma y asume para sí esta herida, no podrá curarse. La percepción también puede hacer que los usuarios cambien su cuerpo para que coincida con su identidad, como una persona transexual que cambia su sexo biológico, o un humano que se convierte en cantor. Hay algunos sistemas mágicos que constituyen una excepción a esta regla.
-Usuarios muy Investidos pueden cambiar su versión Espiritual para acercarse a su versión Cognitiva, haciendo de la percepción propia más importante aún. Esto permite curar heridas antiguas si la persona no las asume como parte de sí misma, algo que sería imposible para personas menos Investidas.
+**Investidura estática**, también denominada **Investidura potencial**, es un término utilizado para la Investidura que se conserva en un recipiente como una gema, por lo que no está en uso.[90][92] Un objeto que contiene o está compuesto por Investidura estática se denomina **Investido**.[95] Los objetos Investidos, como las mentes de metal o las armaduras esquirladas, resisten el efecto de las Artes Investidas.[50] La Investidura estática se utiliza a menudo como batería, ya que la Investidura almacenada puede convertirse posteriormente en energía para alimentar dispositivos, aunque algunas tecnologías son más eficientes que otras a la hora de hacerlo.[96] La gema de un fabrial puede ser un ejemplo temprano de este uso.
 
-### Tipos de curación con Investidura conocidos
-#### Artes Metálicas
+#### Investidura innata
 
+**Investidura innata** es un término utilizado para referirse a la Investidura incorporada a un ser desde su nacimiento, sin incluir la Investidura natural que constituye el alma.[97][61] Ejemplos de Investidura Innata son el fragmento de [[Conservación]] en todos los [[Scadrial\|Scadrianos]], o el [[Aliento biocromático\|aliento biocromático]] en [[Nalthis]].[98][99][61]
 
+#### Investidura no vinculada
 
-#### El Dor
+**Investidura no vinculada** se refiere a la Investidura que está desligada de cualquier [[Identidad]].[8][100][101][102] Esto permite a cualquier persona con los poderes pertinentes acceder a ella como combustible para sus habilidades.[103][104]
 
+### Objetos Investidos
 
+Los objetos no están Investidos en su estado original. Pueden ser Investidos por una Esquirla o por una persona que cumpla los requisitos mencionados. Estos adquieren propiedades mágicas. Cuanto más Investido esté un objeto, más poder tendrá. Algunos ejemplos de objetos Investidos son:
 
-#### Sistema de Roshar
+- Las [[Mente de metal\|mentes de metal]] llenas de un [[Feruquimista\|feruquimista]]
 
+- Un clavo [[Hemalúrgico\|hemalúrgico]] cargado (el [[Pendiente de Vin\|pendiente de Vin]] o el [[Pendiente de Wax\|pendiente de Wax]])
 
+- Cualquier [[Aliento biocromático\|objeto despertado]]
 
+- [[Sangre Nocturna]], como una entidad biocromática de tipo IV
 
+- Las [[Armadura esquirlada\|armaduras]] y [[Hoja esquirlada\|hojas esquirladas]], así como las [[Hoja de Honor\|hojas de Honor]]
 
+Los objetos Investidos son más difíciles de afectar con cualquier sistema mágico; cuanta más Investidura más difícil de afectar.[105][106] Una vez que un objeto ha sido Investido, es muy difícil Investirlo también con otro tipo de Investidura.[107] A veces, cuando un objeto de uno de los Reinos tiene una gran cantidad de Investidura, puede adquirir consciencia (véase, por ejemplo, los [[Spren\|spren]] y Sangre Nocturna).
 
-#### Otros
+## Medición y detección
 
+![[attachments/225px-Sand_Experiment_Recharge.jpg|Del <<Diario de Khrissalla\|diario de Khrissalla>>: El tiempo que tarda la luz en <<Taldain\|Taldain>> en recargar por completo la <<Arena\|arena>>]] 
 
+### Medición
 
+La **unidad equivalente al aliento** (**UEA**) es una unidad de medida de la Investidura.[108] La unidad se basa en la cantidad de investidura de un [[Aliento biocromático\|aliento biocromático]] típico.[109][110][111] La Investidura innata de una persona equivale aproximadamente a una UEA.[112] Las personas en planetas muy Investidos no suelen tener más de tres UEA innatas de Investidura.[113]
 
-## Vínculos
-Los vínculos son Conexiones que existen fuera del [[Reino F%C3%ADsico\|Reino Físico]] entre entidades del [[Cosmere\|Cosmere]]. En esencia, todos los vínculos son iguales, con los poderes y funcionalidades dependiendo de las partes vinculadas. La naturaleza del [[/wiki/Cosmere#Planetas]] también tiene efecto en lo que hace el vínculo. Los vínculos normalmente se forman entre entidades con una Investidura superior a lo normal (por ejemplo los [[Spren\|spren]]) y otras entidades, concediéndoles ciertas habilidades. Se desconoce si una persona con Investidura innata puede crear un vínculo. Los vínculos no están limitados a entidades con Investidura superior a lo normal. También se puede formar un vínculo entre dos entidades con las mismas características de Investidura.
-
-### Tipos de entidades vinculables
-**[[Spren\|Spren]]**: Entidades del [[Reino Cognitivo\|Reino Cognitivo]], utilizado en primer lugar en relación a las Astillas de Honor, Cultivación, y Odium en el subastral roshariano.
-**Entidades [[Biocroma\|biocromáticas]] de tipo IV **: Entidades inorgánicas inteligentes creadas con [[Aliento\|alientos]].
-**[[Seon\|Seones]]**: Entidades inteligentes conectadas al [[AonDor\|AonDor]].
-**[[Aviar\|Aviar]]**: Pájaros infectados con gusanos simbióticos nativos al [[Pante%C3%B3n\|Panteón]].
-**[[%C3%89ter\|Éter]]**: Diversas entidades previas a la Fragmentación que son capaces de vincular a seres sapientes, intercambiando poder con ellos por agua. Son capaces de conectarse con muchas personas a la vez.
-### Vínculos por mundo esquirlado
-#### Vínculos en Roshar
-**El vínculo Nahel**: Este vínculo es entre un humano y ciertos tipos de [[Spren\|spren]] sapientes. El [[V%C3%ADnculo Nahel\|vínculo Nahel]] concede al humano acceso al sistema de magia conocido como [[Potenciaci%C3%B3n\|potenciación]], al mismo tiempo que el spren recibe la capacidad de mantener su conciencia en el Reino Físico. Hay diez tipos de [[V%C3%ADnculo Nahel\|vínculo Nahel]] cada uno de ellos dando acceso a dos [[Potencia\|Potencias]] diferentes. Véase [[Potenciaci%C3%B3n\|potenciación]] y [[V%C3%ADnculo Nahel\|vínculo Nahel]] para más información.
-**Vínculo con cantores**: Los [[Cantor\|cantores]] se pueden vincular con un spren. Esto concede una forma al cantor (cambio físico y mental). No todos los spren conceden una forma única; la mayoría de spren conceden la forma gris. Sin spren, los cantores existen en lo que se conoce como forma esclava ([[Parshmenios\|parshmenios]]). ). Los cantores en forma esclava tienen una capacidad mental muy limitada y son extremadamente dóciles. La forma gris da un poco más de voluntad y de capacidad mental. La forma esclava y la forma gris son físicamente similares. Los cantores pueden ser [[Potenciador\|potenciadores]], pero las formas de poder que existen conceden habilidades fuera de lo normal. Véase [[Cantor\|cantor]] para más información sobre las diferentes formas.
-**Hoja esquirlada**: Las [[Hoja esquirlada\|hojas esquirladas]] se pueden vincular a personas a través de gemas. La gema se coloca en la empuñadura de la espada y, después de una semana de contacto constante, la espada se puede descartar e invocar en el [[Reino F%C3%ADsico\|Reino Físico]]. La espada está sincronizada con el latido del portador y puede invocarse tras diez latidos. Los iris del portador se aclaran durante el proceso de vinculación. Vincular una espada esquirlada no da acceso a la [[Potenciaci%C3%B3n\|potenciación]].
-**Nergaoul**: [[Nergaoul\|Nergaoul]] puede vincularse a humanos que se acogen a la Emoción. Esto les infunde una sed de sangre y un deseo de luchar por encima de cualquier otra cosa. Con la ayuda de [[Odium\|Odium]], puede controlar completamente grandes grupos de personas a través del vínculo.
-**Yelig-nar**: [[Yelig-nar\|Yelig-nar]] puede vincularse a un humano  o [[Cantor\|cantor]], proporcionando acceso a todas las Potencias. Sus anfitriones parecen encontrarse en pleno control de sí mismos, pero deben concentrarse en controlar a Yelig-nar si no quieren ser consumidos por él.
-**Vínculos con spren menores**: Spren no inteligentes se pueden vincular con humanos. Este vínculo no da acceso a la [[Potenciaci%C3%B3n\|potenciación]], aunque spren específicos son capaces de vincularse los potenciadores para formar su [[Armadura esquirlada\|armadura esquirlada]].
-**Otros vínculos con spren**: Algunos spren pueden vincularse con animales nativos de Roshar, mejorándolos y proporcionándoles ciertas habilidades. Los animales con estos vínculos confirmados son los [[Abismoide\|abismoides]], chulls, [[Larkin\|larkin]], [[Ryshadio\|ryshadios]], y [[Anguila a%C3%A9rea\|anguilas aéreas]].
-**Hojas de Honor**: Las hojas de Honor conceden acceso a las Potencias a los humanos que las tocan, pero requiere de niveles peligrosos de luz tormentosa.
-
-#### Vínculos en Sel
-**Seones**: Un [[Seon\|seon]] puede crear un vínculo con humanos y [[Elantrino\|elantrinos]]. No se sabe mucho sobre este vínculo más que el [[Seon\|seon]] sigue y ayuda a la persona a la que está vinculada, actuando como un sirviente. Este vínculo no le da al [[Seon\|seon]] la habilidad innata de encontrar al humano al que está vinculado. Los seones buscarán a una nueva persona para vincular inmediatamente después de la muerte de su maestro; es común que el nuevo maestro haya sido previamente acordado. Durante el [[Reod\|Reod]], mientras la [[Shaod\|Shaod]] no conseguía transformar del todo al humano en [[Elantrino\|elantrino]], cualquier [[Seon\|seon]] vinculado a un [[Elantrino\|elantrino]] perdía la consciencia y acababa deambulando por la ciudad relativamente cerca de su maestro. Este vínculo concede nuevos y desconocidos poderes en [[Roshar\|Roshar]] y es muy similar al [[V%C3%ADnculo Nahel\|vínculo Nahel]].
-
-#### Vínculos en Primero del Sol
-**Aviar**: Los [[Aviar\|Aviares]] crean un vínculo con una persona y conceden un poder basado en el tipo de aviar vinculado. Estos pajaros consiguen su poder si se crían en una de las islas del panteón y comen un gusano nativo de la isla. Se desconoce el efecto en Roshar. Véase [[Aviar\|aviar]] para más información.
-**Otros animales infectados por gusanos**: Otros pájaros además de los aviares nativos de la isla pueden comer estos gusanos para crear un vínculo con un nuevo efecto (ej. Sak). Se desconoce si comer estos gusanos concede habilidades a otros animales que no sean pájaros.
-
-#### Vínculos en Nalthis
-**Entidades conscientes Despertadas sobre un anfitrión inorgánico**: También conocidos como Entidades BioCromaticas de tipo IV. La única entidad de este tipo conocida es [[Sangre Nocturna\|Sangre Nocturna]] y la espada espada de Celeste. [[Sangre Nocturna\|Sangre Nocturna]] es una espada consciente despertada con mil alientos únicamente con la instrucción de destruir el mal. Sangre Nocturna se vincula con cualquiera con quien quiera comunicarse y es capaz de hablar directamente a su mente. La distancia parece ser relevante, aunque más de la mente de [[Sangre Nocturna\|Sangre Nocturna]] y no de su habilidad. Mientras está sin hacer nada, [[Sangre Nocturna\|Sangre Nocturna]] se dirige a otras personas, tentándolas a desenfundar la espada. Las personas "puras" que no pueden ser tentadas sentirían grandes náuseas, llegando a inducirse el vómito. Cualquiera que sea capaz de blandir [[Sangre Nocturna\|Sangre Nocturna]] y sobrevivir, se vincula con la espada en mayor grado y ya no se siente repelido o anormalmente atraído a usarla. Aquellos incapaces de controlarla son controlados por ella, en efecto [[Sangre Nocturna\|Sangre Nocturna]] los maneja matando a todos los que están alrededor y absorbiendo toda la  de la víctima incluyendo la chispa de la vida (es decir, el alma). Este vínculo puede otorgar poderes adicionales en Roshar.
-
-#### Vínculos en Scadrial
-No se conocen vínculos en este planeta esquirlado.
-Importante: Mediante [[Hemalurgia\|hemalurgia]], podrían robarse vínculos y ser dados a una nueva persona.
-
-#### Vínculos en Lumar
-**El vínculo Luhel**: Este vínculo es entre un humano y un [[%C3%89ter\|éter]]. El [[V%C3%ADnculo Luhel\|vínculo Luhel]] permite al humano manipular el éter a cambio del agua de su cuerpo. Véase [[%C3%89ter\|éter]], [[V%C3%ADnculo Luhel\|vínculo Luhel]] y [[Comeesporas\|comeesporas]] para más información.
-
-#### Vínculos en Komashi
-En teoría, es posible formar un vínculo con una [[Pesadilla\|pesadilla]]. Se desconoce exactamente cómo se puede hacer esto, o qué efectos tendría un vínculo de este tipo en cualquiera de las partes.
-
-### Efectos conocidos de vínculos en otros planetas esquirlados
-Los vínculos en algunos planetas proporcionan a los poseedores de los vínculos poderes adicionales.
-
-#### Roshar
-Está confirmado que vínculos diferentes al [[V%C3%ADnculo Nahel\|Nahel]] conceden poderes al vinculante en Roshar. Los poderes que conceden son desconocidos, y no forman parte de las diez [[Potenciaci%C3%B3n\|potencias]]. Se conoce de que el vínculo con un seon podría generar estos poderes, dado que el vínculo con el seon es muy similar al Nahel.
-
-## Investidura en humanos
-Todo ser vivo presenta cierto nivel de Investidura. A esto se le llama la chispa de la vida. Todas las criaturas conscientes tienen un poco más de Investidura que los no inteligentes. La Chispa de la Vida o el alma de una persona crea algún tipo de interferencia cuando se trabaja con otras formas de investidura. Esta interferencia es el motivo por el que el metal dentro del cuerpo de una persona es muy resistente a un tirón de hierro o empujón de acero alomántico. Para afectar al metal dentro del cuerpo de una persona, se necesita un nivel de Investidura mucho más alto que el que la mayoría de humanos es capaz de albergar. Esto es relevante dado que el alma humana no cuenta como un objeto altamente Investido, e incluso una persona ni siquiera cuenta como un ente innatamente Investido si solo se posee la chispa de la vida.
-Por norma general, no se considera que los humanos tengan **Investidura innata**. Aunque, en algunos mundos, la Esquirla haya Investido a los humanos. Por ejemplo, [[Conservaci%C3%B3n\|Conservación]] dio parte de su poder para que los humanos pudieran desarrollar alomancia. En [[Nalthis\|Nalthis]] todo el mundo nace con un [[Aliento\|aliento]], pero el que renuncia al suyo deja de tener esta Investudira innata aunque sí que mantiene su chispa de la vida. Ambos casos son conocidos como **Investidura innata**.
-Bajo ciertas condiciones, algunos humanos pueden ser Investidos con más poder que otros. En general, cuanta mayor sea la Conexión entre un humano y una Esquirla, más poderoso es el humano. Un humano corriente en Scadrial está menos Conectado a [[Conservaci%C3%B3n\|Conservación]] que un [[Alomancia\|brumoso]], que a su vez está menos Conectado que un [[Alomancia\|nacido de la bruma]], estando estos por debajo de una persona que haya consumido [[Lerasium\|lerasium]] (la esencia física de Conservación), y a su vez esta lo estará menos que una persona usando un lago de Investidura líquida como el [[Pozo de la Ascensi%C3%B3n (in-world)\|Pozo de la Ascensión]]. Una persona que sostenga el poder de una [[Esquirla\|Esquirla]] es básicamente Investidura pura y no puede ser considerado humano mientras la posea.
-Las condiciones que se requieren para ser Investido con gran cantidad de poder varía en función del planeta esquirlado. Se asume que la Intención de cada Esquirla condiciona esta diferencia. En [[Scadrial\|Scadrial]] la Conexión con una Esquirla está determinada por la genética. En [[Sel\|Sel]] es la [[Shaod\|Shaod]] la cual ocurre a aquellos que viven en la zona correcta, y en [[Roshar\|Roshar]] tiene que ver con las acciones de la persona y en cómo viven su vida.
-
-## Investidura en objetos
-Los objetos no están Investidos en su forma original. Pueden ser Investidos por una Esquirla o por un humano con los requerimientos anteriores. Un objeto Investido consigue propiedades mágicas. Cuanto más Investido esté el objeto, más poder tiene. Ejemplos de esto pueden ser:
-
-Una [[Mente de metal\|mente de metal]] llena por un [[Feruquimista\|feruquimista]].
-Un clavo [[Hemal%C3%BArgico\|hemalúrgico]] cargado (el [[Pendiente de Vin\|pendiente de Vin]], o [[Pendiente de Wax\|el de Wax]]).
-Cualquier [[/wiki/Aliento biocrom%C3%A1tico#Tipos de entidades biocrom.C3.A1ticas]].
-[[Sangre Nocturna\|Sangre Nocturna]], como entidad biocromática de tipo IV.
-[[Armadura esquirlada\|Armaduras]] y [[Hoja esquirlada\|hojas esquirladas]], así como las [[Hoja de Honor\|hojas de Honor]].
-Los objetos Investidos son más difíciles de afectar por cualquier sistema de magia, cuanta mayor Investidura, más difícil será de afectar. Una vez un objeto ha sido Investido es muy complicado investirlo con una forma diferente de Investidura al mismo tiempo. Algunas veces cuando un objeto en uno de los reinos tiene una gran cantidad de Investidura, adquieren consciencia (ver, por ejemplo, [[Spren\|spren]] y [[Sangre Nocturna\|Sangre Nocturna]]).
-
-## Investidura en fenómenos naturales
-Es posible que una fuerza natural quede Investida. En [[Roshar\|Roshar]], [[Zahel\|Zahel]] afirma que las [[Alta tormenta\|altas tormentas]] están Investidas. El [[Padre Tormenta\|Padre Tormenta]] también afirma que durante una alta tormenta, el poder de [[Honor\|Honor]] se concentra en la tormenta mientras se mueve por la tierra, uniendo temporalmente los tres [[Reinos\|Reinos]].
-
-## Notas
-
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**El [[Cosmere\|Cosmere]]**|
-|-|-|
-|**[[Esquirla\|Esquirlas]]**|[[Ambici%C3%B3n\|Ambición]] · [[Armon%C3%ADa\|Armonía]] · [[Autonom%C3%ADa\|Autonomía]] · [[Capricho\|Capricho]] · [[Conservaci%C3%B3n\|Conservación]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Devoci%C3%B3n\|Devoción]] · [[Dominio\|Dominio]] · [[Dotaci%C3%B3n\|Dotación]] · [[Honor\|Honor]] · [[Invenci%C3%B3n\|Invención]] · [[Odium\|Odium]] · [[Piedad\|Piedad]] · [[Ruina\|Ruina]] · [[Valent%C3%ADa\|Valentía]] · [[Virtuosismo\|Virtuosismo]] · *[[Esquirla de Supervivencia\|Esquirla de Supervivencia]]*|
-|**[[Reino F%C3%ADsico\|Planetas]]**|[[Ashyn\|Ashyn]] · [[Bjendal\|Bjendal]] · [[Braize\|Braize]] · [[C%C3%A1ntico\|Cántico]] · [[Dhatri\|Dhatri]] · [[Komashi\|Komashi]] · [[Lumar\|Lumar]] · [[Mythos\|Mythos]] · [[Nalthis\|Nalthis]] · [[Obrodai\|Obrodai]] · [[Primero del Sol\|Primero del Sol]] · [[Roshar\|Roshar]] · [[Scadrial\|Scadrial]] · [[Sel\|Sel]] · [[Taldain\|Taldain]] · [[Treno\|Treno]] · [[UTol\|UTol]] · [[Vax\|Vax]] · [[Yolen\|Yolen]]|
-|**Términos**|[[Adonalsium\|Adonalsium]] · [[Fragmentaci%C3%B3n\|Fragmentación]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]] · [[Astilla\|Astilla]] · [[%C3%89ter\|Éter]] · [[Teor%C3%ADa Realm%C3%A1tica\|Teoría Realmática]] ·  · [[Arte Investida\|Arte Investida]] · [[Intenci%C3%B3n\|Intención]] · [[Conexi%C3%B3n\|Conexión]] · [[Identidad\|Identidad]] · [[Fortuna\|Fortuna]] · [[Redesp%C3%ADritu\|Redespíritu]] · [[Eje\|Eje]] · [[Perpendicularidad\|Perpendicularidad]] · Saltamundos · [[Lasca\|Lasca]] · [[Iniciaci%C3%B3n\|Iniciación]] · [[Resonancia\|Resonancia]]|
-|**Otros**|[[Hoid\|Hoid]] · [[Khrissalla\|Khriss]] · [[Cartas\|Cartas]] · [[Ire\|Ire]] · [[Sangre Espectral\|Sangre Espectral]] · [[Decimos%C3%A9ptima Esquirla\|Decimoséptima Esquirla]] · [[Luzdeplata\|Luzdeplata]]|
-
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**El [[Cosmere\|Cosmere]]**|
-|-|-|
-|**[[Esquirla\|Esquirlas]]**|[[Ambici%C3%B3n\|Ambición]] · [[Armon%C3%ADa\|Armonía]] · [[Autonom%C3%ADa\|Autonomía]] · [[Capricho\|Capricho]] · [[Conservaci%C3%B3n\|Conservación]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Devoci%C3%B3n\|Devoción]] · [[Dominio\|Dominio]] · [[Dotaci%C3%B3n\|Dotación]] · [[Honor\|Honor]] · [[Invenci%C3%B3n\|Invención]] · [[Odium\|Odium]] · [[Piedad\|Piedad]] · [[Ruina\|Ruina]] · [[Valent%C3%ADa\|Valentía]] · [[Virtuosismo\|Virtuosismo]] · *[[Esquirla de Supervivencia\|Esquirla de Supervivencia]]*|
-|**[[Reino F%C3%ADsico\|Planetas]]**|[[Ashyn\|Ashyn]] · [[Bjendal\|Bjendal]] · [[Braize\|Braize]] · [[C%C3%A1ntico\|Cántico]] · [[Dhatri\|Dhatri]] · [[Komashi\|Komashi]] · [[Lumar\|Lumar]] · [[Mythos\|Mythos]] · [[Nalthis\|Nalthis]] · [[Obrodai\|Obrodai]] · [[Primero del Sol\|Primero del Sol]] · [[Roshar\|Roshar]] · [[Scadrial\|Scadrial]] · [[Sel\|Sel]] · [[Taldain\|Taldain]] · [[Treno\|Treno]] · [[UTol\|UTol]] · [[Vax\|Vax]] · [[Yolen\|Yolen]]|
-|**Términos**|[[Adonalsium\|Adonalsium]] · [[Fragmentaci%C3%B3n\|Fragmentación]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]] · [[Astilla\|Astilla]] · [[%C3%89ter\|Éter]] · [[Teor%C3%ADa Realm%C3%A1tica\|Teoría Realmática]] ·  · [[Arte Investida\|Arte Investida]] · [[Intenci%C3%B3n\|Intención]] · [[Conexi%C3%B3n\|Conexión]] · [[Identidad\|Identidad]] · [[Fortuna\|Fortuna]] · [[Redesp%C3%ADritu\|Redespíritu]] · [[Eje\|Eje]] · [[Perpendicularidad\|Perpendicularidad]] · Saltamundos · [[Lasca\|Lasca]] · [[Iniciaci%C3%B3n\|Iniciación]] · [[Resonancia\|Resonancia]]|
-|**Otros**|[[Hoid\|Hoid]] · [[Khrissalla\|Khriss]] · [[Cartas\|Cartas]] · [[Ire\|Ire]] · [[Sangre Espectral\|Sangre Espectral]] · [[Decimos%C3%A9ptima Esquirla\|Decimoséptima Esquirla]] · [[Luzdeplata\|Luzdeplata]]|
-
-
-
-https://es.coppermind.net/wiki/Investidura
+### Detección
+
+>“* La arena se volvía blanca poco a poco cuando estaba expuesta a la luz tormentosa o del vacío. Sin embargo, si había algún fabrial utilizando la luz, la arena cambiaba más deprisa *”
+>\- Observaciones de Navani sobre la arena[92]
+
+Muchas de las Artes Investidas llevan incorporada de forma natural la capacidad de detectar la Investidura cinética.[114] Los métodos actualmente conocidos para hacerlo son la arena cubierta de microbios de [[Taldain]] y el [[Bronce\|bronce]] alomántico. La arena apagada del Lado Diurno se vuelve blanca cuando la Investidura cinética está cerca, lo que permite a la persona que la sostiene ver quién está usándola.[93] En teoría, la alomancia de bronce puede detectar todos los tipos de Investidura cinética, pero algunos son mucho más difíciles de detectar que otros.[115] En el caso de la feruquimia, el poder es mucho más difícil de detectar porque el feruquimista solo utiliza la Investidura interna, mientras que la alomancia se nutre de una fuente externa.[116] El tejido de luz es más silencioso y difícil de detectar que los enlaces o los fabriales. No se sabe si el motivo es similar al de la feruquimia. Los diferentes poderes en de los diferentes planetas tienen diferentes pulsos o longitudes de onda.[117] Un buscador experimentado puede distinguir entre esos poderes.[114] Dado que podría crearse un fabrial para detectar la alomancia emocional, los fabriales podrían ser una de las formas de detectar la Investidura cinética.[118]
+
+## Investidura conocida
+
+|**Investidura**|**[[Mundo esquirlado\|Mundo]]**|**[[Esquirla]] **|
+|-|-|-|
+|[[Brumas]]|[[Scadrial]]|[[Conservación]]|
+|[[Brumas]] negras|[[Scadrial]]|[[Ruina]]|
+|[[Aliento biocromático]]|[[Nalthis]]|[[Dotación]]|
+|[[Dor]]|[[Sel]]|[[Devoción]], [[Dominio]]|
+|[[Luz tormentosa]]|[[Roshar]]|[[Honor]]|
+|[[Luz del vacío]]|[[Roshar]]|[[Odium]]|
+|[[Luz de vida]]|[[Roshar]]|[[Cultivación]]|
+|[[Luz de guerra]]|[[Roshar]]|[[Honor]], [[Odium]]|
+|[[Luz de torre]]|[[Roshar]]|[[Honor]], [[Cultivación]]|
+|[[Hion]]|[[Komashi]]|[[Virtuosismo]]|

@@ -1,15 +1,14 @@
-|**Jal Mala**|
+---
+url: "https://es.coppermind.net/wiki/Jal_Mala"
+---
+|**Jal Mala **||
 |-|-|
-|**Died**|[[Assassin in White\|Assassin in White]]|
-|**Titles**|[[Highprince\|Highprince]] of [[Jah Keved\|Jah Keved]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Fallecido **|[[Asesino de Blanco]][1]|
+|**Títulos **|[[Alto príncipe]] de [[Jah Keved]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Jal Mala** is a [[Veden\|Veden]] [[Highprince\|Highprince]].
-Jal Mala was killed by [[Szeth\|Szeth]], either in his attack on King [[Hanavanar\|Hanavanar's]] feast or in an independent strike. His death was one of several among the Veden highprinces, which ultimately culminated in the [[Veden civil war\|Veden civil war]].
+**Jal Mala** es un [[Alto príncipe\|alto príncipe]] [[Veden]].
 
-
-
-https://coppermind.net/wiki/Jal_Mala
+Fue asesinado por [[Szeth]], ya fuese en su ataque al festín del rey [[Hanavanar]] o en un ataque independiente.[1] Su muerte fue una de las varias que se produjeron entre los altos príncipes veden, que finalmente culminaron en la [[Guerra civil veden\|guerra civil veden]].

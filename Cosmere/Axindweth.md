@@ -1,54 +1,47 @@
-|**Axindweth**|
+---
+url: "https://es.coppermind.net/wiki/Axindweth"
+---
+|**Axindweth **||
 |-|-|
-|**Abilities**|[[Worldhopper\|Worldhopper]], [[Feruchemy\|Feruchemist]]|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Saltamundos]], [[Feruquimia\|Feruquimista]]|
+|**Etnia **|[[De Terris\|de Terris]]|
+|**Mundo natal **|Scadrial|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Axindweth** is a Terris worldhopper and full [[Feruchemist\|Feruchemist]], currently on Roshar. Prior to the True Desolation, she serves as a member of King  [[Gavilar Kholin\|Gavilar Kholin's]] retinue involved in his dealings with the forces of [[Odium\|Odium]]. She meets with [[Venli\|Venli]] and gives her a [[Gemstone\|gemstone]] that contains [[Ulim\|Ulim]].
-In the lead up to the Night of Sorrows, she is stationed in Urithiru, where she kidnaps and tortures [[Vasher\|Vasher]] in an attempt to steal his Breaths. Axindweth is most likely a member of the [[Ghostbloods\|Ghostbloods]], and uses the same [[Aviar\|Aviar]] as [[Mraize\|Mraize]].
+**Axindweth** es una saltamundos terrisana y [[Feruquimista\|feruquimista]] completa, actualmente en Roshar. Antes de la Auténtica Desolación, servía como miembro del séquito del rey [[Gavilar Kholin]] que participa en sus tratos con las fuerzas de [[Odium]]. Se encuentra con [[Venli]] y le da una [[Gema\|gema]] que contiene a [[Ulim]].[1]
 
-## Contents
+En los días previos a la Noche de las Penas, se encuentra en Urithiru, donde secuestra y tortura a [[Vasher]] para intentar robarle sus alientos.[2] Axindweth es muy probablemente miembro de los [[Sangre Espectral]] y utiliza el mismo [[Aviar\|aviar]] que [[Mraize]].
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+## Apariencia y Personalidad
 
-3. [[#Before the War of Reckoning .281165 - 1167.29]] 
-3. [[#Assassination of Gavilar .28Tanat .3F 1167.29]] 
-3. [[#Torture of Zahel]] 
+Axindweth lleva un [[Havah\|havah]] [[Alezi\|alezi]] tradicional en las dos ocasiones en las que interactúa con [[Venli]] y [[Eshonai]]. Aunque Axindweth es ambiciosa y tiene sed de conocimiento, como demuestran sus preguntas a los [[Oyente\|oyentes]] y su conversación con Venli, y sabe cuándo retirarse antes de meterse en problemas.[3][1]
 
+## Atributos y habilidades
 
-4 Notes. [[#Notes]] 
+>“*Ah, siempre se me han dado bien los idiomas.*”
+>\- Axindweth a Venli sobre su habilidad para hablar la lengua de los oyentes sin aprenderla[1]
 
+Es probablemente una [[Terris\|terrisana]] y una [[Feruquimia\|feruquimista]] completa,[4] ya que lleva un gran número de anillos que le sirven de mentes metálicas. Axindweth puede aprender y hablar diferentes idiomas con facilidad, gracias a su feruquimia y a sus mentes metálicas.[3][1]
 
-## Appearance and Personality
-Axindweth wears a traditional [[Alethi\|Alethi]] [[Havah\|havah]] on both occasions where she interacts with [[Venli\|Venli]] and [[Eshonai\|Eshonai]]. Though Axindweth is ambitious and has a thirst for knowledge -- as demonstrated by her questions to the [[Listener\|listeners]] and her conversation with Venli -- and she knows when to withdraw before getting into trouble.
+## Historia
 
-## Attributes and Abilities
->“*Oh, I've always been good with languages.*”
-\-Axindweth to Venli on her ability to speak the listener language without learning it[1]
+### Antes de la Guerra de la Venganza (1165 - 1167)
 
-She is likely a [[Terris\|Terriswoman]] and a known full [[Feruchemist\|Feruchemist]] since she wears a large number of rings that serve as metalminds. Axindweth can easily learn and speak different languages, owing to her Feruchemy and her metalminds.
+Durante un viaje a las [[Llanuras Quebradas]] con los [[Oyentes\|oyentes]], [[Gavilar]] llevó un séquito de asistentes. Axindweth, que supuestamente era ayudante de cirujano, se acercó a [[Eshonai]] y le preguntó qué veía cuando miraba a los [[Vientospren\|vientospren]], y si había visto algún spren actuando como persona, o si alguno le había hablado. Eshonai observó que llevaba una gran cantidad de anillos en la mano derecha, lo que parecía poco práctico. Más tarde, cuando Eshonai sacó su cuchillo de caza para cortar algo, Axindweth le preguntó si podía verlo más de cerca. Le hizo un gesto a Gavilar para que se acercara, y luego teorizó que el cuchillo de Eshonai debía datar de la [[Falsa Desolación]].[5]
 
-## History
-### Before the War of Reckoning (1165 - 1167)
-During a trip to the [[Shattered Plains\|Shattered Plains]] with the [[Listener\|listeners]], [[Gavilar\|Gavilar]] brought a retinue of attendants. Axindweth, who was allegedly a surgeon's assistant, approached [[Eshonai\|Eshonai]] and asked her what she saw when she looked at some [[Windspren\|windspren]], then asked her whether or not she'd seen some spren acting like people or some who talked to her. Eshonai noted that she wore a great deal of rings on her right hand, which seemed impractical. Later, when Eshonai pulled out her hunting knife to cut something, Axindweth asked if she could take a closer look at it. She beckoned Gavilar over, then theorized that Eshonai's knife must date back to the [[False Desolation\|False Desolation]].
-After [[Venli\|Venli]] and Eshonai's family moved into one of the ten cities (craters on the edge of the Shatered Plain), defeating the family of listeners that held it beforehand, Axindweth appeared again with Gavilar's retinue. She found Venli sitting outside the city, staring at the broken plateaus below. She conversed with Venli in the listener tongue, much to Venli's surprise, and said that she's always been good at languages. Introducing herself as Axindweth, she asked if Venli would like to learn to obtain a [[Regal\|form of power]]. Despite Venli's protests, she questioned the listeners' faith in their ancestors. Finally, she enticed Venli into her offer by suggesting there were forms of power that could heal someone. As Venli expressed shock, Axindweth retrieved a blood-red, glowing [[Gemstone\|gemstone]] from her safehand sleeve. She instructed Venli to take the gem and break it in a storm to find the answers she sought, then left.
+Después de que la familia de [[Venli]] y Eshonai se instalaran en una de las diez ciudades (cráteres en el límite de las Llanuras Quebradas), derrotando a la familia de oyentes que la poseía anteriormente, Axindweth apareció de nuevo con la comitiva de Gavilar. Encontró a Venli sentada fuera de la ciudad, mirando las mesetas rotas de abajo. Conversó con Venli en la lengua de los oyentes, para sorpresa de Venli, y dijo que siempre se le habían dado bien los idiomas. Presentándose como Axindweth, le preguntó si a Venli le gustaría aprender a obtener una [[Regio\|forma de poder]]. A pesar de las protestas de Venli, cuestionó la fe de los oyentes en sus ancestros. Finalmente, convenció a Venli de su oferta sugiriendo que había formas de poder que podían curar a alguien. Mientras Venli expresaba su asombro, Axindweth sacó de la manga de su mano segura una gema roja como la sangre que brillaba. Le indicó a Venli que tomara la [[Gema\|gema]] y la rompiera en una tormenta para encontrar las respuestas que buscaba, y luego se marchó.[1]
 
-### Assassination of Gavilar (Tanat ? 1167)
-For more information, see [[Assassination of Gavilar\|Assassination of Gavilar]].
-At the feast that Gavilar held to celebrate the treaty between the listeners and Alethi, Venli and [[Ulim\|Ulim]] searched for a bag of gemstones that Axindweth left in the palace for Venli's scholars. Venli asked Ulim where Axindweth was. Ulim insisted that Axindweth hadn't contacted him in a few days, but promised she'd leave more gemstones at the rendezvous point. Once Venli and Ulim reached the rendezvous point, a privy room, they found a ciphered note from Axindweth in an empty chamber pot. In the note, Axindweth wrote that she'd been discovered by [[Gereh\|another one]] of her kind, who was an agent working for a different entity. This agent turned Gavilar against her, and soon after, Axindweth fled [[Roshar\|Roshar]].
+### Asesinato de Gavilar (Tanat ? 1167)
 
-### Torture of Zahel
->“*That woman is a full Feruchemist. You reacted in time despite her manyfold speed enhancement. And the use of Abrasion...your manipulation of forces...*”
-\-Zahel to Lift on the skill displayed in her defeat of Axindweth[3]
+En la fiesta que Gavilar celebró para festejar el tratado entre los oyentes y los alezi, Venli y [[Ulim]] buscaron una bolsa de gemas que Axindweth dejó en el palacio para los eruditos de Venli.  Venli preguntó a Ulim dónde estaba Axindweth. Ulim insistió en que Axindweth no se había puesto en contacto con él desde hacía unos días, pero prometió que dejaría más gemas en el punto de encuentro. Una vez que Venli y Ulim llegaron al punto de encuentro, una sala privada, encontraron una nota cifrada de Axindweth en un orinal vacío. En la nota, Axindweth escribió que había sido descubierta por [[Gereh\|otro]] de los suyos, que era un agente que trabajaba para una entidad diferente. Este agente puso a Gavilar en su contra, y poco después, Axindweth huyó de [[Roshar]].[3]
 
-At some point during the next eight years, Axindweth returned to Roshar, and after the [[Occupation of Urithiru\|Occupation of Urithiru]], she was found torturing a captive [[Zahel\|Zahel]], attempting to get him to give her his [[Breath\|Breath]]. He was held in a room in [[Urithiru\|Urithiru]] that had been lined with [[Aluminum\|aluminum]], so the [[Sibling\|Sibling]] was not able to detect her activity. The room also held [[Gereh's Aviar\|Lift's Aviar]], and the bird's vocalizations could be heard through the door, which brought the attention of the Sibling, and, in turn, [[Lift\|Lift]], who broke into the room to find both captives. Axindweth attempted to have her two accomplices seize the Edgedancer, but she evaded them; Axindweth then tried to use Feruchemical [[Steel\|speed]] to do it herself, but a patch of floor that Lift had affected with [[Abrasion\|Abrasion]] unexpectedly held her, breaking her ankles. She was presumably taken away by the tower's guards.
+### Tortura de Zahel
 
+>“*That woman is a full Feruchemist. You reacted in time despite her manyfold speed enhancement. And the use of Abrasion...your manipulation of forces... *”
+>\- Zahel a Lift sobre la habilidad mostrada en su derrota de Axindweth[4]
 
-
-https://coppermind.net/wiki/Axindweth
+Ocho años después, Axindweth había regresado a Roshar y torturado a un [[Zahel]] cautivo, intentando que le entregara sus [[Aliento\|alientos]].[2] Lo retuvo en una habitación de [[Urithiru]] que había sido forrada de [[Aluminio\|aluminio]]; el [[Hermano]] no fue capaz de detectar su actividad. En la habitación también se encontraba el [[Aviar de Gereh\|aviar de Lift]]; las vocalizaciones del pájaro podían oírse a través de la puerta, lo que llamó la atención del Hermano y, a su vez, de [[Lift]], que irrumpió en la habitación para encontrar a ambos cautivos. Axindweth intentó que sus dos cómplices apresaran a la Danzante del Filo, pero ésta los eludió; Axindweth intentó entonces utilizar [[Acero\|velocidad]] feruquímica para hacerlo ella misma, pero un trozo de suelo que Lift había afectado con [[Abrasión]] la retuvo inesperadamente, rompiéndole los tobillos. Probablemente se la llevaron los guardias de la torre.[4]

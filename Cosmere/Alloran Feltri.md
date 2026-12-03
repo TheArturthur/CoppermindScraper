@@ -1,21 +1,23 @@
-|**Alloran Feltri**|
+---
+url: "https://es.coppermind.net/wiki/Alloran_Feltri"
+aliases:
+  - "Feltri"
+---
+|**Alloran Feltri **||
 |-|-|
-|**Abilities**|[[Rioter\|Rioter]] (alleged)|
-|**Profession**|Politician|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Capacidades **|[[Encendedor]] (presunto)|
+|**Oficio **|Político|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“* Vote for Passion! Vote for Freedom! Vote for Feltri!*”
-\- An advertisement placed by Canalworkers for Feltri[1]
+>“* ¡vote por la PASIÓN! ¡vote por la LIBERTAD! ¡vote por FELTRI! *”
+>\- Un mensaje de los trabajadores del Canal por Feltri[1]
 
+**Alloran Feltri** es un político de [[Elendel]], en [[Scadrial]].
 
-**Alloran Feltri** is a politician in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-He was a candidate for the Canalworkers 2nd Seat in the elections for the Elendel legislature in the fall of 341 [[Catacendre\|PC]], and was considered the prohibitive favorite. However, *[[The Elendel Daily\|The Elendel Daily]]* ran an article alleging that he was an [[Allomancer\|Allomancer]] and that he may have used his abilities to influence his constituents, which would have been a major scandal. The broadsheet's source was a former mistress of Feltri's who claimed that he was a [[Rioter\|Rioter]].
+Era el candidato para el segundo asiento de los trabajadores del Canal en las elecciones para la legislatura de Elendel del otoño de 341 [[Catacendro\|PC]], y considerado el gran favorito. Sin embargo, el *[[Diario de Elendel\|diario de Elendel]]* publicó un artículo en el que se le acusaba de ser [[Alomante\|alomante]] y de usar sus habilidades para influenciar a sus votantes, lo que podría haber sido un escándalo mayor. La fuente del periódico era una antigua amante de Feltri que afirmaba que él era un [[Encendedor\|encendedor]].[1]
 
-## Trivia
-His last name is similar to that of Elendel entrepreneur [[Carmine Feltry\|Carmine Feltry]], but there is no confirmed connection between them.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Alloran_Feltri
+- Su apellido es similar al de la empresaria de Elendel [[Carmine Feltry]], pero no hay una conexión confirmada entre ellos.

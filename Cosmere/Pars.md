@@ -1,34 +1,26 @@
-|**Pars**|
+---
+url: "https://es.coppermind.net/wiki/Pars"
+aliases:
+  - "Pars el Muerto"
+---
+|**Pars **||
 |-|-|
-|**Residence**|[[Weathering\|Weathering]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Residencia **|[[Erosión]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Pars the Deadman** was a murderer who was caught by [[Waxillium Ladrian\|Waxillium Ladrian]] in [[Weathering\|Weathering]].
+**Pars el Muerto** era un asesino capturado por [[Waxillium Ladrian]] en [[Erosión]].[1]
 
-## Contents
+## Personalidad
 
-1 Personality. [[#Personality]] 
-2 History. [[#History]] 
+Pars aparentemente es un oponente digno para Wax, lo suficientemente difícil de capturar como para que fuese aclamado como uno de los mayores logros de Wax.[1] Parece que comenzó a jugar algún tipo de juego mental contra Wax, matando a gente como a la hija del [[Viejo Burlow]] y dejándolos donde sabía que Wax los encontraría.
 
-2. [[#Life and Capture]] 
-2. [[#Legacy]] 
+## Historia
 
+### Vida y captura
 
-3 Notes. [[#Notes]] 
+Pars era originalmente carnicero en Elendel.[1] Empezó su carrera como asesino en [[Elendel]], matando mendigos. Cuando lo atraparon, Pars escapó a [[Erosión]] en [[Los Áridos\|los Áridos]]. Wax fue alertado de su presencia y logró rastrearlo en algún momento dentro de los últimos cinco años. Fue una captura difícil; Wax pasó muchas noches con ansiedad y sin dormir tratando de atrapar a Pars, con la ayuda de [[Miles Dagouter]]. La hija del [[Viejo Burlow]] es una de sus victimas conocidas, acabó con su vida y dejó el cuerpo en el centro de Erosión para que Wax la encontrase.
 
+### Legado
 
-## Personality
-Pars is apparently a worthy opponent for Wax, difficult enough to capture that he was heralded as one of Wax's greatest catches. It seems that he began playing a sort of antagonistic mind game with Wax, killing people like [[Old Burlow\|Old Burlow's]] daughter and leaving them where he knew that Wax would find them.
-
-## History
-### Life and Capture
-Pars was originally a butcher in Elendel. He started out his career as a murderer in [[Elendel\|Elendel]], killing beggars. When he was caught, Pars escaped to [[Weathering\|Weathering]] in the [[Roughs\|Roughs]]. Wax was alerted to his presence and managed to track him down sometime within the previous five years. It was a difficult capture; Wax spent many anxious and sleepless nights trying to catch Pars, with the help of [[Miles Dagouter\|Miles Dagouter]]. [[Old Burlow\|Old Burlow's]] daughter is the one of Pars' victims that is known, he killed her and left her body in the center of Weathering for Wax to find.
-
-### Legacy
-The case of Pars was one of many that disillusioned [[Miles\|Miles]] about Elendel. He felt that the city should have sent men to help Wax track down Pars. He believed that this proved that the corrupt citizens of Elendel didn't really care about the Roughs at all.
-
-
-
-https://coppermind.net/wiki/Pars
+El caso de Pars fue uno de muchos que desilusionaron a [[Miles]] sobre Elendel.[1]  Sentía que la ciudad debería haber enviado hombres para ayudar a Wax a rastrear a Pars. Creía que esto demostraba que los ciudadanos corruptos de Elendel no se preocupaban realmente por los Áridos.

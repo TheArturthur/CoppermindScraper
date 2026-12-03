@@ -1,12 +1,11 @@
-|**Chamrav**|
+---
+url: "https://es.coppermind.net/wiki/Chamrav"
+---
+|**Chamrav **||
 |-|-|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Emperor's Soul\|The Emperor's Soul]]*|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Chamrav** is an artisan of renown in the [[Rose Empire\|Rose Empire]] on [[Sel\|Sel]].
-[[Gaotona\|Gaotona]] mistook [[Wan ShaiLu\|Wan ShaiLu's]] [[Forgery\|Forgery]] of a table to be an imitation of Chamrav's work.
+**Chamrav** es un artesano de renombre en el [[Imperio Rosa]] de [[Sel]].[1]
 
-
-
-https://coppermind.net/wiki/Chamrav
+[[Gaotona]] confundió la [[Falsificación\|falsificación]] de una mesa de [[Wan ShaiLu]] con una imitación de la obra de Chamrav.

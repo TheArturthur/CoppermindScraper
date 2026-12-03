@@ -1,25 +1,31 @@
-|**Gneorndin Cett**|
+---
+url: "https://es.coppermind.net/wiki/Gneorndin_Cett"
+aliases:
+  - "Gneorndin"
+---
+|**Gneorndin Cett **||
 |-|-|
-|**[[House Cett\|House Cett]]**|
-|**Parents**|[[Ashweather\|Ashweather]], [[Allrianne's mother\|mother]]|
-|**Siblings**|[[Allrianne\|Allrianne]]|
-|**Groups**|Venture army, [[Originators\|Originators]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**[[Casa Cett]] **||
+|**Padres **|[[Ashweather]], [[Madre de Allrianne\|madre]]|
+|**Hermanos **|[[Allrianne]]|
+|**Grupo **|Ejército de Venture, [[Originadores]]🐱︎|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Gneorndin Cett** is the only son of [[Ashweather Cett\|Ashweather Cett]] on [[Scadrial\|Scadrial]].
+**Gneorndin Cett** es el único hijo de [[Ashweather Cett]] en [[Scadrial]].[1]
 
-## Personality
-Gneorndin has a strong protective instinct for his family. He dislikes [[Breeze\|Breeze]] for being in a relationship with his sister, [[Allrianne\|Allrianne]], who is much younger than Breeze. When [[Vin\|Vin]] threatens his father's life, Gneorndin attempts to protect his father, despite his lack of powers and fear of Vin's abilities.
+## Personalidad
 
-## History
-After the [[Collapse\|Collapse]], Gneorndin invited King [[Elend Venture\|Elend Venture]] to meet with his father, King [[Ashweather Cett\|Ashweather Cett]] in a week to discuss [[Allrianne\|Allrianne]]. He accused Elend of kidnapping her, even though he knew it was not true. Gneorndin also seemed to know at that point that Breeze was in a relationship with Allrianne, due to the fact that he glared at Breeze and did not seem to like him very much.
-When [[Vin\|Vin]] launched her attack with [[Zane Venture\|Zane Venture]] on [[Keep Hasting\|Keep Hasting]], Gneorndin was there. Although he had no [[Allomantic\|Allomantic]] powers, Gneorndin tried to protect his father from Vin's wrath. On Cett's request, Vin simply knocked him aside rather than seriously injuring or killing him.
-After Cett joined his forces with Elend's, Gneorndin was at the meeting of the crew when Elend explained how the encroaching [[Mist\|mists]] of the [[Deepness\|Deepness]] would soon make growing conventional crops impossible.
-As Gneorndin is the only known male member of [[House Cett\|House Cett]] (aside from [[Ashweather\|Ashweather]]), it seems likely that through his lineage the house continued to exist past the [[Catacendre\|Catacendre]] and into [[Mistborn Era 2\|Mistborn Era 2]] and modern Scadrial.
+Gneorndin tiene un fuerte instinto protector por su familia. No le gusta [[Brisa]] porque mantiene una relación con su hermana, [[Allrianne]], que es mucho más joven que él.[1] Cuando [[Vin]] amenaza la vida de su padre, Gneorndin intenta proteger a este, a pesar de su ausencia de poderes y el miedo que siente por las habilidades de Vin.[2]
 
+## Historia
 
+Tras el [[Colapso]], Gneorndin invitó al rey [[Elend Venture]] para encontrarse con su padre, el rey [[Ashweather Cett]] durante una semana para discutir sobre [[Allrianne]].[1] Acusó a Elend de haberla secuestrado, aunque sabía a ciencia cierta que eso no era verdad. Gneorndin también parecía ser consciente entonces de que Brisa tenía una relación con Allrianne, debido a que le fulminó con la mirada y no parecía que le gustara demasiado.[1]
 
-https://coppermind.net/wiki/Gneorndin_Cett
+Cuando [[Vin]] decidió atacar con [[Zane Venture]] la [[Casa Hasting\|Fortaleza Hasting]], Gneorndin estaba ahí.[2] Aunque no tenía poderes [[Alomancia\|alománticos]], intentó proteger a su padre de la ira de Vin. A petición de Cett, ella simplemente lo apartó en vez de herirlo gravemente o matarlo.
+
+Después de que Cett uniera sus fuerzas con las de Elend, Gnerondin estuvo presente en la reunión de la banda en la que Elend explicó cómo la invasiva [[Bruma\|bruma]] de [[La Profundidad\|la Profundidad]] pronto imposibilitaría el crecimiento de los cultivos convencionales.[3]
+
+Como Gneorndin es el único miembro varón conocido de la [[Casa Cett]] (a parte de [[Ashweather]]), es muy posible que a través de su linaje la casa continuara existiendo pasado el [[Catacendro]] y durante [[Mistborn (saga)\|Mistborn Era 2]] y la época moderna de Scadrial.[4]

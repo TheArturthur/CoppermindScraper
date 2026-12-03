@@ -1,25 +1,27 @@
-|**Sssizme**|
+---
+url: "https://es.coppermind.net/wiki/Sssizme"
+---
+|**Sssizme **||
 |-|-|
-|**Profession**|Human Species Expert|
-|**Species**|[[Varvax\|Varvax]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Starsight\|Starsight]]*|
+|**Oficio **|Experto en la especie humana|
+|**Especie **|[[Varvax]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Estelar]]*|
 
->“*An outdated law, the need to preserve the cultures of dangerous species must be balanced against the need to protect the peaceful species of the Superiority*”
-\-Sssizme on humans[1]
+>“*Una ley anticuada. La necesidad de preservar las culturas de especies peligrosas debe equilibrarse con la necesidad de proteger las especies pacíficas de la Supremacía. *”
+>\- Sssizme sobre los humanos[1]
 
+**Sssizme** es un [[Varvax\|varvax]] experto en la especie humana. Es muy crítico con las políticas del gobierno de la [[Supremacía]] relacionadas con la contención de la raza humana.[1]
 
-**Sssizme** is a [[Varvax\|varvax]] expert on the human species. They are highly critical of the [[Superiority\|Superiority]] government policies related to containment of the human race.
+## Apariencia y personalidad
 
-## Appearance and Personality
-Sssizme has a light pink exoskeleton, uses blunt, forceful language, and does not consider violence against unintelligent beings to be barbaric, indicating they have more aggressive views than is typically seen in members of the Superiority.
-They are prejudiced against human kind, believing humans to be unintelligent and akin to insects, and advocate for the extermination of the species. Sssizme does not believe that the humans should have been preserved under Superiority law, finding the benefits of retaining human culture to be outweighed by the threat they pose to the people of the Superiority.
+Sssizme tiene un exoesqueleto rosa claro, utiliza un lenguaje contundente y no considera bárbara la violencia contra seres poco inteligentes, lo que indica que tiene opiniones más agresivas de lo que se suele ver en los miembros de la Supremacía.[1]
 
-## History
-At some point, Sssizme may have provided recommendations to High Minister [[Ved (Skyward)\|Ved]], regarding the treatment of the humans, and advocated for harsher conduct.
-In a televised interview, Sssizme went on a rant against the government, criticizing their policies against the humans and labeling them as weak. Sssizme argued that the remaining humans were a bomb waiting to explode and a danger to civilization, and claimed that the government had been covering up their own inadequacies relating to the humans containment. Sssizme called for the complete extermination of the [[Detritus\|Detritus]] "experiment" and blamed High Minister Ved, and their administration, for covering up the uncontrolled explosion of human aggression seen in the past decade.
+Tiene prejuicios contra los humanos, a los que considera poco inteligentes y semejantes a insectos, y aboga por el exterminio de la especie. Sssizme no cree que debieran haber sido preservados bajo la ley de la Supremacía, ya que considera que los beneficios de conservar la cultura humana son mayores que la amenaza que suponen para los habitantes de la Supremacía.[1]
 
+## Historia
 
+En algún momento, Sssizme puede haber proporcionado recomendaciones al Alto Ministro [[Ved (Escuadrón)\|Ved]], en relación con el tratamiento de los humanos, y abogó por una conducta más dura.[1]
 
-https://coppermind.net/wiki/Sssizme
+En una entrevista televisada, Sssizme despotricó contra el gobierno, criticando sus políticas contra los humanos y tachándolas de débiles. Argumentó que los humanos que quedaban eran una bomba a punto de explotar y un peligro para la civilización, y afirmó que el gobierno había estado encubriendo sus propias deficiencias en relación con la contención de los humanos. Sssizme pidió la completa exterminación del "experimento" [[Detritus]] y culpó al alto ministro Ved, y a su administración, de encubrir la explosión incontrolada de agresividad humana que se había visto en la última década.[1]

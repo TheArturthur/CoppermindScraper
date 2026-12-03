@@ -1,18 +1,21 @@
-|**Poco**|
+---
+url: "https://es.coppermind.net/wiki/Poco"
+---
+|**Poco **||
 |-|-|
-||
-|**Type**|Spacecraft, DDF Ships|
-|**World of Origin**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|![[attachments/200px-Ben-bryant-poco2.jpg]]||
+|**Tipo **|Nave espacial, Nave de la FDD|
+|**Mundo de origen **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-The **Poco** is a basic [[Starfighter\|starfighter]] used by the [[DDF\|DDF]]. [[Spensa\|Spensa's]] first ship was a Poco.
-Spensa states that "they looked like glorified pencils with wings." These are the ships recreated holographically in the [[Flight School\|Flight School's]] flight simulators.
+El **Poco** es un [[Caza estelar\|caza estelar]] básico utilizado por la [[FDD]]. La primera nave de [[Spensa]] fue un Poco.
 
-## Capabilities
-Pocos are equipped with [[Destructor\|Destructors]], [[IMP\|IMPs]], [[Light-lance\|Light-lances]], shields, and a A-19 booster. Other features include gravitational capacitors ([[GravCap\|GravCaps]]) and an [[Acclivity ring\|acclivity ring]].
-Pocos do not have a self-destruct function, but do have the capability to eject the pilot in case of crash.
-The Poco is stated to be a "basic but fast" model. Standard fighting speed is Mag-1, and the maximum speed for a Poco is Mag-10, with Mag being 300 miles per hour.
+Spensa afirma que "parecían lápices venidos a más con alas".[1] Estas son las naves recreadas holográficamente en los simuladores de vuelo de la [[Escuela de vuelo\|escuela de vuelo]].[1]
 
+## Capacidades
 
+Los Pocos están equipados con [[Destructor\|destructores]], [[PMI]], [[Lanza de luz\|lanzas de luz]], escudos y un propulsor A-19.[1][2] Otras características incluyen condensadores gravitacionales ([[ConGrav\|ConGravs]]) y un [[Anillo de pendiente\|anillo de pendiente]].[1]{{book ref|Skyward|2}
 
-https://coppermind.net/wiki/Poco
+Los Pocos no tienen una función de autodestrucción, pero tienen la capacidad de expulsar al piloto en caso de accidente.[1]
+
+Se dice que el Poco es un modelo "básico pero rápido".[3] La velocidad estándar de combate es Mag-1, y la velocidad máxima para un Poco es Mag-10,[4] siendo Mag más de 450 kilómetros por hora.[5]

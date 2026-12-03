@@ -1,46 +1,41 @@
-|**Skathan**|
+---
+url: "https://es.coppermind.net/wiki/Skathan"
+---
+|**Skathan **||
 |-|-|
-|**Abilities**|Ageless; other unspecified abilities|
-|**Titles**|Emperor of the [[Dynasty\|Dynasty]]|
-|**Residence**|[[Iiaria\|Iiaria]]|
-|**Ethnicity**|[[Darksider\|Darksider]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Capacidades **|No envejece; otras habilidades no especificadas[1]|
+|**Títulos **|Emperador de la [[Dinastía]]|
+|**Residencia **|[[Iiaria]]|
+|**Etnia **|[[Del Lado Oscuro\|del Lado Oscuro]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-**Skathan** is the emperor of the [[Dynasty\|Dynasty]] on the [[Darkside\|Darkside]] of [[Taldain\|Taldain]].
+**Skathan** es el emperador de la [[Dinastía]] en el [[Lado Oscuro]] de [[Taldain]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Aparenta tener unos veinte años.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-He appears to be in his mid-twenties.
+>“*He visto al emperador hacer cosas imposibles para alguien normal.  *”
+>\- Baon, sobre Skathan[1]
 
-## Attributes and Abilities
->“*I have seen the Emperor do things impossible for a normal man.*”
-\-Baon, on Skathan[1]
+[[Baon]] le dice a Khriss que Skathan no parece envejecer, y se dice que lleva vivo cientos de años. También da a entender que Skathan tiene otras habilidades mágicas.[1] Mientras el Lado Oscuro tiene algunas manifestaciones desconocidas de [[Investidura]],[3] se desconoce si el origen y la naturaleza de los poderes de Skathan provienen de las [[Marcas estelares\|marcas estelares]] o algo diferente.[2]
 
+## Historia
 
-[[Baon\|Baon]] tells Khriss that Skathan does not appear to age, and is said to have been alive for hundreds of years. He also implies that Skathan has other magical abilities. While Darkside does have some manifestations of [[Investiture\|Investiture]], it is unknown if the source and nature of Skathan's powers are based on [[Starmarks\|Starmarks]] or something different.
+Según Baon y Khriss, Skathan residía en la nación oscurense de [[Iiaria]].[1][2]
 
-## History
-According to Baon and Khriss, Skathan resided in the Darkside nation of [[Iiaria\|Iiaria]].
+>“*La Dinastía es muy eficiente evitando que la tecnología se expanda más de lo que quieren.  Skathan, el emperador actual, sabe lo peligroso que puede ser un poquito de conocimiento.*”
+>\- Khriss, a Kenton[4]
 
->“*The Dynasty is quite proficient at keeping technology from spreading farther than they want it to. Skathan, the current Emperor, knows how dangerous a little knowledge can be.*”
-\-Khriss, to Kenton[4]
+No se sabe cómo llegó Skathan al poder, pero en la época de la crisis del [[Diem]] se daba a entender que había ejercido un control autocrático sobre la Dinastía durante al menos un siglo, y quizá mucho más tiempo. Khriss señaló que Skathan suprimió la difusión de nuevas tecnologías (como las pistolas) entre las naciones del Lado Oscuro, junto con al menos algunos derechos básicos, como la posibilidad de viajar entre provincias.[2][4] También tiene un ejército de [[Tallado por las estrellas\|tallados por las estrellas]].[2] Los oscurenses que vivían en [[Kezare]] en el [[Lado Diurno]] crearon un enclave étnico en la ciudad conocido como [[Lonzare]], pero esto no era de dominio público porque Skathan no quería que la gente supiera que había tráfico entre los continentes.[5]
 
-It is not known how Skathan came to power, but by the time of the crisis in the [[Diem\|Diem]] it was implied that he had held autocratic control over the Dynasty for at least a century, and perhaps much longer. Khriss noted that Skathan suppressed the spread of new technology (such as pistols) among Darkside nations, along with at least some basic rights, like the right to travel between provinces. He also has an army of [[Starcarved\|starcarved]]. Darksiders that lived in [[Kezare\|Kezare]] on the [[Dayside\|Dayside]] created an ethnic enclave known as [[Lonzare\|Lonzare]] in the city, but this was not common knowledge because Skathan did not want people to know that there was traffic between the continents.
-Some residents of the Dynasty actively worked to unseat Skathan. [[Loaten\|Loaten]] was his former Chief Minister of Diplomacy, and was rumored to have made an attempt on Skathan's life, although his motives were unclear. Skathan claims to have had Loaten executed for betraying him. Prince [[Gevalden\|Gevalden]] came to Dayside looking for a weapon to use against Skathan, who has threatened to invade [[Elis\|Elis]] if they do not voluntarily surrender to the Dynasty, to bring stability to his "troubled" homeland, which Khriss believed to be the [[Sand mastery\|sand masters]]. After Gevalden's death, Khriss traveled to Dayside to seek out the sand masters; she also performed [[/wiki/Khrissalla%27s Journal#Sand Experimentation]] on [[Sand (Taldain)\|white sand]] and [[Sandling\|sandling]] carapace in the hopes of independently discovering a weapon that Skathan was not familiar with. Loaten told Khriss that the Dynasty was likely aware of her "secret" mission because it kept close tabs on anyone perceived to be an enemy; Baon was indeed sent to Dayside by the Dynasty to watch Khriss and determine if sand mastery was a threat to the Dynasty. While Skathan's Elite may be sent undercover alone for spying or assassination missions, he will alwys send a back-up when a mere soldier is undercover.
-Despite Skathan's suppression of technology, the Dynasty had some of the most advanced technology in the [[Cosmere\|cosmere]] during his rule.
+Algunos habitantes de la Dinastía trabajaron activamente para desbancar a Skathan. [[Loaten]] era su antiguo ministro jefe de diplomacia, y se rumoreaba que había atentado contra la vida de Skathan, aunque sus motivos no estaban claros. Skatan afirma que hizo ejecutar a Loaten por traicionarle.[5] EL príncipe [[Gevalden]] llegó al Lado Diurno en busca de un arma que pudiera utilizar contra Skathan, que había amenazado con invadir [[Elis]] si no se rendían voluntariamente a la Dinastía para devolver la estabilidad a su "turbulenta" patria,[2] que Khriss creía que eran los [[Maestría de la arena\|maestros de la arena]].[6] Tras la misteriosa muerte de Gevalden, Khriss viajó al Lado Diurno para buscar a los maestros de la arena;[2] también realizó [[Diario de Khrissalla\|experimentos científicos]] con [[Arena (Taldain)\|arena blanca]] y caparazón de [[Cavadizo\|cavadizo]] con la esperanza de descubrir de forma independiente un arma con la que Skathan no estuviera familiarizado.[1][7] Loaten le dijo a Khriss que probablemente la Dinastía estaba al tanto de su misión "secreta", ya que vigilaba de cerca a cualquiera que se considerara enemigo;[5] de hecho, Baon fue enviado al Lado Diurno por la Dinastía para vigilar a Khriss y determinar si la maestría de la arena era una amenaza para ellos.[8][9] Aunque la élite de Skathan puede ser enviada en solitario para misiones de espionaje o asesinato, siempre enviará refuerzos cuando se trate de un simple soldado.[9]
 
-## Trivia
-In the [[White Sand (prose)\|prose version]], the leader of the Dynasty was known as **Scythe**.
+A pesar de la supresión de la tecnología por parte de Skathan, la Dinastía poseía una de las tecnologías más avanzadas del [[Cosmere]] durante su gobierno.[10]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Skathan
+- En la [[Arena Blanca (prosa)\|versión en prosa]], el líder de la Dinastía era conocido como **Scythe**.

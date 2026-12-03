@@ -1,15 +1,17 @@
-|**Lord Hue**|
+---
+url: "https://es.coppermind.net/wiki/Lord_Hue"
+aliases:
+  - "Hue"
+---
+|**Lord Hue **||
 |-|-|
-|**Groups**|[[Luthadel Assembly\|Luthadel Assembly]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Grupo **|[[Asamblea de Luthadel]]🐱︎|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Lord Hue** is a [[Noble\|noble]] member of the [[Luthadel Assembly\|Luthadel Assembly]].
-During the deposition of King [[Elend Venture\|Elend Venture]], he votes for King [[Ashweather Cett\|Ashweather Cett]] and then, after Lord [[Habren\|Habren]] changed his vote to Lord [[Ferson Penrod\|Ferson Penrod]], Hue followed suit, ensuring Penrod's victory.
+**Lord Hue** es un [[Noble\|noble]] miembro de la [[Asamblea de Luthadel]].[1]
 
-
-
-https://coppermind.net/wiki/Lord_Hue
+Durante la destitución del rey [[Elend Venture]], él vota por el rey [[Ashweather Cett]] y luego, una vez que lord [[Habren]] cambia su voto por lord [[Ferson Penrod]], Hue lo imita, asegurando la victoria de Penrod.

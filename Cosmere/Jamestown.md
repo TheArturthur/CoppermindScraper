@@ -1,13 +1,14 @@
-|**Jamestown**|
+---
+url: "https://es.coppermind.net/wiki/Jamestown"
+---
+|**Jamestown **||
 |-|-|
-|**State**|[[New Britannia\|New Britannia]]|
-|**Nation**|[[United Isles of America\|United Isles of America]]|
-|**World**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
+|**Estado **|[[Nueva Britania]]🐱︎|
+|**Nación **|[[Islas Unidas de América]]🐱︎|
+|**Mundo **|[[Tierra (El rithmatista)]]|
 
-**Jamestown** is a city in the [[United Isles of America\|United Isles of America]].
-It is located on the southern tip of New Britannia and is one of the largest cities in the United Isles.
-It is also the location of the [[Armedius Academy\|Armedius Academy]].
+**Jamestown** is a city in the United Isles of America.[1]
 
+It is located on the southern tip of New Britannia[1] and is one of the largest cities in the United Isles.[2]
 
-
-https://coppermind.net/wiki/Jamestown
+It is also the location of the Armedius Academy.

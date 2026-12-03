@@ -1,13 +1,15 @@
-|**Penelope Portreau**|
+---
+url: "https://es.coppermind.net/wiki/Penelope_Portreau"
+---
+|**Penelope Portreau **||
 |-|-|
-|**Profession**|Actor|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Oficio **|Actriz|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Penelope Portreau** is an actor on [[Scadrial\|Scadrial]].
-In the month of Cladence through the end of the following month of 342 [[Catacendre\|PC]], she starred in a performance of *[[The Den of the Survivor\|The Den of the Survivor]]*, a play about the overthrow of the [[Final Empire\|Final Empire]], at the [[Uptown Trio Theater\|Uptown Trio Theater]] in [[New Seran\|New Seran]]. She preformed along with her co-star, [[Javier DaLeuc\|Javier DaLeuc]], and they were both mentioned in an advertisement in *[[The New Ascendancy\|The New Ascendancy]]* for the performance. By the year 348 [[Catacendre\|PC]], she and [[Trevva Cett-Venture\|Trevva Cett-Venture]] were performing daily re-enactments of [[Waxillium Ladrian\|Waxillium Ladrian's]] discovery of the [[Bands of Mourning\|Bands of Mourning]] at the [[Sovereign's temple\|Sovereign's temple]] for [[Basin Bill\|Basin Bill's]] tours to the area and were mentioned in his advertisement in *[[The Two Seasons\|The Two Seasons]]*.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+**Penelope Portreau** es una actriz de [[Scadrial]].[1]
 
-
-https://coppermind.net/wiki/Penelope_Portreau
+En el mes de Cladence y hasta el final del siguiente mes de 342 [[Catacendro\|PC]], protagoniza una actuación de *[[La guarida del Superviviente]]*, una obra sobre la caída del [[Imperio Final]], en el [[Teatro Trío del Centro]] en [[Nueva Seran]]. Ella actúa junto a su compañero de escena, [[Javier DaLeuc]], y ambos son mencionados en un anuncio de la actuación en *[[El Nuevo Ascendiente]]*.[1] Para el año 348 [[Catacendro\|PC]], ella y [[Trevva Cett-Venture]] estaban interpretando diariamente recreaciones del descubrimiento de los [[Brazales de Duelo (in-world)\|Brazales de Duelo]] por [[Waxillium Ladrian]] en el [[Templo del Soberano\|templo del Soberano]] para las visitas de [[Bill de la Cuenca]] en la zpona comose menciona en su anuncio en *El Nuevo Ascendiente*.[2]

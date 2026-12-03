@@ -1,16 +1,18 @@
-|**Zentu**|
+---
+url: "https://es.coppermind.net/wiki/Zentu"
+---
+|**Zentu **||
 |-|-|
-|**Species**|[[Dione\|Dione]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Starsight\|Starsight]]*|
+|**Especie **|[[Dione]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
 
-**Zentu** is a [[Dione\|dione]] philosopher and scientist and is known for their work on the properties of life.
-Their theory claims that for something to be considered *alive* it must have the ability to change over time, the ability to respond to stimuli, and the ability to reproduce. Information on their work can be found in the [[Starsight (station)\|Starsight]] information archive.
-[[M-Bot\|M-Bot]] accesses information on Zentu while debating his own existence with [[Spensa\|Spensa]].
+**Zentu** es une [[Dione\|dione]] filósofe y científice y es conocide por su trabajo sobre las propiedades de la vida.[1]
 
-## Trivia
-Currently, there is no clear consensus on the definition of . Change, response, and reproduction are three of the common physiological functions used in biology to describe life, with other common categorizes include; homeostasis, organization, metabolism, and growth.
+Su teoría afirma que para que algo se considere *vivo* debe tener la capacidad de cambiar con el tiempo, la capacidad de responder a estímulos y la capacidad de reproducirse. Se puede encontrar información sobre su trabajo en el archivo de información de [[Visión Estelar]].[1]
 
+[[M-Bot]] accede a información sobre Zentu mientras debate su propia existencia con [[Spensa]].[1]
 
-https://coppermind.net/wiki/Zentu
+## Curiosidades
+
+- En la actualidad, no existe un consenso claro sobre la definición de vida. Cambio, respuesta y reproducción son tres de las funciones fisiológicas comunes utilizadas en biología para describir la vida, con otras categorizaciones comunes incluyen; homeostasis, organización, metabolismo y crecimiento.[2]

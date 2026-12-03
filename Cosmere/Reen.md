@@ -1,43 +1,37 @@
-|**Reen**|
+---
+url: "https://es.coppermind.net/wiki/Reen"
+---
+|**Reen **||
 |-|-|
-|**Family**|
-|**Parents**|[[Vin's mother\|Mother]]|
-|**Siblings**|[[Vin\|Vin]], [[Vin's sister\|sister]]|
-|**Died**||
-|**Groups**|[[Camon's crew\|Camon's crew]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Familia **||
+|**Padres **|[[Madre de Vin\|Madre]]|
+|**Hermanos **|[[Vin]], [[Hermana de Vin\|hermana pequeña]]|
+|**Fallecido **|[1]|
+|**Grupo **|[[Banda de Camon]]|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*When you're alone, no one can betray you.*”
-\-Reen
+>“*Cuando estás sola, nadie puede traicionarte. *”
+>\- Reen
 
+**Reen** es un huérfano [[Skaa\|skaa]] de [[Luthadel]] en [[Scadrial]]. Vivía con su hermanastra [[Vin]], su [[Madre de Vin\|madre]] y la [[Hermana de Vin\|hermana de Vin]] hasta que descubrió que esta última había sido asesinada por su madre. Los dos vivieron en las calles y trabajaron en los bajos fondos, hasta que con el tiempo entraron a trabajar en la [[Banda de Camon\|banda de Camon]].[2]
 
-**Reen** is a [[Skaa\|skaa]] orphan from [[Luthadel\|Luthadel]] on [[Scadrial\|Scadrial]]. He lived with his half sister [[Vin\|Vin]], his [[Vin's mother\|mother]] and [[Vin's sister\|Vin's sister]] until he discovered that Vin's sister had been murdered by their mother. The two lived on the streets and worked in the underground, until eventually coming to work in [[Camon\|Camon's]] [[Camon's crew\|crew]].
+## Apariencia y personalidad
 
-## Contents
+Sin embargo, no se sabe mucho sobre el aspecto de Reen; es un individuo brutal, que a menudo golpea a Vin sin motivo alguno, aunque él afirma que es para endurecerla. No confía en nadie, y no duda en inculcar esta idea también a [[Vin]]. Aunque es frecuentemente violento y duro con Vin, se preocupa por ella, ya que la salvó de su madre[3], y la protegió de ser encontrada por los [[Obligador\|obligadores]].[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Quotes. [[#Quotes]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+## Historia
 
+Era medio hermano de [[Vin]] y la cuidó en su infancia. La crió para que desconfiara de todo y no se fiara de nadie, incluido él mismo, afirmando siempre que al final la traicionaría. Más tarde, fue capturado por los [[Inquisidor de acero\|inquisidores de acero]], pero nunca reveló la existencia de Vin; a pesar de ser torturado día y noche, insistió en que ella había muerto de hambre hacía años.[1]
 
-## Appearance and Personality
-Not much is known about Reen's appearance, however; Reen is a brutal individual, who often beats Vin for little or no reason, though he claims it is to toughen her up. He trusts no one, and is not hesitant about drilling this idea into [[Vin\|Vin]] as well. Though Reen is frequently violent and harsh toward Vin, he does care, as he saved her from their mother, and protected her from being found by the [[Obligator\|Obligators]].
+Reen y Vin vivían originalmente con su madre, que era la progenitora que ambos compartían.[3] Tras la muerte de la hermana de Vin a manos de su madre, Reen se marchó con ella para ganarse la vida en los bajos fondos skaa. La pareja viajó con diferentes bandas por varios pueblos y ciudades del Dominio Central. Cuando Reen dejó a Vin, estaban sirviendo en la banda de [[Camon]] en [[Luthadel]]. Camon afirmaba que Reen le debía una gran suma de dinero, aunque se desconoce el motivo de ello.[3]
 
-## History
-He was half brother to [[Vin\|Vin]] and looked after her in their childhood. He raised Vin to be wary of everything and trust no one, including himself, always claiming that he would betray her in the end. Later, he was captured by the [[Steel Inquisitor\|Steel Inquisitors]], but he never revealed Vin's existence; despite being tortured day and night, he insisted that she had starved to death years ago.
-Reen and Vin originally lived with their mother, who was the parent they both shared. After the death of Vin's sister by her mother's hands, Reen left with Vin to earn a living in the skaa underground. The pair traveled with different crews around various towns and cities in the central dominance. When Reen left Vin, they were serving in [[Camon\|Camon's]] crew in [[Luthadel\|Luthadel]]. Camon claimed that Reen owed him a large sum of money, though the reason behind this is unknown.
-Throughout her life Vin was plagued by Reen's voice, which advised her against trusting in anyone. Although many times, she simply would remember Reen's constant warning about trusting others. During the [[Siege of Fadrex City\|Siege of Fadrex City]], Vin discovers, through a conversation with the Shard himself, that [[Ruin\|Ruin]] was responsible for the frequent "whispers" in her head from Reen's voice. Ruin accomplished this by speaking to her via her [[Hemalurgy\|Hemalurgically]] charged [[Vin's earring\|earring]].
+A lo largo de su vida, Vin estuvo atormentada por la voz de Reen, que le aconsejaba no confiar en nadie. Aunque muchas veces, simplemente recordaba la constante advertencia de Reen sobre confiar en los demás. Durante el [[Asedio de Ciudad Fadrex]], Vin descubre, a través de una conversación con la propia Esquirla, que [[Ruina]] era la responsable de los frecuentes «susurros» en su cabeza con la voz de Reen. Ruina lo consiguió hablando con ella a través de su [[Pendiente de Vin\|pendiente]] cargado [[Hemalurgia\|hemalúrgicamente]].[4]
 
-## Quotes
-For more quotes, see [[Reen/Quotes\|/Quotes]].
-## Trivia
-A character named Reen featured in chapter 11 of the unpublished prose version of *[[White Sand (prose)\|White Sand]]*.
+## Citas
 
+## Curiosidades
 
-https://coppermind.net/wiki/Reen
+- Un personaje llamado Reen apareció en el capítulo 11 de la versión en prosa sin publicar de *[[Arena Blanca (prosa)\|Arena Blanca]]*.

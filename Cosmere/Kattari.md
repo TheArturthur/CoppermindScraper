@@ -1,16 +1,18 @@
-|**Kattar**|
+---
+url: "https://es.coppermind.net/wiki/Kattari"
+---
+|**Kattari **||
 |-|-|
-||
-|**Type**|Weapon|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Arma|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-A **kattar**, pl. **kattari**, is a bladed weapon on [[Roshar\|Roshar]]. It is a thick triangular weapon somewhere between a dagger and a small sword in size. The kattar is held in one hand by a handle perpendicular to the blade, and can be thrusted with a pushing or punching motion. This makes them very useful in close confines, and they are popular in western Roshar. The blade can be ornate, and the weapon is small enough to be carried in a side sheath at the waist.
-When [[Dalinar Kholin\|Dalinar Kholin]] visited [[Azimir\|Azimir]] in Jes 1174, the guards that accompanied [[Noura\|Noura]] were armed with kattari. Dalinar noted that he had always wanted one of the blades himself. [[Baxil\|Baxil]] also carried a kattar in Palah 1174 when he met with [[Axies the Collector\|Axies the Collector]].
+Un **kattari** es un tipo de espada corta en [[Roshar]].[1]
 
-## Trivia
-The description of the kattar bears some similarity to a [[Thaylen\|Thaylen]] blade known as a [[Gtet\|gtet]].
-A real-life triangular dagger from India known as the katar was originally known as a "kaţţāri" in the  language. Some examples of this real-life weapon look nearly identical to the one depicted in *[[Wind and Truth\|Wind and Truth]]*.
+Tiene forma triangular y es popular en el oeste del continente. Cuando [[Dalinar Kholin]] visita [[Azimir]] en [[Azir]], los guardias que acompañan a [[Noura]] van armados con kattari. Dalinar siempre ha querido un kattari.[1]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Kattari
+- La descripción del kattari guarda cierta similitud con una hoja [[Thayleño\|thayleña]] conocida como [[Gtet\|gtet]].[2]
+
+- Una daga triangular real de la India conocida como katar se conocía originalmente como "kaţţāri" en el idioma Tamil.[3]

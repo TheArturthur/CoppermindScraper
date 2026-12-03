@@ -1,12 +1,12 @@
-|**Salumon**|
+---
+url: "https://es.coppermind.net/wiki/Salumon"
+---
+|**Salumon **||
 |-|-|
-|**Region**|[[Sea of Lost Lights\|Sea of Lost Lights]]|
-|**World**|[[Shadesmar\|Shadesmar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Mar de las Luces Perdidas]]🐱︎|
+|**Mundo **|[[Shadesmar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Salumon the Third Tower** is a settlement in the [[Sea of Lost Lights\|Sea of Lost Lights]]. It is near the [[Thaylen Sea\|Thaylen Sea]] and the [[Caretaker of Laughter\|Caretaker of Laughter]].
-In the [[Physical Realm\|Physical Realm]], Salumon would be south of [[Thaylenah\|Thaylenah]].
+**Salumon la Tercera Torre** es un asentamiento en el [[Mar de las Luces Perdidas\|mar de las Luces Perdidas]].[1] Se encuentra cerca del [[Mar de Thaylen\|mar de Thaylen]] y del [[Custodio de la Risa]].
 
-
-
-https://coppermind.net/wiki/Salumon
+En el [[Reino Físico]], Salumon estaría al sur de [[Thaylenah]].[2]

@@ -1,31 +1,21 @@
-|**Bastien Severington**|
+---
+url: "https://es.coppermind.net/wiki/Bastien_Severington"
+---
+|**Bastien Severington **||
 |-|-|
-|**Profession**|Mayor|
-|**Residence**|[[Bilming\|Bilming]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Oficio **|Alcalde|
+|**Residencia **|[[Bilming]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Lord **Bastien Severington** is the mayor of [[Bilming\|Bilming]] in the [[Elendel Basin\|Elendel Basin]] on [[Scadrial\|Scadrial]] during the year 342 [[Catacendre\|PC]].
+Lord **Bastien Severington** es el alcalde de [[Bilming]], en la [[Cuenca de Elendel]], en [[Scadrial]] en el año 342 [[Catacendro\|PC]].[1]
 
-## Contents
+## Historia
 
-1 History. [[#History]] 
+### Peltrenautas
 
-1. [[#Pewternauts]] 
-1. [[#Criticizing Elendel]] 
+Bilming era una importante ciudad portuaria, y Severington trabajó con [[Florin Malin]] para desarrollar buques de guerra conocidos como "[[Peltrenauta\|Peltrenautas]]" con cascos acorazados y torretas.[2] Los nuevos barcos fueron revelados en el 342 [[Catacendro\|PC]], y Severington invitó a algunos senadores de [[Elendel]] a su presentación como gesto de amistad,[2] probablemente esperando así reducir la creciente tensión entre las ciudades.[1] Sin embargo, uno de los senadores más tarde declaró en *El nuevo ascendiente* burlándose de los bancos.[2]
 
+### Criticando Elendel
 
-2 Notes. [[#Notes]] 
-
-
-## History
-### Pewternauts
-Bilming was an important port city, and Severington worked with [[Florin Malin\|Florin Malin]] to develop warships known as "[[Pewternaut\|Pewternauts]]" with armored hulls and gun turrets. The new ships were revealed in 342 [[Catacendre\|PC]], and Severington invited a number of senators from [[Elendel\|Elendel]] to their introduction as a gesture of friendship, likely hoping to quell some rising bitterness between the two cities. However, one of the senators was later quoted in *[[The New Ascendancy\|The New Ascendancy]]* mocking the ships.
-
-### Criticizing Elendel
-Later in 342 [[Catacendre\|PC]], [[Kelesina Shores\|Kelesina Shores]] invited Severington to speak at [[Kelesina Shores' party\|her party]] in [[New Seran\|New Seran]]. Severington's speech focused on Elendel's "tyranny" and supposedly unfair taxation, going so far as to draw a comparison to the [[Lord Ruler\|Lord Ruler]]. Severington used [[Sophi Tarcsel\|Sophi Tarcsel's]] amplification devices to give the speech, allowing [[Waxillium Ladrian\|Waxillium Ladrian]] to overhear parts of it despite being indisposed in another room. Wax realized that Bilming was important enough to spearhead anti-Elendel sentiment that could result in civil war.
-
-
-
-https://coppermind.net/wiki/Bastien_Severington
+Más tarde en el 342 [[Catacendro\|PC]], [[Kelesina Shores]] invitó a Severington a hablar en [[Fiesta de Kelesina Shores\|su fiesta]] en [[Nueva Seran]].[3] El discurso de Severington se centró en la "tiranía"  de Elendel y los supuestos impuestos injustos, llegando hasta el punto de compararlo con el [[Lord Legislador\|lord Legislador]].[4][1] Severington usó los dispositivos de amplificación de [[Sophi Tarcsel]] para dar el discurso,[4] permitiendo a [[Waxillium Ladrian]] oír partes a pesar de que se encontraba indispuesto en otra habitación.[1] Wax se dió cuenta de que Bilming era lo bastante importante como para ser la punta de lanza del sentimiento anti-Elendel que podría acabar en una guerra civil.[1]

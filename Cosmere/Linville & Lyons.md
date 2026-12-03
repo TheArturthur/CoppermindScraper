@@ -1,13 +1,13 @@
-|**Linville & Lyons**|
+---
+url: "https://es.coppermind.net/wiki/Linville_&_Lyons"
+---
+|**Linville & Lyons **||
 |-|-|
-|**Services**|Accounting|
-|**City**|[[Elendel\|Elendel]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Servicios **|Gestoría Contable|
+|**Ciudad **|[[Elendel]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Linville & Lyons** is an accounting firm in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-[[Waxillium Ladrian\|Waxillium Ladrian]] shot up their storefront while chasing the [[Marksman\|Marksman]], doing over 400 [[Boxing\|boxings]] of damage. After the incident the firm hired a solicitor to seek compensation for their losses.
+**Linville & Lyons** es una firma de contables de [[Elendel]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Linville_%26_Lyons
+[[Waxillium Ladrian]] disparó a su oficina mientras perseguía al [[El Tirador\|Tirador]], provocando alrededor de 400 [[Arquilla\|arquillas]] en daños. Tras el incidente, la firma contrató a un abogado para buscar una compensación por sus pérdidas.[1][2]

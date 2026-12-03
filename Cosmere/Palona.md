@@ -1,63 +1,60 @@
-|**Palona**|
+---
+url: "https://es.coppermind.net/wiki/Palona"
+---
+|**Palona **||
 |-|-|
-||
-|**Spouse**|[[Turinad Sebarial\|Turinad Sebarial]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Herdazian\|Herdazian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Palona_by_Marie_Seeberger.jpg]]||
+|**Cónyuge **|[[Turinad Sebarial]]|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Herdaz\|de Herdaz]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-**Palona** is a [[Herdazian\|Herdazian]] on [[Roshar\|Roshar]]. As the wife of [[Highprince\|Highprince]] [[Turinad Sebarial\|Turinad Sebarial]], she is a member of the nobility of [[Alethkar\|Alethkar]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Palona** es una [[Herdaziano\|herdaziana]] de [[Roshar]]. Al ser mujer del [[Alto príncipe\|alto príncipe]] [[Turinad Sebarial]], es un miembro efectivo de la nobleza de [[Alethkar]].[1][2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+## Apariencia y personalidad
 
-2. [[#Shattered Plains]] 
-2. [[#Urithiru]] 
+![[attachments/200px-Palona_sketch.jpg|]] 
+Se describe a Palona con [[Ojos oscuros\|ojos oscuros]] y las típicas uñas cristalinas, parecidas a rocas, de una [[Herdaz\|herdaziana]].[1] Es bajita, de mediana edad, y tiene el cabello oscuro y rizado.[1][3] Habla con acento herdaziano[1] y se supone que tiene el tono de piel bronceado característico de su pueblo.[4][5]
 
+Es amable, aunque a veces puede ser directa.[1][6] Puede ser atenta y considerada hacia las personas que le importan.[7][3][8]
 
-3 Relationships. [[#Relationships]] 
+A Palona le gusta el lujo, gastar dinero, y vestir ropa de moda, pero sin ser pretenciosa.[1][9] A veces parece distante de los eventos que ocurren a su alrededor, ya que se la ve relajándose con una novela durante la [[Batalla de Narak]][10] y leyendo informes de chismorreos en medio de las disputas de la realeza [[Roshar\|roshariana]].[11]Sus contemporáneos, incluyendo [[Shallan]] y [[Navani Kholin]], tienden a hacer bromas sobre su afición por los masajes.[3][12]
 
-3. [[#Turinad Sebarial]] 
-3. [[#Shallan Davar]] 
+Aunque no está casada con [[Turinad]], lleva la casa y parece estar familiarizada con las tradiciones de la nobleza [[Alezi\|alezi]].[1] Sin embargo, no tiene el recato de una típica mujer [[Vorin\|vorin]], ya que no cubre su espalda mientras la masajean, incluso cuando hay otras personas presentes.[13] Cubre su [[Mano segura\|mano segura]], pero no se preocupa si la muestra a veces.[3]
 
+## Historia
 
-4 Notes. [[#Notes]] 
+Se sabe poco de la historia de Palona antes de conocer a [[Sebarial]]. Su edad y lugar de nacimiento son desconocidos. Hacia el final de la [[Era de la Soledad]], se produce una migración significativa de [[Herdaz\|herdazianos]] hacia [[Alezkar]] y [[Jah Keved]][14], y es probable que el campamento de guerra de Sebarial tenga la mayor población herdaziana de las [[Llanuras Quebradas]],[15] pero ninguno de estos hechos ha sido vinculado explícitamente a la vida de Palona entre los alezi. La duración de la relación de Palona y Sebarial tampoco está clara, pero aparentemente él la acoge en algún momento.[1] Su relación parece estar bien establecida hacia el final de la [[Guerra de la Venganza]]; los demás nobles nunca se sorprenden por la presencia de Palona, ni comentan nada sobre la naturaleza de su arreglo con Sebarial.
 
+### Llanuras Quebradas
 
-## Appearance and Personality
- 
-Palona is described as having [[Darkeyed\|dark eyes]] and the typical rocklike crystalline fingernails of a [[Herdaz\|Herdazian]]. She is short, middle-aged, and has dark, curly hair. She speaks with a Herdazian accent and presumably has the typical deep tan skin of her people.
-She is kind, although she is sometimes blunt. She can be thoughtful and considerate towards people she cares about.
-Palona enjoys luxury, spending money, and wearing fashionable clothing, yet she is not pretentious. She sometimes appears to be detached from events occurring around her, as she is seen relaxing with a novel during the [[Battle of Narak\|Battle of Narak]] and reading gossip reports amidst the squabbling of [[Roshar\|Rosharan]] royalty. Her contemporaries, including [[Shallan\|Shallan]] and [[Navani Kholin\|Navani Kholin]], tend to make light of her penchant for massages.
-Although she is not married to [[Turinad\|Turinad]], she runs the household and appears to be familiar with the traditions of [[Alethi\|Alethi]] nobility. However, she does not have the modesty of a typical [[Vorin\|Vorin]] woman, as she does not cover her back while being massaged, even when other people are present. She covers her [[Safehand\|safehand]], but is sometimes careless about showing it.
+![[attachments/300px-Calm_Among_the_Chaos_by_Marie_Seeberger.jpg|Durante la <<Batalla de Narak\|Batalla de Narak>>]] 
+Palona es vista por primera vez viviendo en el campamento de guerra de Sebarial en las Llanuras Quebradas.[1]El campamento de Sebarial está bien construido y se parece más a una ciudad que a otros campamentos de guerra,[16] y Palona vive en una mansión con Turinad.[1] El interior de su casa es particularmente opulento, con mármol, seda, cristal y oro entre los materiales utilizados en la decoración.[1] La residencia también cuenta con numerosos sirvientes, agua corriente y jardines con [[Cortezapizarra\|cortezapizarra]] ornamental.[1]
 
-## History
-Little is known of Palona's history before meeting [[Sebarial\|Sebarial]]. Her age and birthplace are unknown. Towards the end of the [[Era of Solitude\|Era of Solitude]], there had been significant migration of [[Herdaz\|Herdazian]] people to [[Alethkar\|Alethkar]] and [[Jah Keved\|Jah Keved]] and the Sebarial warcamp likely had the largest Herdazian population on the [[Shattered Plains\|Shattered Plains]], but neither of those facts have been explicitly linked to Palona's life among the Alethi. The duration of Palona and Sebarial's relationship was also unclear, but he apparently took her in at some point. Their relationship seemed to be well-established by the end of the [[War of Reckoning\|War of Reckoning]]; other nobles were never surprised by Palona's presence, nor did they comment on the nature of her arrangement with Sebarial.
+Cuando Sebarial lleva a [[Shallan Davar]] a la mansión, Palona se muestra muy acogedora. Se asegura de que Shallan reciba la asignación prometida por Turinad, su propia habitación y sirvientes, alojamiento para su séquito, y el uso de un carruaje tirado por caballos para el transporte.[1][17][13] También ayuda a Shallan a mejorar el acento herdaziano que utiliza ocasionalmente cuando se disfraza.[18] Palona revisa los informes de Shallan sobre las finanzas de la Casa Sebarial y las noticias de eventos locales.[19]
 
-### Shattered Plains
-  During the <<Battle of Narak\|Battle of Narak>>
-Palona was first seen living in the Sebarial warcamp on the Shattered Plains. The Sebarial warcamp was well-constructed and more similar to a city than other warcamps, and Palona lived in a manor with Turinad. Their home's interior was particularly opulent, with marble, silk, crystal, and gold among the materials used in the decor. The residence also had numerous servants, running water, and gardens with ornamental [[Shalebark\|shalebark]].
-When Sebarial brought [[Shallan Davar\|Shallan Davar]] to the manor, Palona was very welcoming. She ensured that Shallan received a stipend that Turinad promised, her own room and servants, housing for her entourage, and the use of a horse-drawn carriage for transportation. She also helped Shallan improve the Herdazian accent that she occasionally used while disguised. Palona reviewed reports from Shallan regarding both House Sebarial's finances and updates on local events.
-As the mistress of a Highprince, Palona attended many events for the Alethi elite. She was present when [[Kaladin\|Kaladin]] and Princes [[Adolin\|Adolin]] and [[Renarin Kholin\|Renarin Kholin]] fought an ill-advised duel against multiple [[Shardbearer\|Shardbearers]]. She insisted on coming to the Shattered Plains when Sebarial agreed to join [[Dalinar Kholin\|Dalinar Kholin's]] assault on the [[Parshendi\|Parshendi]]. Palona wore fashionable clothing while she and Sebarial lounged and ate [[Sellafruit\|sellafruit]], even as the fighting escalated. Dalinar was surprised to learn that Sebarial actually helped during the battle, indicating that the couple may have been paying more attention than it seemed.
+Como amante de un alto príncipe, Palona asiste a muchos eventos de la élite [[Alezi\|alezi]]. Está presente cuando [[Kaladin]] y los príncipes [[Adolin]] y [[Renarin Kholin]] se enfrentan en un duelo imprudente contra varios [[Portador de esquirlada\|portadores de esquirlada]].[20] Insiste en ir a las Llanuras Quebradas cuando Sebarial accede a unirse al asalto de [[Dalinar Kholin]] a los [[Parshendi\|parshendi]].[9] Palona viste ropa de moda, mientras se relaja y come [[Fruta escarchada\|fruta escarchada]] junto a Sebarial,  incluso cuando la lucha se intensifica.[9][21] Dalinar se sorprende al descubrir que Sebarial ayuda de verdad en la batalla, indicando que la pareja ha podido estar prestando más atención de lo que parecía.[10]
 
 ### Urithiru
-Palona was among the many residents of the Shattered Plains who moved to [[Urithiru\|Urithiru]] after the activation of the [[Stormseat\|Stormseat]] [[Oathgate\|Oathgate]]. Sebarial's actions at the end of the [[War of Reckoning\|War of Reckoning]] gained Dalinar's trust and he was named [[Highprince of Commerce\|Highprince of Commerce]], giving House Sebarial additional influence in the displaced Alethi government. Palona was among the first people to see the corpse of [[Torol Sadeas\|Torol Sadeas]] after his murder in the halls of Urithiru, and flippantly called his death a "problem solved", as she was one of the many people who hated Sadeas. She was present at Dalinar and [[Navani\|Navani's]] small wedding ceremony, as well as Dalinar's meetings when he attempted to form a multinational coalition as part of his plan to unite Roshar. She was one of the first people to know that [[Jasnah Kholin\|Jasnah Kholin]] had been crowned as Queen.
-Palona and Sebarial were living in the tower shortly before its occupation by the [[Fused\|Fused]]. Navani noticed that Sebarial had started dressing better, and wondered if Palona was behind the change. Navani planned to send Sebarial back to the warcamps to fill the power void left by [[Ialai\|Ialai's]] death and bring order back to the area. Palona likely accompanied Sebarial on this task; they were not seen during the occupation.
 
-## Relationships
-  Palona and <<Sebarial\|Sebarial>>
+Palona se encuentra entre los muchos residentes de las Llanuras Quebradas que se trasladan a [[Urithiru]] tras la activación de la [[Puerta Jurada]] de [[Sedetormenta]]. Sebarial, con sus acciones al final de la [[Guerra de la Venganza]], se gana la confianza de Dalinar y es nombrado [[Alto Príncipe de Comercio]], otorgando a la casa Sebarial influencia adicional en el desplazado gobierno alezi.[6] Palona se encuentra entre las primeras personas que ven el cadáver de [[Torol Sadeas]] tras su asesinato en los pasillos de Urithiru y, de manera frívola, llama a su muerte un «problema resuelto», ya que ella es una de las muchas personas que odiaban a Sadeas.[6] Está presente en la pequeña ceremonia nupcial de Dalinar y [[Navani]],[22] así como en las reuniones de Dalinar cuando intenta formar una coalición multinacional como parte de su plan para unificar Roshar.[12] Es una de las primeras personas en saber que [[Jasnah Kholin]] ha sido coronada reina.[11]
+
+Palona y Sebarial se encuentran viviendo en la torre poco antes de la ocupación de los [[Fusionado\|Fusionados]]. Navani se fija en que Sebarial ha comenzado a vestirse mejor y se pregunta si Palona está detrás del cambio. Navani planea enviar a Sebarial de vuelta a los campamentos de guerra para llenar el vacío de poder dejado por la muerte de [[Ialai]] y restaurar el orden en la zona.[23] Es probable que Palona acompañe a Sebarial en esta tarea, ya que no se les ve durante la ocupación.
+
+## Relaciones
+
+![[attachments/250px-Dance_by_Elisgardor.jpg|Palona y <<Sebarial\|Sebarial>>]] 
+
 ### Turinad Sebarial
-Palona and [[Turinad\|Turinad]] have an unusual relationship. In general, the two of them get along well, and tend to playfully antagonize one another. Palona claims that Turinad wants to marry her, while Turinad has joked that he pays more than three [[Broam\|broams]] a week for Palona. However, there also seem to be some barriers between them. Although Palona seems confident in many situations, she has also obliquely referred to herself as a "stray" that Turinad brought home. Turinad reveals to [[Navani\|Navani]] that he truly does want to marry Palona, but she has continually rebuffed him for reasons that remain unclear. He believes that she either considers him unworthy of her or vice versa, but she tends to evade his questions. Navani believes that Turinad's generally frivolous attitude in life might be causing Palona to feel undervalued, and advises him to be more sincere with her.
+
+Palona y [[Turinad]] tienen una relación inusual. En general, se llevan bien y tienden a contrariarse el uno al otro en broma.[1] Palona afirma que Turinad quiere casarse con ella,[1] mientras que Turinad bromea diciendo que paga más de tres [[Broam\|broams]] a la semana por Palona.[24] Sin embargo, también parece que existen algunas barreras entre ellos. Aunque Palona parece segura en muchas situaciones, también se refiere indirectamente a sí mima como una «niña perdida» que Turinad trajo a casa.[1] Turinad le confiesa a [[Navani]] que realmente quiere casarse con Palona, pero que ella lo ha rechazado una y otra vez por razones que no están claras. Él cree que lo considera indigno de ella o viceversa, pero ella tiende a evitar sus preguntas. Navani cree que la actitud generalmente frívola de Turinad en la vida puede hacer que Palona se sienta infravalorada, y le aconseja que sea más sincero con ella.[23]
 
 ### Shallan Davar
-Palona was particularly welcoming to [[Shallan\|Shallan]] when she came to live at the Sebarial warcamp. Palona helpfully anticipated Shallan's needs, and often paid personal visits to her quarters. Shallan is very grateful to Palona for taking her in, and after the [[Battle of Narak\|Battle of Narak]], she continues to live in the Sebarial section of Urithiru. Shallan sees Palona as something of a mother figure who often checks in on her. Palona appears in [[Shallan's sketchbook\|Shallan's sketchbook]], and her face sometimes appears in Shallan's [[/wiki/Surgebinding#Illumination]] illusions. Palona took an interest in Shallan's interaction with [[Re-Shephir\|Re-Shephir]], and thought that the other [[Unmade\|Unmade]] should be sought out to ensure that they were imprisoned.
 
-
-
-https://coppermind.net/wiki/Palona
+Palona es especialmente acogedora con [[Shallan]] cuando llega para vivir en el campamento de guerra de Sebarial.[1] Palona anticipa amablemente las necesidades de Shallan, y la visita a menudo en sus aposentos.[7][1] Shallan se siente muy agradecida hacia Palona por acogerla[17] y, tras la [[Batalla de Narak]], continúa viviendo en la sección de Sebarial en Urithiru. Shallan ve a Palona como una especie de figura materna que a menudo se preocupa por ella.[25][3][8] Palona aparece en el [[Cuaderno de bocetos de Shallan\|cuaderno de bocetos de Shallan]],[26] y su rostro también aparece algunas veces en sus ilusiones de [[Potenciación\|tejido de luz]].[27] Palona muestra interés por la interacción de Shallan con [[Re-Shephir]], y considera que se debería buscar a los demás [[Deshecho\|Deshechos]] para asegurar que estén encarcelados.[27]

@@ -1,28 +1,30 @@
-|**Rust Elthal**|
+---
+url: "https://es.coppermind.net/wiki/Rust_Elthal"
+---
+|**Rust Elthal **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Profession**|Officer in Kholin army|
-|**Groups**|Kholin army|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Oficio **|Oficial in Ejército de Kholin|
+|**Grupo **|Ejército de Kholin|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*I'm sending both Serugiadis and Rust to join Teleb. Your men will fight better against these things with a few Shardbearers at their head.*”
-\-Dalinar to Sebarial at the Battle of Narak[1]
+>“*Voy a enviar a Serugiadis y a Rust para que se unan a él. Tus hombres lucharán mejor contra esos seres con unos cuantos portadores de esquirlada a la cabeza. *”
+>\- Dalinar a Sebarial en la batalla de Narak[1]
 
+**Rust Elthal** es un oficial y [[Portador de esquirlada\|portador de esquirlada]] del ejército de [[Dalinar Kholin]] en [[Roshar]].[2]
 
-**Rust Elthal** is an officer and a [[Shardbearer\|Shardbearer]] in [[Dalinar Kholin\|Dalinar Kholin's]] army on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Rust is a limber man, and he has a distinguished face with a thin moustache.
-As an officer of Dalinar's army, he proves himself to be a competent and loyal leader. Dalinar trusts him with a set of [[Shardplate\|Shardplate]], and with it he becomes a greater asset to the army.
+Rust es un hombre ágil y tiene un rostro distinguido con un fino bigote.[2]
 
-## History
-Rust Elthal was part of Dalinar's army on the [[Shattered Plains\|Shattered Plains]] during the [[War of Reckoning\|War of Reckoning]]. He was the senior-most officer to survive the [[Battle of the Tower\|Battle of the Tower]], where he fought close by Dalinar. He injured his arm during the fighting. After the army was rescued by [[Bridge Four\|Bridge Four]], Dalinar directed Rust to take the wounded back to his warcamp and to tell [[Teleb\|Teleb]] to put the camp on alert.
-A few months later, Rust received a set of Shardplate when [[Adolin Kholin\|Adolin Kholin]] won several sets during his duels with the other [[Highprince\|highprinces']] Shardbearers. During the [[Battle of Narak\|Battle of Narak]], he and [[Serugiadis\|Serugiadis]], under the command of Teleb, fought at the head of Highprince [[Sebarial\|Sebarial's]] army with their Shards. As the [[Alethi\|Alethi]] armies retreated to the [[Oathgate\|Oathgate]] at the end of the battle, Rust helped guide some of Dalinar's mechanical bridges into position to span the chasm. He then relocated to [[Urithiru\|Urithiru]] with the majority of the Alethi warcamps. Rust and Serugiadis practiced with [[Shardbow\|Shardbows]] on the plateau at the base of the tower on the day Dalinar first visited [[Azimir\|Azimir]] to discuss joining the [[Coalition of monarchs\|coalition of monarchs]].
+Como oficial del ejército de Dalinar, demuestra ser un líder competente y leal. Dalinar le confía un conjunto de [[Armadura esquirlada\|armadura esquirlada]], y con ella se convierte en un gran activo para el ejército.[1]
 
+## Historia
 
+Rust Elthal formó parte del ejército de Dalinar en las [[Llanuras Quebradas]] durante la [[Guerra de la Venganza]]. Fue el oficial de mayor rango que sobrevivió a la [[Batalla de la Torre\|batalla de la Torre]], donde luchó junto a Dalinar. Se hirió en el brazo durante el combate. Después de que el ejército fuese rescatado por el [[Puente Cuatro]], Dalinar ordenó a Rust que llevase a los heridos de vuelta a su campamento de guerra y que dijese a [[Teleb]] que pusiese el campamento en alerta.[2]
 
-https://coppermind.net/wiki/Rust_Elthal
+Unos meses más tarde, Rust recibió un conjunto de armadura esquirlada cuando [[Adolin Kholin]] ganó varios de ellos en sus duelos con los portadores de esquirlada de los otros [[Alto príncipe\|altos príncipes]].[3][1] Durante la [[Batalla de Narak\|batalla de Narak]], él y [[Serugiadis]], bajo el mando de Teleb, lucharon a la cabeza del ejército del alto príncipe [[Sebarial]] con sus esquirlas.[1] Cuando los ejércitos [[Alezi\|alezi]] se retiraron a la [[Puerta Jurada]] al final de la batalla, Rust ayudó a colocar algunos de los puentes mecánicos de Dalinar para salvar el abismo.[4] Después se trasladó a [[Urithiru]] con la mayoría de los campos de guerra alezi.[5][6] Rust y Serugiadis practicaron con [[Arco esquirlado\|arcos esquirlados]] en la meseta de la base de la torre el día en que Dalinar visitó por primera vez [[Azimir]] para hablar de unirse a la [[Coalición de monarcas\|coalición de monarcas]].[6]

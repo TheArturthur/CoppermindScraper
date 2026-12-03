@@ -1,102 +1,67 @@
-|**Vathi**|
+---
+url: "https://es.coppermind.net/wiki/Vathi"
+---
+|**Vathi **||
 |-|-|
-||
-|**Bonded With**|[[Mirris\|Mirris]]|
-|**Profession**|Scientist, explorer,president|
-|**Groups**|[[First Company\|First Company]]|
-|**Ethnicity**|[[Eelakin\|Eelakin]]|
-|**Homeworld**|[[First of the Sun\|First of the Sun]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Isles of the Emberdark\|Isles of the Emberdark]]*|
+|![[attachments/200px-Vathi_by_LittleGreyDragon.png]]||
+|**Vinculado con **|[[Mirris]]|
+|**Oficio **|Científica, exploradora|
+|**Grupo **|[[Compañía Comercial Intereses Norteños]]|
+|**Etnia **|[[De las islas Eelakin\|de las islas Eelakin]]|
+|**Mundo natal **|[[Primero del Sol]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sexto del Ocaso]]*|
 
->“*Progress is not worth the blood of my people.*”
-\-Vathi[1]
+**Vathi** es una mujer de las [[Islas Eelakin\|islas Eelakin]] de [[Primero del Sol]].[1]
 
+## Apariencia y personalidad
 
-**Vathi** is a woman from the [[Eelakin Islands\|Eelakin Islands]] on [[First of the Sun\|First of the Sun]]. She is president of the [[First Company\|First Company]] and leader of the Eelakin people.
+>“*Esa mujer hablaba. Hablaba mucho. Era lo que hacía la gente en las islas Eelakin. Tenía la piel oscura, como la de él, y el habla de su pueblo. *”
+>\- Ocaso, sobre Vathi[1]
 
-## Contents
+Tiene la piel oscura y el pelo oscuro y rizado, y se la ve con un chaleco ajustado y faldas de lino verde. En la selva, lleva una mochila y su [[Aviar\|aviar]] blanco y verde, [[Mirris]]. Tras el viaje de regreso a su campamento, Ocaso observa que lleva un vestido nuevo y "huele a flores", aunque su pelo sigue rizado.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Nació en las islas natales, pero su nombre no sigue la tradición eelakin, un ejemplo de la creciente influencia del [[Continente\|continente]]. Durante su infancia, le contaron a menudo la historia de [[Yaalani]] la Valerosa, supuestamente la única mujer [[Trampero\|trampera]] que ha existido. De adulta, cuestiona la autenticidad de esta historia, señalando que la mayoría de las culturas tienen mitos similares de inversión de roles femeninos que en realidad se utilizan para reforzar los estereotipos de género.[1]
 
-3. [[#The Company]] 
-3. [[#Meeting Sixth of the Dusk]] 
-3. [[#Through the Jungle]] 
-3. [[#Return to the Company]] 
-3. [[#Presidency]] 
+Tiene acento eelakin, pero con un pulido que indica que es culta, y menciona haber leído libros sobre tramperos y el [[Panteón]]. Es intelectualmente curiosa, e irrita a [[Sexto del Ocaso (personaje)\|Sexto del Ocaso]] con sus múltiples preguntas sobre su vida y la flora y fauna de [[Patji (isla)\|Patji]]. Es valiente e imperturbable, y sabe reaccionar con rapidez en situaciones peligrosas.[1]
 
+## Atributos y habilidades
 
-4 Relationships. [[#Relationships]] 
+>“*La mujer no era trampera. Un erudito no debería haber sido capaz de llegar hasta su campamento. *”
+>\- Ocaso, sobre Vathi[1]
 
-4. [[#Dusk]] 
+Vathi es culta, segura de sí misma e ingeniosa. Con la ayuda de su aviar con camuflaje cognitivo, es capaz de moverse por la jungla de Patji sin que la maten. Sexto observa que es rápida y ágil, e incluso cree que está siguiendo a un joven trampero cuando se cruza por primera vez en su camino. Parece tener un nivel muy alto de conocimientos académicos sobre el Panteón, y sólo está limitada por su falta de experiencia real en las islas. Es capaz de deducir varios datos clave incluso cuando sólo dispone de unas pocas pistas con las que trabajar.[1]
 
+Hay indicios de que la sociedad eelakin es patriarcal, y Vathi parece desafiar las convenciones. Sexto supone que es una escriba cuando la conoce por primera vez, y ella le sorprende con su fortaleza y habilidad en múltiples ocasiones. Incluso después de su viaje por la selva, Sexto sigue perplejo al ver que Vathi ocupa un cargo de cierta autoridad en la Compañía y se dirigen a ella como "lady Vathi". Ella hace notar su desdén por el cuento de Yaalani la Valerosa y también menciona que el capitán Eusto la ve como una amenaza para su autoridad.[1]
 
-5 Notes. [[#Notes]] 
+## Historia
 
+### La Compañía
 
-## Appearance and Personality
->“*This woman spoke. A lot. People did that back on the Eelakin Islands. Her skin was dark, like his, and she had the sound of his people.*”
-\-Dusk, on Vathi[2]
+Vathi era empleada de la [[Compañía Comercial Intereses Norteños]] en el continente. No está claro cuánto tiempo trabajó allí, pero se refirió a varios encuentros anteriores con los [[Venidos de Arriba]]. También había conocido a Sexto en una de sus escasas visitas a la empresa para adquirir tecnología.[1]
 
+Se unió a la [[Expedición a Patji\|expedición a Patji]] capitaneada por [[Eusto]], aunque sus intereses eran más científicos que económicos. Después de que la Compañía estableciera una pequeña fortaleza en la isla, Vathi se unió a un equipo de exploración que buscaba un emplazamiento para colocar una segunda. El equipo de exploración se quedó demasiado cerca de la playa y fue atacado y aniquilado por un [[Recorrefondos\|recorrefondos]]. Vathi consiguió disparar un cañón de lanzas a la bestia; tuvo poco efecto, pero escapó a la jungla. Mirris resultó herida en el proceso.[1]
 
-She has dark skin and dark, curly hair, and is seen wearing a tight vest and green linen skirts. In the jungle, she carries a pack and her white and green [[Aviar\|Aviar]], [[Mirris\|Mirris]]. After her journey back to her camp, Dusk notes that she wears a new dress and "smells of flowers", although her hair still has snarls. Later on, she tends to wear clothes that imitate the modern style of the Ones Above, while blending these styles with Eelakin tradition.
-She is born in the homeisles but her name does not follow the Eelakin tradition. Growing up, she was often told the story of [[Yaalani\|Yaalani]] the Brave, supposedly the only female [[Trapper\|trapper]] ever to have lived. As an adult, she questions the authenticity of this story, noting that most cultures have similar myths of female role reversal that are actually used to reinforce gender stereotypes.
-She has an Eelakin accent, but with a polish that indicates that she is educated, and she mentions having read books about trappers and the [[Pantheon\|Pantheon]]. She is intellectually curious, and she irritates [[Sixth of the Dusk (character)\|Sixth of the Dusk]] with her many questions about his life and the flora and fauna found on [[Patji (island)\|Patji]]. She is courageous and unflappable, and is able to react quickly in dangerous situations. She is persuasive, determined and uses these qualities effectively in her political career.
-The independence of her people is very important to her, though if she had seen no other way out, she would have submitted to the terms of the Ones Above.
+Sexto se encontró con los restos del equipo de exploradores y localizó a los supervivientes en la selva, siguiendo con el tiempo el camino de Vathi que conducía a uno de sus [[Campamento franco\|campamentos francos]]; sin que Sexto lo supiera, Vathi había utilizado un localizador portátil de aviares para detectar la ubicación del campamento franco, ya que esperaba encontrar a un trampero y solicitar su ayuda. Fue capaz de sortear con éxito los peligros extremos de la jungla, pero no era lo bastante hábil para evitar que Sexto la siguiera y con el tiempo cayó en una de sus trampas.[1]
 
-## Attributes and Abilities
->“*She was not a trapper. A scholar should not have been able to do what she did.*”
-\-Dusk, on Vathi[2]
+### Encuentro con Sexto del Ocaso
 
+![[attachments/300px-Sixth_Vathi.jpg|<<Sexto del Ocaso (personaje)\|Sexto>> y Vathi viajando por la selva]] 
+A Sexto no le agradó encontrar a Vathi, pero quedó impresionado por su destreza y el trato que dio a su aviar herida. Vathi creía que el Panteón acabaría siendo domesticado y reveló a Sexto el verdadero alcance de la expedición de la Compañía, lo que le enfureció. De repente, algo agitó a todos los aviares de la isla, y [[Sak]] dio a Sexto visiones de una muerte inminente. Este agarró a Vathi y le exigió que le contara más cosas sobre lo que hacían sus compañeros. Aunque las acciones de Sexto la perturbaron, Vathi le habló de sus interacciones con los [[Venidos de Arriba]], incluido el hecho de que estaban muy interesados en los aviares, pero parecían tener normas sobre el comercio con civilizaciones menos avanzadas. Le informó del gran dispositivo de rastreo aviar que había en una de las naves de la Compañía y supuso que era la fuente de la perturbación.[1]
 
-Vathi is knowledgeable, confident, and resourceful. With the help of her cognitive shroud Aviar, she is able to move through the jungle on Patji without being killed. Dusk notes that she is fast and agile, and even believes that he is tracking a young trapper when he first comes across her path. She appears to a very high level of academic knowledge about the Pantheon, and is limited only by her lack of real-life experience on the islands. She is able to figure out several key pieces of information even when she only has a few clues to work with.
-There are some indications that Eelakin society is patriarchal, and Vathi seems to defy convention. Dusk assumes she is a scribe when he first meets her, and she surprises him with her fortitude and skill on multiple occasions. Even after their trip through the jungle, Dusk is still perplexed to see that Vathi holds a position of some authority in the Company and is addressed as "Lady Vathi". Vathi makes note of her disdain for the tale of Yaalani the Brave and also mentions that Captain Eusto sees her as a threat to his authority.
-She is a good negotiator, and succeeds in balancing pressures from within her own government and from the Ones Above. She has a "tough as bark" reputation among the public, and works to maintain this image. Even though information on the rest of the [[Cosmere\|cosmere]] is scarce on First of the Sun, Vathi figures out enough to juggle relations with the [[Roshar\|Rosharans]], [[Malwish Empire\|Malwish Empire]] and eventually [[Xisisrefliel\|Xisisrefliel]] and the greater cosmere.
+### A través de la jungla
 
-## History
-### The Company
-Vathi was employed by the [[Northern Interests Trading Company\|Northern Interests Trading Company]] in the homeisles. It is not clear how long she worked there, but she referred to a number of past meetings with the [[Ones Above\|Ones Above]]. She had also previously met Dusk on one of his rare visits to the company to acquire technology.
-She joined the [[Patji expedition\|Patji expedition]] captained by [[Eusto\|Eusto]], although her interests were more scientific than financial. After the Company established a small fortress on the island, Vathi joined a scout team seeking a site for a second fortress. The scout team stayed too close to the beach and was attacked and annihilated by a [[Deepwalker\|deepwalker]]. Vathi managed to fire a spear cannon at the beast; it had little effect, but she escaped into the jungle. Mirris was injured in the process.
-Dusk came across the remains of the scout team and tracked the survivors into the jungle, eventually following Vathi's path which led towards one of his [[Safecamp\|safecamps]]; unbeknownst to Dusk, Vathi had used a handheld Aviar locator to detect the location of the safecamp, as she hoped to find a trapper and request assistance. She was able to successfully navigate the extreme dangers of the jungle, but she was not skilled enough to avoid being tracked by Dusk and eventually got caught in one of his traps.
+Aunque viajar de noche por la selva solía conducir a una muerte segura, Sexto exigió a Vathi que se marchara inmediatamente con él para impedir que la Compañía volviera a activar el dispositivo. Ella se negó, y Sexto permitió que Sak mostrara a Vathi visiones de su muerte, revelándole que poseía un talento a pesar de no ser una especie conocida de aviar. Vathi se dio cuenta rápidamente de que Sak era un ave del continente y que, de algún modo, había obtenido un talento en Patji. También se enteró de que los [[Dedo de Patji\|dedos de Patji]] eran un tipo de árbol que tenía flores con una marca mental. Estas revelaciones la conmocionaron y quiso saber más. Dejando atrás a Mirris para que se curara, aceptó viajar a la fortaleza de la Compañía.[1]
 
-### Meeting Sixth of the Dusk
-  <<Sixth of the Dusk (character)\|Dusk>> and Vathi travelling through the jungle
-Dusk was not pleased to find Vathi, but he was impressed by her skill and her treatment of her injured Aviar. Vathi believed that the Pantheon would eventually be tamed and revealed the true scope of the Company's expedition to Dusk, which angered him. Something suddenly agitated all of the Aviar on the island, and [[Sak\|Sak]] gave Dusk visions of imminent death. Dusk grabbed Vathi and demanded that she tell him more about what her colleagues were doing. Although Dusk's actions disturbed her, Vathi discussed her interactions with the spacefaring [[Ones Above\|Ones Above]], including the fact that they were very interested in Aviar but seemed to have rules about trading with less advanced civilizations. She informed him of the large Aviar tracking device held on one of the Company's ships and she assumed that it was the source of the disturbance.
+En un momento dado, Vathi vio una pluma de apareamiento de un aviar y la agarró, lo que activó una trampa, pero ella y Sexto evitaron sufrir heridas graves. Tras reprenderla, se dio cuenta de que la trataba como a una aprendiz y se abrió un poco más a ella, llegando a decirle el verdadero significado de su nombre. Un [[Quijanoche\|quijanoche]] atacó, y Sexto se quedó estupefacto cuando Vathi pudo matarlo con su cañón lanza. Sin embargo, el ruido atrajo a otros quijanoches, y la pareja huyó temerariamente por la jungla, acabando en el [[Ojo de Patji]]. Vathi se mostró incrédula cuando vio cientos de aviares alrededor del lago, y dedujo que los pájaros adquirían su talento comiendo el fruto de los árboles dedo de Patji que crecían cerca; Sexto aclaró que la clave eran unos gusanos parásitos que vivían en el fruto. Estuvo a punto de sacrificarse para intentar que Vathi pudiera escapar, pero en el último momento se dieron cuenta de que podían utilizar una de las flores y el cañón lanza para alejar a los quijanoches de la zona.[1]
 
-### Through the Jungle
-Although traveling in the jungle at night usually led to certain death, Dusk demanded that Vathi immediately leave with him to stop the Company from activating the device again. She declined, and Dusk allowed Sak to show Vathi visions of her death, revealing that Sak granted a talent even though she was not a known species of Aviar. Vathi quickly realized that Sak was a bird from the mainland and had somehow gained a talent on Patji. She also learned that [[Cakoban's finger\|Cakoban's fingers]] was a type of tree that had blossoms with a mental signature. She was shocked by these revelations and wanted to learn more. Leaving Mirris behind to heal, she agreed to travel to the Company fortress.
-At one point Vathi saw a mating plume from an Aviar and grabbed it, setting off a trap, but she and Dusk avoided serious injury. After he admonished her, he realized that he was treating her like an apprentice and opened up to her a bit more, even telling her the true meaning of his name. A [[Nightmaw\|nightmaw]] attacked, and Dusk was dumbfounded when Vathi was able to kill it with her spear cannon. However, the noise attracted other nightmaws, and the pair recklessly fled through the jungle, ending up at [[Patji's Eye\|Patji's Eye]]. Vathi was incredulous when she saw hundreds of Aviar around the lake, and she deduced that the birds gained their talents from eating the fruit of the Cakoban's fingers that grew nearby; Dusk clarified that the key was parasitic worms that lived in the fruit. Dusk nearly sacrificed himself to try and allow Vathi to escape, but they realized at the last moment that they could use one of the blossoms and the spear cannon to lead the nightmaws away from the area.
+### Regreso a la Compañía
 
-### Return to the Company
->“*We'll lose it all. We can’t fight them. They’ll find an excuse, they’ll seize the Aviar. It makes perfect sense. The Aviar use the worms. We use the Aviar. The Ones Above use us. It’s inevitable, isn’t it?*”
-\-Vathi[2]
+>“*Lo perderemos todo. No podemos luchar contra ellos. Encontrarán una excusa y se apoderarán de los aviares. Tiene todo el sentido del mundo. Los aviares usan los gusanos. Nosotros usamos los aviares. Los Venidos de arriba nos usan a nosotros. Es inevitable, ¿verdad? *”
+>\- Vathi[1]
 
+Vathi y Sexto regresaron a la fortaleza, y ella se apresuró a decirle a [[Vientos]] que no volviera a activar la máquina, sólo para enterarse de que nunca se encendía, sólo se abría. Tras considerar algunas acciones sospechosas de los Venidos de Arriba, Ocaso y Vathi se dieron cuenta de que la tecnología era esencialmente una trampa. Querían hacer avanzar rápidamente la sociedad en Primero del Sol hasta el punto de no violar sus "reglas" llevándose los aviares. Ocaso accedió a ayudar a Vathi a frustrar este plan.[1]
 
-Vathi and Dusk made it back to the fortress, and she quickly told [[Winds\|Winds]] not to activate the machine again, only to learn that it was never turned on - only opened. After considering some suspicious actions by the Ones Above, Dusk and Vathi realized that the technology was essentially a trap. The Ones Above wanted to rapidly advance society on First of the Sun to the point that they would not violate their "rules" by taking the Aviar. Dusk agreed to help Vathi foil this plan.
+## Curiosidades
 
-### Presidency
-Following the events on Patji, Vathi was elected president of the First Company, formerly known as the Northern Interests Trading Company. The company then made a bid for the leadership of the Eelakin people as a whole, and succeeded. As president, Vathi regularly consulted Dusk on matters regarding the Pantheon and the Aviar, but he was often aggressive to other senators, and she had to restrict his visits. The primary political concern of the government at this time was negotiation with the Ones Above ([[Scadrial\|Scadrians]]). Vathi oversaw projects such as the industrialization of Patji and early exploration of the [[/wiki/Cognitive Realm#Drominad subastral]].
-
->“*This is our fate. Caught between the ocean wave and the unbroken stone.*”
-\-Vathi[10]
-
-Five years after meeting Dusk, Vathi agreed provisionally to the terms of the Ones Above. However, she and her senators had no intention of sticking to this, and were also secretly in discussions with the [[Roshar\|Rosharans]]. Both the Scadrians and the Rosharans wanted the Aviar, but the Rosharans were also seeking the [[Perpendicularity\|Perpendicularity]]. The severity of the situation was highlighted when Sak showed Dusk a vision of Vathi's corpse, dressed in a Scadrian uniform. In a last-ditch attempt to preserve their independence, Vathi agreed to send Dusk on an expedition into the [[Cognitive Realm\|Cognitive Realm]], through Patji's Eye. She worried about Dusk, as the two had grown close over the years, but understood that the risk was worth it for the sake of the planet. She gave [[Rokke\|Rokke]] to him as a protective measure.
-[[Admiral Rattu\|Admiral Rattu]] began proceedings to remove Vathi from office, leaving her with a political catastrophe to manage while Dusk was away. Despite this, she managed to keep stalling the Ones Above from taking control of First of the Sun. Three votes of no confidence were held during this period, and all failed to dissolve the government. Immediately after the third vote, Vathi was introduced to [[Illistandrista\|Starling]] by Dusk. Dusk showed Vathi the [[Dakwara\|Dakwara]] and explained all the events surrounding the race for the perpendicularity.
-Six months later, Vathi leveraged the newly trained [[Navigator\|Navigators]] to broker a deal with the dragon [[Xisisrefliel\|Xisisrefliel]]. This magnified political power allowed the Eelakin to maintain their independence, as the other planetary powers now needed their cooperation. Dusk passed over command of the Dakwara to Vathi. The Dakwara will be under the control of Vathi, until the next president takes office and control passes over.
-
-## Relationships
-### Dusk
->“*Thank you for putting up with me all these years. I know I've been quite the pain at times.*”
-\-Vathi to Dusk[4]
-
-
-Vathi and Dusk are close friends, despite their unconventional dynamic. Dusk is somewhat of a troublemaker, and Vathi has to keep him away from other senators unless his advice is urgently needed. She often has to remind Dusk to answer people when they speak to him, and gets called if he is in trouble with the police. Dusk does try to heed Vathi's advice.
-Vathi greatly admires Dusk and values his advice. She worried a lot after he went out into the [[/wiki/Cognitive Realm#Emberdark]], fearing that he would die. She even put her position as president at stake in order to wait for Dusk's return, instead of giving in to public pressure. She makes a great effort always to help him integrate into modern society, and he in turn mentors her on matters relating to Aviar and the Pantheon. Some people, such as Starling, assume their relationship to be of a romantic nature, but it is not.
-The two have matching medallions of [[Cakoban\|Cakoban]], as reminders of each other. Dusk's Aviar Kokerlii was especially fond of Vathi.
-
-
-
-
-https://coppermind.net/wiki/Vathi
+- Algunos fans han especulado con que Vathi es una [[Saltamundos\|saltamundos]], pero Brandon ha confirmado que no es un alias de [[Khrissalla]][2] u otro personaje existente.[3]

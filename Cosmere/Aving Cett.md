@@ -1,21 +1,24 @@
-|**Aving Cett**|
+---
+url: "https://es.coppermind.net/wiki/Aving_Cett"
+aliases:
+  - "Aving"
+---
+|**Aving Cett **||
 |-|-|
-|**[[House Cett\|House Cett]]**|
-|**Relatives**|[[Westweather\|Westweather]], [[Darlin\|Darlin]]|
-|**Ancestors**|[[Ashweather\|Ashweather]], [[Allrianne's mother\|Allrianne's mother]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**[[House Cett]] **||
+|**Parientes **|[[Westweather]] [[Darlin]]|
+|**Ancestros **|[[Ashweather]], [[Madre de Allrianne\|madre de Allrianne]]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
-Lady **Aving Cett** is a member of [[House Cett\|House Cett]] in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+Lady **Aving Cett** es una miembro de la [[Casa Cett]] en [[Elendel]] en [[Scadrial]].[1]
 
-## Appearance and Personality
-She is older and has gray hair that she wears in a bun. She owns expensive jewelry. She is presumably the matriarch or a high-ranking member of her house, as she is the primary host of a party thrown at Cett Mansion. Like most nobles, she is perplexed by [[Waxillium Ladrian\|Waxillium Ladrian's]] lack of decorum.
+## Apariencia y personalidad
 
-## History
-During a party hosted by House Cett in 341 [[Catacendre\|PC]], Aving stumbled upon Waxillium on a balcony. Wax was an eligible bachelor, and Aving urged him to come inside, claiming that there were people who wanted to meet him. Wax promised that he would come inside momentarily, but instead used the [[Metallic Arts\|Metallic Arts]] to disappear from the party without informing anyone. Wax later agreed with [[Tillaume\|Tillaume]] that he needed to send a letter to Lady Cett apologizing for his early departure.
+Es mayor y lleva su pelo canoso en un moño.[1] Posee joyas caras.[1] Es presumiblemente la matriarca o un miembro de alto rango de su casa, ya que es la principal anfitriona de una fiesta que se celebra en la Mansión Cett.[1] Al igual que la mayoría de los nobles, está perpleja por la falta de decoro de [[Waxillium Ladrian]].[1]
 
+## Historia
 
-
-https://coppermind.net/wiki/Aving_Cett
+Durante una fiesta organizada por la Casa Cett en 341 [[Catacendro\|PC]], Aving se topó con Waxillium en un balcón. Wax era un soltero solicitado, y Aving le instó a entrar, alegando que había gente que quería conocerle.[1] Wax prometió que entraría en un momento, pero en su lugar utilizó las [[Artes Metálicas]] para desaparecer de la fiesta sin informar a nadie.[1] Más tarde, Wax acordó con [[Tillaume]] que debía enviar una carta a lady Cett disculpándose por su temprana partida.[1]

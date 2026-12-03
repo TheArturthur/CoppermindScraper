@@ -1,16 +1,17 @@
-|**Austrex**|
+---
+url: "https://es.coppermind.net/wiki/Austrex"
+---
+|**Austrex **||
 |-|-|
-|**Dominance**|[[Southern Dominance\|Southern Dominance]]|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Dominio **|[[Dominio Meridional]]🐱︎|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Austrex** is the capital city of the [[Southern Dominance\|Southern Dominance]] of the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]].
-Austrex is near the northern edge of the Southern Dominance. It lies on the confluence of the [[River Channerel\|River Channerel]] and a canal that flows from [[Tremredare\|Tremredare]] and [[Fadrex City\|Fadrex City]] in the [[Western Dominance\|Western Dominance]], and [[Longsfollow\|Longsfollow]]. It is upriver from [[Lekal City\|Lekal City]].
+**Austrex** es la capital del [[Dominio Meridional]] del [[Imperio Final]] en [[Scadrial]].[1]
 
-## Trivia
-Austrex was first mentioned in the [[Mistborn Adventure Game\|Mistborn Adventure Game's]] [[A House of Ashes\|A House of Ashes]], which is uncanonical, but the city was later included on an updated map of the Final Empire. 
+Austrex está cerca del límite norte del Dominio Meridional. Se encuentra en la confluencia del [[Río Channerel\|río Channerel]] y un canal[2] que fluye desde [[Tremredare]] y [[Ciudad Fadrex]] en el [[Dominio Occidental]], y [[Siguelargo]].[1] Se encuentra río arriba de [[Ciudad Lekal]].[1]
 
+## Curiosidades
 
-
-https://coppermind.net/wiki/Austrex
+Austrex se mencionó por primera vez en [[A House of Ashes]] del juego [[Mistborn Adventure Game]], que no es canon, pero la ciudad se incluyó posteriormente en un mapa actualizado del Imperio Final.

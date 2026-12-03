@@ -1,16 +1,17 @@
-|**Nanhel Eltorv**|
+---
+url: "https://es.coppermind.net/wiki/Nanhel_Eltorv"
+---
+|**Nanhel Eltorv **||
 |-|-|
-|**Profession**|Sailor|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Marinero|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Nanhel Eltorv** is a sailor on [[Roshar\|Roshar]] and a member of Captain [[Tozbek\|Tozbek's]] crew on the *[[Wind's Pleasure\|Wind's Pleasure]]*.
+**Nanhel Eltorv** es un marinero en [[Roshar]] y miembro de la tripulación del capitán [[Tozbek]] en el *[[Placer del Viento]]*.[1]
 
-## History
-When the crew spotted a [[Santhid\|santhid]] during [[Jasnah Kholin\|Jasnah Kholin]] and [[Shallan Davar\|Shallan Davar's]] trip, Nanhel thought that it was an omen of good luck.
-Following the sinking of the *Wind's Pleasure*, Nanhel's fate is unknown, but he likely died.
+## Historia
 
+Cuando la tripulación avistó un [[Santhid\|santhid]] durante el viaje de [[Jasnah Kholin]] y [[Shallan Davar]], Nanhel pensó que era un presagio de buena suerte.[1]
 
-
-https://coppermind.net/wiki/Nanhel_Eltorv
+Tras el hundimiento del *Placer del Viento*, se desconoce el destino de Nanhel, pero es probable que muriese.[2]

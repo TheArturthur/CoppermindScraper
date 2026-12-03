@@ -1,19 +1,18 @@
-|**Veratorim**|
+---
+url: "https://es.coppermind.net/wiki/Veratorim"
+---
+|**Veratorim **||
 |-|-|
-|**Abilities**|[[Splinter\|Splinter]] of [[Honor\|Honor]]|
-|**Species**|[[Honorspren\|Honorspren]]|
-|**Residence**|[[Lasting Integrity\|Lasting Integrity]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Astilla]] de [[Honor]]|
+|**Especie **|[[Honorspren]]|
+|**Residencia **|[[Integridad Duradera]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*How could you not know? If you've come to persuade us to become Radiant spren, shouldn’t you know the cost of what you’re asking?*”
-\-Veratorim's interjection[1]
+>“*¿Cómo puedes no saberlo? Si has venido a convencernos de que seamos spren Radiantes, ¿no deberías conocer el coste de lo que pides? *”
+>\- Intervención de Veratorim[1]
 
+**Veratorim** es un [[Honorspren\|honorspren]] que vive en [[Integridad Duradera]], en [[Shadesmar]], [[Roshar]].[1]
 
-**Veratorim** is an [[Honorspren\|honorspren]] living in [[Lasting Integrity\|Lasting Integrity]] in [[Shadesmar\|Shadesmar]] on [[Roshar\|Roshar]].
-During [[Adolin Kholin\|Adolin Kholin's]] trial, Veratorim was near the front of the audience and tried to interject regarding Adolin's ignorance of the potential dangers to spren who form a [[Nahel bond\|Nahel bond]]. However, the trial had rules against the audience asking questions. [[Kalak\|Kalak]], who was serving as the judge, cut off Veratorim and threatened to have them ejected, silencing the [[Spren\|spren]].
-
-
-
-https://coppermind.net/wiki/Veratorim
+Durante el juicio de [[Adolin Kholin]], Veratorim se encontraba cerca de la parte delantera de la audiencia y trató de intervenir con respecto a la ignorancia de Adolin sobre los peligros potenciales para los spren que forman un [[Vínculo Nahel\|vínculo Nahel]]. Sin embargo, el juicio tenía normas que impedían al público hacer preguntas. [[Kalak]], que ejercía de juez, cortó la palabra a Veratorim y amenazó con expulsarlos, haciendo callar a los [[Spren\|spren]].[1]

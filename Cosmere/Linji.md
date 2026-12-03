@@ -1,11 +1,9 @@
-|**Linji**|
+---
+url: "https://es.coppermind.net/wiki/Linji"
+---
+|**Linji **||
 |-|-|
-|**Homeworld**|[[First of the Sun\|First of the Sun]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Mundo natal **|[[Primero del Sol]]|
+|**Universo **|[[Cosmere]]|
 
-**Linji** is a figure who attempts to travel around the world without the use of [[Aviar\|Aviar]]. Presumably a figure in stories on [[First of the Sun\|First of the Sun]], it is unclear whether they are a historical figure or merely fictional. [[Hoid\|Hoid]] is aware of Linji's story and refers to it on at least one occasion.
-
-
-
-https://coppermind.net/wiki/Linji
+**Linji** es un personaje que intenta viajar por el mundo sin utilizar [[Aviar\|aviares]]. Presumiblemente una figura de las historias de [[Primero del Sol]], no está claro si se trata de una figura histórica o meramente ficticia. [[Hoid]] conoce la historia de Linji y se refiere a ella al menos en una ocasión.[1]

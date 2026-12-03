@@ -1,13 +1,12 @@
-|**Shamel**|
+---
+url: "https://es.coppermind.net/wiki/Shamel"
+---
+|**Shamel **||
 |-|-|
-||
-|**Princedom**|[[Hatham princedom\|Hatham princedom]]|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Shamel_locator.png]]||
+|**Principado **|[[Principado Hatham]]🐱︎|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Shamel** is a city in [[Alethkar\|Alethkar]] in the [[Hatham princedom\|Hatham princedom]]. It is just west of a river that divides the Hatham princedom and the [[Thanadal princedom\|Thanadal princedom]].
-
-
-
-https://coppermind.net/wiki/Shamel
+**Shamel** es una ciudad de [[Alezkar]] en el [[Principado Hatham]].[1] Se encuentra justo al oeste de un río que divide el principado Hatham y el [[Principado Thanadal]].

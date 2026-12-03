@@ -1,12 +1,12 @@
-|**Coracot**|
+---
+url: "https://es.coppermind.net/wiki/Coracot"
+---
+|**Coracot **||
 |-|-|
-|**Native to**|[[Reshi Sea\|Reshi Sea]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nativo de **|[[Mar Reshi]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-A **coracot** is a fearsome creature that is hunted in the [[Reshi Isles\|Reshi Isles]] on [[Roshar\|Roshar]].
-Trademaster [[Vstim\|Vstim]] gained the respect of the residents of [[Relu-na\|Relu-na]] in his youth by slaying a coracot by himself during an expedition with some hunters. This feat was impressive, especially for a foreigner, causing the Reshi to trust him enough to trade with him.
+Un **coracot** es una temible criatura que es cazada en las [[Islas Reshi]] de [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Coracot
+El maestro mercader [[Vstim]] ganó el respeto de los residentes de [[Relu-na]] en su juventud matando un coracot él solo en una expedición con algunos cazadores. Esta hazaña era impresionante, especialmente para un foráneo, haciendo que los reshi confiaran en él lo bastante como para comerciar con él.[1]

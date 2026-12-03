@@ -1,22 +1,22 @@
-|**Toral**|
+---
+url: "https://es.coppermind.net/wiki/Toral"
+---
+|**Toral **||
 |-|-|
-|**Residence**|[[Shattered Plains\|The Shattered Plains]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Residencia **|[[Llanuras Quebradas\|Las Llanuras Quebradas]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*You don't think the warcamps are **ignoring** what happens to your father during highstorms, Adolin. Word is that he should abdicate because of it.*”
-\-Toral[1]
+>“*No creas que los campamentos ignoran lo que le pasa a tu padre durante las altas tormentas, Adolin. Se dice que debería abdicar por eso. *”
+>\- Toral[1]
 
+"**Toral** es un conocido de [[Adolin Kholin]] del campamento de guerra del [[Alto príncipe\|alto príncipe]] [[Aladar]] en las [[Llanuras Quebradas]] de [[Roshar]].[1]
 
-**Toral** is an acquaintance of [[Adolin Kholin\|Adolin Kholin's]] from [[Highprince\|Highprince]] [[Aladar\|Aladar's]] camp on the [[Shattered Plains\|Shattered Plains]] of [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Toral is a keen young [[Lighteyed\|lighteyed]] man. He has a refined sense of taste, likes wine, and wears fashionable clothing. He has an insight into politics and speaks intelligently.
+Toral es un joven [[Ojos claros\|ojos claros]] entusiasta. Tiene un sentido del gusto refinado, le gusta el vino y viste ropa a la moda. Posee una visión aguda de la política y habla de manera inteligente.[1]
 
-## History
-The day of [[Adolin\|Adolin's]] duel with [[Brightlord\|Brightlord]] [[Resi\|Resi]], Toral met with Adolin at a winehouse along with [[Eshava\|Eshava]], [[Danlan Morakotha\|Danlan Morakotha]], [[Jakamav\|Jakamav]], and [[Inkima\|Inkima]]. After some lighthearted discussion about being wrong, Adolin moved the topic of conversation to [[Torol Sadeas\|Torol Sadeas]], and Toral offered his opinion on why the highprince hadn't moved against [[Dalinar\|Dalinar]]. He mentioned that Dalinar's reputation was lacking but claimed that he meant no offense by the comment. Toral was perplexed by Adolin's defense of his father, as he thought Adolin chafed at Dalinar's way of running his [[House Kholin\|house]]. His last statement, that people were saying that Dalinar should abdicate, weighed on Adolin as he went to his duel.
+## Historia
 
-
-
-https://coppermind.net/wiki/Toral
+El día del duelo de [[Adolin]] con el [[Brillante señor\|brillante señor]] [[Resi]], Toral se reunió con Adolin en una casa de vinos junto con [[Eshava]], [[Danlan Morakotha]], [[Jakamav]] y [[Inkima]]. Después de una conversación ligera sobre estar equivocados, Adolin llevó el tema de conversación hacia [[Torol Sadeas]], y Toral ofreció su opinión sobre por qué el alto príncipe no había actuado en contra de [[Dalinar]]. Mencionó que la reputación de Dalinar era escasa, pero afirmó que no pretendía ofender con el comentario. Toral estaba desconcertado por la defensa que Adolin hizo de su padre, ya que pensaba que Adolin se sentía incómodo con la forma en que Dalinar dirigía su [[Casa Kholin\|casa]]. Su última afirmación, que la gente decía que Dalinar debía abdicar, pesó sobre Adolin mientras se dirigía a su duelo.[1]

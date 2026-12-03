@@ -1,14 +1,14 @@
-|**Gustal**|
+---
+url: "https://es.coppermind.net/wiki/Gustal"
+---
+|**Gustal **||
 |-|-|
-|**Died**|Attack on the *[[Oot's Dream\|Oot's Dream]]*|
-|**Profession**|Sailor|
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Fallecido **|Ataque al *[[Sueño de Oot]]*[1][2]|
+|**Oficio **|Marinero|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Trenza del mar Esmeralda]]*|
 
-**Gustal** is the helmsman of the *[[Oot's Dream\|Oot's Dream]]* on [[Lumar\|Lumar]].
-When the *[[Crow's Song\|Crow's Song]]* attacked his ship, Gustal attempted to evade its cannonballs by weaving the *Oot's Dream* back and forth. However, he died along with the rest of the crew of the *Oot's Dream* when it sank into the [[Emerald Sea\|Emerald Sea]] following the attack.
+**Gustal** es el timonel del *[[Sueño de Oot]]* en [[Lumar]].[3]
 
-
-
-https://coppermind.net/wiki/Gustal
+Cuando el *[[Canto del cuervo]]* atacó su barco, Gustal intentó evadir sus balas de cañón balanceando el *Sueño de Oot* de un lado a otro.[3] Sin embargo, murió junto con el resto de la tripulación del *Sueño de Oot* cuando éste se hundió en el [[Mar Esmeralda\|mar Esmeralda]] tras el ataque.[1][2]

@@ -1,41 +1,34 @@
-|**Maxillium Ladrian**|
+---
+url: "https://es.coppermind.net/wiki/Maxillium_Ladrian"
+aliases:
+  - "Maxillium"
+---
+|**Maxillium Ladrian **||
 |-|-|
-|**[[House Ladrian\|House Ladrian]]**|
-|**Parents**|[[Steris\|Steris]], [[Waxillium\|Waxillium]]|
-|**Siblings**|[[Tindwyl Ladrian\|Tindwyl]]|
-|**Relatives**|[[Marasi Colms\|Marasi Colms]], [[Edwarn\|Edwarn]], [[Telsin\|Telsin]], [[Hinston\|Hinston]], [[Armal\|Armal]]|
-|**Ancestors**|[[Ashweather\|Ashweather]], [[Allrianne's mother\|Allrianne's mother]], [[Edgard Ladrian\|Edgard]], [[Allrianne\|Allrianne]], [[Jackstom Harms\|Jackstom]], [[Vwafendal\|Vwafendal]], [[Spook\|Spook]]|
-|**Born**|343 [[Catacendre\|PC]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**[[Casa Ladrian]] **||
+|**Padres **|[[Steris]], [[Waxillium]]|
+|**Hermanos **|[[Tindwyl Ladrian\|Tindwyl]]|
+|**Parientes **|[[Marasi Colms]], [[Edwarn]], [[Telsin]], [[Hinston]], [[Armal]]|
+|**Ancestros **|[[Ashweather]], [[Madre de Allrianne\|madre de Allrianne]], [[Edgard Ladrian\|Edgard]], [[Allrianne]], [[Jackstom Harms\|Jackstom]], [[Vwafendal]], [[Fantasma]][1]|
+|**Nacido en **|343 [[Catacendro\|PC]][2]|
+|**Residencia **|[[Elendel]]|
+|**Etnia **|[[De Terris\|de Terris]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Maxillium Ladrian** is the son of [[Steris Harms\|Steris Harms]] and [[Waxillium Ladrian\|Waxillium Ladrian]] on [[Scadrial\|Scadrial]]. He is the elder of their two children, brother to [[Tindwyl Ladrian\|Tindwyl Ladrian]].
+**Maxillium Ladrian** es el hijo de [[Steris Harms]] y [[Waxillium Ladrian]] en [[Scadrial]].[2] Es el mayor de sus dos hijos, siendo hermano de [[Tindwyl Ladrian]].
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Relationships. [[#Relationships]] 
+[[Wax]] dice que a Max le gusta dibujar, y se le ha visto jugando con su [[Cachorrito Soonie\|cachorrito Soonie]],[3] pero sobre todo disfruta volando con su padre. Es animado, como puede observarse por su viaje al interior de la aeronave de los [[Malwish\|malwish]],[4] y siempre ha tenido fascinación por las alturas.[5] También empatiza con las situaciones en las que se encuentran sus padres, le da ánimos a Wax, incluso cuando no entiende muy bien lo que pasa.[6][3] Asimismo, ha aprendido una versión del hábito de [[Wayne]] de «intercambiar» cosas, como evidencia el robo del papel higiénico de los malwish a cambio de su «popó».[4]
 
-2. [[#Waxillium Ladrian]] 
-2. [[#Wayne]] 
+## Relaciones
 
-
-3 Notes. [[#Notes]] 
-
-
-## Appearance and Personality
-[[Wax\|Wax]] comments that Max enjoys drawing, and he's seen playing with a [[Soonie pup\|Soonie pup]], but most of all he enjoys flying with his father. He is enthusiastic, as evidenced by the trip to the [[Malwish\|Malwish]] airship, and has always had a fascination for heights. He is also empathetic to the situations his parents find themselves in, giving Wax encouragement, even when he doesn't understand very well. He has also picked up a version of [[Wayne\|Wayne's]] habit of "trading" as evidenced by his theft of Malwish toilet paper in exchange for his poop.
-
-## Relationships
 ### Waxillium Ladrian
-Max enjoys spending time with his father, flying and playing the game he invented with the wicker ball with the metal inside it, and the two of them have quite a close relationship. Max is a large part of why [[Wax\|Wax]] is able to transition between his role as a lawman to being a senator and father, understanding that he no longer needs the thrill of the chase, and that he belongs in this new role.
+
+Max disfruta pasando tiempo con su padre, volando y jugando al juego que él inventó con la pelota de mimbre con metal en su interior, tienen una relación bastante cercana.[6][2] Max es uno de los principales motivos por los que [[Wax]] fue capaz de convertirse en senador y padre, dejando atrás su faceta de vigilante de la ley, dando a entender que ya no necesita la emoción de las persecuciones,[7] y que está totalmente a gusto con su nueva vida.[5]
 
 ### Wayne
-[[Wayne\|Wayne]] is an uncle figure to Max, and has taught him accents, telling him to use a certain one to annoy the senators. Wayne also mentions he reads books with Max sometimes.
 
-
-
-https://coppermind.net/wiki/Maxillium_Ladrian
+[[Wayne]] es como si fuera el tío de Max y le ha enseñado algunos acentos, diciéndole que use uno en concreto para molestar a los senadores.[3] Wayne menciona que algunas veces lee libros con Max.[8]

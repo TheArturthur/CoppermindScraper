@@ -1,18 +1,18 @@
-|**Ardous Geffenry**|
+---
+url: "https://es.coppermind.net/wiki/Ardous_Geffenry"
+---
+|**Ardous Geffenry **||
 |-|-|
-|**[[House Geffenry\|House Geffenry]]**|
-|**Siblings**|[[Callins Geffenry\|Callins]]|
-|**Relatives**|[[Crews Geffenry\|Crews]]|
-|**Died**|1022 [[Final Empire\|FE]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**[[Casa Geffenry]] **||
+|**Hermanos **|[[Callins Geffenry\|Callins]]|
+|**Parientes **|[[Crews Geffenry\|Crews]]|
+|**Fallecido **|1022 [[Imperio Final\|IF]][1]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Ardous Geffenry** was a [[Noble\|noble]] of [[House Geffenry\|House Geffenry]] in the [[Final Empire\|Final Empire]].
-He and his brother [[Callins Geffenry\|Callins]] were killed in retaliation to the murder of [[Charrs Entrone\|Charrs Entrone]], although they were both innocent.
-He had danced with [[Valette Renoux\|Valette Renoux]] at a ball previous to his death. When she brings this up during a conversation around the intrigue of their deaths, [[Milen Davenpleu\|Milen Davenpleu]] asks if he was a good dancer, and then [[Tyden\|Tyden]] makes a dark pun.
+**Ardous Geffenry** era un [[Noble\|noble]] de la [[Casa Geffenry]] en el [[Imperio Final]].
 
+Él y su hermano [[Callins Geffenry\|Callins]] fueron asesinados en respuesta por el asesinato de [[Charrs Entrone]], aunque ambos eran inocentes.[1]
 
-
-https://coppermind.net/wiki/Ardous_Geffenry
+Bailó con [[Valette Renoux]] en un baile previo a su muerte.[1] Cuando ella lo trae a colación en una conversación sobre sus muertes, [[Milen Davenpleu]] le pregunta si era un buen bailarín, y luego [[Tyden]] hace una broma macabra.[1]

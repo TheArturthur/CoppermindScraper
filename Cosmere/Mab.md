@@ -1,17 +1,20 @@
-|**Mab**|
+---
+url: "https://es.coppermind.net/wiki/Mab"
+---
+|**Mab **||
 |-|-|
-|**Residence**|[[Bevalis\|Bevalis]]|
-|**Nationality**|[[Idrian\|Idrian]]|
-|**Homeworld**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Warbreaker\|Warbreaker]]*|
+|**Residencia **|[[Bevalis]]|
+|**Nacionalidad **|[[De Idris\|de Idris]]|
+|**Mundo natal **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El aliento de los dioses]]*|
 
-**Mab** is a cook from [[Idris\|Idris]] on [[Nalthis\|Nalthis]].
-She was born in Idris, but left to live in [[Hallandren\|Hallandren]] during her teenage years, eventually becoming a reputable courtesan in [[T'Telir\|T'Telir]]. She gave her [[Breath\|Breath]] to a customer with whom she had fallen in love, and he left her afterwards. When she was a [[Drab\|Drab]], she began to have more trouble finding work, being eventually forced to run a poor whorehouse, while using old contacts to acquire clients. Once she had earned enough money, she bought another Breath and left to go back to Idris, becoming a cook in the kitchens.
-She is [[Siri\|Siri's]] friend and maternal figure. She takes a traditional view on religion, gently chiding Siri for being excessively ostentatious in her spontaneity. According to Siri, she has a tendency to fret, and a wisdom to her which goes beyond her cooking abilities.
+**Mab** es una cocinera de [[Idris]] en [[Nalthis]].
 
-## Trivia
-Brandon originally intended her to accompany Siri to T'Telir but it undermined Siri's loneliness.
+Nació en Idris, pero se marchó a vivir a [[Hallandren]] durante su adolescencia, convirtiéndose con el tiempo en una reputada cortesana en [[T'Telir]]. Entregó su [[Aliento\|aliento]] a un cliente del que se había enamorado, y él la abandonó después. Cuando era una [[Apagado\|apagada]], empezó a tener más problemas para encontrar trabajo, viéndose obligada con el tiempo a regentar un prostíbulo humilde, mientras utilizaba viejos contactos para conseguir clientes. Una vez que ganó suficiente dinero, compró otro aliento y se marchó para volver a Idris, convirtiéndose en cocinera en las instalaciones.[1]
 
+Es amiga y figura maternal de [[Siri]]. Tiene una visión tradicional de la religión y reprende suavemente a Siri por ser excesivamente ostentosa en su espontaneidad.[2] Según Siri, tiene tendencia a preocuparse y una sabiduría que va más allá de sus habilidades culinarias.[2]
 
-https://coppermind.net/wiki/Mab
+## Curiosidades
+
+- Brandon pretendía originalmente que acompañara a Siri a T'Telir, pero eso minó la soledad de Siri.[3]

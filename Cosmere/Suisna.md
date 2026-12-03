@@ -1,13 +1,13 @@
-|**Suisna**|
+---
+url: "https://es.coppermind.net/wiki/Suisna"
+---
+|**Suisna **||
 |-|-|
-|**Dominance**|[[Central Dominance\|Central Dominance]]|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Dominio **|[[Dominio Central]]🐱︎|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Suisna** is a small city a day away from [[Luthadel\|Luthadel]], in the [[Central Dominance\|Central Dominance]] of the [[Final Empire\|Final Empire]].
-It is pillaged by the [[Koloss\|koloss]] army during the [[Siege of Luthadel\|Siege of Luthadel]]. After being attacked, the people fled towards Luthadel, and [[Straff Venture\|Straff Venture]] sent them towards the besieged city to stretch their already strained resources further.
+**Suisna** a una pequeña ciudad a un día de viaje de [[Luthadel]],[1] en el [[Dominio Central]] del [[Imperio Final]].[2]
 
-
-
-https://coppermind.net/wiki/Suisna
+Fue saqueada por el ejército de [[Koloss\|koloss]] durante el [[Asedio de Luthadel\|asedio de Luthadel]].[2]Tras ser atacada, la gente huyó hacia Luthadel, y [[Straff Venture]] los envió hacia la ciudad sitiada para agotar aun más sus ya maltrechos recursos.

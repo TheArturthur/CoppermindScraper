@@ -1,13 +1,13 @@
-|**Dereth**|
+---
+url: "https://es.coppermind.net/wiki/Dereth"
+---
+|**Dereth **||
 |-|-|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Dereth** is the founder of the [[Shu-Dereth\|Shu-Dereth]] religion. Though his [[Fjordell\|Fjordell]] name is more well-known in modern times, his original [[JinDo\|JinDo]] name is **DeHwo**.
-Dereth lived in [[JinDo\|JinDo]] anciently and studied as a disciple of [[Keseg\|Keseg]] along with [[Korath\|Korath]]. Keseg taught Dereth and his other disciples about unity, founding the Shu-Keseg religion. When Dereth and Korath left JinDo to teach in the lands to the north, they interpreted his teachings differently, which led to the foundation of [[Shu-Dereth\|Shu-Dereth]] and [[Shu-Korath\|Shu-Korath]].  Dereth took Keseg's teachings about unity to mean that people should be united through obedience.
-He presumably wrote the *[[Do-Dereth\|Do-Dereth]]*, one of the holy books of Shu-Dereth, although over the years its text has been altered at least to include references to [[Jaddeth\|Jaddeth]].
+**Dereth** es el fundador de la religión [[Shu-Dereth]][1]. Aunque su nombre [[Fjordell\|fjordell]] es más conocido en tiempos modernos, su nombre [[JinDo\|jindoés]] original es **DeHwo**[2].
 
+Hace mucho tiempo, Dereth vivió en JinDo y estudió como discípulo de [[Keseg]], junto con [[Korath]]. Keseg les enseñaba a Dereth y a sus otros discípulos sobre la unidad, fundando la religión Shu-Keseg. Cuando Dereth y Korath dejaron JinDo para enseñar en las tierras del norte, interpretaron las enseñanzas de Keseg de manera diferente, lo que llevó a la fundación del [[Shu-Dereth]] y el [[Shu-Korath]]. Dereth entendió las enseñanzas de Keseg acerca de la unidad como el hecho de que las personas deberían estar unidas a través de la obediencia.[1]
 
-
-https://coppermind.net/wiki/Dereth
+Se presume que escribió el *[[Do-Dereth]]*, uno de los libros sagrados del Shu-Dereth, aunque con el tiempo su texto ha sido alterado al menos para incluir referencias a [[Jaddeth]].[3][4][5]

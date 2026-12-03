@@ -1,13 +1,12 @@
-|**Bek**|
+---
+url: "https://es.coppermind.net/wiki/Bek"
+---
+|**Bek **||
 |-|-|
-|**Abilities**|[[Spore eater\|Spore eater]] |
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Capacidades **|[[Comeesporas]]🐱︎ (anteriormente)|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
 
-**Queen Bek the Fifteenth** is a queen on [[Lumar\|Lumar]] and a known [[Spore eater\|spore eater]]. She is reportedly the only person in recorded history on Lumar to be cured from her condition, and [[Xisis\|Xisis]] was allegedly involved.
-As Xisis claims he can only temporarily subdue the gestation, and not completely remove it, Bek may not have been entirely cured as histories claim. However, this could have been a lie to prevent [[Crow\|Crow]] from trying to escape.
+La **reina Bek XV** fue una reina en [[Lumar]] y conocida por ser [[Comeesporas\|comeesporas]]. Se dice que es la única persona en la historia de Lumar que se ha curado de su enfermedad y que [[Xisis]] estuvo supuestamente implicado.[1]
 
-
-
-https://coppermind.net/wiki/Bek
+Como Xisis afirma que sólo puede suprimir temporalmente la gestación, y no eliminarla por completo, es posible que Bek no se haya curado del todo como afirman las historias.[2] Sin embargo, esto podría haber sido una mentira para evitar que [[Cuervo]] intentase escapar.[2]

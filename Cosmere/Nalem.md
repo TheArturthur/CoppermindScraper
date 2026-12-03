@@ -1,14 +1,14 @@
-|**Nalem**|
+---
+url: "https://es.coppermind.net/wiki/Nalem"
+---
+|**Nalem **||
 |-|-|
-|**Profession**|Sergeant in Amaram's army|
-|**Groups**|Amaram's army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Sargento en Ejército de Amaram|
+|**Grupo **|Ejército de Amaram|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Nalem** is one of [[Gare\|Gare's]] sergeants in [[Amaram\|Amaram's]] army on [[Roshar\|Roshar]].
-He is present in the battle where [[Kaladin\|Kaladin]] kills a [[Helaran Davar\|Veden Shardbearer]].
+**Nalem** es uno de los sargentos de [[Gare]] en el ejército de [[Amaram]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Nalem
+Está presente en la batalla en la que [[Kaladin]] mata a un [[Helaran Davar\|portador de esquirlada veden]].

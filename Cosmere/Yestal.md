@@ -1,20 +1,16 @@
-|**Yestal**|
+---
+url: "https://es.coppermind.net/wiki/Yestal"
+---
+|**Yestal **||
 |-|-|
-|**[[House Haught\|House Haught]]**|
-|**Siblings**||
-|**Groups**||
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
-Lord **Yestal Haught** is a [[Noble\|noble]] in [[Luthadel\|Luthadel]] on [[Scadrial\|Scadrial]].
-He regularly attended balls held by the nobility in Luthadel. He initially welcomed [[Valette Renoux\|Valette Renoux]], and danced with her on at least one occasion.
-He was among the nobles that suddenly became cold towards Valette during a ball at [[Keep Venture\|Keep Venture]], ignoring her when she approached his group before excusing himself and [[Triss\|Triss]] for their meal. Valette suspected that the change in attitude may have been related to her confrontation with [[Shan Elariel\|Shan Elariel]]. However, [[Sazed\|Sazed]] pointed out that the ball was likely to be the last one for a long while, and nobles such as Yestal did not want to waste time politicking with neutral parties such as Valette.
-Yestal was a member of the , and was one of several nobles mentored by  to become the next [[Lord Ruler\|Lord Ruler]].
+Lord **Yestal** es un [[Noble\|noble]] de [[Luthadel]], en [[Scadrial]].[1]
 
+Asistía regularmente a los bailes celebrados por la nobleza en Luthadel. Inicialmente dio la bienvenida a [[Valette Renoux]], y bailó con ella en al menos una ocasión.
 
-
-https://coppermind.net/wiki/Yestal
+Él estaba entre los nobles que de repente se volvieron fríos hacia Valette durante un baile en la [[Mansión Venture\|mansión Venture]], ignorándola cuando se acercó a su grupo antes de disculparse junto con [[Triss]] para ir a comer. Valette sospechaba que el cambio de actitud podría estar relacionado con su enfrentamiento con [[Shan Elariel]]. Sin embargo, [[Sazed]] señaló que el baile probablemente sería el último por un largo tiempo, y nobles como Yestal no querían perder el tiempo en juegos políticos con personas neutrales como Valette.[1]

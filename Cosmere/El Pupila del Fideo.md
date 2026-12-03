@@ -1,57 +1,43 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**El Pupila del Fideo**|
+---
+url: "https://es.coppermind.net/wiki/El_Pupila_del_Fideo"
+aliases:
+  - "Princesa del Fideo"
+---
+|**El Pupila del Fideo **||
 |-|-|
-||
-|**Uso**|Restaurante|
-|**Ciudad**|[[Kilahito\|Kilahito]]🐱︎|
-|**Nación**|[[Nagadan\|Nagadan]]🐱︎|
-|**Mundo**|[[Komashi\|Komashi]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-The_Noodle_Pupil_by_Aliya_Chen.jpg]]||
+|**Uso **|Restaurante|
+|**Ciudad **|[[Kilahito]]🐱︎|
+|**Nación **|[[Nagadan]]🐱︎|
+|**Mundo **|[[Komashi]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Yumi y el pintor de pesadillas\|Yumi y el pintor de pesadillas]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
-
-**El Pupila del Fideo**, más tarde conocido como la **Princesa del Fideo**, es un restaurante de fideos de [[Kilahito\|Kilahito]], en [[Komashi\|Komashi]].
-
-## Sumario
-
-1 Historia. [[#Historia]] 
-2 Plantilla. [[#Plantilla]] 
-3 Clientes destacados. [[#Clientes destacados]] 
-4 Notas. [[#Notas]] 
-
+**El Pupila del Fideo**, más tarde conocido como la **Princesa del Fideo**, es un restaurante de fideos de [[Kilahito]], en [[Komashi]].
 
 ## Historia
-El Pupila del Fideo fue fundado por [[Dise%C3%B1o\|Diseño]], un [[Cr%C3%ADptico\|críptico]] de [[Roshar\|Roshar]] que se vinculó con [[Hoid\|Hoid]]. Tras llegar al planeta, Hoid se congeló en el tiempo debido a las protecciones que se puso a sí mismo para evitar que sus recuerdos volviesen a ser manipulados. Diseño puso en marcha la tienda con la ayuda del ayudante de cocina [[Namakudo\|Namakudo]] y atrajo a muchos pintores de pesadillas que la visitaban a deshoras o durante los descansos. Una vez que Hoid fue descongelado, Diseño legó la propiedad de la tienda a Yumi y Pintor, que más tarde la rebautizaron como la «Princesa del Fideo».
+
+El Pupila del Fideo fue fundado por [[Diseño]], una [[Críptico\|críptico]] de [[Roshar]] que se vinculó con [[Hoid]]. Tras llegar al planeta, Hoid se congeló en el tiempo debido a las protecciones que se puso a sí mismo para evitar que sus recuerdos volviesen a ser manipulados. Diseño puso en marcha la tienda con la ayuda del ayudante de cocina [[Namakudo]] y atrajo a muchos pintores de pesadillas que la visitaban a deshoras o durante los descansos. Durante el mes que Yumi y Nikaro estuvieron intercambiando cuerpos lo visitaron muchas veces. Durante una visita, Diseño alargó la [[Conexión]] de Nikaro con Yumi.[1] En otra visita, Diseño utilizó un [[Fabrial\|fabrial]] de Hoid para comprobar la [[Redespíritu\|redespíritu]] de Yumi y descubrió que su [[Investidura]] estaba por las nubes, que le habían quitado recuerdos y que tenía muy pocas Conexiones.[2] Fue aquí donde Nikaro reclutó a sus amigos para luchar contra el ejército de [[Pesadilla\|pesadillas]] que se avecinaba.[3] Una vez que Hoid fue descongelado, Diseño legó la propiedad de la tienda a Yumi y Pintor, que más tarde la rebautizaron como la «Princesa del Fideo».[4]
 
 ## Plantilla
 
-[[Dise%C3%B1o\|Diseño]], gerente / propietaria principal (anteriormente)
-[[Hoid\|Hoid]], perchero / propietario secundario (anteriormente)
-[[Namakudo\|Namakudo]], ayudante de cocina
-[[Nikaro\|Nikaro]], propietario
-[[Yumi\|Yumi]], cocinera / propietaria
+- [[Diseño]], gerente / propietaria principal (anteriormente)
+
+- [[Hoid]], perchero / propietario secundario (anteriormente)
+
+- [[Namakudo]], ayudante de cocina
+
+- [[Nikaro]], propietario
+
+- [[Yumi]], cocinera / propietaria
+
+- [[Masaka]], camarera
 
 ## Clientes destacados
 
-[[Masaka\|Masaka]]
-[[Izzy\|Izzy]]
-[[Akane\|Akane]]
-[[Tojin\|Tojin]]
-[[Gaino\|Gaino]]
+- [[Izzy]]
 
-## Notas
+- [[Akane]]
 
-Este artículo es muy corto. Por favor, ayuda a The Coppermind .
-|**[[Yumi y el pintor de pesadillas\|Yumi y el pintor de pesadillas]] (**[[Komashi\|Komashi]]**)**|
-|-|-|
-|**Personajes**|[[Yumi\|Yumi]] · [[Nikaro\|Nikaro (Pintor)]] · [[Hoid\|Hoid]] · [[Dise%C3%B1o\|Diseño]] · [[Liyun\|Liyun]] · [[Akane\|Akane]] · [[Tojin\|Tojin]] · [[Masaka\|Masaka]] · [[Izzy\|Izzy]]|
-|**Lugares**|[[Kilahito\|Kilahito]] ·  · [[Torio\|Torio]] · [[Pueblo de Gongsha\|Pueblo de Gongsha]] · [[UTol\|UTol]]|
-|**Magia**|[[Virtuosismo\|Virtuosismo]] · [[Haijo\|Haijo]] · [[Yoki-haijo\|Yoki-haijo]] · [[M%C3%A1quina padre\|Máquina padre]] · [[Hion\|Hion]] · [[Mortaja\|Mortaja]] · [[Pesadilla\|Pesadillas]] · [[Pintor\|Pintores]]|
+- [[Tojin]]
 
-
-
-
-
-https://es.coppermind.net/wiki/El_Pupila_del_Fideo
+- [[Gaino]]

@@ -1,86 +1,70 @@
-|**Valhav**|
+---
+url: "https://es.coppermind.net/wiki/Valhav"
+---
+|**Valhav **||
 |-|-|
-||
-|**Era**|[[Heraldic Epochs\|Heraldic Epochs]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-SK_Valhav_locator.png]]||
+|**Era **|[[Épocas Heráldicas]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Valhav** was one of the [[Silver Kingdoms\|Silver Kingdoms]] on [[Roshar\|Roshar]] during the [[Heraldic Epochs\|Heraldic Epochs]]. Like the other Silver Kingdoms, its name is symmetrical, owing to [[Vorin\|Vorin]] tradition.
+**Valhav** era uno de los [[Reinos Plateados]] de [[Roshar]] durante las [[Épocas Heráldicas]].[1] Al igual que el resto de Reinos Plateados, su nombre es simétrico, siguiendo la tradición [[Vorin\|vorin]].[2]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
+### Territorios y accidentes geográficos
 
-1. [[#Territories and Features]] 
+#### Territorios
 
-1. [[#Territories]] 
-1. [[#Geographic Features]] 
+Valhav se sitúa en el centro de [[Roshar]], más hacia el este, y se extiende desde el [[Lagopuro]] al oeste hasta [[Alezela]] al este. Por el este limita con [[Alezela]], mientras que por el norte limita con el reino de [[Rishir]]. También limita con [[Makabakam]] por el sur. Está muy próximo a varias islas que pertenecen a [[Rishir]] y a [[Thalath]], al norte y al sur respectivamente. También limita con el [[Mar de Tarat\|mar de Tarat]] por el sur y con [[Makabakam]] por el sudoeste. También limita con [[Sela Tales]] por el oeste.[1]
 
+#### Accidentes geográficos
 
+En Valhav se ubican los [[Picos Comecuernos]], una gran cadena montañosa con fuentes termales en sus cimas, lo que permite que prolifere la vida. Valhav también controla una pequeña parte del Lagopuro. Además, a través de la nación discurren varios grandes ríos, la mayoría de los cuales fluyen en dirección norte o sur y desembocan en el mar Reshi o en el de Tarat. Valhav también reivindica una pequeña parte de las montañas de Ur.[3][1]
 
+## Cultura
 
-2 Culture. [[#Culture]] 
+#### Etnias y pueblos
 
-2. [[#Ethnicity and people]] 
-2. [[#Writing and language]] 
+Valhav es el hogar de multitud de pueblos. La mayoría de ellos tiene la piel pálida y los ojos de color violeta.[4] A pesar de esto, mucha gente, especialmente en el sur de la nación, se parece más a sus vecinos, los habitantes de Alezela. Dicho tipo de gente, por lo general, son de piel morena y su pelo es de color oscuro, usualmente negro.[5][6] Hay quien incluso tiene la piel más oscura que los habitantes de Alezela.[7] Los hombres que habitan los Picos Comecuernos también tienen la piel pálida, pero son altos y a menudo tienen el pelo de color rojo.[8]
 
+#### Escritura y lengua
 
-3 History. [[#History]] 
+Sería razonable suponer que las gentes de Valhav hablaban un idioma antecesor distante del veden actual. Este idioma pertenece a la familia de lenguas [[Vorin\|vorin]], entre las que también se encuentran los idiomas de los alezi, los thayleños, los natanos y los herdazianos. Los unkalaki que habitan los [[Picos Comecuernos]] hablan un idioma distinto, que pertenece a la familia de lenguas alborea.[9] El pueblo de Valhav escribió utilizando el [[Canto del alba\|canto del alba]]. Al cabo de un tiempo, adaptaron el sistema de escritura original del canto del alba para que se ajustase a su propia lengua y desarrollaron su propio sistema. Este proceso empezó con una simple sustitución fonética, mediante la cual utilizaban el canto del alba para transcribir su propio idioma.[10]
 
-3. [[#Creation of Roshar]] 
-3. [[#Pre-Human Arrival]] 
-3. [[#The Establishment of Valhav]] 
+## Historia
 
-3. [[#Further Desolations]] 
-3. [[#The Last Desolation .28c.-3332.29]] 
-3. [[#After Aharietiam]] 
+### Creación de Roshar
 
+La tierra que llegaría a ser conocida como Valhav fue creada por [[Adonalsium]] en algún momento desconocido previo a la [[Fragmentación]], junto con el resto de Roshar y el supercontinente roshariano más de diez mil años antes del año 1174 según el calendario vorin.[11][12][13][14] No está claro cuánto ha cambiado la geografía de Valhav en comparación con el territorio existente en el momento de su creación.
 
+### Anterior a la llegada de los humanos
 
+Antes de que la humanidad llegase a Roshar desde Ashyn, la tierra que llegaría a ser conocida como Valhav estaba habitada por [[Cantor\|cantores]].[15]
 
-4 Notes. [[#Notes]] 
+Alrededor del año -5825 según el calendario vorin,[16][17] la humanidad llegó a Roshar tras huir de Ashyn y se le concedió la tierra que se convertiría en [[Shin Kak Nish]]. Antes de que pasase una generación,[18] encabezaron una invasión, masacraron a algunos grupos de cantores y los expulsaron de sus tierras,  las cuales reclamaron como propias, entre ellas la tierra que llegaría a ser conocida como Valhav.[15] Con el tiempo, los humanos olvidaron esta historia hasta el hallazgo del *[[Eila Stele]]*.[15]
 
+### La fundación de Valhav
 
-## Geography
-### Territories and Features
-#### Territories
-Valhav lies in the middle and eastern part of [[Roshar\|Roshar]], stretching from the [[Purelake\|Purelake]] in the west to [[Alethela\|Alethela]] in the east. To the east, it borders [[Alethela\|Alethela]] while to the north, it borders the kingdom of [[Rishir\|Rishir]]. It also borders [[Makabakam\|Makabakam]] in the south. It is located very close to a number of islands belonging to [[Rishir\|Rishir]] and [[Thalath\|Thalath]], in the north and south respectively. It also borders the [[Tarat Sea\|Tarat Sea]] to the south and [[Makabakam\|Makabakam]] to the south-west. It also borders Sela Tales in the west.
+  Mapa de los Reinos Plateados
+Valhav se fundó durante la época de los [[Reinos Plateados]]. A causa de las Desolaciones, los habitantes de Valhav regresaban continuamente a niveles tempranos de desarrollo tecnológico, y a menudo llegaban al extremo de tener que emplear herramientas de piedra. A pesar de esto, tras cada Desolación iban avanzando con la ayuda de los Heraldos en el momento de su retorno, y solían recibir dicha ayuda de parte de [[Kalak]] y sus [[Escultores de Voluntad]].[19][20][21][22] Algunos manuscritos antiguos y textos que se remontan a esta época hacen mención de enfermedades que se propagaban con rapidez en el este y que mataron a decenas de miles de personas. Es probable que al menos algunas de estas enfermedades se propagasen a Valhav.[23]
 
-#### Geographic Features
-Valhav is home to the [[Horneater Peaks\|Horneater Peaks]], a large mountain range that contains hot springs at the tops, allowing for life to thrive. Valhav also controls a small part of the Purelake. The nation also has a number of great rivers running through it, most of which run either north or south and end in the Reshi or the Tarat seas. Valhav also claims a small part of the Ur Mountains.
+Durante los inicios de la historia de la nación, se creó la ciudad de [[Vedenar]], que por aquel entonces se conocía como Ciudad Veden, y se convirtió en su capital. Con el tiempo, Vedenar se convirtió en la ubicación de la Puerta Jurada de Valhav.[24]
 
-## Culture
-#### Ethnicity and people
-Valhav has a variety of peoples. Most of them have pale skin and violet eyes. Although many people, particularly in the south of the nation, look more like their neighbours, the Alethelan people. These are generally tan with dark, typically black hair. Some people are even darker skinned then the Alethelan people. The men living in the Horneater Peaks also have pale skin, but are tall of stature, and often have red hair.
+#### Más Desolaciones
 
-#### Writing and language
-It can reasonably be assumed that the people of Valhav spoke a distant ancestor of modern day Veden. This language belongs to the [[Vorin\|Vorin]] language family, which also contains the languages of the Alethi, the Thaylen, the Natan, and the Herdazian peoples. The Unkalaki living in the [[Horneater Peaks\|Horneater Peaks]] speak a different language, which belongs to the Dawnate language family. The people of Valhav wrote in the [[Dawnchant\|Dawnchant]]. After a while, they adapted the original Dawnchant script to fit their own language and developed their own script. This process began with simple phonetic substitution, in which they used the Dawnchant to transcribe their own language.
+La Sexta Época duró al menos treinta y un años, probablemente bastante más, antes de que llegara la Desolación.[25]
 
-## History
-### Creation of Roshar
-The land that would become known as Valhav was created at an unknown point before the [[Shattering\|Shattering]] by [[Adonalsium\|Adonalsium]], along with the rest of Roshar and the Rosharan supercontinent over ten-thousand years prior to Vorin year 1174. It is unclear how much the geography of Valhav has changed compared to the land at creation.
+Una de las muchas Desolaciones que azotó a la nación, junto con el resto de Roshar, se produjo en el año 337 de la Octava Época. El inicio de esta Desolación fue la liberación de [[Esencia de Medianoche]] en un pequeño asentamiento de [[Natanatan]].[26] Se desconoce cuánto duró esta Desolación.
 
-### Pre-Human Arrival
-Before humanity arrived on Roshar from Ashyn, the land that would come to be known as Valhav was inhabited by [[Singers\|Singers]].
-Circa -5825 in the Vorin calendar, humanity arrived on Roshar after fleeing Ashyn and were granted the land that would become [[Shin Kak Nish\|Shin Kak Nish]]. After less than a generation, they headed an invasion, slaughtering some of the Singers and expelling them from their land, claiming it as their own, this included the land that would come to be known as Valhav. This history was lost to man until the discovery of the [[Eila Stele\|Eila Stele]].
+Más tarde sobrevino otra Desolación, que terminó alrededor del año -3333, durante una época desconocida. A raíz de esto, la sociedad quedó herida y débil, por lo que se vieron forzados a entrar en un periodo de recuperación.[20]
 
-### The Establishment of Valhav
-  Map of the Silver Kingdoms
-Valhav was founded in the [[Silver Kingdoms\|Silver Kingdoms]] Epoch. Due to the Desolations, the people of Valhav were constantly returned back to early technological levels, often to the point of having to make use of stone tools. Though they advanced each time with the help of the Heralds whenever they returned, often receiving this assistance from [[Kalak\|Kalak]] and his [[Willshapers\|Willshapers]]. Old manuscripts and texts dating back to these times mention quick-spreading diseases in the east that killed tens of thousands, and it is likely that at least some of these diseases spread to Valhav.
-Very early in the nation's history, the city of [[Vedenar\|Vedenar]], then known as Veden city, was created and made into its capital. Vedenar was eventually made into the home of the Valhav Oathgate.
+#### La Última Desolación (c.-3332)
 
-#### Further Desolations
-The Sixth Epoch lasted at least thirty-one years, and likely significantly longer, before its Desolation arrived.
-One of the many Desolations that struck the nation, along with the rest of Roshar, arrived in the year 337 of the Eighth Epoch. This Desolation was heralded by the release of [[Midnight Essence\|Midnight Essence]] in a small settlement in [[Natanatan\|Natanatan]]. The length of this Desolation is unknown.
-Another Desolation occurred later and ended circa -3333, during an unknown Epoch. This left society wounded and weak, forcing them into a period of recovery.
+La Última Desolación fue una Desolación a gran escala que tuvo lugar alrededor del año -3332, aproximadamente 4500 años antes de la [[Verdadera Desolación]]. Esta Desolación fue particularmente devastadora debido a que sucedió tan solo un año después de la anterior, por lo que la sociedad aún estaba debilitada y seguía recuperándose. Cansados de las Desolaciones y de la tortura a la que estaban sometidos en Braize, los nueve Heraldos que aún permanecían en Roshar se negaron a volver a Braize, dejando a Taln como el único Heraldo en el planeta durante milenios.[27][28]
 
-#### The Last Desolation (c.-3332)
-The Last Desolation was a large scale Desolation which occurred circa -3332, around 4500 years before the [[True Desolation\|True Desolation]]. This Desolation was particularly devasting due to the fact that it happened only a year after the previous Desolation, and thus society was weakened and still recovering. Tired of the Desolations and their torture on Braize, the nine Heralds still on Roshar refused to return to Braize, leaving Taln as the sole Herald on the planet for millennia.
-After the Last Desolation, Desolations ceased to ravage the nation. Due to this, society was able to advance much further than ever before, giving them the strength to potentially resist any potential Desolation without complete societal collapse. The era heralded by the Last Desolation came to be known as the Era of Solitude.
+Tras la Última Desolación, las Desolaciones dejaron de arrasar la nación. Gracias a esto, la sociedad fue capaz de avanzar mucho más que nunca, lo que les dio la fuerza suficiente para resistir cualquier potencial Desolación sin sufrir un colapso completo.[29] La era que siguió a la Última Desolación pasó a ser conocida como la Era de la Soledad.[30]
 
-#### After Aharietiam
-At some unknown point in history, after Aharietiam, Valhav collapsed. 4500 years after the Last Desolation, the area that was Valhav had fractured into multiple kingdoms, although the largest part was governed by [[Jah Keved\|Jah Keved]].
+#### Tras Aharietiam
 
-
-
-https://coppermind.net/wiki/Valhav
+En algún momento desconocido de la historia, tras Aharietiam, Valhav sufrió un colapso. 4500 años después de la Última Desolación, el área que comprendía Valhav se había fracturado en múltiples reinos, si bien la mayor parte la gobernaba [[Jah Keved]].[3]

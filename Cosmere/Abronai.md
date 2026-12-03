@@ -1,31 +1,33 @@
-|**Abronai**|
+---
+url: "https://es.coppermind.net/wiki/Abronai"
+---
+|**Abronai **||
 |-|-|
-|**Groups**|[[Council of Five\|Council of Five]]|
-|**Species**|[[Singer\|Singer]]|
-|**Nationality**|[[Listener\|Listener]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Grupo **|[[Consejo de los Cinco]]🐱︎|
+|**Especie **|[[Cantor]]|
+|**Nacionalidad **|[[Oyente]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*This is outrageous!  The dictates of the Five rule us, not the will of a single person!  Can't you see that the form, the new form is overriding her!  You've all lost your minds!  Or...or worse.*”
-\-Abronai on Eshonai's coup[1]
+>“*¡Esto es escandaloso! ¡Los dictados de los Cinco nos gobiernan, no la voluntad de una sola persona! ¿No podéis ver que la forma, la nueva forma la está anulando? ¡Todos perderéis vuestras mentes! O… o peor. *”
+>\- Abronai cuando Eshonai toma el mando[1]
 
+**Abronai** es un hombre [[Parshendi\|parshendi]] que sirve en el consejo de mando parshendi, el [[Consejo de los Cinco]] en [[Narak]] en 1173.[2]
 
-**Abronai** is a [[Parshendi\|Parshendi]] man who serves on the Parshendi ruling council, the [[Council of Five\|Council of Five]] on [[Narak\|Narak]] in 1173.
+## Apariencia y personalidad
 
-## Appearance & Personality
->“*Red eyes. Have we come to this?*”
-\-Abronai on stormform[1]
+>“*Ojos rojos. ¿Hemos llegado a eso? *”
+>\- Abronai sobre la forma tormenta[1]
 
+Como Abronai representa los intereses de las pasiones en los Cinco, toma la forma carnal.[2] En conversaciones privadas con Eshonai, Abronai expresa su desagrado por dicha forma y su deseo de cambiar a otra. Abronai se ve rollizo y exuberante, como todos los forma carnal, aunque mantiene mejor control de sí mismo que otros en dicha forma.[1]
 
-As Abronai represents the interests of the mates in the Five, he took mateform. In private conversations with Eshonai, Abronai expresses distaste for the form and a desire to switch to another. Abronai appeares plump and lush, like all mates, however he maintains better control over himself than others in mateform.
-Abronai wishes that peace could have been reached with the humans when Eshonai meets with [[Adolin Kholin\|Adolin Kholin]] in the guise of [[Dalinar\|Dalinar]]. However, he cares for his people more, and despite his fears of stormform he initially supports the idea of converting all of the Parshendi into the new form. However, once the changes it has wrought on Eshonai become clearer, Abronai is strongly opposed to the idea.
+Abronai desea que se pudiese haber llegado a la paz con los humanos cuando Eshonai se reunió con [[Adolin Kholin]] bajo la apariencia de [[Dalinar]].[1] Sin embargo, se preocupa más por su pueblo y, a pesar de sus miedos sobre la forma tormenta, inicialmente apoya la idea de convertir a todos los parshendi a la nueva forma. No obstante, una vez los cambios que ha supuesto para Eshonai se vuelven evidentes, Abronai se opone fuertemente a la idea.
 
-## History
-When the discovery of stormform was put before the Five, Abronai supported [[Eshonai\|Eshonai]] in her proposal that she be the first to take on the new form. He believed that since the [[Spren\|spren]] had again returned to grant mankind the ancient powers of [[Surgebinding\|Surgebinding]], as Eshonai witnessed in [[Kaladin\|Kaladin]], that the Parshendi also needed to reach for their forms of power.
-When Eshonai returned praising the benefits of stormform, Abronai initially agreed that they should have their people take stormform en masse. However, due to Eshonai's new harsh and cruel personality and [[Zuln\|Zuln's]] objections, he became uncertain. Abronai was also still offput by the red eyes of stormform and skeptical about whether it could truly summon a [[Highstorm\|highstorm]].
-After Eshonai's words stirred the Parshendi people into rebellion, Abronai was taken into custody with all the other Parshendi who refused to take stormform. He likely escaped with [[Thude\|Thude]] and the rest of the dissenters into the chasms of the [[Shattered Plains\|Shattered Plains]].
+## Historia
 
+Cuando el descubrimiento de la forma tormenta se presentó ante los Cinco, Abronai apoyó a [[Eshonai]] en su propuesta de que ella fuese la primera en adoptar la nueva forma.[2] Él creía que como los [[Spren\|spren]] habían vuelto de nuevo a garantizar a la humanidad los antiguos poderes de la [[Potenciación]], tal como Eshonai presenció en [[Kaladin]], los parshendi también necesitaban alcanzar sus formas de poder.
 
+Cuando Eshonai volvió alabando los beneficios de la forma tormenta, Abronai inicialmente estuvo de acuerdo en que su gente debería tomar la forma tormenta en masa.[1] Sin embargo, debido a la nueva personalidad dura y cruel de Eshonai y a las objeciones de [[Zuln]], empezó a albergar dudas. A Abronai también le producían rechazo los ojos rojos de la forma tormenta y era escéptico sobre si de verdad podrían invocar una [[Alta tormenta\|alta tormenta]].
 
-https://coppermind.net/wiki/Abronai
+Tras las palabras de Eshonai que incitaron a los parshendi a la rebelión, Abronai fue recluida con todos los demás parshendi que se negaron a adoptar la forma tormenta.[1] Es probable que escapase con [[Thude]] y el resto de los disidentes a los abismos en las [[Llanuras Quebradas]].

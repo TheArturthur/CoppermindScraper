@@ -1,17 +1,15 @@
-|**Ati**|
+---
+url: "https://es.coppermind.net/wiki/Ati_(seon)"
+---
+|**Ati **||
 |-|-|
-||
-|**Abilities**|[[Splinter\|Splinter]] of [[Devotion\|Devotion]]|
-|**Bonded With**|[[Dashe\|Dashe]]|
-|**Species**|[[Seon\|Seon]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|![[attachments/Aon_Ati.svg]]||
+|**Capacidades **|[[Astilla]] de [[Devoción]]|
+|**Vinculado con **|[[Dashe]]|
+|**Especie **|[[Seon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-For the original Vessel of [[Ruin\|Ruin]], see [[Ati\|Ati]].
-**Ati** is a [[Seon\|seon]] on [[Sel\|Sel]] who is bonded with [[Dashe\|Dashe]]. They are named after [[/wiki/Aon#Ati]], which means hope.
-Ati was bonded with an [[Elantrian\|Elantrian]] at the time of the [[Reod\|Reod]] and therefore lost their sapience until [[Elantris (city)\|Elantris]] was restored. By that point, the person they had been bonded with was dead, so they approached [[Raoden\|Raoden]] to ask for a new master. Raoden gave them, as well as the seon [[Aeo\|Aeo]], to [[Dashe\|Dashe]], who bonded with Ati and gave Aeo to [[Matisse\|Matisse]].
+**Ati** es un [[Seon\|seon]] en [[Sel]] que está vinculado con [[Dashe]].[1] Su nombre proviene del [[Aon\|aon Ati]], que significa esperanza.[2]
 
-
-
-https://coppermind.net/wiki/Ati_(seon)
+Ati estaba vinculado a un [[Elantrino\|elantrino]] en la época del [[Reod]] y, por tanto, perdió su sapiencia hasta la restauración de [[Elantris (ciudad)\|Elantris]]. Para entonces, la persona con la que habían estado vinculados había muerto, por lo que se acercó a [[Raoden]] para pedir un nuevo amo. Raoden los entregó, junto con el seon [[Aeo]], a [[Dashe]], que se vinculó con Ati y entregó a Aeo a [[Matisse]].[1]

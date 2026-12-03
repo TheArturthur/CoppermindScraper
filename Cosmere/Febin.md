@@ -1,15 +1,15 @@
-|**Febin**|
+---
+url: "https://es.coppermind.net/wiki/Febin"
+---
+|**Febin **||
 |-|-|
-|**Profession**|Soldier|
-|**Groups**|[[Dalinar's elites\|Dalinar's elites]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Soldado|
+|**Grupo **|[[Élites de Dalinar]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Febin** is an [[Alethi\|Alethi]] man who is a member of [[Dalinar's elites\|Dalinar Kholin's elites]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-Febin and [[Kadash\|Kadash]] served as bodyguards for [[Gavilar Kholin\|Gavilar Kholin]] after he and [[Dalinar\|Dalinar]] conquered [[Rathalas\|Rathalas]] during the [[Alethi reunification\|Alethi reunification]].
+**Febin** es un hombre [[Alezi\|alezi]] que es miembro de las [[Élites de Dalinar\|élites de Dalinar Kholin]] en [[Roshar]] durante la [[Era de la Soledad]].[1]
 
-
-
-https://coppermind.net/wiki/Febin
+Febin y [[Kadash]] sirvieron como guardaespaldas para [[Gavilar Kholin]] después de que él y [[Dalinar]] conquistasen [[Rathalas]] durante la [[Reunificación alezi\|reunificación alezi]].[1]

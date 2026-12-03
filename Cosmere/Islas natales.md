@@ -1,46 +1,23 @@
-
-
-|**Islas Eelakin**|
+---
+url: "https://es.coppermind.net/wiki/Islas_natales"
+aliases:
+  - "Islas Eelakin"
+---
+|**Islas natales **||
 |-|-|
-|**Mundo**|[[Primero del Sol\|Primero del Sol]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Primero del Sol]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-Las **islas Eelakin** son la patria del pueblo [[Eelakin\|eelakin]] en [[Primero del Sol\|Primero del Sol]], un planeta del [[Sistema Drominad\|Sistema Drominad]].
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Islas de la Ascuaoscura]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-## Sumario
+Las **islas natales** son la patria del pueblo [[Eelakin\|eelakin]] en [[Primero del Sol]],[1] un planeta del [[Sistema Drominad]].[2]
 
-1 Geografía. [[#Geograf.C3.ADa]] 
-2 Flora y fauna. [[#Flora y fauna]] 
-3 Cultura. [[#Cultura]] 
-4 Historia. [[#Historia]] 
-5 Notas. [[#Notas]] 
+## Geografía y ecología
 
+Las islas natales son un numeroso conjunto de islas entre las cuales hay grandes diferencias. Algunas son notablemente grandes mientras que otras no son más que pequeñas rocas inhóspitas. También hay muchos atolones. La mayoría de las islas están habitadas.[3] [[Sexto del Ocaso]] menciona que las islas natales se parecen vagamente al archipiélago del [[Panteón]]. Se tarda aproximadamente tres semanas de remo en llegar desde las islas natales hasta el Panteón.[4] No se sabe cómo de lejos se encuentran del continente, pero este último es un páramo congelado mientras que las islas experimentan veranos cálidos y húmedos.[5][6]
 
-## Geografía
-Los eelakin suelen referirse a las islas como "islas natales", y a sus habitantes como "nataleños". Es probable que haya varias islas, ya que [[Sexto del Ocaso\|Sexto del Ocaso]] menciona que las islas Eelakin se parecen superficialmente al archipiélago del [[Pante%C3%B3n\|Panteón]]. Se tarda aproximadamente tres semanas remando para viajar desde las islas natales hasta el Panteón. Los Eelakin tienen amplios contactos con el [[Continente\|continente]], pero se desconoce la distancia entre las islas y el continente.
-
-## Flora y fauna
-A diferencia del Panteón salvaje, las Islas Eelakin han sido "domesticadas". Carecen de los peligrosos depredadores y de la vida vegetal del Panteón; no está claro si esas especies nunca existieron en las islas natales o si fueron erradicadas en un pasado lejano. Se sabe que los pájaros viven en el Panteón, en las islas natales y en el continente; la mayoría de las especies son endémicas de un lugar determinado, y sólo las que se crían en el Panteón se han convertido tradicionalmente en [[Aviar\|aviares]].
-
-## Cultura
-Los eelakin vivían originalmente como orientadores y [[Trampero\|tramperos]]. Una vez domesticadas las islas, la falta de peligros naturales permitió con el tiempo avances culturales y tecnológicos en la sociedad de los islas natales. La civilización de las islas natales contrasta ahora con la vida solitaria y austera de los tramperos que aún viven en el Panteón. Los tramperos son los únicos eelakin que mantienen algunas de las viejas costumbres, incluida la orientación.
-Tanto los nataleños como los tramperos son étnicamente eelakin, pero tienen numerosos conceptos erróneos los unos de los otros; Ocaso se siente como un forastero cuando visita las islas natales, y no entiende sus convenciones sociales. Los nataleños ya no utilizan los nombres tradicionales que hacen referencia al día y orden de nacimiento, sino nombres originarios del continente. Los habitantes de las islas natales son cada vez más cultos, y Ocaso cree que han perdido su respeto por los aviares.
-Es posible que la sociedad eelakin sea patriarcal, ya que Vathi cree que la historia (posiblemente apócrifa) de [[Yaalani\|Yaalani]] la Valerosa se repite a menudo a las jóvenes eelakin como forma de reforzar el papel tradicional de la mujer en su sociedad.
+No se conoce demasiado sobre la flora y fauna de las islas natales. Tienen una ecología muy diferente a la de las islas del Panteón. Se sabe que los pájaros viven en las islas natales, que también son el hogar de vibrantes arrecifes de coral.[3] Los eelakin también han domesticado perros.[7]
 
 ## Historia
-En los siglos que siguieron a la domesticación de las islas natales, el pueblo eelakin fue construyendo poco a poco su relación con el continente. Hubo comercio entre ambos pueblos, y ciertas convenciones culturales del continente empezaron a introducirse en la sociedad eelakin. Esta relación empezó a acelerarse a medida que avanzaba la tecnología, en gran parte debido al floreciente mercado de aviares. Varias grandes empresas eelakin, como la [[Compa%C3%B1%C3%ADa Comercial Intereses Norte%C3%B1os\|Compañía Comercial Intereses Norteños]], intentaron activamente encontrar y capturar más aviares en el Panteón para satisfacer la demanda de los habitantes del continente. Este proceso se aceleró aún más gracias a la tecnología obtenida mediante el contacto de los eelakin con los [[Venidos de Arriba\|Venidos de Arriba]], que animó a las empresas a emprender proyectos a gran escala, como la [[Expedici%C3%B3n a Patji\|expedición a Patji]].
 
-## Notas
-
-> [!info] ¡Esta página está completa!Esta página contiene todo el conocimiento que tenemos sobre este tema en este momento.
-Big Smooth (talk) 15:09, 24 de mayo de 2019 (MST)
-|**[[Sexto del Ocaso\|Sexto del Ocaso]] (**[[Primero del Sol\|Primero del Sol]]**)**|
-|-|-|
-|**Personajes**|[[Sexto del Ocaso (personaje)\|Sexto del Ocaso]] · [[Vathi\|Vathi]] · [[Primero del Cielo\|Primero del Cielo]]|
-|**Lugares**|[[Pante%C3%B3n\|Panteón]] ([[Patji (isla)\|Patji]] · [[Sori\|Sori]]) ·  · [[Continente\|Continente]]|
-|**Magia**|[[Patji (ser)\|Patji]] · [[Aviar\|Aviar]] ([[Sak\|Sak]] · [[Kokerlii\|Kokerlii]]) · [[Ojo de Patji\|Ojo de Patji]]|
-|**Grupos**|[[Compa%C3%B1%C3%ADa Comercial Intereses Norte%C3%B1os\|Compañía Comercial Intereses Norteños]] · [[Venidos de Arriba\|Venidos de Arriba]]|
-
-
-
-https://es.coppermind.net/wiki/Islas_natales
+No está claro cómo surgieron las islas natales. Sin embargo, los mitos eelakin hablan sobre su creación. El héroe eelakin [[Cakoban]] siguió una brillante estrella fugaz que le guió más allá de la cueva de la terrible [[Dakwara]]. Cakoban derrotó a la bestia valientemente, y la Dakwara se vio obligada a atender la petición de Cakoban de proteger a su hija y sus parientes durante cien años. Habiendo llegado a respetar a las personas, cuando llegó a su tierra cumplió el deseo de Patji de crear las islas.[8] En realidad, Cakoban llevó a los eelakin a Primero del Sol, donde cruzaron la perpendicularidad y dejaron el Panteón por las islas natales.[9] Durante los milenios posteriores, los eelakin habitaron las islas hasta que llegaron a la era industrial y se vieron sorprendidos por la llegada de los [[Venidos de Arriba]].[1] No mucho después, los eelakin (con ayuda externa) lograron desentrañar el viaje espacial y las islas natales se convirtieron en un núcleo de actividad.[10]

@@ -1,17 +1,16 @@
-|**Chip Erikell**|
+---
+url: "https://es.coppermind.net/wiki/Chip_Erikell"
+---
+|**Chip Erikell **||
 |-|-|
-|**[[House Erikell\|House Erikell]]**|
-|**Relatives**|[[Lord Erikell\|Lord Erikell]]|
-|**Died**|342 [[Catacendre\|PC]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**[[Casa Erikell]] **||
+|**Parientes **|[[Lord Erikell]]|
+|**Fallecido **|342 [[Catacendro\|PC]]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-For other uses of Chip, see [[Chip\|Chip]].
-**Chip Erikell** is an accused criminal in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-They were suspected of smuggling in the Third Octant of [[Elendel\|Elendel]] by [[Claude Aradel\|Claude Aradel]] and the constabulary. They were present alongside a number of criminals and corrupt nobles during [[Winsting Innate's auction\|Winsting Innate's auction]] for his senate vote. They were killed during the auction as a result of [[Bleeder\|Bleeder's]] actions, and [[Waxillium Ladrian\|Waxillium Ladrian]] identified their corpse on sight.
+**Chip Erikell** es un criminal inculpado en [[Elendel]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Chip_Erikell
+[[Claude Aradel]] y la policía sospechan que ralizaba contrabando en el Tercer Octante de [[Elendel]]. Estaba presente junto a varios criminales y nobles corruptos durante la subasta de [[Winsting Innate]] de su voto en el Senado.[1] Murió durante la subasta como resultado de las acciones de [[Sangradora]], y [[Waxillium Ladrian]] identificó su cadáver en el acto.[1]

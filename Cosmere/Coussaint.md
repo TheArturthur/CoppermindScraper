@@ -1,15 +1,17 @@
-|**Coussaint**|
+---
+url: "https://es.coppermind.net/wiki/Coussaint"
+---
+|**Coussaint **||
 |-|-|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Miss Coussaint** is [[Allriandre\|Allriandre's]] landlady in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-She sometimes watches over [[Ruri\|Ruri]], Allriandre's daughter, when Allriandre is out. However, she shouts at Ruri when she draws on the walls using toothpaste, causing the little girl to cry.
-She takes her rent on the first of the month, and plans to do renovations.
-She has a lot of chins, with one way bigger than the rest.
+La señorita **Coussaint** es la casera de [[Allriandre]] en [[Elendel]] en [[Scadrial]].[1]
 
+A veces cuida de [[Ruri]], la hija de Allriandre, cuando ésta no está. Sin embargo, le grita a Ruri cuando dibuja en las paredes con pasta de dientes, lo que provoca el llanto de la niña.[2]
 
+Cobra el alquiler el primero de mes y planea hacer reformas.[1]
 
-https://coppermind.net/wiki/Coussaint
+Ella tiene un montón de barbillas, con una mucho más grande que el resto.[1]

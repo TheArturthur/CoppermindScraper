@@ -1,13 +1,12 @@
-|**Gavarah**|
+---
+url: "https://es.coppermind.net/wiki/Gavarah"
+---
+|**Gavarah **||
 |-|-|
-|**Profession**|Scholar|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Erudito|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Gavarah** is scholar on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-At age twenty, Gavarah proposed the theory of the three realms. This is likely a version of [[Realmatic Theory\|Realmatic Theory]]. Princess [[Jasnah Kholin\|Jasnah Kholin]] used Gavarah as an example for Brightness [[Shallan Davar\|Shallan Davar]] to show that young people can change the world.
+**Gavarah** es une erudite de [[Roshar]] durante la [[Era de la Soledad]].[1]
 
-
-
-https://coppermind.net/wiki/Gavarah
+A los veinte años, Gavarah propuso la teoría de los tres reinos.[1] Esta es probablemente una versión de la [[Teoría Realmática]]. La princesa [[Jasnah Kholin]] puso a Gavarah como ejemplo a la brillante [[Shallan Davar]] para mostrar que los jóvenes pueden cambiar el mundo.[1]

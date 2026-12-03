@@ -1,13 +1,14 @@
-|**Elmsdel**|
+---
+url: "https://es.coppermind.net/wiki/Elmsdel"
+---
+|**Elmsdel **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Elmsdel** is one of the outer cities in the southeastern portion of the [[Elendel Basin\|Elendel Basin]] on [[Scadrial\|Scadrial]]. It is northwest of [[Garmet\|Garmet]], not far from the [[Seran Range\|Seran Range]].
-[[Steris\|Steris]] mentions that travel between Elmsdel and [[Rashekin\|Rashekin]] (a city in the northeastern Basin) requires passage through [[Elendel\|Elendel]]; there are no rail lines that bypass the capital. This leads to commerce between the outer cities being subjected to Elendel's taxes twice; once for the rail taxes and then again for entering Elendel. She argues that this is a reason for the discontentment of the rest of the Basin.
-[[Waxillium\|Waxillium]] and [[Steris\|Steris]] are married in the penthouse apartment of someone who has moved to Elmsdel for a long vacation.
+**Elmsdel** es una de las ciudades exteriores en la parte sureste de la [[Cuenca de Elendel]] en [[Scadrial]].[1] Está al noroeste de [[Garmet]], y no lejos de la [[Cordillera de Seran]].
 
+[[Steris]] menciona que los viajes entre Elmsdel y [[Rashekin]] (una ciudad en la zona nordeste de la Cuenca) requieren pasar por [[Elendel]]; no hay líneas ferroviarias que se desvíen de la capital. Esto hace que todo el comercio entre las ciudades exteriores esté sujeto a los impuestos de Elendel dos veces; una por los impuestos ferroviarios y otra por entrar en Elendel. Sostiene que ésta es la razón del descontento del resto de la Cuenca.[2]
 
-
-https://coppermind.net/wiki/Elmsdel
+[[Waxillium]] y [[Steris]] se casan en el ático de alguien que se ha trasladado a Elmsdel para pasar unas largas vacaciones.[3]

@@ -1,34 +1,30 @@
-|***Aether of Night***|
+---
+url: "https://es.coppermind.net/wiki/Aether_of_Night"
+---
+|***Aether of Night* **||
 |-|-|
-|**Setting**|[[Cosmere\|Cosmere]]|
+|**Localización **|[[Cosmere]]🐱︎[1]|
 
-***Aether of Night*** is an unpublished, non-canon [[Cosmere\|cosmere]] novel. It is also the tenth novel written by [[Brandon Sanderson\|Brandon Sanderson]].
+***Aether of Night*** es una novela inédita y no canon del [[Cosmere]]. También es la décima novela escrita por [[Brandon Sanderson]].[2]
 
-## Contents
+## Trama
 
-1 Plot. [[#Plot]] 
-2 Publication History. [[#Publication History]] 
+El libro comienza con un personaje llamado Raeth que es el hijo mayor del emperador del Imperio, pero debido a que su éter es débil su hermano gemelo menor Hern fue elegido como heredero y él es seleccionado para ser un Dari, un tipo de sacerdote. Cuando la primera oleada de olvidados[NdT 1] mata a su padre y a su hermano gemelo y heredero Hern, asume el papel de Hern para mantener el orden en el Imperio. Se ve obligado a enfrentarse a los errores cometidos por su hermano e intentar ganar una guerra contra un enemigo desconocido e increíblemente poderoso. Debe enfrentarse al senado y a los miembros del consejo de guerra a los que Hern ofendió para intentar ganar la guerra contra los olvidados. También debe mantener su identidad en secreto porque será ejecutado si alguien descubre que se hacía pasar por emperador. Raeth debe elegir una mujer para casarse y lidiar con las pretendientes que compiten activamente por su mano. Durante la lucha de la primera batalla contra los olvidados, le toca una gota del estanque de los olvidados que fortalece su éter y hace que aparezca una misteriosa voz en su cabeza. "Éter" era un término utilizado como parte del sistema mágico.
 
-2. [[#Original Version]] 
-2. [[#Potential Rewrite]] 
+## Historia de la publicación
 
+### Versión original
 
-3 Notes. [[#Notes]] 
+La versión original del libro fue abandonada, ya que Brandon consideraba que no conseguía un tono coherente entre los aspectos de comedia casi shakesperiana y la destrucción total del mundo.[3] Como resultado, se incorporaron elementos en obras posteriores, como que "Decay" se convierta en la [[Esquirla]] [[Ruina]] en la [[Mistborn (saga)\|saga Mistborn]].[4] También se intentó adaptar los éteres en *[[The Liar of Partinel]]*, pero se abandonó.[5] Brandon también ha mencionado la incorporación de un personaje llamado Darro en una posible secuela de *[[El aliento de los dioses]]* llamada *[[Nightblood (libro)\|Nightblood]]* (Sangre Nocturna).[6]
 
+Dado que es poco probable que la versión preliminar de *Aether of Night* se publique alguna vez, el equipo de Brandon solía enviar una copia a las personas que la solicitaban por correo electrónico, siempre que se comprometieran a no compartirla ni discutirla en foros públicos. A partir de julio de 2017, Brandon cedió el archivo a la 17th Shard para que lo distribuyera. Ellos enviarán el archivo después de que se solicite; sin embargo, la espera puede seguir siendo de varias semanas debido a la gran demanda.
 
-## Plot
-The book begins with a character named Raeth who is the eldest son of the emperor of the Imperium but because his aether is weak his younger twin brother Hern was chosen as heir and he was chosen to be a Dari, a form of priest. After the first wave of Forgotten kills both his father and his younger twin brother Hern who is the heir he assumes Hern's persona to keep order in the Imperium. He is forced to confront the mistakes that Hern made and try to win a war against an unknown and incredibly powerful foe. He must contend with the senate as well as those on the war council who Hern offended to try and win the war against the forgotten. He also must keep his identity secret because he will be executed if anyone finds out that he was impersonating an emperor. Raeth must also choose a bride to marry and deal with the brides who are actively competing for his hand. During the struggle of the first battle with the forgotten, he gets touched with a drop from the pool of the forgotten which both strengthens his aether and makes a mysterious voice in his head appear. "Aether" was a term used as part of the magic system.
+### Posible reescritura
 
-## Publication History
-### Original Version
-The original version of the book was abandoned, as Brandon felt that it didn't strike a consistent tone between the almost Shakespearean comedy aspects and the utter destruction of the world. As a result, elements were incorporated into later works, such as "Decay" becoming the [[Shard\|Shard]] [[Ruin\|Ruin]] in the [[Mistborn series\|Mistborn series]]. An attempt was also made to adapt the aethers into *[[The Liar of Partinel\|The Liar of Partinel]]*, but that was abandoned. Brandon has also mentioned incorporating a character named Darro into a potential *[[Warbreaker\|Warbreaker]]* sequel named *[[Nightblood (book)\|Nightblood]]*.
-Since the draft version of *Aether of Night* is unlikely ever to be published, Brandon's team used to send a copy to people who requested it via email, provided that they agreed not to share it or discuss it on public forums. As of July 2017, Brandon gave the file to the  to distribute. They will send out the file after it is requested; however, the wait can still be several weeks due to high demand. 
+Sigue siendo probable que se publique un libro o una serie centrada en los éteres, pero sería una reescritura completa.[4][7][8] Brandon ha mencionado que la mecánica general del sistema de magia se mantendría.[7]
 
-### Potential Rewrite
-It remains likely that an aether-centric book or series will be published in some form, but it would be a complete rewrite. Brandon has mentioned that the general mechanics of the magic system would be retained.
-A substance called "[[Aether\|aether]]" appeared in *[[Oathbringer\|Oathbringer]]*, and in *[[Rhythm of War\|Rhythm of War]]*, leaving the door open for the story to take place in the [[Cosmere\|cosmere]]. Aethers were then fully introduced in *[[The Lost Metal\|The Lost Metal]]*, with the character [[Prasanva\|Prasanva]] actively using aether magic. Brandon also canonized the name of the aether home planet, [[Dhatri\|Dhatri]].
-Brandon continues to list an aether series in his annual [[State of the Sanderson\|State of the Sanderson]] posts. Aetherbound and [[Aether spores\|aether spores]] have appeared in multiple works, including *The Lost Metal*, *[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*, and *[[Isles of the Emberdark\|Isles of the Emberdark]]*, indicating that Brandon remains interested in expanding on his original concepts from *Aether of Night*. However, this work is not high on his priority list, since aether stories fall outside of the "main" cosmere series.
+Una sustancia llamada "[[Éter\|éter]]" apareció en *[[Juramentada]]*,[9][10] y en *[[El ritmo de la guerra]]*,[11] dejando la puerta abierta a que la historia tuviera lugar en el [[Cosmere]].[4] Los éteres se introdujeron plenamente en *[[El metal perdido]]*, con el personaje [[Prasanva]] utilizando activamente la magia de los éteres.[12] Brandon también canonizó el nombre de su planeta natal, [[Dhatri]].[13]
 
+Brandon sigue enumerando una serie de éteres en sus posts anuales sobre el [[State of the Sanderson]].[1][8] Etervínculos y [[Esporas de éter\|esporas de éter]] han aparecido en múltiples obras, incluyendo *El metal perdido*, *[[Trenza del mar Esmeralda]],[14] e *[[Islas de la Ascuaoscura]]*,[15] lo que indica que Brandon sigue interesado en ampliar sus conceptos originales de *Aether of Night*. Sin embargo, este trabajo no es una de sus prioridades, ya que las historias quedan fuera de la línea "principal" del Cosmere.[16][1][8]*
 
-
-https://coppermind.net/wiki/Aether_of_Night
+## Notas del traductor

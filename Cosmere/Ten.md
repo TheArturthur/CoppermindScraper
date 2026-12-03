@@ -1,14 +1,13 @@
-|**Ten**|
+---
+url: "https://es.coppermind.net/wiki/Ten"
+---
+|**Ten **||
 |-|-|
-|**Profession**|Guard|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Guardia|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Ten** is one of [[House Davar\|House Davar's]] guards in [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]] prior to [[Lin Davar\|Lin Davar's]] association with the [[Ghostbloods\|Ghostbloods]].
-Ten had worked for the Davars for a number of years, but by 1172, [[Luesh\|Luesh]] had taken over as house steward and purged all of Lin's old guardsmen. [[Balat Davar\|Balat Davar]] compared the old guards such as [[Beal\|Beal]] and Ten with the newer, more violent guards including [[Levrin\|Levrin]] and [[Rin\|Rin]]. Balat remarked that Beal and Ten were friendly and liked to joke around.
+**Ten** es uno de los guardias de la [[Casa Davar\|casa Davar]] en [[Jah Keved]], [[Roshar]], antes de la asociación de [[Lin Davar]] con los [[Sangre Espectral]].[1]
 
-
-
-https://coppermind.net/wiki/Ten
+Ten había trabajado para los Davar durante varios años, pero alrededor de 1172, [[Luesh]] había asumido el cargo de administrador de la casa y purgado a todos los antiguos guardias de Lin. [[Balat Davar]] comparó a los viejos guardias, como [[Beal]] y Ten, con los nuevos, más violentos, como [[Levrin]] y [[Rin]]. Balat comentó que Beal y Ten eran amistosos y les gustaba bromear.[1]

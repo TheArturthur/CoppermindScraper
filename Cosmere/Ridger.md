@@ -1,26 +1,26 @@
-|**Ridger**|
+---
+url: "https://es.coppermind.net/wiki/Ridger"
+---
+|**Ridger **||
 |-|-|
-|**Family**|
-|**Parents**|[[Dedelin\|Dedelin]], [[Vivenna's mother\|Mother]]|
-|**Siblings**|[[Vivenna\|Vivenna]], [[Fafen\|Fafen]], [[Siri\|Siri]]|
-|**Relatives**|[[Denth\|Denth]], [[Shashara\|Shashara]]|
-|**Ancestors**|[[Vo\|Vo]]|
-|**Abilities**|[[Royal Locks\|Royal Locks]]|
-|**Titles**|Heir to the throne of [[Idris\|Idris]]|
-|**Residence**|[[Bevalis\|Bevalis]]|
-|**Nationality**|[[Idrian\|Idrian]]|
-|**Homeworld**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Warbreaker\|Warbreaker]]*|
+|**Familia **||
+|**Padres **|[[Dedelin]], [[Madre de Vivenna\|madre]]|
+|**Hermanos **|[[Vivenna]], [[Fafen]], [[Siri]]|
+|**Parientes **|[[Denth]],[1] [[Shashara]]|
+|**Ancestros **|[[Vo]]|
+|**Capacidades **|[[Mechones Reales]]|
+|**Títulos **|Heredero al trono de [[Idris]]|
+|**Residencia **|[[Bevalis]]|
+|**Nacionalidad **|[[De Idris\|de Idris]]|
+|**Mundo natal **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
 
-**Ridger** is a member of the [[Idris\|Idrian]] royal family on [[Nalthis\|Nalthis]]. As the second born child of King [[Dedelin\|Dedelin]], Ridger was trained to one day become king, as his elder sister was betrothed to become the queen of [[Hallandren\|Hallandren]].
+**Ridger** es un miembro de la familia real [[Idris\|idriana]] de [[Nalthis]].[2] Como segundo hijo del rey [[Dedelin]], Ridger fue formado para convertirse algún día en rey, ya que su hermana mayor estaba comprometida para convertirse en la reina de [[Hallandren]].
 
-## Appearance and Personality
-Ridger has a kind heart, always trying to do what was right. He had a good relationship with his youngest sister, [[Siri\|Siri]]. Before Ridger had to begin his training to become king, he and Siri often got into trouble.
+## Apariencia y personalidad
 
-## History
-As second born child, he was set to inherit the throne because the eldest child, [[Vivenna\|Vivenna]], was betrothed to [[Susebron\|Susebron]], the God King of Hallandren. As a child he spent a lot of time with his sister Siri getting into trouble. Once he grew older and began to take on more responsibility, Ridger spent the majority of his time focusing on his studies and being groomed to rule. When King [[Dedelin\|Dedelin]] chose not to send Vivenna to Hallandren, [[Fafen\|Fafen]] believed Vivenna would inherit the throne instead of Ridger, which Vivenna thought would upset the order of things even more.
+Ridger tenía un corazón bondadoso y siempre intentaba hacer lo correcto. Tenía una buena relación con su hermana menor, [[Siri]].[3] Antes de que Ridger tuviera que empezar a formarse para convertirse en rey, Siri y él se metían a menudo en líos.
 
+## Historia
 
-
-https://coppermind.net/wiki/Ridger
+Como segundo hijo, estaba destinado a heredar el trono porque la hija mayor, [[Vivenna]], estaba prometida a [[Susebron]], el rey-dios de Hallandren.[2] De niño pasaba mucho tiempo con su hermana Siri metiéndose en líos.[3] Cuando se hizo mayor y empezó a asumir más responsabilidades, Ridger pasó la mayor parte del tiempo concentrándose en sus estudios y preparándose para gobernar.[4] Cuando el rey [[Dedelin]] decidió no enviar a Vivenna a Hallandren, [[Fafen]] creyó que Vivenna heredaría el trono en lugar de Ridger, lo que Vivenna pensó que alteraría aún más el orden de las cosas.[4]

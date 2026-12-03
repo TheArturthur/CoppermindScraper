@@ -1,15 +1,14 @@
-|**Lotari**|
+---
+url: "https://es.coppermind.net/wiki/Lotari"
+---
+|**Lotari **||
 |-|-|
-|**Residence**|[[Diggen's Point\|Diggen's Point]]|
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Residencia **|[[Punta de Diggen]]|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
 
-**Lotari** is a resident of [[Diggen's Point\|Diggen's Point]] on [[Lumar\|Lumar]].
+**Lotari** es residente de [[Punta de Diggen]] en [[Lumar]].[1]
 
-## History
-At some point in their life, Lotari attempted to sneak off of Diggen's Point by stowing away on a merchant ship. Lotari failed in this attempt and was punished for it. Lotari's punishment was the only time that [[Tress\|Tress]] ever saw the [[Duke\|duke]] smile.
+## Historia
 
-
-
-https://coppermind.net/wiki/Lotari
+En algún momento de su vida, Lotari intentó escabullirse de Punta de Diggen yendo de polizón en un barco mercante.[1] Fracasó en este intento y fue castigado por ello.[1] El castigo de Lotari fue la única vez que [[Trenza]] vio sonreír al [[Duque\|duque]].[1]

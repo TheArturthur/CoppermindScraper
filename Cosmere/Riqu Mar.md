@@ -1,11 +1,10 @@
-|**Riqu Mar**|
+---
+url: "https://es.coppermind.net/wiki/Riqu_Mar"
+---
+|**Riqu Mar **||
 |-|-|
-|**Nation**|[[Tukar\|Tukar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Tukar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Riqu Mar** is a town in southern [[Tukar\|Tukar]] on [[Roshar\|Roshar]], located along the coast of the [[Southern Depths\|Southern Depths]]. It is west of [[Linder Mar\|Linder Mar]].
-
-
-
-https://coppermind.net/wiki/Riqu_Mar
+**Riqu Mar** es una población del sur de [[Tukar]] en [[Roshar]], situada a lo largo de la costa de las [[Profundidades Meridionales]]. Está al oeste de [[Linder Mar]].[1]

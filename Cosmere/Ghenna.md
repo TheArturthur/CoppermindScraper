@@ -1,24 +1,27 @@
-|**Ghenna**|
+---
+url: "https://es.coppermind.net/wiki/Ghenna"
+---
+|**Ghenna **||
 |-|-|
-|**Profession**|Scribe|
-|**Residence**|[[Yeddaw\|Yeddaw]]|
-|**Nationality**|[[Tashikki\|Tashikki]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Edgedancer (novella)\|Edgedancer]]*|
+|**Oficio **|Escriba|
+|**Residencia **|[[Yeddaw]]|
+|**Nacionalidad **|[[De Tashikk\|de Tashikk]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Danzante del Filo (novella)\|Danzante del Filo]]*|
 
-**Ghenna** is a scribe who works at the [[Grand Indicium\|Grand Indicium]] in [[Yeddaw\|Yeddaw]] in [[Tashikk\|Tashikk]] on [[Roshar\|Roshar]]. She is presumably a higher order scribe.
+**Ghenna** es una escriba que trabaja en el [[Grand Indicium]] de [[Yeddaw]] en [[Tashikk]], en [[Roshar]].[1] Presumiblemente, ella es una escriba de un orden superior.[2][3]
 
-## Appearance and Personality
-Ghenna wears a [[Shiqua\|shiqua]] that covers her entire body, including her face. She also wears glasses. She is described as being very overweight. She is pretty, and younger than Lift initially assumed. She is a fairly serious person and seems to take her job seriously as well; she only suffers Lift's flippant attitude due to the orders of the [[Prime Aqasix\|Prime Aqasix]]. Lift liked to insult Ghenna, but seemed to be fond of her, at one point giving her an extended hug.
+## Apariencia y personalidad
 
-## History
->“*Half the time, I get the sense that even kings are confused by the world.*”
-\-Ghenna[5]
+Ghenna viste una [[Shiqua\|shiqua]] que cubre todo su cuerpo, incluyendo su cara.[1] También lleva gafas.[2] Se la describe como muy pasada de peso.[2] Es guapa y más joven de lo que Lift inicialmente asumió.[1] Es una persona bastante seria y parece tomar su trabajo en serio también; solo tolera la actitud despreocupada de Lift debido a las órdenes del [[Aqasix Supremo]].[1][3] A Lift le gustaba insultar a Ghenna, pero parecía tenerle cariño, en un momento dado incluso le dio un abrazo prolongado.[4]
 
-Ghenna intercepted [[Lift\|Lift]] when the girl tried to get into the Grand Indicium. She did not initially believe that she was from the palace in Azimir. She changed her mind after [[Yanagawn\|Yanagawn]] sent a [[Spanreed\|spanreed]] instructing the scribes to listen to Lift. She then generally obeyed Lift's requests, unless orders from the Prince of Tashikk superseded Yanagawn's authority.
-Ghenna went on to assist Lift in contacting the Prime Aquasix via spanreed on a few different occasions as they updated each other on their activities and the [[Everstorm\|Everstorm]]. She helped Lift investigate [[Nale\|Nale's]] activities in Yeddaw and visited [[Tashi's Light Orphanage\|Tashi's Light Orphanage]] after Lift discovered that the [[Stump\|Stump]] was a [[Surgebinder\|Surgebinder]].
+## Historia
 
+>“*La mitad del tiempo tengo la sensación de que hasta los reyes están confundidos por lo que les echa encima el mundo.*”
+>\- Ghenna[5]
 
+Ghenna interceptó a [[Lift]] cuando la chica intentó entrar en el Gran Indicium. Inicialmente, no creía que fuese del palacio en Azimir.[2]Cambió de opinión cuando [[Yanagawn]] mandó una [[Vinculacañas\|vinculacañas]] 
+dando instrucciones a los escribas para escuchar a Lift.[2][1] Desde entonces generalmente obedecía las solicitudes de Lift, a menos que las órdenes del Príncipe de Tashikk superaran la autoridad de Yanagawn.[1]
 
-https://coppermind.net/wiki/Ghenna
+Ghenna siguió ayudando a Lift a contactar al Aquasix Supremo a través de vinculacañas en varias ocasiones diferentes mientras se ponían al día mutuamente sobre sus actividades y la [[Tormenta eterna]].[1][3] Ayudó a Lift a investigar las actividades de [[Nale]] en Yeddaw y visitó el [[Orfanato Luz de Tashi\|orfanato Luz de Tashi]] después de que Lift descubriese que la [[Tocón]] era una [[Potenciador\|potenciadora]].[1][3]

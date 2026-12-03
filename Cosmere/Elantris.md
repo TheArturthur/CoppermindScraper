@@ -1,8 +1,11 @@
-*This  page lists articles associated with the same title.  If an internal link led you here, please change the link to point directly to the intended article.*
+---
+url: "https://es.coppermind.net/wiki/Elantris"
+---
+*Esta página de desambiguación enumera artículos que tienen títulos similares. 
+ Si un enlace interno te ha traído hasta aquí, por favor, modifica el enlace para que lleve a la página deseada.*
+
 **Elantris** refers to two different things:
 
-[[Elantris (book)\|Elantris (book)]], [[Brandon Sanderson\|Brandon's]] first published book, set on [[Sel\|Sel]] in the [[Cosmere\|cosmere]]
-[[Elantris (city)\|Elantris (city)]], the city of the [[Elantrian\|Elantrians]], located in [[Arelon\|Arelon]] on [[Sel\|Sel]]
+- [[Elantris (libro)]], primer libro publicado de [[Brandon Sanderson\|Brandon]], situado en [[Sel]] en el [[Cosmere]]
 
-
-https://coppermind.net/wiki/Elantris
+- [[Elantris (ciudad)]], la ciudad de los [[Elantrino\|elantrinos]], localizada en [[Arelon]] en [[Sel]]

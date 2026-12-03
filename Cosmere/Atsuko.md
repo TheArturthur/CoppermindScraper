@@ -1,15 +1,15 @@
-|**Atsuko**|
+---
+url: "https://es.coppermind.net/wiki/Atsuko"
+---
+|**Atsuko **||
 |-|-|
-|**Profession**|Artist|
-|**Nationality**|[[JinDo\|JinDo]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Emperor's Soul\|The Emperor's Soul]]*|
+|**Oficio **|Artista|
+|**Nacionalidad **|[[De JinDo\|de JinDo]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Atsuko** is a [[JinDo\|JinDo]] artist on [[Sel\|Sel]] during the [[Late Era\|Late Era]].
-Atsuko is also referred to more formally as **Atsuko of Jindo**. He visits the [[Imperial Seat\|Imperial Seat]] of the [[Rose Empire\|Rose Empire]] as a guest. He fell sick for three weeks and stays in a room in the [[Rose Palace\|Rose Palace]].
-Later, when [[Wan ShaiLu\|Wan ShaiLu]] is imprisoned in a room on the floor below the one Atsuko had stayed in, she is guarded by one of the same men who guarded him. Shai uses [[Forgery\|Forgery]] to make the wall believe that Atsuko stayed in her room and had painted a mural on it, in order to decorate her room.
+**Atsuko** es un artista de [[JinDo]] en [[Sel]] durante la [[Época tardía\|época tardía]].[1]
 
+También se hace referencia a Atsuko más formalmente como **Atsuko de Jindo**.[1] Visita la [[Sede Imperial]] del [[Imperio Rosa]] como invitado. Enfermó durante tres semanas y se aloja en una habitación del [[Palacio Rosa]].
 
-
-https://coppermind.net/wiki/Atsuko
+Más tarde, cuando [[Wan ShaiLu]] es encarcelada en una habitación de la planta inferior en la que se había alojado Atsuko, es custodiada por uno de los mismos hombres que le custodiaban a él.[1] Shai utiliza la [[Falsificación\|falsificación]] para hacer creer a la pared que Atsuko se alojó en su habitación y que había pintado un mural en ella, con el fin de decorar su habitación.

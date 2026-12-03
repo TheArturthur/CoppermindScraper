@@ -1,13 +1,13 @@
-|**Dosha-Har'Ken**|
+---
+url: "https://es.coppermind.net/wiki/Dosha-Har'Ken"
+---
+|**Dosha-Har'Ken **||
 |-|-|
-|**Region**|[[Dayside\|Dayside]]|
-|**Nation**|[[Kerzta\|Kerzta]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Lado Diurno]]🐱︎|
+|**Nación **|[[Kerzta]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Dosha-Har'Ken** is a port city in [[Kerzta\|Kerzta]] on the northwest shore of [[Taldain\|Taldain's]] [[Dayside\|Dayside]].
-Duchess [[Khrissalla\|Khrissalla]] and her party arrive in Dosha-Har'Ken after transiting the [[Border Ocean\|Border Ocean]] from [[Darkside\|Darkside]]. They encounter a Kerztian merchant there with signage in [[Dynastic\|Dynastic]], who also speaks that Darkside language. Despite the Dynasty heavily restricting travel, the merchant claims that one or two ships from Darkside dock at the port in Dosha-Har'Ken each week.
+**Dosha-Har'Ken** es una ciudad portuaria de [[Kerzta]] en la costa noroeste del [[Lado Diurno]] de [[Taldain]].[1][2]
 
-
-
-https://coppermind.net/wiki/Dosha-Har%27Ken
+La duquesa [[Khrissalla]] y su grupo llegan a Dosha-Har'Ken tras atravesar el [[Océano Limítrofe]] desde el [[Lado Oscuro]]. Allí se encuentran con un mercader kerztiano con letreros en [[Dinástico]], que también habla esa lengua oscurense. A pesar de que la Dinastía restringe fuertemente los viajes, el mercader afirma que uno o dos barcos oscurenses atracan en el puerto de Dosha-Har'Ken cada semana.[1]

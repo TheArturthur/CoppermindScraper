@@ -1,21 +1,24 @@
-|**Call**|
+---
+url: "https://es.coppermind.net/wiki/Call"
+---
+|**Call **||
 |-|-|
-|**Profession**|Accountant|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Oficio **|Contable|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Mister Call** is an accountant at [[Call and Son and Daughters Accounting and Estate\|Call and Son and Daughters Accounting and Estate]] in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]]. He is presumably either the founder or the "Son" in the eponymous name of his accounting firm. He is assigned to [[Wayne\|Wayne's]] account as a wealth manager.
+El **señor Call** es un contable en [[Gestoría Contable e Inmobiliaria Call e Hijo e Hijas]] de [[Elendel]], en [[Scadrial]].[1][2] Es presumiblemente el fundador o el "Hijo" que aparece en el nombre de su firma de contabilidad. Se le asigna la cuenta de [[Wayne]] como administrador de patrimonio.[1]
 
-## Appearance and Personality
-He is relatively short, and he usually wears a bowler hat and a suit with a vest. He wears spectacles, likely for reading. He has a professional air, and Wayne pejoratively refers to him as "Short Boring Guy". He is dating someone.
+## Apariencia y personalidad
 
-## History
-In 348 [[Catacendre\|PC]], Call and his colleague [[Garisel Daring\|Garisel Daring]] were the managers of Wayne's finances. However, Wayne found them boring and hated talking about money, so he would constantly try to avoid them. The accountants repeatedly asked [[Reddi\|Reddi]] where to find Wayne; Reddi assumed they were trying to collect on a debt. In fact, Wayne had secretly amassed a fortune of over twenty million [[Boxing\|boxings]] in cash equivalents and another one hundred million in equity. He had made a series of successful investments in the technology and housing sectors, using [[Aluminum\|aluminum]] as collateral. The accounting firm also kept Wayne's stock of [[Bendalloy\|bendalloy]] at their office.
-Call and Garisel eventually tracked Wayne down and tried to get him to diversify his portfolio to mitigate risk. They persuaded Wayne to come to their office and "traded" him a hat and glasses to get him to review his ledgers. Wayne came up with the idea of starting a professional [[Noseball\|noseball]] league in Elendel and Call noted that it would be expensive to build arenas in each octant. Call also showed him a new convertible from a carmaker named [[Victori\|Victori]], and unsubtly convinced Wayne to invest in the company. Wayne also asked Call to set up payments to [[Allriandre\|Allriandre]], as he had realized that delivering money to her in person helped him more than it helped her. Wayne generally refused to discuss other aspects of his portfolio except for a few special requests.
-After Wayne's death, Call and Garisel became the executors of his estate. They met with Allriandre, who was the primary beneficiary of his will. They also met with [[Jaxy\|Jaxy]] to give her funding to renovate [[Ranette\|Ranette's]] shop. They presumably gave [[Marasi\|Marasi]] Wayne's lucky hat, and they were likely involved in setting up a long-running series of joke items that Wayne "bequeathed" to [[Wax\|Wax]].
+Es relativamente bajo de estatura y suele llevar un bombín y un traje con chaleco.[3] Lleva anteojos, probablemente para leer. Tiene un aire profesional, y Wayne peyorativamente se refiere a él como "Bajito Aburrido". Está saliendo con alguien.[1]
 
+## Historia
 
+En 348 [[Catacendro\|PC]], Call y su compañero [[Garisel Daring]] fueron los gerentes de las finanzas de Wayne. Sin embargo, Wayne pensaba que eran aburridos y odiaba hablar de dinero, por lo que constantemente trataba de evitarlos. Los contables preguntaron repetidamente a [[Reddi]] dónde encontrar a Wayne; Reddi asumió que estaban tratando de cobrar una deuda.[4] De hecho, Wayne había acumulado en secreto una fortuna de más de veinte millones de [[Arquilla\|arquillas]] en efectivo y otros cien millones en acciones. Había realizado una serie de inversiones exitosas en los sectores de tecnología y vivienda, utilizando [[Aluminio\|aluminio]] como garantía.[2] La firma contable también guardaba el stock de [[Bendaleo\|bendaleo]] de Wayne en su oficina.[1]
 
-https://coppermind.net/wiki/Call
+Call y Garisel finalmente encontraron a Wayne y trataron de persuadirlo para que diversificase su cartera y mitigase el riesgo.[1][3] Convencieron a Wayne de ir a su oficina y le "intercambiaron" un sombrero y gafas para que revisara sus registros contables. Wayne tuvo la idea de iniciar una liga profesional de [[Balonmorro\|balonmorro]] en Elendel, y Call señaló que sería costoso construir campos en cada octante. Call también le mostró a Wayne un nuevo descapotable de un fabricante de automóviles llamado [[Victori]], y de manera poco sutil lo convenció para que invirtiese en la compañía. Wayne también le pidió a Call que estableciese pagos a [[Allriandre]], ya que se había dado cuenta de que entregarle dinero en persona le ayudaba más a él que a ella.[3] Por lo general, Wayne se negaba a discutir otros aspectos de su cartera, excepto por algunas solicitudes especiales.[1]
+
+Después de la muerte de Wayne, Call y Garisel se convirtieron en los ejecutores de su herencia. Se reunieron con Allriandre, que era el principal beneficiaria de su testamento.[2] También se reunieron con [[Jaxy]] para proporcionarle financiación para renovar la tienda de [[Ranette]].[5] Presumiblemente le dieron a [[Marasi]] el sombrero de la suerte de Wayne, y es probable que estuvieran involucrados en la creación de una serie continua de artículos de broma que Wayne "legó" a Wax.[6]

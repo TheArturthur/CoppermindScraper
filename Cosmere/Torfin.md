@@ -1,23 +1,17 @@
-|**Torfin**|
+---
+url: "https://es.coppermind.net/wiki/Torfin"
+---
+|**Torfin **||
 |-|-|
-|**Abilities**|[[Order of Windrunners\|Windrunner]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] , [[Bridge Four\|Bridge Four]], Sadeas army , Kholin army|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Capacidades **|[[Orden de los Corredores del Viento\|Corredor del Viento]][1]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Corredores del Viento\|Corredor del Viento]]), [[Puente Cuatro]]🐱︎, Ejército de Sadeas (anteriormente), Ejército de Kholin|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Torfin** is a member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]].
+**Torfin** es un miembro del [[Puente Cuatro]] en [[Roshar]].[2]
 
-## Attributes and Abilities
-After Kaladin swears the [[Immortal Words\|Third Ideal]] of the [[Order of Windrunners\|Order of Windrunners]], Torfin becomes one of his [[Squire\|squires]]. He is able to breathe in [[Stormlight\|Stormlight]] whenever Kaladin is nearby, giving him healing powers and the ability to fly using the [[Surge\|Surge]] of Gravitation. Unfortunately, he is scared of heights.
-By Chach 1175, Kaladin no longer has any squires, and "almost all" of the original Bridge Four members have bonded a [[Windspren\|windspren]]. This implies that Torfin is a full [[Knight Radiant\|Knight Radiant]].
+Ha sido miembro del Puente Cuatro desde sus orígenes como cuadrilla del puente en tiempos de guerra a las órdenes de [[Torol Sadeas]].[2] Después de que la cuadrilla es enviada a trabajar en las grietas de las [[Llanuras Quebradas]] para saquear los cadáveres de los parshendi, permanecen callados y nerviosos, pero Kaladin entabla conversación con Torfin, [[Drehy]] y otros miembros de la cuadrilla para aliviar la tensión.[2] Más tarde, se ve a Torfin entrenando con el resto del Puente Cuatro en los campamentos de guerra. Cuando [[Moash]] deja de cargar el puente repentinamente, Torfin le grita, sin darse cuenta de que Moash se detuvo debido a su sorpresa al ver la rápida recuperación de Kaladin tras su juicio por la [[Alta tormenta\|alta tormenta]].[3]
 
-## History
-Torfin has been a member of Bridge Four since its origins as a wartime bridge running crew under [[Torol Sadeas\|Torol Sadeas]]. How he came to be a bridgeman is unknown.
-After the crew was sent on chasm duty in the [[Shattered Plains\|Shattered Plains]] to loot [[Parshendi\|Parshendi]] corpses, they were quiet and nervous, but Kaladin engaged Torfin, [[Drehy\|Drehy]], and other members of the crew in conversation to break the tension. Torfin was later seen training with the rest of Bridge Four in the warcamps. When [[Moash\|Moash]] abruptly stopped carrying a bridge, Torfin yelled at him, not realizing that Moash stopped due to his shock at seeing Kaladin's rapid recovery after his judgement by the [[Highstorm\|highstorm]].
-Torfin was in [[Narak\|Narak]] when the [[Alethi\|Alethi]] began occupying the area around Jes 1174.
-
-
-
-https://coppermind.net/wiki/Torfin
+Después de que Kaladin jure el [[Palabras Inmortales\|Tercer Ideal]] de la [[Orden de los Corredores del Viento]], Torfin se convierte en uno de sus [[Escudero\|escuderos]]. Es capaz de inhalar [[Luz tormentosa\|luz tormentosa]] cuando Kaladin está cerca, lo que le otorga poderes de curación y la habilidad de volar usando la [[Potencia]] de Gravitación. Desafortunadamente, le tiene miedo a las alturas.[4]

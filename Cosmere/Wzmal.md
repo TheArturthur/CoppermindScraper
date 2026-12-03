@@ -1,20 +1,19 @@
-|**Wzmal**|
+---
+url: "https://es.coppermind.net/wiki/Wzmal"
+---
+|**Wzmal **||
 |-|-|
-|**Family**|
-|**Children**|[[Kmakra\|Kmakra]], [[Molinar\|Molinar]]|
-|**Ethnicity**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Familia **||
+|**Hijos **|[[Kmakra]], [[Molinar]]|
+|**Etnia **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“* Wzmal, as good a man as any woman could dream of loving.*”
-\- From drawer 12-15, ruby, in the Urithiru gem archive[1]
+>“* Wzmal es el mejor hombre al que cualquier mujer soñaría con amar. *”
+>\- Del cajón 12-15, rubí, en el archivo de gemas de Urithiru[1]
 
+**Wzmal** es un hombre mencionado en uno de los registros en el [[Archivo de gemas de Urithiru\|archivo de gemas de Urithiru]].[1] Es probable que fuera [[Thayleño\|thayleño]] debido a la estructura de su nombre.
 
-**Wzmal** is a man mentioned in one of the records in the [[Urithiru gem archive\|Urithiru gem archive]]. It is likely due to his naming structure that he is [[Thaylen\|Thaylen]].
-His wife was planning to depart [[Urithiru\|Urithiru]] and was given the opportunity to leave a message. She chose to leave a record of her family. A ruby was used to record the message, so she was likely a [[Dustbringer\|Dustbringer]].
-She felt Wzmal was as good a man as any woman could dream of loving.
+Su mujer planeaba irse de [[Urithiru]] y se le dió la oportunidad de dejar un mensaje. Ella eligió dejar un registro de su familia. Se usó un rubí para guardarlo, así que probablemente ella fuera una [[Portadores del Polvo\|Portadora del Polvo]][1]
 
-
-
-https://coppermind.net/wiki/Wzmal
+Ella dice que Wzmal era el mejor hombre al que cualquier mujer soñaría con amar.[1]

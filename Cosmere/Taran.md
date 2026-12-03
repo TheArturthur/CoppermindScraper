@@ -1,13 +1,14 @@
-|**Taran**|
+---
+url: "https://es.coppermind.net/wiki/Taran"
+---
+|**Taran **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Taran** is a serving boy in [[Tvlakv\|Tvlakv's]] slave caravan on [[Roshar\|Roshar]].
-He is described as lanky, and he tends to the [[Chull\|chulls]] that pull the caravan. He is present when Tvlakv transports [[Kaladin\|Kaladin]] and a number of other slaves to the [[Shattered Plains\|Shattered Plains]]. Along with [[Bluth\|Bluth]] and [[Tag\|Tag]], he appears to be in Tvlakv's employ, as he is not kept in a cage like the slaves.
-Taran's fate is unknown after the slave caravan reached the Sadeas warcamp. When [[Shallan Davar\|Shallan Davar]] travels with Tvlakv's caravan after the attack on the *[[Wind's Pleasure\|Wind's Pleasure]]*, Taran is not mentioned and Bluth has been tasked with caring for the chulls.
+**Taran** es un criado de la caravana de esclavos de [[Tvlakv]] en [[Roshar]].[1]
 
+Se le describe como larguirucho, y se ocupa de los [[Chull\|chulls]] que tiran de la caravana. Está presente cuando Tvlakv transporta a [[Kaladin]] y a otros esclavos a las [[Llanuras Quebradas]].[1] Junto con [[Bluth]] y [[Tag]], parece estar al servicio de Tvlakv, ya que no está encerrado en una jaula como los esclavos.[1]
 
-
-https://coppermind.net/wiki/Taran
+Se desconoce el destino de Taran después de que la caravana de esclavos llegase al campamento de guerra de Sadeas. Cuando [[Shallan Davar]] viaja con la caravana de Tvlakv tras el ataque al *[[Placer del Viento]]'*, no se menciona a Taran y se ha encargado a Bluth el cuidado de los chulls.[2]

@@ -1,15 +1,15 @@
-|**Smta**|
+---
+url: "https://es.coppermind.net/wiki/Smta"
+---
+|**Smta **||
 |-|-|
-|**Titles**|Captain|
-|**Profession**|Sailor|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\|Dawnshard]]*|
+|**Títulos **|Capitana|
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Esquirla del Amanecer (novella)\|Esquirla del Amanecer]]*|
 
-**Smta** is a ship's captain on [[Roshar\|Roshar]]. She is a tall [[Thaylen\|Thaylen]] woman with curled eyebrows that match her hair.
-In late 1174, she was the captain of a military ship; her crew included [[Yalb\|Yalb]], [[Brekv\|Brekv]], and [[Dok\|Dok]]. Yalb notes that he is loyal to her because she was good to take him in spite of the rumours about him and the *[[Wind's Pleasure\|Wind's Pleasure]]*. After Yalb spotted the crewless *[[First Dreams\|First Dreams]]*, Smta directed him to lead a boarding party due to his "special experience". Yalb knew that Smta would want to bring the ship home to help with the war effort.
+**Smta** es una capitana de barco en [[Roshar]]. Es una mujer alta de [[Thaylen]] con cejas rizadas a juego con su pelo.[1]
 
-
-
-https://coppermind.net/wiki/Smta
+A finales de 1174, era la capitana de un barco militar; entre su tripulación se encontraban [[Yalb]], [[Brekv]] y [[Dok]]. Yalb señala que le es leal porque fue buena al aceptarlo a pesar de los rumores sobre él y el *[[Placer del Viento]]*. Después de que Yalb avistase al *[[Primeros Sueños]]* sin tripulación, Smta le ordenó que liderase un grupo de abordaje debido a su «experiencia especial». Yalb sabía que Smta querría traer la nave a casa para ayudar con el esfuerzo bélico.[1]

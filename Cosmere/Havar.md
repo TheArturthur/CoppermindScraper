@@ -1,22 +1,24 @@
-|**Havar**|
+---
+url: "https://es.coppermind.net/wiki/Havar"
+---
+|**Havar **||
 |-|-|
-|**Died**|[[Battle of the Tower\|Battle of the Tower]]Tanatashev 1173|
-|**Profession**|Brightlord in Kholin army|
-|**Groups**|Kholin army|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|[[Batalla de la Torre]] Tanatashev 1173[1]|
+|**Oficio **|Brillante señor en Ejército de Kholin|
+|**Grupo **|Ejército de Kholin|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-Brightlord **Havar** is an officer in Highprince [[Dalinar Kholin\|Dalinar Kholin's]] army on the [[Shattered Plains\|Shattered Plains]] of [[Roshar\|Roshar]].
+El brillante señor **Havar** es un oficial en el ejército del alto príncipe [[Dalinar Kholin]] en las [[Llanuras Quebradas]] de [[Roshar]].[2]
 
-## Personality and Appearance
-Havar wears a beard, and is a good soldier who does his job well.
+## Personalidad y apariencia
 
-## History
-Havar accompanies [[Dalinar\|Dalinar]] to a [[Firemoss\|firemoss]] den the night [[Adolin\|Adolin]] is born. He buys a round of drinks and sits next to [[Bashin\|Bashin]].
-Havar served as the commander of the rearguard in the Kholin army, and was good friends with both Dalinar and [[Adolin Kholin\|Adolin Kholin]]. In 1173, Havar fought in the [[Battle of the Tower\|Battle of the Tower]], where the Kholin army was betrayed by Highprince [[Torol Sadeas\|Torol Sadeas]]. Havar took a serious gut wound during the fighting. He survived long enough to be rescued by [[Bridge Four\|Bridge Four]], but died shortly thereafter, coughing up blood. Havar was one of around six thousand Kholin casualties in the fighting, along with [[Perethom\|Perethom]], [[Ilamar\|Ilamar]]. [[Kaladin\|Kaladin]] promoted [[Nacomb Gaval\|Nacomb Gaval]] to temporarily replace Havar for the purpose of expeditiously evacuating the [[Tower (Roshar)\|Tower]]. Havar's death, along with the others served as one of the sources of Adolin's hatred for Sadeas.
+Havar lleva barba,[2] y es un buen soldado que hace bien su trabajo.[1]
 
+## Historia
 
+Havar acompaña a [[Dalinar]] a un antro de [[Musgoardiente\|musgoardiente]] la noche en que nace [[Adolin]]. Compra una ronda de bebidas y se sienta junto a [[Bashin]].[3]*[expandir]*
 
-https://coppermind.net/wiki/Havar
+Havar era el comandante de la retaguardia del ejército Kholin,[2] y era buen amigo tanto de Dalinar como de [[Adolin Kholin]].[1] En 1173, Havar luchó en la [[Batalla de la Torre]], donde el ejército Kholin fue traicionado por el alto príncipe [[Torol Sadeas]].[2] Havar recibió una grave herida en el vientre durante los combates. Sobrevivió lo suficiente para ser rescatado por el [[Puente Cuatro]], pero murió poco después tosiendo sangre. Havar fue una de las cerca de seis mil bajas de los Kholin en los combates, junto con [[Perethon]] e [[Ilamar]].[1] [[Kaladin]] ascendió a [[Nacomb Gaval]] para sustituir temporalmente a Havar con el fin de evacuar rápidamente la [[Torre (Roshar)\|Torre]].[2] La muerte de Havar, junto con la de los demás, sirvió como una de las fuentes del odio de Adolin hacia Sadeas.[1]

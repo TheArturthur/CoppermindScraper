@@ -1,17 +1,21 @@
-|**Idkwyl Elariel**|
+---
+url: "https://es.coppermind.net/wiki/Idkwyl_Elariel"
+---
+|**Idkwyl Elariel **||
 |-|-|
-|**[[House Elariel\|House Elariel]]**|
-|**Relatives**|[[Kwylliam Elariel\|Kwylliam Elariel]]|
-|**Ancestors**|[[Shan Elariel\|Shan Elariel]]|
-|**Profession**|Fashion Designer|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Familia **||
+|**Ancestros **|[[Shan Elariel]]|
+|**Oficio **|Diseñadora de moda|
+|**Grupo **|[[Casa Elariel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Idkwyl Elariel** is a member of [[House Elariel\|House Elariel]] in the fourth century after the [[Catacendre\|Catacendre]]. She is an up-and-coming fashion designer in [[Bilming\|Bilming]] whose name suggests likely Terris heritage.
-In 348 [[Catacendre\|PC]], Idkwyl made multiple [[Terris\|Terris]]-inspired designs. These designs were sold in a flagship store located in [[Bilming\|Bilming]]. Her designs were advertised in the *[[The Two Seasons\|The Two Seasons]]* broadsheet published on Marewill 19, 348 [[Catacendre\|PC]].
+**Idkwyl Elariel** es miembro de la [[Casa Elariel]] en el siglo IV después del [[Catacendro]]. Es una prometedora diseñadora de moda en [[Bilming]].[1]
 
+En 348 [[Catacendro\|PC]] Idkwyl realizó múltiples diseños inspirados en [[Terris]]. Estos se vendían en la tienda insignia situada en [[Bilming]].[1]
 
+Sus diseños se anunciaron en el periódico *[[Las Dos Estaciones]]* publicado el 19 de voluntademare,348 [[Catacendro\|PC]].[1]
 
-https://coppermind.net/wiki/Idkwyl_Elariel
+## Curiosidades
+
+El nombre de Idkwyl parece sugerir que tiene herencia terrisana.

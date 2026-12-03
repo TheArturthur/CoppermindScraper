@@ -1,15 +1,16 @@
-|**Thior**|
+---
+url: "https://es.coppermind.net/wiki/Thior"
+---
+|**Thior **||
 |-|-|
-|**Profession**|Doctor|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Doctora|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-Dr. **Thior** is a doctor and the head of [[Alta Base\|Alta Base]] medical for the [[DDF\|Defiant Defense Force]].
-She is an advocate for pilot mental health and in her role as head of medical pushes for, and successfully implements, initiatives such as counseling and mandatory leave for pilots after the loss of flight members. [[Cobb\|Cobb]] agrees with Dr. Thior's overall sentiment, as well as some of her suggestions, however, he believes that she doesn't fully understand what is and isn't helpful for grieving pilots. Overall, he thinks of her as a good person.
-Dr. Thior does not believe that the defect exists and has strongly advocated against the removal of [[Spensa\|Spensa]] from [[Flight School\|Flight School]] based on the brain readings taken using the probes in Spensa's helmet. Dr. Thior has offered alternative explanations for these readings, however, it is not currently known what alternatives she has suggested. She is supported strongly by [[Jorgen\|Jorgen's]] father [[Algernon Weight\|Algernon Weight]], as well as other political figures. On [[Ironsides\|Ironsides']] orders, Dr. [[Halbeth\|Halbeth]] -- a proponent of the defect -- condemns Dr. Thior's explanations of Spensa's readings.
-After the death of their teammate, [[Hurl\|Hurl]], Dr. Thior orders the members of [[Skyward Flight\|Skyward Flight]] to take a weeks worth of medical leave. Additionally, after being tipped off that Spensa was being denied the right to food and accomodation at Alta Base, Dr. Thior caused a commotion, leading Ironsides to remove the restrictions that had been placed on Spensa, giving her full cadet privileges. It is likely that Cobb was the one who tipped off Dr. Thior.
+La doctora **Thior** es médico y jefa médica de la [[Base Alta]] para la [[FDD\|Fuerza de Defensa Desafiante]].[1][2][3][4]
 
+Es una defensora de la salud mental de los pilotos y, en su papel de jefa médica, impulsa y aplica con éxito iniciativas como el asesoramiento y la baja obligatoria para los pilotos tras la pérdida de miembros del escuadrón. [[Cobb]] está de acuerdo con la opinión general de la dra. Thior, así como con algunas de sus sugerencias, sin embargo, cree que no entiende del todo lo que es y no es útil para los pilotos en duelo. En general, la considera una buena persona.[2][3]
 
+La dra. Thior no cree que el defecto exista y ha abogado firmemente contra la retirada de [[Spensa]] de la [[Escuela de vuelo\|escuela de vuelo]] basándose en las lecturas cerebrales tomadas utilizando las sondas del casco de Spensa.[4] Ha ofrecido explicaciones alternativas para estas lecturas, sin embargo, no se sabe actualmente qué alternativas ha sugerido.[4] Cuenta con el firme apoyo del padre de [[Jorgen]], [[Algernon Weight]], así como de otras figuras políticas.[4] Por orden de [[Férrea]], el doctor [[Halbeth]] (un defensor del defecto) condena las explicaciones de la doctora Thior sobre las lecturas de Spensa.[4]
 
-https://coppermind.net/wiki/Thior
+Tras la muerte de su compañero de equipo, [[Arcada]], la dra. Thior ordena a los miembros del [[Escuadrón Cielo]] que se tomen una semana de baja médica.[5] Además, tras recibir el chivatazo de que a Spensa se le estaba negando el derecho a comida y alojamiento en la Base Alta, la doctora provocó una conmoción, lo que llevó a Férrea a eliminar las restricciones que se le habían impuesto a Spensa, otorgándole plenos privilegios de cadete. Es probable que Cobb fuera quien avisara a la doctora Thior.[3]

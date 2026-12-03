@@ -1,16 +1,16 @@
-|**Sinaku'a**|
+---
+url: "https://es.coppermind.net/wiki/Sinaku'a"
+---
+|**Sinaku'a **||
 |-|-|
-|**Relatives**|[[Lunamor\|Lunamor]], [[Gift\|Gift]], [[Cord\|Cord]], [[Rock (junior)\|Rock]], [[Star\|Star]], [[Kuma'tiki\|Kuma'tiki]], [[Beautiful Song\|Beautiful Song]], [[Kef'ha\|Kef'ha]], [[Tifi\|Tifi]]|
-|**Died**|?|
-|**Nationality**|[[Unkalaki\|Unkalaki]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Parientes **|[[Lunamor]], [[Don]], [[Cuerda]], [[Roca (junior)\|Roca]], [[Estrella]], [[Kuma'tiki]], [[Canción Hermosa]], [[Kef'ha]], [[Tifi]]|
+|**Fallecido **|?[1]|
+|**Nacionalidad **|[[Unkalaki]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Sinaku'a** is an [[Unkalaki\|Unkalaki]] on [[Roshar\|Roshar]] related to [[Kef'ha\|Kef'ha]] and [[Lunamor\|Lunamor]].
-Based on Unkalaki cultural traditions, Sinaku'a was presumably related to his [[Nuatoma\|nuatoma]] [[Kef'ha\|Kef'ha]]. Sinaku'a and Lunamor were both part of a family group that traveled to the [[Shattered Plains\|Shattered Plains]] as part of Kef'ha's quest to win [[Shardplate\|Shardplate]] from [[Torol Sadeas\|Torol Sadeas]]. However, Sadeas murdered Kef'ha without a proper duel. Lunamor stated that Sinaku'a and [[Tifi\|Tifi]] were among those killed after raising weapons in vengeance, likely after Sadeas seized Kef'ha's property and turned his family into servants.
-When [[Tuaka\|Tuaka]] was reunited with Lunamor, she asked after Sinaku'a and Tifi. Her reaction implied that they were Lunamor's older siblings and that their death meant that he had gained elevated status, possibly becoming nuatoma himself. However, Lunamor did not wish to discuss the matter, and Sinaku'a's identity was left ambiguous.
+**Sinaku'a** es un [[Unkalaki\|unkalaki]] de [[Roshar]] relacionado con [[Kef'ha]] y [[Lunamor]].[1]
 
+Basándose en las tradiciones culturales unkalaki, Sinaku'a estaba presumiblemente emparentado con su [[Nuatoma\|nuatoma]] [[Kef'ha]].[2] Sinaku'a y Lunamor formaban parte de un grupo familiar que viajó a las [[Llanuras Quebradas]] como parte de la búsqueda de Kef'ha para conseguir la [[Armadura esquirlada\|armadura esquirlada]] de [[Torol Sadeas]].[2] Sin embargo, Sadeas asesinó a Kef'ha sin un duelo propiamente dicho. Lunamor declaró que Sinaku'a y [[Tifi]] se encontraban entre los asesinados tras alzar las armas en venganza, probablemente después de que Sadeas se apoderase de las propiedades de Kef'ha y convirtiese a su familia en sirvientes.[1]
 
-
-https://coppermind.net/wiki/Sinaku%27a
+Cuando [[Tuaka]] se reunió con Lunamor, preguntó por Sinaku'a y Tifi. Su reacción implicaba que eran hermanos mayores de Lunamor y que su muerte significaba que él había ganado un estatus elevado, posiblemente convirtiéndose él mismo en nuatoma. Sin embargo, Lunamor no quiso hablar del asunto, y la identidad de Sinaku'a quedó en la ambigüedad.[1]

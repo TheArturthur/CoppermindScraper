@@ -1,41 +1,33 @@
-|**Ivis**|
+---
+url: "https://es.coppermind.net/wiki/Ivis"
+---
+|**Ivis **||
 |-|-|
-|**Profession**|[[Ardent\|Ardent]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|[[Fervoroso]]|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Ivis** is an [[Ardent\|ardent]] and swordmaster who serves [[House Kholin\|House Kholin]] on [[Roshar\|Roshar]].
+**Ivis** es una [[Fervoroso\|fervorosa]] y maestra espadachina de la [[Casa Kholin\|casa Kholin]] en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Como la mayoría de los [[Fervoroso\|fervorosos]], lleva la cabeza rapada y viste una túnica holgada. Lleva un guante en su [[Mano segura\|mano segura]].[1]
 
-3. [[#Shattered Plains]] 
-3. [[#Urithiru]] 
+## Atributos y habilidades
 
+Ivis parece ser una de las fervorosas más hábiles de [[Alezkar]] con la espada. [[Zahel]] y [[Kelerand]], dos expertos espadachines, confían plenamente en ella para realizar entrenamientos sin su supervisión directa.[1][2] El [[Alto príncipe\|alto príncipe]] [[Dalinar Kholin]] también la conoce por su nombre y le confía tareas importantes.[2] Sabe manejar una [[Hoja esquirlada\|hoja esquirlada]] y está muy familiarizada con las diez [[Posturas Básicas\|posturas]], algo inusual para una mujer en Alezkar.[1]
 
-4 Notes. [[#Notes]] 
+## Historia
 
+### Llanuras Quebradas
 
-## Appearance and Personality
-Like most [[Ardent\|ardents]], she has a shaved head and flowing robes. She wears a glove on her [[Safehand\|safehand]].
+Ivis es una de las muchas [[Fervoroso\|fervorosas]] que se presentaron ante [[Zahel]] en los campos de entrenamiento de [[Ojos claros\|ojos claros]] en el campamento de guerra del [[Alto príncipe\|alto príncipe]] [[Dalinar Kholin]] en las [[Llanuras Quebradas]]. Zahel la asignó a entrenar con el [[Puente Cuatro]] usando una de las [[Hoja esquirlada\|hojas esquirladas]] del rey [[Elhokar]], con la esperanza de familiarizarlos con las [[Posturas Básicas\|posturas]] usadas por los portadores de esquirlada, por si alguna vez tenían que luchar contra uno. Aunque la túnica de Ivis ocultaba su figura, [[Kaladin]] consideraba extraña la visión de una mujer sosteniendo una [[Hoja esquirlada\|hoja esquirlada]], aunque no era más extraño que ver a un [[Ojos oscuros\|ojos oscuros]] sosteniendo uno.[1]
 
-## Attributes and Abilities
-Ivis appears to be one of [[Alethkar\|Alethkar's]] most skilled [[Ardent\|ardents]] with a sword. [[Zahel\|Zahel]] and [[Kelerand\|Kelerand]], two expert swordsmen, fully trust her to perform training without their direct supervision. [[Highprince\|Highprince]] [[Dalinar Kholin\|Dalinar Kholin]] also knows her by name and trusts her with important tasks. She can handle a [[Shardblade\|Shardblade]] and is highly familiar with all ten stances, which is unusual for a woman in Alethkar.
-
-## History
-### Shattered Plains
-Ivis is one of many [[Ardent\|ardents]] that reported to [[Zahel\|Zahel]] on the [[Lighteyed\|lighteyed]] training grounds in [[Highprince\|Highprince]] [[Dalinar Kholin\|Dalinar Kholin's]] warcamp on the [[Shattered Plains\|Shattered Plains]]. Zahel assigned her to spar with [[Bridge Four\|Bridge Four]] using one of King [[Elhokar\|Elhokar's]] [[Shardblade\|Shardblades]], hoping to familiarize them with the [[Stances\|stances]] used by Shardbearers, should they ever have to fight one. Although Ivis's robes concealed her figure, [[Kaladin\|Kaladin]] considered the sight of a woman holding a [[Shardblade\|Shardblade]] to be odd, although it was no odder than seeing a [[Darkeyes\|darkeyes]] hold one.
-Ivis had Bridge Four use pieces of wood as practice swords and walked them through the stances. After about an hour, they took a break; Ivis told [[Yake\|Yake]] and [[Teft\|Teft]] to stop dawdling and come back to practice, but she did not call Kaladin, who seemed to intimidate the ardents. After Kaladin rejoined the group and continued practicing, Ivis corrected his grip, and laughed when she realized he had expected to learn swordsmanship very swiftly.
+Ivis hizo que el Puente Cuatro utilizase piezas de madera como espadas de práctica y les enseñó las posturas. Al cabo de una hora, se tomaron un descanso; Ivis dijo a [[Yake]] y [[Teft]] que dejasen de perder el tiempo y volviesen a practicar, pero no llamó a Kaladin, que parecía intimidar a los fervorosos. Después de que Kaladin se reincorporase al grupo y continuase practicando, Ivis le corrigió la empuñadura y soltó una carcajada cuando se dio cuenta de que él esperaba aprender a manejar la espada muy rápidamente.[1]
 
 ### Urithiru
-Ivis relocated to [[Urithiru\|Urithiru]] after the [[Battle of Narak\|Battle of Narak]]. She continued to train soldiers, now reporting to [[Kelerand\|Kelerand]] instead of Zahel. Dalinar told Kelerand to have Ivis expand the training grounds in Urithiru to keep the soldiers occupied.
 
-
-
-https://coppermind.net/wiki/Ivis
+Ivis se trasladó a [[Urithiru]] tras la [[Batalla de Narak\|batalla de Narak]]. Siguió entrenando soldados, ahora a las órdenes de [[Kelerand]] en lugar de Zahel. Dalinar le dijo a Kelerand que hiciese que Ivis ampliase los campos de entrenamiento en Urithiru para mantener ocupados a los soldados.[2]

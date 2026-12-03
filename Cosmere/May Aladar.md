@@ -1,91 +1,49 @@
-|**May Aladar**|
+---
+url: "https://es.coppermind.net/wiki/May_Aladar"
+---
+|**May Aladar **||
 |-|-|
-||
-|**Family**|
-|**Parents**|[[Aladar\|Aladar]]|
-|**Ancestors**|[[Sadees\|Sadees]]|
-|**Profession**|Scribe|
-|**Groups**|Kholin army, [[Unoathed\|Unoathed]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Familia **||
+|**Padres **|[[Aladar]]|
+|**Ancestros **|[[Sadees]][1]|
+|**Grupo **|Ejército de Kholin, [[Injuramentados]]🐱︎|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“*Since he wouldn't have his wife to scribe for him on this battlefield, Adolin had asked Highprince Aladar if he could spare some of his staff. Aladar had taken that request to heart, and had sent his best: his daughter, May.*”
-\-Adolin Kholin[2]
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+**May Aladar** es una [[Ojos claros\|ojos claros]] miembro de la nobleza en [[Roshar]]. Es la única hija conocida del [[Alto príncipe\|alto príncipe]] [[Aladar]].[2]
 
-**May Aladar** is a [[Lighteyed\|lighteyed]] member of the [[Alethi\|Alethi]] nobility on [[Roshar\|Roshar]]. She is the only known child of [[Highprince\|Highprince]] [[Aladar\|Aladar]]. She commands a group of archers during the [[Battle of Azimir\|Battle of Azimir]] and becomes one of the [[Unoathed\|Unoathed]] while making a last-minute play to conquer [[Azir\|Azir]] for the [[Coalition of monarchs\|coalition of monarchs]] prior to the [[Contest of champions\|contest of champions]].
+## Apariencia
 
-## Contents
+May Aladar es una [[Alezi\|alezi]] [[Ojos claros\|ojos claros]], lo que significa que tiene la piel morena y pliegues epicánticos. Es una mujer bajita y guapa, de unos veinte años, con el pelo rizado y negro azabache que lleva corto. Sus ojos son de color amarillo pálido.[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+## Historia
 
-3. [[#Battle of Azimir]] 
-3. [[#Unoathed]] 
+El [[Alto príncipe\|alto príncipe]] [[Aladar]] la incluyó en muchos de sus actos y reuniones de importancia política. Fue invitada a la boda de [[Dalinar]] y [[Navani Kholin]].[3] También formó parte del equipo diplomático de Dalinar durante sus primeros intentos de formar la [[Coalición de monarcas\|coalición de monarcas]], junto a su padre, Navani, [[Kalami]] y [[Teshav Khal]]. Durante las negociaciones, se dedicó sobre todo a observar. También ayudó a Navani a recopilar la información que llegaba a través de [[Vinculacañas\|vinculacañas]].[4]
 
+May estaba presente cuando se encontró el cadáver de [[Torol Sadeas]].[2] Tras la muerte de [[Vedekar Perel]], May recibió instrucciones de su padre (por aquel entonces, nombrado [[Alto Príncipe de Información]]) para que interrogase a la familia de Perel y a sus asociados.[5] A la luz de los asesinatos, sugirió la aplicación de leyes para limitar la circulación en torno a la torre.[6] También participó en debates científicos con eruditos y [[Fervoroso\|fervorosos]] sobre el funcionamiento de [[Urithiru]].[7]
 
-4 Relationships. [[#Relationships]] 
+Estaba presente cuando llegó la noticia de la caída de [[Kholinar]] y reaccionó a ella con náuseas extremas.[8]
 
-4. [[#Highprince Aladar]] 
-4. [[#Adolin]] 
+### Batalla de Azimir
 
+Cuando Adolin preguntó al alto príncipe Aladar si podía disponer de algunas escribas para la batalla, Aladar envió a su hija May. Esto provoca cierta tensión, ya que Adolin la ofendió en las Llanuras Quebradas, cuando ella pensó que estaban saliendo a pesar de que Adolin pensaba que no era así.[9] Mientras se prepara para la primera defensa, May se acerca a Adolin mientras se arma y le informa de que una de sus protegidas es una Radiante en ciernes, una Vigilante de la Verdad. A continuación, comenta que el trato fraternal de Adolin hacia sus soldados no debería funcionar. Para sorpresa de May, Adolin le da el mando de los veinte mejores arqueros del ejército, debido a su destreza con el arco. Varias de las pupilas de May son escribas de Adolin en su lugar, como [[Challa]] o [[Makana]].[10][11] May también informaba regularmente a [[Jasnah]] sobre el estado de Azimir.[12]
 
-5 Notes. [[#Notes]] 
+Cuando aparece el spren [[Notum]], May le hace varias preguntas sobre la naturaleza de los spren no vinculados. Luego le dice a Adolin que se alegra de que no sean pareja, y que Shallan y Adolin forman una buena pareja por mismo tipo de extravagancia.[13] Después de que el tronador aplaste la pierna de Adolin, May comprueba si está despierto. May toma el control y explica la situación a un aturdido Adolin.[14] Tras la pérdida de las Llanuras Quebradas, May preguntó a los Corredores del Viento si podían ayudar a reforzar a Azimir, y algunos fueron enviados.[15] Tras la caída de Azimir, May fue una de las pocas líderes importantes que sobrevivieron a la toma de la ciudad, y ayudó a los supervivientes a recuperarla.[16][17]
 
+Durante el enfrentamiento final de Azimir, May se convirtió en uno de los miembros de los [[Injuramentados]], un grupo de diez portadores de esquirlada de [[Ojomuerto\|ojomuertos]] curados, que lucharon en los últimos diez minutos antes del duelo de campeones para asegurar a Azimir.[17]
 
-## Appearance and Personality
->“*I was never formally with May, but even I know she's never attracted a foolishness spren.*”
-\-Adolin to Aladar[2]
+## Relaciones
 
-May Aladar is an [[Alethi\|Alethi]] [[Lighteyes\|lighteyes]], meaning she has tan skin and epicanthic folds. She's a short, pretty woman roughly in her twenties, with curly jet-black hair that she wears short. Her eyes are a pale yellow or a light tan, and she has a round face.
-May is a competent, no-nonsense woman who tends to act and communicate with coolness and precision. She is comfortable with pushing the boundaries of what is considered socially acceptable for an Alethi woman to do. Inspired by [[Jasnah Kholin\|Jasnah Kholin]], she is eager to be personally involved on the battlefield.
+### Alto príncipe Aladar
 
-## Attributes and Abilities
->“*Skill in politics **is** a skill.*”
-\-May to Adolin[6]
-
-
-As the daughter of a [[Highprince\|Highprince]], May has been trained in politics and is experienced in running her father's [[Aladar princedom\|princedom]]. She is an expert archer who has won the women's division competitions three times, and she speaks [[Azish\|Azish]] fluently. She commands a group of archers during battle, is knowledgeable about the nature of [[Spren\|spren]] and their bonds, and plays [[Towers\|towers]] competently. May has either been trained as a military officer or has picked up on the principles on her own, as she effectively deals with emotional situations in battle with the calm of an officer's training.
-
-## History
-After moving to [[Urithiru\|Urithiru]], Highprince [[Aladar\|Aladar]] included May in many of his politically important events and meetings. She was invited to [[Dalinar\|Dalinar's]] and [[Navani Kholin\|Navani Kholin's]] wedding. She was also part of Dalinar's diplomatic team during his early attempts to form the [[Coalition of monarchs\|coalition of monarchs]], alongside her father, Navani, [[Kalami\|Kalami]], and [[Teshav Khal\|Teshav Khal]]. During the negotiations, she was mostly an observer. She also assisted Navani in collecting information that came in via [[Spanreed\|spanreed]].
-May was present when [[Torol Sadeas\|Torol Sadeas's]] corpse was found. Following the death of [[Vedekar Perel\|Vedekar Perel]], May was instructed by her father—by then, named the [[Highprince of Information\|Highprince of Information]]—to have Perel's family and associates questioned. In light of the murders, she suggested implementing laws to limit movement around the tower. She also participated in scientific discussions with scholars and [[Ardent\|ardents]] regarding the functioning of Urithiru.
-She was present when the news of [[Kholinar\|Kholinar's]] fall arrived, and reacted to it with extreme nausea.
-
->“*This is going to be a rough defense. The Fused will rip through this fortification like it's last year's cloak left out in the sun.*”
-\-May[2]
-
-### Battle of Azimir
-When Adolin asked Highprince Aladar if he could spare some scribes for the [[Battle of Azimir\|Battle of Azimir]], Aladar sent his daughter May. This caused a degree of tension at first, as Adolin had offended her at the Shattered Plains when she thought they were dating and Adolin thought they were not. May went to work checking on their supplies before they lost access to the [[Oathgate\|Oathgate]], leaving a ward behind to handle reading and writing for Adolin. While preparing for the first defense, May approached Adolin while he was armoring up and gave him a report on the status of their infirmary accommodations. She informed him that one of her wards, [[Rahel\|Rahel]], was a budding [[Order of Truthwatchers\|Truthwatcher]] who could provide some healing and explained that the reason she suggested the hospital should be located where she did was because of a saferoom located underneath. She then remarked on how Adolin's brotherly treatment of his soldiers should not work, according the usual models of military discipline. Following this, much to May's surprise, Adolin abruptly gave her command of the army's twenty best archers, with [[Beamlin Dorset\|Beamlin Dorset]] and [[Talig\|Talig]] as her seconds. She excitedly ran off to gear up for battle herself, leaving her ledger with [[Kaminah\|Kaminah]], and returned in uniform before the fight began. During the battle, May and her archers watched Adolin through a spyglass and supported him by targeting [[Heavenly Ones\|Heavenly Ones]] as they attempted to close in on him. Realizing what was going on, the Fused turned their attack to May's division. After the first attack was turned away, the coalition forces celebrated; Adolin passed [[Maya\|Maya]] around so others could hold her, and she happened to be in May's hands when he gave Maya his approval to leave and journey through [[Shadesmar\|Shadesmar]] to find help.
-Several of May's wards, such as [[Challa\|Challa]] and [[Makana\|Makana]], acted as scribes for Adolin instead of May after she became involved on the battlefield. However, May still oversaw the messenger division as well. Adolin sent [[Zabra\|Zabra]] to her to become a messenger after Zabra tried to become a soldier, but he gave his permission for May to give Zabra archery training if she did well at running messages. May also gave regular updates to [[Jasnah\|Jasnah]] about the state of Azimir.
-
->“*An invisible, flying spren to lead our messengers would be an advantage. And maybe he'll eventually realize what he should **truly** be doing.*”
-\-May, about Notum[8]
-
-When [[Notum\|Notum]] appeared, May asked several questions showing good insight into the nature of unbonded [[Spren\|spren]]. She also made some pointed comments to tell the spren that she thought it was his duty to form a new [[Knights Radiant\|Radiant]] bond, something Adolin disagreed with. She agreed to hand the messenger corps over to Notum, as she had her hands full with Zabra's training, reports, and being on duty for battle. Adolin and May's subsequent conversation about Notum's strangely quick adjustment to being in the [[Physical Realm\|Physical Realm]] led into a discussion of their relationship. May told Adolin that she was glad they were not a couple and that although she thought it was strange at first that Shallan and Adolin had gotten together, they made a good pairing because of their shared whimsy. May continued to train Zabra in archery, and Adolin found a chance to apologize to her for sending Zabra to her without asking first. May appreciated that Zabra was easy to motivate, however, and turned the conversation into telling Adolin that he needed to get more sleep.
-When a [[Thunderclast\|thunderclast]] crushed Adolin's leg during another battle, May was on the scene with Rahel as he woke up. She dealt with the situation with the calm of training, explaining things to a dazed Adolin. She protested when Adolin wanted out of his Plate so he could go help command the battle, but [[Hmask\|Hmask]] did as he asked. At a later time, May served as Adolin's bodyguard when all of his regular guards had been called away to fight. He and [[Yanagawn\|Yanagawn]] were playing [[Towers\|towers]], and after Yanagawn won a game, Adolin invited May to join them for a three-way game. As they played, May gave Adolin the news that the Shattered Plains had been lost and that they were trying to get some [[Order of Windrunners\|Windrunners]] over to Azimir to help, but they may not make it in time. May and Adolin teamed up against Yanagawn, who was the first to lose the game of towers, and then May lost to Adolin. May expanded on the principle Adolin was teaching the emperor, explaining that her father had spoken to her a lot about the idea of weaker forces putting aside differences to team up back in the days of the Alethi highprinces' squabbling. When the horns sounded to call all able-bodied men to the battle, May helped Adolin across to the reserve tent. They were both given pikes but directed to different points on the line. After a long, exhausting fight that the coalition forces were losing, Yanagawn came looking for Adolin; May had seen where he was in the line, so she, her scribes, and Colot went to rescue him. May obtained a bow and arrows somewhere, so she was able to take out a [[Singer\|singer]] who had been standing over Adolin about to kill him.
-
-### Unoathed
-The group retreated to the saferoom, where May drew towers pieces on scraps of paper to build a deck so the emperor could pass the time. She informed them that the group of Windrunners would be there soon, having already landed outside the city and met up with Notum. An hour later, [[Skar\|Skar]] and [[Drehy\|Drehy]] arrived with a handful of squires, only to hear that Yanagawn and Adolin refused to evacuate with them. May supported the idea of attempting to sneak into the throne room, and she was one of the volunteers to accompany Adolin and the emperor. May led the group through the palace with Yanagawn, but they realized they had walked into a trap as soon as they got to the throne room. Facing impossible odds, the small group of coalition forces was unexpectedly aided by the group of [[Deadeye\|deadeyes]] that Maya had brought back with her. May became one of the [[Unoathed\|Unoathed]] as the deadeyes agreed to help by manifesting in the form of Plate and Blade. They successfully took and defended the throne room, claiming Azir in the last moments before the [[Contest of champions\|contest of champions]] took place and settled the borders. May and the other Unoathed gathered a month and a half later, where Adolin broke the news of [[Dalinar\|Dalinar's]] death and they discussed the new state of [[Roshar\|Roshar]] and its various implications.
-
-## Relationships
-### Highprince Aladar
->“*I asked her once if she could find a way to use a bow with only one hand...*”
-\-Aladar, about May[2]
-
-
-[[Aladar\|Aladar]] finds it embarrassing at first that his daughter participates in archery, as it makes her seem unladylike. He later opens up to the idea and even allows her to practice with Plate and Blade, although he warns Adolin that because of [[Jasnah\|Jasnah's]] influence May "might do something foolish" at the [[Battle of Azimir\|Battle of Azimir]]. As his relationship with May changes in that regard over the course of the events leading up to the [[True Desolation\|True Desolation]], he also recognizes that one of his former goals was to marry May into the Kholin family in order to make a play for the throne; he sees that using his daughter like that was a small-minded thought. However, Aladar has also seen fit to explain politics to May and has contributed greatly to the competence she shows in [[Azimir\|Azimir]].
+Aladar solía encontrar vergonzoso que su hija participara en tiro con arco, ya que la hacía parecer poco femenina, sin embargo, se ha abierto a permitirlo, aunque todavía le preocupa que practique con la armadura y la espada de su casa.[9]
 
 ### Adolin
->“*I never thought we were dating. She...um...understood differently.*”
-\-Adolin to Colot[2]
 
-
-During their time on the [[Shattered Plains\|Shattered Plains]], [[Adolin\|Adolin]] pursues May, and at one point she believes they are dating while he does not. Adolin's reason for considering her is her skill as an expert sport archer, believing that they have something in common. This former misunderstanding between them brings a level of awkwardness to their first interactions in [[Azimir\|Azimir]]. However, during the Battle of Azimir, Adolin gives May command of a group of archers as a sign of respect. She ends up being glad that she and Adolin did not end up together and that he had found [[Shallan\|Shallan]], citing that they share a sense of whimsy. She also sees herself as the closest thing Shallan has for an advocate for Adolin present at the battle and pushes him to get some sleep more than one of his usual scribes would have.
-
-
-
-https://coppermind.net/wiki/May_Aladar
+Durante su estancia en las Llanuras Quebradas, Adolin cortejó a May, aunque ella pensó que eran novios en un momento en que él pensó que no lo eran. El objetivo de Adolin para tenerla en cuenta era su habilidad como experta arquera deportiva, creyendo que tenían algo en común.[9] En la batalla de Azimir, Adolin le da el mando de los arqueros en señal de respeto.[18] Se alegra de que Adolin y ella no funcionaran como pareja y de que él encontrara a Shallan, ya que comparten el mismo tipo de extravagancia.[13] También se ve a sí misma como lo más parecido que tiene Shallan a un defensor de Adolin presente en la batalla.[19]

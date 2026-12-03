@@ -1,15 +1,16 @@
-|**Cressa**|
+---
+url: "https://es.coppermind.net/wiki/Cressa"
+---
+|**Cressa **||
 |-|-|
-|**Relatives**|[[Noril\|Noril]] |
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Parientes **|[[Noril]] (tío)|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*El Ritmo de la Guerra*|
 
-**Cressa** is a refugee on [[Roshar\|Roshar]]. She is the niece of an [[Alethi\|Alethi]] man named [[Noril\|Noril]].
-She was one of the many refugees in [[Urithiru\|Urithiru]] that were affected by a mild sickness that spread through the tower in 1175. While [[Kaladin\|Kaladin]] was treating her cough, she mentioned that she could not find her uncle, [[Noril\|Noril]]. She wondered if Kaladin had seen him, as he may have arrived in [[Hearthstone\|Hearthstone]] shortly before its evacuation by the *[[Fourth Bridge\|Fourth Bridge]]*. Her plight stuck in Kaladin's mind, and [[Teft\|Teft]] agreed to help him look for Noril.
-[[Lirin\|Lirin]] actually remembered seeing Cressa's uncle in Hearthstone, and the two [[Windrunner\|Windrunners]] eventually found Noril in a ward where [[Ardent\|ardents]] of the [[Devotary of Mercy\|Devotary of Mercy]] kept people who were suffering from mental ailments. Kaladin told Noril that Cressa was looking for him; Noril, who was distressed due to inadequate treatment by the ardents, wanted her to think that he was dead. After Kaladin removed him from the situation, Noril felt better and asked how Cressa was doing.
+**Cressa** es una refugiada en [[Urithiru]] y natural de [[Roshar]].[1][2] Es sobrina de un [[Alezi\|alezi]] llamado [[Noril]].[2]
 
+Fue una de las muchas personas refugiadas en Urithiru afectadas por la enfermedad leve que se esparce por la torre en 1175. Mientras [[Kaladin]] trata su tos, comenta que no podía encontrar a su tío, [[Noril]]. Pensaba que Kaladin podría haberle visto, ya que era posible que llegase a [[Piedralar]] poco antes de la evacuación del pueblo en el *[[Cuarto Puente]]*. Kaladin se acuerda de esto, y va con [[Teft]] a buscar a Noril.[1]
 
-
-https://coppermind.net/wiki/Cressa
+[[Lirin]] recuerda ver al tío de Cressa en Piedralar y, más tarde, los [[Corredores del Viento]] le encuentran en una habitacion donde los [[Fervoroso\|fervorosos]] del [[Devotario de la Piedad]] hospedan a aquellos que padecen afecciones mentales. Kaladin le dice que su sobrina le está buscando, pero él, afectado por el tratamiento inadecuado de los fervorosos, quiere que le diga que está muerto. El radiante le saca del devotario y habla con él, lo que hace que se encuentre un poco mejor y pregunte por Cressa.[2]

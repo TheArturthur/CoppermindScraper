@@ -1,111 +1,99 @@
-
-
-|**Hoja de Honor**|
+---
+url: "https://es.coppermind.net/wiki/Hoja_de_Honor"
+aliases:
+  - "Honorblade"
+---
+|**Hoja de Honor **||
 |-|-|
-||
-|**Relacionado con**|[[Heraldo\|Heraldos]], [[Juramento\|Juramento]]|
-|**Mundo de origen**|[[Roshar\|Roshar]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Broken_Oath_by_Antti_Hakosaari.jpg]]||
+|**Relacionado con **|[[Heraldo\|Heraldos]], [[Juramento]], [[Honor]]|
+|**Mundo de origen **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“*Honor las entregó a los hombres, y esos hombres consiguieron poderes de ellas. Los spren descubrimos lo que Él había hecho, y lo imitamos.*”
-\-Syl[1]
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+> [!info] Este artículo o sección contiene información obtenida del contenido de Cosmere Roleplaying Game
+Esta información es canónica, pero puede variar durante el propio juego.
 
-Las **hojas de Honor** son las espadas mágicas llevadas por los [[Heraldo\|Heraldos]] para luchar contra los [[Portadores del Vac%C3%ADo\|Portadores del Vacío]] durante las [[Desolaci%C3%B3n\|Desolaciones]]. Se trata de trozos del alma de Honor que dieron a sus portadores acceso a su esencia.
+>“*Honor las entregó a los hombres, y esos hombres consiguieron poderes de ellas. Los spren descubrimos lo que Él había hecho, y lo imitamos. *”
+>\- Syl[1]
 
-## Sumario
-
-1 Mecánica. [[#Mec.C3.A1nica]] 
-
-1. [[#Potenciaci.C3.B3n]] 
-
-
-2 Historia. [[#Historia]] 
-
-2. [[#Heraldos y Shinovar]] 
-2. [[#Guerra de la Venganza]] 
-2. [[#La Aut.C3.A9ntica Desolaci.C3.B3n]] 
-
-
-3 Hojas. [[#Hojas]] 
-4 Curiosidades. [[#Curiosidades]] 
-5 Notas del traductor. [[#Notas del traductor]] 
-6 Notas. [[#Notas]] 
-
+Las **hojas de Honor** son las espadas mágicas llevadas por los [[Heraldo\|Heraldos]] para luchar contra los [[Portadores del Vacío]] durante las [[Desolación\|Desolaciones]]. Se trata de trozos de la [[Investidura]] de [[Honor]] que dieron a sus portadores acceso a su esencia.[2][3]
 
 ## Mecánica
-  <<Szeth\|Szeth>> utilizando la hoja de Honor de <<Jezrien\|Jezrien>>
->“*Con esta espada, alguien puede hacer lo que tú puedes, pero sin los… comprobantes que requiere un spren.*”
-\-Syl [1]
 
+![[attachments/250px-Weep_As_You_Kill_by_Ari_Ibarra.jpg|<<Szeth\|Szeth>> utilizando la hoja de Honor de <<Jezrien\|Jezrien>>]] 
 
-En total existen diez hojas de Honor, una para cada Heraldo. Cada Hoja de Honor es única, y está cubierta por varios glifos y patrones. Técnicamente son un tipo de [[Hoja esquirlada\|hoja esquirlada]]; eran prototipos de las hojas esquirladas de los [[Caballeros Radiantes\|Caballeros Radiantes]] y comparten muchas cualidades con ellas. Por ejemplo, se pueden vincular, invocar y descartar de forma muy similar a como lo hace una [[Hoja esquirlada\|hoja esquirlada]]. Como las hojas esquirladas vivientes, pueden usarse para operar las [[Puerta Jurada\|Puertas Juradas]]. A diferencia de ellas, no pueden cambiar de forma. No se ha aclarado si se necesitan diez latidos para invocarlas, similar a una espada muerta, o puede hacerse de forma instantánea; esto puede estar ligado a la percepción de sus portadores. Son casi indestructibles, y lo único que se sabe que puede dañarlas es [[Sangre Nocturna\|Sangre Nocturna]]. Las hojas de Honor están hechas con el [[Metal divino\|metal divino]] de Honor.
-Sin embargo, a diferencia de las Hojas Esquirladas, las Hojas de Honor no se manifiestan como [[Spren\|spren]] en el [[Reino Cognitivo\|Reino Cognitivo]], y no son, ni nunca han sido, sapientes. Más bien, están hechas de la propia [[Investidura\|Investidura]] de [[Honor\|Honor]], que deliberadamente se astilló y cristalizó en forma metálica. Las hojas de Honor son conscientes de sí mismas, pero se desconoce hasta qué punto. En este sentido son comparables a la espada de Celeste, de la que también se sabe que posee un nivel desconocido de sapiencia. 
-No es necesario ser un Heraldo para usar una Hoja de Honor. Del mismo modo, la muerte de un Heraldo no provoca la destrucción o la desaparición de su hoja de Honor. Sin embargo, las Hojas de Honor acompañan a los Heraldos cuando viajan a [[Braize\|Braize]], y parecen tener un papel crucial en el [[Juramento\|Juramento]], ya que nueve de los Heraldos las dejaron atrás en [[Aharietiam\|Aharietiam]].
+>“*Con esta espada, alguien puede hacer lo que tú puedes, pero sin los… comprobantes que requiere un spren. *”
+>\- Syl [1]
+
+En total existen diez hojas de Honor, una para cada Heraldo.[4] Cada Hoja de Honor es única, y está cubierta por varios glifos y patrones.[5] Las hojas de Honor no tienen por qué tener forma de espada, como la hoja de Honor de Kaladin, que tiene forma de lanza.[6] Sin embargo, las de los diez Heraldos originales tenían forma de espada.[7] Si se crea un nuevo Heraldo, se crea al mismo tiempo una hoja de Honor que aparece frente a él.[4][6]
+
+Técnicamente son un tipo de [[Hoja esquirlada\|hoja esquirlada]]; eran prototipos de las hojas esquirladas de los [[Caballeros Radiantes]] y comparten muchas cualidades con ellas.[8][9] Por ejemplo, se pueden vincular, invocar y descartar de forma muy similar a como lo hace una [[Hoja esquirlada\|hoja esquirlada]].[10] Como las hojas esquirladas vivientes, pueden usarse para operar las [[Puerta Jurada\|Puertas Juradas]],[11] y pueden desafilar sus filos.[12] A diferencia de ellas, no pueden cambiar de forma.[13] No se ha aclarado si se necesitan diez latidos para invocarlas, similar a una espada muerta, o puede hacerse de forma instantánea; esto puede estar ligado a la percepción de sus portadores.[13][14][15] Son casi indestructibles, y lo único que se sabe que puede dañarlas es [[Sangre Nocturna]].[15] Las hojas de Honor están hechas con el [[Metal divino\|metal divino]] de Honor, y dio una manifestación física y sólida a su esencia.[2]
+
+Sin embargo, a diferencia de las hojas esquirladas, las hojas de Honor no se manifiestan como [[Spren\|spren]] en el [[Reino Cognitivo]], y hará la transición normalmente cuando se incorpore al Reino.[9] Están hechas de la propia [[Investidura]] de [[Honor]], que deliberadamente se astilló y cristalizó en forma metálica.[11][16] Las hojas de Honor son conscientes de sí mismas, pero se desconoce hasta qué punto.[17][9] Son capaces de mantener conversaciones con Sangre Nocturna.[12][9] En este sentido son comparables a la espada de [[Vivenna\|Celeste]], de la que también se sabe que posee un nivel desconocido de sapiencia. [18][19]
+
+No es necesario ser un Heraldo para usar una hoja de Honor.[20][10] Del mismo modo, la muerte de un Heraldo no provoca la destrucción o la desaparición de su hoja de Honor.[21] Las hojas de Honor pueden corromperse si el Heraldo muere permanentemente.[22] Las hojas de Honor acompañan a los Heraldos cuando viajan a [[Braize]], y parecen tener un papel crucial en el [[Juramento]], ya que nueve de los Heraldos las dejaron atrás en [[Aharietiam]].[5] Se consideran un ancla para el Juramento.[23]
 
 ### Potenciación
-Sostener una Hoja de Honor otorga de forma inherente la capacidad de acceder a las [[Potenciaci%C3%B3n\|potencias]] sin un [[V%C3%ADnculo Nahel\|vínculo Nahel]]. Esta habilidad es similar a la de las [[/wiki/Feruquimia#Mentes de metal liberadas]], aunque dependen de distintos sistemas de magia.
-La Potenciación con las hojas de Honor es inferior en muchos aspectos a la Potenciación Radiante; entre otras cosas, la curación de la Potenciación otorgada por las hojas de Honor es menos eficiente. Además, las [[Potenciaci%C3%B3n\|Potencias]] requieren más [[Luz tormentosa\|luz tormentosa]] como combustible para alimentarlas, hasta niveles peligrosos. Aunque esto último todavía se aplica a los Heraldos, antes eran alimentados directamente por [[Honor\|Honor]], lo que hacía irrelevante el tema del consumo de luz tormentosa.
-Si un Potenciador utiliza una hoja de Honor que coincida con el poder que ya tiene, sus poderes se verán ligeramente aumentados.
+
+Sostener una Hoja de Honor otorga de forma inherente la capacidad de acceder a las [[Potenciación\|potencias]] sin un [[Vínculo Nahel\|vínculo Nahel]].[24][25] Esta habilidad es similar a la de las [[Feruquimia\|mentes de metal liberadas]], aunque dependen de distintos sistemas de magia.[26]
+
+La Potenciación con las hojas de Honor es inferior en muchos aspectos a la Potenciación Radiante; entre otras cosas, la curación de la Potenciación otorgada por las hojas de Honor es menos eficiente.[10][9] Además, las [[Potenciación\|Potencias]] requieren más [[Luz tormentosa\|luz tormentosa]] como combustible para alimentarlas, hasta niveles peligrosos.[27][28] Aunque esto último todavía se aplica a los Heraldos, antes eran alimentados directamente por [[Honor]], lo que hacía irrelevante el tema del consumo de luz tormentosa.[3]
+
+Si un Potenciador utiliza una hoja de Honor que coincida con el poder que ya tiene, sus poderes se verán ligeramente aumentados.[29]
 
 ## Historia
-  Los <<Heraldo\|Heraldos>> dejando atrás sus espadas tras el Aharietiam
+
+![[attachments/300px-Aharietiam_by_Micah_Epstein.jpg|Los <<Heraldo\|Heraldos>> dejando atrás sus espadas tras el Aharietiam]] 
+
 ### Heraldos y Shinovar
->“*Nuestras hojas deben quedarse. El Juramento termina ahora.*”
-\-Jezrien[3]
 
+>“*Nuestras hojas deben quedarse. El Juramento termina ahora. *”
+>\- Jezrien[5]
 
-Se desconoce en qué momento los Heraldos recibieron sus hojas de Honor, aunque probablemente ocurrió durante la creación del [[Juramento\|Juramento]]. Las utilizaron durante todas las [[Desolaci%C3%B3n\|Desolaciones]] hasta el [[Aharietiam\|Aharietiam]], tras lo cual nueve de ellos las dejaron en el lugar de la batalla final antes de alejarse del Juramento, sintiendo que, al haberlo roto, ya no merecían las hojas de Honor. La hoja de Honor de [[Talenel\|Talenel]] volvió a Braize junto con él.
-Tras la partida de los Heraldos, uno de los soldados [[Shin\|shin]] que participó en la batalla se tropezó con ellas. Probablemente por ello, las nueve hojas de Honor acabaron en [[Shinovar\|Shinovar]]. A lo largo de los milenios, conservaron las espadas, e incluso las utilizaron ocasionalmente, sobre todo durante las invasiones shin. Incluso después de que las invasiones fracasaran, seguían formando a algunos de sus habitantes en el uso de las espadas y las potencias asociadas.
-En algún momento, los Heraldo [[Nale\|Nale]] reclamó su propia espada a los shin, dejándolos con ocho.
+Se desconoce en qué momento los Heraldos recibieron sus hojas de Honor, aunque probablemente ocurrió durante la creación del [[Juramento]]. Las utilizaron durante todas las [[Desolación\|Desolaciones]] hasta el [[Aharietiam]], tras lo cual nueve de ellos las dejaron en el lugar de la batalla final antes de alejarse del Juramento, sintiendo que, al haberlo roto, ya no merecían las hojas de Honor.[30] La hoja de Honor de [[Talenel]] volvió a Braize junto con él.[5] Es posible que estas espadas quedaran atrás como algo más que un símbolo.[7]
+
+Tras la partida de los Heraldos, uno de los soldados [[Shin\|shin]] que participó en la batalla se tropezó con ellas. Probablemente por ello, las nueve hojas de Honor acabaron en [[Shinovar]].[31][32] A lo largo de los milenios, conservaron las espadas, e incluso las utilizaron ocasionalmente, sobre todo durante las invasiones shin.[33] Incluso después de que las invasiones fracasaran, seguían formando a algunos de sus habitantes en el uso de las espadas y las potencias asociadas.[27] Los seleccionados para portar las espadas eran conocidos como [[Portador de Honor\|portadores de Honor]], y ocupaban uno de los puestos más altos dentro de la sociedad shin.[34]
+
+En algún momento entre 1159 y 1166,[35][36] el Heraldo [[Nale]] reclamó su propia espada a los shin, dejándolos con ocho.[32]
+
+En 1159, [[Szeth]] fue elegido por [[Pozen-hijo-Nash]], el actual portador de la espada de [[Battar]], para reemplazar a [[Tuko-hijo-Tuko]] como portador de Honor del Corredor del Viento.[37][35] Después de completar su peregrinación, se le entregó la hoja de Honor de [[Jezrien]].[36] Por la misma época, su padre [[Neturo-hijo-Vallano]] se estaba entrenando para convertirse en el portador de [[Ishar]];[38][39] y con el tiempo la hermana de Szeth, [[Elid-hija-Zeenid]], se convirtió en la portadora de [[Chanarach]].[40]
 
 ### Guerra de la Venganza
-Unos años antes de que estallara la [[Guerra de la Venganza\|Guerra de la Venganza]], la familia de [[Szeth\|Szeth]] fue obsequiada con las hojas de Honor. Szeth se convirtió en el portador de la de [[Jezrien\|Jezrien]]; su padre [[Neturo-hijo-Vallano\|Neturo-hijo-Vallano]] se convirtió en el portador de la de [[Ishar\|Ishar]]. Al convertirse en Sinverdad, Szeth conservó su espada.{ La espada continuaría abriendo una brecha en el liderazgo de [[Roshar\|Roshar]], ya que Szeth se convirtió en el infame Asesino de Blanco. Entre otros, [[Gavilar Kholin\|Gavilar Kholin]], [[Hanavanar\|Hanavanar]] de [[Jah Keved\|Jah Keved]] y dos [[Aqasix Supremo\|Aqasix Supremos]] de [[Azir\|Azir]] cayeron ante la hoja de Honor de Jezrien.
-Casi al mismo tiempo, el Heraldo Talenel regresó de [[Braize\|Braize]], llevando su propia hoja de Honor. Se le cayó al entrar en [[Kholinar\|Kholinar]], pero, por razones desconocidas, no se desvaneció. Más tarde, Talenel fue recogido por uno de los soldados de [[Dalinar Kholin\|Dalinar Kholin]], [[Bordin\|Bordin]], para llevarlo a las [[Llanuras Quebradas\|Llanuras Quebradas]]. La espada fue llevada con ellos; sin embargo, en algún momento del tránsito, fue cambiada por una [[Hoja esquirlada\|hoja esquirlada]] normal.  Por el momento se desconoce quién realizó el cambio y dónde se encuentra la verdadera hoja de Honor.
-Durante la [[Batalla de Narak\|Batalla de Narak]], Szeth utilizó la hoja de Honor de Jezrien para luchar contra [[Kaladin\|Kaladin]] sobre las Llanuras. Al final del combate, Szeth la desvinculó y acabó en manos de Kaladin.
 
-### La Auténtica Desolación
-Más tarde, Kaladin pasó la hoja de Honor a Dalinar, que la escondió en uno de los respiraderos de [[Urithiru\|Urithiru]]. Después de un tiempo, se lo dio al [[Puente Cuatro\|Puente Cuatro]], para que lo utilizaran para entrenar y manejar la Puerta Jurada en ausencia de su líder. Los hombres de los puentes se intercambiaban la espada de vez en cuando para ocultar quién la tenía en ese momento y seguir siendo imprevisibles.
-A pesar de ello, los agentes del [[Diagrama (grupo)\|Diagrama]] lograron averiguar el momento en que [[Eth\|Eth]] tenía la hoja de Honor y lo atacaron. Se acercaron sigilosamente a él con la casaca del uniforme que había vendido [[Teft\|Teft]], luego lo mataron con una [[Hoja esquirlada\|hoja esquirlada]] y robaron la hoja de Honor antes de huir. [[Taravangian\|Taravangian]] entregó posteriormente la espada a [[Odium\|Odium]] a petición de éste. Más tarde, la espada fue entregada a [[Leshwi\|Leshwi]], que se la pasó a [[Moash\|Moash]] para que pudiera unirse a los fusionados en los cielos.
-En algún momento muy reciente, Ishar mató a Neturo-hijo-Vallano y recuperó su espada.
+![[attachments/350px-Navani's_Notebook_-_Honorblades.jpg|Las diez hojas de Honor originales]] 
+Cuando los portadores de Honor declararon a Szeth [[Sinverdad]] en 1166, la voz de Ishar les ordenó que dejaran que Szeth conservara la espada de Jezrien, un acuerdo inusual para un Sinverdad.[10][41][38][42] La espada continuaría abriendo una brecha en el liderazgo de [[Roshar]], ya que Szeth se convirtió en el infame Asesino de Blanco. Entre otros, [[Gavilar Kholin]], [[Hanavanar]] de [[Jah Keved]] y dos [[Aqasix Supremo\|Aqasix Supremos]] de [[Azir]] cayeron ante la hoja de Honor de Jezrien entre 1167 y 1173.[10][43][44]
+
+Casi al mismo tiempo, el Heraldo Talenel regresó de [[Braize]], llevando su propia hoja de Honor. Se le cayó al entrar en [[Kholinar]], pero, por razones desconocidas, no se desvaneció.[45] Más tarde, Talenel fue recogido por uno de los soldados de [[Dalinar Kholin]], [[Bordin]], para llevarlo a las [[Llanuras Quebradas]]. La espada fue llevada con ellos; sin embargo, en algún momento del tránsito, fue cambiada por una [[Hoja esquirlada\|hoja esquirlada]] normal. [46] Es posible que los chamanes de piedra fueran quienes realizaron el intercambio, pero en cualquier caso, con el tiempo pudieron recuperar la espada de Taln y llevarla al [[Monasterio del Custodio de la Piedra]] en Shinovar.[47]
+
+Durante la [[Batalla de Narak]], Szeth utilizó la hoja de Honor de Jezrien para luchar contra [[Kaladin]] sobre las Llanuras. Al final del combate, Szeth la desvinculó y acabó en manos de Kaladin.[1]
+
+### La Verdadera Desolación
+
+Más tarde, Kaladin pasó la hoja de Honor a Dalinar, que la escondió en uno de los respiraderos de [[Urithiru]].[11] Después de un tiempo, se lo dio al [[Puente Cuatro]], para que lo utilizaran para entrenar y manejar la Puerta Jurada en ausencia de su líder.[48] Los hombres de los puentes se intercambiaban la espada de vez en cuando para ocultar quién la tenía en ese momento y seguir siendo imprevisibles.[49]
+
+A pesar de ello, los agentes del [[Diagrama (grupo)\|Diagrama]] lograron averiguar el momento en que [[Eth]] tenía la hoja de Honor y lo atacaron. Se acercaron sigilosamente a él con la casaca del uniforme que había vendido [[Teft]], luego lo mataron con una [[Hoja esquirlada\|hoja esquirlada]] y robaron la hoja de Honor antes de huir.[50] [[Taravangian]] entregó posteriormente la espada a [[Odium]] a petición de éste. Más tarde, la espada fue entregada a [[Leshwi]], que se la pasó a [[Moash]] para que pudiera unirse a los fusionados en los cielos.[21]
+
+En algún momento muy reciente, Ishar mató a Neturo-hijo-Vallano y recuperó su espada.[51][15] Varias de las hojas de Honor fueron (ligeramente) dañadas por [[Sangre Nocturna]] durante la lucha de Szeth con los Fusionados de Ishar.[52]
 
 ## Hojas
-|**Heraldo Original**|**Dueño actual**|**Potencias otorgadas**|**Apariencia**|**Notas**|
-|-|-|
-|[[Jezrien\|Jezrien]]|[[Moash\|Moash]]|[[Adhesi%C3%B3n\|Adhesión]] y [[Gravitaci%C3%B3n\|Gravitación]]|Corta, delgada y de doble filo|Anteriormente en poder de los [[Chamanes de piedra\|Chamanes de piedra]], [[Szeth\|Szeth]], y varios miembros del [[Puente Cuatro\|Puente Cuatro]].|
-|[[Nale\|Nale]]|[[Nale\|Nale]] (reclamada)|[[Gravitaci%C3%B3n\|Gravitación]] y [[Divisi%C3%B3n\|División]]|Recta y sin ornamentos, con dos hendiduras a lo largo de su longitud.|En algún momento Nale regresó para reclamar su espada.|
-|[[Chanarach\|Chanarach]]|[[Chamanes de piedra\|Chamanes de piedra]]|[[Divisi%C3%B3n\|División]] y [[Abrasi%C3%B3n\|Abrasión]]|De longitud media y delgada, con una sola hendidura a lo largo de toda su longitud hasta la punta. La zona justo por encima de la empuñadura está muy ornamentada.|Ninguna|
-|[[Vedel\|Vedel]]|[[Chamanes de piedra\|Chamanes de piedra]]|[[Abrasi%C3%B3n\|Abrasión]] y [[Progresi%C3%B3n\|Progresión]]|*Desconocida*|Ninguna|
-|[[Pailiah\|Pailiah]]|[[Chamanes de piedra\|Chamanes de piedra]]|[[Progresi%C3%B3n\|Progresión]] e [[Iluminaci%C3%B3n\|Iluminación]]|Muy esbelta y curvada, con grandes adornos, incluyendo un pequeño agujero, cerca de la empuñadura.|Ninguna|
-|[[Shalash\|Shalash]]|[[Chamanes de piedra\|Chamanes de piedra]]|[[Iluminaci%C3%B3n\|Iluminación]] y [[Transformaci%C3%B3n\|Transformación]]|*Desconocida*|Ninguno|
-|[[Battar\|Battar]]|[[Chamanes de piedra\|Chamanes de piedra]]|[[Transformaci%C3%B3n\|Transformación]] y [[Transportaci%C3%B3n\|Transportación]]|Desconocida|Ninguna|
-|[[Kalak\|Kalak]]|[[Chamanes de piedra\|Chamanes de piedra]]|[[Transportaci%C3%B3n\|Transportación]] y [[Cohesi%C3%B3n\|Cohesión]]|Plana y ancha, con varios agujeros aproximadamente circulares en toda su longitud. Algunas representaciones artícsticas (dentro del propio mundo) la muestra conteniendo gemas en dichos huecos. La punta es semicircular y la empuñadura está pensada para blandirla con ambas manos.|Ninguna|
-|[[Talenel\|Talenel]]|*Desconocido*|[[Cohesi%C3%B3n\|Cohesión]] y [[Tensi%C3%B3n\|Tensión]]|Larga, fundida y con forma de clavo|La espada con la que retorna Taln no es la misma que tiene después.|
-|[[Ishar\|Ishar]]|[[Ishar\|Ishar]] (recuperada)|[[Tensi%C3%B3n\|Tensión]] y [[Adhesi%C3%B3n\|Adhesión]]|Sinuosa y revestida de glifos|Anteriormente guardada por [[Neturo\|Neturo]] hasta su muerte.|
+
+|**Heraldo Original**|**Potencias concedidas**|**Propietario actual**|**Propietarios anteriores**|**Apariencia**|**Notas **|
+|-|-|-|-|-|-|
+|[[Jezrien]]|[[Adhesión]] y [[Gravitación]]|[[Moash]]|[[Jezrien]] [[Chamanes de la piedra]] [[Tuko-hijo-Tuko]] [[Szeth-hijo-Neturo]] [[Puente Cuatro]]|Corta, delgada y de doble filo.[7]|Corrompida por [[Odium]].[22]|
+|[[Nale]]|[[Gravitación]] y [[División]]|[[Nale]]|[[Chamanes de la piedra]]|Recta y sin ornamentos, con dos hendiduras a lo largo.[32]||
+|[[Chanarach]]|[[División]] y [[Abrasión]]|[[Chanarach]]|[[Chamanes de la piedra]] [[Gearil-hija-Gearil]] [[Elid-hija-Zeenid]]|Media-larga y delgada, con una sola hendidura a lo largo hasta la punta. La zona justo por encima de la empuñadura está muy ornamentada.[53][54]||
+|[[Vedel]]|[[Abrasión]] y [[Progresión]]|[[Vedel]]|[[Chamanes de la piedra]] [[Dulo-hijo-Tudla]]|Una espada estrecha de casi dos metros de largo, con una guarda transversal curva. [9]||
+|[[Pralla]]|[[Progresión]] e [[Iluminación]]|[[Pralla]]|[[Chamanes de la piedra]] [[Vambra-hija-Cielos]] mujer mayor desconocida[22]|Muy esbelta y curvada, con grandes acanaladuras ornamentales, incluyendo un pequeño agujero, cerca de la empuñadura.[55][54]||
+|[[Shalash]]|[[Iluminación]] y [[Transformación]]|[[Shalash]]|[[Chamanes de la piedra]] [[Moss-hijo-Farrier]]|Tiene patrones ondulados a lo largo de la espalda y un agujero redondo en el pomo.[56]||
+|[[Battar]]|[[Transformación]] y [[Transportación]]|[[Battar]]|[[Chamanes de la piedra]] [[Pozen-hijo-Nash]]|Forma ganchuda en el extremo, pero líneas fluidas en una curva arqueada.[9]||
+|[[Kalak]]|[[Transportación]] y [[Cohesión]]|[[Kalak]]|[[Chamanes de la piedra]] [[Sivi-hija-Sivi]]|Plana y ancha, con varios agujeros aproximadamente circulares a lo largo, con un ricasso alargado.[12] Ejemplos de obras de arte de este mundo a veces muestran estos agujeros como si contuvieran gemas. La punta de la espada es semicircular y la empuñadura está pensada para blandirla con ambas manos.[57][54]||
+|[[Talenel]]|[[Cohesión]] y [[Tensión]]|[[Talenel]]|[[Bordin]] Ylt Compañeros de Tazso-hijo-Clutio [[Rit-hija-Clutio]]|Larga, fundida y con forma de clavo.[58][59]|La espada con la que regresa Taln no es la misma que tiene después.[31]|
+|[[Ishar]]|[[Tensión]] y [[Adhesión]]|[[Ishar]]|[[Chamanes de la piedra]] [[Neturo-hijo-Vallano]]|Sinuosa y recubierta de glifos.[15][7]||
+|[[Kaladin Bendito por la Tormenta]]|[[Adhesión]] y [[Gravitación]]|Bendito por la Tormenta||Con forma de lanza, tiene ecos de su hoja esquirlada Radiante en el diseño.[6]||
 
 ## Curiosidades
-En *[[El camino de los reyes Prime\|El camino de los reyes Prime]]*, las hojas de Honor permitían a sus portadores localizar al resto de hojas de ellas. Esto ha sido eliminado desde entonces.
-Las hojas de Honor tienen cierta conciencia de sí mismas,  aunque carecen de una manifestación de spren y nunca se ha observado que hablen con la gente.
-## Notas del traductor
 
-
-## Notas
-
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
-
-
-
-https://es.coppermind.net/wiki/Hoja_de_Honor
+- En *[[El camino de los reyes Prime]]*, las hojas de Honor permitían a sus portadores localizar al resto de hojas de ellas.[60] Esto ha sido eliminado desde entonces.

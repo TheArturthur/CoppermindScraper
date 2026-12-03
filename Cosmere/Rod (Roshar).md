@@ -1,26 +1,29 @@
-|**Rod**|
+---
+url: "https://es.coppermind.net/wiki/Rod_(Roshar)"
+---
+|**Rod **||
 |-|-|
-|**[[Lopen's family\|Lopen's family]]**|
-|**Relatives**|[[Lopen\|Lopen]]|
-|**Died**|Ishi 1173, [[Battle of Narak\|Battle of Narak]]|
-|**Groups**|[[Bridge Four\|Bridge Four]], Kholin army|
-|**Nationality**|[[Herdazian\|Herdazian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**[[Familia de Lopen]] **||
+|**Parientes **|[[Lopen]]|
+|**Fallecido **|Ishi 1173, [[Batalla de Narak]][1]|
+|**Grupo **|[[Puente Cuatro]]🐱︎, Ejército de Kholin|
+|**Nacionalidad **|[[De Herdaz\|de Herdaz]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-For the character on [[Lumar\|Lumar]], see [[Rod (Lumar)\|Rod (Lumar)]].
-**Rod** is a member of [[Bridge Four\|Bridge Four]] in the [[House Kholin\|Kholin]] army on [[Roshar\|Roshar]].
+**Rod** es un miembro del [[Puente Cuatro]] en el ejército [[Casa Kholin\|Kholin]], en [[Roshar]].
 
-## Appearance and Personality
-He is one of Lopen's many [[Herdazian\|Herdazian]] cousins. He is beefy, with thick arms. He does not speak much [[Alethi\|Alethi]], but still comes across as jovial.
+## Apariencia y personalidad
 
-## History
-Rod and another cousin, [[Huio\|Huio]], joined the Bridge Four crew after its relocation to the [[Shattered Plains\|Kholin warcamp]]. It is unclear if Rod had been serving in another [[Highprince\|Highprince's]] army before joining Bridge Four. He was presumably among the cousins that had some difficulty carrying a bridge on their first training run.
-He was killed by the [[Parshendi\|Parshendi]] during the [[Battle of Narak\|Battle of Narak]].
-Although [[Kaladin\|Kaladin]] barely knew Rod, he felt a responsibility to protect him. Rod was one of the many people that Kaladin remembered while he was attempting to say the [[Immortal Words\|Fourth Ideal]] of the [[Windrunners\|Windrunners]].
-A significant portion of Lopen, Huio, and [[Punio\|Punio's]] stipends as Radiants go to Rod's family, in accordance with Herdazian cultural norms of caring for poorer cousins.
+Es uno de los muchos primos [[Herdaziano\|herdazianos]] de Lopen.[2] Es fornido, con brazos gruesos.[2] No habla mucho [[Alezi\|alezi]], pero aún así se muestra jovial.[1]
 
+## Historia
 
+Rod y otro primo, [[Huio]], se unieron a la cuadrilla del Puente Cuatro tras su traslado al [[Llanuras Quebradas\|Campamento de guerra de Kholin]].[2] No está claro si Rod había estado sirviendo en el ejército de otro [[Alto príncipe\|alto príncipe]] antes de unirse al Puente Cuatro. Es de suponer que formaba parte de los primos que tuvieron algunas dificultades para llevar un puente en su primera carrera de entrenamiento.[3]
 
-https://coppermind.net/wiki/Rod_(Roshar)
+Fue asesinado por los [[Parshendi\|parshendi]] durante la [[Batalla de Narak\|batalla de Narak]].[1]
+
+Aunque [[Kaladin]] apenas conocía a Rod, sentía la responsabilidad de protegerlo. Rod fue una de las muchas personas que Kaladin recordó mientras intentaba decir el [[Palabras Inmortales\|Cuarto Ideal]] de los [[Corredores del Viento]].[4]
+
+Una parte significativa de los estipendios de Lopen, Huio y [[Punio]] como radiantes se destina a la familia de Rod, de acuerdo con las normas culturales herdazianas de cuidar a los primos más pobres.[5]

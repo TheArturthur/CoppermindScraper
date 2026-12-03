@@ -1,16 +1,16 @@
-|**Maare**|
+---
+url: "https://es.coppermind.net/wiki/Maare"
+---
+|**Maare **||
 |-|-|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Skills**|Weaving, sewing|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Capacidades **|[[Elantrino]]|
+|**Habilidades **|Tejer, coser|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (book)\|Elantris]]*|
 
-**Maare** is an [[Elantrian\|Elantrian]] on [[Sel\|Sel]].
-She is a housewife before the [[Reod\|Reod]] took her. Initially she claims not to have any useful skills but [[Raoden\|Raoden]] finds she can weave, amongst other things. She eventually makes costumes out of the fabric [[Sarene\|Sarene]] delivers. She also outfits Sarene when she herself is sent to Elantris.
+**Maare** es una [[Elantrino\|elantrina]] de [[Sel]].
 
-
-
-https://coppermind.net/wiki/Maare
+Era ama de casa antes de que el Reod la tomara.[1] Al principio dice no tener ninguna habilidad útil, pero [[Raoden]] descubre que sabe tejer, entre otras cosas. Con el tiempo, confecciona trajes con la tela que le entrega [[Sarene]].[2] También viste a Sarene cuando la envían a Elantris.[3]

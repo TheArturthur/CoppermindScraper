@@ -1,11 +1,11 @@
-|**Bayala**|
+---
+url: "https://es.coppermind.net/wiki/Bayala"
+---
+|**Bayala **||
 |-|-|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Bayala** is a historical nation on [[Roshar\|Roshar]] in the [[Era of Solitude\|Era of Solitude]]. It could be a predecessor of [[Tu Bayla\|Tu Bayla]], given the similarity of Bayla and Bayala.
-[[Hessi\|Hessi's]] *[[Mythica\|Mythica]]* attributes the collapse of the dynasty in 480 to the influence of the [[Unmade\|Unmade]] [[Ashertmarn\|Ashertmarn]] on the court, who caused great debauchery.
+**Bayala** es una nación histórica de [[Roshar]] en la [[Era de la Soledad]].[1] Podría ser predecesora de [[Tu Bayla]], dada la similitud de Bayla y Bayala.[2]
 
-
-
-https://coppermind.net/wiki/Bayala
+La *[[Mítica]]* de [[Hessi]] atribuye el colapso de la dinastía en el 480 a la influencia del [[Deshecho]] [[Ashertmarn]] en la corte, que causó una gran corrupción.[1]

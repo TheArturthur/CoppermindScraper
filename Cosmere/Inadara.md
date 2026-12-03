@@ -1,55 +1,49 @@
-|**Inadara**|
+---
+url: "https://es.coppermind.net/wiki/Inadara"
+---
+|**Inadara **||
 |-|-|
-|**Profession**|Scholar|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Erudito|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“* You should not dismiss one of my theories so quickly.*”
-\- Inadara to Shallan[1]
+>“*No deberías descartar tan rápidamente mis teorías.  *”
+>\- Inadara a Shallan[1]
 
+**Inadara** es una erudita y escriba en [[Roshar]] que sirve a la [[Casa Kholin\|casa Kholin]] durante la [[Guerra de la Venganza]] [[Alezi\|alezi]] y al comienzo de la [[Verdadera Desolación]].[2][3]
 
-**Inadara** is a scholar and scribe on [[Roshar\|Roshar]] who serves [[House Kholin\|House Kholin]] during the [[Alethi\|Alethi]] [[War of Reckoning\|War of Reckoning]] and the beginning of the [[True Desolation\|True Desolation]].
+## Apariencia y personalidad
 
-## Contents
+Inadara es una mujer ancianna [[Ojos claros\|ojos claros]]; [[Shallan]] la describe como marchita, recordando a los [[Fervoroso\|fervorosos]] de su padre.[3] Tiene el pelo corto y canoso y es excepcionalmente delgada.[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Es bastante severa y muy arraigada en sus costumbres, pareciendo generalmente insatisfecha por naturaleza. Puede ser autoritaria y está acostumbrada a mandar; incluso cuando no dirige un proyecto impone sus propias ideas.[1] Aunque puede ser seca, en general es muy profesional y conoce bien las costumbres de la nobleza alezi.[2]
 
-3. [[#Battle of Narak]] 
-3. [[#Urithiru]] 
+Se acerca a las cosas que no entiende, como los [[Spren\|spren]] sapientes y los [[Caballeros Radiantes]], con una combinación de recelo y curiosidad.[1][4] Durante el advenimiento de la Verdadera Desolación, se da cuenta de que el mundo que conocía ha cambiado radicalmente; esto hace que se cuestione a sí misma más a menudo.[5] Suele ser imperturbable, pero algunos de los acontecimientos extraordinarios que ocurren la desbordan.[4]
 
+## Atributos y habilidades
 
-4 Notes. [[#Notes]] 
+[[Adolin]] considera a Inadara una de las escribas más inteligentes, leales y dignas de confianza que sirven a la [[Casa Kholin\|casa Kholin]]. Sabe escribir en [[Escritura femenina\|escritura femenina]] y tiene experiencia en el uso de [[Vinculacañas\|vinculacañas]].[2] Muestra importantes conocimientos sobre diversos temas, como estrategia militar, cartografía y arquitectura.[1][3] Es resolutiva y capaz de dirigir eficazmente equipos de eruditos o exploradores.[1]
 
+Se desconoce su [[Dahn\|dahn]] exacto, pero presumiblemente es una de las eruditas de más alto rango de la casa Kholin aparte de [[Navani]]; es llevada en un palanquín durante una reunión con los [[Cantores\|cantores]].[2]
 
-## Appearance and Personality
-Inadara is an elderly [[Lighteyes\|lighteyed]] woman; [[Shallan\|Shallan]] describes her as wizened, reminiscent of her father's [[Ardent\|ardents]]. She has short gray hair and is exceptionally thin.
-She is rather severe and very set in her ways, and usually seems displeased by default. She can be overbearing and is accustomed to being in charge; even when she is not leading a project she pushes her own ideas. Although she can be terse, she is generally very professional and well-versed in the customs of the Alethi nobility.
-She approaches things she does not understand, such as sapient [[Spren\|spren]] and [[Knights Radiant\|Knights Radiant]], with a combination of suspicion and curiosity. During the advent of the True Desolation, she realizes that the world she knew has fundamentally changed; this causes her to question herself more often. She is usually unflappable, but some of the extraordinary events that occur overwhelm her.
+## Historia
 
-## Attributes and Abilities
-[[Adolin\|Adolin]] considers Inadara to be one of the most intelligent, loyal, and trustworthy scribes that serve [[House Kholin\|House Kholin]]. She is able to write in the [[Women's script\|women's script]] and is experienced in the use of [[Spanreed\|spanreeds]]. She displays significant knowledge on a variety of subjects, including military strategy, cartography, and architecture. She is decisive and able to effectively lead teams of scholars or scouts.
-Her precise [[Dahn\|dahn]] is unknown, but she is presumably one of House Kholin's highest ranking scholars other than [[Navani\|Navani]]; she is carried on a palanquin during a meeting with the [[Singer\|singers]].
+Poco se sabe de la vida de Inadara antes de la Guerra de la Venganza. Parecía haberse hecho un nombre durante su juventud; en la época de la [[Batalla de Narak]], era una erudita muy conocida y respetada.[1]
 
-## History
-Little is known about Inadara's life before the War of Reckoning. She appeared to have made a name for herself during her youth; by the time of the [[Battle of Narak\|Battle of Narak]], she was a well-known and well-respected scholar.
-Inadara accompanied [[Adolin\|Adolin]] when he posed as [[Dalinar\|Dalinar]] and parleyed with [[Eshonai\|Eshonai]] seeking a truce to end the War of Reckoning. She used a spanreed to relay the entire conversation to Navani and Dalinar so that they could provide their opinions on what Adolin should say next. Inadara received the responses and whispered their advice to Adolin.
+Inadara acompañó a [[Adolin]] cuando se hizo pasar por [[Dalinar]] y parlamentó con [[Eshonai]] en busca de una tregua que pusiera fin a la Guerra de la Venganza. Utilizó una vinculacañas para retransmitir toda la conversación a Navani y Dalinar para que pudiesen dar su opinión sobre lo que Adolin debía decir a continuación. Inadara recibió las respuestas y susurró sus consejos a Adolin.[2]
 
-### Battle of Narak
-During the [[Battle of Narak\|Battle of Narak]], she was assigned to work with [[Shallan\|Shallan]] on finding and discovering the [[Oathgate\|Oathgate]], and took it upon herself to command [[Lyn\|Lyn]] and the other scouts assisting them. She also wanted to study [[Pattern\|Pattern]], although she was influenced by [[Vorin\|Vorin]] mythology and suggested that he could be a [[Voidbringer\|Voidbringer]]. Pattern took offense and insulted her in return; she was taken aback, and left to join the other scholars (including [[Velat\|Velat]] and [[Isasik Shulin\|Isasik Shulin]]) to discuss the map of the Plains. She eventually decided to send her entire group onto the large [[Narak\|Narak]] plateau, hoping to find more information there while protecting any children or elderly, per Dalinar's orders. When Shallan diverted the team to what she believed to be the Oathgate platform instead, Inadara was initially dismissive, incorrectly assuming that a location of such strategic importance wouldn't be so visible.
+### Batalla de Narak
 
->“*How... how are you doing this, Brightness?*”
-\-Inadara, observing Shallan's Surgebinding[4]
+Durante la [[Batalla de Narak]], fue asignada para trabajar con [[Shallan]] en la búsqueda y descubrimiento de la [[Puerta Jurada]], y se encargó de comandar a [[Lyn]] y a los demás exploradores que las ayudaban. También quería estudiar a [[Patrón]], aunque estaba influenciada por la mitología [[Vorin\|vorin]] y sugirió que podría ser un [[Portador del Vacío]]. Patrón se ofendió y la insultó a su vez; ella quedó desconcertada y se marchó para reunirse con los demás eruditos (entre ellos [[Velat]] e [[Isasik Shulin]]) para discutir el mapa de las Llanuras. Finalmente decidió enviar a todo su grupo a la gran meseta de [[Narak]], con la esperanza de encontrar más información allí mientras protegía a cualquier niño o anciano, siguiendo las órdenes de Dalinar.[1] Cuando Shallan desvió al equipo a lo que ella creía que era la plataforma de la Puerta Jurada, Inadara se mostró inicialmente reticente, suponiendo erróneamente que un lugar de tanta importancia estratégica no sería tan visible.[6]
 
-Inadara was one of the first people to enter the Oathgate control chamber after Shallan and [[Renarin\|Renarin]] found and opened it. Inadara and her team of scholars were amazed by the chamber and immediately started studying the large mural in the floor that depicted [[Urithiru\|Urithiru]] and the [[Knights Radiant\|Knights Radiant]]. Inadara seemed shocked, observing the chamber in awe and admitting that she no longer knew what was correct and what was wrong. She could not make sense of the inscriptions in the chamber, although she identified the language as the [[Dawnchant\|Dawnchant]]. Inadara was one of the first people to notice Renarin's growing distress as he had a vision in the chamber. However, she was distressed herself by what was happening around her, including Shallan revealing herself to be a [[Surgebinder\|Surgebinder]]. By the time Shallan used the Oathgate to transport everyone to Urithiru, Inadara was utterly overwhelmed.
+>“*¿Cómo... cómo estás haciendo esto, brillante?*”
+>\- Inadara, observando la Potenciación de Shallan[4]
+
+Inadara fue una de las primeras personas en entrar en la cámara de control de la Puerta Jurada después de que Shallan y [[Renarin]] la encontrasen y abriesen. Inadara y su equipo de eruditos quedaron maravillados por la cámara e inmediatamente empezaron a estudiar el gran mural del suelo que representaba a [[Urithiru]] y los [[Caballeros Radiantes]]. Inadara parecía conmocionada, observando la cámara con asombro y admitiendo que ya no sabía lo que era correcto y lo que no.[5] No pudo dar sentido a las inscripciones de la cámara, aunque identificó la lengua como el [[Canto del alba\|canto del alba]].[7] Inadara fue una de las primeras personas en darse cuenta de la creciente angustia de Renarin cuando tuvo una visión en la cámara.[7] Sin embargo, ella misma estaba angustiada por lo que ocurría a su alrededor, incluida la revelación de Shallan de que era una [[Potenciador\|Potenciadora]]. Para cuando Shallan utilizó la Puerta Jurada para transportar a todos a Urithiru, Inadara estaba completamente abrumada.[4]
 
 ### Urithiru
-In Urithiru, Inadara regrouped and resumed her scholarly duties in service of Navani and the [[Coalition of monarchs\|coalition of monarchs]]. She led one of the teams investigating the tower's architecture and systems. Her report, which she presented at one of the regular meetings of coalition scholars, included findings on the tower's defensive constructions, air filtration, and wells, along with observations about clusters of oddly shaped rooms and murals with depictions of unusual creatures.
 
-
-
-https://coppermind.net/wiki/Inadara
+En Urithiru, Inadara se reagrupó y reanudó sus tareas eruditas al servicio de Navani y de la [[Coalición de monarcas\|coalición de monarcas]]. Dirigió uno de los equipos que investigaron la arquitectura y los sistemas de la torre. Su informe, que presentó en una de las reuniones periódicas de los eruditos de la coalición, incluía hallazgos sobre las construcciones defensivas de la torre, la filtración de aire y los pozos, junto con observaciones sobre grupos de habitaciones de formas extrañas y murales con representaciones de criaturas insólitas.[3]

@@ -1,7 +1,9 @@
-*Esta página de  enumera artículos que tienen títulos similares.  Si un enlace interno te ha traído hasta aquí, por favor, modifica el enlace para que lleve a la página deseada.*
+---
+url: "https://es.coppermind.net/wiki/Pináculo"
+---
+*Esta página de desambiguación enumera artículos que tienen títulos similares. 
+ Si un enlace interno te ha traído hasta aquí, por favor, modifica el enlace para que lleve a la página deseada.*
 
-[[Pin%C3%A1culo (Roshar)\|Pináculo (Roshar)]] es el palacio de Elhokar en [[Las Llanuras Quebradas\|las Llanuras Quebradas]] en [[Roshar\|Roshar]]
-[[Pin%C3%A1culo (Scadrial)\|Pináculo (Scadrial)]] es el nombre que reciben los [[Ferrin\|ferrin]] de [[Electro\|electro]]
+- [[Pináculo (Roshar)]] es el palacio de Elhokar en [[Las Llanuras Quebradas\|las Llanuras Quebradas]] en [[Roshar]]
 
-
-https://es.coppermind.net/wiki/Pin%C3%A1culo
+- Pináculo (Scadrial) es el nombre que reciben los [[Ferrin\|ferrin]] de [[Electro\|electro]]

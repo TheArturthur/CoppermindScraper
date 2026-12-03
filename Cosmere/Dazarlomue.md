@@ -1,11 +1,9 @@
-|**Dazarlomue**|
+---
+url: "https://es.coppermind.net/wiki/Dazarlomue"
+---
+|**Dazarlomue **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Dazarlomue** is a city in the northwestern [[Elendel Basin\|Elendel Basin]]. It is west of [[Alendel\|Alendel]] and south of [[Tathingdwel\|Tathingdwel]].
-
-
-
-https://coppermind.net/wiki/Dazarlomue
+**Dazarlomue** es una ciudad del noroeste de la [[Cuenca de Elendel]].[1] Está al oeste de [[Alendel]] y al sur de [[Tathingdwel]].

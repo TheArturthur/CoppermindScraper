@@ -1,17 +1,18 @@
-|**Deedanor**|
+---
+url: "https://es.coppermind.net/wiki/Deedanor"
+---
+|**Deedanor **||
 |-|-|
-|**Died**|[[Siege of Kholinar\|Siege of Kholinar]]|
-|**Titles**|Captain|
-|**Groups**|[[Kholinar Wall Guard\|Kholinar Wall Guard]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|[[Asedio a Kholinar]][1]|
+|**Títulos **|Capitán|
+|**Grupo **|[[Guardia de la Muralla de Kholinar]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-Captain **Deedanor** is an [[Alethi\|Alethi]] man who is the platoon leader of the Seventh Platoon of the [[Kholinar Wall Guard\|Kholinar Wall Guard]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-Deedanor's second in command was Lieutenant [[Noromin\|Noromin]], who commanded the platoon in the event of Deedanor's absence.
-Deedanor was sitting at the dinner table when [[Kaladin\|Kaladin]] began questioning Highmarshal [[Vivenna\|Azure]] on her identity and past. He stared at Kaladin slack-jawed at the boldness of his questions. When an attack on the wall by the [[Fused\|Fused]] interrupted them, Deedanor went up to the wall with the rest of the platoon. One of the Fused pinned Deedanor to the wall's battlements with her lance and then lifted him and tossed him off the wall. Deedanor screamed as he fell and died upon hitting the ground. Kaladin considered using his [[Surgebinding\|Surgebinding]] to save him, but he decided that it was not worth the risk and instead began organizing the platoon's defense.
+El Capitán **Deedanor** es un hombre [[Alezi\|alezi]] que lidera el pelotón de la Séptima Compañía de la [[Guardia de la Muralla de Kholinar]] en [[Roshar]] durante la [[Era de la Soledad]].[1]
 
+El segundo al mando de Deedanor era el teniente [[Noromin]], quien comandaba la compañía en caso de ausencia de Deedanor.[2]
 
-
-https://coppermind.net/wiki/Deedanor
+Deedanor estaba sentado en la mesa de la cena cuando [[Kaladin]] empezó a interrogar a la  alta mariscal [[Vivenna\|Celeste]] sobre su identidad y su pasado.[3] Permaneció mirando a Kaladin, con la mandíbula caída por el atrevimiento de sus preguntas. Cuando un ataque de los [[Fusionado\|Fusionados]] interrumpió la conversación, Deedanor subió a la muralla con el resto de la sección.[1] Uno de los Fusionados clavó con su lanza a Deedanor en las almenas de al muralla y luego lo levantó y lo arrojó al exterior. Deedanor gritó mientras caía y murió al golpear el suelo. Kaladin consideró usar su [[Potenciación\|potenciación]] para salvarlo, pero decidió que no valía la pena el riesgo y en su lugar comenzó a organizar la defensa de la sección.

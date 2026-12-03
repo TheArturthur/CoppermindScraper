@@ -1,11 +1,12 @@
-|**Cambri**|
+---
+url: "https://es.coppermind.net/wiki/Cambri"
+---
+|**Cambri **||
 |-|-|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|**Universo **|[[Citoverso]]|
 
-**Cambri** is the supposed homeworld of the [[Taynix\|taynix]]. Due to [[Superiority\|Superiority]] propaganda regarding this species, it is unclear if this is true.
-According to the Superiority, the taynix escaped Cambri on early trading vessels, and are considered an invasive species on many planets. However, it is possible the taynix [[Cytonics\|cytonically]] teleported to other locations, and this story is a cover for that fact.
-The [[Cambric\|cambric]]--one of the five species that head the government in the Superiority--may be from Cambri, due to the similarities in their names.
+**Cambri** es el supuesto mundo natal de los [[Taynix\|taynix]]. Debido a la propaganda de la [[Supremacía]] respecto a esta especie, no está claro si esto es cierto.[1]
 
+Según la Supremacía, los taynix escaparon de Cambri en las primeras naves comerciales, y se consideran una especie invasora en muchos planetas. Sin embargo, es posible que los taynix [[Citónica (habilidad)\|citónicos]] se teletransportaran a otros lugares, y que esta historia sea una tapadera para lo que pasó.[1]
 
-
-https://coppermind.net/wiki/Cambri
+Los [[Cambriano\|cambrianos]] (una de las cinco especies que encabezan el gobierno en la Supremacía) pueden ser de Cambri, debido a las similitudes en sus nombres.[2]

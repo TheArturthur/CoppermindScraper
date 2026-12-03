@@ -1,66 +1,64 @@
-|**Goradel**|
+---
+url: "https://es.coppermind.net/wiki/Goradel"
+---
+|**Goradel **||
 |-|-|
-|**Family**|
-|**Descendants**|[[Claude Aradel\|Claude Aradel]]|
-|**Died**|1025 [[Final Empire\|FE]]|
-|**Groups**|Venture army|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Familia **||
+|**Descendientes **|[[Claude Aradel]][1]|
+|**Fallecido **|1025 [[Imperio Final\|IF]]|
+|**Grupo **|Ejército de Venture|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**Goradel** was a [[Skaa\|skaa]] on [[Scadrial\|Scadrial]]. He was in the [[Lord Ruler\|Lord Ruler's]] army but joined the [[Skaa rebellion\|skaa rebellion]] on the night of the [[Collapse\|Collapse]]. He became captain under [[Elend Venture\|Elend Venture]] and was head of [[Sazed\|Sazed's]] and [[Spook\|Spook's]] guard during the [[Coup of Urteau\|Coup of Urteau]]. [[Marsh\|Marsh]] killed him while he was carrying [[Spook's note\|Spook's note]] to Vin.
+**Goradel** era un [[Skaa\|skaa]] en [[Scadrial]]. Estaba en el ejército del [[Lord Legislador\|lord Legislador]], pero se unió a la [[Revuelta skaa\|revuelta skaa]] en la noche del [[Colapso]].[2] Se convirtió en capitán a las órdenes de [[Elend Venture]] y fue jefe de la guardia de [[Sazed]] y [[Fantasma]] durante el [[Golpe de Urteau]].[3] [[Marsh]] lo mató mientras llevaba la nota de [[Fantasma]] a Vin.[4][5]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+Goradel es un hombre joven y de aspecto agradable. Tiene la mandíbula cuadrada y es ligeramente calvo.[6]
 
-2. [[#Early life]] 
-2. [[#Guard at Kredik Shaw]] 
-2. [[#Siege of Luthadel]] 
-2. [[#Coup of Urteau]] 
-2. [[#Messenger]] 
+Es orgulloso y se siente culpable por haberse unido al lord Legislador, pero pensó que era necesario para sobrevivir.[7][4]
 
+El hombre suele estar de buen humor, aunque podría ponerse tenso tras pasar más tiempo en [[Urteau]].[8]
 
-3 Quotes. [[#Quotes]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Según [[Fantasma]], Goradel podría pasar desapercibido fácilmente por su franqueza y sus modales corteses, pero es decidido, digno de confianza y alguien con quien se puede contar.[4] No le gusta la idea de ser sacrificado, pero no deja que eso impida su dedicación.[9]
 
+## Historia
 
-## Appearance and Personality
-Goradel is a young, fair looking man. He has a square jaw and is slightly bald.
-He is proud and felt guilty about joining the Lord Ruler, but thought it was necessary in order to survive.
-The man usually is in a good temper, although he could get tense after spending more time in [[Urteau\|Urteau]].
-According to [[Spook\|Spook]] Goradel could be easily overlooked with his directness and courtly manners, but he is determined, trustworthy and someone to count on. He doesn't like the idea of being sacrificial, but won't let that hinder his dedication.
+### Vida temprana
 
-## History
-### Early life
-Goradel grew up with his family in Luthadel, but they worked on the fields outside the city. When he couldn't endure the hopelessness of that work any longer, Goradel joined the [[Lord Ruler\|Lord Ruler's]] army and was disowned by his family.
+Goradel creció con su familia en Luthadel, pero trabajaban en los campos de las afueras de la ciudad. Cuando no pudo soportar por más tiempo la desesperación de ese trabajo, Goradel se unió al ejército del lord Legislador y fue repudiado por su familia.[10]
 
-### Guard at Kredik Shaw
-When [[Vin\|Vin]] infiltrated [[Kredik Shaw\|Kredik Shaw]] on the night of the [[Collapse\|Collapse]] Goradel was on guard outside. Vin could easily have killed him and the other guards, but convinced them to join the rebellion. Goradel was the first of them to rip off his insignia and leave Kredik Shaw.
-Somehow Goradel managed to find [[Dockson\|Dockson]] in the chaos of the Collapse, and tells him that Vin is captured by an [[Inquisitor\|Inquisitor]]. Then [[Elend Venture\|Elend Venture]] is brought in, and he and Goradel team up to break Vin out of Kredik Shaw.
-Goradel leads Elend and five of the latter's soldiers into the dungeons of Kredik Shaw, where they encounter Vin and [[Sazed\|Sazed]] who have already broken free but are surrounded by at least twenty enemy guards. Goradel, Elend and his soldiers start attacking the guards to distract them from Vin and Sazed, but Vin finds a last flagon with [[Allomancy\|metals]] and deals with the guards in a matter of seconds.
+### Guardia en Kredik Shaw
 
-### Siege of Luthadel
-During the [[Siege of Luthadel\|Siege of Luthadel]] Goradel was part of the scout squad for undermining activities in Elend's army. He voluntarily answered Elend's call to help keeping the skaa in [[Luthadel\|Luthadel]] warm. He comes to report to Elend and [[Demoux\|Demoux]] that all of the furniture in abandoned houses is already removed, but that most roofs and inner walls of these buildings are also constructed of wood and can be demolished to burn.
+Cuando [[Vin]] se infiltró en [[Kredik Shaw]] la noche del [[Colapso]] Goradel estaba de guardia en el exterior. Ella podría haberlo matado fácilmente tanto a él como a los demás guardias, pero los convenció para que se unieran a la rebelión. Goradel fue el primero de ellos en arrancarse la insignia y abandonar Kredik Shaw.[7]
 
-### Coup of Urteau
-Meanwhile Goradel was promoted to captain by [[Ham\|Ham]]. He was head and spokesman of the guard that accompanied Sazed, [[Breeze\|Breeze]] and [[Allrianne\|Allrianne]] during their journey to [[Urteau\|Urteau]] and the [[Coup of Urteau\|Coup of Urteau]]. He and his men were responsible for keeping a watch over Sazed, ambassador of the [[New Empire\|New Empire]], guarding their headquarters at the Lord Ruler's storage cavern in Urteau, and make sure that [[Beldre\|Beldre]] wouldn't escape. Whenever possible Goradel kept watch over Sazed personally. After spending more time in Urteau Goradel tended to primarily look to [[Spook\|Spook]] for commands instead of Sazed.
+De algún modo, Goradel consiguió encontrar a [[Dockson]] en el caos del Colapso, y le dice que Vin ha sido capturada por un [[Inquisidor]]. Entonces llega [[Elend Venture]], y él y Goradel se unen para sacar a Vin de Kredik Shaw.[2]
 
-### Messenger
-When Spook woke up for the first time after the Coup of Urteau, he told his visitors that he urgently needed to send a message to Vin. Breeze replied [[Brass\|Soothing]] that he should rest, but Goradel offered to deliver the message himself because Vin once spared his life, and thus is willing to risk his life for her. He departed with [[Spook's note\|Spook's note]], which warned her that [[Ruin\|Ruin]] was able to manipulate people who had metal inside of their body.
-Somewhere on his way to Vin, the latter being on her way to [[Luthadel\|Luthadel]], Goradel was approached by [[Inquisitor\|Inquisitor]] [[Marsh\|Marsh]] who attacked Goradel and his horse. Goradel was already worn out from making his way through the ash, but was still able to offer quite some resistance to Marsh. After failing to pull out the Inquisitor's back spike, he attempted to cut Marsh sinews with a knife he had hidden in one of his boots, but received a fatal kick in the chest upon which Marsh killed him with an axe.
+Goradel conduce a Elend y a cinco soldados de éste a las mazmorras de Kredik Shaw, donde se encuentran con Vin y [[Sazed]], que ya se han liberado pero están rodeados por al menos veinte guardias enemigos. Goradel, Elend y sus soldados comienzan a atacar a los guardias para distraerlos de Vin y Sazed, pero ella encuentra un último frasco con [[Alomancia\|metales]] y se encarga de los guardias en cuestión de segundos.[2]
 
-## Quotes
->“*I don’t feel very expendable.*”
-\-Goradel to Sazed on being captured in Urteau[9]
+### Asedio de Luthadel
 
+Durante el [[Asedio de Luthadel]] Goradel formó parte del escuadrón de exploradores para las actividades de socavación del ejército de Elend. Respondió voluntariamente a la llamada de Elend para ayudar a mantener calientes a los skaa en [[Luthadel]]. Viene a informar a Elend y a [[Demoux]] de que ya se han retirado todos los muebles de las casas abandonadas, pero que la mayoría de los tejados y las paredes interiores de estos edificios también están construidos de madera y se pueden demoler para quemarlos.[6]
 
-## Trivia
-Goradel is based on Richard Gordon, a friend of [[Brandon\|Brandon's]].
-[[Claude Aradel\|Claude Aradel]] is a descendant of Goradel.
+### Golpe de Urteau
 
+Mientras tanto, Goradel fue ascendido a capitán por [[Ham]].[10] Fue jefe y portavoz de la guardia que acompañó a Sazed, [[Brisa]] y [[Allrianne]] durante su viaje a [[Urteau]] y el [[Golpe de Urteau]].[9] Él y sus hombres se encargaron de custodiar a Sazed, embajador del [[Nuevo Imperio]], de vigilar su cuartel general en la caverna de almacenamiento del lord Legislador en Urteau, y de asegurarse de que [[Beldre]] no escapara.[9]{{book ref|mb3|49} Siempre que era posible, Goradel custodiaba personalmente a Sazed.[11] Después de pasar más tiempo en Urteau, Goradel tendía a buscar principalmente a [[Fantasma]] para que le diera órdenes en lugar de a Sazed.[12]
 
-https://coppermind.net/wiki/Goradel
+### Mensajero
+
+Cuando Fantasma despertó por primera vez tras el Golpe de Urteau, dijo a sus visitas que necesitaba enviar urgentemente un mensaje a Vin. Brisa respondió [[Latón\|aplacándole]] y diciendole que debía descansar, pero Goradel se ofreció a entregar el mensaje él mismo porque Vin le perdonó la vida una vez, y por eso está dispuesto a arriesgar la suya por ella.[4] Partió con la nota de [[Fantasma]], que le advertía de que [[Ruina]] era capaz de manipular a la gente que tenía metal dentro de su cuerpo.[5]
+
+En algún lugar de su camino hacia Vin, estando ella de camino a [[Luthadel]][13], Goradel fue abordado por el [[Inquisidor]] [[Marsh]] que atacó a Goradel y a su caballo. Goradel ya estaba agotado de abrirse paso entre la ceniza, pero aún pudo ofrecer bastante resistencia a Marsh. Tras fracasar en su intento de arrancar el clavo de la espalda del Inquisidor, intentó cortar los tendones de Marsh con un cuchillo que llevaba escondido en una de sus botas, pero recibió una patada mortal en el pecho, tras la cual Marsh lo mató con un hacha. [5][note 1]
+
+## Citas
+
+>“*No me siento muy sacrificable. *”
+>\- Goradel a Sazed sobre ser capturados en Urteau[9]
+
+## Curiosidades
+
+- Goradel se basa en Richard Gordon, un amigo de [[Brandon]].
+
+- [[Claude Aradel]] es un descendiente de Goradel.[1]

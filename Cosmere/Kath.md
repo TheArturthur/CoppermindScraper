@@ -1,21 +1,25 @@
-|**Kath**|
+---
+url: "https://es.coppermind.net/wiki/Kath"
+---
+|**Kath **||
 |-|-|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Kath** is the governess of [[Maxillium Ladrian\|Maxillium]] and [[Tindwyl Ladrian\|Tindwyl Ladrian]] on [[Scadrial\|Scadrial]].
+**Kath** es la niñera de [[Maxillium Ladrian\|Maxillium]] y [[Tindwyl Ladrian]] en [[Scadrial]].[1]
 
-## History
-When [[Waxillium\|Waxillium]] and his family left after the bill. Max wanted to fly with his dad over [[Elendel\|Elendel]], so Waxillium asked Kath to give him the harness with which he can by strap Max to his back.
-Max's fascination with heights makes Kath uncomfortable.
-When Wax and [[Steris\|Steris]] went together to the Ladrian Mansion to do experiments on [[Trellium\|trellium]], they decided to leave Max with Kath, as it’s not safe for him to be near them while they're experimenting with trellium, and Max's history tutor was coming anyway.
-While Wax was trying to stop the bomb and Steris was trying to prepare the city for the coming threat, Steris decided that it's safer to send Max and Tindwyl with Kath to her father's estate to the south of Elendel.
-After Wax goes out of the hospital after the explosion, Kath brings Max and Tindwyl from [[Jackstom Harms\|Jackstom Harms's]] estate.
-Steris wished them to have been late.
-Kath gave Steris the letter the [[Varlance\|Governor]] sent her, where he asked her to become Elendel's Disaster Preparations Officer.
+## Historia
 
+Cuando [[Waxillium]] y su familia salen tras el proyecto de ley, Max quería volar con su padre sobre [[Elendel]], así que Waxillium le pidió a Kath que le diese el arnés con el que sujetar a Max a su espalda.[2]
 
+La fascinación de Max por las alturas hace que Kath se sienta incómoda.[3]
 
-https://coppermind.net/wiki/Kath
+Cuando Wax y [[Steris]] fueron juntos a la mansión Ladrian para experimentar con el [[Trellium\|trellium]], decidieron dejar a Max con Kath, ya que no era seguro para él estar cerca de ellos mientras experimentaban con trellium, y el tutor de historia de Max iba a venir de todos modos.[4]
+
+Mientras Wax intentaba detener la bomba y Steris trataba de preparar la ciudad para la amenaza que se avecinaba, ella decidió que era más seguro enviar a Max y Tindwyl con Kath a la finca de su padre al sur de Elendel.[5]
+
+Después de que Wax sale del hospital tras la explosión, Kath trae a Max y a Tindwyl de la finca de [[Jackstom Harms]]. Steris deseaba que hubieran llegado tarde.[6]
+
+Kath entregó a Steris la carta que el [[Varlance\|gobernador]] le enviaba, donde le pedía convertirse en la responsable de preparativos para desastres.[6]

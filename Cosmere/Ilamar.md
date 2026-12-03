@@ -1,23 +1,26 @@
-|**Ilamar**|
+---
+url: "https://es.coppermind.net/wiki/Ilamar"
+---
+|**Ilamar **||
 |-|-|
-|**Died**|Tanatashev 1173, [[Battle of the Tower\|Battle of the Tower]]|
-|**Titles**|Cavalrylord in Kholin army|
-|**Groups**|Kholin army|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Tanatashev 1173, [[Batalla de la Torre]][1]|
+|**Títulos **|Jefe de caballería en Ejército de Kholin|
+|**Grupo **|Ejército de Kholin|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Ilamar** is the cavalrylord for [[Highprince\|Highprince]] [[Dalinar Kholin\|Dalinar Kholin's]] army on [[Roshar\|Roshar]].
+**Ilamar** es el jefe de caballería del [[Alto príncipe\|alto príncipe]] [[Dalinar Kholin]] en [[Roshar]].[2]
 
-## Appearance and Personality
-Ilamar is a [[Lighteyed\|lighteyed]] [[Alethi\|Alethi]] man; however, the red patches in his otherwise dark hair and his long red moustache imply some [[Veden\|Veden]] or [[Unkalaki\|Unkalaki]] heritage as well. He has a squat and compact frame. [[Dalinar Kholin\|Dalinar Kholin]] considers him both a good soldier and a good friend.
+## Apariencia y personalidad
 
-## History
-Around 1145, in [[Gavilar Kholin\|Gavilar Kholin's]] decisive battle against [[Highprince\|Highprince]] [[Kalanor\|Kalanor]], Ilamar and his group of fifty cavalrymen fought armed with hooks and ropes for attacking enemy [[Shardbearer\|Shardbearers]].
-In 1173, Ilamar continued to lead the cavalry during the [[War of Reckoning\|War of Reckoning]]. He notified Dalinar that the cavalry was ready to head onto the [[Shattered Plains\|Shattered Plains]] in pursuit of a [[Gemheart\|gemheart]], but [[Torol Sadeas\|Torol Sadeas]] delayed the excursion, demanding to enter the Kholin warcamp to investigate an assassination attempt on the [[Elhokar Kholin\|king]]. Once at the location of the gemheart, Ilamar waited for Dalinar and [[Adolin\|Adolin]] to clear a plateau of [[Parshendi\|Parshendi]] before he led the cavalry across on bridges.
-Dalinar conferred with Ilamar and [[Teleb\|Teleb]] on the battlefield about a month later before assaulting the [[Tower (Roshar)\|Tower]]. Ilamar died during the [[Battle of the Tower\|Battle of the Tower]] along with [[Havar\|Havar]], [[Perethom\|Perethom]], and six thousand more members of Kholin army.
+Ilamar es un hombre [[Ojos claros\|ojos claros]] [[Alezi\|alezi]]; sin embargo, las manchas rojas en su pelo oscuro y su largo bigote rojo implican también cierta herencia [[Veden]] o [[Unkalaki]]. Tiene una complexión baja y compacta.[2] [[Dalinar Kholin]] lo considera tanto un buen soldado como un buen amigo.[1]
 
+## Historia
 
+Sobre 1145, en la batalla decisiva de [[Gavilar Kholin]] contra el [[Alto príncipe\|alto príncipe]] [[Kalanor]], Ilamar y su grupo de cincuenta jinetes lucharon armados con garfios y cuerdas para atacar a los [[Portador de esquirlada\|portadores de esquirlada]] enemigos.[3]
 
-https://coppermind.net/wiki/Ilamar
+En 1173, Ilamar continuó al frente de la caballería durante la [[Guerra de la Venganza]]. Notificó a Dalinar que la caballería estaba lista para dirigirse a las [[Llanuras Quebradas]] en la búsqueda de una [[Gema corazón\|gema corazón]], pero [[Torol Sadeas]] retrasó la expedición, exigiendo entrar en el campamento de guerra Kholin para investigar un intento de asesinato al [[Elhokar Kholin\|rey]]. Una vez en la ubicación de la gema corazón, Ilamar esperó a que Dalinar y [[Adolin]] despejasen una meseta de [[Parshendi\|parshendi]] antes de conducir a la caballería a través de los puentes.[2]
+
+Dalinar se reunió con Ilamar y [[Teleb]] en el campo de batalla aproximadamente un mes después, antes de asaltar la [[Torre (Roshar)\|Torre]].[4] Ilamar murió durante la [[Batalla de la Torre]] junto con [[Havar]], [[Perethon]] y seis mil miembros más del ejército Kholin.[1]

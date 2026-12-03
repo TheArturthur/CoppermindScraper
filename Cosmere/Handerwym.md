@@ -1,44 +1,33 @@
-|**Handerwym**|
+---
+url: "https://es.coppermind.net/wiki/Handerwym"
+---
+|**Handerwym **||
 |-|-|
-|**Abilities**|[[/wiki/Duralumin#Feruchemical Use]]|
-|**Profession**|Explorer|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Allomancer Jak and the Pits of Eltania\|Allomancer Jak and the Pits of Eltania]]*|
+|**Capacidades **|[[Duraluminio\|Conector]]|
+|**Oficio **|Explorador|
+|**Etnia **|[[De Terris\|de Terris]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*I suspect Jak was hallucinating through this entire section, a result of the trauma to his head. Upon doing this edit, I wished several times to be similarly afflicted.*”
-\-Handerwym's annotations[1]
+>“*Sospecho que Jak alucinaba durante toda esta sección, como resultado del traumatismo craneal. Mientras me encargaba de revisar sus escritos, en varias ocasiones deseé padecer su misma aflicción. *”
+>\- Notas de Handerwym[1]
 
+**Handerwym** es un [[Terrisano\|terrisano]] en el [[Scadrial]] posterior al [[Catacendro]]. Es un [[Feruquimia\|feruquimista]] de [[Duraluminio\|duraluminio]].[1]
 
-**Handerwym** is a [[Terris\|Terrisman]] in post-[[Catacendre\|Catacendre]] [[Scadrial\|Scadrial]]. He is a [[Duralumin\|Duralumin]] [[Feruchemy\|Ferring]].
+## Apariencia y personalidad
 
-## Contents
+A menudo Handerwym está separado de Jak durante las aventuras de éste, lo que le lleva a dudar de si los hechos que describe Jak han sucedido realmente. Las notas de Handerwym son a menudo satíricas y expresan dudas sobre si las descripciones de Jak son precisas. Está molesto con Jak por su terrible gramática y ortografía y le sienta especialmente mal que la gente compre las historias sin su edición. Cree que conseguir que Jak mejore sus habilidades de escritura es mucho más difícil que las aventuras de Jak en los Áridos. Dejó [[Elendel]] porque la falta de inteligencia entre el público local le estaba volviendo loco, de modo que sus únicas opciones eran irse o suicidarse, y la segunda opción violaba sus juramentos pacifistas.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+## Atributos y habilidades
 
-3. [[#Working with Jak]] 
-3. [[#Breakup with Jak]] 
+Handerwym es un [[Duraluminio\|conector]]. Ha utilizado este poder para conectarse con los [[Koloss\|koloss]] en los Pozos de Eltania y lo considera sagrado, por lo que no deja que Jak escriba mucha información sobre él.[2] También era propietario de parte de la compañía de Jak.[3]
 
+## Historia
 
-4 Notes. [[#Notes]] 
+### Trabajando con Jak
 
+Handerwym fue mayordomo y compañero del explorador [[Jak]] y le siguió en sus muchas aventuras en [[Los Áridos\|los Áridos]]. También fue el editor y anotador de los numerosos relatos cortos que Jak publicó en *[[El Diario de Elendel]]*, un trabajo difícil, ya que una vez tuvo que eliminar dieciséis comas superfluas de una sola página, y Jak tenía la impresión de que koloss quedaba mejor escrito como Kol!oss. Handerwym ha salvado la vida a Jak muchas veces.[1]
 
-## Appearance and Personality
-Handerwym is often separated from Jak in his adventures, leaving him skeptical as to whether the action as described by Jak actually took place. His annotations are often satirical and express doubt as to whether Jak's descriptions are accurate. He is annoyed at Jak for his terrible grammar and spelling and is extremely annoyed when people buy the stories without his editing. He believes that getting Jak to improve his writing is far more difficult than Jak's adventures in the Roughs. He left [[Elendel\|Elendel]] because the lack of intelligence among the Elendel public was driving him crazy. So, he could either leave or kill himself, the latter of which would violate his pacifist oaths.
+### Ruptura con Jak
 
-## Attributes and Abilities
-Handerwym is a [[Duralumin\|Connector]]. He has used this power to make a connection to the [[Koloss\|koloss]] in the Pits of Eltania and thinks of it as sacred, purposefully not letting Jak write much information on it.  He also had partial ownership of Jak's company.
-
-## History
-### Working with Jak
-Handerwym was a steward and companion of the explorer [[Jak\|Jak]] and followed him on his many adventures in the [[Roughs\|Roughs]]. He was also the editor and annotator of the many short stories that Jak published in the [[Elendel Daily\|Elendel Daily]], a difficult job as he once had to remove sixteen superfluous commas from a single page, and Jak was under the impression that koloss looked better when spelled Kol!oss. Handerwym has saved Jak's life many times.
-
-### Breakup with Jak
-In the years following the discovery of the [[Bands of Mourning\|Bands of Mourning]] Jak continued to publish his stories and by happenstance discovered a large amount of Survivor artifacts. While expanding his business Jak decided to invest in new forms of media entertainment and in order to fund these ventures took a stake out of Handerwym's ownership in the company. This led to a public falling out between the two with the judge ultimately siding with Handerwym. Jak continued to be published in the *[[Sentinel of Truth\|Sentinel of Truth]]* while Handerwym kept exclusive access to *[[The Two Seasons\|The Two Seasons]]* as well as other papers. [[Nicelle Sauvage\|Nicelle Sauvage]] would continue under Handerwym's banner.
-
-
-
-https://coppermind.net/wiki/Handerwym
+En los años que siguieron al descubrimiento de los [[Brazales de Duelo]], Jak continuó publicando sus historias y por pura casualidad descubrió una gran cantidad de artefactos del Superviviente.[4] Mientras expandía su negocio, Jak decidió invertir en nuevos medios de entretenimiento y para financiar estos proyectos se quedó con una parte de las acciones de Handerwym en la compañía. Esto provocó un enfrentamiento público entre ambos, en el que el juez en última instancia dio la razón a Handerwym. Jak continuó siendo publicado en *[[El Centinela de la Verdad]]* mientras Handerwym mantuvo el acceso exclusivo a *[[Las Dos Estaciones]]* y otros periódicos. Nicelle Sauvage siguió su camino junto a Handerwym.[3]

@@ -1,15 +1,14 @@
-|**Diolen**|
+---
+url: "https://es.coppermind.net/wiki/Diolen"
+---
+|**Diolen **||
 |-|-|
-|**Family**|
-|**Children**|[[Waren\|Waren]]|
-|**Titles**|Baron of [[Kie Plantation\|Kie Plantation]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Familia **||
+|**Hijos **|[[Waren]]|
+|**Títulos **|Barón de la [[Plantación de Kie]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-Baron **Diolen** is a noble in [[Arelon\|Arelon]] on [[Sel\|Sel]] ten years after the [[Reod\|Reod]].
-He operates [[/wiki/Arelon#Plantations]].
+El barón **Diolen** es un noble de [[Arelon]] en [[Sel]] diez años después del [[Reod]].[1]
 
-
-
-https://coppermind.net/wiki/Diolen
+Dirige la [[Arelon\|Plantación de Kie]].[1]

@@ -1,21 +1,22 @@
-|**Rind**|
+---
+url: "https://es.coppermind.net/wiki/Rind"
+---
+|**Rind **||
 |-|-|
-|**Profession**|Head Quartermaster in Kholin army|
-|**Groups**|Kholin army|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Intendente jefe en Ejército de Kholin|
+|**Grupo **|Ejército de Kholin|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
->“*A darkeyed captain!  Who would have thought it possible?  You’ll be the only one in the army. The only one ever, so far as I know!*”
-\-Rind to Kaladin[1]
+>“*¡Un ojos oscuros de capitán! ¿Quién lo habría creído? Serás el único del ejército. ¡El único en la historia, que yo sepa! *”
+>\- Rind a Kaladin[1]
 
+**Rind** es un hombre [[Alezi\|alezi]] de décimo dahn y el intendente jefe en el campamento de guerra del [[Alto príncipe\|alto príncipe]] [[Dalinar Kholin]].[1] Es un hombre canoso con una enorme barriga, que contradice su voz sorprendentemente aguda.
 
-**Rind** is an [[Alethi\|Alethi]] man of the tenth dahn and the head quartermaster in the warcamp of [[Highprince\|Highprince]] [[Dalinar Kholin\|Dalinar Kholin]]. He is a grizzled man with an enormous belly, which belies his surprisingly high pitched voice.
-Rind gives Captain [[Kaladin\|Kaladin]] and the men of [[Bridge Four\|Bridge Four]] their armor and the uniforms of the [[Cobalt Guard\|Cobalt Guard]]. However to Rind's dismay, the men want to remain Bridge Four, so they cut off the patches containing the insignia of the Cobalt Guard. Rind agrees to commission new patches for Bridge Four in the form of a [[Glyphpair\|glyphpair]] drawn by Kaladin. 
-Rind is surprised by Kaladin's rank of captain, claiming that he had never met a darkeyed captain, and perhaps there had never been one ever. However, he does not seem opposed to the idea. Rind also helps the men dress in their uniforms, as they were unaccustomed to wearing any clothing other than that of the bridgemen.
-Rind later makes a rope ladder for Kaladin, so Kaladin could climb down to the chasms of the [[Shattered Plains\|Shattered Plains]]. Rind initially is perplexed from the request, but constructs the ladder well.
+Rind entrega al capitán [[Kaladin]] y a los hombres del [[Puente Cuatro]] su armadura y los uniformes de la [[Guardia de Cobalto]].[1] Sin embargo, para consternación de Rind, los hombres quieren seguir siendo el Puente Cuatro, así que les cortan los parches que contienen la insignia de la Guardia de Cobalto. Rind accede a encargar nuevos parches para el Puente Cuatro con la forma del [[Glifo\|glifo]] dibujado por Kaladin.
 
+Rind se sorprende por el rango de capitán de Kaladin, alegando que nunca había conocido a un capitán de ojos oscuros, y que tal vez nunca había habido uno.[1] Sin embargo, no parece oponerse a la idea. Rind también ayuda a los hombres a vestirse con sus uniformes, ya que no estaban acostumbrados a llevar más ropa que la de los hombres del puente.
 
-
-https://coppermind.net/wiki/Rind
+Más tarde, Rind fabrica una escalera de cuerda para Kaladin, para que este pueda descender a los abismos de las [[Llanuras Quebradas]]. Al principio, Rind se queda perplejo ante la petición, pero construye bien la escalera.[2]

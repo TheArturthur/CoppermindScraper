@@ -1,11 +1,11 @@
-|**Oliver**|
+---
+url: "https://es.coppermind.net/wiki/Oliver"
+---
+|**Oliver **||
 |-|-|
-|**Groups**|[[Aspect\|Aspect]]|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
+|**Grupos **|[[Aspecto\|Aspectos]]|
+|**Mundo natal **|[[Tierra (Legión)]]|
 
-**Oliver** is one of [[Stephen Leeds\|Stephen Leeds's]] [[Aspect\|aspects]].
-Oliver allowed Stephen to hold his stuffed  to comfort him after [[Armando\|Armando's]] death and Stephen held on to it for a long time.
+**Oliver** is one of [[Stephen Leeds]]'s aspects.[1]
 
-
-
-https://coppermind.net/wiki/Oliver
+Oliver allowed Stephen to hold his stuffed corgi to comfort him after [[Armando]]'s death and Stephen held on to it for a long time.[1]

@@ -1,15 +1,15 @@
-|**Hamaradin**|
+---
+url: "https://es.coppermind.net/wiki/Hamaradin"
+---
+|**Hamaradin **||
 |-|-|
-|**Died**|c. 1174 ([[Ghostbloods\|Ghostbloods]])|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|c. 1174 ([[Sangre Espectral]])[1]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-Brightlady **Hamaradin** was a [[Lighteyes\|lighteyed]] member of [[Vamah princedom\|Vamah's]] court in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]].
-House Hamaradin was known to have a spy network, and Brightlady Hamaradin was personally involved in these activities. Ishnah claimed to have been trained as a spy for House Hamaradin, learning various techniques such as information gathering and message coding. [[Mraize\|Mraize]] investigated Ishnah and found that she did indeed perform espionage for House Hamaradin, but was merely an assistant rather than a true spy.
-At one point, Ishnah overheard Brightlady Hamaradin talking about the [[Ghostbloods\|Ghostbloods]]. Ishnah believed that Hamaradin somehow crossed the Ghostbloods and they killed her. She may have died after the Alethi moved from the [[Shattered Plains\|Shattered Plains]] to [[Urithiru\|Urithiru]], as some of the people in House Hamaradin's employ were accused of the murder and went underground there.
+La brillante señora **Hamaradin** era una [[Ojos claros\|ojos claros]] miembro de la corte de [[Principado Vamah\|Vamah]] en [[Alezkar]], en [[Roshar]].[1]
 
+Se sabía que la casa Hamaradin tenía una red de espionaje, y la brillante señora Hamaradin participaba personalmente en estas actividades. Ishnah afirmó haber sido entrenada como espía para la casa Hamaradin, aprendiendo diversas técnicas como la recopilación de información y la codificación de mensajes.[1] [[Mraize]] investigó a Ishnah y descubrió que, efectivamente, realizaba espionaje para la casa Hamaradin, pero que era una mera ayudante y no una verdadera espía.[2]
 
-
-https://coppermind.net/wiki/Hamaradin
+En un momento dado, Ishnah oyó a la brillante Hamaradin hablar de los [[Sangre Espectral]]. Ishnah creía que Hamaradin se había cruzado de algún modo con los estos y ellos la habían matado. Puede que muriese después de que los alezi se trasladasen de las [[Llanuras Quebradas]] a [[Urithiru]], ya que algunas de las personas al servicio de la casa Hamaradin fueron acusadas del asesinato y pasaron allí a la clandestinidad.[1]

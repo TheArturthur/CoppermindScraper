@@ -1,15 +1,16 @@
-|**Ekel**|
+---
+url: "https://es.coppermind.net/wiki/Ekel"
+---
+|**Ekel **||
 |-|-|
-|**Profession**|Guard|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Guardia|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Ekel** is one of [[House Davar\|House Davar's]] guards at their estate in [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]].
-Ekel and another guard named [[Jix\|Jix]] were present when [[Mill\|Mill]] attempted to collect on [[Jushu Davar\|Jushu Davar's]] gambling debts from his father [[Lin\|Lin]]. Ekel and Jix were armed, but they did not have to fight since Lin declined to pay the massive debt and told Mill that he could take Jushu. After Mill departed, Ekel likely returned to his post on the manor grounds.
-Ekel was presumably one of the Davar household guards that were replaced after the [[Ghostblood\|Ghostbloods]] took interest in Lin and [[Luesh\|Luesh]] became his steward.
+**Ekel** es uno de los guardias de la [[Casa Davar\|casa Davar]] en su residencia en [[Jah Keved]], en [[Roshar]].[1]
 
+Ekel y otro guardia llamado [[Jix]] estaban presentes cuando [[Mill]] intentó cobrar las deudas de las apuestas de [[Jushu Davar]] a su padre, [[Lin]]. Ekel y Jix estaban armados, pero no tuvieron que pelear, ya que Lin se negó a pagar la enorme deuda y le dijo a Mill que podía llevarse a Jushu. Después de que Mill se fuese, es probable que Ekel regresase a su puesto en los terrenos de la mansión.[1]
 
-
-https://coppermind.net/wiki/Ekel
+Presumiblemente, Ekel fue uno de los guardias de la residencia Davar que fueron reemplazados después de que los [[Sangre Espectral]] mostraran interés en Lin y [[Luesh]] se convirtiese en su mayordomo.[2]

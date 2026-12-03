@@ -1,13 +1,12 @@
-|**Relanas**|
+---
+url: "https://es.coppermind.net/wiki/Relanas"
+---
+|**Relanas **||
 |-|-|
-||
-|**Princedom**|[[Roion princedom\|Roion princedom]]|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Relanas_locator.png]]||
+|**Principado **|[[Principado Roion]]🐱︎|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Relanas** is a city in [[Roion princedom\|Roion princedom]] in northern [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. It is near the border to [[Aladar princedom\|Aladar princedom]], and lies on a river that feeds into the [[Bay of Elibath\|Bay of Elibath]].
-
-
-
-https://coppermind.net/wiki/Relanas
+**Relanas** es una ciudad en el [[Principado Roion\|principado Roion]] al norte de [[Alezkar]], en [[Roshar]].[1] Está cerca de la frontera con el [[Principado Aladar\|principado Aladar]] y se encuentra en un río que desemboca en la [[Bahía de Elibath\|bahía de Elibath]].

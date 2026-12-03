@@ -1,50 +1,48 @@
-|**Mandra**|
+---
+url: "https://es.coppermind.net/wiki/Mandra"
+aliases:
+  - "Mandras"
+---
+|**Mandra **||
 |-|-|
-||
-|**Type**|Spren|
-|**Abilities**|[[Splinter\|Splinter]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Mandra_by_Abigail_Barker.jpg]]||
+|**Tipo **|Spren|
+|**Capacidades **|[[Astilla]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Mandras** are a type of [[Spren\|spren]] on [[Roshar\|Roshar]]. In the [[Physical Realm\|Physical Realm]] they are called **luckspren**, **chasmspren** or **apaliki'tokoa'a**. In [[Shadesmar\|Shadesmar]], they are used for transportation.
+Los **mandras** son un tipo de [[Spren\|spren]] de [[Roshar]]. En el [[Reino Físico]] son conocidos como **suertespren**,[1][2][3] **abismospren**[4] o **apaliki'tokoa'a**.[5] En [[Shadesmar]], se utilizan para el transporte.[3]
 
-## Contents
+## Apariencia
 
-1 Appearance. [[#Appearance]] 
+![[attachments/201px-Mandras.jpg|Bocetos de mandras del <<Cuaderno de bocetos de Shallan\|cuaderno de bocetos de Shallan>>]] 
 
-1. [[#Shadesmar]] 
-1. [[#Physical Realm]] 
-
-
-2 Abilities. [[#Abilities]] 
-3 Mythology. [[#Mythology]] 
-4 Notes. [[#Notes]] 
-
-
-## Appearance
-  Sketches of Mandras from <<Shallan's sketchbook\|Shallan's sketchbook>>
-For more images, see [[Mandra/Gallery\|/Gallery]].
 ### Shadesmar
-Mandras have triangular shaped heads, which are the exact same shape as those that are found near [[Greatshell\|greatshells]] in the Physical Realm. They come in a variety of sizes; the ones used for pulling ships in Shadesmar are much larger than luckspren that appear in the Physical Realm. Their bodies are long, sinuous with multiple sets of legs and multiple sets of undulating wings along their bodies. The wings move at a regular rhythm.
 
-### Physical Realm
-Luckspren have the appearance of tiny, blue, arrowhead-like fish that dart around the creature they're swarming in the general direction of its travel. The shape of their heads correspond to the triangular heads of the Mandras. Luckspren are often found near greatshells, [[Chasmfiend\|chasmfiends]], [[Skyeel\|skyeels]], anything that is lighter than it appears to be. They appear in swarms around Skyeels. When they disappear from the physical realm it is like a small plume of smoke rising into the air.
+Los mandras tienen cabezas de forma triangular,[6] que es la forma que tienen los que se encuentran cerca de los [[Grancaparazón\|grancaparazones]] en el Reino Físico.[1] Vienen en una variedad de tamaños;[1] los que se utilizan para tirar de los barcos en Shadesmar son mucho más grandes que los suertespren que aparecen en el Reino Físico.[3] Sus cuerpos son largos y sinuosos[6][3] con múltiples conjuntos de patas[1] y múltiples conjuntos de alas onduladas a lo largo de sus cuerpos.[6] Las alas se mueven a un ritmo regular.[1]
 
-## Abilities
-Mandras are the spren who bond with greatshells, chasmfiends, and [[Larkin\|larkin]], preventing them from being crushed under their own weight. This was discovered by [[Bavamar\|Bavamar]] with mathematical calculations. Mandras from different locations can be different sizes and strengths, and a greatshell may need to return multiple times during their lifecycle to bond additional mandras so they can continue growing. Mandras seem to avoid the rules of physics and their wings are not the source of their locomotion. They can be pushed to exhaustion.
+### Reino Físico
 
-  Mandras flying around a <<Chasmfiend\|chasmfiend>>
-Mandras are seen to be used in Shadesmar to pull ships by Reachers, [[Honorspren\|honorspren]], and most likely any other ship crew as every ship in Celebrant has them. They are harnessed with a set of pulleys on either side of their body. To steer them in either direction the sailors shorten one of the pulleys and tie it off on cleats connected to the sides of the ship. The Mandras hooked to the honorspren ship have golden harnesses and they employ more than just two, having Mandras attached to wings on the side of their ship.
-Mandras have a tendency to vanish, called "dropping". This occurs when they get pulled into the Physical Realm. They cannot be removed from human population centres for long as they begin to waste away and die. Why this happens is unknown to the [[Reacher\|Reachers]] who use them to pull their ships.
-Because of Mandras' tendency to "drop" the sailors always employ at least two Mandras so they do not end up stranded. Once the ships have docked the Mandras are detached from the ship using long hooks and lead away. [[Adolin\|Adolin]] wonders if they are attached to the stern of the ship to pull them from the docks but given that Adolin is [[Alethi\|Alethi]], a people who are infamous for knowing little about sailing, this is to be taken with a grain of salt.
-Mandras do not seem to like fire. Their sailors try to control and move them away when [[Ico\|Ico's]] ship is burning.
-Additionally, mandras may also be the same as gravitationspren and may form [[Skybreaker\|Skybreaker]] [[Shardplate\|Shardplate]].
+Los suertespren tienen la apariencia de pequeños peces azules con forma de punta de flecha que revolotean alrededor de la criatura a la que están rodeando en la dirección general de su desplazamiento.[7] La forma de sus cabezas se corresponde con las cabezas triangulares de los mandras.[3] Los suertespren se encuentran a menudo cerca de grancaparazones, [[Abismoide\|abismoides]], [[Anguila aérea\|anguilas aereas]] cualquier cosa que sea más ligera de lo que parece.[3] Aparecen en enjambres alrededor de las anguilas aéreas.[2] Cuando desaparecen del Reino Físico es como una pequeña columna de humo que se eleva en el aire.[7]
 
-## Mythology
-Legends tell of luckspren leading to treasure.
+## Habilidades
 
+Los mandras son los spren que se vinculan con los grancaparazones, abismoides y [[Larkin]], evitando que sean aplastados por su propio peso. Esto fue descubierto por [[Bavamar]] con cálculos matemáticos.[3] Los mandras de diferentes lugares pueden tener diferentes tamaños y fuerzas, y un grancaparazones puede necesitar volver varias veces durante su ciclo de vida para vincular mandras adicionales para que puedan seguir creciendo.[8] Los mandras parecen evitar las reglas de la física[1] y sus alas no son la fuente de su locomoción.[1] Pueden ser empujados hasta la extenuación.[9]
 
+![[attachments/300px-Chasmfiend_Connor_Chamberlain.jpg|Mandras volando alrededor de un <<Abismoide\|abismoide>>]] 
+Se ve que los mandras son utilizados en Shadesmar para tirar de los barcos por los Alcanzador,[3] [[Honorspren\|honorspren]],[10][11] y muy probablemente por cualquier otra cuadrilla de barcos, ya que todos los barcos de Celebrant los tienen.[12][10] Están enganchados con un juego de poleas a cada lado de su cuerpo. Para dirigirlos en cualquier dirección, los marineros acortan una de las poleas y la atan a unas abrazaderas conectadas a los lados del barco.[1] Los mandras enganchados al barco de los honorspren tienen arneses dorados[10] y emplean más de dos, ya que tienen mandras enganchados a las alas de los lados de su barco.[11]
 
-https://coppermind.net/wiki/Mandra
+Los mandras tienen una tendencia a desvanecerse, llamado "caer". Esto ocurre cuando son arrastrados al Reino Físico.[3] No pueden ser retirados de los centros de población humana durante mucho tiempo, ya que comienzan a consumirse y morir. La razón por la que esto ocurre es desconocida por los [[Alcanzador]] que los utilizan para arrastrar sus naves.[3]
+
+Debido a la tendencia de las mandras a "caer", los marineros siempre emplean al menos dos mandras[12] para no acabar encallados.[3] Una vez que los barcos han atracado, los mandras se desprenden del barco utilizando largos ganchos y se alejan.[12] [[Adolin]] se pregunta si se atan a la popa del barco para sacarlos de los muelles,[12] pero dado que Adolin es [[Alezkar\|alezi]], un pueblo que tiene fama de saber poco de navegación,[13] hay que tomarlo con pinzas.
+
+A los mandras no parece gustarles el fuego. Sus marineros intentan controlarlos y alejarlos cuando el barco de [[Ico]] está ardiendo.[10]
+
+Además, los mandras también pueden ser lo mismo que los gravitacionspren y pueden formar la [[Armadura esquirlada\|armadura esquirlada]] de los [[Rompedores del Cielo]].[fn 1]
+
+## Mitología
+
+Las leyendas cuentan que los suertespren conducen a un tesoro.[8]

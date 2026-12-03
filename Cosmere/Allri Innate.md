@@ -1,19 +1,20 @@
-|**Allri Innate**|
+---
+url: "https://es.coppermind.net/wiki/Allri_Innate"
+---
+|**Allri Innate **||
 |-|-|
-|**[[House Innate\|House Innate]]**|
-|**Spouse**|[[Replar Innate\|Replar Innate]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**[[House Innate]] **||
+|**Cónyuge **|[[Replar Innate]]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Lady **Allri Innate** is a highborn woman married to [[Replar Innate\|Replar Innate]] in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+Lady **Allri Innate** es una mujer de alta cuna casada con [[Replar Innate]] en [[Elendel]] en [[Scadrial]].[1]
 
-## History
-Allri attended [[Lady ZoBell's party\|Lady ZoBell's party]] the evening after [[Bleeder\|Bleeder's]] supposed attempt on her husband's life during one of his speeches. While at the party, she became a bit nauseous and decided to retire back to the governor's mansion to lie down. Her illness was likely caused due to her nerves and shock at the assassination attempt on her husband. During the party, [[Steris Harms\|Steris Harms]] asked after Allri's health while speaking to Replar.
-Replar sent Allri and their children into safety after Lord [[Waxillium Ladrian\|Waxillium Ladrian]] convinced him that Bleeder was a serious threat to their safety.
-It is unknown if she had any idea that Replar had been replaced by Bleeder.
+## Historia
 
+Allri asistió a la [[Fiesta de lady ZoBell\|fiesta de lady ZoBell]] la noche después del supuesto atentado de [[Sangradora]] contra su marido durante uno de sus discursos.[1] Mientras estaba en la fiesta, le entraron náuseas y decidió retirarse a la mansión del gobernador para acostarse. Es probable que su enfermedad se debiera a los nervios y a la conmoción por el intento de asesinato de su marido. Durante la fiesta, [[Steris Harms]] preguntó por la salud de Allri mientras hablaba con Replar.
 
+Replar envió a Allri y a sus hijos a un lugar seguro después de que lord [[Waxillium Ladrian]] le convenciera de que Sangradora era una grave amenaza para su seguridad.[2]
 
-https://coppermind.net/wiki/Allri_Innate
+Se desconoce si tenía idea de que Replar había sido sustituido por Sangradora.

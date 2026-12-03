@@ -1,47 +1,39 @@
-|**Yenev**|
+---
+url: "https://es.coppermind.net/wiki/Yenev"
+---
+|**Yenev **||
 |-|-|
-|**Died**|~1163, killed by [[Torol Sadeas\|Torol Sadeas]]|
-|**Titles**|[[Highprince\|Highprince]] of [[Alethkar\|Alethkar]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Fallecido **|~1163[1], asesinado por [[Torol Sadeas]]|
+|**Títulos **|[[Alto príncipe]] de [[Alethkar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*I will have no boon other than Yenev's cowardly heart on the end of my sword, Your Majesty!*”
-\-Highprince Torol Sadeas to Gavilar Kholin according to Ialai's account[1]
+>“*¡No quiero más premio que el cobarde corazón de Yenev en la punta de mi espada, majestaz! *”
+>\- El alto príncipe Torol Sadeas a Gavilar Kholin según la narración de Ialai[1]
 
+El [[Alto príncipe\|alto príncipe]] **Yenev** fue un antiguo altto príncipe de [[Alezkar]] antes de la unificación de los Kholin de la nación.[2] Se resistió a la conquista del rey [[Gavilar Kholin]] y fue asesinado en un duelo por el alto príncipe [[Torol Sadeas]].
 
-[[Highprince\|Highprince]] **Yenev** is a former highprince of [[Alethkar\|Alethkar]] prior to the Kholin unification of the nation. He resisted King [[Gavilar Kholin\|Gavilar Kholin's]] conquest and was killed in a duel by Highprince [[Torol Sadeas\|Torol Sadeas]].
+## Apariencia y Personalidad
 
-## Contents
+Se desconoce la apariencia física de Yenev, y se sabe muy poco sobre su personalidad. Es un hombre poderoso y terco, reacio a aceptar el mando de Gavilar,[2] incluso después de que haya sido coronado rey,[1] aunque parece que no tiene la suficiente agudeza política para evitar la trampa a la que le lleva Sadeas.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+## Historia
 
-2. [[#Unification of Alethkar]] 
-2. [[#Downfall and Death]] 
-2. [[#Legacy]] 
+### Unificación de Alezkar
 
+Alrededor del año 1155, Yenev era uno de los altos príncipes más poderosos del reino descentralizado de Alezkar.[1] Cuando los altos príncipes [[Gavilar]] y [[Dalinar]] Kholin intentaron unificar la nación, Yenev se negó a aceptar dicha unificación.[2] incluso después de que Gavilar hubiera sido coronado rey Yenev seguía desafiando su autoridad, y se negaba a aceptar su lugar en el reino recién fundado.[1]
 
-3 Notes. [[#Notes]] 
+### Caida y Muerte
 
+El alto príncipe Sadeas trazó un plan que presentó a Gavilar.[1] Durante un torneo, ganaría un duelo de una manera tan espectacular que Gavilar le podría otorgar el [[Premio del Rey]], un regalo del rey para aquellos que le complacieran. Sadeas podría utilizar entonces este premio para invocar el [[Derecho de Desafío]], y retar a Yenev a un duelo a muerte. El rey Gavilar accedió al plan, y ordenó a Sadeas llevarlo a cabo.[2]
 
-## Appearance and Personality
-Nothing is known of Yenev's appearance, and little is known of his personality. He is a powerful and stubborn man, unwilling to accept Gavilar's rule, even after the man had been crowned king. It seems though that he does not have enough political acumen to avoid the trap he was led into by Sadeas.
+La estrategia de Sadeas funcionó tal y como la habían planeado.[1] Su primer duelo contra un oponente sin importancia funcionó perfectamente. Derrotó a su enemigo en un duelo increible en el que Sadeas fue aumentando lo que había en juego durante el combate, apostando [[Esferas\|esferas]] y territorios al resultado. Gavilar le otorgó el Premio del Rey, y Yenev se vio obligado a entrar a la arena de duelo a pelear con Sadeas. Yenev luchó, pero fue derrotado y asesinado en el duelo.
 
-## History
-### Unification of Alethkar
-Around the year 1155, Yenev was one of the most powerful of the highprinces in the decentralized kingdom of Alethkar. When Highprince [[Gavilar Kholin\|Gavilar Kholin]] and [[Dalinar Kholin\|Dalinar Kholin]] attempted to unify the nation of Alethkar, Yenev refused to accept the reformation of the nation. Even after Gavilar had been crowned king, Yenev still challenged his authority and refused to accept his place in the newly founded kingdom.
+### Legado
 
-### Downfall and Death
-Highprince Sadeas hatched a plan that he presented to Gavilar. During a tournament, he would win a duel with another man so spectacularly that Gavilar could grant him the [[King's Boon\|King's Boon]], a gift from the king to those who please him. Sadeas could then use his boon to invoke the [[Right of Challenge\|Right of Challenge]], and challenge Yenev to a duel to the death. King Gavilar agreed with the plan, and ordered Sadeas to carry it out.
-Sadeas's scheme went exactly according to plan. His first duel with an unimportant opponent worked perfectly; he defeated his opponent in an incredible duel whose stakes Sadeas raised throughout the fight, wagering [[Spheres\|spheres]] and lands upon the outcome. Gavilar granted Sadeas the King's boon, and Yenev was forced to enter the dueling arena to fight Sadeas. Yenev fought Sadeas, but he was defeated and killed in the duel.
+La muerte de Yenev abrió una increible oportunidad política para el rey Gavilar, permitiendo a uno de sus aliados, [[Aladar]] tomar el control del principado.[1]
 
-### Legacy
-Yenev's death opened up an incredible political opportunity for King Gavilar, allowing one of his allies, [[Aladar\|Aladar]] to take control of the princedom.
-Even though Yenev was killed, the memory of his dramatic death remains fresh, particularly in the minds of the other highprinces. Mentions of Yenev and his downfall terrify them, and even the most recalcitrant highprinces, such as Aladar, react with shock and outrage when he is brought up and become more amenable to the commands of the king. Yenev's defeat was recorded in a variety of important histories, such as one by Brightness [[Ialai Sadeas\|Ialai Sadeas]] and in [[Jasnah Kholin\|Jasnah Kholin's]] biography of her father.
-In the year 1173, when Dalinar was looking for a way to defeat and discredit his political opponent, Sadeas, Brightlady [[Shallan Davar\|Shallan Davar]] suggested a plan based on the duel Sadeas himself fought with Yenev. She planned to have Adolin Kholin duel [[Relis Ruthar\|Relis Ruthar]] and one other [[Shardbearer\|Shardbearer]], defeat them brilliantly and be granted an opportunity to fight Sadeas via the [[King's Boon\|King's Boon]]. This plan would have worked, had [[Kaladin\|Kaladin]] not requested the opportunity to fight Highlord [[Meridas Amaram\|Meridas Amaram]], sending the proceedings into disarray and allowing Sadeas wriggle out of their trap and set the date of the fight to be a year away.
+Aunque Yenev fue asesinado, el recuerdo de su dramática muerte se mantiene fresco, en especial en las mentes de los demás altos príncipes.[2] Las menciones a Yenev y a su caida les aterrorizan, e incluso los más obstinados de ellos, como Aladar, reaccionarán con conmoción y enfado cuando se le menciona y serán más dóciles con las órdenes del rey. La derrota de Yenev fue registrada en varios registros importantes tales como uno de la brillante [[Ialai Sadeas]] y en la biografía realizada por [[Jasnah Kholin]] de su padre.[1]
 
-
-
-https://coppermind.net/wiki/Yenev
+En el año 1173, cuando Dalinar buscaba una manera de derrotar y desacreditar a su enemigo político, Sadeas, la brillante [[Shallan Davar]] sugirió un plan basado en el duelo del propio Sadeas con Yenev.[3] Su plan era que Adolin se batiera en duelo con [[Relis Ruthar\|Relis Ruthary]] otro [[Portador de esquirlada\|portador de esquirlada]], les derrotara de manera brillante, y tener la oportunidad de combatir con Sadeas mediante el [[Premio del Rey]].[1] El plan habría funcionado, si [[Kaladin]] no hubiera pedido la oportunidad de combatir con el brillante señor [[Meridas Amaram]],[4] haciendo que el proceso fuera un caos, lo que permitió a Sadeas escaparse de la trampa y fijar la fecha del combate a un año después.[5]

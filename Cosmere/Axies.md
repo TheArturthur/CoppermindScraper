@@ -1,52 +1,55 @@
-|**Axies**|
+---
+url: "https://es.coppermind.net/wiki/Axies"
+aliases:
+  - "Axies el Coleccionista"
+---
+|**Axies **||
 |-|-|
-||
-|**Species**|[[Siah Aimian\|Siah Aimian]]|
-|**Nationality**|[[Aimian\|Aimian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Axies.png]]||
+|**Especie **|[[Siah aimiano]]|
+|**Nacionalidad **|[[De Aimia\|de Aimia]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
->“*And lo, the foul beast avoided imprisonment for public indecency!*”
-\-Axies[1]
+> [!info] Este artículo o sección contiene información obtenida del contenido de Cosmere Roleplaying Game
+Esta información es canónica, pero puede variar durante el propio juego.
 
+>“*Y así la bestia hedionda evitó ser encarcelada por indecencia pública. *”
+>\- Axies[1]
 
-**Axies the Collector** is a [[Siah Aimian\|Siah Aimian]] engaged in a quest to catalog all the different varieties of [[Spren\|spren]] on [[Roshar\|Roshar]].  He is basically immortal, and he researches spren as his way of finding purpose in immortality. He is affected by the [[Curse of Kind\|Curse of Kind]].
+**Axies el Coleccionista** es un [[Siah aimiano\|siah aimiano]] dedicado a la misión de catalogar todas las distintas variedades de [[Spren\|spren]] en [[Roshar]].[1] Básicamente es inmortal,[2][3] e investigar spren es su manera de dar un propósito a su inmortalidad.[4] Está afectado por la [[Maldición de la Especie]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Axies es un hombre larguirucho, de piel pálida, casi azul. Tiene ojos azul oscuro y uñas azules. Su cuerpo está cubierto de tatuajes, desde pequeños e intrincados hasta notas de su estudio de los spren.[5]
 
+Axies es descrito como sociable, apático y obstinado. Es amigable y relajado hasta el extremo, excepto cuando se obsesiona con encontrar spren raros. Aunque no es malicioso, no siempre se detiene a pensar en cómo podría estar poniendo en peligro a sus compañeros mortales. Aunque su casi inmortalidad lo hace valiente, Axies no es un guerrero y evita los conflictos físicos. Debido a su inmortalidad, los reveses de la suerte no lo enfurecen, sino que simplemente lo dejan perplejo y resignado.[6]
 
-## Appearance and Personality
-For more images, see [[Axies/Gallery\|/Gallery]].
-Axies is a lanky man, with pale skin that is nearly blue. He has deep blue eyes and blue fingernails. His body is covered in tattoos, ranging from small and intricate to notes from his study of spren.
-Axies is described as being gregarious, lackadaisical and single-minded. He is friendly and laid-back to a fault—except when consumed by his focus on ﬁnding rare spren. While Axies is without malice, he doesn’t always stop to consider how he might be endangering his mortal companions. While his near-immortality makes him brave, Axies isn’t a ﬁghter and avoids physical conﬂict. Due to his immortality, turns of bad luck don’t anger him, but simply make him bemused and resigned.
+## Atributos y habilidades
 
-## Attributes and Abilities
->“*They can take off their limbs. Take off their skin too. No real body to them. Just something evil, taking human form.*”
-\-Nlent to Rsyn[5]
+>“*Pueden quitarse las extremidades. Y la piel también. No tienen cuerpo real. Solo algo maligno que toma forma humana. *”
+>\- Nlent a Rsyn[5]
 
+Axies puede manipular su cuerpo, lo que modifica sus habilidades (por ejemplo, puede esculpir su nariz para que ya no pueda oler). Como todos los aimianos, puede cambiar el color y las marcas de su piel a voluntad. Su sombra se proyecta hacia la luz.[1] Axies está afectado por algo a lo que él se refiere como la «Maldición de la Especie», que con frecuencia le trae desgracias.[6]
 
-Axies can manipulate his body, which can change his abilities (for instance, he can sculpt his nose so that he can no longer smell). Like all Aimians, he can change the color and markings of his skin at will. His shadow casts toward light. Axies is afflicted by something he refers to as the “Curse of Kind,” which frequently brings misfortune on him.
-Axies speaks Thaylen with a unique accent.
+Axies habla thayleño con un acento único.[5]
 
-## History
-Axies has lived long enough to have seen the destruction of his home, the [[Silver Kingdom\|Silver Kingdom]] of Aimia, thousands of years ago. Since then, he has been an itinerant wanderer. Given the hostility his race and appearance attracts and the likelihood of losing his possessions, he took to making his research notes by using his Aimian talent for altering his body to create tattoo-like markings on his skin for later reference.
-Throughout his life, Axies has visited the [[Valley\|Valley]] to try and see the [[Nightwatcher\|Nightwatcher]] several dozen times, but has yet to be successful.
+## Historia
 
- 
-He was searching for evidence of the existence of [[Alespren\|alespren]] by getting drunk somewhere in [[Kasitor\|Kasitor]] when he was beaten by unknown persons, robbed of his possessions, and left for dead in an alley. Axies awakened the next day naked, lying on a pile of foul-smelling rotted vegetables, and suffering only from a headache. He used his ability to suppress his sense of smell and to banish the headache. He then met a crazy [[Beggar (Kasitor)\|beggar]] who was furious that his city of rotted vegetables had been trampled. The beggar asked Axies if he was a [[Voidbringer\|Voidbringer]] or a [[Herald\|Herald]] because of the destruction he caused to the beggar's city. After stating that he was a Voidbringer, Axies cleverly convinced the beggar to give him his blanket, so he wouldn't be arrested for public nudity. Soon after, while observing [[Cusicesh\|Cusicesh]] in the city, the blanket was stolen from him by a street urchin and Axies was seized by the guards and arrested for public indecency.
-Later on, [[Rysn\|Rysn]] found Axies hanging upside down from his feet as punishment for offending the religion of the people on one of the [[Reshi Isles\|Reshi Isles]]. He had travelled to the Reshi Isles in order to find the Tai-Na's spren, which he speculated would be "spectacular" in comparison to the spren of normal greatshells. She refers to him as a voidbringer, which seems to be how Thaylens following the Passions view Aimians.
-At some point Axies was imprisoned in [[Rathalas\|Rathalas]] while searching for [[Captivityspren\|captivityspren]]. He was found by the companions of the late [[Taszo-son-Clutio\|Taszo-son-Clutio]], and bargained for his freedom. He offered to take them to the [[Gray Remnant\|Gray Remnant]], who might be able to point them towards [[Ylt\|Ylt]]. He traveled with the group below the ruins of Rathalas, and asked the Gray Remnant for information on [[Shadowspren\|shadowspren]]. He stayed behind to continue talking with the Gray Remnant after the group moved on to follow Ylt.
-Shortly after the rediscovery of [[Urithiru\|Urithiru]], [[Jochi\|Jochi]] mentions a sighting of Axies in a [[Spanreed\|spanreed]] communication with [[Jasnah Kholin\|Jasnah Kholin]].
-While searching for shadowspren in [[Rall Elorim\|Rall Elorim]], Axies ran into the companions of Taszo-son-Clutio again. The group freed him from a [[Stormform\|stormform]] [[Regal\|Regal]], who had detained him for drawing too much attention. He offered to lead the group to Ylt's location on the condition they bring him with them. It is unknown if he went with the group, or if he ended up finding the shadowspren. Afterwards, he left Rall Elorim in search of more unique spren.
-Seven days before the [[Contest of champions\|contest of champions]], Axies meets with [[Baxil\|Baxil]] at a tea shop in [[Azimir\|Azimir]], where he gives Baxil specially prepared red bandages in exchange for a gemstone containing an unknown spren. He also investigated reports of a spren drawn by someone missing a nail with a hammer and hitting their hand instead, to no success. After this meeting, he stayed in Azimir to hunt a spren attracted by strong emotions during wars.
+Axies ha vivido lo suficiente como para haber visto la destrucción de su hogar, el Reino Plateado de Aimia, hace miles de años. Desde entonces, ha sido un vagabundo itinerante.[6] Dada la hostilidad que su raza y apariencia atraen y la alta probabilidad de perder sus pertenencias, Axies decidió tomar sus notas de investigación usando su talento aimiano de alterar su cuerpo para crear marcas parecidas a tatuajes en su piel para poder referenciarlas más tarde.[1]
 
+A lo largo de su vida, Axies ha visitado el [[Valle]] para intentar ver a la [[Vigilante Nocturna]] varias docenas de veces, pero aún no lo ha conseguido.[7]
 
+![[attachments/200px-Axies_by_Elisgardor.jpg|]] 
+Estaba buscando pruebas de la existencia de [[Cervespren\|cervespren]] emborrachándose en algún lugar de [[Kasitor]] cuando recibió una paliza por parte de gente desconocida, le robaron sus pertenencias, y lo dieron por muerto en un callejón. Axies se despertó el día siguiente desnudo, tirado en una pila de verduras podridas que apestaban, pero solo sufriendo dolor de cabeza. Usó su habilidad para suprimir su sentido del olfato y deshacerse del dolor de cabeza. Después conoció a un [[Mendigo (Kasitor)\|mendigo]] loco que estaba furioso de que su ciudad de verduras podridas hubiera sido destruida. El mendigo pregunta a Axies si es un [[Portador del Vacío]] o un [[Heraldo]] debido a la destrucción que ha causado a su ciudad. Después de proclamar que es un Portador del Vacío, Axies astutamente convence al mendigo para que le dé su manta, para así no ser arrestado por desnudez pública. Poco después, mientras observaba a [[Cusicesh]] en la ciudad, un niño de la calle le roba la manta y Axies es tomado por los guardias y arrestado por indecencia pública.[1]
 
-https://coppermind.net/wiki/Axies
+Más tarde, [[Rysn]] se encuentra a Axies colgando bocabajo por sus pies como castigo por ofender la religión de la gente de una de las [[Islas Reshi]].[5] Había viajado a las islas Reshi para encontrar los spren de los Tai-Na, que especulaba que serían «espectaculares» en comparación con los spren de los grancaparazones normales. Se refiere a él como un Portador del Vacío, que parece ser la forma en que los thayleños que siguen las Pasiones ven a los Aimianos.[5]
+
+En algún momento, Axies estuvo encarcelado en [[Rathalas]] mientras buscaba [[Cautivospren\|cautivospren]].[8] Fue encontrado por los compañeros del difunto [[Taszo-hijo-Clutio]], y negoció su libertad. Se ofreció a llevarlos ante el [[Resto Gris]], que tal vez pudiera indicarles el camino hacia Ylt.[9] Viajó con el grupo bajo las ruinas de [[Rathalas]], y le pidió al [[Resto Gris]] información sobre los [[Sombraspren\|sombraspren]].[10] Se quedó atrás para seguir conversando con el [[Resto Gris]] después de que el grupo avanzase para seguir a Ylt.[11][12]
+
+Poco depués del redescubrimiento de [[Urithiru]], [[Jochi]] menciona haber visto a Axies comunicándose con [[Vinculacañas\|vinculacañas]] con [[Jasnah Kholin]].[13]
+
+Mientras buscaba [[Sombraspren\|sombraspren]] en [[Rall Elorim]], Axies volvió a cruzarse con los compañeros de [[Taszo-hijo-Clutio]].[14] El grupo lo liberó de un [[Regio]] en [[Forma tormenta\|forma tormenta]], que lo había retenido por llamar demasiado la atención.[15] Se ofreció a guiar al grupo hasta el paradero de Ylt con la condición de que lo llevasen con ellos.[16] Se desconoce si fue con el grupo o si terminó encontrando los [[Sombraspren\|sombraspren]].[17] Después, abandonó [[Rall Elorim]] en busca de más [[Spren\|spren]] únicos.[18]
+
+Siete días antes del [[Duelo de campeones\|duelo de campeones]], Axies se reúne con [[Baxil]] en una tetería de [[Azimir]], donde le da a Baxil vendas rojas especialmente preparadas a cambio de una piedra preciosa que contiene un spren desconocido. También investigó los informes de un spren dibujado por alguien a quien se le escapa un clavo con un martillo y se golpea la mano en su lugar, sin éxito. Después de este encuentro, se quedó en Azimir para cazar un spren atraído por las emociones fuertes durante las guerras.[19]

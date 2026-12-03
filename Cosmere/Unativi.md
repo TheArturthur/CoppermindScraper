@@ -1,27 +1,29 @@
-|**Unativi**|
+---
+url: "https://es.coppermind.net/wiki/Unativi"
+---
+|**Unativi **||
 |-|-|
-|**Relatives**|[[Ua'pam\|Ua'pam]]|
-|**Abilities**|[[Splinter\|Splinter]]|
-|**Profession**|Sailor|
-|**Species**|[[Peakspren\|Peakspren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Parientes **|[[Ua'pam]]|
+|**Capacidades **|[[Astilla]]|
+|**Oficio **|Marinero|
+|**Especie **|[[Cumbrespren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*Instead you go chasing humans. Losing your mind. Going to **fight**?*”
-\-Unativi to Ua'pam[1]
+>“*Pero tú marchas a perseguir humanos. Mal de la cabeza. ¿Vas a **luchar**? *”
+>\- Unativi a Ua'pam[1]
 
+**Unativi** es un marinero [[Cumbrespren\|cumbrespren]] en [[Shadesmar]], [[Roshar]]. Es el primo de [[Ua'pam]], otro cumbrespren que está vinculado con [[Zu (Roshar)\|Zu]]. Capitanea una barcaza y tiene cierta habilidad para manifestar bienes mediante [[Luz tormentosa\|luz tormentosa]].[1]
 
-**Unativi** is a [[Peakspren\|peakspren]] sailor in [[Shadesmar\|Shadesmar]] on [[Roshar\|Roshar]]. He is the cousin of [[Ua'pam\|Ua'pam]], another peakspren bonded to [[Zu (Roshar)\|Zu]]. He runs a barge and has some skill in manifesting goods via [[Stormlight\|Stormlight]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Unativi is bald, like other [[Peakspren\|peakspren]], with more cracks on the head than the other parts of body. He likes to wear a hat. His deep cracks in his skin emanate a molten light which varies in intensity.
-Unativi doesn't trust humans. He doesn't approve of [[Ua'pam\|Ua'pam]] bonding [[Zu (Roshar)\|Zu]] and believes that he can run from the conflict when [[Odium\|Odium's]] war reaches [[Shadesmar\|Shadesmar]].
+Unativi es calvo, al igual que otros [[Cumbrespren\|cumbrespren]], con más grietas en la cabeza que en el resto de partes del cuerpo. Le gusta llevar un sombrero.[2] Emana una luz de su interior fundido que varía en intensidad a través de las profundas grietas de su piel.[3]
 
-## History
-In 1175, Unativi brought his barge to sail the human envoy from [[Urithiru\|Urithiru]] to the [[Honorspren\|honorspren]] stronghold of [[Lasting Integrity\|Lasting Integrity]]. He refused to take the group all the way to Lasting Integrity, instead sailing them to [[Nameless\|Nameless]] and leaving them there.
-Unativi used part of his crew's payment of [[Stormlight\|Stormlight]] to manifest goods from the ocean of beads. He got his cousin [[Ua'pam\|Ua'pam]] to help him with the task and berated him for running off to fight instead of working with the crew on the barge. After reaching Nameless, Unativi left the barge with [[Shallan Davar\|Shallan Davar]] while he and the crew looked for supplies. On his way back to the barge, he met and talked with the [[Honorspren\|honorspren]] [[Notum\|Notum]].
+Unativi no confía en los humanos. No aprueba el vínculo de [[Ua'pam]] con [[Zu (Roshar)\|Zu]] y cree que puede huir del conflicto cuando la guerra de [[Odium]] llegue a [[Shadesmar]].[1]
 
+## Historia
 
+En el año 1175, Unativi dispuso su barcaza para transportar a la misión diplomática de los humanos desde [[Urithiru]] hasta la fortaleza de los [[Honorspren\|honorspren]] conocida como [[Integridad Duradera]]. Se negó a llevar al grupo todo el camino hasta Integridad Duradera; en su lugar, navegó hasta [[Innominado]] y los dejó allí.[2][3]
 
-https://coppermind.net/wiki/Unativi
+Unativi utilizó parte del pago de [[Luz tormentosa\|luz tormentosa]] de su tripulación para manifestar bienes a partir del océano de cuentas. Unativi consiguió que su primo [[Ua'pam]] le ayudara en esta tarea y le reprendió por huir para pelear en vez de trabajar con la tripulación en la barcaza.[1] Tras llegar a Innominado, Unativi dejó a [[Shallan Davar]] en la barcaza mientras él y la tripulación buscaban suministros.[3] En el camino de vuelta a la barcaza, se cruzó y mantuvo una conversación con el [[Honorspren\|honorspren]] [[Notum]].[4]

@@ -1,17 +1,16 @@
-|**Lord Stenet**|
+---
+url: "https://es.coppermind.net/wiki/Lord_Stenet"
+---
+|**Lord Stenet **||
 |-|-|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
->“*What of you? Your engagement is the talk of the city!*”
-\-Steris to Lord Stenet[1]
+>“*¿Y usted? ¡Su compromiso es la comidilla de toda la ciudad! *”
+>\- Steris alord Stenet[1]
 
+**Lord Stenet** es un patrocinador de la [[Fiesta de lady ZoBell\|fiesta de lady ZoBell]] en [[Elendel]], en [[Scadrial]].[1]
 
-**Lord Stenet** is a patron of [[Lady ZoBell's party\|Lady ZoBell's party]] in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-He approached [[Wax\|Wax]] and [[Steris\|Steris]] and asked them how their wedding plans were going. Wax expected him to eventually get around to asking about textile tariffs, but Steris successfully distracted him by asking after his own engagement. As he had been cheating on his partner, Lord Stenet was discomfited enough by the question to excuse himself quickly and leave.
-
-
-
-https://coppermind.net/wiki/Lord_Stenet
+Se acercó a [[Wax]] y [[Steris]] y les preguntó cómo iban sus planes de boda. Wax esperaba que en algún momento él preguntara sobre los aranceles textiles, pero Steris lo distrajo exitosamente preguntándole acerca de su propio compromiso. Como había estado engañando a su prometida, lord Stenet se sintió tan incómodo con la pregunta que se excusó rápidamente y se marchó.[1]

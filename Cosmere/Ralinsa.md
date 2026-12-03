@@ -1,14 +1,15 @@
-|**Ralinsa**|
+---
+url: "https://es.coppermind.net/wiki/Ralinsa"
+---
+|**Ralinsa **||
 |-|-|
-|**Usage**|Road|
-|**City**|[[Kharbranth\|Kharbranth]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Uso **|Vía|
+|**Ciudad **|[[Kharbranth]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-The **Ralinsa** is the main roadway of [[Kharbranth\|Kharbranth]].
-The Ralinsa consists of switchbacks that crisscross the steep [[Lait\|lait]] that contains Kharbranth. It connects the port at sea level to the [[Conclave\|Conclave]] at the top of the city. Because Kharbranth is so steep and crowded, merchants sometimes use porters instead of [[Chull\|chull]] carts to transport their goods through streets and walkways. Wealthy [[Lighteyes\|lighteyes]] often travel the Ralinsa in palanquins.
-While the Ralinsa itself is safe, it has turnoffs to less desirable areas frequented by thieves and footpads.
+La **Ralinsa** es la calzada principal de [[Kharbranth]].[1]
 
+La Ralinsa está formada por curvas que atraviesan el escarpado [[Lait\|lait]] que contiene Kharbranth. Conecta el puerto a nivel del mar con el [[Cónclave]] en lo alto de la ciudad.[1] Como Kharbranth es tan empinada y está tan abarrotada, los mercaderes a veces utilizan porteadores en lugar de carros tirados por [[Chull\|chull]] para transportar sus mercancías por las calles y pasarelas.[2] Los [[Ojos claros\|ojos claros]] adinerados suelen viajar por la Ralinsa en palanquines.[1]
 
-
-https://coppermind.net/wiki/Ralinsa
+Aunque la propia Ralinsa es segura, tiene desvíos a zonas menos deseables frecuentadas por ladrones y maleantes.[1][3]

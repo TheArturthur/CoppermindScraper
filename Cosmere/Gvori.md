@@ -1,19 +1,20 @@
-|**Gvori**|
+---
+url: "https://es.coppermind.net/wiki/Gvori"
+---
+|**Gvori **||
 |-|-|
-|**Family**|
-|**Relatives**|[[Karavangia\|Karavangia]], [[Ruli\|Ruli]], [[Taravangian's granddaughter\|Taravangian's granddaughter]], [[Savrahalidem\|Savrahalidem]]|
-|**Ancestors**|[[Taravangian\|Taravangian]]|
-|**Profession**|Student|
-|**Residence**|[[Kharbranth\|Kharbranth]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Familia **||
+|**Parientes **|[[Karavangia]], [[Ruli]], [[Nieta de Taravangian\|nieta de Taravangian]], [[Savrahalidem]]|
+|**Ancestros **|[[Taravangian]]|
+|**Oficio **|Estudiante|
+|**Residencia **|[[Kharbranth]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Gvori** is [[Taravangian\|Taravangian's]] eldest granddaughter.
-She was accepted into the [[School of Storms\|School of Storms]] around the advent of the [[True Desolation\|True Desolation]]. She was not aware of the [[Diagram (group)\|Diagram]].
+**Gvori** es la nieta mayor de [[Taravangian]].[1]
 
-
-
-https://coppermind.net/wiki/Gvori
+Fue aceptada en la [[Escuela de las Tormentas]] en torno a la llegada de la [[Verdadera Desolación]]. No era consciente del [[Diagrama (grupo)\|Diagrama]].[1]

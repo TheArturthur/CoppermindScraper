@@ -1,19 +1,23 @@
-|**B. Sablerfils**|
+---
+url: "https://es.coppermind.net/wiki/B._Sablerfils"
+aliases:
+  - "Sablerfils"
+---
+|**B. Sablerfils **||
 |-|-|
-|**Profession**|Playwright, professor|
-|**Residence**|[[New Seran\|New Seran]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Oficio **|Dramaturgo, profesor|
+|**Residencia **|[[Nueva Seran]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**B. Sablerfils** is a playwright on [[Scadrial\|Scadrial]].
+**B. Sablerfils** es un dramaturgo en [[Scadrial]].
 
-## History
-He composed the historical operetta *[[A Hero for All Ages\|A Hero for All Ages]]* with [[Buissonommes\|Buissonommes]], telling the story of [[Vin\|Vin]] and [[Elend\|Elend]]. The operetta played at [[Clarvonne's Theater\|Clarvonne's Theater]] in [[Elendel\|Elendel]] in 342 [[Catacendre\|PC]].
-*A Hero for All Ages* was presumably successful, as Sablerfils mentioned it in an advertisement placed in *[[The New Ascendancy\|The New Ascendancy]]* later that year. Sablerfils was recruiting students for his "scientific fantasy" writing classes at the [[/wiki/New Seran#University of New Seran]].
+## Historia
 
-## Trivia
-Sablerfils loosely translates from French to English as "Sanderson", and the character is a writer and teacher, much like [[Brandon Sanderson\|Brandon Sanderson]]. [[Peter Ahlstrom\|Peter Ahlstrom]] has confirmed that Sablerfils is a cameo for Brandon that was inserted into the broadsheets by [[Isaac Stewart\|Isaac Stewart]].
+Compuso, junto a [[Buissonommes]], la opereta histórica *[[Un héroe para todas las eras]]*, contando la historia de [[Vin]] y [[Elend]]. La opereta se interpretó en el [[Teatro Clarvonne]] en [[Elendel]] en el 342 [[Catacendro\|PC]].[1]
 
+Se presume que *Un héroe para todas las eras* tuvo éxito, como lo mencionó más tarde ese año el mismo Sablerfils en un anuncio colocado en 'El nuevo ascendiente'. Sablerfils estaba reclutando estudiantes para sus clases de escritura de "fantasía científica" en la [[Universidad de Nueva Seran]].[2]
 
-https://coppermind.net/wiki/B._Sablerfils
+## Curiosidades
+
+- Sablerfils se traduce vagamente del francés al inglés como "Sanderson", y el personaje es un escritor y profesor, muy similar a [[Brandon Sanderson]]. [[Peter Ahlstrom]] ha confirmado que Sablerfils es un cameo de Brandon que fue insertado en los periódicos por [[Isaac Stewart]].[3]

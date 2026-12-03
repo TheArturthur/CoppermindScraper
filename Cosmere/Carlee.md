@@ -1,15 +1,15 @@
-|**Carlee**|
+---
+url: "https://es.coppermind.net/wiki/Carlee"
+---
+|**Carlee **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Tyden\|Tyden]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Familia **||
+|**Cónyuge **|[[Tyden]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**Carlee** is a young [[Noble\|noblewoman]] in the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]].
-She is married to Lord [[Tyden\|Tyden]]. She has a purring voice, and rarely speaks except to make jabs at her husband. She is present at a ball at [[Keep Hasting\|Keep Hasting]] and hints that Tyden foolishly fell victim to a robbery or scam perpetrated by [[Skaa\|skaa]].
+**Carlee** es  una joven mujer [[Noble\|noble]] del [[Imperio Final]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Carlee
+Está casada con lord [[Tyden]]. Tiene una vocecita ronroneante y rara vez habla excepto para lanzar una pulla contra su marido. Está presente en la fiesta en el [[Torreón Hasting]] y deja caer que Tyden, como un incompetente, ha sido víctima de un robo o una estafa llevaba a cabo por [[Skaa\|skaa]].[1]

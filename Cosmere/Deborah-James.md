@@ -1,15 +1,13 @@
-|**Deborah-James**|
+---
+url: "https://es.coppermind.net/wiki/Deborah-James"
+---
+|**Deborah-James **||
 |-|-|
-||
-|**Residence**|[[Beacon\|Beacon]]|
-|**Ethnicity**|[[Threnodite\|Threnodite]]|
-|**Homeworld**|[[Canticle\|Canticle]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Sunlit Man\|The Sunlit Man]]*|
+|![[attachments/200px-Not_A_Star_by_Nabetse_Zitro.jpg]]||
+|**Residencia **|[[Baliza]]|
+|**Etnia **|[[De Treno\|de Treno]]|
+|**Mundo natal **|[[Cántico]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Hombre Iluminado]]*|
 
-**Deborah-James** is a child who lives on [[Beacon\|Beacon]] with her mother. When the [[Night Brigade\|Night Brigade]] arrives on [[Canticle\|Canticle]], Deborah-James is the first to notice their warship in the sky. She studies the stars in school for navigation purposes and is able to notice that the glowing warship is out of place.
-
-
-
-
-https://coppermind.net/wiki/Deborah-James
+**Deborah-James** es una niña que vive en [[Baliza]] con su madre. Cuando la [[Brigada Nocturna]] llega a [[Cántico]], Deborah-James es la primera en darse cuenta de la presencia de su nave en el cielo. Ella estudia las estrellas en la escuela con fines de navegación y es capaz de notar que la brillante nave de guerra está fuera de lugar.[1]

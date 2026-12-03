@@ -1,42 +1,35 @@
-|**Maben**|
+---
+url: "https://es.coppermind.net/wiki/Maben"
+---
+|**Maben **||
 |-|-|
-|**Profession**|Maid|
-|**Groups**|[[Diagram (group)\|Diagram]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Kharbranthian\|Kharbranthian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Sirvienta|
+|**Grupo **|[[Diagrama (grupo)\|Diagrama]]🐱︎|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Kharbranth\|de Kharbranth]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*Too often, those who write history focus on the generals and the scholars, to the detriment of the quiet workers who see everything done.*”
-\-Taravangian, on Maben's role in the Diagram[1]
+>“*Es demasiado frecuente que quienes escriben la historia se obsesionen con los generales y los eruditos, en detrimento de los trabajadores silenciosos que se ocupan de todo. *”
+>\- Taravangian, sobre el papel de Maben en el Diagrama[1]
 
+**Maben** es una sirvienta en el séquito del rey [[Taravangian]].[2]
 
-**Maben** is a chambermaid on King [[Taravangian\|Taravangian's]] staff.
+## Apariencia y personalidad
 
-## Contents
+Maben es bajita y especialmente digna de confianza.[1] Conoce la bendición y la maldición de la [[Vigilante Nocturna]] a Taravangian[2] y es comprensiva con su estado y su edad. Intenta ayudarle a mantenerse sano de todas las formas posibles, llevándole comidas nutritivas y comprobando si presenta signos de enfermedad.[2][3] Los días en que Taravangian es inteligente pero carece de compasión, Maben no se toma sus insultos y desprecios como algo personal.[4]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Duties. [[#Duties]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+## Funciones
 
+Taravangian emplea a varias criadas, pero Maben se ocupa directamente de él y de su vivienda[2] y también se la conoce como la «sirvienta de sus aposentos».[5] Maben limpia la habitación de Taravangian[6] y le lleva comida y bebida.[2][3] También realiza otras tareas diversas que él le asigna espontáneamente.[6] Debido a la naturaleza de sus funciones, suele estar presente en las reuniones de los miembros de alto rango del [[Diagrama (grupo)\|Diagrama]], y no se callan ante ella.[3] Presumiblemente, es la sirvienta de mayor confianza de Taravangian, y le infunde al menos un mínimo de respeto, ya que se atreve a contradecir a [[Mrall]].[2]
 
-## Appearance and Personality
-Maben is short and particularly trustworthy. She is aware of Taravangian's boon and curse from the [[Nightwatcher\|Nightwatcher]] and is sympathetic to his condition and his age. She tries to help him stay healthy in any way possible, bringing him nutritious meals and checking for signs of illness. On days when Taravangian is intelligent but lacks compassion, Maben does not take his insults and dismissals personally.
+## Historia
 
-## Duties
-Taravangian employs a number of maids, but Maben directly attends to him and his living quarters and is also referred to as his "room servant". Maben cleans Taravangian's bedroom and brings him food and drinks. She also performs any other miscellaneous tasks that he spontaneously assigns to her. Due to the nature of her duties, she is commonly present during meetings of high-ranking members of the [[Diagram (group)\|Diagram]], and they do not hold their tongues around her. She is presumably Taravangian's most trusted house servant, and commands at least a modicum of respect, as she is bold enough to contradict [[Mrall\|Mrall]].
+Maben acompañó a Taravangian en un viaje a la ciudad en ruinas de [[Vedenar]] al final de la guerra civil veden. Intentó servir el desayuno a Taravangian en su barco, pero fue frenada por [[Mrall]], que quería realizar inmediatamente el test de inteligencia diario del rey. Ella protestó, pero el rey la desautorizó y sirvió la comida una vez terminadas las pruebas.[2]
 
-## History
-Maben accompanied Taravangian on a trip to the ruined city of [[Vedenar\|Vedenar]] at the end of the Veden civil war. She attempted to serve Taravangian breakfast on his ship, but was stopped by [[Mrall\|Mrall]], who wanted to immediately administer the king's daily intelligence test. She protested, but was overruled by the king, and set out the meal after the testing was complete.
-She was present in [[Urithiru\|Urithiru]] with Taravangian and was charged with cleaning his quarters there. During one of Taravangian's highly intelligent days, he somewhat manically forced Maben to stop cleaning and go measure a potential gardening space outside of his balcony. Maben later tried to serve Taravangian food, but he was poring over the Diagram and became annoyed by her interruption, calling her an idiot. Maben disregarded his anger, leading Taravangian to ask Mrall if executing her was an option, which Mrall denied.
-She continued to attend to Taravangian in Urithiru. Other members of the Diagram such as [[Adrotagia\|Adrotagia]], [[Malata\|Malata]], and [[Dukar\|Dukar]] usually ignored her presence at their meetings.
-At the last meeting before the Diagram was disbanded, Maben gave Taravangian a gift containing some of his favorite jams from [[Shinovar\|Shinovar]]. He acknowledged the work that she had done for him, saying that the Diagram could not have succeeded without people like Maben.
+Estuvo presente en [[Urithiru]] con Taravangian y se le encargó la limpieza de sus aposentos allí. Durante uno de los días de gran inteligencia de Taravangian, obligó de forma un tanto maníaca a Maben a dejar de limpiar e ir a medir un posible espacio de jardinería fuera de su balcón.[6] Más tarde, Maben intentó servir comida a Taravangian, pero éste estaba estudiando el diagrama y se enfadó por su interrupción, llamándola idiota.[6] Maben hizo caso omiso de su enfado, lo que llevó a Taravangian a preguntar a Mrall si ejecutarla era una opción, a lo que Mrall se negó.[6]
 
-## Trivia
-The name 'Maben' was first used for a character in *[[Elantris (book)\|Elantris]]* that was later renamed [[Adien\|Adien]].
+Continuó atendiendo a Taravangian en Urithiru. Otros miembros del Diagrama como [[Adrotagia]], [[Malata]] y [[Dukar]] solían ignorar su presencia en sus reuniones.[3][5]
 
-
-https://coppermind.net/wiki/Maben
+En la última reunión antes de la disolución del Diagrama, Maben entregó a Taravangian un regalo que contenía algunas de sus mermeladas favoritas de [[Shinovar]]. Reconoció el trabajo que ella había hecho por él, afirmando que el Diagrama no habría tenido éxito sin gente como Maben.[1]

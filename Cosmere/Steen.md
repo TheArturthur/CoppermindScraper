@@ -1,54 +1,51 @@
-|**Steen**|
+---
+url: "https://es.coppermind.net/wiki/Steen"
+---
+|**Steen **||
 |-|-|
-||
-|**Region**|[[Makabak\|Makabak]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Steen_locator.png]]||
+|**Región **|[[Makabak]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-**Steen** is a kingdom at the tip of a peninsula in southwestern [[Roshar\|Roshar]]. As such, it only borders [[Liafor\|Liafor]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Steen** es un reino situado en el extremo de una península al suroeste de [[Roshar]].[1] Como tal, solo limita con [[Liafor]].
 
-1 Geography. [[#Geography]] 
-2 Politics. [[#Politics]] 
+## Geografía
 
-2. [[#Economy]] 
+Steen tiene una superficie de unos 156 000 km2, lo que la convierte en una de las naciones rosharianas más pequeñas, solo mayor que [[Alm]], [[Bavlandia]] y [[Tu Fallia]].[2].
 
+Está situada en la costa suroeste de Roshar y está rodeada por tres lados por el [[Mar de Aimia\|mar de Aimia]] y las [[Profundidades Meridionales]]. Solo comparte frontera con [[Liafor]].[1]
 
-3 Culture. [[#Culture]] 
-4 History. [[#History]] 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+## Política
 
+Steen está posiblemente gobernada por un grupo de mercaderes conocidos como los «señores mercaderes». También se sabe que tienen un príncipe.[3] La actitud general de los señores mercaderes queda ejemplificada en el dicho de Steen: «Si hay dos mercenarios en una fiesta, paga el doble a ambos». Creen que, si su enemigo es igual de fuerte, es mejor librar la batalla con esferas que con espadas. Como resultado, las disputas con otros estados del imperio azishiano suelen resolverse ajustando los precios de exportación para convencerlos de que cooperen.[4]
 
-## Geography
-Steen has an area of around 156,000 km, making it one of the smallest Rosharan nations, larger than only [[Alm\|Alm]], [[Bavland\|Bavland]], and [[Tu Fallia\|Tu Fallia]].
-It is situated on the southwestern coast of Roshar, and is surrounded on three sides by the [[Aimian Sea\|Aimian Sea]] and the [[Southern Depths\|Southern Depths]]. It shares a border only with [[Liafor\|Liafor]].
+Es un estado miembro del imperio azishiano, así que Steen se someten a [[Azir]] y al [[Aqasix Supremo]].[5] Aunque pueden actuar de forma independiente en la mayoría de sus operaciones. En lugar de un ejército, el gobierno contrata a mercenarios que han regresado tras haber demostrado su valía en el extranjero. [4]
 
-## Politics
-Steen is possibly ruled by a group of merchants known as the 'merchant lords'. They are also known to have a prince.
-In place of a military, the government hires returned mercenaries who have proven themselves abroad. The general attitude of the merchant lords is exemplified by the Steen saying, “If there are two mercenaries at a party, pay both twice.” They believe that if their enemy is equally matched, a battle is better fought with spheres than blades. As a result, quarrels with other Azish Empire states can typically be resolved by adjusting export prices to coax them into cooperation.
-It is a member state of the Azish Empire, so the Steen defer to [[Azir\|Azir]] and the [[Prime Aqasix\|Prime Aqasix]]. Though they are able to act independently in most of their operations. In place of a military, the government hires returned mercenaries who have proven themselves abroad. 
+## Cultura
 
-### Economy
-Seasilk farming, textile treatment, and dye production are Steen’s primary industries. The lucrative seasilk trade begins by harvesting that white plant fiber, which grows atop the ocean and resembles moss. Seasilk harvesters travel on wide, shallow boats using an oar to paddle and a blade to cut through seasilk tangles. The finest strands of seasilk are woven into smooth, lustrous fabric for nobility, while the coarser strands are made into a nubby canvas-like material better suited for soldiers and artisans.
+Los habitantes de Steen llevan la barba envuelta en una especie de cuerda, como la [[Sedamarina\|sedamarina]] recogida tras la cosecha.[6][7] La mayoría de las personas nacidas en Steen nunca se marchan, y las que lo hacen suelen convertirse en trabajadores migrantes a sueldo, como marineros o mercenarios.[4][8]
 
-## Culture
-The people from Steen wear their beards wrapped in a cord-like style, like bundled [[Seasilk\|seasilk]] after a harvest. Most people born in Steen never leave, and those who do typically become migrating laborers for hire, such as sailors or mercenaries.
-[[Noura\|Noura]] describes them as a tricky bunch.
+[[Noura]] los describe como un grupo complicado.
 
-## History
-During the [[Silver Kingdoms\|Silver Kingdoms]] era, it was part of [[Makabakam\|Makabakam]]. 
-After Makabakam collapsed Steen became independent.
-[[Noura\|Noura]] hints that they shouldn't be invited to the [[Urithiru\|Urithiru]] talks along with the other [[Makabak\|Makabak]] representatives.
-Just before the [[Battle of Thaylen Field\|Battle of Thaylen Field]], a report from  relayed to a meeting in [[Urithiru\|Urithiru]] confirms that the early [[Everstorm\|Everstorm]] reported by [[Shinovar\|Shinovar]] has passed and also mentions that it is faster and more violent than previous storms. This comes just before the other revelations about the [[Eila Stele\|Eila Stele]] and the first [[Voidbringer\|Voidbringers]].
-Prior to the voyage of the *Wandersail* to [[Aimia\|Aimia]], [[Lopen\|Lopen]] indicates that men from Steen were present in [[Urithiru\|Urithiru]].
-[[Beard\|Beard]] tells a tale about him swimming across a vat of dyes when in service to the Steen merchant lords.
+## Historia
 
-## Trivia
-Steen has an area of around 156,000 km. In comparison to real world nations, area is very close to the land area of Suriname.
+Durante la época de los [[Reinos Plateados]], formó parte de [[Makabakam]].[9] 
+Tras la caída de Makabakam, Steen se independizó.
 
+[[Noura]] insinúa que no deberían ser invitados a las conversaciones de [[Urithiru]] junto con los otros representantes de [[Makabak]].[5]
 
-https://coppermind.net/wiki/Steen
+Justo antes de la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], un informe de Steen transmitido a una reunión en [[Urithiru]] confirma que la temprana [[Tormenta eterna\|tormenta eterna]], de la que informó [[Shinovar]], ha pasado y también menciona que es más rápida y violenta que las tormentas anteriores. Esto ocurre justo antes de las otras revelaciones sobre el [[Eila Stele]] y los primeros [[Portadores del Vacío]].[10]
+
+Antes del viaje del *Vela Errante* a [[Aimia]], [[Lopen]] indica que había hombres de Steen en [[Urithiru]].[6]
+
+[[Barba]] cuenta una historia sobre él nadando a través de una cuba de tintes cuando estaba al servicio de los señores mercaderes de Steen.[3]
+
+## Curiosidades
+
+- Steen tiene una superficie de unos 156 000 km2. En comparación con las naciones del mundo real, la superficie es muy parecida a la de Surinam.

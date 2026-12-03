@@ -1,48 +1,46 @@
-|**Dakhor**|
+---
+url: "https://es.coppermind.net/wiki/Dakhor"
+aliases:
+  - "Dahkor"
+---
+|**Dakhor **||
 |-|-|
-|**Related to**|[[Devotion\|Devotion]], [[Dominion\|Dominion]]|
-|**Prerequisites**|Sacrifice|
-|**Type**|End-Positive|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Devoción]], [[Dominio]][1][2]|
+|**Prerrequisitos **|Sacrificio|
+|**Tipo **|Fin-positivo[3]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Dakhor** is a manifestation of [[Investiture\|Investiture]] on [[Sel\|Sel]], independent from [[AonDor\|AonDor]].
-Users of this system are the monks of [[Dakhor Monastery\|Dakhor Monastery]] in [[Fjorden\|Fjorden]]. The Dakhor monks themselves are a newer development than [[Elantrian\|Elantrians]]. In fact, [[Wulfden the Fourth\|Wulfden the Fourth]] was preparing to use them against Elantris before [[The Reod\|the city fell on its own]].
+El **dakhor** es una manifestación de la [[Investidura]] en [[Sel]], independiente de la [[AonDor]].[4][5][6]
 
-## Contents
+Los usuarios de este sistema de magia son los monjes del [[Monasterio Dakhor\|monasterio Dakhor]] en [[Fjorden]]. Los monjes dakhor son más recientes que los [[Elantrino\|elantrinos]].[7] De hecho, [[Wulfden IV]] planeaba utilizarlos contra Elantris antes de que [[La Reod\|la ciudad cayera por sí sola]].
 
-1 Prerequisites. [[#Prerequisites]] 
+## Prerrequisitos
 
-1. [[#Bone growth]] 
-1. [[#Sacrifices]] 
+Para poder acceder al [[Dor]] a través del sistema de magia dakhor tienen que ocurrir varias cosas. Al parecer los practicantes del dakhor tienen que ser [[Fjordell\|fjordell]]. También se emplean cánticos, y es probable que estos determinen cómo cambia la persona y qué tipo de estructuras de hueso se forman.[8][9]
 
+### Crecimiento de los huesos
 
-2 Effects and Abilities. [[#Effects and Abilities]] 
-3 Relationship To Fjorden. [[#Relationship To Fjorden]] 
-4 Known Dakhor. [[#Known Dakhor]] 
-5 Notes. [[#Notes]] 
+Los huesos de la persona que accede al dakhor crecen y se retuercen.[9] Como la [[Investidura]] en [[Sel]] se basa en las formas,[10] la forma de los huesos retorcidos determina qué poderes puede utilizar un usuario del dakhor.[9] Las formas que toman son antiguos caracteres fjordell.[11] Los usuarios del dakhor tienen el aspecto de figuras retorcidas, con brazos que parecen ramas de árbol anudadas y la piel tensa sobre extrañas protuberancias.[12] Sus deformados huesos hacen que parezca que se les han insertado piezas de metal bajo la piel, y sus esqueletos presentan dobleces y grabados.[9] Aunque no son normales, los monjes dakhor no tienen aspecto deforme ni inhumano.[13] El crecimiento de sus huesos es lo suficientemente sutil para poder ocultarse con una capa.[9] A pesar de su inicial aspecto repulsivo, la forma de los huesos retorcidos puede resultar hasta bella.[11] Los huesos deformados también pueden brillar, especialmente cuando el usuario se está teletransportando[14] o está haciendo uso de su fuerza sobrehumana[15].
 
+### Sacrificios
 
-## Prerequisites
-In order to access the [[Dor\|Dor]] through the Dakhor magic system, a few things have to occur. It appears that the practitioners of Dakhor have to be [[Fjordell\|Fjordell]]. Chanting is also used and the chants are likely used to determine how the person is changed, and what type of bone growths form.
+Para acceder a ciertos poderes del dakhor, deben sacrificarse seres vivos.[16] La cantidad de Investidura de las personas sacrificadas es mucho más importante que el número de sacrificios.[17] Los sacrificados ven su alma deformada, pero no la pierden.[18]
 
-### Bone growth
-The bones of the person accessing Dakhor begin to grow and twist. Since the [[Investiture\|Investiture]] of [[Sel\|Sel]] is form-based, the shape of the bone twists determines what powers a user of Dakhor can access. The shapes that they twist into are ancient Fjordell characters. Dakhor users look like twisted figures with arms like knotted tree branches and tight skin pulled over strange ridges. Their bones appear as if a piece of metal had been inserted beneath the skin and their skeletons appears twisted and carved. While they are abnormal, the Dakhor monks don't seem deformed or inhuman. Their bone growth is subtle enough that a robe can hide it. Even with the initially repulsive nature of the bone twists, they still have a beautiful shape. The bone twists are also known to glow, specifically when teleportation or enhanced strength is being used.
+## Efectos y habilidades
 
-### Sacrifices
-In order to access certain powers of Dakhor, living sacrifices must be made. The amount of Investiture in the people killed is far more important than the number of people killed. Sacrifices will have their souls twisted, not stolen.
+Hay ciertos efectos que se dan sin importar cómo se acceda al sistema del dakhor. El dakhor puede otorgar varias habilidades, algunas de las cuales forman parte del conjunto estándar de habilidades de los monjes del monasterio Dakhor. La primera de estas habilidades es una fuerza extrema.[9] Los huesos de los monjes dakhor son casi indestructibles, lo que hace que las armas cuerpo a cuerpo resulten prácticamente inútiles contra ellos.[16] Quienes utilizan el dakhor también reciben una velocidad mejorada.[9] Otro poder más costoso es el teletransporte. A cambio de la muerte de una persona, es posible transportar instantáneamente a grandes grupos de gente.[14] El cuerpo y el espíritu de la persona sacrificada se emplean para alimentar esta habilidad.
 
-## Effects and Abilities
-Regardless of how the Dakhor system is accessed, there are some constant effects. Dakhor can grant several abilities, some of which are part of the standard ability set for monks of Dakhor monastery. The first is the extreme strength of anyone who uses Dakhor. The bones of the Dakhor monks are almost indestructible, leaving melee weapons mostly useless against them. Those who use Dakhor can receive enhanced speed as well. Another more costly power is teleportation. In exchange for one person's death, large groups of people can be transported instantaneously. The body and spirit of the sacrificed are used to power this ability. 
-Another ability granted by Dakhor can change a person's appearance, such as race. This could presumably be used to change any aspect of a person's appearance. Dakhor can also grant the ability to negate [[Aon\|Aons]] drawn by [[Elantrian\|Elantrians]], though it is also possible for Dakhor to be negated by [[AonDor\|AonDor]]. Another Dakhor ability is resistance to attacks from the Dor. This power requires the deaths of fifty people and thus is rarely given. It is unknown if the ability to negate Aons and the resistance to Dor attacks are two separate abilities or both tied to the same type of bone shape. Dakhor users live longer than regular humans.
-If a [[Bloodsealer\|Bloodsealer]] were to use Bloodsealing on the bones of someone who used Dakhor, the bones would still be able to access the Dor. It would take more than just the bones of a Dakhor monk for a [[Kandra\|kandra]] to get Dakhor abilities.
+Otro poder que otorga el dakhor es el de cambiar la apariencia de una persona, por ejemplo su raza.[14] Es de suponer que este poder podría usarse para cambiar cualquier parte del aspecto de una persona. El dakhor también puede otorgar la habilidad de denegar los [[Aon\|aones]] dibujados por los [[Elantrino\|elantrinos]],[19] aunque a su vez el [[AonDor]] puede denegar el dakhor.[20] Los ataques del Dor también pueden ser resistidos gracias a una habilidad del dakhor.[16] Este poder requiere de la muerte de cincuenta personas y por lo tanto rara vez se otorga. No se sabe si la habilidad de denegar aones y la resistencia a ataques del Dor son dos poderes separados o si por el contrario ambos están asociados al mismo tipo de forma de hueso. Los usuarios del dakhor viven más tiempo que los humanos normales.[9]
 
-## Relationship To Fjorden
-Dakhor has a specific tie to the land of Fjorden. Like all Selish magic, Dakhor will decrease in power the further from Fjorden a user gets. It is better than AonDor and [[Forgery\|Forgery]] at bringing the power with the user. Dakhor is also known as the Order of Bone.
+Si un [[Sellador de sangre\|sellador de sangre]] utilizase su poder en los huesos de alguien que utiliza el dakhor, dichos huesos seguirían siendo capaces de acceder al Dor.[21] Un [[Kandra\|kandra]] que tomase los huesos de un monje dakhor necesitaría hacer algo más para obtener las habilidades del dakhor.[22]
 
-## Known Dakhor
-[[Hrathen\|Hrathen]], although only one arm.
-[[Dilaf\|Dilaf]]
+## Relación con Fjorden
 
+El dakhor está ligado específicamente a la nación de Fjorden. Como toda la magia de Sel, el poder del dakhor disminuye a medida que el usuario se aleja de Fjorden.[23] No obstante el dakhor es más eficiente que el AonDor y la [[Falsificación\|falsificación]] en términos de poder llevar el poder con el usuario.[24][25] Dakhor también se conoce como la Orden del Hueso.[9]
 
-https://coppermind.net/wiki/Dakhor
+## Usuarios del dakhor conocidos
+
+- [[Hrathen]], aunque solo un brazo.
+
+- [[Dilaf]]

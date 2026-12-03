@@ -1,73 +1,66 @@
-|**Yelig-nar**|
+---
+url: "https://es.coppermind.net/wiki/Yelig-nar"
+aliases:
+  - "Yelig-Nar"
+---
+|**Yelig-nar **||
 |-|-|
-||
-|**Abilities**|[[Splinter\|Splinter]] of [[Odium\|Odium]]|
-|**Bonded With**|[[Aesudan\|Aesudan]] , [[Amaram\|Amaram]] |
-|**Titles**|Blightwind|
-|**Groups**|[[Unmade\|Unmade]]|
-|**Species**|[[Spren\|Spren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Servant_of_Odium_by_Petar_Penev.jpg]]||
+|**Capacidades **|[[Astilla]] de [[Odium]]|
+|**Vinculado con **|[[Aesudan]] (previamente), [[Amaram]] (previamente)|
+|**Títulos **|Viento Asolador|
+|**Grupo **|[[Deshechos]]🐱︎|
+|**Especie **|[[Spren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*Yelig-nar, called Blightwind, was one that could speak like a man, though often his voice was accompanied by the wails of those he consumed.*”
-\-Traxil, line 33, from Jasnah's notebook[1]
+>“*Yelig-nar, llamado Viento Asolador, era uno que no sabía hablar como un hombre, aunque a menudo su voz iba acompañada por los gemidos de aquellos a los que consumía *”
+>\- Traxil, versículo 33, del cuaderno de Jasnah[1]
 
+**Yelig-nar**, también conocido como **Viento Asolador**, es uno de los [[Deshechos]],[1] un antiguo y terrible [[Spren\|spren]] de [[Odium]].[2] A diferencia de muchos de los Deshechos, Yelig-nar no parece tener una forma física, aparentemente depende de un vínculo con un humano[3] o un [[Cantor\|cantor]], garantizando a su huésped una serie de habilidades.[4] Yelig-nar se unió a [[Meridas Amaram]] para pelear en la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]].[3] Es incierto el nivel exacto de inteligencia que Yelig-nar tiene, ya que la gente con la que se vincula mantiene en un inicio partes de sus propios recuerdos y personalidad.[5][3][6]
 
-**Yelig-nar**, also known as **Blightwind,** is one of the [[Unmade\|Unmade]], an ancient and terrible [[Spren\|spren]] of [[Odium\|Odium]].  Unlike many of the Unmade, Yelig-nar does not appear to have a physical form, seemingly reliant on a bonding with a human or a [[Singer\|singer]], granting his host a variety of abilities. Yelig-nar joined with [[Meridas Amaram\|Meridas Amaram]] to fight in the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. Exactly what level of intelligence Yelig-nar himself has is uncertain, as the people he bonds with appear to initially retain aspects of their own memories and personality.
+## Apariencia y personalidad
 
-## Contents
+En lugar de tener una apariencia física concreta, Yelig-nar es capaz de unirse a quien se trage una [[Gema\|gema]].[6][4]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+En [[Shadesmar]], Yelig-nar toma la forma de una figura de arremolinado humo negro del tamaño de una persona normal.[7]
 
-3. [[#Early History]] 
-3. [[#True Desolation]] 
+## Atributos y habilidades
 
-3. [[#Kholinar]] 
-3. [[#Battle of Thaylen Field]] 
-3. [[#Second Battle of Narak]] 
+>“*Yelig-nar poseía grandes poderes, quizá los de todas las [[Potencia\|Potencias]] combinadas en una. Podía transformar a cualquier [[Portador del Vacío]] en un enemigo peligrosísimo. Curiosamente, he dado con tres leyendas que mencionan el acto de tragarse una gema para iniciar este proceso. *”
+>\- De Mítica de Hessi, página 27[4]
 
+Yelig-nar es capaz de unirse con gente que se ha tragado una [[Gema\|gema]].[6][4] Esta gema parece servir como un contenedor para Yelig-nar.[3] Parece que la gente que se vincula con Yelig-nar mantiene su personalidad y recuerdos,[6] al menos inicialmente, pero deben controlarlo si no desean ser consumidos por él.[3] Yelig-nar solo puede vincularse con su huésped antes de consumirlo.[8] Yelig-nar es capaz de consumir múltiples anfitriones en un breve periodo de tiempo.[9]
 
+Cuando una persona se ha tragado una gema y vincula a Yelig-nar, un humo negro se arremolina alrededor de ellos.[5] Sus ojos se oscurecen a un color rojo que ocasionalmente cambia entre matices específicos como el carmesí o un rojo oscuro como la sangre.[6] Les crece gradualmente un caparazón y cristales de amatista que brillan con una profunda luz violeta por todas sus partes, incluyendo sus extremidades y cabezas. Con el tiempo, incluso los órganos situados en la cavidad torácica de la persona serán sustituidos por una enorme amatista cubierta de venas oscuras. La amatista central del torso constituye un punto débil para Yelig-nar; cuando sufre daños, su brillo parpadea. Una vez que la amatista recibe suficientes daños, estallará. Cuando la persona con la que se ha vinculado Yelig-nar muere, un humo oscuro se escapa del cadáver.
 
+Un vínculo con Yelig-nar otorga a una persona la habilidad para usar nueve [[Potencias]],[4][10] siendo la única a la que no acceden [[Adhesión]][fn 1][12] No se sabe de dónde sale la fuente de poder para estas Potencias, pero es posible que Yelig-nar use [[Luz del vacío\|luz del vacío]]. También parece posible que Yelig-nar otorge habilidades sobrenaturales en combate.[6][9]
 
-4 Notes. [[#Notes]] 
+De acuerdo con la mitología, Yelig-nar supuestamente consume almas, pero no se sabe con certeza qué significa esto.[13] Es posible que simplemente se refiera a la gente con la que se vincula, ya que se alimenta de su [[Identidad]] y [[Conexión]],[14] aunque no se sabe si el daño es permanente. Yelig-nar consume a sus víctimas por completo, como [[Sangre Nocturna]], lo que quiere decir que no aparecerán en [[Shadesmar]] antes de viajar al [[Más Allá]] tras su muerte.[15]
 
+## Historia
 
-## Appearance and Personality
-Instead of having a specific physical appearance, Yelig-nar is capable of joining with people who swallow a [[Gemstone\|gemstone]].
-In [[Shadesmar\|Shadesmar]], Yelig-nar takes the form of a swirling figure of black smoke the size of a normal person.
+### Historia temprana
 
-## Attributes and Abilities
->“*Yelig-nar had great powers, perhaps the powers of all [[Surge\|Surges]] compounded in one. He could transform any [[Voidbringer\|Voidbringer]] into an extremely dangerous enemy. Curiously, three legends I found mention swallowing a gemstone to engage this process.*”
-\-From Hessi’s Mythica, page 27[4]
+Se desconoce el origen de Yelig-nar. No se sabe con certeza cuándo surgió. Yelig-nar estuvo involucrado en las [[Desolación\|Desolaciones]] pasadas;[16] una vez se coló en la cancillería de [[Nohadon]] y mató a todos sus escribas.[17] Durante otra batalla, se sabe que se ha vinculado con doce cantores diferentes en rápida sucesión.[9] Después del [[Aharietiam]], Yelig-nar parece haber permanecido en [[Roshar]], aunque no se conocen las acciones que pude haber realizado. Yelig-nar es mencionado en un trabajo escrito de [[Traxil]] que se citaba a menudo,[18] pero algunos, incluyendo a [[Jasnah Kholin]], dudaban de su autenticidad.[1]
 
+>“*Si deseas el poder prometido, ingiere eso. Y luego intenta controlar a quien vendrá detrás. Pero te lo advierto, en [[Kholinar]] la reina lo intentó y el poder terminó consumiéndola.*”
+>\- Odium a Meridas Amaram[3]
 
-Yelig-nar is capable of joining with people who swallow a [[Gemstone\|gemstone]]. This gemstone seems to serve as a housing for Yelig-nar. It appears that the people who bond with Yelig-nar maintain their personality and memories, at least initially, but they must control him if they do not wish to be consumed by him. Yelig-nar can only bond with his host before consuming them. Yelig-nar is capable of consuming multiple hosts in a short timeframe.
-When a person has swallowed a gemstone and bonds Yelig-nar, a dark smoke swirls around them. Their eyes darken to a red color that occasionally shifts between specific shades such as crimson or a dark blood red. They gradually grow carapace and amethyst crystals that glow with a deep violet light from all over their bodies, including their limbs and heads. Eventually even the organs within the person's chest cavity will be replaced with an enormous amethyst overgrown with dark veins. The central amethyst in the torso is a weak spot for Yelig-nar; when it is damaged its glow will flicker. Once the amethyst sustains sufficient damage, it will explode. When the person Yelig-nar has bonded is killed, a dark smoke escapes from the corpse.
-A bond with Yelig-nar grants a person the ability to make use of nine [[Surge\|Surges]], the only one not accessed by them being [[Adhesion\|Adhesion]]. It is uncertain where the power source for these Surges comes from, but it is possible that Yelig-nar makes use of [[Voidlight\|Voidlight]]. It also seems possible that Yelig-nar grants preternatural skills in combat.
-According to mythology, Yelig-nar supposedly consumes souls, but it is not known for certain what this means. It is likely that it simply refers to the people he bonds with, since he feeds on their [[Identity\|Identity]] and [[Connection\|Connection]], but it is uncertain if the damage is permanent. Yelig-nar consumes his victims entirely, like [[Nightblood\|Nightblood]], meaning they would not appear in [[Shadesmar\|Shadesmar]] before traveling to the [[Beyond\|Beyond]] upon dying.
+### Verdadera Desolación
 
-## History
-### Early History
-Yelig-nar's origin is unknown. It is uncertain when he came into being. Yelig-nar was involved in the past [[Desolation\|Desolations]]; he once broke into [[Nohadon\|Nohadon's]] chancery and killed all of Nohadon's scribes. During another battle, he is known to have bonded with twelve different singers in rapid succesion. Following [[Aharietiam\|Aharietiam]], Yelig-nar seems to have remained on [[Roshar\|Roshar]], although any actions he may have taken are unknown. Yelig-nar was mentioned in a work of writing by [[Traxil\|Traxil]] that was often cited, but some, including [[Jasnah Kholin\|Jasnah Kholin]], doubted its authenticity.
-
->“*If you wish for the promised power, ingest that—then try to control the one who follows. But be warned, the queen at [[Kholinar\|Kholinar]] tried this, and the power consumed her.*”
-\-Odium to Meridas Amaram[3]
-
-### True Desolation
 #### Kholinar
-Following the arrival of the [[Everstorm\|Everstorm]] and the beginning of the [[True Desolation\|True Desolation]], Yelig-nar became active again. [[Alethi\|Alethi]] Queen [[Aesudan Kholin\|Aesudan Kholin]], inspired by her father-in-law King [[Gavilar\|Gavilar]], began an investigation into the [[Unmade\|Unmade]]. She successfully managed to bond Yelig-nar, beginning her transformation during the [[Siege of Kholinar\|Siege of Kholinar]] during [[Kholinar Wall Guard\|Kholinar Wall Guard's]] attack on the palace. She and her [[Queen's Guard\|Queen's Guard]] followed [[Kaladin\|Kaladin]] and King [[Elhokar\|Elhokar]] down into the eastern gallery of the palace, but she did not pursue them after Elhokar's death. However, Aesudan was not strong enough to control Yelig-nar and sometime afterward the power consumed her.
 
-#### Battle of Thaylen Field
-During the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Highlord [[Meridas Amaram\|Meridas Amaram]] swallowed an amethyst and bonded with Yelig-nar in fulfillment of the promised power [[Odium\|Odium]] had offered him. He and some of the [[Fused\|Fused]] fought Kaladin as Amaram transformed, growing amethyst crystals from his body. Kaladin successfully managed to crack the gemstone that had replaced Amaram's heart, heavily injuring him and knocking him out of the battle for a time. Later, when [[Nergaoul\|Nergaoul]] was captured, Amaram confronted a heavily wounded Kaladin who had exhausted his [[Stormlight\|Stormlight]]. Amaram nearly killed Kaladin with a [[Shardblade\|Shardblade]]. However, [[Rock\|Rock]] arrived in time to shoot Amaram in the head and chest with arrows from a [[Grandbow\|grandbow]], shattering Amaram's central amethyst, killing Amaram and separating Yelig-nar from his host.
+Siguiendo la llegada de la [[Tormenta eterna\|tormenta eterna]] y el comienzo de la [[Verdadera Desolación]], Yelig-nar volvió a estar activo. La reina [[Alezi\|alezi]] [[Aesudan Kholin]], inspirada por su suegro el rey [[Gavilar]], comenzó una investigación sobre los [[Deshecho\|Deshechos]].[5] Consiguió vincular a Yelig-nar, comenzando su transformación durante el [[Asedio a Kholinar\|asedio a Kholinar]] durante el ataque al palacio por parte de la [[Guardia de la Muralla de Kholinar]]. Ella y su [[Palacio de Kholinar\|guardia de la reina]] siguieron a [[Kaladin]] y al rey [[Elhokar]] a la galería este del palacio, pero no les siguió más tras la muerte de Elhokar. Sin embargo, Aesudan no era suficientemente fuerte para controlar a Yelig-nar y un tiempo después, el poder la consumió.[3]
 
-#### Second Battle of Narak
-Yelig-nar fought at the [[Second Battle of Narak\|Second Battle of Narak]].
+#### Batalla de la Explanada Thayleña
 
+Durante la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], el alto señor [[Meridas Amaram]] se tragó una amatista y se vinculó con Yelig-nar[6] en cumplimiento de la promesa de poder que [[Odium]] le había ofrecido.[3] Él y algunos de los [[Fusionado\|Fusionados]] lucharon contra [[Kaladin]] mientras Amaram se transformaba, creciéndole cristales de amatista por su cuerpo.[6] Kaladin consiguió romper la gema que había reemplazado el corazón de Amaram, hiriéndolo gravemente y dejándolo fuera de combate por un tiempo. Más tarde, cuando [[Nergaoul]] fue capturado, Amaram se enfrentó con un gravemente herido Kaladin que había agotado su [[Luz tormentosa\|luz tormentosa]]. Amaram casi mata a Kaladin con una [[Espada esquirlada\|espada esquirlada]]. Sin embargo, [[Roca]] llegó justo a tiempo de disparar a Amaram en la cabeza y en el pecho con flechas de un [[Granarco\|granarco]], fragmentando la amatista central de Amaram, matándolo y separando a Yelig-nar de su huésped.
 
+#### Segunda batalla de Narak
 
-https://coppermind.net/wiki/Yelig-nar
+Yelig-nar luchó en la [[Segunda batalla de Narak\|segunda batalla de Narak]].[8]

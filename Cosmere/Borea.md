@@ -1,24 +1,24 @@
-|**Borea**|
+---
+url: "https://es.coppermind.net/wiki/Borea"
+---
+|**Borea **||
 |-|-|
-|**Abilities**|[[Splinter\|Splinter]] of [[Honor\|Honor]]|
-|**Titles**|First mate|
-|**Species**|[[Honorspren\|Honorspren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Astilla]] de [[Honor]]|
+|**Títulos **|Primera oficial|
+|**Especie **|[[Honorspren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“* It really is as you say. A Shardblade that requires no spren—no enslavement. This is something else. How did you do it?*”
-\- Borea to Azure on her Blade[1]
+>“* De veras es como dices. Una hoja esquirlada que no requiere un spren, no requiere esclavitud. esto es algo más. ¿Cómo lo conseguiste? *”
+>\- Borea a Celeste sobre su hoja esquirlada[1]
 
+**Borea** es una [[Honorspren\|honorspren]] que sirve como primera oficial en el *[[Sendero de Honor]]*.[1]
 
-**Borea** is an [[Honorspren\|honorspren]] who serves as the first mate of the ship *[[Honor's Path\|Honor's Path]]*.
-Borea had some sort of encounter with [[Nightblood\|Nightblood]] or had heard of his passage through [[Lasting Integrity\|Lasting Integrity]]. In 1174, Borea was on the *Honor's Path* when they took [[Sylphrena\|Sylphrena]] and her companions aboard. [[Vivenna\|Azure]] spoke to Borea and explained to her that her weapon was a [[Shardblade\|Shardblade]] that required no [[Spren\|spren]] to be made. Azure told Borea that in exchange for the return of her weapon, information on [[Nightblood\|Nightblood]], and eventual passage to her destination, she would explain to Borea how her weapon had been crafted. Borea drew Azure's Blade herself and was investigated by her. Borea expressed shock that Azure had a Shardblade that required no enslavement and agreed to the deal.
-Like [[Notum\|Notum]], Borea wears a stiff and no nonsense uniform.
+Borea tiene algún tipo de encuentro con [[Sangre Nocturna]] o ha oído de su paso por [[Integridad Duradera]].[1] En 1174, Borea estaba en el *Sendero de Honor* cuando tomaron a [[Sylphrena]] ay sus compañeros a bordo. [[Vivenna\|Celeste]] habló con Borea y le explicó que su arma era una [[Espada esquirlada\|espada esquirlada]] que no requería [[Spren\|spren]] para hacerse. Celeste le dijo a Borea que a cambio de devolverle su arma, información de [[Sangre Nocturna]], y un eventtual pasaje a su destino, le explicaría a Borea cómo se había creado su arma. Borea desenvainó la hoja de Celeste y la investigó. Borea expresó su sorpresa por que Celeste tuviera una hoja esquirlada que no requería esclavitud y aceptó el trato.
 
-## Trivia
-Borea's name, like that of a number of other honorspren, is derived from real-world linguistics related to the wind. Specifically, she is named for , the Ancient Greek god of the North Wind.
+Como [[Notum]], Borea lleva un uniforme almidonado y sin tonterías.[1]
 
+## Curiosidades
 
-
-
-https://coppermind.net/wiki/Borea
+- El nombre de Borea, como el de otros honorspren, deriva de una forma lingüística del mundo real relacionada con el viento.[2] Específicamente, se llama así por Bóreas, el antiguo dios griego del viento del norte.

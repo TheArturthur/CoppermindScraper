@@ -1,43 +1,40 @@
-|**Ico**|
+---
+url: "https://es.coppermind.net/wiki/Ico"
+---
+|**Ico **||
 |-|-|
-||
-|**Family**|
-|**Parents**|[[Ico's father\|Father]]|
-|**Abilities**|[[Splinter\|Splinter]]|
-|**Profession**|Ship's captain|
-|**Species**|[[Reacher\|Reacher]]|
-|**Residence**|[[Shadesmar\|Shadesmar]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Captain_Ico.png]]||
+|**Familia **||
+|**Padres **|[[Padre de Ico\|Padre]][1]|
+|**Capacidades **|[[Astilla]]|
+|**Oficio **|Capitán del barco|
+|**Especie **|[[Alcanzador]]|
+|**Residencia **|[[Shadesmar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“*I did not mean an insult, regardless. You are not to be blamed. Betraying oaths is simply your nature, as a human.*”
-\-Ico[1]
+>“*En todo caso, no pretendía insultarte. No es culpa tuya. Traicionar los juramentos está en tu naturaleza, como humano, nada más. *”
+>\- Ico[1]
 
+**Ico** es un [[Alcanzador]] en [[Shadesmar]], el [[Subastral\|subastral]] de [[Roshar]]. Capitanea un [[Barco de Ico\|barco]] mercante tripulado por compañeros [[Alcanzador\|alcanzadores]].[2]
 
-**Ico** is a [[Reacher\|Reacher]] in [[Shadesmar\|Shadesmar]], the [[Subastral\|subastral]] of [[Roshar\|Roshar]]. He captains a merchant [[Ico's ship\|ship]] crewed by fellow [[Reacher\|Reachers]].
+## Apariencia y personalidad
 
-## Contents
+Ico tiene piel de bronce metálico y parece humano. Es más bajo que un [[Alezi\|alezi]] y de constitución robusta. Viste ropas humanas de color canela con muchos bolsillos abotonados.[2] Tiene unos ojos parecidos a los [[Shin\|shin]] que parecen hechos de bronce con agujeros en las pupilas.[3][2]
 
-1 Appearance & Personality. [[#Appearance .26 Personality]] 
-2 History. [[#History]] 
-3 Family. [[#Family]] 
-4 Notes. [[#Notes]] 
+Ico es un Spren de pocas palabras; es muy brusco y dice lo que piensa. Tiene la amabilidad de facilitar al grupo de humanos y [[Spren\|spren]] que huyen de [[Kholinar]] el paso a [[Celebrant]] y les ayuda explicándoles algunas cosas, como la moneda y cómo funciona la [[Luz tormentosa\|luz tormentosa]] en Shadesmar,[2] los spren [[Ojomuerto\|ojomuertos]], y cómo encontrar un nuevo pasaje en Celebrant.[1] A veces se exaspera, pero es comprensivo y práctico. Cree que no se puede confiar en los juramentos de los humanos y lo dice, pero se avergüenza cuando se da cuenta de que ha sido grosero.[1]
 
+![[attachments/250px-Reachers_by_EccoS.jpg|Pilotando su <<Barco de Ico\|barco>>]] 
 
-## Appearance & Personality
-Ico has metallic bronze skin and looks human. He is shorter than an [[Alethi\|Alethi]] and sturdily built. He wears tan-colored human clothing that has many buttoned pockets. He has [[Shin\|Shin]]-like eyes that seem to be made of bronze with holes for pupils.
-Ico is a spren of very few words; he is very brusque and speaks his mind. He is kind enough to give the group of humans and [[Spren\|spren]] fleeing [[Kholinar\|Kholinar]] passage to [[Celebrant\|Celebrant]] and is helpful in explaining some things to them, such as currency and how [[Stormlight\|Stormlight]] works in Shadesmar, [[Deadeye\|deadeye]] spren, and how to find new passage in Celebrant. He gets exasperated at times, but he is understanding and practical. He believes humans cannot be trusted with oaths and says as much, but grows embarrassed when he realizes that this was rude.
+## Historia
 
-  Piloting his <<Ico's ship\|ship>>
-## History
-Ico was born before the [[Recreance\|Recreance]]. At some point he became captain of a [[Ico's ship\|ship]], and around 1174, Ico and his crew picked up [[Kaladin\|Kaladin]], [[Shallan\|Shallan]], [[Adolin\|Adolin]], [[Sylphrena\|Sylphrena]], [[Pattern\|Pattern]], [[Vivenna\|Vivenna]], and [[Mayalaran\|Mayalaran]] from [[Riino's lighthouse\|Riino's lighthouse]] and gave them passage to [[Celebrant\|Celebrant]]. Captain Ico used their [[Stormlight\|Stormlight]] to power a [[Hydrator\|hydrator]], which used a bead of ice to produce water for the humans to drink. He and his crew also sold the humans clothing to wear. He refused to take them either to [[Thaylen City\|Thaylen City]] or to [[Cultivation's Perpendicularity\|Cultivation's Perpendicularity]]; Celebrant was as far west as he was willing to go because of the stories of ships vanishing and of other trouble to the east. Ico advised the group that they should stay in Shadesmar, claiming that the [[Physical Realm\|Physical Realm]] was not a pleasant place at the moment.
-During the scheduled inspection of his ship in Celebrant, Captain Ico was questioned by one of the [[Fused\|Fused]]. The Fused, [[Kyril\|Kyril]], accidentally set Ico's ship on fire when he was trying to scare him into giving information on the humans. He picked Ico up and dropped him onto the docks while the rest of the crew fled the burning ship.
+Ico nació antes de la [[Traición]].[1] En algún momento se convirtió en capitán de un [[Barco de Ico\|barco]], y alrededor de 1174, Ico y su tripulación recogieron a [[Kaladin]], [[Shallan]], [[Adolin]], [[Sylphrena]], [[Patrón]], [[Vivenna]] y [[Mayalaran]] del [[Faro de Riino\|faro de Riino]] y les dieron pasaje a [[Celebrant]].[3][2] El capitán Ico utilizó su [[Luz tormentosa\|luz tormentosa]] para alimentar un [[Hidrador\|hidrador]], que utilizaba una cuenta de hielo para producir agua para que bebiesen los humanos.[2][4] Él y su tripulación también vendieron a los humanos ropa para vestirse. Se negó a llevarlos ni a [[Ciudad Thaylen]] ni a la [[Perpendicularidad de Cultivación]]; Celebrant era lo más al oeste que estaba dispuesto a ir debido a las historias de desaparición de barcos y de otros problemas al este. Ico aconsejó al grupo que se quedasen en Shadesmar, alegando que el [[Reino Físico]] no era un lugar agradable en ese momento.[1]
 
-## Family
-Ico has a father who is a deadeye. He keeps him locked in a room in the cargo hold of his ship to keep him from wandering the decks and falling overboard in search of the human carrying his corpse.
-Ico also has a daughter who used to work at a currency exchange in Celebrant. He says that she "ran off chasing stupid dreams." It is possible that this could be [[Timbre\|Timbre]].
+Durante la inspección programada de su barco en Celebrant, el capitán Ico fue interrogado por uno de los [[Fusionado\|Fusionados]]. Este, [[Kyril]], prendió fuego accidentalmente a la nave de Ico cuando intentaba asustarlo para que le diese información sobre los humanos. Levantó a Ico y lo dejó caer en los muelles mientras el resto de la tripulación huía del barco en llamas.[4]
 
+## Familia
 
+Ico tiene un padre que es un ojomuerto. Lo mantiene encerrado en una habitación de la bodega de carga de su barco para evitar que deambule por las cubiertas y caiga por la borda en busca del humano que transporta su cadáver.[1]
 
-https://coppermind.net/wiki/Ico
+Ico también tiene una hija que trabajaba en una casa de cambio en Celebrant. Dice que ella se marchó «persiguiendo sueños estúpidos».[1] Es posible que se trate de [[Timbre]].

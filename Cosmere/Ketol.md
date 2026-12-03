@@ -1,14 +1,14 @@
-|**Ketol**|
+---
+url: "https://es.coppermind.net/wiki/Ketol"
+---
+|**Ketol **||
 |-|-|
-|**Residence**|[[Kae\|Kae]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Residencia **|[[Kae]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Ketol** is an [[Arelene\|Arelene]] court attendant on [[Sel\|Sel]]. He is a tall, gaunt man with a bored expression who does his job well but without excitement.
-King [[Iadon\|Iadon]] sent Ketol to meet [[Sarene\|Sarene]] when she arrived in [[Kae\|Kae]]. He was the one to inform her of [[Raoden\|Raoden's]] "death". When Sarene asked to see Raoden's casket, Ketol protested that he had been told to take her to the king right away. He gave in, however, and took her to the funeral tent, where he and some packmen cleared a path to the casket. Afterwards, Ketol took Sarene to the court and instructed her on how to approach the king.
+**Ketol** es un asistente de la corte de [[Arelon]] en [[Sel]]. Es un hombre alto y enjuto con expresión aburrida que hace bien su trabajo pero sin entusiasmo.[1]
 
-
-
-https://coppermind.net/wiki/Ketol
+El rey [[Iadon]] envió a Ketol a reunirse con [[Sarene]] cuando ésta llegó a [[Kae]]. Fue él quien le informó de la "muerte" de [[Raoden]]. Cuando Sarene pidió ver el ataúd del príncipe, Ketol protestó porque le habían dicho que la llevara ante el rey de inmediato. Sin embargo, cedió y la llevó a la carpa funeraria, donde él y unos mozos de carga abrieron camino hasta el ataúd. Después, Ketol llevó a Sarene a la corte y la instruyó sobre cómo acercarse al rey.[1]

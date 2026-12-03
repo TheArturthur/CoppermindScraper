@@ -1,23 +1,26 @@
-|**Melloni**|
+---
+url: "https://es.coppermind.net/wiki/Melloni"
+---
+|**Melloni **||
 |-|-|
-|**Parents**|[[Ais\|Ais]], [[Mellis\|Mellis]]|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Ethnicity**|[[Kerztian\|Kerztian]], [[Lossand\|Lossandin]]|
-|**Nationality**|[[Lossandin\|Lossandin]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Padres **|[[Ais]], [[Mellis]]|
+|**Residencia **|[[Kezare]]|
+|**Etnia **|[[Kerzta\|Kerztiana]], [[Lossand\|lossandina]]|
+|**Nacionalidad **|[[De Lossand\|de Lossand]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-**Melloni**, often called **Melly**, is the daughter of [[Ais\|Ais]] and [[Mellis\|Mellis]]. She lives in [[Kezare\|Kezare]] on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]].
+**Melloni**, a menudo llamada **Melly**,[1] es la hija de [[Ais]] y [[Mellis]]. Vive en [[Kezare]], en el [[Lado Diurno]] de [[Taldain]].[2]
 
-## Appearance and Personality
-Melloni is a young girl who appears to be around seven years old. She is seen wearing purple clothing and accessories, and she sleeps with a teddy bear under a purple blanket. She has brown hair worn in pigtails and tan skin like that of her parents; her mother is ethnically [[Kerztian\|Kerztian]] and her father is [[Lossand\|Lossandin]].
+## Apariencia y personalidad
 
-## History
-Melloni was aware of her mother's dangerous profession as a [[Trackt\|trackt]], and she sometimes worried that Ais would not come home safe. When the investigation into [[Sharezan\|Sharezan]] began to heat up, Ais, fearing for their safety, tried to convince Mellis to take Melloni and seek refuge in the south. Mellis would not listen and stayed in Kezare with Melloni. Ais checked in with her family when she was able, including on her way to meet with [[Raagent\|Raagent]].
-After revealing his true identity to Ais, Sharezan went to her house in an attempt to kill Mellis and Melloni as retribution for Ais's investigation. However, [[Kenton\|Kenton]] happened to be there looking for Ais and saved their lives by using [[Sand mastery\|sand mastery]] to throw Sharezan through a wall. Mellis expressed regret that he had not fled Kezare with Melloni when Ais asked him to.
-After Ais resigned her position as Senior Trackt, Melloni joined her family on a journey to [[Ker Kedasha\|Ker Kedasha]] where Ais hoped to find spiritual guidance from the [[A'kar\|A'kar]].
+Melloni es una niña que parece tener unos siete años.[2] Se la ve con ropa y accesorios morados, y duerme con un osito de peluche bajo una manta morada. Tiene el pelo castaño recogido en coletas y la piel morena, como la de sus padres; [2] su madre es de etnia [[Kerzta\|kerztiana]] y su padre es [[Lossand\|lossandino]].[3]
 
+## Historia
 
+Melloni conocía la peligrosa profesión de su madre como [[Trackt\|trackt]], y a veces le preocupaba que Ais no volviera a casa sana y salva.[2] Cuando la investigación sobre [[Sharezan]] empezó a caldearse, Ais, temiendo por su seguridad, intentó convencer a Mellis de que se llevara a Melloni y buscara refugio en el sur. Mellis no le hizo caso y se quedó en Kezare con Melloni.[1] Ais se reunió con su familia siempre que pudo, incluso cuando iba a reunirse con [[Raagent]].[4]
 
-https://coppermind.net/wiki/Melloni
+Tras revelar su verdadera identidad a Ais, Sharezan fue a su casa en un intento de matar a Mellis y Melloni como venganza por la investigación de Ais. Sin embargo, [[Kenton]] estaba allí buscando a Ais y les salvó la vida utilizando su [[Maestría de la arena\|maestría de la arena]] para arrojar a Sharezan a través de una pared.[5] Mellis lamentó no haber huido de Kezare con Melloni cuando Ais se lo pidió.[5]
+
+Después de que Ais renunciara a su puesto de trackt superior, Melloni se unió a su familia en un viaje a [[Ker Kedasha]], donde Ais esperaba encontrar la guía espiritual del A'Kar.[3]

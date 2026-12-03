@@ -1,15 +1,15 @@
-|**Lyndel**|
+---
+url: "https://es.coppermind.net/wiki/Lyndel"
+---
+|**Lyndel **||
 |-|-|
-|**Died**|Ishi 1172|
-|**Profession**|Member of Kaladin's squad in Amaram's army|
-|**Groups**|Amaram's army, [[Kaladin's squad\|Kaladin's squad]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Ishi 1172[1]|
+|**Oficio **|Miembro del escuadrón de Kaladin en el ejército de Amaram|
+|**Grupo **|Ejército de Amaram, [[Escuadrón de Kaladin]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Lyndel** was a soldier in [[Amaram\|Amaram's]] army on [[Roshar\|Roshar]].
-He was a member of [[Kaladin\|Kaladin's]] squad, and was killed by a [[Helaran Davar\|Shardbearer]] who attacked. Lyndel was trampled, and had his face smashed in before dying.
+**Lyndel** era un soldado del ejército de [[Amaram]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Lyndel
+Era miembro del escuadrón de [[Kaladin]] y fue asesinado por un [[Helaran Davar\|portador de esquirlada]] que atacó. Lyndel fue pisoteado y le destrozaron la cara antes de morir.

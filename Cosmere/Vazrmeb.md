@@ -1,22 +1,25 @@
-|**Vazrmeb**|
+---
+url: "https://es.coppermind.net/wiki/Vazrmeb"
+---
+|**Vazrmeb **||
 |-|-|
-|**Died**|*[[First Dreams\|First Dreams]]*|
-|**Profession**|Ship's captain|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|*[[Primeros Sueños]]*[1]|
+|**Oficio **|Capitán de barco|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Vazrmeb** is the captain of the ship *[[First Dreams\|First Dreams]]* on [[Roshar\|Roshar]].
+**Vazrmeb** es el capitán del barco *[[Primeros Sueños]]* en [[Roshar]].[1]
 
-## Appearance and personality
-Vazrmeb is [[Thaylen\|Thaylen]] and has the long white eyebrows characteristic of his people. He has long, curly hair. He is unusually tall for a Thaylen, as tall as a typical [[Alethi\|Alethi]], and has large arms and hands. [[Kaza\|Kaza]] remarks that he does not conform to the stereotypical image of Thaylens as parsimonious merchants. He is boisterous and appears to be a skilled captain, as he is able to keep his crew organized through a deadly storm.
+## Apariencia y personalidad
 
-## History
-Vazrmeb was infatuated with the legends of hidden riches on [[Akinah\|Akinah]] in [[Aimia\|Aimia]]. Although most Rosharans considered Akinah unreachable, he and his helmsman [[Droz\|Droz]] sought to travel to the island. Few sailors were willing to attempt this journey, so Vazrmeb hired a mercenary crew in [[Steen\|Steen]]. It is not clear whether he owned the ship *First Dreams* or if it was chartered. He had at least some prior knowledge of the stone spikes blocking entry to Akinah, and hired Kaza in [[Liafor\|Liafor]] (at great expense) to Soulcast them into smoke.
-*First Dreams* sailed north from [[Liafor\|Liafor]] and encountered a massive storm on the [[Aimian Sea\|Aimian Sea]] that abruptly ended near Akinah. Kaza was able to Soulcast the spikes, allowing the crew to approach the island in dinghies. However, Vazrmeb had been poisoned and killed along with the rest of the crew by the ship's cook, a [[Sleepless\|Sleepless]] posing as a human. Kaza was the only person besides the cook to reach the shore alive, and before she ended her life she noticed that the island did in fact appear to contain the [[Gemheart\|gemhearts]] that Vazrmeb was seeking. However, these gemhearts would later prove to be fake.
-[[Navani Kholin\|Navani Kholin]] later learned of Vazrmeb's ambition from the prince of [[Liafor\|Liafor]] while investigating the mysterious reappearance of the *First Dreams* as a ghost ship, although she did not know his fate.
+Vazrmeb es [[Thayleño\|thayleño]] y tiene las largas cejas blancas características de su pueblo. Tiene el pelo largo y rizado. Es inusualmente alto para un thayleño, tanto como un [[Alezi\|alezi]] promedio, teniendo brazos y manos grandes como estos.[1] [[Kaza]] comenta que no se ajusta a la imagen típica de los thayleños como comerciantes parsimoniosos.[1] Es escandaloso y parece un capitán hábil, ya que es capaz de mantener organizada a su tripulación durante una tormenta mortal.[1]
 
+## Historia
 
+Vazrmeb se obsesionó con las leyendas de riquezas ocultas en [[Akinah]], en [[Aimia]].[2] Aunque la mayoría de los rosharianos consideraban que Akinah era inalcanzable, él y su timonel [[Droz]] intentaron viajar a la isla. Pocos marineros estaban dispuestos a intentar este viaje, por lo que Vazrmeb contrató a una tripulación mercenaria en [[Steen]]. No está claro si el barco *Primeros Sueños* era de su propiedad o si estaba alquilado. Conocía de antemano los pinchos de piedra que bloqueaban la entrada a Akinah y contrató a Kaza en [[Liafor]] (a un alto coste) para moldearlos en humo.[1]
 
-https://coppermind.net/wiki/Vazrmeb
+El *Primeros Sueños* navegó hacia el norte desde [[Liafor]] y se encontró con una enorme tormenta en el [[Mar de Aimia\|mar de Aimia]] que terminaba abruptamente cerca de Akinah.[1] Kaza pudo usar el moldeado de almas con los pinchos, lo que permitió a la tripulación acercarse a la isla en botes. Sin embargo, Vazrmeb había sido envenenado y asesinado junto con el resto de la tripulación por el cocinero del barco, un [[Insomne]] que se hacía pasar por humano.[1] Kaza fue la única persona, aparte del cocinero, que llegó con vida a la orilla, y antes de acabar con su vida se dio cuenta de que, efectivamente, la isla parecía contener las [[Gema corazón\|gemas corazón]] que buscaba Vazrmeb.[1] Sin embargo, más tarde se demostró que eran falsas.[3]
+
+[[Navani Kholin]] se enteró más tarde de la pretensión de Vazrmeb por el príncipe de [[Liafor]] mientras investigaba la misteriosa reaparición del *Primeros Sueños* como barco fantasma, aunque desconocía lo que le ocurrió.[2]

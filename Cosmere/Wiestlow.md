@@ -1,12 +1,12 @@
-|**Wiestlow**|
+---
+url: "https://es.coppermind.net/wiki/Wiestlow"
+---
+|**Wiestlow **||
 |-|-|
-|**Region**|[[Southern Scadrial\|Southern Scadrial]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Scadrial del sur]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Wiestlow** is a settlement in [[Southern Scadrial\|Southern Scadrial]], presumably located in the [[/wiki/Southern Scadrian#Malwish]]. People from Wiestlow have a distinct accent.
-It is the hometown of [[Allik Neverfar\|Allik Neverfar's]] family.
+**Wiestlow** es un asentamiento en [[Scadrial del sur]], presumiblemente ubicada en la [[Scadrial del sur\|nación Malwish]]. La gente de Wiestlow tienen un acento particular.[1]
 
-
-
-https://coppermind.net/wiki/Wiestlow
+Es la ciudad natal de la familia de [[Allik Nuncalejos]].[1]

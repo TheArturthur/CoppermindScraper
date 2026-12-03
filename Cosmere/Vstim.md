@@ -1,57 +1,56 @@
-|**Vstim**|
+---
+url: "https://es.coppermind.net/wiki/Vstim"
+---
+|**Vstim **||
 |-|-|
-||
-|**Relatives**|[[Chanrm\|Chanrm]]|
-|**Profession**|Merchant, Minister of Trade|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Vstim_by_Dragontrill.png]]||
+|**Familia **||
+|**Parientes **|[[Chanrm]][1]|
+|**Oficio **|Comerciante, Ministro de Comercio|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Vstim** is a [[Thaylen\|Thaylen]] merchant on [[Roshar\|Roshar]]. He is currently employed as the Minister of Trade for [[Queen Fen\|Queen Fen]], the highest civil position in the Thaylen government. He was "babsk" to [[Rysn\|Rysn]], a position consisting of a master to an apprentice, and also her legal father until he pronounced her a merchant in her own right.
+**Vstim** es un comerciante [[Thaylenah\|thayleño]] en [[Roshar]]. En la actualidad trabaja como Ministro de Comercio de la [[Reina Fen]], el cargo civil más alto del gobierno thayleño.[2] Fue «babsk» de [[Rysn]], un cargo que consiste en un maestro para un aprendiz, y también su padre legal hasta que la declaró comerciante por derecho propio.[3]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+Vstim tiene más de 70 años y es descrito por [[Rysn]] como «ágil para su edad».[2] Prefiere vestir la ropa de mercader thayleño, que consiste en una túnica rígidamente almidonada y un sombrero cónico.[3] Es muy rico y sigue las [[Pasiones]].
 
-2. [[#Shinovar]] 
-2. [[#Reshi Isles]] 
-2. [[#Thaylen City]] 
-2. [[#Rysn.27s Journey to Akinah]] 
-2. [[#Post-expedition]] 
+## Historia
 
-
-3 Notes. [[#Notes]] 
-
-
-## Appearance and Personality
-Vstim is in his 70's and described by [[Rysn\|Rysn]] as "spry for his years." He prefers to wear [[Thaylen\|Thaylen]] merchant's clothing consisting of stiffly starched robes and a conical hat. He is very wealthy and follows the [[Passions\|Passions]]. 
-
-## History
 ### Shinovar
-Vstim traveled to [[Shinovar\|Shinovar]] with his apprentice [[Rysn\|Rysn]] to trade with [[Thresh-son-Esan\|Thresh-son-Esan]]. He brought [[Soulcast\|Soulcast]] metal and traded in exchange for [[Chicken\|chicken]]. It is revealed  that seven years before, in another trade he received [[Szeth\|Szeth]], whom he describes as the "best servant I ever had." Every time he comes back to Shinovar he asks Thresh to trade him another Shin soldier, which is denied by Thresh because Szeth had been [[Truthless\|Truthless]].
 
-### Reshi Isles
-A year later Vstim and Rysn traveled to the [[Reshi Isles\|Reshi Isles]]. He feigned sickness in order to allow her to take charge of the trade for herself. Rysn met [[Talik\|Talik]] and in attempting to prove her boldness to the natives, ended up falling off the top of the [[Tai-na\|Tai-na]] and into the water below. The fall shattered her legs. Afterward Vstim reappeared and revealed he had feigned sickness in order to give her a chance to lead as trademaster to see how she would do. Rysn figured out that Vstim was previously Talik's babsk. It was also revealed by the [[Ral-na\|Reshi king]] that Vstim had gained the islanders' respect a long time ago by hunting down a [[Coracot\|coracot]].
+Vstim viajó a [[Shinovar]] con su aprendiz [[Rysn]] para comerciar con [[Thresh-hijo-Esan]]. Llevó metal [[Moldear almas\|moldeado]] y lo intercambió por [[Pollo\|pollos]]. Se revela que siete años antes, en otro trueque, recibió a [[Szeth]], a quien describe como el «mejor sirviente que he tenido». Cada vez que vuelve a Shinovar le pide a Thresh que le intercambie otro soldado shin, lo que es rechazado por Thresh porque Szeth había sido un [[Sinverdad]].[3]
 
-### Thaylen City
-When Rysn was working in the [[Thaylen Gemstone Reserve\|Thaylen Gemstone Reserve]], a job that Vstim arranged for her, he unexpectedly visited Rysn. He told her that Queen Fen offered him a job as Minister of Trade, "the highest civilian appointment in the kingdom". Then he handed Rysn a box, containing a wound-up cord of white rope and a deed of ownership to the *[[Wandersail (1174 ship)\|Wandersail]]*, so Rysn could still be a merchant even though she can't walk. He also offered to fund her first trade run.
-Following that, Rysn gave Vstim a tour through the vault and shows him the [[King's Drop\|King's Drop]]. As they begin to inventory the vault, they get attacked by one of the guards, a disguised [[Fused\|Fused]]. The attacker slashed at Vstim and locked him in a smaller vault.
-Later, Highprince [[Dalinar Kholin\|Dalinar Kholin]] found Rysn and the wounded Vstim amid the wreckage of the collapsed Thaylen Gemstone Reserve building. He asked Rysn what happened, and Vstim is attended to.
+### Islas Reshi
 
-### Rysn's Journey to Akinah
-Prior to Rysn meeting with Queen [[Navani Kholin\|Navani Kholin]], Vstim shared information with her about a secret Alethi [[Fabrial\|fabrial]] project involving a set of conjoined fabrial lifts. Some of the details of the project were public, but Vstim's position as Thaylen Minister of Trade afforded him private information on the true purpose of the project.
-Vstim accepted investment funds from several people for creation of the *Wandersail*. However, despite transferring ownership of the *Wandersail* to Rysn, he remained the primary investor. As such, he received a portion of the *Wandersail'*s profits.
-During the construction and test voyages of the *Wandersail*, Vstim kept his intention to gift the ship to Rysn private. This led to initial animosity towards Rysn on the part of the crew, who anticipated ownership being given to [[Drlwan\|Drlwan]], the captain.
-On her voyage to [[Akinah\|Akinah]], Rysn recalled a particular set of trades made by Vstim during an expedition to the wilderness of [[Hexi\|Hexi]]. While in [[Triax\|Triax]], Vstim purchased barrels of grain containing worms for mere chips. He later traded the wormy grain to Hexi nomads, as their priestly class took oaths not to eat flesh but considered grubs and insects to be plant, not animal.
-When the *Wandersail* and its crew took shore leave, following the encounter with the [[Sleepless\|Sleepless]] in the form of a dead [[Santhid\|santhid]], Rysn communicated with Vstim via spanreed. He informed her of Queen Navani's secret goal to find an [[Oathgate\|Oathgate]] on Akinah. Vstim also spoke via spanreed with Queen [[Jasnah Kholin\|Jasnah Kholin]] on behalf of Rysn regarding the [[Sleepless\|Sleepless]] and the [[Fused\|Fused]] [[/wiki/Surgebinding#Illumination]].
+Un año después, Vstim y Rysn viajaron a las [[Islas Reshi]]. Él fingió estar enfermo para que ella pudiera hacerse cargo del negocio por sí misma. Rysn conoció a [[Talik]] y, al intentar demostrar su audacia a los nativos, acabó cayendo de la cima del [[Tai-na]] y directa al agua. La caída le destrozó las piernas. Después, Vstim reapareció y le reveló que había fingido estar enfermo para darle la oportunidad de liderar como maestra y ver cómo se desenvolvía. Rysn descubrió que Vstim fue antes el babsk de Talik. Además, [[Ral-na\|el rey Reshi]] le reveló que Vstim se había ganado el respeto de los isleños hacía mucho tiempo al cazar un [[Coracot\|coracot]].[4]
 
-### Post-expedition
-After Rysn returned from Aimia, Vstim met with her privately to hear her account of the journey. He learned the truth about the Sleepless, what they were really concealing on Aimia, and how Rysn joined with the [[Dawnshard\|Dawnshard]]. Despite some trepidation, he promised Rysn that he would keep everything secret, even from Queen Fen.
+### Ciudad Thaylen
 
+Cuando Rysn trabajaba en la [[Reserva Thayleña de Gemas]], un empleo que Vstim le consiguió, éste la visitó de improviso. Le dijo que la reina Fen le había ofrecido un puesto de Ministro de Comercio, «el más alto nombramiento civil del reino». Luego le entregó a Rysn una caja, que contenía una cuerda blanca enrollada y una escritura de propiedad del *[[Vela Errante (barco año 1174)\|Vela Errante]]* para que Rysn pudiera seguir siendo comerciante aunque no pudiera caminar. También se ofreció a financiar su primera ruta comercial.[5]
 
+A continuación, Rysn ofreció a Vstim un recorrido por la cámara y le mostró la [[Lágrima del Rey]]. Cuando empezaron a inventariar la cámara, fueron atacados por uno de los guardias, un [[Fusionado]] disfrazado. El atacante acuchilló a Vstim y lo encerró en una cámara más pequeña.[2]
 
-https://coppermind.net/wiki/Vstim
+Más tarde, el alto príncipe [[Dalinar Kholin]] encontró a Rysn y al herido Vstim entre los restos del edificio derrumbado de la Reserva Thayleña de Gemas. Le preguntó a Rysn qué había pasado y Vstim fue atendido.[6]
+
+### Viaje de Rysn a Akinah
+
+Antes de que Rysn se reuniera con la reina [[Navani Kholin]], Vstim compartió con ella información sobre un proyecto secreto de [[Fabrial\|fabriales]] de los alezi que incluía un conjunto de fabriales elevadores. Algunos de los detalles del proyecto eran públicos, pero la posición de Vstim como Ministro de Comercio de Thaylenah le proporcionaba información privada sobre el verdadero propósito del proyecto.[7]
+
+Vstim aceptó fondos de inversión de varias personas para la creación del *Vela Errante*. Sin embargo, a pesar de transferir la propiedad del *Vela Errante* a Rysn, siguió siendo el principal inversor. Como tal, recibió una parte de los beneficios generados por el barco.[7]
+
+Durante la construcción y los viajes de prueba del *Vela Errante*, Vstim mantuvo en secreto su intención de regalar el barco a Rysn. Esto provocó una hostilidad inicial hacia Rysn por parte de la tripulación, que preveía que la propiedad se otorgara a [[Dlrwan]], la capitana.[8]
+
+En su viaje a [[Akinah]], Rysn recordó una serie de intercambios realizados por Vstim durante una expedición al desierto de [[Hexi]]. Mientras estaba en [[Triax]], Vstim compró barriles de grano con gusanos a cambio de simples chips. Más tarde intercambió el grano con gusanos con los nómadas de Hexi, ya que su clase sacerdotal juraba no comer carne, pero consideraba que las larvas y los insectos eran plantas, no animales.[9]
+
+Cuando el *Vela Errante* y su tripulación tomaron un permiso para bajar a tierra, tras el encuentro con el [[Insomne]] en forma de [[Santhid\|santhid]] muerto, Rysn se comunicó con Vstim a través de vinculacañas. Éste la informó del objetivo secreto de la reina Navani de encontrar una [[Puerta Jurada]] en Akinah. Vstim también se comunicó por medio de una vinculacañas con la reina [[Jasnah Kholin]] en nombre de Rysn sobre los [[Insomne\|Insomnes]] y los [[Potenciación\|Tejedores de Luz]] [[Fusionado\|Fusionados]].[1]
+
+### Post-expedición
+
+Después de que Rysn regresara de Aimia, Vstim se reunió con ella en privado para escuchar su relato del viaje. Se enteró de la verdad sobre los Insomnes, de lo que realmente ocultaban en Aimia y de cómo Rysn se unió a la [[Esquirla del Amanecer]]. A pesar de la inquietud, le prometió a Rysn que lo mantendría todo en secreto incluso ante la reina Fen.[10]

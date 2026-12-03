@@ -1,14 +1,14 @@
-|**Sakin**|
+---
+url: "https://es.coppermind.net/wiki/Sakin"
+---
+|**Sakin **||
 |-|-|
-|**Nationality**|[[Natan\|Natan]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Nacionalidad **|[[De Natan\|de Natan]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Sakin** is a resident of a small port on the eastern edge of [[Roshar\|Roshar]].
-Sakin's village is located within the former kingdom of [[Natanatan\|Natanatan]], and Sakin is presumably [[Natan\|Natan]] like the other townsfolk, including [[Puuli\|Puuli]].
-She moved to a fine stone hut behind the northern cliffs of the village after marrying her third husband, and she had been looking forward to growing a garden there. When the [[Everstorm\|Everstorm]] came, her husband was unfortunately lost at sea; she had lost her first two husbands the same way. Puuli briefly stopped to comfort her in her grief while he was gathering scrap wood after the storm.
+**Sakin** es una residente de un pequeño puerto en el extremo oriental de [[Roshar]].[1]
 
+La aldea de Sakin se encuentra dentro del antiguo reino de [[Natanatan]], y Sakin es presumiblemente [[Natano\|natana]] como los demás habitantes de la aldea, incluido [[Puuli]].[1]
 
-
-https://coppermind.net/wiki/Sakin
+Después de casarse con su tercer marido, se mudó a una bonita cabaña de piedra detrás de los acantilados del norte del pueblo, donde tenía muchas ganas de cultivar un huerto. Cuando llegó la [[Tormenta eterna\|tormenta eterna]], su marido se perdió en el mar por desgracia; ella había perdido a sus dos primeros maridos de la misma manera. Puuli se detuvo brevemente para consolarla en su dolor mientras recogía restos de madera tras la tormenta.[1]

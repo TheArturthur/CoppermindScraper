@@ -1,45 +1,34 @@
-|**Duerme mi querida niña**|
+---
+url: "https://es.coppermind.net/wiki/Duerme_mi_querida_niña"
+---
+|**Duerme mi querida niña **||
 |-|-|
-|**Tipo**|Lullaby|
-|**Mundo de origen**|[[Roshar\|Roshar]]|
-|**Universo de origen**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Nana|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**"Sleep My Baby Dear"** is a lullaby on [[Roshar\|Roshar]].
-[[Lin Davar\|Lin Davar]] sang the lullaby to [[Shallan\|Shallan]] when she was a child, especially when she was frightened or woke up screaming in the night. He held her and sang the lullaby on the night she was forced to kill [[Shallan's mother\|her mother]]. Shallan then sang it to her father while she strangled him several years later. The lullaby is prominent in Shallan's traumatic memories of these events.
+**"Duerme mi querida niña"** es una nana de [[Roshar]].
 
-## Lyrics
->“*Now go to sleep in chasms deep, with darkness all around you*
-\-Though rock and dread may be your bed, so sleep my baby dear
-Now comes the storm, but you’ll be warm, the wind will rock your basket
-The crystals fine will glow sublime, so sleep my baby dear
-And with a song, it won’t be long, you’ll sleep my baby dear
+[[Lin Davar]] le cantaba la nana a [[Shallan]] cuando era niña, sobre todo cuando se asustaba o se despertaba gritando por la noche.[1][2] La abrazó y le cantó la nana la noche en que se vio obligada a matar a [[Madre de Shallan\|su madre]].[1] Shallan se la cantó a su padre mientras lo estrangulaba varios años después.[2] La nana ocupa un lugar destacado en los recuerdos traumáticos que Shallan tiene de estos sucesos.[1][3]
 
+## Letra
 
-## Fan Renditions
+>“*En profundos abismos tranquila descansa, la oscuridad muy pronto te alcanza *
+>\- Aunque rocas y miedo ahora te acunen, duerme ya mi niña, la más dulce.
+Viene la tormenta, desde lejos sopla, pero tú descansa que no estás sola.
+Los bellos cristales sublimes brillarán, también mi pequeña ha de descansar.
+Y con esta canción, pronto verás que enseguida te dormirás.
 
- did an official rendition on their album *Kaladin*, fully orchestrating Alex Crandall's version
-A  of Alex Crandall's version by Treefin
+## Interpretaciones de fans
 
+- Interpretación de Alex Crandall
 
+- The Black Piper hizo una versión oficial en su álbum *Kaladin*, orquestando completamente la versión de Alex Crandall
 
-## Notes
+- Arreglo como caja de música de la versión de Alex Crandall de Treefin
 
-> [!info] ¡Esta página está completa!Esta página contiene todo el conocimiento que tenemos sobre este tema en este momento.
-Big Smooth (talk) 18:04, 24 September 2020 (UTC)
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
+- Interpretación de Vi Hart
 
+- Versión de OnePorpoise
 
-
-https://es.coppermind.net/wiki/Duerme_mi_querida_ni%C3%B1a
+- Interpretación del músico Darkeyed

@@ -1,11 +1,11 @@
-|**Gys**|
+---
+url: "https://es.coppermind.net/wiki/Gys"
+---
+|**Gys **||
 |-|-|
-|**World**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Nalthis]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Gys** was a nation on [[Nalthis\|Nalthis]] that fought in the [[Manywar\|Manywar]]. When [[Peacegiver\|Peacegiver]] seized control of [[Hallandren\|Hallandren]], his own country, Gys was brought out of the conflict as the Manywar ended.
-It is possible that Gys was part of the [[Pahn Unity\|Pahn Unity]], the coalition of nations that fought against [[Hallandren\|Hallandren]] during the [[Manywar\|Manywar]].
+**Gys** fue una nación de [[Nalthis]] que luchó en [[La Multiguerra\|la Multiguerra]].[1] Cuando [[Dalapaz]] tomó el control de [[Hallandren]], su propio país, Gys fue sacada del conflicto al terminar la Multiguerra.
 
-
-
-https://coppermind.net/wiki/Gys
+Es posible que Gys formara parte de la [[Unidad Pahn]], la coalición de naciones que luchó contra [[Hallandren]] durante [[La Multiguerra\|la Multiguerra]].[2]

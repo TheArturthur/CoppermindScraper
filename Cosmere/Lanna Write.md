@@ -1,42 +1,32 @@
-|**Lanna Write**|
+---
+url: "https://es.coppermind.net/wiki/Lanna_Write"
+---
+|**Lanna Write **||
 |-|-|
-|**Spouse**|[[Jason Write\|Jason]]|
-|**Abilities**|[[Cytonics\|Cytonics]]|
-|**Groups**|[[Phone Company\|Phone Company]]|
-|**Homeworld**|[[Earth (Cytoverse)\|Earth (Cytoverse)]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Defending Elysium\|Defending Elysium]]*|
+|**Cónyuge **|[[Jason Write\|Jason]]|
+|**Capacidades **|[[Citónica (habilidad)\|Citónicas]]|
+|**Grupo **|[[Compañía Telefónica]]|
+|**Mundo natal **|[[Tierra (Escuadrón)]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[La defensa del Elíseo]]*|
 
-> [!warning] This page or section contains spoilers for *[[Blightfall (book)\|Blightfall]]*!This may include worldbuilding details or key plot elements from this book. If you don't want to see this information, consider using the Time Machine.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Citónica (libro)\|Citónica]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-> [!info] This page or section needs to be updated with new information for *[[Cytonic (book)\|Cytonic]]*!Be aware that in its current state, it may not include all additional content yet.
+**Lanna Write** es una agente de la [[Compañía Telefónica]] y la esposa de su jefe, [[Jason Write]]. A menudo actúa como agente de apoyo de Jason y dirige la Central de Operaciones de la Compañía Telefónica.
 
-**Lanna Write** is an operative of the [[Phone Company\|Phone Company]] and the wife of its chief operative, [[Jason Write\|Jason Write]]. She often acts as Jason's support operative and manages the Phone Company's Central Operations.
+## Apariencia y personalidad
 
-## Contents
+Jason y Lanna tienen una relación laboral que, aunque es muy eficiente, se basa mucho en las bromas mutuas. Ella se refiere a él con frecuencia como "viejo", para consternación de él. A cambio, él se queja de forma bastante convincente cada vez que le asignan a ella como apoyo, a pesar de que en realidad es él quien lo hace. A pesar de decirle siempre a Jason que su visión de la situación de la raza humana era demasiado idealista, ella siempre quiso creer que, después de todo, tenía razón.[1]
 
-1 Appearance & Personality. [[#Appearance .26 Personality]] 
-2 History. [[#History]] 
+Es pelirroja.[1]
 
-2. [[#Denise Investigation .282211.29]] 
-2. [[#Death .26 Legacy]] 
+## Historia
 
+### Investigación Denise (2211)
 
-3 Notes. [[#Notes]] 
+Lanna fue asignada como operativa de apoyo de Jason durante su investigación del caso de una científica de la CT desaparecida llamada [[Denise Carlson]].[1]
 
+### Muerte y legado
 
-## Appearance & Personality
-Jason and Lanna have a working relationship that, while very efficient, is very heavy on teasing each other. She frequently refers to him as, "Old Man," to his consternation. In return he complains quite convincingly whenever she is assigned as his support, despite the fact that he is actually the one who does the assigning. Despite always telling Jason that his outlook on the human race's situation was too idealistic, she always wanted to believe that he was right after all.
-She has red hair.
-
-## History
-### Denise Investigation (2211)
-Lanna was assigned as Jason's Base Support Operative during his investigation of the case of a missing PC scientist named [[Denise Carlson\|Denise Carlson]].
-
-### Death & Legacy
-After Lanna died, Jason created an AI based on her memories and personality. Learning that AIs could develop emotions in the [[Nowhere\|nowhere]], he brought her orb in, hoping to bring sapience to the Lanna-AI. After Jason's death around the end of the [[First Human War\|First Human War]], the recently turned sapient AI returned to the nowhere, where—unable to cope with Jason's death—she erased her own memories and replicated herself thousands of times to create the hive-mind of [[Delver\|delvers]], beings opposed to change and greatly despising anything outside of the nowhere.
-[[IV-128\|IV-128]], the AI responsible for moving [[Earth (Cytoverse)\|Earth]] to the nowhere, describes herself as an "advanced Writian model" of artificial intelligence, suggesting that the Lanna-AI may have served as foundation for the development of later AIs.
-
-
-
-https://coppermind.net/wiki/Lanna_Write
+Tras la muerte de Lanna, Jason creó una IA basada en sus recuerdos y personalidad. Al enterarse de que las IA podían desarrollar emociones en la [[Ninguna-parte\|ninguna-parte]], trajo su orbe con la esperanza de dotar de sapiencia a la IA de Lanna. Tras la muerte de Jason, la IA recién convertida en sapiente regresó a la ninguna-parte, donde, incapaz de hacer frente a la muerte de Jason, se replicó a sí misma miles de veces para crear la mente-colmena de los [[Zapador\|zapadores]], seres opuestos al cambio y que desprecian enormemente cualquier cosa fuera de la ninguna-parte.[2][3]

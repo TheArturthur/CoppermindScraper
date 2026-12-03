@@ -1,12 +1,12 @@
-|**Vivare**|
+---
+url: "https://es.coppermind.net/wiki/Vivare"
+---
+|**Vivare **||
 |-|-|
-|**Related to**|[[Rose Empire\|Rose Empire]]|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Imperio Rosa]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Vivare** is a dynasty in the [[Rose Empire\|Rose Empire]].
-Art during the Vivare dynasty had a certain distinctive style. [[Gaotona\|Gaotona]] asked [[Shai\|Shai]] if the desk she [[Forgery\|Forged]] while imprisoned was from the Vivare dynasty, or an imitation of [[Chamrav\|Chamrav]], but it was neither.
+**Vivare** es una dinastía del [[Imperio Rosa]].[1]
 
-
-
-https://coppermind.net/wiki/Vivare
+El arte durante la dinastía Vivare tenía un cierto estilo distintivo.[1] [[Gaotona]] preguntó a [[Shai]] si el escritorio que [[Falsificación\|falsificó]] mientras estuvo encarcelada era de la dinastía Vivare o una imitación de [[Chamrav]], pero no era ninguna de las dos cosas.

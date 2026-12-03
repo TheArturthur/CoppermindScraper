@@ -1,14 +1,17 @@
-|**Redeen**|
+---
+url: "https://es.coppermind.net/wiki/Redeen"
+---
+|**Redeen **||
 |-|-|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Lord Redeen** is a nobleman on [[Sel\|Sel]].
-He attends a party at Duke [[Roial\|Roial's]] mansion in [[Arelon\|Arelon]], and falls into a pond due to excess drink. Roial asks [[Opa\|Opa]] to ensure that Redeen is provided with some towels and a ride home.
+**Lord Redeen** es un noble de [[Sel]].[NdT 1]
 
-## Trivia
-Redeen was known as "Redeem" in the original published version of *Elantris*, but his name was changed in the tenth anniversary edition.
+Asiste a una fiesta en la mansión del duque [[Roial]] en [[Arelon]], y se cae a un estanque debido al exceso de bebida.[1] Roial pide a [[Opa]] que se asegure de que Redeen reciba algunas toallas y que le lleven a casa.[1]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Redeen
+- Redeen era conocido como "Redeem" en la versión original publicada de *Elantris*, pero su nombre se cambió en la edición del décimo aniversario.[NdT 2]
+
+## Notas del traductor

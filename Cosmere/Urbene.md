@@ -1,14 +1,15 @@
-|**Urbene**|
+---
+url: "https://es.coppermind.net/wiki/Urbene"
+---
+|**Urbene **||
 |-|-|
-|**Dominance**|[[Eastern Dominance\|Eastern Dominance]]|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Dominio **|[[Dominio Oriental]]🐱︎|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Urbene** was a small village in the [[Eastern Dominance\|Eastern Dominance]] of the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]]. It lies about halfway between [[Erlac\|Erlac]] and the [[Conventical of Seran\|Conventical of Seran]].
-The village consisted of ten large wooden hovels built in a loose circle with a well in the center, and a [[Noble\|nobleman's]] manor a little farther up the valley. The village itself lay in a quiet hollow amid the rising landscape. It was described as picturesque. The [[Skaa\|skaa]] of Urbene were herdsmen. They likely herded [[Seranese long-haired goat\|Seranese long-haired goats]].
-[[Sazed\|Sazed]] visited Urbene on his way to [[Luthadel\|Luthadel]]. He found the village full of corpses of skaa that had died from starvation and dehydration. They were too scared to leave their hovels as the [[Mists\|mists]] were out during the day, and had already killed skaa like [[Jell\|Jell]] who went outside. Only one of them survived because of cannibalism, and this crazed villager explained to Sazed what had happened there.
+**Urbene** era un pueblo pequeño en el [[Dominio Oriental]] del [[Imperio Final]] en [[Scadrial]].[1] Se encuentra a medio camino entre [[Erlac]] y el [[Convento de Seran]].[2]
 
+El pueblo consistía en diez grandes chozas de madera construidas en círculo con un pozo en el centro, y una mansión de un [[Noble\|noble]] un poco más arriba en el valle. Los [[Skaa\|skaa]] de Urbene eran ganaderos. El propio pueblo yacía en un tranquilo valle en medio del paisaje montañoso. Se describía como pintoresco.[1]
 
-
-https://coppermind.net/wiki/Urbene
+[[Sazed]] visitó Urbene de camino a [[Luthadel]]. Encontró el pueblo lleno de cadáveres de skaa que habían muerto de hambre y deshidratación. Estaban demasiado asustados para dejar sus chozas mientras las [[Bruma\|brumas]] estaban fuera durante el día, porque ya habían matado a skaas como Jell cuando salieron afuera. Solo uno de ellos sobrevivió gracias al canibalismo, y este aldeano enloquecido le explicó a Sazed lo que había sucedido allí.[1]

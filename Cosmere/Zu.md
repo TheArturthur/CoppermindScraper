@@ -1,8 +1,11 @@
-*This  page lists articles associated with the same title.  If an internal link led you here, please change the link to point directly to the intended article.*
-**Zu** is the name of two different characters in the [[Cosmere\|cosmere]]:
+---
+url: "https://es.coppermind.net/wiki/Zu"
+---
+*Esta página de desambiguación enumera artículos que tienen títulos similares. 
+ Si un enlace interno te ha traído hasta aquí, por favor, modifica el enlace para que lleve a la página deseada.*
 
-[[Zu (Sel)\|Zu (Sel)]], a [[Striker\|Striker]] in the [[Rose Empire\|Rose Empire]] on [[Sel\|Sel]]
-[[Zu (Roshar)\|Zu (Roshar)]], a [[Order of Stonewards\|Stoneward]] on [[Roshar\|Roshar]]
+**Zu** es el nombre de dos personajes diferentes en el [[Cosmere]]:
 
+- [[Zu (Sel)]], un [[Ariete\|ariete]] en el [[Imperio Rosa]] en [[Sel]]
 
-https://coppermind.net/wiki/Zu
+- [[Zu (Roshar)]], una [[Orden de los Custodios de la Piedra\|Custodio de la Piedra]] en [[Roshar]]

@@ -1,16 +1,14 @@
-|**Corberon**|
+---
+url: "https://es.coppermind.net/wiki/Corberon"
+---
+|**Corberon **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“* Now, as the [[Truthwatchers\|Truthwatchers]] were esoteric in nature, their order being formed entirely of those who never spoke or wrote of what they did, in this lies frustration for those who would see their exceeding secrecy from the outside; they were not naturally inclined to explanation; and in the case of Corberon’s disagreements, their silence was not a sign of an exceeding abundance of disdain, but rather an exceeding abundance of tact.*”
-\- Words of Radiance, chapter 11, page 6[1]
+>“* Mas, como los [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] eran esotéricos por naturaleza, su orden estaba formada completamente por aquellos que nunca hablaban o escribían acerca de lo que hacían, y eso provocó gran frustración en aquellos que veían sus excesivos secretos desde fuera; no sentían una inclinación natural a dar explicaciones; y en el caso de los desacuerdos de Corberon, su silencio no fue signo de excesiva abundancia de desdén, sino más bien de excesiva abundancia de tacto. *”
+>\- Palabras Radiantes, capítulo 11, página 6[1]
 
+**Corberon** es una persona que vivió antes de la [[Traición]] en [[Roshar]].[1]
 
-**Corberon** is a person who lived before the [[Recreance\|Recreance]] on [[Roshar\|Roshar]].
-Corberon was referred to in *[[Words of Radiance (in-world)\|Words of Radiance]]* in relation to the [[Truthwatcher\|Truthwatchers]]. Corberon was mentioned as having "disagreements," though it is not clear whether Corberon had a disagreement with the Truthwatchers, or Corberon was a Truthwatcher who had a disagreement with others. However, in this incident, the Truthwatchers' silence on this matter came from tactfulness instead of disdain.
-
-
-
-https://coppermind.net/wiki/Corberon
+Se hace referencia a Corberon en *[[Palabras radiantes (in-world)\|Palabras Radiantes]]* en relación a los [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]]. Corberon es mencionado teniendo «desacuerdos», aunque no está claro si Corberon tenía desacuerdos con los Vigilantes de la Verdad, o si Corberon era un Vigilante de la Verdad que tenía desacuerdos con los otros. Sin embargo, en este incidente, el silencio de los Vigilantes de la Verdad venía dado por el tacto y no por el desdén.

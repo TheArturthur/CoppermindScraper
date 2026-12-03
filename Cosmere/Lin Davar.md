@@ -1,49 +1,55 @@
-|**Lin Davar**|
+---
+url: "https://es.coppermind.net/wiki/Lin_Davar"
+aliases:
+  - "Lin"
+---
+|**Lin Davar **||
 |-|-|
-||
-|**[[House Davar\|House Davar]]**|
-|**Spouse**|[[Chanarach\|Chanarach]], [[Malise Gevelmar\|Malise Gevelmar]]|
-|**Children**|[[Helaran\|Helaran]], [[Balat\|Balat]], [[Wikim\|Wikim]], [[Jushu\|Jushu]], [[Shallan\|Shallan]]|
-|**Died**|Ish 1172|
-|**Groups**|[[Ghostbloods\|Ghostbloods]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Lin_davar.jpg]]||
+|**[[Casa Davar]] **||
+|**Cónyuge **|[[Chanarach]], [[Malise Gevelmar]]|
+|**Hijos **|[[Helaran]], [[Balat]], [[Wikim]], [[Jushu]], [[Shallan]]|
+|**Fallecido **|Ish 1172[1]|
+|**Grupo **|[[Los Sangre Espectral]]🐱︎|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-For the merchant on Scadrial originally known as Lin, see [[Philen Frandeu\|Philen Frandeu]].
->“*There’s a darkness inside of him. I’ve seen it, behind his eyes. A beast . . .*”
-\-Malise Gevelmar on her husband[2]
+>“*Hay oscuridad en su interior. La he visto tras sus ojos. Una bestia . . . *”
+>\- Malise Gevelmar sobre su marido[2]
 
+**Lin Davar** es un [[Ojos claros\|ojos claros]] [[Veden\|veden]] en [[Roshar]]. Es el jefe de la [[Casa Davar\|casa Davar]] y el padre de [[Shallan Davar]].
 
-**Lin Davar** is a [[Lighteyes\|lighteyed]] [[Veden\|Veden]] on [[Roshar\|Roshar]]. He is the head of [[House Davar\|House Davar]] and the father of [[Shallan Davar\|Shallan Davar]]. 
+## Apariencia y personalidad
 
-## Appearance and Personality
- 
->“*It was now, when his rage became cold, that he grew truly dangerous. This was when Father got quiet. This was when the yelling stopped.*
-\-Father’s yelling, at least.
+![[attachments/150px-Lin_and_Malise_Davar_by_Marie_Seeberger.jpg|]] 
 
+>“*Era entonces, cuando su ira se enfriaba, cuando se volvía verdaderamente peligroso. Entonces era cuando se callaba. Cuando cesaban los gritos.  *
+>\- Los gritos de su padre, al menos.
 
-Lin Davar is a large, tall man. He doesn't care about the latest trends when determining what to wear, instead keeping an unfashionable beard and style of clothes. His clothes wouldn't look out of place in his grandfather's generation. He often wears an [[Ulatu\|ulatu]], a tight shirt, and a robe. Lin is controlling of his family and household. When he feels that they are not obeying him, he lashes out in an bestial rage. His anger usually shows itself as screams. However, at his most dangerous, Lin is willing to beat people to the point of being crippled or dead. Others under his power are terrified of him and the harm he might do to them. Lin was affected by [[Odium\|Odium]] in some way, possibly through an Unmade.
+Lin Davar es un hombre grande y alto. No le importan las últimas tendencias a la hora de determinar qué ropa llevar, sino que mantiene una barba y un estilo de ropa que no están de moda. Su vestimenta no desentonaría en la generación de su abuelo. Suele vestir un [[Ulatu\|ulatu]], una camisa ajustada y una túnica. Lin es controlador con su familia y su hogar. Cuando siente que no le obedecen, ataca con una rabia bestial.[4] Su ira suele manifestarse en forma de gritos. Sin embargo, en sus momentos más peligrosos, Lin está dispuesto a golpear a la gente hasta dejarla lisiada o muerta. Los que están bajo su poder le temen a él y al daño que podría causarles.[3] Lin fue afectado por [[Odium]] de alguna manera, posiblemente a través de un Deshecho.[5][6]
 
-## History
-  The whole Davar family
-Lin had a bastard son [[Helaran\|Helaran]] with an unknown woman before he married his first wife [[Chana\|Chana]]. Together, the two of them had [[Balat\|Balat]], [[Wikim\|Wikim]], [[Jushu\|Jushu]], and [[Shallan\|Shallan]]. It is unknown if he knew Chana's true identity as a [[Herald\|Herald]]. 
-When Shallan was eleven, Lin discovered his daughter packing in a frantic hurry.  He brought her back to his chambers where he was confronted by his wife and an acquaintance of her's named [[Dreder\|Dreder]], who were attempting to kill Shallan for being a [[Surgebinder\|Surgebinder]]. He managed to cut the Dreder, but eventually got pinned down as Shallan used her [[Shardblade\|Shardblade]] to kill both her mother and her mother's friend. In the panicked aftermath, Lin locked the Shardblade into his strongbox, not realizing that it would disappear. He picked up Shallan and comforted her by singing her a childhood lullaby called [[Sleep My Baby Dear\|Sleep My Baby Dear]] and promising to protect her. To keep his promise, Lin let everyone believe he'd killed his wife in order to protect Shallan, but the secret drove him to becoming violent and volatile. It is likely that Helaran's hatred of him contributed to it as well, since Lin loved Helaran more than any of his other sons.
-In the months after the murders, Lin tried to maintain control of his house with increasing difficulty. He tried to stop Helaran from leaving the house to join his [[Skybreakers\|friends]], but Helaran held him off by summoning his own Shardblade, the existence of which came as a shock to Lin. Lin tried to explain the circumstances around their mother's death, but Helaran refused to listen. Helaran threatened to kill Lin, but Shallan spoke up for the first time in five months, begging him not to. Lin was spared with a threat, and Helaran left Lin to remain in charge while he left. In a fit of rage, Lin smashed a table and chairs. Relations in the household became more strained over the next months. Screaming was a common occurrence. During Helaran's visits, the two men avoided each other. Lin also began hosting feasts more frequently. The feasts he held disguised the truth of the Davar family finances. They were close to financial ruin.
+## Historia
 
-  Confronting <<Helaran\|Helaran>>
-Around two years after his wife's death, Lin announced over dinner with his vassals, the [[Tavinar\|Tavinars]], that he was engaged to be married to [[Malise Gevelmar\|Malise Gevelmar]]. In celebration he gave his children gifts. The boys got fine daggers and Shallan got an [[Aluminum\|aluminum]] necklace. The dinner was already incredibly awkward when [[Redin\|Redin]] interrupted to investigate the death of Lin's first wife. Lin quickly had his guests leave and his children move out of earshot for a private discussion. Whatever they discussed, Lin was left feeling angry and Redin was left without the evidence he needed. While Redin was willing to accept testimony from any lighteyes in the Davar household, Lin terrified his sons far too much for any of them to accept.
-The combination of the financial stress and the rumors surrounding Lin had a negative impact on the prospects of the Davar household. During the [[Middlefest Fair\|Middlefest Fair]] of 1170, Brightlord [[Revilar\|Revilar]] approached Lin with a business proposition. He wanted Lin to sell him [[Breechtree\|breechtree]] cotton and raw [[Shum (plant)\|shum]] to him at an extreme loss. Lin was initially outraged at the terms, but Revilar used his position as being in favor with the Highprince to trap Lin into the unfavorable deal. The experience was likely one of the factors that led him to join forces with the [[Ghostbloods\|Ghostbloods]] in a bid for power. After Revilar left, [[Hoid\|Hoid]] approached with news of Helaran, who said he had eyes watching the household. Angry, Lin disinherited Helaran and named Balat his heir.
+![[attachments/300px-Davar_family_by_zoethatcher_art.jpg|La familia Davar al completo]] 
+Lin tuvo a un hijo bastardo, [[Helaran]], con una mujer desconocida antes de casarse con su primera esposa [[Chana]]. Juntos tuvieron a [[Balat]], [[Wikim]], [[Jushu]] y [[Shallan]].[7] Se desconoce si conocía la verdadera identidad de Chana como [[Heraldo]].
 
->“*So it has come to this, Shallan thought, feeling a strange, detached calm. The lie becomes the truth.*”
-\-Shallan on seeing Malise dead.[12]
+Cuando Shallan tenía once años, Lin descubrió a su hija haciendo la maleta con una prisa frenética.  La llevó a sus aposentos, donde se encontró con su mujer y un conocido suyo llamado [[Dreder]], que intentaban matar a Shallan por ser una [[Potenciación\|potenciadora]]. Consiguió herir a Dreder, pero finalmente fue reducido cuando Shallan utilizó su [[Hoja esquirlada\|hoja esquirlada]] para matar a su madre y al amigo de ésta. En las secuelas del pánico, Lin encerró la hoja esquirlada en su caja fuerte, sin darse cuenta de que desaparecería.[8] Recogió a Shallan y la consoló cantándole una canción de cuna de su infancia llamada *[[Duerme mi querida niña]]* y prometiendo protegerla.[9] Para mantener su promesa, Lin dejó que todos creyeran que él había matado a su esposa y así proteger a Shallan, pero el secreto lo llevó a volverse violento y volátil. [8] Es probable que el odio de Helaran hacia él también contribuyera a ello, ya que Lin quería a Helaran más que a cualquiera de sus otros hijos.
 
-He regularly beat his wife, his sons, and the servants in the house. The only person he never touched was Shallan, instead beating others in her name when he felt she deserved it. He sent an assassin after Helaran when he learned Helaran was near. Malise spoke out against the assassination and was badly beaten. Feeling that he went too far, Balat, [[Eylita\|Eylita]], and Malise planned to run away and find Helaran for protection. Lin beat Malise and got her to confess the plans to run away. He summoned Eylita to the house and killed Malise as punishment after Eylita arrived. Balat challenged him to a sword fight, but he managed to quickly batter Balat to the ground. He paused to drink some wine Shallan handed him, which she'd laced with [[Blackbane\|blackbane]]. While he was distracted, Balat managed to hit him in the side. Though Lin was bleeding, the wound was not severe. The blackbane did not immediately take effect, so he had time to beat Balat with a fire poker and break his leg. He'd just turned towards Eylita when the drug paralyzed him. As the poison wore off and Lin began to awaken, Shallan used her necklace to strangle him, killing her father. After his death, his children found that he owned a [[Davar Soulcaster\|Soulcaster]] and a collection of maps which they could not understand.
-From notes and maps found after his death and from letters he had received, Balat surmised that his father was making a play for the title of Highprince, and that he was supported by some powerful men, namely the [[Ghostbloods\|Ghostbloods]].
+En los meses posteriores a los asesinatos, Lin intentó mantener el control de su casa con creciente dificultad. Intentó impedir que Helaran abandonara la casa para unirse a sus [[Rompedores del Cielo\|amigos]], pero Helaran lo contuvo invocando su propia hoja esquirlada, cuya existencia sorprendió a Lin. Lin intentó explicarle las circunstancias de la muerte de su madre, pero Helaran se negó a escucharle. Helaran amenazó con matar a Lin, pero Shallan habló por primera vez en cinco meses, rogándole que no lo hiciera. Lin se libró con una amenaza, y Helaran le dejó al cargo mientras él estuviera fuera. En un ataque de ira, Lin destrozó una mesa y las sillas.[4] Las relaciones en la casa se volvieron más tensas durante los meses siguientes. Los gritos eran habituales. Durante las visitas de Helaran, los dos hombres se evitaban mutuamente. Lin también comenzó a organizar fiestas con más frecuencia.[10] Los banquetes que celebraba ocultaban la verdad de las finanzas de la familia Davar. Estaban cerca de la ruina financiera.[3]
 
+![[attachments/200px-Helaran_sketches.jpg|Enfrentándose a <<Helaran\|Helaran>>]] 
+Alrededor de dos años después de la muerte de su esposa, Lin anunció durante una cena con sus vasallos, los [[Tavinar]], su compromiso con [[Malise Gevelmar]]. Para celebrarlo, hizo regalos a sus hijos. Los chicos recibieron finas dagas y Shallan un collar de [[Aluminio\|aluminio]]. La cena ya era increíblemente incómoda cuando [[Redin]] interrumpió para investigar la muerte de la primera esposa de Lin. Éste hizo que sus invitados se marcharan rápidamente y que sus hijos se alejaran del alcance de sus oídos para discutir en privado. Independientemente de lo que discutieran, Lin permaneció enfadado y Redin se quedó sin las pruebas que necesitaba. Aunque Redin estaba dispuesto a aceptar el testimonio de cualquier ojos claros de la casa de los Davar, Lin aterrorizaba demasiado a sus hijos como para que alguno de ellos aceptara.[3]
 
+La combinación de la tensión financiera y los rumores que rodean a Lin tuvieron un impacto negativo en las perspectivas de la casa Davar. Durante la Feria de la Fiesta Media de 1170, el brillante señor Revilar se acercó a Lin con una propuesta comercial. Quería que Lin le vendiera algodón de [[Brechárbol\|brechárbol]] y [[Shum (planta)\|shum]] en bruto a una pérdida extrema. En un principio, Lin se sintió indignado por las condiciones, pero Revilar utilizó su posición de favor con el alto príncipe para atrapar a Lin en el trato desfavorable. La experiencia fue probablemente uno de los factores que le llevaron a unir fuerzas con los [[Sangre Espectral]] en un intento de obtener poder. Tras la marcha de Revilar, [[Hoid]] se acercó con noticias de Helaran, quien dijo que tenía ojos vigilando la casa. Enfadado, Lin desheredó a Helaran y nombró a Balat su heredero.[11]
 
-https://coppermind.net/wiki/Lin_Davar
+>“*Así que hemos llegado a esto. La mentira se convierte en verdad.*”
+>\- Shallan al ver a Malise muerta[12]
+
+Golpeaba regularmente a su mujer, a sus hijos y a los criados de la casa. La única persona a la que nunca tocó fue a Shallan; sin embargo, golpeaba a otros en su nombre cuando consideraba que se lo merecía. Envió a un asesino en busca de Helaran cuando se enteró de que estaba cerca. Malise se manifestó en contra del asesinato y recibió una gran paliza.[13] Sintiendo que fue demasiado lejos, Balat, [[Eylita]] y Malise planearon huir y encontrar a Helaran para que los protegiera.[2] Lin golpeó a Malise y consiguió que confesara los planes de huir. Llamó a Eylita a la casa y mató a Malise como castigo después de que Eylita llegara. Balat le retó a un combate de espadas, pero Lin consiguió abatirle rápidamente en el suelo. Hizo una pausa para beber un poco de vino que le dio Shallan, que había mezclado con [[Ruinaoscura\|ruinaoscura]]. Mientras estaba distraído, Balat consiguió golpearle en el costado. Aunque Lin sangraba, la herida no era grave. La ruinaoscura no hizo efecto inmediatamente, así que tuvo tiempo de golpear a Balat con un atizador y romperle la pierna. Acababa de volverse hacia Eylita cuando la droga lo paralizó. Cuando el efecto del veneno desapareció y Lin empezó a despertar, Shallan utilizó su collar para estrangularlo, matando a su padre.[12] Después de su muerte, sus hijos descubrieron que poseía un [[Moldeador de almas Davar\|moldeador de almas]] y una colección de mapas que no podían entender.[14]
+
+A partir de las notas y los mapas encontrados tras su muerte y de las cartas que había recibido, Balat conjeturó que su padre estaba haciendo planes para tratar de obtener el título de alto príncipe y que contaba con el apoyo de algunos hombres poderosos, concretamente los [[Sangre Espectral]].[15]

@@ -1,29 +1,24 @@
-|**Kurth**|
+---
+url: "https://es.coppermind.net/wiki/Kurth"
+---
+|**Kurth **||
 |-|-|
-|**Nation**|[[Rira (country)\|Rira]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Rira (país)\|Rira]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Kurth**, also known as the **City of Lightning**, is an island city in [[Rira (country)\|Rira]] on [[Roshar\|Roshar]]. It is the location of one of the ten [[Oathgate\|Oathgates]] that are connected to [[Urithiru\|Urithiru]].
+**Kurth**, también conocida como la **ciudad de los relámpagos**,[1] es una ciudad insular en [[Rira (país)\|Rira]], [[Roshar]].[2][3] Es la ubicación de una de las diez [[Puertas Juradas]] que están conectadas con [[Urithiru]].[4]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 History. [[#History]] 
-3 Culture. [[#Culture]] 
-4 Notes. [[#Notes]] 
+Kurth está situada en el noroeste de Roshar, una zona cálida del continente. La ciudad se encuentra en una isla del [[Mar Reshi\|mar Reshi]], frente a la costa oriental de la masa continental principal de Riran. Kurth está en el lado oeste de la isla.[3]
 
+Fue una vez la capital del [[Reinos Plateados\|Reino Plateado]] de [[Rishir]].[5] A pesar de la aparentemente remota ubicación de Kurth en el territorio de Rishir, se construyó allí una [[Puerta Jurada]] para servir al reino y a sus gentes.[4] Tras la era de los Reinos Plateados, Rishir se convirtió en las actuales [[Islas Reshi]], pero la isla que contiene a Kurth acabó formando parte de la cercana nación de Rira. Es probablemente la ciudad más grande de Rira.[3]
 
-## Geography
-Kurth is situated in northwestern Roshar, a warm area of the continent. The city is on an island in the [[Reshi Sea\|Reshi Sea]] just off the east coast of the main Riran landmass. Kurth is on the west side of the island.
-Kurth was once the capital of the [[Silver Kingdoms\|Silver Kingdom]] of [[Rishir\|Rishir]]. Despite Kurth's seemingly remote location in Rishir's territory, an [[Oathgate\|Oathgate]] was constructed there to serve the kingdom and its people. After the Silver Kingdoms era, Rishir became the modern-day [[Reshi Isles\|Reshi Isles]], but the island that contains Kurth ended up as part of the nearby nation of Rira. Kurth is likely the largest city in Rira.
+## Historia
 
-## History
-While planning how to unite the nations of Roshar in the wake of the [[Everstorm\|Everstorm]], members of [[Dalinar Kholin\|Dalinar Kholin's]] coalition hoped to open and secure the Kurth Oathgate. However, Rira did not respond to Dalinar's attempts at diplomacy. The [[Iri\|Iriali]], who claimed Rira as a vassal, held a grudge against Dalinar for marrying [[Evi\|Evi]] after she had taken a set of [[Shardplate\|Shardplate]] out of Rira; they flatly refused to work with him. During the [[True Desolation\|True Desolation]], the forces of [[Odium\|Odium]] secured the area by allying themselves with the Rirans and Iriali; Odium's forces presumably controlled Kurth and its Oathgate as the war began in earnest.
+Mientras planeaban cómo unir a las naciones de Roshar tras la [[Tormenta eterna\|tormenta eterna]], los miembros de la coalición de [[Dalinar Kholin]] esperaban abrir y asegurar la Puerta Jurada de Kurth. Sin embargo, Rira no respondió a los intentos de diplomacia de Dalinar. Los [[Iri\|Iriali]], que reclamaban a Rira como vasallo, guardaban rencor a Dalinar por haberse casado con [[Evi]] después de que ella le hubiese sustraído a Rira un conjunto de [[Armadura esquirlada\|armadura esquirlada]]; se negaron en redondo a trabajar con él.[6][7] Durante la [[Verdadera Desolación]], las fuerzas de [[Odium]] aseguraron la zona aliándose con Rira y los iriali;[8] Las fuerzas de Odium presumiblemente controlaban Kurth y su Puerta Jurada cuando la guerra empezó en serio.[9]
 
-## Culture
-The origin of Kurth's nickname as the "City of Lightning" is not known. However, the city is well-known even in rural [[Alethkar\|Alethkar]]. In his youth, [[Kaladin\|Kaladin]] heard stories about Kurth, [[Rall Elorim\|Rall Elorim]], and other exotic-sounding locales that encouraged his desire to join [[Torol Sadeas\|Torol Sadeas's]] army in order to see what other lands are like.
+## Cultura
 
-
-
-https://coppermind.net/wiki/Kurth
+Se desconoce el origen del sobrenombre de Kurth como "ciudad de los relámpagos". Sin embargo, la ciudad es conocida incluso en la zona rural de [[Alezkar]]. En su juventud, [[Kaladin]] escuchó historias sobre Kurth, [[Rall Elorim]] y otros lugares con sonidos exóticos que alentaron su deseo de unirse al ejército de [[Torol Sadeas]] para ver cómo eran otras tierras.[1]

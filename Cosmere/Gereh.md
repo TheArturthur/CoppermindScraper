@@ -1,47 +1,38 @@
-|**Gereh**|
+---
+url: "https://es.coppermind.net/wiki/Gereh"
+---
+|**Gereh **||
 |-|-|
-||
-|**Died**|1175, killed by [[Mraize\|Mraize]]|
-|**Abilities**|[[Feruchemy\|Feruchemist]], [[Worldhopper\|Worldhopper]]|
-|**Bonded With**|[[Gereh's Aviar\|Gereh's Aviar]]|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|Unknown|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|![[attachments/200px-Gereh_by_Dragontrill.jpg]]||
+|**Fallecido **|1175, asesinado por [[Mraize]][1]|
+|**Capacidades **|[[Feruquimia\|Feruquimista]],[2] [[Saltamundos]]|
+|**Vinculado con **|[[Aviar de Gereh]]|
+|**Etnia **|[[De Terris\|de Terris]]|
+|**Mundo natal **|Desconocido|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*Oh, Brightness, they've taken our king! Those [[Listener\|parshmen]]. Those barbarians. Those... those monsters.*”
-\-Gereh to Navani[3]
+>“*¡Ay, brillante, se han llevado a nuestro rey! Esos parshmenios. Esos bárbaros. Esos… esos monstruos. *”
+>\- Gereh a Navani[3]
 
+**Gereh** es un mayordomo doméstico en el [[Palacio de Kholinar]], en [[Roshar]].[3] Un agente que trabaja para no se sabe qué personas, Gereh es un [[Feruquimista\|feruquimista]] y tiene un [[Aviar\|aviar]] rojo.[4][2] Vigilaba específicamente a [[Dalinar Kholin]].[2] Después de retirarse de su papel como mayordomo, vivió en Urithiru hasta que fue asesinado por [[Mraize]].[1] No está claro si Gereh es su nombre real o un alias.
 
-**Gereh** is the house steward in [[Kholinar Palace\|Kholinar Palace]] on [[Roshar\|Roshar]]. An agent for persons unknown, Gereh is a [[Feruchemist\|Feruchemist]] and has a red [[Aviar\|Aviar]]. He was watching [[Dalinar Kholin\|Dalinar Kholin]] specifically. After retiring from his role as steward, he lived in [[Urithiru\|Urithiru]] until he was murdered by [[Mraize\|Mraize]]. It is uncertain whether Gereh is his real name or an alias.
+## Apariencia
 
-## Contents
+Para cuando trabajaba como mayordomo en [[Kholinar]], Gereh tenía barba blanca y estaba frágil.[3] Lleva múltiples anillos en sus dedos, presumiblemente los usa como [[Mente de metal\|mentes de metal]]. De vez en cuando juega nerviosamente con estos anillos. También altera ligeramente su apariencia de una manera desconocida, haciéndose parecer como si tuviese los pliegues epicánticos comunes en muchos humanos en Roshar.[1]
 
-1 Appearance. [[#Appearance]] 
-2 Attributes & Abilities. [[#Attributes .26 Abilities]] 
-3 History. [[#History]] 
+## Atributos y habilidades
 
-3. [[#Kholinar Steward]] 
-3. [[#Retirement and Death]] 
+Gereh es un [[Feruquimia\|feruquimista]] con un conjunto de habilidades desconocido.[4][2]  También podía ocultar eficazmente algunas de sus características físicas que lo hacían destacar como una persona de descendencia no [[Roshar\|roshariana]].[1] Gereh también había llegado a poseer un [[Aviar de Gereh\|aviar]] rojo. Los poderes otorgados por el aviar son habilidades mentales desconocidas.[5] El pájaro inteligente es muy leal al hombre y capaz de sentir la ubicación de Gereh desde la distancia.[5]
 
+## Historia
 
-4 Notes. [[#Notes]] 
+### Mayordomo en Kholinar
 
+No se sabe nada de la vida temprana de Gereh, ni de su planeta de origen, pero trabajó el tiempo suficiente como mayordomo en el [[Palacio de Kholinar\|palacio de Kholinar]] como para ser conocido como una figura allí,[3] convirtiéndose en una figura notable, aunque de menor importancia.[1] Aunque la aparente profesión de Gereh era la de mayordomo, también servía como agente para un maestro desconocido,[4] vigilando a la [[Casa Kholin\|casa Kholin]].[2] Es probable que en el año 1167, Gereh supiese de la existencia de [[Axindweth]], una agente [[Terris\|terrisana]] que trabaja para [[Odium]] en el palacio de Kholinar. Convenció a [[Gavilar]] para ponerse en su contra y la obligó a huir del planeta.[4]
 
-## Appearance
-By the time he worked as the house steward in [[Kholinar\|Kholinar]], Gereh is white-bearded and frail. He wears multiple rings on his fingers, presumably serving as his [[Metalmind\|metalminds]]. He occasionally fidgets nervously with these rings. He also alters his appearance slightly in an unknown way, making himself seem as if he had the epicanthic folds common in many humans on [[Roshar\|Roshar]].
+Poco después, en la noche de la celebración de la firma del tratado con los [[Oyentes\|oyentes]], Gereh se acercó a la reina [[Navani Kholin]] en los jardines del palacio antes del banquete para informarle que el brillante [[Rine Hatham]] estaba esperando una audiencia con Gavilar para discutir disputas fronterizas y el rey no se encontraba en ningún lado.[3] Luego llevó a Navani con [[Hatham]]. Más tarde esa noche, Navani encontró a un Gereh lleno de pena y después de tomar su mano, él la informó del asesinato de Gavilar, aunque ella no lo creyó de inmediato. Gereh parecía profundamente afligido por la muerte de Gavilar, llorando y temblando de dolor.[3]
 
-## Attributes & Abilities
-Gereh is a [[Feruchemist\|Feruchemist]] with an unknown skillset.  He could also effectively hide some of his physical features that made him stand out as a person of non-[[Roshar\|Rosharan]] descent. Gereh also had come into possession of a red [[Gereh's Aviar\|Aviar]]. The powers granted by the Aviar are unknown mind abilities, and the intelligent bird is very loyal to the man and able to feel Gereh's location from a distance.
+### Jubilación y fallecimiento
 
-## History
-### Kholinar Steward
-Nothing is known of Gereh's early life, or his planet of birth, but he worked long enough as steward in the [[Kholinar Palace\|Kholinar Palace]] to be known as a fixture there, becoming a notable, if minor functionary. While Gereh's apparent profession was steward, he also served as an agent for an unknown master, watching over [[House Kholin\|House Kholin]]. It is likely that in the year 1167, Gereh became aware of [[Axindweth\|Axindweth]], a [[Terris\|Terriswoman]] agent working for [[Odium\|Odium]] in the Kholinar Palace. He turned [[Gavilar\|Gavilar]] against her and forced her to flee the planet.
-Shortly thereafter, on the night of the treaty signing celebration with the [[Listeners\|listeners]], Gereh approached Queen [[Navani Kholin\|Navani Kholin]] in the palace gardens prior to feast to inform her that Brightlord [[Rine Hatham\|Rine Hatham]] was expecting an audience with Gavilar to discuss border disputes and the king was nowhere to be found. He then led Navani to [[Hatham\|Hatham]]. Later that night, Navani found a grief-stricken Gereh and after she took his hand he informed her of Gavilar's assassination, although she did not immediately believe he was telling the truth. Gereh seemed deeply distraught by Gavilar's death, crying and shaking in sorrow.
-
-### Retirement and Death
-By 1175 Gereh seemed to have retired from active duty in the palace. He came to live in [[Urithiru\|Urithiru]] with many of the other displaced Alethi and lived a quiet life where he was visited occasionally by [[Lift\|Lift]], who enjoyed looking in on the elderly. Just prior to the occupation of Urithiru by the [[Fused\|Fused]], Gereh's Aviar was away from Gereh for unknown reasons. He was attacked by [[Mraize\|Mraize]] in his rooms and was killed by a knife wound to the chest. He was either attacked while he was without his [[Metalmind\|metalminds]], or they were stripped from his body by Mraize after his death. The modifications that Gereh had made to the appearance of his eyes also vanished after his death. Gereh's Aviar had been waylaid by [[Mraize's Aviar\|Mraize's Aviar]], but it managed to return to Gereh's rooms with Lift's help to find the man's body and mourn over it. Mraize, who had been waiting, pursued Lift out of Gereh's rooms and caught her.
-
-
-
-https://coppermind.net/wiki/Gereh
+Para el 1175, Gereh parecía haberse retirado del servicio activo en el palacio.[1] Se mudó a [[Urithiru]] con muchos otros alezi desplazados y llevó una vida tranquila donde ocasionalmente lo visitaba Lift, quien disfrutaba de ver a las personas mayores. Justo antes de la ocupación de Urithiru por parte de los [[Fusionado\|Fusionados]], el Aviar de Gereh estaba lejos de él por razones desconocidas. Fue atacado por [[Mraize]] en sus habitaciones y murió por una herida de cuchillo en el pecho. Fue atacado mientras estaba sin sus [[Mente de metal\|mentes de metal]], o fueron retiradas de su cuerpo por Mraize después de su muerte. Las modificaciones que Gereh había hecho en la apariencia de sus ojos también desaparecieron después de su muerte. El aviar de Gereh había sido interceptado por el [[Aviar de Mraize\|aviar de Mraize]], pero logró regresar a las habitaciones de Gereh con la ayuda de Lift para encontrar el cuerpo del hombre y lamentarse sobre él. Mraize, que había estado esperando, persiguió a Lift fuera de las habitaciones de Gereh y la atrapó.

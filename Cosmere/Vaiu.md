@@ -1,25 +1,26 @@
-|**Vaiu**|
+---
+url: "https://es.coppermind.net/wiki/Vaiu"
+---
+|**Vaiu **||
 |-|-|
-|**Abilities**|[[Splinter\|Splinter]] of [[Honor\|Honor]]|
-|**Species**|[[Honorspren\|Honorspren]]|
-|**Residence**|[[Lasting Integrity\|Lasting Integrity]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Astilla]] de [[Honor]]|
+|**Especie **|[[Honorspren]]|
+|**Residencia **|[[Integridad Duradera]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*Deadeyes cannot think, but they are still spren—bound to the spiritweb of Roshar herself. They can feel what is happening in this keep, that justice will finally be administered.*”
-\-Vaiu[1]
+>“*Los ojomuertos no pueden pensar, pero siguen siendo spren, ligados a la redespíritu del mismo Roshar. Pueden sentir lo que está sucediendo en este fuerte: que por fin se impartirá justicia. *”
+>\- Vaiu[1]
 
+**Vaiu** es un [[Honorspren\|honorspren]] que reside en [[Integridad Duradera]] en [[Roshar]].[1]
 
-**Vaiu** is an [[Honorspren\|honorspren]] living in [[Lasting Integrity\|Lasting Integrity]] on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Vaiu is short with a full square beard and prefers to go around bare-chested, wearing only an old-style skirt a little like an [[Alethi\|Alethi]] [[Takama\|takama]]. He carries a winged spear.
+Vaiu es bajito con una barba completa y cuadrada que prefiere ir con el pecho al descubierto, llevando tan solo una falda anticuada que se asemeja a una [[Takama\|takama]] [[Alezi\|alezi]]. Empuña una lanza con aletas.[1]
 
-## History
-Vaiu was one of [[Adolin Kholin\|Adolin Kholin's]] jailers in [[Lasting Integrity\|Lasting Integrity]] when the [[Honorspren\|honorspren]] tried Adolin for the [[Recreance\|Recreance]]. Along with [[Alvettaren\|Alvettaren]], he was one of Adolin's primary guards when Adolin walked around outside.
-One day when they were escorting Adolin, Vaiu commented on the large number of [[Deadeye\|deadeyes]] gathered on the shore outside the capital. He explained to Adolin that they had let in as many as they could before having to shut out the rest. He wondered why so many deadeyes were congregating there, postulating that some [[Connection\|Connection]] to the [[Spiritweb\|spiritweb]] of [[Roshar\|Roshar]] drew them to the keep to see justice done. After reminding Adolin that he had chosen to face his trial, Vaiu told him that he had better go study with the [[Inkspren\|inkspren]] [[Blended\|Blended]] for his defense.
+## Historia
 
+Vaiu era uno de los carceleros de [[Adolin Kholin]] en [[Integridad Duradera]] cuando los [[Honorspren\|honorspren]] procesaron a Adolin por la [[Traición]]. Junto con [[Alvettaren]], era uno de los principales guardias de Adolin cuando este caminaba fuera de la prisión.[1]
 
-
-https://coppermind.net/wiki/Vaiu
+Un día mientras escolataban a Adolin, Vaiu hizo un comentario sobre el alto número de [[Ojomuerto\|ojomuertos]] que se había agrupado en la costa fuera de la capital. Le explicó a Adolin que habían permitido la entrada a todos los que habían podido antes de tener que dejar al resto fuera. Se preguntó por qué tantos ojomuertos se estaban congregando allí, postulando que algo de [[Conexión]] a la [[Redespíritu\|redespíritu]] de [[Roshar]] los había atraído a la fortaleza para que viesen cómo se impartiría justicia. Tras recordarle a Adolin que él mismo había elegido enfrentarse al juicio, Vaiu le dijo que debería ir a estudiar con la [[Tintaspren\|tintaspren]] [[Mezcla]] para preparar su defensa.[1]

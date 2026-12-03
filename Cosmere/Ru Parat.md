@@ -1,12 +1,12 @@
-|**Ru Parat**|
+---
+url: "https://es.coppermind.net/wiki/Ru_Parat"
+---
+|**Ru Parat **||
 |-|-|
-|**Nation**|[[Tu Bayla\|Tu Bayla]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Tu Bayla]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Ru Parat** is a city in [[Tu Bayla\|Tu Bayla]] in central [[Roshar\|Roshar]]. It may be the nation's capital.
-It is located in the north, close to the shore of the [[Reshi Sea\|Reshi Sea]].
+**Ru Parat** es una ciudad en [[Tu Bayla]], en el centro de [[Roshar]]. Podría tratarse de la capital de la nación.[1]
 
-
-
-https://coppermind.net/wiki/Ru_Parat
+Se ubica en el norte, cerca de la costa del [[Mar Reshi\|mar Reshi]].[1]

@@ -1,13 +1,12 @@
-|**Herman Libel**|
+---
+url: "https://es.coppermind.net/wiki/Herman_Libel"
+---
+|**Herman Libel **||
 |-|-|
-|**Parents**|[[Leland Libel\|Leland]], [[Margaret Libel\|Margaret]]|
-|**Residence**|[[Armedius Academy\|Armedius Academy]]|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|**Padres **|[[Leland Libel\|Leland]], [[Margaret Libel\|Margaret]]|
+|**Residencia **|[[Academia Armedius]]|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
 
-**Herman Libel** is a [[Rithmatics\|Rithmatics]] student at [[Armedius Academy\|Armedius Academy]].
-He is one of the victims of the [[Scribbler\|Scribbler]]. He was once a student of Professor [[Fitch\|Fitch]]. 
+**Herman Libel** is a Rithmatics student at Armedius Academy.
 
-
-
-https://coppermind.net/wiki/Herman_Libel
+He is one of the victims of the Scribbler.[1] He was once a student of Professor [[Fitch]].

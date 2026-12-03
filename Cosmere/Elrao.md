@@ -1,20 +1,22 @@
-|**Elrao**|
+---
+url: "https://es.coppermind.net/wiki/Elrao"
+---
+|**Elrao **||
 |-|-|
-|**Abilities**|[[Elantrian\|Elantrian]], [[Worldhopper\|Worldhopper]]|
-|**Groups**|[[Ire\|Ire]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: Secret History*|
+|**Capacidades **|[[Elantrino]], [[Saltamundos]]|
+|**Grupo **|[[Ire]]🐱︎|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*Nacidos de la bruma: historia secreta*|
 
-**Elrao** is a member of the [[Ire\|Ire]], a group of [[Elantrian\|Elantrians]] from [[Sel\|Sel]] that have taken up residence in the [[Cognitive Realm\|Cognitive Realm]].
+**Elrao** es un miembro de los [[Ire]],[1] un grupo de [[Elantrino\|elantrinos]] de [[Sel]] [2] que se han establecido en el [[Reino Cognitivo]].[3]
 
-## Appearance and Personality
-Like many of the other members of the [[Ire\|Ire]], Elrao is incredibly old. He has silvery skin that glows faintly, typical of [[Elantrian\|Elantrians]]. Although aging works differently in the [[Cognitive Realm\|Cognitive Realm]], Elrao has the appearance of a bald, unnaturally old man. As a member of the Ire, he wears a traditional hooded white robe with silver embroidery. Elrao is cautious, and seems to question the ambition of [[Alonoe\|Alonoe]] more than his colleagues. His name is based on [[/wiki/Aon#Rao]].
+## Apariencia y personalidad
 
-## History
-Elrao was present when the Ire met in their fortress in the [[Cognitive Realm\|Cognitive Realm]] after [[Kelsier\|Kelsier]] (as a [[Cognitive Shadow\|Cognitive Shadow]]) spooked the group when he was noticed snooping nearby. Elrao was seen drinking [[Dor\|an unusual glowing liquid]] during the meeting. He questioned [[Alonoe\|Alonoe's]] desire to move up the timetable of their planned attempt to take [[Preservation\|Preservation's]] power using [[Ire's orb\|a special orb]], although he ultimately went along with her plans.
-Elrao was one of the members of the Ire that set off on the expedition to find Preservation. He carried a decoy orb, as Alonoe kept the real one. As [[Kelsier\|Kelsier]] began to sow chaos, Elrao became fearful of [[Ruin\|Ruin's]] interference and suggested turning back, but was overruled by Alonoe. After Kelsier separated Alonoe from the group, he tricked the rest of the party into thinking she had somehow disintegrated, and Elrao led the rest of the party in a hasty retreat.
+Como muchos de los otros miembros de los Ire, Elrao es increíblemente anciano.[4] Presenta una piel plateada que brilla de forma tenue, típica de los [[Elantrinos\|elantrinos]].[5][1] Aunque el envejecimiento funciona de forma distinta en el Reino Cognitivo,[6] Elrao tiene la apariencia de un un hombre calvo y antinaturalmente anciano.[1] Elrao es cauteloso, y parece cuestionar la ambición de [[Alonoe]] más que sus compañeros.[7] Su nombre está basado en el [[Aon\|Aon Rao]].
 
+## Historia
 
+Elrao estaba presente cuando los Ire se reunieron en su fortaleza del [[Reino Cognitivo]] después de que [[Kelsier]] (como [[Sombra cognitiva\|sombra cognitiva]]) asustara al grupo tras ser avistado husmeando en la cercanía.[1] Elrao fue visto bebiendo un inusual líquido brillante durante la reunión.[1] Él cuestionó el deseo de Alonoe de acelerar sus planes para tratar de tomar el poder de [[Conservación]] usando un orbe especial, aunque al final aceptó seguir con sus planes.[1]
 
-https://coppermind.net/wiki/Elrao
+Elrao fue uno de los miembros de los Ire que partió en la expedición para encontrar a Conservación. Llevaba un orbe señuelo, ya que Alonoe guardaba el real.[7] Conforme [[Kelsier]] comenzó a sembrar el caos, Elrao empezó a tener miedo de la interferencia de [[Ruina]] y sugirió volver, pero su idea fue rechazada por Alonoe. Después de que Kelsier separase a Alonoe del grupo, engañó al resto de su equipo para que pensaran que ella de alguna forma se había desintegrado, y Elrao lideró a los remanentes del grupo en una retirada apresurada.[7]

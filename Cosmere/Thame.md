@@ -1,16 +1,17 @@
-|**Thame**|
+---
+url: "https://es.coppermind.net/wiki/Thame"
+---
+|**Thame **||
 |-|-|
-|**Religion**|[[Austrism\|Austrism]]|
-|**Residence**|[[T'Telir\|T'Telir]]|
-|**Ethnicity**|[[Idrian\|Idrian]]|
-|**Homeworld**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Warbreaker\|Warbreaker]]*|
+|**Religión **|[[Austrismo]]🐱︎|
+|**Residencia **|[[T'Telir]]|
+|**Etnia **|[[De Idris\|de Idris]]|
+|**Mundo natal **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El aliento de los dioses]]*|
 
-**Thame** is an [[Idrian\|Idrian]] living in the slums of [[T'Telir\|T'Telir]] on [[Nalthis\|Nalthis]].
-He works for [[Rira (character)\|Rira]], mostly bringing desperate or inexperienced Idrians into Rira's operations, and when he overheard Rira selling information of [[Vivenna\|Vivenna's]] whereabouts, he decided to go see the Idrian princess for himself. He is interrogated by [[Denth\|Denth]] and [[Tonk Fah\|Tonk Fah]], and then begins operating as a liaison between Vivenna and the Idrian element in T'Telir, arranging meetings for her with some of the Idrian commoners and several of the crime lords.
-He maintains a loyalty to the Idrian government and a belief in [[Austrism\|Austrism]], though his day to day actions reflect little of these.
+**Thame** es un [[Idris\|idriano]] que vive en los barrios bajos de [[T'Telir]] en [[Nalthis]].[1]
 
+Trabaja para [[Rira (personaje)\|Rira]], sobre todo llevando a idrianos desesperados o inexpertos a las operaciones de Rira,[2] y cuando oye por casualidad a Rira vender información del paradero de [[Vivenna]], decide ir a ver a la princesa idriana por sí mismo.[3] Es interrogado por [[Denth]] y [[Tonk Fah]], y luego comienza a operar como enlace entre Vivenna y el componente idriano en T'Telir, organizando reuniones para ella con algunos de los plebeyos idrianos y varios de los señores del crimen.[1]
 
-
-https://coppermind.net/wiki/Thame
+Mantiene una lealtad al gobierno idriano y una creencia en el [[Austrismo\|austrismo]], aunque sus acciones cotidianas reflejan poco de ellas.[2]

@@ -1,43 +1,22 @@
-|**Eton**|
+---
+url: "https://es.coppermind.net/wiki/Eton"
+aliases:
+  - "Príncipe loco"
+---
+|**Eton **||
 |-|-|
-|**Family**|
-|**Parents**|[[Iadon\|Iadon]], [[Eshen\|Eshen]]|
-|**Siblings**|[[Raoden\|Raoden]]|
-|**Died**|Killed by [[Eondel\|Eondel]]|
-|**Titles**|Prince of [[Arelon\|Arelon]], King of Arelon (self-proclaimed)|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
-This article discusses material removed from the final book
+|**Familia **||
+|**Padres **|[[Iadon]], [[Eshen]]|
+|**Hermanos **|[[Raoden]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Eton**, frequently referred to as the **Mad Prince**, is the son of King [[Iadon\|Iadon]] in [[Arelon\|Arelon]] on [[Sel\|Sel]].
-He was a secondary antagonist in the early drafts of *[[Elantris (book)\|Elantris]]* before his character was cut entirely. His role in the story was largely filled in the published book by Duke [[Telrii\|Telrii]].
+Esta página comenta material eliminado del libro final.
 
-## Contents
+**Eton**, frecuentemente conocido como el **príncipe loco**, fue un antagonista secundario en los primeros borradores de *[[Elantris (libro)\|Elantris]]*. Su papel en la historia lo asumió en gran medida el duque [[Telrii]] en la publicación final.[1]}}
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Development. [[#Development]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Eton, hermano del príncipe [[Raoden]], es mencionado periódicamente en las tres primeras cuartas partes del libro, como un hombre irracional y una posible vergüenza para la corte, a quien el rey [[Iadon]] envió a una lejana [[Arelon\|plantación]] algún tiempo antes de que comenzara el libro. En su juventud, Eton disfrutaba celebrando simulacros de batallas con campesinos, y a menudo atormentaba a Raoden. Con el tiempo, Raoden se adaptó y aprendió a superar a su cruel hermano, sentando las bases para sus maniobras políticas con su padre cuando era joven.
 
+En el acto final del libro, Eton llega a Kae con un ejército. [[Sarene]] lo ve por primera vez después de salir de [[Elantris (ciudad)\|Elantris]], cuando cabalga hasta el palacio con una docena de soldados, anuncia su reivindicación del trono e incendia el palacio. Más tarde se reúne con Hrathen, aceptando convertirse al [[Shu-Dereth]] e inquietando a Hrathen con la calma con la que contradice tanto a la lógica como a sí mismo. Hrathen y Eton se reúnen de nuevo, y Hrathen intenta avanzar algo en sus objetivos mientras Eton le obliga a jugar a «las piedras», un juego que Eton afirma que es tremendamente popular pero Hrathen está seguro de que sólo existe en la mente de Eton. Hrathen abandona la reunión cada vez más frustrado.
 
-## Appearance and Personality
-Eton strongly resembles his brother [[Raoden\|Raoden]], but he has a rounder face and more muscular physique. He wears ornate black armor emblazoned with a red [[/wiki/Aon#Eto]], his namesake.
-He is aware of his noble upbringing, and is self-centered and imperious. He is delusional, paranoid, and unstable; although he can initially seem coherent, he often makes paradoxical or tangential statements. He tends to lash out when frustrated. He is also very afraid of spirits and ghosts.
-
-## History
-In his youth, Eton enjoyed holding mock battles with peasants, and often tormented his younger brother Raoden. Raoden eventually adapted and learned to best his cruel, delusional brother, laying the groundwork for his political maneuvering with his father as a young man. Eton eventually became a potential embarrassment to the court, and King [[Iadon\|Iadon]] sent him off to a distant [[/wiki/Arelon#Plantations]] some time before Raoden was taken by the [[Shaod\|Shaod]].
-As the conflict between [[Arelon\|Arelon]] and [[Fjorden\|Fjorden]] intensified, Raoden and [[Galladon\|Galladon]] spotted a mystery army in the distance. Eton soon surprisingly arrived in Kae with the backing of this army; he had secretly been working with [[Hrathen\|Hrathen]]. [[Sarene\|Sarene]] first saw him after she emerged from [[Elantris (city)\|Elantris]], when he rode up to the palace with a dozen soldiers, announced his claim on the throne, and set the palace on fire. He later met with Hrathen, agreeing to convert to [[Shu-Dereth\|Shu-Dereth]] and pledging to serve as [[Odiv\|odiv]] to Hrathen. Hrathen was left unsettled by the calm manner in which Eton contradicted both logic and himself. Hrathen and Eton met again, and Hrathen attempted to make some progress on his goals as Eton forced him to play Stones, a game Eton claimed was wildly popular but Hrathen was confident existed only in Eton's mind. Hrathen left the meeting increasingly frustrated.
-When Raoden first reappeared after his time in Elantris, Eton thought he was a ghost and ran away. He was ultimately killed in the night by [[Eondel\|Eondel]]. Eton's soldiers decapitated Eondel, and later showed up at [[Kiin\|Kiin's]] house seeking to try Raoden for causing Eton's death. Sarene accompanied Raoden to the trial, held next to Eton's pyre. Although he had not directed Eondel to kill Eton, Raoden accepted responsibility for his brother's death and made an impassioned speech about the fate of Arelon. Eton's general [[Gatrii\|Gatrii]] raised his sword to execute Raoden, closed his eyes, and swung, missing Raoden's neck by less than an inch. He explained that Eton always made his soldiers perform executions with closed eyes: a hit meant guilt, and a miss meant the accused had been innocent all along. The general declared Raoden innocent, and Raoden prepared for his coronation. Hrathen believed that Gatrii had intentionally missed Raoden after hearing his speech.
-
-## Development
-In early drafts of *Elantris*, Eton was mentioned periodically in the first three quarters of the book. His cruelty to Raoden was used to help explain Raoden's strength and independence later in life. After Hrathen arrived in Kae, there were also some hints that he was working with a mysterious third party that turned out to be Eton. However, Eton's reappearance late in the book as a new villain threw off the pacing. Despite it being a setback to the project, [[Brandon\|Brandon]] decided to cut the character entirely, largely at the urging of [[Joshua Bilmes\|Joshua Bilmes]]. Brandon replaced the roles of Eton and his army with an expanded role for Telrii and the Elantris City Guard. Early readers did not miss Eton after he was removed, but Brandon still held some fondness for the character, especially due to his interactions with the incredibly logical Hrathen. He also liked the twist of the mystery army belonging to Raoden's brother; removing that plot point forced him to delete a favorite scene in which Sarene displayed her genuine love for "Spirit".
-
-## Trivia
-The game of [[Tarachin\|Tarachin]] on [[Nalthis\|Nalthis]] has some superficial similarities to the game called Stones that Eton seemingly invented.
-
-
-https://coppermind.net/wiki/Eton
+Eton es asesinado, y sus soldados se presentan para juzgar a Raoden por causar su muerte. Sarene acompaña a Raoden al juicio, celebrado junto a la pira de Eton. Raoden acepta su responsabilidad por la muerte de Eton y pronuncia un apasionado discurso. El general de Eton levanta su espada para ejecutar a Raoden, cierra los ojos y golpea, fallando en el cuello de Raoden por menos de una pulgada. Explica que Eton siempre obligaba a sus soldados a realizar las ejecuciones con los ojos cerrados: un acierto significaba culpabilidad y un fallo significaba que el acusado había sido inocente todo el tiempo. El general declara a Raoden inocente y Raoden se prepara para su coronación.

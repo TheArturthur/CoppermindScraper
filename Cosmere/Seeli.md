@@ -1,22 +1,24 @@
-|**Seeli**|
+---
+url: "https://es.coppermind.net/wiki/Seeli"
+---
+|**Seeli **||
 |-|-|
-|**Parents**|[[Heb\|Heb]], [[Taffa\|Taffa]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Padres **|[[Heb]], [[Taffa]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“* Father. Father, what is happening?*”
-\- Seeli[1]
+>“*Padre. Padre, ¿qué está pasando? *”
+>\- Seeli[1]
 
+**Seeli** es una joven que vivió en [[Roshar]] durante la Octava [[Épocas Heráldicas\|Época Heráldica]]. Es hija de [[Taffa]] y [[Heb]], el hombre al que [[Dalinar]] y [[Fen]] sustituyen en la [[Visiones de Dalinar\|visión de Lluvia de estrellas]].[1][2]
 
-**Seeli** is a young girl who lives on [[Roshar\|Roshar]] during the Eighth [[Heraldic Epochs\|Heraldic Epoch]]. She is the daughter of [[Taffa\|Taffa]] and [[Heb\|Heb]], the man whom [[Dalinar\|Dalinar]] and [[Fen\|Fen]] replace in the [[Dalinar's visions\|Starfalls vision]].
+## Historia
 
-## History
-Seeli lived with her parents in a small village in [[Natanatan\|Natanatan]] during a time between [[Desolation\|Desolations]]. When she was roughly seven or eight years old, her home town was assaulted by the [[Midnight Essence\|Midnight Essence]]. She hid from the attack in her family's barn, where her father later found her. This is when the Starfalls vision begins, making her subsequent fate uncertain.
-In Dalinar's version of the vision, she and Heb manage to get her out of the barn and into the house, whereupon they and Taffa leave to run away and hide from the creatures. Seeli is terrified the entire time, but manages to survive when two [[Knights Radiant\|Knights Radiant]] arrive to rescue the family.
-In Fen's version of the vision, Heb abandons her, and Seeli witnesses her mother's death. She herself makes it through the battle, though she is heavily traumatized, and can be found huddling near the fire with other surviving children. When Fen-as-Heb approaches her, [[Almighty\|Almighty]] uses Seeli to give his message.
-In reality, it's highly likely she died when the Midnight Essence attacked the barn.
+Seeli vivía con sus padres en un pequeño pueblo de [[Natanatan]] durante una época entre [[Desolación\|Desolaciones]]. Cuando tenía unos siete u ocho años, su ciudad natal fue asaltada por la [[Esencia de Medianoche]]. Se escondió del ataque en el granero de su familia, donde su padre la encontró más tarde. Es entonces cuando comienza la visión de Lluvia de estrellas, que hace que su destino posterior sea incierto.[1]
 
+En la versión de la visión de Dalinar, ella y Heb consiguen sacarla del granero y llevarla a la casa, tras lo cual ellos y Taffa salen huyendo y se esconden de las criaturas. Seeli está aterrorizada todo el tiempo, pero consigue sobrevivir cuando dos [[Caballeros Radiantes]] llegan para rescatar a la familia.[1]
 
+En la versión de la visión de Fen, Heb la abandona y Seeli presencia la muerte de su madre. Ella misma sobrevive a la batalla, aunque está muy traumatizada, y se la puede encontrar acurrucada cerca del fuego con otros niños supervivientes. Cuando Fen, en el papel de Heb, se acerca a ella, el [[Todopoderoso]] utiliza a Seeli para transmitir su mensaje.[2]
 
-https://coppermind.net/wiki/Seeli
+En realidad, es muy probable que muriera cuando la Esencia de Medianoche atacó el granero.

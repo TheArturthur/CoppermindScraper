@@ -1,15 +1,16 @@
-|**Carmine Feltry**|
+---
+url: "https://es.coppermind.net/wiki/Carmine_Feltry"
+---
+|**Carmine Feltry **||
 |-|-|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Lady **Carmine Feltry** is a resident of [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-She is planning on opening a racing circuit exclusively for motorcars on the old fairgrounds near the [[Irongate River\|Irongate River]].
+Lady **Carmine Feltry** es una residente de [[Elendel]] en [[Scadrial]].[1]
 
-## Trivia
-Her last name is similar to that of Elendel politician [[Alloran Feltri\|Alloran Feltri]], but there is no confirmed connection between them.
+Está planeando abrir un circuito de carreras exclusivo para automóviles en el antiguo parque de atracciones cerca del [[Río Puerta de Hierro]].[1]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Carmine_Feltry
+- Su apellido es similar al del político de Elendel [[Alloran Feltri]], pero no hay una conexión confirmada entre ellos.

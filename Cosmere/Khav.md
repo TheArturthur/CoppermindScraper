@@ -1,21 +1,22 @@
-|**Khav**|
+---
+url: "https://es.coppermind.net/wiki/Khav"
+---
+|**Khav **||
 |-|-|
-|**Born**|~1150s|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Nacido en **|~1150s|
+|**Residencia **|[[Piedralar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*You know. Real darkeyes. Like us.*”
-\-Khav's opinion of Kaladin[1]
+>“*Ya sabes. Ojos oscuros de verdad. Como nosotros. *”
+>\- Opinión de Khav sobre Kaladin[1]
 
+**Khav** es un habitante de [[Piedralar]], en [[Roshar]].[1]
 
-**Khav** is a resident of [[Hearthstone\|Hearthstone]] on [[Roshar\|Roshar]].
-He has low eyebrows and a permanently scowling expression. He is a teenager in 1165, but younger than [[Jost\|Jost's]] 14.
-[[Kaladin\|Kaladin]] uses his name as an example of a 'solid, Alethi darkeyes' name, unlike his own.
-He was amongst the children, including [[Jost\|Jost]], [[Jest\|Jest]], [[Mord\|Mord]], [[Tift\|Tift]], and [[Naget\|Naget]], who Kaladin and [[Laral\|Laral]] approached one day and Kaladin asked if they should be worming. He doesn't believe Kaladin is a real darkeyes, nor does he agree that farmers and soldiers are equal professions.
+Tiene las cejas bajas y el ceño permanentemente fruncido. Es un adolescente en 1165, pero más joven que los 14 de [[Jost]].
 
+[[Kaladin]] utiliza su nombre como ejemplo de un nombre 'recio de ojos oscuros alezi', a diferencia del suyo propio.
 
-
-https://coppermind.net/wiki/Khav
+Se encontraba entre los niños, incluidos [[Jost]], [[Jest]], [[Mord]], [[Tift]] y [[Naget]], a los que Kaladin y [[Laral]] se acercaron un día y Kaladin les preguntó si debían desparasitarse. No cree que Kaladin sea un verdadero ojos oscuros, ni está de acuerdo en que granjeros y soldados sean profesiones iguales.[1]

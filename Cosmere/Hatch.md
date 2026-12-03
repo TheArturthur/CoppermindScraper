@@ -1,15 +1,16 @@
-|**Hatch**|
+---
+url: "https://es.coppermind.net/wiki/Hatch"
+---
+|**Hatch **||
 |-|-|
-|**Powers**|[[Rithmatics\|Rithmatics]]|
-|**Profession**|Professor|
-|**Residence**|[[Armedius Academy\|Armedius Academy]]|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|**Poderes **|[[Rithmática]]|
+|**Oficio **|Professor|
+|**Residencia **|[[Academia Armedius]]|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
+|**Presentado en **|*The Rithmatist*|
 
-**Hatch** is a professor at [[Armedius Academy\|Armedius Academy]].
+**Hatch** is a professor at Armedius Academy.[1]
 
 ## Trivia
-Prof Hatch is possibly a cameo of Matt Hatch of 
 
-
-https://coppermind.net/wiki/Hatch
+- Prof Hatch is possibly a cameo of Matt Hatch of Theoryland

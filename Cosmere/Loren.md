@@ -1,15 +1,15 @@
-|**Loren**|
+---
+url: "https://es.coppermind.net/wiki/Loren"
+---
+|**Loren **||
 |-|-|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Capacidades **|[[Elantrino]]|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Loren** is an [[Elantrian\|Elantrian]] on [[Sel\|Sel]].
-He was afflicted with the broken [[Shaod\|Shaod]] shortly after [[Raoden\|Raoden]]. When he was banished to [[Elantris (city)\|Elantris]], Raoden stole him from [[Karata\|Karata]] and set him to gardening a space outside the church. Karata later approached Raoden seeking retribution, and he told her that Loren's task was intended to be the first step towards growing crops inside the city walls.
+**Loren** es un [[Elantrino\|elantrino]] en [[Sel]].
 
-
-
-https://coppermind.net/wiki/Loren
+Fue afectado por la [[Shaod]] rota poco después de [[Raoden]]. Cuando fue desterrado a [[Elantris (ciudad)\|Elantris]], Raoden se lo robó a [[Karata]] y lo puso a cuidar un espacio fuera de la iglesia. Más tarde, Karata se acercó a Raoden en busca de venganza, y él le dijo que la tarea de Loren pretendía ser el primer paso para cultivar dentro de las murallas de la ciudad.[1]

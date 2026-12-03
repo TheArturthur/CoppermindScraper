@@ -1,15 +1,14 @@
-|**Barmest**|
+---
+url: "https://es.coppermind.net/wiki/Barmest"
+---
+|**Barmest **||
 |-|-|
-|**Profession**|Bookseller|
-|**Residence**|[[Kharbranth\|Kharbranth]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Librero|
+|**Residencia **|[[Kharbranth]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Barmest** is  a merchant from [[Thaylenah\|Thaylenah]] on [[Roshar\|Roshar]].  
-He sells books in [[Kharbranth\|Kharbranth]] and is [[Artmyrn\|Artmyrn's]] largest competitor. [[Yalb\|Yalb]] told Artmyrn that Barmest had offered [[Shallan\|Shallan]] a better price for the books she needed so that Artmyrn would think he needed to offer a lower price to Shallan.
+**Barmest** es un comerciante de [[Thaylenah]] en [[Roshar]].
 
-
-
-https://coppermind.net/wiki/Barmest
+Vende libros en [[Kharbranth]] y es el mayor competidor de [[Artmyrn]].[1] [[Yalb]] le dijo a Artmyrn que Barmest le había ofrecido a [[Shallan]] un mejor precio por los libros que la chica necesitaba para que Artmyrn creyera que debía hacerle una oferta más baja a Shallan.

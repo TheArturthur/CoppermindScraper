@@ -1,14 +1,11 @@
-|**Jess**|
-|-|-|
-|**Residence**|[[Tresting plantation\|Tresting plantation]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+---
+url: "https://es.coppermind.net/wiki/Jess"
+---
+*Esta página de desambiguación enumera artículos que tienen títulos similares. 
+ Si un enlace interno te ha traído hasta aquí, por favor, modifica el enlace para que lleve a la página deseada.*
 
-**Jess** is a [[Skaa\|skaa]] from the [[Tresting plantation\|Tresting plantation]] in the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]].
-She had an attractive daughter and feared that she would eventually be taken by [[Themos Tresting\|Themos Tresting]]. Tresting did send for the girl, but she was rescued when [[Kelsier\|Kelsier]] killed him and the rest of the plantation staff.
+**Jess** es el nombre de dos personajes distintos:
 
+- [[Jess (Scadrial)]], una skaa de la plantación Tresting en Scadrial
 
-
-https://coppermind.net/wiki/Jess
+- [[Jess (Luzdeplata)]], una arcanista de la universidad de Luzdeplata

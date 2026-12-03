@@ -1,13 +1,12 @@
-|**Chanrm**|
+---
+url: "https://es.coppermind.net/wiki/Chanrm"
+---
+|**Chanrm **||
 |-|-|
-|**Relatives**|[[Vstim\|Vstim]] |
-|**Ethnicity**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\| Dawnshard]]*|
+|**Parientes **|[[Vstim]] (tío)[1]|
+|**Etnia **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Esquirla del Amanecer (novella)\|Esquirla del Amanecer]]*|
 
-**Chanrm** is a [[Thaylen\|Thaylen]] woman on [[Roshar\|Roshar]]. She is [[Vstim\|Vstim's]] niece, and she scribes for her uncle often enough that [[Rysn\|Rysn]] can recognize her handwriting.
-
-
-
-https://coppermind.net/wiki/Chanrm
+**Chanrm** es una mujer [[Thaylen\|thayleña]] de [[Roshar]]. Es la sobrina de [[Vstim]], y hace de escriba para su tío tan a menudo que [[Rysn]] puede reconocer su caligrafía.[1]

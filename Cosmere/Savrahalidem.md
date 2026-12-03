@@ -1,23 +1,24 @@
-|**Savrahalidem**|
+---
+url: "https://es.coppermind.net/wiki/Savrahalidem"
+---
+|**Savrahalidem **||
 |-|-|
-|**Family**|
-|**Parents**|[[Taravangian\|Taravangian]]|
-|**Relatives**|[[Karavangia\|Karavangia]], [[Gvori\|Gvori]], [[Ruli\|Ruli]], [[Taravangian's granddaughter\|Taravangian's granddaughter]]|
-|**Titles**|Queen of [[Kharbranth\|Kharbranth]]|
-|**Aliases**|Savri|
-|**Residence**|[[Kharbranth\|Kharbranth]]|
-|**Nationality**|[[Kharbranthian\|Kharbranthian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Familia **||
+|**Padres **|[[Taravangian]]|
+|**Parientes **|[[Karavangia]], [[Gvori]], [[Ruli]], [[Nieta de Taravangian\|nieta de Taravangian]]|
+|**Títulos **|Reina de [[Kharbranth]]|
+|**Apodos **|Savri|
+|**Residencia **|[[Kharbranth]]|
+|**Nacionalidad **|[[De Kharbranth\|de Kharbranth]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Savrahalidem**, also known as **Savri** to those close to her, is the queen of Kharbranth. She is [[Taravangian\|Taravangian's]] daughter and has multiple children.
+**Savrahalidem**, también conocida como **Savri** en su círculo cercano, es la reina de Kharbranth. Es la hija de [[Taravangian]] y tiene varios hijos.[1][2]
 
-## History
-Savri disavows her father, [[Taravangian\|Taravangian]], after his betrayal at the Battle in [[Emul\|Emul]]. [[Kharbranth\|Kharbranth]] declared itself neutral in the conflict, with their surgeons aiding whichever side petitions them.
+## Historia
 
-
-
-https://coppermind.net/wiki/Savrahalidem
+Savri renegó de su padre, [[Taravangian]], después de su traición en la batalla de [[Emul]]. [[Kharbranth]] se declaró neutral en el conflicto y sus cirujanos se pusieron a ayudar a cualquiera que lo pidiera, independientemente de su bando.[2]

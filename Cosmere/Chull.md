@@ -1,139 +1,137 @@
-|**Chull**|
+---
+url: "https://es.coppermind.net/wiki/Chull"
+---
+|**Chull **||
 |-|-|
-||
-|**Type**|Animal|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Shallan-Chulls.png]]||
+|**Tipo **|Animal|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Oathbringer\|Oathbringer]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Juramentada]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-The **chull** is a species of domesticated Rosharan animal. There are differing breeds of chulls with a vast array of phenotypes. They are found all across [[Roshar\|Roshar]]. They have been domesticated for over seven thousand years, being herded by [[Singer\|Singers]] before the arrival of humanity on Roshar.
+El **chull** es una especie de animales domésticos rosharianos. Hay diferentes razas de chulls con una gran variedad de fenotipos. Se encuentran a través de [[Roshar]].[1] Han sido domesticados durante más de siete mil años; los [[Cantor\|cantores]] ya los pastoreaban antes de la llegada de la humanidad a Roshar.[2]
 
-## Contents
+## Apariencia y anatomía
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
+![[attachments/250px-Ciclo-vital-chull.png|Representación de las cinco etapas de la vida de un chull: Larva (cremlino de chull), primera pupa, adulto, segunda pupa, y senectud.]] 
+Los chulls adultos son unos crustáceos hexápodos masivos con anchas piernas con grandes garras y un caparazón como de piedra. Sus caparazones son típicamente rojos.[3] Los chulls tienen antenas parecidas a látigos que crecen a la par que sus caparazones según envejecen, de forma que pueden sentir espacios para determinar si son suficientemente grandes como para pasar,[4] y ojos negros del tamaño de puños.[5]
 
-1. [[#Shell]] 
-1. [[#Reproduction]] 
-1. [[#Life Cycle]] 
+Se sabe que excretan la materia sin digerir en forma de heces, conocida coloquialmente como «mierda de chull» o «bosta de chull».[6][7][8] Su boca se abre horizontalmente y es lo suficientemente fuerte como para triturar rocabrotes y otras plantas similares.[1][3] Sus dos grandes garras son lo bastante potentes para romper huesos.[9]
 
+### Caparazón
 
-2 Behavior. [[#Behavior]] 
+Los caparazones de los chulls son piedras ligeras y porosas formadas por minerales que el chull consume en su comida y agua y que después excreta a través de conductos ubicados en su espalda y piernas, principalmente roca y [[Crem\|crem]].[10][11]
+Ya que el caparazón no está vivo y, que se sepa, no contiene terminaciones nerviosas, los chulls no son heridos cuando sus caparazones se rompen, se deforman o se aplanan.[12][11] Los caparazones son lo suficientemente duros como para desviar flechas, por lo que proporcionan al chull una protección eficiente.[13]
 
-2. [[#Diet]] 
-2. [[#Grooming]] 
-2. [[#Herding]] 
-2. [[#Intelligence]] 
-2. [[#Pack Behavior]] 
-2. [[#Predation]] 
-2. [[#Sleep]] 
-2. [[#Vocalizations]] 
+Sus caparazones crecen de manera natural en grupos de espirales de Fibonacci, algo similar al romanesco. Esto genera espacios que permiten que varias plantas se arraiguen a los caparazones y que los cremlinos los conviertan en su hogar, lo que a su vez permite la creación de complejos ecosistemas simbióticos en la espalda de los chulls salvajes.[1][14] Los caparazones lisos de los chulls domésticos se deben a la acción humana, pues hay dueños que pulen y moldean el caparazón para que puedan cumplir cualquier propósito para el que se les necesite, ya sea práctico o decorativo.[14]
 
+La protección que proporciona el caparazón de los chulls no es su única utilidad, puesto que también son un método de camuflaje.[6]
 
-3 Training. [[#Training]] 
-4 Use. [[#Use]] 
-5 Cultural References. [[#Cultural References]] 
+Los chulls retraen sus piernas y cabeza dentro de su caparazón cuando duermen, y así parecen grandes rocas o colinas pequeñas.[6]
 
-5. [[#Idioms]] 
+Los [[Reshi\|reshi]], y posiblemente otros, pintan los caparazones de los chulls. Uno puede identificar de qué isla es un cuidador de chulls reshi por los colores y patrones en los caparazones de sus chulls.[5]
 
+### Reproducción
 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+Se reproducen de forma similar a los [[Abismoide\|abismoides]][15] y se sabe que, de alguna manera, producen huevos.[16] Se sabe que se aparean con otros chulls y, por tanto, llevan cabo una reproducción sexual; se considera especialmente importante el ciclo reproductivo que tiene lugar en la ladera sur de los [[Picos Comecuernos]].[17] Además de la reproducción de los chulls que sucede en la naturaleza, los humanos crían chulls en grupos para emplearlos como bestias de carga.[18]
 
+### Ciclo vital
 
-## Appearance and Anatomy
-  A depiction of the five stages of life for a chull: Larva (chull cremling), first Pupation, Adult, second Pupation, and Senescence.
-Mature chulls are massive hexapodal crustaceans with thick legs with large claws and a stone-like shell. Their carapaces are typically red. Chulls have whip-like antennae that grow in pace with their shell as they age, so that the chull can sense out spaces to determine if they're large enough to pass through, and beady fist-size black eyes.
-They are known to excrete undigested matter as feces, colloquially referred to as "chull dung." Their mouth opens horizontally, and is strong enough to crush rockbuds and other such plants. Their two large claws are strong enough to break bones.
+Los chulls empiezan su vida como un huevo,[16] que posteriormente eclosiona y da lugar a una larva conocida como el **cremlino del chull** antes de pasar por un proceso conocido como la **primera pupa**, durante la cual se envuelven a sí mismos con un caparazón y se metamorfosean en un chull adulto. La primera pupa se puede potenciar alimentando al cremlino del chull a base de una dieta consistente de hojas de [[Rocalirio\|rocalirio]].[19] Tras la metamorfosis, el chull pierde los recuerdos de su estado larvario, y el entrenamiento tendrá que retomarse como si fuera un chull nuevo. Su comportamiento también puede cambiar tras la pupa.[19]
 
-### Shell
-Chull shells are a light, porous stone created from minerals the chull consumes in its food and water and then excretes through channels in the back and legs, particularly rock and [[Crem\|crem]].
-Since the shell is not alive, and contains no known nerves, chulls are not hurt when their shells are cracked, shaped, or smoothed.  These shells are hard, enough so to deflect arrows, thus they provide the chull with efficient protection.
-Their shell naturally grows in clusters of Fibonacci spirals, comparable to . This creates spaces for various plants to take root and cremlings to find homes, allowing for the creation of complex symbiotic ecosystems to form on the backs of wild chulls. The smooth shells of domestic chulls are due to domestic care, with owners sanding down and shaping the shell for whatever purpose they are needed for, be it practical or decorative.
-The shell of a Chull is not only used for protection, but also as a means of camouflage.
-Chulls pull their legs and head into their shell when they sleep, and as a result sleeping chulls look like large boulders or small hills.
-The [[Reshi\|Reshi]], and likely others, paint their chulls' shells. One can identify what island a Reshi chull handler is from by the colors and patterns on their chulls' shells.
+Su **segunda pupa** tiene cierta correlación con las [[Alta tormenta\|altas tormentas]] y se puede contribuir a prevenirla poniendo a cubierto al chull durante las altas tormentas. La segunda pupa también se puede demorar alimentando al chull con [[Concharrapata\|concharrapata]] molida y mezclando aceite de [[Cortezapizarra\|cortezapizarra]] con el agua de beber.[19]
 
-### Reproduction
-They reproduce in a similar manner to [[Chasmfiend\|chasmfiends]], and are known to, in some manner, produce eggs. They are known to breed with other chulls, therefore they engage in sexual reproduction, with the breeding cycle on the southern slopes of the [[Horneater Peaks\|Horneater Peaks]] being considered especially important. Outside of chull reproduction in the natural world, humans are known to breed chulls in batches for their use as beasts of burden.
+## Comportamiento
 
-### Life Cycle
-Chulls begin life as an egg, which eventually hatches into larvae known as a **chull cremling** before eventually undergoing a process known as the **First Pupation**, in which they surround themselves with a shell and metamorphize into an adult chull. First Pupation can be encouraged by feeding the chull cremling a consistent diet of [[Rocklily\|rocklily]] leaves. The chull loses its memory of its larval state after its metamorphosis, and training must resume as if with a new chull. Their behaviour can also potentially change after pupation.
-Their **Second Pupation** has some correlation with [[Highstorm\|highstorms]], and one can help prevent it by keeping a chull sheltered during highstorms. Second Pupation can also be delayed by feeding a chull crushed [[Shelltick\|shelltick]] and mixing [[Shalebark\|shalebark]] oil into their water.
+Los chulls son generalmente criaturas dóciles. Es muy inusual que se comporten agresivamente.[3] Tienden a moverse con un paso lento y son generalmente más lentos que los humanos.[20][21] Se considera a los chulls como animales lentos a la hora de reaccionar.[22]
 
-## Behavior
-Chulls are generally docile creatures. While known to happen, it is very unusual for Chulls to behave aggressively. They tend to move with a slow, lumbering gait and are generally slower than humans. Chulls are considered slow to react.
-The behavior of an individual chull can change dramatically following First Pupation.
-They sometimes clack their mandibles and look about their surroundings, they also often twitch their antennae. What these behaviors mean is as of yet unknown. They are also known to engage in behavior referred to as fidgeting, this is observed when they are stopped after pulling a wagon for a prolonged period.
-In many cases, they are considered to be incredibly stubborn.
+El comportamiento de un espécimen de chull puede variar drásticamente tras la primera pupa.[19]
 
-### Diet
-Chulls are omnivorous creatures with a varied diet. They eat everything from [[Rockbud\|rockbuds]] to slugs to smaller crustaceans.  Domestic chulls are often fed lavis grain; chulls are also often fed rocklily leaves, or crushed shelltick and shalebark oil mixed into their water, which are all used in order to prevent metamorphosis at various stages of the chull lifecycle.
+A veces chasquean las mandíbulas y miran de un lado a otro y también suelen agitar sus antenas. Hasta el momento se desconoce qué significan estos comportamientos.[5] También se sabe que suelen vacilar, un comportamiento que se ha observado cuando se detienen después de haber estado tirando de un carro durante un periodo prolongado de tiempo.[3]
 
-### Grooming
-Chulls are known to groom one another, removing various rockbuds that grow upon their shell.
+En muchos casos, se los considera increíblemente tercos.[23][9]
 
-### Herding
-Chulls are often herded in large groups by their owners.
+### Dieta
 
-### Intelligence
-Chulls are considered less intelligent than horses, they are able to memorize various rhythms and associate them with commands and actions, allowing them to be effective beasts of burden. However, this requires training. Comparing someone's intelligence to a chull is sometimes used as an insult.
+Los chulls son criaturas omnívoras con una dieta variada. Comen de todo, desde [[Rocabrote\|rocabrotes]] a babosas, y hasta crustáceos más pequeños.[3][11][14][24][25] A menudo a los chulls domésticos se les alimenta con grano de lavis;[26] también se les alimenta con hojas de rocalirio, o con concharrapata molida y aceite de cortezapizarra mezclado con el agua de beber, que se utilizan para prevenir la metamorfosis en diversas etapas del ciclo vital del chull.[19]
 
-### Pack Behavior
-Wild chulls are known to gather together in packs, indicating that they are social animals. They are known to groom each other, likely other members of their pack.
+### Acicalamiento
 
-### Predation
-They are known to be prey to chasmfiends, these larges creatures are able to crush a chull's shell in their strong jaws, making for easy consumption.
+Se sabe que los chulls se acicalan entre sí, eliminando los rocabrotes que crecen en sus caparazones.[14]
 
-### Sleep
-Chulls appear to be diurnal creatures, sleeping during the night and spending the day awake. When they sleep, they pull their legs into grooves the shell, disguising themselves as boulders in order to protect themselves while they sleep.
+### Pastoreo
 
-### Vocalizations
-They are capable of making a wide range of noises, including a gravelly bleating, trumpeting, and snorting.
+A menudo los dueños de chulls los pastorean en grandes grupos.[27]
 
-## Training
-  A chul pulling a wagon over a bridge
-In order for chulls to learn to how follow human orders, and thus serve as beasts of burden, they must be trained by a professional trainer. Chulls must be trained twice, once as a chull cremling, and once as a mature chull following the memory loss after First Pupation.
-There are several different methods of training a chull.  
+### Inteligencia
 
-In the rural areas of [[Jah Keved\|Jah Keved]], chulls are harnessed and controlled with complex leather bridles.
-In the coastal region around [[Kharbranth\|Kharbranth]], chull drivers often sit directly on the chull's shell and direct them by tapping on their antennae with long poles.
-Some chulls are trained to respond to different rhythms tapped out on their shells with a guiding reed.  These reeds are often as long as a person is tall and allow the driver to drive from the wagon or cart rather than riding on the chull itself.
-## Use
- 
-Chull are highly valued as work animals and are considered to be worth more than the average slave. Some people maintain chull herds and rent their labor out on a contract basis. They are slow but strong and are used to pull everything up to and including the large complex bridges [[Dalinar\|Dalinar]] uses for chasm crossings. Since their shells can be carved without harming the animal, some people sand flat places on top of a chull to ride and many carts are hooked to fittings drilled directly into their shells. Shelves and racks can also be carved into or attached directly to chull shells.
-Since it is lightweight and durable, chull shell is used as a crafting material. [[Shallan\|Shallan]] had a [[Havah\|havah]] with chull-shell buttons.
-Chull meat is edible. It can be dried and stored as jerky.  In some cultures, including [[Herdazian\|Herdazian]] and [[Unkalaki\|Unkalaki]], chull head is considered a delicacy.
-During the [[War of Reckoning\|War of Reckoning]], [[Dalinar Kholin\|Dalinar Kholin]] used them to pull his bridges, rather than put the lives of [[Bridgemen\|bridgemen]] at risk.
+Los chulls son considerados menos inteligentes que los caballos,[28] son capaces de memorizar distintos ritmos y asociarlos con órdenes y acciones, lo que les permite ser unas bestias de carga efectivas.[29] Sin embargo, para poder lograrlo se necesita un entrenamiento previo.[19][30] Comparar la inteligencia de alguien con la de un chull se utiliza en ocasiones como insulto.[31][32]
 
-## Cultural References
- 
-There is a tavern in Dalinar's warcamp called the "[[Ornery Chull\|Ornery Chull]]."
+### Comportamiento en manada
 
-### Idioms
->“*You think I'm scared of a lumbering chull like you?*”
-\-Teft's nervous retort.[6]
+Se sabe que los chulls salvajes se agrupan en manadas, lo que indica que son animales gregarios.[33][34] También se sabe que se acicalan unos a otros, probablemente entre miembros de una misma manada.[14]
 
+### Depredación
 
->“*Jasnah is inordinately fond of dust, I believe she thrives on it, feeding off the particles like a chull crunching rockbuds.*”
-\-Shallan Davar talking with Kabsal[24]
+Los chulls son presa de los abismoides. Estas enormes criaturas son capaces de aplastar el caparazón de un chull con sus fuertes mandíbulas, facilitando su ingesta.[35][36]
 
+### Sueño
 
->“*An army was like a massive chull at times, lumbering along, slow to react*”
-\-Dalinar regarding his army.[22]
+Los chulls parecen ser criaturas diurnas que duermen durante la noche y pasan el día despiertos.*[Falta cita]* De noche, retraen las patas dentro de hendiduras en el caparazón, adoptando la forma de una roca para protegerse mientras duermen.[6][4]
 
+### Vocalizaciones
 
->“*Everyone has a place. You're out of yours. Like a chull in a dining hall*”
-\-Kaladin's impression of the lighteyes regard for him and his guards.[46]
+Son capaces de hacer una gran variedad de sonidos, incluyendo un balido grave,[37][35][38] un trompeteo,[39] y bufidos.[40]
 
+## Entrenamiento
 
->“*Storms, he was like a rat gnawing on the toes of a chull*”
-\-Adolin's inner monologue while battling a Thunderclast.[47]
+Con el fin de que los chulls aprendan a seguir órdenes humanas y así puedan ser útiles como bestias de carga, deben ser entrenados por un entrenador profesional. Los chulls deben ser entrenados dos veces: la primera cuando son un cremlino de chull y la segunda cuando ya son un chull adulto que ha perdido la memoria tras la primera pupa.[19][30]
 
+Hay diferentes métodos de entrenar a un chull.
 
-## Trivia
-Chull whiskers are similar to those of a cat.
-There are currently no chulls that are holding [[Shards\|Shards]].
+- En las áreas rurales de [[Jah Keved]], los chulls son amarrados y controlados por complejas bridas de cuero.[1]
 
+- En la región costera alrededor de [[Kharbranth]], los conductores de chull a menudo se sientan directamente encima del caparazón del chull y les dirigen tocando sus antenas con largos palos.[1]
 
-https://coppermind.net/wiki/Chull
+- Algunos chulls están entrenados para responder a distintos ritmos golpeados en sus caparazones con una caña guía. Estas cañas son a menudo tan largas como alta es una persona, y permiten al conductor conducirlo desde un vagón o carro en vez de montar al chull.[29]
+
+## Uso
+
+![[attachments/200px-Chull_Painting.png|]] 
+Los chulls son altamente valorados como animales de trabajo y se consideran más valiosos que el esclavo promedio.[41] Algunas personas conservan rebaños de chull y alquilan su trabajo a través de contratos.[42] Son lentos pero fuertes y se usan para tirar de todo incluyendo el gran complejo de puentes que [[Dalinar]] usa para cruzar los abismos.[42] Ya que sus caparazones pueden ser tallados sin herir al animal, algunas personas lijan plano un lugar encima del chull para montarlo, y muchos carros están sujetos a enganches taladrados directamente en sus caparazones. También se pueden esculpir estantes o engancharlos a sus caparazones.[1]
+
+Como son ligeros y duraderos, los caparazones de los chulls se usan como material de elaboración. [[Shallan]] tiene una [[Havah\|havah]] con botones de caparazón de chull.[43]
+
+La carne de chull es comestible. Puede secarse y guardarse como tasajo.[33] En algunas culturas, incluyendo la [[Herdaziano\|herdaziana]] y la [[Unkalaki\|unkalaki]], la cabeza de chull está considerada un manjar.[44]
+
+Durante la [[Guerra de la Venganza\|guerra de la Venganza]], [[Dalinar Kholin]] los usó para tirar de los puentes, en vez de poner las vidas de los [[Hombres de los puentes\|hombres de los puentes]] en riesgo.[42]
+
+## Referencias culturales
+
+![[attachments/250px-ChIsForChull.png|]] 
+Hay una taberna en los campamentos de guerra de Dalinar llamada el «[[Chull Gruñón]]».[45]
+
+### Modismos
+
+>“*¿Crees que me asusta un torpe chull como tú? *”
+>\- Réplica nerviosa de Teft.[6]
+
+>“*A Jasnah le entusiasma el polvo. Creo que vive de él, alimentándose de las partículas como los chulls aplastan los rocabrotes. *”
+>\- Shallan Davar hablando con Kabsal.[24]
+
+>“*Un ejército se convertía a veces en un enorme chull que avanzaba pesadamente, lento en reaccionar. *”
+>\- Dalinar respecto a su ejército.[22]
+
+>“*Cada uno tiene su sitio. Estáis fuera del vuestro. Como un chull en un comedor. *”
+>\- La impresión de Kaladin sobre la opinión que los ojos claros tienen sobre él y sus guardias.[46]
+
+>“*Tormentas, era como una rata dando mordisquitos en los dedos de las patas de un chull. *”
+>\- Monólogo interno de Adolin mientras lucha contra un tronador.[47]
+
+## Curiosidades
+
+- Los bigotes de chull son similares a los de un gato.[4]
+
+- Actualmente no hay chulls que posean [[Esquirlas]].[48]

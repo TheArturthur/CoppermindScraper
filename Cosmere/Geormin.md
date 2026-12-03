@@ -1,18 +1,18 @@
-|**Geormin**|
+---
+url: "https://es.coppermind.net/wiki/Geormin"
+---
+|**Geormin **||
 |-|-|
-|**Died**|Killed by [[Bloody Tan\|Bloody Tan]], 341 [[Catacendre\|PC]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Fallecido **|Asesinado por [[Sangriento Tan]], 341 [[Catacendro\|PC]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Geormin** is a coachman who brought mail from smaller villages into [[Weathering\|Weathering]] on [[Scadrial\|Scadrial]].
+**Geormin** es un chochero que traía el correo desde pequeñas aldeas a [[Erosión]] en [[Scadrial]].[1]
 
-## Appearance and Personality
-Geormin is a nice enough fellow, who [[Waxillium Ladrian\|Waxillium Ladrian]] knows tangentially. They drink together on occasion, although Geormin cheats at chards.
+## Apariencia y personalidad
 
-## History
-Geormin was one of the earliest victims of [[Bloody Tan\|Bloody Tan]]. His disappearance was the one that started Wax on his hunt for Tan. About two months after his disappearance, Wax found Geormin's body in Tan's subterranean lair in [[Feltrel\|Feltrel]]. The man had been mummified in a grotesque display, hung from the ceiling, arms propped up, mouth pried open, and head cocked. Wax promised to cut his body down later.
+Geormin era un tipo amigable, a quien [[Waxillium Ladrian]] conocía un poco.[1] Había tomado alguna copa con él, pero Geormin hacía trampas a las cartasT.
 
+## Historia
 
-
-https://coppermind.net/wiki/Geormin
+Geormin fue una de las primeras víctimas de [[Sangriento Tan]].[1] Su desaparición fue lo que lanzó a Wax a la caza de Tan. Después de unos dos meses de su desaparición, Wax encontró el cadáver de Geormin en la guarida subterránea de Tan en [[Feltrel]]. El hombre había sido momificado y estaba expuesto de forma grotesca: colgado del techo, los brazos alzados, la boca abierta y la cabeza gacha. Wax prometió volver para bajare el cuerpo de aquel lugar más tarde.

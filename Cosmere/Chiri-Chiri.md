@@ -1,57 +1,53 @@
-|**Chiri-Chiri**|
+---
+url: "https://es.coppermind.net/wiki/Chiri-Chiri"
+---
+|**Chiri-Chiri **||
 |-|-|
-||
-|**Species**|[[Larkin\|Larkin]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Chiri-Chiri.jpg]]||
+|**Especie **|[[Larkin]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Chiri-Chiri** is [[Rysn Ftori\|Rysn Ftori's]] [[Larkin\|larkin]], one of only three known larkin left alive.
+**Chiri-Chiri** es el [[Larkin\|larkin]] de [[Rysn Ftori]], uno de los tan solo tres con vida que se conocen.[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+![[attachments/200px-Chiri_Chiri_by_Jennifer_Mellen.jpg|]] 
 
-3. [[#First Meeting with Rysn]] 
-3. [[#The Thaylen Gem Vault]] 
-3. [[#Expedition to Aimia]] 
-3. [[#Post-expedition]] 
+Cuando [[Rysn]] la recibió por primera vez, Chiri-Chiri era del tamaño de la palma de su mano.[2]  Desde entonces ha crecido considerablemente, hasta más de medio metro de largo.[3] La apariencia general de Chiri-Chiri es similar a la de un [[Cremlino\|cremlino]] grande con alas membranosas. Su pulcra cabeza recuerda a la de un [[Sabueso-hacha\|sabueso-hacha]], pero con ojos sólidos y plateados.[2][4] Normalmente, el caparazón de Chiri-Chiri es de un color marrón-violeta, pero cuando necesita de un [[Mandra\|mandra]] para seguir creciendo, su cascarón se emblanquece a un color más arenoso.[3]
 
+Ya que Chiri-Chiri consume [[Luz tormentosa\|luz tormentosa]], Rysn tiene que vigilarla de cerca para que no se coma a escondidas la [[Luces\|luz]] de las esferas que usa para iluminar las habitaciones o alimentar sus [[Fabrial\|fabriales]]. Recientemente, Rysn ha tenido algo de éxito entrenando a Chiri-Chiri para que no se coma la luz a no ser que se le ofrezca, aunque todavía la desobedece ocasionalmente. Cuando no está comiendo, le gusta echarse la siesta en la [[Tyvnk\|maceta de hierba]] de Rysn o posarse en el dintel de la puerta. De todos modos, si la situación lo pide, será protectora con Rysn. Chiri-Chiri hace una variedad de sonidos chascando la mandíbula para comunicarse,[1] es capaz de sentir el tono de Rysn y responder acordemente.[4] Cuando necesita vincularse a un mandra para seguir creciendo se hace un ovillo y se vuelve mucho menos energética, a menudo rechazando ser alimentada con esferas.[3] Su energía habitual se restaura rápido tras la vinculación.[5]
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+Chiri-Chiri consume [[Luz tormentosa\|luz tormentosa]] posándose sobre una [[Esfera\|esfera]] infusa y extrayendo la [[Luces\|luz]] en una corriente. También puede comer [[Luz del vacío\|luz del vacío]]. A parte de consumir luz de esferas, Chiri-Chiri puede absorber luz, de ambos tipos, de personas sosteniéndola como con los [[Fusionado\|fusionados]] o [[Potenciador\|potenciadores]].[1][6] Puede que sea incluso capaz de alimentarse con [[Aliento\|alientos]], incluyendo el aliento divino.[7]
 
-## Appearance and Personality
- 
-For more images, see [[Chiri-Chiri/Gallery\|/Gallery]].
-When [[Rysn\|Rysn]] first received her, Chiri-Chiri was about the size of the palm of her hand. Since then, she has grown considerably, to more than two feet long. Chiri-Chiri's general appearance is that of a large [[Cremling\|cremling]] with membranous wings. Her sleek head is reminiscent of an [[Axehound\|axehound]], but with solid silver eyes. Typically, Chiri-Chiri's carapace is a brown-violet color, but when she requires a [[Mandra\|mandra]] to continue growing, her shell whitens to a chalky color.
-Since Chiri-Chiri eats [[Stormlight\|Stormlight]], Rysn has to keep a close eye on her or she will sneakily eat the [[Light\|Light]] from the spheres Rysn uses to light the room or the Light powering her [[Fabrial\|fabrials]]. Recently, Rysn has had some success in training Chiri-Chiri to not eat Light unless offered, although Chiri-Chiri still disobeys occasionally. When she's not eating, she likes to nap in [[Tyvnk\|Rysn's pot of grass]] or to perch on the lintel above the door. However, if the need arises, she is also protective of Rysn. Chiri-Chiri makes a variety of clicking noises with her jaw to communicate. Chiri-Chiri is able to sense Rysn's tone and respond accordingly. When Chiri-Chiri needs to bond a mandra to continue growing, she curls up and becomes much less energetic, often refusing to feed on spheres. Her normal energy is restored quickly upon bonding.
+Esta alimentación de [[Investidura]] potencia el rápido crecimiento de Chiri-Chiri.[1] Como todos los larkin, tiene que ocasionalmente enlazarse con mandras de [[Akinah]] para sustentar este crecimiento y conservar su vuelo. Ya que las enormes calaveras del tamaño de un [[Grancaparazón\|grancaparazón]] en las cavernas submarinas de Aimia son probablemente de un [[Lancer\|lancer]] o de un [[Larkin\|larkin]], es posible que Chiri-Chiri pueda alcanzar finalmente un tamaño similar.[8][9][5]
 
-  Eating the <<Fused\|Fused's>> disguise
-## Attributes and Abilities
-Chiri-Chiri eats [[Stormlight\|Stormlight]] by perching on or hovering over an infused [[Sphere\|sphere]] and sucking the [[Light\|Light]] out in a stream. She can also eat [[Voidlight\|Voidlight]]. In addition to eating Light from spheres, Chiri-Chiri can suck Light, of both types, from people holding it, such as [[Fused\|Fused]] or [[Surgebinder\|Surgebinders]]. She may even be able to feed on [[Breath\|Breath]], including a [[Divine Breath\|divine Breath]].
-This eating of [[Investiture\|Investiture]] powers Chiri-Chiri's rapid growth. Like all larkin, Chiri-Chiri must occasionally bond mandras from [[Akinah\|Akinah]] to sustain this growth and retain her flight. Since the enormous, [[Greatshell\|greatshell]]-sized skulls in the undersea caverns of [[Aimia\|Aimia]] are likely [[Lancer\|lancer]] or larkin skulls, it is probable that Chiri-Chiri can eventually reach a similar size.
-Chiri-Chiri is a sapient being, fully capable of thought and decision-making. She is even able to understand and mimic human speech.
+Chiri-Chiri es una forma de vida inteligente, completamente capaz de pensar y tomar decisiones. Puede incluso entender e imitar el habla humano.[10]
 
-## History
-### First Meeting with Rysn
-Chiri-Chiri was given to [[Rysn\|Rysn]] by the island [[Relu-na\|Relu-na]] after Rysn fell from its head.
+## Historia
 
-### The Thaylen Gem Vault
-When [[Vstim\|Vstim]] came to audit the queen's [[Thaylen Gemstone Reserve\|vault]] with Rysn, Chiri-Chiri snuck in. She saved Rysn by consuming all of the [[Voidlight\|Voidlight]] from the [[Fused\|Fused]] that was attacking them to rob the vault. After feasting on the [[Stormlight\|Stormlight]] from the [[King's Drop\|King's Drop]] and the Voidlight from the Fused, Chiri-Chiri grew significantly enough for Rysn to notice.
+![[attachments/250px-Chiri-Chiri_by_Eccos.jpg|Comiéndose el disfraz de un <<Fusionado\|fusionado>>]] 
 
-### Expedition to Aimia
- 
-For several months since, Chiri-Chiri continued to grow until she fell mysteriously ill. This caused Rysn to consider an [[Expedition to Akinah\|expedition to Akinah]] to attempt to get help for Chiri-Chiri. They first traveled to [[Urithiru\|Urithiru]], where Queen [[Navani Kholin\|Navani Kholin]] marveled over Chiri-Chiri. After seeing the larkin for herself, Navani granted Rysn a deal to travel to [[Akinah\|Akinah]] to uncover the mysteries there. Chiri-Chiri came on the expedition and spent most of the trip dozing off. Partway through, upon discovering [[Nikli\|Nikli's]] subterfuge, Rysn attempted to use Chiri-Chiri to determine if Nikli was holding Light, but Chiri-Chiri didn't draw any from Nikli's body. Rysn was confident this meant that Nikli wasn't holding any. Upon arrival at Aimia, Chiri-Chiri looked up towards what [[Cord\|Cord]] identified as [[Luckspren\|luckspren]]. She seemed to perk up for the first time since the illness set in, getting up and flying around. After a short while, Chiri-Chiri dove into the water. Later, when Rysn was bargaining with Nikliasorm in the caverns, Chiri-Chiri returned to Rysn, having bonded some mandras. Her normal coloration had returned and she even instinctively attempted to defend Rysn. Chiri-Chiri's arrival forced Nikli to consider making a deal with Rysn. Chiri-Chiri stayed with Rysn during the negotiations as Nikli revealed that it considered Chiri-Chiri to be an Ancient Guardian. Nikli explained that Chiri-Chiri was the third larkin the [[Sleepless\|Sleepless]] had encountered, and the first to reach the size that required her to bond mandras. After the negotiations concluded, a fully recovered Chiri-Chiri joined Rysn and the crew as they sailed back to the mainland.
+### Primer encuentro con Rysn
 
-### Post-expedition
-Some time after the Aimia expedition, Chiri-Chiri was present during a conversation between Rysn and [[Vstim\|Vstim]]. She observed that the humans had an ungainly way of communicating, with a great deal of flapping, wet sounds that came from their mouths. As Rysn and Vstim talked, Chiri-Chiri sensed an ancient [[Roshar\|Rosharan]] rhythm that vibrated up from the ground. After Vstim left, Chiri-Chiri wanted to communicate to Rysn about the impending danger that she sensed through the rhythm. By focusing on the sounds of the human tongue, she produced a few words, including Rysn's name. This shocked Rysn greatly.
+Chiri-Chiri le fue entregada a [[Rysn]] por la isla [[Relu-na]] después de que se cayera de su cabeza.[2]
 
-## Trivia
-Rysn and Chiri-Chiri are based in minor ways on the trope of receiving an unusual pet as a gift, as in the books *Dragon's Blood* by Jane Yolen and *The White Dragon* by Anne McCaffrey.
+### La cámara de gemas Thayleña
 
+Cuando [[Vstim]] tuvo una auditoría en la [[Reserva Thayleña de Gemas\|cámara]] de la reina con Rysn, Chiri-Chiri se coló. Salvó a Rysn consumiendo toda la [[Luz del vacío\|luz del vacío]] del Fusionado que los estaba atacando para robar la cámara. Después de darse un festín con la [[Luz tormentosa\|luz tormentosa]] de la [[Lágrima del Rey]] y la luz del vacío del [[Fusionado]], Chiri-Chiri crece significativamente, suficiente como para que Rysn se de cuenta.[1]
 
-https://coppermind.net/wiki/Chiri-Chiri
+### Expedición a Aimia
+
+![[attachments/200px-Aboard_the_Wandersail.jpg|]] 
+Durante varios meses desde entonces, Chiri-Chiri continuó creciendo hasta que se sintió misteriosamente enferma. Esto hizo que Rysn considerase una [[Expedición a Akinah\|expedición a Akinah]] para intentar conseguir ayuda para Chiri-Chiri.[3] Primero viajaron a [[Urithiru]], donde la reina [[Navani Kholin]] se maravilló al ver a Chiri-Chiri. Después de ver al larkin por sí misma, Navani ofreció a Rysn un trato para viajar a [[Akinah]] con el fin de desvelar los misterios que se esconden allí.[4] Chiri-Chiri fue a la expedición y se pasó la mayor parte del viaje dormitando.[11] En algún momento por el camino, antes de descubrir el subterfugio de [[Nikli]] Rysn intentó usar a Chiri-Chiri para comprobar si Nikli sostenía luz, pero Chiri-Chiri no extrajo ninguna del cuerpo de Nikli. Rysn confió en que esto significaba que Nikli no poseía nada de luz.[6] Antes de llegar a Aimia, Chiri-Chiri miró hacia lo que [[Cuerda]] reconoció como un [[Suertespren\|suertespren]]. Pareció animarse por primera vez desde que empezó la enfermedad, levantándose y volando alrededor. Después de un rato, Chiri-Chiri se sumergió en el agua.[12] Más tarde, cuando Rysn estaba negociando con Nikliasorm en las cavernas, Chiri-Chiri volvió, habiéndose vinculado con algunos mandras. Su coloración habitual había vuelto e incluso intentó instintivamente defender a Rysn. La llegada de Chiri-Chiri obligó a Nikli a considerar hacer un trato con Rysn. Chiri-Chiri se quedó con Rysn durante las negociaciones mientras Nikli reveló que consideraba que Chiri-Chiri era una Antigua Guardiana. Nikli explicó que Chiri-Chiri era el tercer larkin que los [[Insomne\|Insomnes]] habían encontrado, y el primero que había alcanzado el tamaño requerido para vincularse a un mandra.[9] Una vez las negociaciones concluyeron, una completamente recuperada Chiri-Chiri se unió a Rysn y la tripulación mientras zarpaban de vuelta al continente.[5]
+
+### Tras la expedición
+
+Cierto tiempo después de la expedición a Aimia, Chiri-Chiri estaba presente durante una conversación entre Rysn y [[Vstim]]. Observó que los humanos tenían una forma desgarbada de comunicar, con mucho aleteo, sonidos húmedos que salían de sus bocas. Mientras Rysn y Vstim hablaban, Chiri-Chiri sintió un ritmo antiguo [[Roshar\|roshariano]] vibrando desde el suelo. Después de que Vstim se marchase, Chiri-Chiri quiso comunicarse con Rysn sobre el peligro inminente que había sentido a través del ritmo. Concentrándose en los sonidos de la lengua humana produjo unas pocas palabras, incluyendo el nombre de Rysn. Esto sorprendió a Rysn en el buen sentido.[10]
+
+## Curiosidades
+
+- Rysn y Chiri-Chiri están basados en menor medida en el tropo de recibir una mascota rara como regalo, como en los libros *Dragon's Blood* de Jane Yolen y *El dragón blanco* de Anne McCaffrey.[13]

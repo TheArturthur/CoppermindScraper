@@ -1,23 +1,24 @@
-|**Ramear**|
+---
+url: "https://es.coppermind.net/wiki/Ramear"
+---
+|**Ramear **||
 |-|-|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
->“*Enough wordplay, priest. I want promises. Are you saying that if we convert to [[Derethi\|Derethi]], you will grant us greater holdings?*”
-\-Ramear to Hrathen[1]
+>“*Basta de jugar con las palabras, sacerdote. Quiero promesas. ¿Estás diciendo que si nos convertimos al derethi, nos garantizarás mayores posesiones? *”
+>\- Ramear a Hrathen[1]
 
+**Ramear** era un joven noble menor de [[Arelon]], segundo hijo de un barón sin importancia.[1]
 
-**Ramear** was a young, minor [[Arelene\|Arelene]] noble, the second son of an unimportant baron.
+## Apariencia y personalidad
 
-## Appearance & Personality
-Ramear had the a hawkish face, and the strong nose of an Arelene.
-Ramear seems to have been shrewd, but not overly loyal to his nation. He was intelligent enough to make sure that Hrathen was promising concrete benefits in exchange for his conversion to Shu-Dereth, but did not seem to care that in doing so he was betraying his own kingdom. Ramear was also very straightforward in his words and actions, directly asking what Hrathen was offering him.
+Ramear tenía la cara aguileña y la nariz fuerte de un areleno.[1]
 
-## History
-When [[Hrathen\|Hrathen]] attempted to convert many of the young Arelene nobles to [[Shu-Dereth\|Shu-Dereth]], Ramear was among them. Ramear was amenable to conversion, but only if Hrathen was seriously promising rewards for his conversion. Following Hrathen's assurances that he would be rewarded, Ramear pondered Hrathen's offer. Hrathen believed that he had Ramear convinced, and planned to meet with him in private with a more solid promise.
+Ramear parece haber sido astuto, pero no demasiado leal a su nación.[1] Era lo bastante inteligente como para asegurarse de que Hrathen le prometía beneficios concretos a cambio de su conversión al Shu-Dereth, pero no parecía importarle que al hacerlo estuviera traicionando a su propio reino. Ramear también fue muy directo en sus palabras y acciones, preguntando directamente qué le ofrecía Hrathen.
 
+## Historia
 
-
-https://coppermind.net/wiki/Ramear
+Cuando [[Hrathen]] intentó convertir a muchos de los jóvenes nobles de Arelon al [[Shu-Dereth]], Ramear estaba entre ellos.[1] Ramear estaba dispuesto a la conversión, pero sólo si Hrathen prometía seriamente recompensas por su conversión. Tras las garantías de Hrathen de que sería recompensado, Ramear sopesó la oferta de Hrathen. Hrathen creía haber convencido a Ramear y planeaba reunirse con él en privado para hacerle una promesa más sólida.

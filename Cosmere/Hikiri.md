@@ -1,20 +1,21 @@
-|**Hikiri**|
+---
+url: "https://es.coppermind.net/wiki/Hikiri"
+---
+|**Hikiri **||
 |-|-|
-|**Profession**|Painter|
-|**Groups**|[[Nightmare Division\|Nightmare Division]], [[Dreamwatch\|Dreamwatch]]|
-|**Nationality**|[[Nagadan\|Nagadan]]|
-|**Homeworld**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Yumi and the Nightmare Painter\|Yumi and the Nightmare Painter]]*|
+|**Oficio **|Pintor|
+|**Grupo **|[[División de pesadillas]]🐱︎, [[Guardia del Sueño]]🐱︎|
+|**Nacionalidad **|[[De Nagadan\|de Nagadan]]|
+|**Mundo natal **|[[Komashi]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Yumi y el pintor de pesadillas]]*|
 
-**Hikiri** is a [[Dreamwatch\|Dreamwatch]] companion from [[Nagadan\|Nagadan]] under [[Tesuaka Tatomi\|Tesuaka Tatomi's]] command.
+**Hikiri** es un [[Guardia del Sueño]] compañero de [[Nagadan]] bajo el mando de [[Tesuaka Tatomi]].[1]
 
-## Appearance and Personality
-Hikiri is tall, with an impressive beard and a bald head. He wears a formal painter's uniform, with a coat that is short in the front and long in the back. Hikiri is patient, yet assertive.
+## Apariencia y personalidad
 
-## History
-Hikiri's team was summoned to [[Kilahito\|Kilahito]] from [[Jito\|Jito]] after [[Tojin\|Tojin]] reported a stable [[Nightmare\|nightmare]] previously encountered by [[Nikaro\|Nikaro]]. After their arrival, Nikaro attempted to warn them of an incoming army of stable nightmares. Hikiri answered the door with a yawn and took Nikaro inside to see Tesuaka, who asked Hikiri to record the painter's statement. Before forcing him to leave, paying no mind to his claims about the army of stable nightmares, Hirki explained to Nikaro that only painters with connections, no matter their skill, are appointed a position in the Dreamwatch. He encouraged Nikaro to be content with his job as a regular nightmare painter. Hikiri was forced to seek alternative employment after the Dreamwatch disbanded following the [[Battle of Kilahito\|Battle of Kilahito]].
+Hikiri es alto, con una barba impresionante y la cabeza calva. Viste un uniforme formal de pintor, con un abrigo corto por delante y largo por detrás. Hikiri es paciente, aunque firme.[1]
 
+## Historia
 
-
-https://coppermind.net/wiki/Hikiri
+El equipo de Hikiri fue convocado a [[Kilahito]] desde [[Jito]] después de que [[Tojin]] informase de una [[Pesadilla\|pesadilla]] estable encontrada previamente por [[Nikaro]].[2] Tras su llegada, Nikaro intentó advertirles de la invasión de un ejército de pesadillas estables. Hikiri abrió la puerta con un bostezo y llevó a Nikaro dentro para ver a Tesuaka, que pidió a Hikiri que grabase la declaración del pintor. Antes de obligarle a marcharse, sin prestar atención a sus afirmaciones sobre el ejército de pesadillas estables, Hirki explicó a Nikaro que solo los pintores con contactos, sin importar su habilidad, son nombrados para un puesto en la Guardia del Sueño, y animó a Nikaro a contentarse con su trabajo como pintor de pesadillas ordinario.[1] Hikiri se vio obligado a buscar otro empleo tras la disolución de la Guardia del Sueño después de la [[Batalla de Kilahito]][3]

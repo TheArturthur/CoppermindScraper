@@ -1,44 +1,41 @@
-|**Malatium**|
+---
+url: "https://es.coppermind.net/wiki/Malatium"
+aliases:
+  - "Undécimo Metal"
+---
+|**Malatium **||
 |-|-|
+|![[attachments/Malatium.svg]]|![[attachments/Malatium_(Feruchemy).svg]]|
 |||
-||
-|**[[Allomancy\|Allomancy]]**|
-|**Power**|See the past or alternate versions of others|
-|**Misting**|Diviner|
-|**Metal type**|God Metal alloy|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**[[Alomancia]] **||
+|**Poder **|Ver el pasado o versiones anteriores de otros|
+|**Tipo de metal **|Aleación de metal divino|
+|**Universe **|[[Cosmere]]|
 
-"Eleventh Metal" redirects here. For the short story, see [[The Eleventh Metal\|The Eleventh Metal]].
->“*I could never figure out how this blasted metal was supposed to work.*”
-\-Kelsier[2]
+>“*Nunca pude averiguar cómo funciona este maldito metal. *”
+>\- Kelsier[1]
 
+El **malatium** es una aleación del [[Atium\|atium]] y el [[Oro\|oro]].[2][3] Su uso no esta totalmente claro, permite a un [[Alomancia\|alomántico]] ver cómo era otra persona en el pasado, o cómo habría sido de haber tomado diferentes decisiones. Este metal esta referenciado en la leyenda como el **undécimo metal**. Esta descrito como de color plateado claro, similar a la porcelana.[1][4]
 
-**Malatium** is an alloy of [[Atium\|atium]] and [[Gold\|gold]]. The exact use is unclear; it allows an [[Allomancer\|Allomancer]] to see either who another person was in the past, or who they could have become if they had made different choices. This metal is referred to in legend as the **Eleventh Metal**. It is described as being silvery white in color, similar to porcelain.
+## Uso alomántico
 
-## Contents
+El malatium actua como contraparte al [[Atium\|atium]], por tanto permite a un alomántico ver el pasado de otras personas.[5]
 
-1 Allomantic Use. [[#Allomantic Use]] 
-2 Feruchemical Use. [[#Feruchemical Use]] 
-3 Hemalurgic use. [[#Hemalurgic use]] 
-4 History. [[#History]] 
-5 Notes. [[#Notes]] 
+El malatium no solo permite a un alomantico ver la sombra de una persona si no que parece permitir también dar un vistazo dentro del [[Reino Espiritual]], permitiendole ver una visión de un evento pasado en la vida de la persona a través de su [[Conexión]] y su pasado.[6]
+[nb 1]
 
+El malatium es diferente de otros metales alománticos ya que, cuando se quema, el alomante no recurre al poder de Conservación. En cambio, sus efectos son dados por la [[Investidura]] de Ruina en el atium de la aleación.[7]
 
-## Allomantic Use
-Malatium acts as a counterpart to [[Atium\|atium]], in that it allows an Allomancer to see into another person's past. Mistings who can burn malatium are called Diviners.
-Flaring malatium allows an Allomancer to see not just a malatium shadow of a person, but seems to give them a glimpse into the [[Spiritual Realm\|Spiritual Realm]], allowing them to see a vision of a past event in another person's life by seeing their [[Connection\|Connection]] and their past.
-Malatium is different from other Allomantic metals in that, when it is burned, the Allomancer does not draw upon the power of Preservation. Instead, its effects are powered by Ruin's [[Investiture\|Investiture]] in the atium of the alloy.
+## Uso feruquímico
 
-## Feruchemical Use
-Malatium, when used by a [[Feruchemist\|Feruchemist]], has unknown properties.
+Cuando el malatium es utilizado por un [[Feruquimia\|feruquimista]] tiene propiedades desconocidas.
 
-## Hemalurgic use
-When used as a [[Hemalurgic\|Hemalurgic]] spike, malatium steals some unknown trait or quality.
+## Uso Hemalurgico
 
-## History
-While learning [[Allomancy\|Allomancy]] from [[Gemmel\|Gemmel]], [[Kelsier\|Kelsier]] infiltrates [[Keep Shezler\|Keep Shezler]] and, after defeating the Mistborn [[Antillius Shezler\|Antillius Shezler]], comes across Shezler's notes theorizing about a possible eleventh Allomantic metal. Even after becoming [[Harmony\|Harmony]], [[Sazed\|Sazed]] could not find any prior legends about an eleventh metal and concluded that the legends were likely fabricated by [[Ruin\|Ruin]] to help drive Kelsier's plan to kill the [[Lord Ruler\|Lord Ruler]]. Between Shezler's apparent mental instability, which might have allowed Ruin to speak to him, and Ruin's ability to manipulate text, it is entirely plausible that Ruin could have been behind the creation of Shezler's notes. Furthermore, Gemmel, the person who directed Kelsier to Keep Shezler and drew his attention to Shezler's notes in the first place, showed signs of being manipulated by Ruin, suggesting that Ruin was indeed intentionally leading Kelsier to the notes. Ruin later claimed that he was in fact responsible for manipulating Kelsier into "discovering" the metal.
-From the period between Leras imprisoning Ati until Sazed's Ascension, and only for that period, it was possible to be born as a malatium Misting, though any such people are unknown; given it was even more rare than atium, it is unlikely that any such Misting was aware of their abilities.
+Cuando se usa como un clavo [[Hemalurgia\|hemalurgico]], el malatium roba un rasgo o cualidad desconocida.
 
+## Historia
 
+Mientras aprendia sobre la [[Alomancia\|alomancia]] con [[Gemmel]], [[Kelsier]] se infiltró en la [[Fortaleza Shezler]] y después de derrotar al nacido de la bruma [[Antillius Shezler]], fue a por las notas de este teorizando sobre un posible undécimo metal alomántico.[8] Incluso despues de convertirse en [[Armonía]], [[Sazed]] no pudo encontrar ninguna prueba sobre el undécimo metal y dedujo que la leyenda había sido creada por [[Ruina]] para ayudar a llevar a cabo el plan de Kelsier de matar al [[Lord Legislador\|lord Legislador]].[9] Entre la aparente inestabilidad mental de Shezler[8] que podria haber sido propiciada por Ruina al hablarle, y la habilidad de Ruina de manipular los textos, es posible que Ruina estuviese detrás de la creación de las notas de Shezler. Además, Gemmel, la persona que dirigió a Kelsier a la Fortaleza y llamó su atención sobre las notas en primer lugar, mostró signos de haber sido manipulado por Ruina,[8] lo que sugiere que Ruina de hecho estaba conduciendo intencionalmente a Kelsier a la notas.  Ruina afirmó más tarde que, de hecho, él fue el responsable de manipular a Kelsier para que «descubriera» el metal.[10]
 
-https://coppermind.net/wiki/Malatium
+Únicamente durante el periodo transcurrido entre que Leras encerró a Ati hasta la Ascensión de Sazed, era posible nacer como un brumoso de malatium[11], aunque se desconocen ejemplos. Dado que este metal era más raro incluso que el atium, probablemente ningún brumoso hubiera llegado a descubrir nunca que era uno.

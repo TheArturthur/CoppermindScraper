@@ -1,39 +1,38 @@
-|**Punio**|
+---
+url: "https://es.coppermind.net/wiki/Punio"
+---
+|**Punio **||
 |-|-|
-|**[[Lopen's family\|Lopen's family]]**|
-|**Relatives**|[[Lopen\|Lopen]]|
-|**Abilities**|[[Order of Windrunners\|Windrunner]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] Roion army , [[Bridge Four\|Bridge Four]], Kholin army|
-|**Ethnicity**|[[Herdazian\|Herdazian]]|
-|**Nationality**|[[Herdazian\|Herdazian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**[[Familia de Lopen]] **||
+|**Parientes **|[[Lopen]]|
+|**Capacidades **|[[Orden de los Corredores del Viento\|Corredor del Viento]][1]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Corredores del Viento\|Corredor del Viento]]) Ejército de Roion (anteriormente), [[Puente Cuatro]]🐱︎, Ejército de Kholin|
+|**Etnia **|[[De Herdaz\|de Herdaz]]|
+|**Nacionalidad **|[[De Herdaz\|de Herdaz]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Punio** is a [[Herdaz\|Herdazian]] member of [[Bridge Four\|Bridge Four]]. He is a [[Order of Windrunners\|Windrunner]] and one of [[Lopen\|Lopen's]] many cousins on [[Roshar\|Roshar]].
+**Punio** es un miembro [[Herdaz\|herdaziano]] del [[Puente Cuatro]]. Es un [[Orden de los Corredores del Viento\|Corredor del Viento]] y uno de los muchos primos de [[Lopen]] en [[Roshar]].[2][1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Punio es calvo y musculoso, y tiene la apariencia de un luchador. Tiene la piel bronceada y es claramente herdaziano.[2]
 
+Punio comparte la actitud despreocupada de Lopen,[2] aunque envidia que su primo se haya vinculado con un [[Spren\|spren]] antes que él.[1] Es amable y se preocupa mucho por su familia.[3] Disfruta de salir a beber y bailar.[1][4]
 
-## Appearance and Personality
-He is bald and muscular, and has the appearance of a fighter. He has tan skin and is identifiably Herdazian.
-Punio shares Lopen's laid-back attitude, although he was envious that his cousin bonded a [[Spren\|spren]] before he did. Punio is kind and cares greatly for his family. He enjoys going out drinking and dancing.
-Punio is close with his cousins and fellow Radiants, Lopen and [[Huio\|Huio]]. He once bet three [[/wiki/Spheres#Informal Names]] that Lopen couldn't eat 12 [[Chouta\|chouta]] wraps in under two hours. However, Lopen sometimes makes jokes at Punio's expense, such as mocking his hairstyling routine, and Punio has privately complained about Lopen's jokes to Huio.
+Punio tiene una relación muy cercana con sus primos y compañeros Radiantes, Lopen y [[Huio]]. Una vez apuesta tres [[Esferas\|clarochips]] a que Lopen no puede comerse 12 rollos de [[Chouta\|chouta]] en menos de dos horas.[5] Sin embargo, Lopen hace a veces bromas a expensas de Punio, como burlarse de sus hábitos de peinado, y Punio se ha quejado en privado a Huio sobre las bromas de Lopen.[4][6]
 
-## Attributes and Abilities
-Punio speaks broken [[Alethi\|Alethi]]. He is married.
-Punio is a [[Knight Radiant\|Knight Radiant]], a [[Windrunner\|Windrunner]] of at least the [[Immortal Words\|First Ideal]]. As long as he has access to [[Stormlight\|Stormlight]], he is able to heal himself. Through [[Surgebinding\|Surgebinding]], he has the power of flight and several other abilities known as [[/wiki/Order of Windrunners#Abilities]].
+## Atributos y habilidades
 
-## History
-Punio was a member of [[Roion\|Roion's]] army at the [[Shattered Plains\|Shattered Plains]] and lived in his warcamp. After [[Bridge Four\|Bridge Four]] gained prominence in the [[House Kholin\|Kholin]] army, Punio heard [[Lopen's mother\|Lopen's mother]] say that they needed more guards. He decided to join them after returning from his annual furlough to Herdaz. [[Kaladin\|Kaladin]] encountered him in the Bridge Four barrack and was not pleased to hear that he deserted his assignment, but Lopen and Punio argued that Roion would not miss him since nobody could tell Herdazians apart anyway. Kaladin thought he looked like a competent soldier and grudgingly allowed him to stay, telling him to pretend that he was always a bridgeman. Kaladin saw Punio again when more of Lopen's cousins, [[Rod (Roshar)\|Rod]] and [[Huio\|Huio]], showed up in the barrack. Punio's wife sometimes brought food to the Kholin warcamp, although he initially told people she was his sister in order to fit in with the bachelors of Bridge Four.
-After Kaladin began acquiring [[/wiki/Knights Radiant#Squires]], Punio was cited as one of the few non-original members of [[Bridge Four\|Bridge Four]] that was initially able to breathe in [[Stormlight\|Stormlight]].
-Punio bonded an unknown [[Honorspren\|honorspren]] and became a Windrunner weeks after Lopen did, shortly after the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. When he began earning a stipend as a Radiant, he sent most of it to his family to help out the poorer cousins, and a large portion went to [[Rod (Roshar)\|Rod's]] family.
+Punio habla un [[Alezi\|alezi]] deficiente.[7] Está casado.[7]
 
+Punio es un [[Caballero Radiante]], un [[Corredor del Viento]] de, al menos, el [[Palabras Inmortales\|Primer Ideal]].[1] Mientras tiene acceso a [[Luz tormentosa\|luz tormentosa]], es capaz de curarse a sí mismo. A través de la [[Potenciación]], tiene el poder de volar y varias habilidades más conocidas como [[Orden de los Corredores del Viento\|Enlaces]].[7][8]
 
+## Historia
 
-https://coppermind.net/wiki/Punio
+Punio era un miembro del ejército de [[Roion]] en las [[Llanuras Quebradas]] y vivía en su campamento de guerra. Tras ganar relevancia el [[Puente Cuatro]] en el ejército [[Casa Kholin\|Kholin]], Punio oye a la [[Madre de Lopen\|madre de Lopen]] decir que necesitan más guardias. Decide unirse a ellos después de regresar de su permiso anual en Herdaz. [[Kaladin]] se encuentra con él en el barracón del Puente Cuatro y no le agrada oír que ha desertado de su ejército, pero Lopen y Punio argumentan que Roion no le va a echar en falta ya que nadie distingue a los herdazianos unos de otros de todas formas. Kaladin piensa que Punio parece un soldado competente y le permite quedarse a regañadientes, diciéndole que finja haber sido uno de los hombres del puente desde el principio.[2] Kaladin vuelve a ver a Punio cuando otros primos de Lopen, [[Rod (Roshar)\|Rod]] y [[Huio]], aparecen en el barracón.[9] La esposa de Punio lleva a a veces comida al campamento de guerra Kholin, aunque inicialmente él le dice a la gente que es su hermana para encajar con los solteros del Puento Cuatro.[7]
+
+Tras comenzar Kaladin a reclutar [[Caballeros Radiantes\|escuderos Radiantes]], se menciona a Punio como uno de los pocos miembros no originales del [[Puente Cuatro]] que es capaz de absorber [[Luz tormentosa\|luz tormentosa]].[10]
+
+Punio se vincula con un [[Honorspren\|honorspren]] desconocido y se convierte en Corredor del Viento unas semanas después de Lopen, poco después de la [[Batalla de la Explanada Thayleña]].[11][1] Cuando comienza a recibir una asignación como Radiante, envía la mayor parte a su familia para ayudar a los primos más pobres, y una gran parte va a parar a la familia de [[Rod (Roshar)\|Rod]].[3]

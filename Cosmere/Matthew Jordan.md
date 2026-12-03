@@ -1,10 +1,8 @@
-|**Matthew Jordan**|
+---
+url: "https://es.coppermind.net/wiki/Matthew_Jordan"
+---
+|**Matthew Jordan **||
 |-|-|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
 
-**Matthew Jordan** was the creator of the [[/wiki/Rithmatics#Jordan Defense]] in [[Rithmatics\|Rithmatics]]. He won a number of  high profile duels with it, which caused an uproar among the academic community because it was so unconventional.
-
-
-
-https://coppermind.net/wiki/Matthew_Jordan
+**Matthew Jordan** was the creator of the Jordan defense in Rithmatics.[1] He won a number of  high profile duels with it, which caused an uproar among the academic community because it was so unconventional.

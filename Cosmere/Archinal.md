@@ -1,46 +1,40 @@
-|**Archinal**|
+---
+url: "https://es.coppermind.net/wiki/Archinal"
+---
+|**Archinal **||
 |-|-|
-|**Abilities**|[[Nahel bond\|Nahel bond]], [[Order of Edgedancers\|Edgedancer]] magic, [[Splinter\|Splinter]] of [[Cultivation\|Cultivation]]|
-|**Bonded With**|[[Godeke\|Godeke]]|
-|**Species**|[[Cultivationspren\|Cultivationspren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Vínculo Nahel]], magia  de [[Orden de los Danzantes del Filo\|Danzante del Filo]] , [[Astilla]] de [[Cultivación]]|
+|**Vinculado con **|[[Godeke]]|
+|**Especie **|[[Cultivacispren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*You mustn't assume that what you see here relates to what you know from your life, human highprince.*”
-\-Archinal on Shadesmar, to Adolin[1]
+>“*No debes dar por sentado que lo que veas aquí reflejará lo que conoces de tu vida, alto príncipe humano. *”
+>\- Archinal en Shadesmar, a Adolin[1]
 
+**Archinal** es una [[Cultivacispren\|cultivacispren]] en [[Roshar]]. Actualmente está vinculada a [[Godeke]].[2][1]
 
-**Archinal** is a [[Cultivationspren\|cultivationspren]] on [[Roshar\|Roshar]]. She is currently bonded to [[Godeke\|Godeke]].
+## Apariencia y personalidad
 
-## Contents
+Al igual que otros cultivacispren, Archinal aparece en [[Shadesmar]] como una humanoide compuesta de enredaderas. Las lianas son verdes y están fuertemente enrolladas, aunque no tanto como las de [[Mayalaran]]. Archinal es bajita y lleva túnicas manifestadas como vestimenta. Tiene ojos de cristal y manos de cristal increíblemente finas y delicadas.[2] En el [[Reino Físico]], Godeke puede invocarla como una [[Hoja esquirlada\|hoja esquirlada]],[3] pero su aspecto específico es desconocido.
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Adolin cree que Archinal tiene un aire distante.[2] Parece bastante aprensiva en situaciones desconocidas.[1]
 
-3. [[#Urithiru Emissary Delegation .281175.29]] 
+## Atributos y habilidades
 
+Archinal comparte un [[Vínculo Nahel\|vínculo Nahel]] con Godeke, lo que le otorga sapiencia en el Reino Físico. El vínculo también otorga a Godeke acceso a las potencias de [[Abrasión]] y [[Progresión]] como miembro de los [[Caballeros Radiantes]] de la [[Orden de los Danzantes del Filo]].[2] Basándonos en la experiencia de [[Lift]] y [[Wyndle]],[4] es probable que Godeke haya jurado al menos el Tercer Ideal de los Danzantes del Filo, ya que puede invocar a Archinal como espada.[3]
 
-4 Notes. [[#Notes]] 
+Es capaz de montar a caballo en el Reino Cognitivo.[2]
 
+## Historia
 
-## Appearance and Personality
-Like other cultivationspren, Archinal appears in [[Shadesmar\|Shadesmar]] as a humanoid composed of vines. The vines are verdant and wound tightly, although they are not as tight as those of [[Mayalaran\|Mayalaran]]. Archinal is short and wears manifested robes as clothing. She has crystal eyes and incredibly fine and delicate crystal hands. In the [[Physical Realm\|Physical Realm]], Godeke can summon her as a [[Shardblade\|Shardblade]], but its specific appearance is unknown.
-Adolin believes that Archinal has an air of aloofness. She seems to be rather apprehensive in unfamiliar situations.
+No está claro cuándo Archinal se vinculó a Godeke, pero en el momento de la misión en [[Piedralar]] en Chach 1175, Godeke podía invocarla como espada.[3] Aunque Lift era la única Danzante conocida antes de la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], los cultivacispren empezaron a querer vincular a los nuevos Radiantes después de que otros [[Spren\|spren]] empezaran a hacerlo,[5] y vincular a un humano les granjeó cierta estima entre sus compañeros.[6]
 
-## Attributes and Abilities
-Archinal shares a [[Nahel bond\|Nahel bond]] with Godeke, giving her sapience in the Physical Realm. The bond also grants Godeke access to the Surges of [[Abrasion\|Abrasion]] and [[Progression\|Progression]] as a member of the [[Knights Radiant\|Radiant]] [[Order of Edgedancers\|Order of Edgedancers]]. Based on [[Lift\|Lift]] and [[Wyndle\|Wyndle's]] experience, Godeke has likely spoken at least the Third Ideal of the Edgedancers since he can summon Archinal as a Blade.
-She is able to ride a horse in the Cognitive Realm.
+Ha descrito Shadesmar extensamente a Godeke.[2] Los cultivacispren no tienen sus propios asentamientos, por lo que no está claro dónde reside Archinal.[5] En algún momento, Archinal visitó [[Integridad Duradera]].[1]
 
-## History
-It is not clear when Archinal bonded with Godeke, but by the time of the mission in [[Hearthstone\|Hearthstone]] in Chach 1175, Godeke could summon her as a Blade. Although Lift was the only Edgedancer known before the [[Battle of Thaylen Field\|Battle of Thaylen Field]], cultivationspren became eager to bond with the new Radiants after other [[Spren\|spren]] began to do so, and bonding a human gained them some esteem among their peers.
-She has described Shadesmar at length to Godeke. Cultivationspren do not have their own settlements, so it is not clear where Archinal resides. At some point, Archinal visited [[Lasting Integrity\|Lasting Integrity]].
+#### Delegación de emisarios de Urithiru (1175)
 
-#### Urithiru Emissary Delegation (1175)
-Godeke was chosen to join the envoy to the [[Honorspren\|honorspren]] in [[Lasting Integrity\|Lasting Integrity]] due to his experience as a diplomat and the fact that Dalinar wanted to include as many Radiant orders as possible. Archinal's experience traveling in Shadesmar made her a valuable member of the team; in addition to her general knowledge regarding the Cognitive Realm, she knew the route to Lasting Integrity since she had been there before. Archinal and Godeke sometimes served as scouts for the group, since Godeke had learned some scouting techniques during his Radiant training.
-When the expedition reached [[Nameless\|Nameless]], Archinal and Godeke were the first to spot the [[Tukari caravaneers\|Tukari caravaneers]]. After [[Adolin\|Adolin]] decided to investigate the Tukari, the group passed several friendly spren caravans; at least one spren recognized Archinal and called out to her by name. As they approached the Tukari, Archinal mentioned that more and more people were trading through Shadesmar as they heard about [[Roshar\|Rosharan]] wines and weapons. She was visibly nervous about the Tukari and warned Adolin that not everything in Shadesmar was what it seemed. Archinal presumably stayed with Godeke while the group awaited the results of Adolin's trial.
+Godeke fue elegido para unirse al grupo de enviados a los [[Honorspren\|honorspren]] en [[Integridad Duradera]] debido a su experiencia como diplomático y al hecho de que Dalinar quería incluir tantas órdenes Radiantes como fuera posible.[6] La experiencia de Archinal viajando por Shadesmar la convirtió en una valiosa miembra del equipo; además de sus conocimientos generales sobre el Reino Cognitivo, conocía la ruta hacia Integridad Duradera, ya que había estado allí antes.[2][1] Archinal y Godeke actuaban a veces como exploradores del grupo, ya que Godeke había aprendido algunas técnicas de exploración durante su formación como Radiante.[7]
 
-
-
-https://coppermind.net/wiki/Archinal
+Cuando la expedición llegó a [[Innominado]], Archinal y Godeke fueron los primeros en divisar a los [[Caravaneros tukari\|caravaneros tukari]]. Después de que [[Adolin]] decidiera investigarlos, el grupo se cruzó con varias caravanas de spren amigos; al menos un spren reconoció a Archinal y la llamó por su nombre. Mientras se acercaban a los tukari, Archinal mencionó que cada vez más gente comerciaba a través de Shadesmar al enterarse de la existencia de vinos y armas de [[Roshar]]. Estaba visiblemente nerviosa por los tukari y advirtió a Adolin que no todo en Shadesmar era lo que parecía.[1] Archinal se quedó supuestamente con Godeke mientras el grupo esperaba los resultados del juicio de Adolin.[8]

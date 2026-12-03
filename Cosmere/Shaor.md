@@ -1,20 +1,23 @@
-|**Shaor**|
+---
+url: "https://es.coppermind.net/wiki/Shaor"
+aliases:
+  - "Soine"
+---
+|**Shaor **||
 |-|-|
-|**Family**|
-|**Parents**|[[Atara\|Atara]], [[Telrii\|Telrii]]|
-|**Died**||
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Aliases**|Soine|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Familia **||
+|**Padres **|[[Atara]], [[Telrii]]|
+|**Fallecido **|[1]|
+|**Capacidades **|[[Elantrino]]|
+|**Apodos **|Soine|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Shaor** was a young girl who became an [[Elantrian\|Elantrian]] before [[Raoden\|Raoden]] did. She was head of one of the city's three gangs, and her men were known for their wild brutality.
-Upon seeing Shaor, Raoden recognized her as **Soine**, the daughter of Duke [[Telrii\|Telrii]] who had claimed she died of [[Dionia\|dionia]]. She had been bald and had worn a wig of golden hair. When entering [[Elantris (city)\|Elantris]] the priests had not bothered to remove the wig, thinking it was her real hair which had yet to fall out. Because of her supposedly golden hair, she was worshiped by men who had gone mad in Elantris.
-When Raoden formed [[New Elantris\|New Elantris]] and Shaor's men were restricted of their food supply from new Elantrians, they killed Shaor and took her wig to Raoden, to express their new allegiance to him.
+**Shaor** era una muchacha que se hizo elantrina antes que [[Raoden]]. Era la jefa de una de las tres bandas de la ciudad, y sus hombres eran conocidos por su salvaje brutalidad.[2]
 
+Al ver a Shaor, Raoden la reconoció como **Soine**,[Nota 1] la hija del duque [[Telrii]] que había afirmado que murió de [[Dionia\|dionia]]. Había sido calva y llevaba una peluca de cabellos dorados.[3] Al entrar en [[Elantris (ciudad)\|Elantris]] los sacerdotes no se habían molestado en quitarle la peluca, pensando que era su pelo real que aún no se había caído. Debido a su supuesta cabellera dorada, era adorada por los hombres que se habían vuelto locos en Elantris.[3]
 
-
-https://coppermind.net/wiki/Shaor
+Cuando Raoden formó [[Nueva Elantris]] y los hombres de Shaor vieron restringido su suministro de alimentos por parte de los nuevos elantrinos, mataron a Shaor y llevaron su peluca a Raoden, para expresarle su nueva lealtad.[1]

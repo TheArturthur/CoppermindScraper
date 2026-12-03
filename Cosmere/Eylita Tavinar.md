@@ -1,72 +1,64 @@
-|**Eylita Tavinar**|
+---
+url: "https://es.coppermind.net/wiki/Eylita_Tavinar"
+aliases:
+  - "Eylita"
+---
+|**Eylita Tavinar **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Balat Davar\|Balat Davar]]|
-|**Parents**|Lord and Lady [[Tavinar\|Tavinar]]|
-|**Born**|c. 1151|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Familia **||
+|**Cónyuge **|[[Balat Davar]][2]|
+|**Padres **|Señor y dama [[Tavinar]][1]|
+|**Nacido en **|1151|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Eylita Tavinar** is a [[Lighteyed\|lighteyed]] [[Veden\|Veden]] woman on [[Roshar\|Roshar]]. She is married to [[Balat Davar\|Balat Davar]].
+**Eylita Tavinar** es una mujer [[Veden\|veden]] [[Ojos claros\|ojos claros]] en [[Roshar]]. Está casada con [[Balat Davar]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+>“*She was incredibly nice but not very clever. *”
+>\- Shallan's opinion of Eylita[3]
 
-3. [[#Meeting Balat]] 
-3. [[#Confrontation with Lin]] 
-3. [[#After Lin.27s Death]] 
-3. [[#In Urithiru]] 
+Tiene pelo negro puro y largo.[1] Tiene unos pocos años más que [[Shallan]].[4][1]
 
+Es amable, genuina, y leal[2], pero no es muy inteligente, y a menudo tiene una mirada vacía en su rostro.[3][1] [[Wikim]] piensa que es "correcta".[5]
 
-4 Relationships. [[#Relationships]] 
+## Atributos y habilidades
 
-4. [[#Balat Davar]] 
+La familia de Eylita es del octavo [[Dahn\|dahn]] y sirven como vasallos a la más poderosa [[Casa Davar]].[6] Está formada, ya que puede usar [[Vinculacañas\|vinculacañas]] y escribir en [[Escritura femenina\|escritura femenina]].[3] No es particularmente hábil escribiendo o dibujando.[3][6]
 
+Es digna de confianza y sabe muchos de los secretos de la familia Davar.[3]
 
-5 Notes. [[#Notes]] 
+## Historia
 
+### Conociendo a Balat
 
-## Appearance and Personality
->“*She was incredibly nice but not very clever.*”
-\-Shallan's opinion of Eylita[3]
+Eylita conoció a [[Balat]] como adolescente en 1169, cuando atendió a una fiesta en la finca Davar con sus padres. Ella y Balat casi inmediatamente comenzaron a mirarse furtivamente y a sonreírse entre ellos, sorprendiendo a [[Shallan]], ya que nunca antes había visto a Balat prestar atención a una chica.[4] Los Tavinar se fueron abruptamente cuando [[Redin]] irrumpió en la fiesta para hablar con [[Lin]].[4]
 
+En 1170, ella atendió a la [[Feria de la Fiesta Media]] con sus padres. [[Shallan]] sabía que a Balat le gustaba Eylita, y actuó como internediaria entre la pareja para organizar una reunión. A Balat le sorprendieron las acciones de Shallan, pero finalmente comenzó una relación con Eylita.[1] Balat recibió múltiples cartas de Eylita en los siguientes meses, incluyendo el día en el que [[Wikim]] le dio a Shallan algo de polvo de [[Ruinaoscura\|ruinaoscura]].[5] Balat a menudo le pedía a su madrastra [[Malise Gevelmar]] que le leyese las cartas para mantenerlas privadas de Shallan.[5]
 
-She has long, pure black hair. She is a few years older than [[Shallan\|Shallan]].
-She is kind, genuine, and loyal but she lacks intelligence and often has a vacuous look on her face. [[Wikim\|Wikim]] thinks of her as "proper".
+### Enfrentamiento con Lin
 
-## Attributes and Abilities
-Eylita's family is of the eighth [[Dahn\|dahn]] and serve as vassals of the far more powerful [[House Davar\|House Davar]]. She is educated, as she is able to use a [[Spanreed\|spanreed]] and write in [[Women's script\|women's script]]. She is not particularly skilled at writing or drawing.
-She is trustworthy and knows many of the Davar family's secrets.
+Por 1172, la familia Davar estaba descendiendo hacia el caos; Lin había decidido que Eylita estaba por debajo del estatus de Balat e insistió en que cortase el contacto con ella y se casase con la mucho mayor [[Sudi Valam]].[6] Balat discutió, pero Lin cruelmente hizo que asesinasen a los cachorros de su [[Sabueso-hacha\|sabueso-hacha]] como amenaza. Balat le dijo a Shallan que amaba a Eylita y que estaba considerando fugarse a [[Vedenar]] con ella.[6]
 
-## History
-### Meeting Balat
-Eylita first met [[Balat\|Balat]] as a teenager in 1169, when she attended a feast at the Davar estate with her parents. She and Balat almost immediately began furtively glancing and smiling at each other, surprising [[Shallan\|Shallan]], as she had never previously seen Balat pay attention to a girl. The Tavinars abruptly departed when [[Redin\|Redin]] interrupted the feast to speak to [[Lin\|Lin]].
-In 1170, she attended the [[Middlefest Fair\|Middlefest Fair]] with her parents. [[Shallan\|Shallan]] knew that Balat fancied Eylita, and acted as an intermediary between the pair in order to set up a meeting. Balat was surprised by Shallan's actions, but ultimately began a relationship with Eylita. Balat received multiple letters from Eylita over the next few months, including on the day that [[Wikim\|Wikim]] gave Shallan some [[Blackbane\|blackbane]] powder. Balat often had his stepmother [[Malise Gevelmar\|Malise Gevelmar]] read him the letters to keep them private from a teenaged Shallan.
+Shallan y Malise entonces supieron que Lin planeaba asesinar a [[Helaran]] y se dieron cuenta de que ya no podían ayudarle. Shallan sugirió que Balat se marchase con Eylita y Malise tan pronto como pudiesen.[7] Balat y Eylita planearon escapar unos meses más tarde, pero justo antes de que se fuesen, Lin apalizó a Malise y la forzó a revelar sus planes. Convocó a Eylita a la finca Davar antes de matar a Malise y encerrar a la pareja allí.[8] Comenzó un duelo entre Lin y Balat, pero Balat no ofreció mucha resistencia. Cuando Shallan se dio cuenta de las intenciones de Lin, le envenenó con la ruinaoscura durante un breve descanso de la acción. Lin hirió a Balat con un atizador y seguramente le hubiese matado tanto a él como a Eylita si el veneno no hubiese actuado, incapacitándole.[8] Eylita ayudó a atender las heridas de Balat.[8]
 
-### Confrontation with Lin
-By 1172, the Davar household was descending into chaos; Lin had decided that Eylita was below Balat's station and insisted that he break off contact with her and marry the much older [[Sudi Valam\|Sudi Valam]]. Balat argued, but Lin cruelly had his [[Axehound\|axehound]] pups killed as a threat. Balat told Shallan that he loved Eylita and was considering eloping to [[Vedenar\|Vedenar]] with her.
-Shallan and Malise then learned that Lin planned to assassinate [[Helaran\|Helaran]] and realized that he was beyond help. Shallan suggested that Balat leave with Eylita and Malise as soon as possible. Balat and Eylita planned to escape a few months later, but just before they were to depart, Lin beat Malise and forced her to reveal their plans. He summoned Eylita to the Davar estate before killing Malise and trapping the couple there. A duel between Lin and Balat ensued, but Balat did not offer much resistance. When Shallan realized Lin's intentions, she poisoned him with the blackbane during a brief break in the action. Lin wounded Balat with a fire poker and likely would have murdered both him and Eylita had the poison not taken hold, incapacitating him. Eylita helped tend to Balat's wounds.
+### Tras la muerte de Lin
 
-### After Lin's Death
-Free of Lin's interference, Eylita and Balat became betrothed. Eylita acted as a scribe for Balat, Wikim, and [[Jushu\|Jushu]] after Shallan left with the [[Davar Soulcaster\|Davar Soulcaster]]. She received Shallan's messages from [[Kharbranth\|Kharbranth]] via [[Spanreed\|spanreed]], using code phrases as necessary.
+Libres de la interferencia de Lin, Eylita y Balat se prometieron.[3] Eylita actuó como escriba para Balat, Wikim, y [[Jushu]] después de que Shallan se marchase con el [[Moldeador de almas Davar\|moldeador de almas Davar]]. Recibió el mensaje de Shallan desde [[Kharbranth]] a través de [[Vinculacañas\|vinculacañas]], usando frases en código por necesidad.[3][9]
 
-### In Urithiru
-She accompanied Balat and his brothers to [[Urithiru\|Urithiru]] and was present at [[Shallan\|Shallan's]] wedding to [[Adolin Kholin\|Adolin Kholin]]. In 1175, Shallan observed Eylita joking with Balat, Jushu, and a disguised [[Mraize\|Mraize]] at the Davar quarters.
+### En Urithiru
 
-## Relationships
+Acompañó a Balat y sus hermanos a [[Urithiru]] y estuvo presente en la boda de [[Shallan]] con [[Adolin Kholin]].[10] En 1175, Shallan observó a Eylita bromear con Balat, Jushu, y un disfrazado [[Mraize]] en los alojamientos Davar.[2]
+
+## Relaciones
+
 ### Balat Davar
->“*I'm not going to give up on Eylita, Shallan. She’s the only beautiful thing that has happened in my life.*”
-\-Balat[6]
 
+>“*I'm not going to give up on Eylita, Shallan. She’s the only beautiful thing that has happened in my life. *”
+>\- Balat[6]
 
-Eylita and [[Balat\|Balat]] seem smitten with each other from the time of their first meeting. Balat is willing to risk his relationship with his father and his social standing to marry her, and Eylita also seems to be willing to do whatever it takes to be with Balat. She does not abandon him despite witnessing multiple disturbing events at his home. Balat notes that one thing he has to hide from Eylita is his need to harm animals.
-
-
-
-https://coppermind.net/wiki/Eylita_Tavinar
+Eylita y [[Balat]] parecían enamorados desde su primera reunión. Balat estaba dipuesto a arriesgar la relación con su padre y su estatus social para casarse con ella, y Eylita también parecía estar dispuesta a hacer lo que fuese para estar con Balat.[6][8] No le abandona a pesar de ser testigo de varios sucesos perturbadores en su casa. Balat anota que una cosa que tiene que esconder de Eylita es su necesidad de hacer daño a animales.[11]

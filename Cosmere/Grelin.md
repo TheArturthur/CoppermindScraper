@@ -1,22 +1,23 @@
-|**Grelin**|
+---
+url: "https://es.coppermind.net/wiki/Grelin"
+---
+|**Grelin **||
 |-|-|
-|**Profession**|Secretary|
-|**Groups**|[[Guild\|The Guild]]|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Ethnicity**|[[Kerztian\|Kerztian]]|
-|**Nationality**|[[Lossandin\|Lossandin]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Oficio **|Secretario|
+|**Grupo **|[[Gremio\|El Gremio]]|
+|**Residencia **|[[Kezare]]|
+|**Etnia **|[[De Kerzta\|de Kerzta]]|
+|**Nacionalidad **|[[De Lossand\|de Lossand]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-**Grelin** is a member of the [[Guild\|Guild]] in [[Lossand\|Lossand]] on [[Taldain\|Taldain]]. He is Lord Merchant [[Vey\|Vey's]] secretary.
+**Grelin** un miembro del [[Gremio]] en [[Lossand]], en [[Taldain]]. Es el secretario del lord mercader [[Vey]].[1]
 
-## Appearance and Personality
-Grelin has shoulder length blond hair and a blond goatee. He is seen wearing a white jacket over a purple shirt and a white top hat with a purple band.
+## Apariencia y personalidad
 
-## History
-When [[Kenton\|Kenton]] came to speak with Vey five days before the final vote on the dissolution of the [[Diem\|Diem]], Grelin was not intimidated by his status as [[Lord Mastrell\|Lord Mastrell]] and essentially dismissed him. When Kenton realized that Grelin did not intend to let him in, he bluffed his way into a meeting with Vey, loudly implying that he knew the secret that caused Vey to continue paying tribute to the Diem. Vey heard this from within his office and told Grelin that Kenton could be invited in for a private conversation.
+Grelin tiene el pelo rubio hasta los hombros y una perilla rubia. Se le ve con una chaqueta blanca sobre una camisa morada y un sombrero de copa blanco con una cinta morada.[1]
 
+## Historia
 
-
-https://coppermind.net/wiki/Grelin
+Cuando [[Kenton]] fue a hablar con Vey cinco días antes de la votación final sobre la disolución del [[Diem]] Grelin no se dejó intimidar por su título de [[Lord mastrell\|lord mastrell]] y le despachó sin miramientos. Cuando Kenton se dio cuenta de que Grelin no tenía intención de dejarle entrar, consigue reunión con Vey marcándose un farol: insinuó en voz alta que conocía el secreto por el que Vey seguía rindiendo tributo al Diem. Vey oyó esto desde su oficina y le dijo a Grelin que Kenton podía entrar para una conversación privada.[1]

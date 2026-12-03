@@ -1,18 +1,17 @@
-|**Teorn**|
+---
+url: "https://es.coppermind.net/wiki/Teorn"
+---
+|**Teorn **||
 |-|-|
-|**[[Teo Royal Family\|Teo Royal Family]]**|
-|**Parents**|[[Eventeo\|Eventeo]], [[Sarene's mother\|Mother]]|
-|**Siblings**|[[Sarene\|Sarene]]|
-|**Relatives**|[[Kaise\|Kaise]], [[Daorn\|Daorn]], [[Kiin\|Kiin]]|
-|**Titles**|Crown Prince of Teod|
-|**Nationality**|[[Teo\|Teo]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**[[Familia real teo]] **||
+|**Padres **|[[Eventeo]], [[Madre de Sarene\|madre]]|
+|**Hermanos **|[[Sarene]]|
+|**Parientes **|[[Kaise]], [[Daorn]], [[Kiin]]|
+|**Títulos **|Príncipe heredero de Teod|
+|**Nacionalidad **|[[De Teod\|de Teod]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Teorn** is the Crown Prince of [[Teod\|Teod]], and the heir to the Teo throne.
-He is the brother of [[Sarene\|Sarene]] and has multiple children.
+**Teorn** es el príncipe heredero de [[Teod]], y el heredero al trono teoíso.[1]
 
-
-
-https://coppermind.net/wiki/Teorn
+Es hermano de [[Sarene]] y tiene varios hijos.[2]

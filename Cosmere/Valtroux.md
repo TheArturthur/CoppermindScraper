@@ -1,21 +1,25 @@
-|**Valtroux**|
+---
+url: "https://es.coppermind.net/wiki/Valtroux"
+---
+|**Valtroux **||
 |-|-|
-|**Dominance**|[[Central Dominance\|Central Dominance]]|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Dominio **|[[Dominio Central]]🐱︎|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Valtroux**, also referred to as **Valtroux City**, was a city in the [[Central Dominance\|Central Dominance]] of the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]].
+**Valtroux**, también llamada **Ciudad Valtroux**, era una ciudad en el [[Dominio Central]] del [[Imperio Final]], en [[Scadrial]].[1]
 
-## Geography
-It was at least two days riding to the north from [[Luthadel\|Luthadel]], and a three days' march from [[Holstep\|Holstep]] and the [[Arguois caverns\|Arguois caverns]].
+## Geografía
 
-## History
-After [[Yeden\|Yeden]] was put in charge of the [[Skaa rebellion\|skaa rebellion's]] small army, he commanded them to attack [[Holstep\|Holstep]], hoping that his men would gain some experience in a relatively easy fight. The skaa force numbered seven thousand, while Holstep's garrison only had about a thousand soldiers. About two thousand of the skaa (including [[Demoux\|Demoux]]) did not participate in the attack, believing that Yeden was acting rashly and would expose the army's position. Yeden and the other five thousand rebels defeated the Holstep Garrison, although the fight proved more difficult than Yeden had anticipated. During the battle, the Holstep Garrison managed to send a messenger to nearby Valtroux City. The Valtroux Garrison numbered five thousand, and it immediately marched to Holstep.
-News of the Holstep battle reached [[Luthadel\|Luthadel]], and [[Kelsier\|Kelsier]] and his crew learned of Yeden's foolhardy actions. Kelsier set out with [[Vin\|Vin]] to help the skaa, but by the time they arrived, the Valtroux Garrison had slaughtered the rebels. The Valtroux force was on order to take no prisoners, and put the heads of Yeden and several other officers on spears next to a road. The only survivors were Demoux's group, who had concealed themselves.
-The skaa force was better prepared than other rebellions in the past and managed to put up a decent fight, but they were not yet ready to face a fully trained garrison of equal size, particularly since the battle with the Holstep Garrison had just concluded. The brutality of the Valtroux Garrison was presumably meant to quash the skaa rebellion, as the [[Lord Ruler\|Lord Ruler]] was aware of the situation and had massacred rebellious skaa in previous incidents such as [[Tougier\|Tougier]]. Kelsier blamed himself for the defeat, and believed that his own enthusiasm and the promise of help from [[Allomancer\|Allomancers]] were the source of Yeden's overconfidence.
-Shortly after the battle, the [[Luthadel Garrison\|Luthadel Garrison]] arrived to relieve the Valtroux troops and continued to search for remaining skaa rebels who fled the battle.
+Se encontraba a al menos dos días cabalgando hacia el norte desde [[Luthadel]], y a tres días a pie desde [[Holstep]] y las [[Cuevas de Arguois]].[2]
 
+## Historia
 
+Cuando [[Yeden]] fue puesto al mando del pequeño ejército de la [[Revuelta skaa\|revuelta skaa]], les ordenó que atacasen [[Holstep]], con la esperanza de que sus hombres ganasen algo de experiencia en una batalla relativamente fácil.[2] La fuerza skaa ascendía a siete mil, mientras que la Guarnición de Holstep solo tenía unos mil soldados.[1] Unos dos mil skaa (incluído [[Demoux]]) no participaron en el ataque, creyendo que Yeden estaba actuando precipitadamente y expondría la posición del ejército.[2] Yeden y los otros cinco mil rebeldes derrotaron a la Guarnición de Holstep, aunque la batalla resultó más difícil de lo que Yeden había previsto.[2] Durante la batalla, la Guarnición de Holstep logró enviar un mensajero a la cercana ciudad de Valtroux.[2] La Guarnición de Valtroux contaba con unos cinco mil, y marchó inmediatamente a Holstep.[1]
 
-https://coppermind.net/wiki/Valtroux
+Las noticias sobre la batalla de Holstep llegaron a [[Luthadel]], y [[Kelsier]] y su banda se enteraron de las acciones temerarias de Yeden.[2] Kelsier salió con [[Vin]] para ayudar a los skaa, pero para cuando llegaron, la Guarnición de Valtroux había masacrado a los rebeldes.[2] La fuerza de Valtroux tenía órdenes de no tomar prisioneros, y poner las cabezas de Yeden y varios otros oficiales en lanzas al lado de la carretera.[2] Los únicos supervivientes fueron el grupo de Demoux, los cuales se habían escondido.[2]
+
+La fuerza skaa estaba mejor preparada que otras rebeliones en el pasado y logró dar una batalla decente,[3] pero aún no estaban listos para enfrentarse a una guarnición bien entrenada de igual tamaño,[1] particularmente cuando la batalla con la Guarnición de Holstep acababa de concluir.[2] La brutalidad de la Guarnición de Valtroux estaba supuestamente destinada a sofocar la revuelta skaa, ya que el [[Lord Legislador\|lord Legislador]] conocía la situación[1] y había masacrado skaa rebeldes en incidentes anteriores como el de [[Tougier]].[4] Kelsier se culpó por la derrota, y creía que su propio entusiasmo y la promesa de ayuda de los [[Alomancia\|alomantes]] eran la causa de la excesiva confianza de Yeden.[2]
+
+Poco después de la batalla, la [[Guarnición de Luthadel]] llegó para relevar a las tropas de Valtroux y continuó buscando a los rebeldes skaa restantes que huyeron de la batalla.[3]

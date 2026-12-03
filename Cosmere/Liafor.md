@@ -1,73 +1,58 @@
-|**Liafor**|
+---
+url: "https://es.coppermind.net/wiki/Liafor"
+aliases:
+  - "De Liafor"
+  - "Liaforano"
+---
+|**Liafor **||
 |-|-|
-|**Ethnicity**|Liaforan|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Etnia **|Liaforan|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“*I do think the coat is splendid, but I worry that the short cut might be trending out of fashion. What is the latest from Liafor?*”
-\-Torol Sadeas to Adolin on fashion[1]
+>“*Creo que la casaca es espléndida, pero me preocupa que al ser tan corta esté pasada de moda. ¿Qué es lo último en Liafor? *”
+>\- Torol Sadeas a Adolin sobre la moda[1]
 
+**Liafor** es un reino makabaki situado en una península al suroeste de [[Roshar]].[2] Es conocida como centro de la moda en Roshar.[3]
 
-**Liafor** is a Makabaki kingdom on a peninsula in south-west [[Roshar\|Roshar]]. It is known as a center of fashion on Roshar.
+## Geografía y ecología
 
-## Contents
+Limita al este con [[Tashikk]], al norte con [[Yezier]] y [[Alm]], al noroeste con el [[Mar de Aimia\|mar de Aimia]], al suroeste con [[Steen]] y al sur con una masa de agua de la que no conocemos su nombre. La ciudad [[Berizhet]] se encuentra en el noreste de Liafor, cerca de Tashikk. Un importante río la atraviesa en dirección oeste, nace cerca de Berizhet y desemboca en el mar de Aimia.[2] Durante la época de los [[Reinos Plateados]], formó parte de [[Makabakam]].[4]
 
-1 Geography and Ecology. [[#Geography and Ecology]] 
-2 History. [[#History]] 
-3 Politics. [[#Politics]] 
-4 People. [[#People]] 
-5 Culture. [[#Culture]] 
-6 Notes. [[#Notes]] 
+## Historia
 
+Durante el periodo de los Reinos Plateados, formó parte de Makabakam.[4] Con el tiempo, Makabakam se derrumbó y Liafor acabó formándose a partir de sus restos.*[expandir]*
 
-## Geography and Ecology
-It borders [[Tashikk\|Tashikk]] to the east, [[Yezier\|Yezier]] and [[Alm\|Alm]] to the north, the [[Aimian Sea\|Aimian Sea]] to the northwest, [[Steen\|Steen]] to the southwest, and an unnamed body of water to the south. The city [[Berizhet\|Berizhet]] lies in northeastern Liafor, close to Tashikk. A major river runs west through Liafor, starting near Berizhet and ending in the Aimian Sea. During the [[Silver Kingdoms\|Silver Kingdoms]] era, it was part of [[Makabakam\|Makabakam]].
+Durante la Era de la Soledad, Liafor siguió siendo una nación libre, en lugar de convertirse en un estado miembro del imperio azishiano.[5] Sin embargo, a menudo siguen a los azishianos en política exterior, independientemente de ello.[6] En algún momento se hizo famoso en todo Roshar por su moda.[3]
 
-## History
-During the Silver Kingdoms period, it was part of Makabakam. Eventually, Makabakam collapsed and Liafor eventually formed from its remains.
-During the Era of Solitude, Liafor remained a free nation, rather then becoming a member state of the Azish Empire. However, they often follow the Azish in foreign policy regardless. At some point it became famous across Roshar for its fashion.
+## Política
 
-## Politics
-Liafor is headed by a monarchy run by a prince and other rulers. The prince's cousin, [[Kaza\|Kaza]], was trained from a young age in the use of their [[Soulcaster\|soulcaster]], which is always kept in the royal family. Whoever is the soulcaster is locked up yet given comforts in an attempt to placate them. Their soulcaster only has the ability to turn objects into smoke. The soulcaster was lost on the island of [[Akinah\|Akinah]] when Kaza ran off seeking a cure for her [[Savant\|condition]]. Liafor tends to eagerly join whatever councils Azir is in, though they prefer to cater meetings themselves. At the start of the [[True Desolation\|True Desolation]], they and Yezier were the only two Makabaki countries [[Dalinar\|Dalinar]] thought in a stable enough position to approach about the coalition.
+Liafor está encabezada por una monarquía dirigida por un príncipe y otros gobernantes.[7][8] El primo del príncipe, [[Kaza]], fue entrenado desde pequeño en el uso de su [[Moldeador de almas\|moldeador de almas]], que siempre se conserva en la familia real. Quienquiera que sea el moldeador de almas está encerrado pero se le dan comodidades en un intento de aplacarlo. Su moldeador de almas solo tiene la capacidad de convertir objetos en humo. El moldeador de almas se perdió en la isla de [[Akinah]] cuando Kaza huyó en busca de una cura para su [[Savantismo\|condición]].[7] Liafor tiende a unirse con entusiasmo a cualquier consejo en el que esté Azir, aunque prefieren organizar las reuniones ellos mismos.[6] Al comienzo de la [[Verdadera Desolación]], ellos y Yezier eran los dos únicos países makabaki que [[Dalinar]] consideraba en una posición lo suficientemente estable como para hablar de la coalición.[9]
 
-## People
-The Liaforan people have deep brown skin and dark brown eyes, like many other Makabaki peoples.
+## Población
 
-## Culture
-Liafor, along with Yezier, are known as the origin of fashion on Roshar. They produce fashion folios that are read even on the opposite side of Roshar at the [[Shattered Plains\|Shattered Plains]]. Each folio page shows a few alternate styles of outfit for one particular demographic, such as [[Azish\|Azish]] male civil servants. The popularity of these fashion folios comes from an ability to use local models and market towards local fashion trends. Folios marketed towards the [[Alethi\|Alethi]] and [[Veden\|Veden]] market use Alethi models and show traditional styles such as the [[Vorin\|Vorin]] [[Havah\|havah]] rather than the more daring styles popular in the west. Similarly, the styles shown in [[Thaylenah\|Thaylenah]] take inspiration from the style of [[Queen Fen\|Queen Fen]]. The folios sent to the Shattered Plains intentionally had out-of-date styles in order to sell military uniforms to the soldiers, which [[Adolin\|Adolin]] was appalled to learn.
-Fine Liaforan boots are an indication to [[Hauka\|Hauka]] in Tashikk that a man is not a poor farmer as he claims. Other products to come out of Liafor include Liaforan handicrafts, discussed by Tashikki women, and a Liaforan word puzzle, done by [[Rysn\|Rysn]] in [[Thaylen City\|Thaylen City]].
+Los liaforenses tienen la piel de color castaño oscuro y los ojos de color marrón oscuro, como muchos otros pueblos makabaki.[7]
 
+## Cultura
 
-Folio Pages
+Liafor, junto con Yezier, son conocidos como el origen de la moda en Roshar.[3] Producen portafolios de moda que se leen incluso en el lado opuesto de Roshar, en las [[Llanuras Quebradas]].[10] Cada página del portafolio muestra algunos estilos alternativos de atuendos para un grupo demográfico en particular, como los funcionarios masculinos de [[Azir]].[11] La popularidad de estos portafolios de moda se debe a su capacidad para utilizar modelos locales y orientar el mercado hacia las tendencias de la moda local. Los portafolios comercializados hacia el mercado [[Alezi\|alezi]] y [[Veden\|veden]] utilizan modelos alezi y muestran estilos tradicionales como la [[Havah\|havah]] [[Vorin\|vorin]] en lugar de los estilos más atrevidos populares en Occidente.[12][13] Del mismo modo, los estilos mostrados en [[Thaylenah]] se inspiran en el estilo de la [[Reina Fen]].[14] Los portfolios enviados a las Llanuras Quebradas tenían intencionadamente estilos desfasados para vender uniformes militares a los soldados, algo que [[Adolin]] se horrorizó al enterarse.[15]
 
+Las botas de calidad de Liafor indican a [[Hauka]] en Tashikk de que un hombre no es un pobre granjero como él afirma.[16] Otros productos que salen de Liafor son las artesanías, comentadas por las mujeres tashikki,[17] y una sopa de letras de Liafor, hecha por [[Rysn]] en [[Ciudad Thaylen]].[18]
 
+- Páginas de portfolio
 
-Contemporary Male Fashion Folio Page by [[Dan dos Santos\|Dan dos Santos]]
+- ![[attachments/347px-Moda-masculina-contemporanea.png]] 
 
+Página de moda masculina contemporanea por [[Dan dos Santos]]
 
+- ![[attachments/343px-Diseño-Funcionarios-Azishianos.png]] 
 
+Página con diseños para funcionarios públicos azishianos por [[Dan dos Santos]]
 
+- ![[attachments/347px-Moda-thaylena.png]] 
 
+Página con moda femenina contemporánea thayleña por [[Dan dos Santos]]
 
-Azish Public Servant Designs Folio Page by [[Dan dos Santos\|Dan dos Santos]]
+- ![[attachments/347px-Havah-vorin-es.png]] 
 
-
-
-
-
-
-Contemporary Thaylen Female Fashion Folio Page by [[Dan dos Santos\|Dan dos Santos]]
-
-
-
-
-
-
-Vorin Havah Folio Page by [[Dan dos Santos\|Dan dos Santos]]
-
-
-
-
-
-
-https://coppermind.net/wiki/Liafor
+Página con una havah vorin por [[Dan dos Santos]]

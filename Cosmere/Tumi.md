@@ -1,74 +1,66 @@
-|**Tumi**|
+---
+url: "https://es.coppermind.net/wiki/Tumi"
+---
+|**Tumi **||
 |-|-|
-||
-|**Abilities**|[[Nahel bond\|Nahel bond]], [[Truthwatcher\|Truthwatcher]] magic (altered), [[Splinter\|Splinter]]|
-|**Bonded With**|[[Rlain\|Rlain]]|
-|**Species**|[[Mistspren\|Mistspren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|![[attachments/200px-Tumi_by_rspixart.jpg]]||
+|**Capacidades **|[[Vínculo Nahel]], magia (alterada) de [[Vigilante de la Verdad]], [[Astilla]]|
+|**Vinculado con **|[[Rlain]]|
+|**Especie **|[[Brumaspren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*I must find my own way, my own bond.*”
-\-Tumi[1]
+>“*Debo encontrar mi propio camino, mi propio vínculo. *”
+>\- Tumi[1]
 
+**Tumi** es un [[Brumaspren\|brumaspren]] en [[Roshar]], vinculado a [[Rlain]]. Es uno de los spren verdaderos que han sido Iluminados y transformados por [[Sja-anat]].[2]
 
-**Tumi** is a [[Mistspren\|mistspren]] on [[Roshar\|Roshar]], bonded to [[Rlain\|Rlain]]. He's one of the true spren that have been Enlightened and transformed by [[Sja-anat\|Sja-anat]].
+## Apariencia y personalidad
 
-## Contents
+![[attachments/200px-Renarin_Rlain_Elisgardor.jpeg|Con <<Renarin\|Renarin>>, <<Glys\|Glys>> y <<Rlain\|Rlain>>]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Abilities and Attributes. [[#Abilities and Attributes]] 
+>“*Nuestro vínculo será fuerte y tú serás asombroso. *”
+>\- Tumi[2]
 
-2. [[#Nahel bond]] 
+Muy poco se sabe de la apariencia de Tumi. Durante la ocupación de [[Urithiru]], se escondió en la [[Gema corazón\|gema corazón]] de un [[Cremlino\|cremlino]], permaneciendo invisible.[2] Si tuviese una apariencia similar a la del otro [[Brumaspren\|brumaspren]] Iluminado, [[Glys]], probablemente aparentase ser un cristal rojo cuya luz fluye hacia arriba en el [[Reino Físico]].[3] A los ojos de [[Sja-anat]] es un resplandor centelleante que cambia de forma de manera constante.[1]
 
+No es hostil hacia los [[Cantor\|cantores]] como otros [[Spren\|spren]] y considera un honor vincularse con Rlain, a quien incluso considera impresionante. Está interesado en explorar cosas nuevas, incluso cuando son potencialmente peligrosas: se sometió voluntariamente a la transformación de Sja-anat y expresó un gran interés por el [[Ritmo]] de la Guerra, deseando compartir las noticias sobre él con el resto de sus hermanos.[2] Venera a Sja-anat como a su madre y le está agradecido por la oportunidad de ver el mundo desde una perspectiva diferente. También muestra su apoyo a Rlain y se muestra esperanzado respecto a su vínculo, convencido de que será algo asombroso. Reconforta a todos a quienes conoce, independientemente de su poder relativo. Sin embargo, también es cauteloso; se oculta mientras está en Urithiru y sigue a Rlain durante un tiempo antes de presentarse.[4][2][1]
 
-3 History. [[#History]] 
+## Habilidades y atributos
 
-3. [[#Enlightenment]] 
-3. [[#Bonding Rlain]] 
+![[attachments/225px-Tumi_-_Marie_Seeberger.jpg|Tumi, como podría aparecer en Shadesmar]] 
+Tumi puede ocultarse de otros entrando en las gemas corazón de los cremlinos; parece tener cierto control sobre las criaturas de esta manera, guiándolas por un camino específico. Esto le permite mantenerse oculto de los [[Vacíospren\|vacíospren]] y [[Fusionado\|Fusionados]] por igual, incluso de aquellos diseñados para detectar actividad [[Caballeros Radiantes\|Radiante]].[2] A veces, su forma de hablar es de alguna manera similar a la de los [[Tintaspren\|tintaspren]], usando frases como «la salvación será».[4]
 
+### Vínculo Nahel
 
-4 Notes. [[#Notes]] 
+Tumi es un [[Brumaspren\|brumaspren]] y, como tal, otorga a Rlain las habilidades de la [[Orden de los Vigilantes de la Verdad]]. Sin embargo, fue corrompido por [[Sja-anat]], cambiando las propiedades de su vínculo.[2] Aunque si debería conceder a Rlain la [[Potencia]] de [[Progresión]], permitiéndole curar a otros y hacer crecer las plantas, es probable que la [[Iluminación]] de Rlain lo haría como los Vigilantes de la Verdad ordinarios.[5] Lo más destacable es que concede a Rlain la habilidad de ver visiones del futuro y parece capaz de provocarlas, o al menos favorecer su aparición. Al igual que ocurre con Glys, las visiones toman la forma de imágenes hechas de lo que parece ser vidriera.[4]
 
+## Historia
 
-## Appearance and Personality
-  With <<Renarin\|Renarin>>, <<Glys\|Glys>>, and <<Rlain\|Rlain>>
->“*Our bond will be strong, and you will be wondrous.*”
-\-Tumi[2]
+### Iluminación
 
+>“*Iré yo, madre. A la torre, con ese tal Mraize, tal y como prometiste. *”
+>\- Tumi a Sja-anat[1]
 
-Very little is known about Tumi's appearance. During the occupation of [[Urithiru\|Urithiru]], he hid in the [[Gemheart\|gemheart]] of a [[Cremling\|cremling]], remaining invisible. If he's similar in appearance to the other Enlightened [[Mistspren\|mistspren]], [[Glys\|Glys]], he likely appears as a red crystal dripping light upwards in the [[Physical Realm\|Physical Realm]]. To [[Sja-anat\|Sja-anat's]] sight, he looks like a glowing, shimmering light, constantly changing shape.
-He's not hostile to [[Singer\|singers]] the way other [[Spren\|spren]] are, and considers it an honor to bond Rlain, even thinking him awe-inspiring. He's interested in exploring new things, even when they're potentially dangerous: he willingly underwent Sja-anat's transformation and expressed strong interest in the [[Rhythm\|Rhythm]] of War, wanting to share the news of it with the rest of his siblings. He reveres Sja-anat as his mother, and is grateful to her for the opportunity to see the world from a different perspective. He's also supportive of Rlain and hopeful about their bond, convinced that it will be something wonderful. He remains comforting to everyone he knows, regardless of their relative power. However, he is also cautious; he hides while in Urithiru, and follows Rlain for a while before introducing himself.
+Si bien las circunstancias que envuelven la transformación de Tumi son desconocidas, parece que se acercó deliberadamente a [[Sja-anat]] para ser Iluminado.[2] Se desconoce cuándo pasó; sin embargo, un año tras el inicio de la [[Verdadera Desolación]], Sja-anat lo envió a [[Urithiru]] a investigar a miembros de los [[Sangre Espectral]] con vistas a un posible vínculo, debido a los esfuerzos de [[Mraize]] -- a través de [[Shallan]] -- de conseguir que la [[Deshecho\|Deshecha]] cooperase con él.[6] Aunque Sja-anat dudaba de dejar ir a Tumi, preocupada tanto por Mraize como por [[Odium]], Tumi insistió en formar un vínculo y se marchó.[1]
 
-## Abilities and Attributes
-  Tumi, as he might appear in Shadesmar
-Tumi can hide from sight of others by entering gemhearts of cremlings; he seems to have some control over the creatures this way, guiding them on a specific path. This allows him to stay hidden from [[Voidspren\|Voidspren]] and [[Fused\|Fused]] alike, even those designed to detect [[Knights Radiant\|Radiant]] activity. At times, his speech pattern is somewhat similar to that of the [[Inkspren\|inkspren]], using phrases like "salvation will be".
+Más o menos al mismo tiempo, [[Renarin Kholin]], el único Vigilante e la Verdad que había vinculado un spren Iluminado, convenció a su padre de permitir [[Potenciador\|potenciadores]] «corrompidos»  entre las filas de los [[Caballeros Radiantes]]. Cuando Glys preguntó quién más se uniría a sus filas, Renarin casi inmediatamente sugirió a [[Rlain]], el único [[Cantor\|cantor]] del [[Puente Cuatro]].[7][2] De algún modo, Glys logró transmitir esta petición a Sja-anat, quien a su vez se la hizo llegar a Tumi. Así, el brumaspren empezó a observar a Rlain, examinándolo como potencial compañero de vínculo .[4]
 
-### Nahel bond
-Tumi is a [[Mistspren\|mistspren]], and as such grants Rlain the abilities of the [[Order of Truthwatchers\|Order of Truthwatchers]]. However, he was corrupted by [[Sja-anat\|Sja-anat]], changing the properties of the bond. While he should still grant Rlain the [[Surge\|Surge]] of [[Progression\|Progression]], letting him heal others and grow plants, it's likely Rlain's [[Illumination\|Illumination]] will not function as it would for ordinary Truthwatchers. Most notably, he grants Rlain the ability to see visions of the future, and seems able to induce them, or at least encourage them to appear. Like with Glys, the visions take form of images made out of what looks like stained glass.
+![[attachments/250px-Sja-Anat's_Knights_by_rspixart.jpg|<<Rlain\|Rlain>> con Tumi y <<Renarin\|Renarin>> con <<Glys\|Glys>>]] 
 
-## History
-### Enlightenment
->“*I will go, Mother. To the tower, to this man Mraize, as you have promised.*”
-\-Tumi to Sja-anat[1]
+### Vinculándose a Rlain
 
+>“*Te he observado y he constatado tu valía. Pronuncia las Palabras y no desesperes. *”
+>\- Tumi[4]
 
-While the circumstances around Tumi's transformation are unknown, it seems he deliberately approached [[Sja-anat\|Sja-anat]] to be Enlightened. When that happened is unknown; however, a year into the [[True Desolation\|True Desolation]], [[Sja-anat\|Sja-anat]] sent him to [[Urithiru\|Urithiru]] to investigate members of the [[Ghostbloods\|Ghostbloods]] for a possible bond, due to [[Mraize\|Mraize's]] efforts -- through [[Shallan\|Shallan]] -- to get the [[Unmade\|Unmade]] to cooperate with him. While Sja-anat was hesitant to let Tumi go, wary of both Mraize and [[Odium\|Odium]], Tumi insisted on forming a bond and set out.
-At roughly the same time, [[Renarin Kholin\|Renarin Kholin]], the only other Truthwatcher to have bonded an Enlightened spren, convinced his father to allow "corrupted" [[Surgebinder\|Surgebinders]] into the ranks of [[Knights Radiant\|Knights Radiant]]. When Glys asked who else would join their ranks, Renarin almost immediately suggested [[Rlain\|Rlain]], the only [[Singer\|singer]] within [[Bridge Four\|Bridge Four]]. Somehow, Glys managed to pass this request on to Sja-anat, who in turn sent it onwards to Tumi. As such, the mistspren started looking into Rlain, examining him as a potential bondmate.
+Antes de que Tumi pudiera formar un vínculo, los [[Fusionado\|Fusionados]] y sus fuerzas invadieron [[Urithiru]], los Caballeros Radiantes cayeron inconscientes y Rlain fue apresado por ser un *essai*, o «amante de humanos».[8] Para esconderse de los secretospren, Tumi entró en la [[Gema corazón\|gema corazón]] de uno de los cremlinos que habitaba la torre y empezó a seguir a Rlain.[2] En algún momento, este se dio cuenta y se volvió paranoico con la presencia del cremlino, sospechando que era un [[Vacíospren\|vacíospren]] intentando espiarlo.[9]
 
-  <<Rlain\|Rlain>> with Tumi and <<Renarin\|Renarin>> with <<Glys\|Glys>>
-### Bonding Rlain
->“*I have watched you and seen your worthiness. Speak the Words, and do not despair.*”
-\-Tumi[4]
+Cuando comenzó la revuelta contra los Fusionados en la Torre, Tumi empezó a seguir al grupo más de cerca, dirigiendo a su cremlino para que fuera tras Rlain mientras el cantor guiaba a su grupo, que incluía humanos, cantores de [[Venli]] y Fusionados, para escapar de Urithiru. Impresionado por las acciones de Rlain para reunir a los tres grupos, Tumi eligió vincularse a él e informó a [[Timbre]], la spren de Venli, sobre ello. Cuando Rlain le preguntó a Venli si estaría dispuesta a concederle uno de los [[Alcanzador\|alcanzadores]] que la seguían, ella le dio la noticia: Rlain ya había sido reclamado por otro spren.[4]
 
+Fue entonces cuando Tumi decidió mostrarse. Enseñandole a Rlain una visión de [[Kaladin]] jurando el Cuarto Ideal y [[Urithiru]] iluminándose, le otorgó el título de Pontonero de Mentes y le imploró que pronunciase las [[Palabras Inmortales]] y formara un vínculo.[2] Rlain lo hizo, convirtiéndose en un Vigilante de la Verdad; desde entonces, ambos pudieron comunicarse mentalmente, sin hablar en voz alta.[2]
 
-Before Tumi could form a bond, the [[Fused\|Fused]] and their forces invaded [[Urithiru\|Urithiru]], the Knights Radiant were rendered unconscious, and Rlain was locked up for being an essai, or "human-lover". To hide from secretspren, Tumi entered the [[Gemheart\|gemheart]] of one of the cremlings inhabiting the tower, and began following Rlain. At some point, Rlain noticed it, and grew paranoid about the cremling's presence, suspecting that it was a [[Voidspren\|Voidspren]] trying to spy on him.
-When the revolt against the Fused began in the tower, Tumi started following the group closer by, directing his cremling to go after Rlain as the singer led his group, including humans, [[Venli\|Venli's]] singers and Fused, to escape Urithiru. Impressed by Rlain's actions in bringing the three groups together, Tumi chose to bond him, and informed [[Timbre\|Timbre]], Venli's spren, about it. When Rlain asked Venli if she'd be willing to lend him one of the [[Reacher\|Reachers]] following her, she passed on the news: Rlain had already been claimed by another spren.
-It was then that Tumi chose to reveal himself. Showing Rlain a vision of [[Kaladin\|Kaladin]] swearing the Fourth Ideal and [[Urithiru\|Urithiru]] coming alight, he bestowed the title of Bridger of Minds onto him and implored him to speak the [[Immortal Words\|Immortal Words]] and form a bond. Rlain did so, becoming a Truthwatcher; from then on out, the two could communicate mentally, without speaking out loud.
-Over the course of the following day, Tumi learned about Rhythm of War, combining [[Honor\|Honor's]] and Odium's Rhythms similarly to how Tumi himself combined Honor and Odium's [[Investiture\|Investiture]], and grew interested in sharing news of it with his siblings. He also explained to Rlain that he approached him for a bond at Renarin's suggestion, though it was Rlain's own actions that convinced him it was worthwhile.
-
-
-
-https://coppermind.net/wiki/Tumi
+En el transcurso del día siguiente, Tumi aprendió sobre el Ritmo de la Guerra, combinando los Ritmos de [[Honor]] y Odium de manera similar a como el propio Tumi combinó la [[Investidura]] de Honor y Odium, interesándose en compartir la noticia con sus hermanos. También explicó a Rlain que se había acercado a él para formar un vínculo por sugerencia de Renarin, aunque fueron las propias acciones de Rlain las que lo convencieron de que era digno.[2]

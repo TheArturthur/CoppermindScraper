@@ -1,14 +1,15 @@
-|**Ked**|
+---
+url: "https://es.coppermind.net/wiki/Ked"
+---
+|**Ked **||
 |-|-|
-|**Residence**|[[Revolar\|Revolar]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Residencia **|[[Revolar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Ked** works for Brightlord [[Paladar\|Paladar]] in the human bunker in [[Revolar\|Revolar]] on [[Roshar\|Roshar]] during its occupation by the [[Singer\|singers]].
-They are presumably [[Alethi\|Alethi]] and [[Lighteyes\|lighteyed]], as they were put in charge of organizing the guards in Paladar's tents and were responsible for placing [[Guff\|Guff]] on guard duty. After Guff brought [[Moash\|Moash]] to see the Brightlord and Moash did not respond to questioning, Paladar had Guff beaten and ordered Ked to post a new guard. Paladar threatened Ked with a beating if Guff's replacement also proved incompetent.
-It is unclear if Ked was a guard, or if they were just in charge of their organization.
+**Ked** trabaja para el brillante señor [[Paladar]] en el refugio humano de [[Revolar]], en [[Roshar]], durante su ocupación por los [[Cantor\|cantores]].[1]
 
+Probablemente es un [[Alezi\|alezi]] [[Ojos claros\|ojos claros]], ya que se encargó de organizar las guardias en las tiendas de Paladar y fue el responsable de poner a [[Guff]] de guardia. Después de que Guff llevase a [[Moash]] a ver al brillante señor y Moash no respondiese al interrogatorio, Paladar hizo golpear a Guff y ordenó a Ked que pusiese un nuevo guardia. Paladar amenazó a Ked con una paliza si el sustituto de Guff también resultaba incompetente.[1]
 
-
-https://coppermind.net/wiki/Ked
+No está claro si Ked era un guardia, o si solo estaba a cargo de su organización.[1]

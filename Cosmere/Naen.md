@@ -1,15 +1,18 @@
-|**Naen**|
+---
+url: "https://es.coppermind.net/wiki/Naen"
+aliases:
+  - "Rain"
+---
+|**Naen **||
 |-|-|
-|**Nation**|[[Arelon\|Arelon]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Arelon]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Naen** is a town in southern [[Arelon\|Arelon]] on [[Sel\|Sel]].
-[[Dilaf\|Dilaf]] claims that he taught in Naen for seven years before coming to [[Kae\|Kae]]. Half of the original Derethi converts in Kae come with Dilaf from Naen.
+**Naen** es una ciudad del sur de [[Arelon]] en [[Sel]].[1][2]
 
-## Trivia
-In earlier editions of *[[Elantris (book)\|Elantris]]*, the town was named **Rain**.
+[[Dilaf]] afirma que enseñó en Naen durante siete años antes de trasladarse a [[Kae]].[1] La mitad de los derethi conversos originales en Kae vienen con Dilaf desde allí.
 
+## Curiosidades
 
-
-https://coppermind.net/wiki/Naen
+En ediciones anteriores de *[[Elantris (libro)\|Elantris]]*, la ciudad se llamaba **Lluvia**.

@@ -1,77 +1,70 @@
-|**El**|
+---
+url: "https://es.coppermind.net/wiki/El"
+---
+|**El **||
 |-|-|
-||
-|**Abilities**|[[Fused\|Fused]], [[Shardbearer\|Shardbearer]]|
-|**Titles**|Vyre (He Who Quiets) |
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|![[attachments/200px-El_by_Irithyllians.jpeg]]||
+|**Capacidades **|[[Fusionado]], [[Portador de esquirlada]]|
+|**Títulos **|Vyre (Aquel que Acalla) (antiguamente)[1][2]|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*Humans are a poem. A song.*”
-\-Musings of El, on the first of the Final Ten Days[3]
+>“*Los humanos son un poema. Una canción *”
+>\- Meditaciones de El, en el primero de los Diez Días Finales.[3]
 
+**El** es un [[Fusionado]] en [[Roshar]]. El no tiene título y no puede oír los [[Ritmo\|Ritmos]].[2]
 
-**El** is a [[Fused\|Fused]] on [[Roshar\|Roshar]]. El has no title and cannot hear the [[Rhythm\|Rhythms]].
+## Apariencia y personalidad
 
-## Contents
+![[attachments/250px-El_by_determinedskipping.jpg|]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+### Apariencia
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+>“*Alto, con espléndidos cuernos metálicos… y con el caparazón transformado de algún modo en reluciente acero. Parecía violento, pero con un toque artístico, todo líneas fluidas hasta que algunas partes terminaban en punta aquí y allá. *”
+>\- Descripción que Venli hace de El[4]
 
+El tiene cuernos. En cada renacimiento, se quita el caparazón y lo sustituye por metal. El metal se cura y se integra en su cuerpo a través de una combinación de la curación de la [[Luz del vacío\|luz del vacío]] y sus propias habilidades, actualmente desconocidas.[2]
 
-2 History. [[#History]] 
+### Personalidad
 
-2. [[#Heraldic Epochs]] 
-2. [[#The True Desolation]] 
+>“*Los humanos son un poema. Una canción. Para ser tan blandos, de alguna manera resultan fuertes. Para ser tan variados, de alguna manera resultan intensos. Para estar tan extraviados, de alguna manera resultan decididos. Para estar tan confusos, de alguna manera resultan brillantes. Para estar tan deslustrados, de alguna manera resultan resplandecientes. Radiantes.*”
+>\- Pensamientos de El sobre los humanos[3][5][6][7][8][9][10]
 
+El expresa su admiración por los humanos. Los considera fuertes,[5] intensos,[6] decididos,[7] brillantes,[8] y luminosos.[9] Estudia las formas de arte humano, incluso escribe su propio [[Ketek\|ketek]].[11][12] Espera gobernar a los humanos,[13][14] y los ve como armas efectivas que canalizan su Pasión.[15] En algún momento creyó que los humanos no debían ser asesinados, sino reutilizados para promover los objetivos de los Fusionados.[16]
 
-3 Musings. [[#Musings]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Otros [[Fusionado\|Fusionados]], incluso uno tan poderoso y peligroso como [[Lezian]] el Perseguidor, desconfían de cruzarse o quejarse con él.[2] El es inteligente, estimado por los Heraldos como uno de los mejores cantores y, según Leshwi, rara vez miente. Está dispuesto a matar a los suyos simplemente para experimentar con la eficacia de [[Luces\|antiluz del vacío]].[2] Le gusta que le teman, sobre todo los humanos. [11][17]
 
+## Historia
 
-## Appearance and Personality
- 
-### Appearance
->“*Tall, with magnificent metal horns—and with his carapace somehow transformed to shimmering steel. It looked violent, but with an artistic touch, all smooth lines until the bits came to points here and there.*”
-\-Venli's description of El[4]
+### Épocas Heráldicas
 
+El era uno de los cantores más poderosos y talentosos antes de que se fundara el [[Juramento]].[18] Fue apuñalado mortalmente por [[Jezrien]], antes de convertirse en un [[Fusionado]], lo que sirvió de advertencia a los futuros [[Heraldo\|Heraldos]] sobre la capacidad de resurrección de estos. En algún momento del pasado, El sugirió que no había que matar a los humanos.[16] En su lugar, quería unir todo [[Roshar]] bajo el dominio de los [[Fusionado\|Fusionados]] para una futura guerra.[19] Como castigo, se le despojó de sus [[Ritmo\|Ritmos]] y de su título.[16] Antes de eso, tenía el título de Vyre, que se traduce como Aquel que Acalla;[1][20] [[Lezian]] consideró una falta de respeto que este título se diera después a un humano, [[Moash]], aunque al propio El no pareció molestarle.[2]
 
-El has horns. At each rebirth, he removes his carapace and replaces it with metal. The metal heals and integrates into his body through a combination of [[Voidlight\|Voidlight]] healing and his own, currently unknown, abilities.
+### La Verdadera Desolación
 
-### Personality
->“*Humans are a poem. A song.For ones so soft, they are somehow strong.For ones so varied, they are somehow intense.For ones so lost, they are somehow determined.For ones so confused, they are somehow brilliant.For ones so tarnished, they are somehow bright.Radiant.*”
-\-El's thoughts on humans[3][5][6][7][8][9][10]
-
-El expresses an admiration for humans. He considers them strong, intense, determined, brilliant, and bright. He studies human art forms, including writing his own [[Ketek\|ketek]]. He looks forward to ruling humans, and sees them as effective weapons that channel their Passion. He at one point believed that humans should not be killed, but rather repurposed to further the goals of the Fused.
-Other [[Fused\|Fused]], even one as powerful and dangerous as [[Lezian\|Lezian]] the Pursuer, are wary of crossing or complaining to him. El is clever, esteemed by the Heralds as one of the best of the singers, and is said, by Leshwi, to rarely lie. He is willing to kill his own kind simply as a way to experiment with the effectiveness of [[/wiki/Lights#Anti-Voidlight]]. He finds joy in being feared, primarily by humans.
-
-## History
-### Heraldic Epochs
-El was one of the most powerful and talented singers before the [[Oathpact\|Oathpact]] was founded. He was lethally stabbed by [[Jezrien\|Jezrien]], before becoming a [[Fused\|Fused]], which served as a warning to the future [[Herald\|Heralds]] about the resurrection powers of the Fused. At some point in the past, El suggested that humans should not be killed. He instead wanted to unite all of [[Roshar\|Roshar]] under [[Fused\|Fused]] rule for a future war. As punishment, his [[Rhythm\|Rhythms]] and title were stripped from him. Prior to this point, he had the title Vyre, which translates to He Who Quiets; [[Lezian\|Lezian]] considered it disrespectful that this title was later given to a human, [[Moash\|Moash]], though El himself did not appear to be bothered.
-
-### The True Desolation
 >“*My kind wear thin, like shoes walked upon for too many miles. My honor was stripped in part because I warned of the signs. We cannot rule much longer.*”
-\-El on the state of the Fused[21]
+>\- El on the state of the Fused[21]
 
-When El returned during the [[True Desolation\|True Desolation]], he began once again studying human art from the time he was on [[Braize\|Braize]]. He particularly notes the way humans depict Fused as [[Voidbringer\|Voidbringers]] in the centuries before the True Desolation. He wrote a ketek to celebrate the return of [[The Sibling\|the Sibling]]. El appears to have increased in favor when [[Taravangian\|Taravangian]] killed [[Rayse\|Rayse]] and took up [[Odium\|Odium]]. He expresses admiration that this Odium was recently human. After Lezian's death in [[Urithiru\|Urithiru]], Odium accelerated his return to give El a suitable subject for testing [[Anti-Voidlight\|anti-Voidlight]]; El permanently killed Lezian, confirming its reported properties.
-He later finally killed Jezrien, destroying the gemstone, out of respect of their friendship. He then spoke with Odium, identifying him as Taravangian. He was chosen to lead a second force to the [[Shattered Plains\|Shattered Plains]] and use [[Dai-Gonarthis\|Dai-Gonarthis]] to create an Elsegate there, and, if succeeding, to rule the humans.
-Before seizing the Shattered Plains, El's army agreed to a truce with [[Venli\|Venli]] and the Listeners. The next day, Venli revealed that due to the deadline of the Contest, the Listener force held the Shattered Plains. Another Fused was enraged, but slain when El summoned and drove his [[Shardblade\|Shardblade]] through their head. He agreed to the truce and left the Plains.
+Cuando El regresó durante la [[Verdadera Desolación]], comenzó a estudiar de nuevo el arte humano de la época en que estuvo en [[Braize]]. Se fijó especialmente en la forma en que los humanos representan a los Fusionados como [[Portador del Vacío\|Portadores del Vacío]] en los siglos anteriores a la Verdadera Desolación.[11][17] Escribió un ketek para celebrar el regreso del [[Hermano]].[12] El parece estar mejor considerado una vez después de que [[Taravangian]] matara a [[Rayse]] y tomase a [[Odium]]. Expresa su admiración de que este Odium fuera humano hasta poco antes.[22] Tras la muerte de Lezian en [[Urithiru]], Odium aceleró su retorno para dar a El un sujeto adecuado para probar la [[Antiluz del vacío\|antiluz del vacío]]; El mató permanentemente a Lezian, confirmando sus propiedades reportadas.[2]
 
-## Musings
->“*I look forward to ruling the humans. I had my title and my rhythms stripped from me for daring insist they should not be killed, but should instead be reconditioned. Repurposed. Humans are weapons. We singers revere Passion, do we not? How can we throw away such an excellent channeling of it? I love their art. The way they depict us is divine, all red shades and black lines. We appear demonic and fearsome; they project all fear and terror upon us. To humans, our very visages become symbols. You find echoes of it even in the art from centuries before this Return. Watch them struggle. Witness their writhing, their refusal to surrender. Humans cling to the rocks with the vigor of any Rosharan vine. Humans are a poem. A song. For ones so soft, they are somehow strong. For ones so varied, they are somehow intense. For ones so lost, they are somehow determined. For ones so confused, they are somehow brilliant. For ones so tarnished, they are somehow bright. Radiant. And so I am not at all dissatisfied with recent events. Roshar will be united in its service of the greater war. And I will march proudly at the head of a human legion. They should not be discarded, but helped to their potential. Their final Passions. Yes, I look forward to ruling the humans. Nearly as much as I look forward to serving you, newest Odium. Who was so recently one of them. You understand. And you are the one I’ve been waiting to worship.*”
-\-Musings of El, on the first of the Final Ten Days
+Más tarde mató finalmente a Jezrien, destruyendo su gema, por respeto a su amistad. Habló con Odium, identificándolo como Taravangian. Fue elegido para liderar una segunda fuerza a las [[Llanuras Quebradas]] y usar a [[Dai-Gonarthis]] para crear una Puerta de lo Otro allí, y, si tiene éxito, gobernar a los humanos.[23]
 
+Antes de apoderarse de las Llanuras Quebradas, el ejército de El acuerda una tregua con [[Venli]] y los oyentes. Al día siguiente, Venli reveló que debido a la fecha límite del duelo, la fuerza de los oyentes se ha apoderado de las Llanuras Quebradas. Otro de los Fusionados se enfureció, pero murió cuando El invocó y les atravesó la cabeza con su [[Hoja esquirlada\|hoja esquirlada]]. Aceptó la tregua y abandonó las Llanuras.[24]
 
-## Trivia
-His name is derived from the same root as the term "Nahel".
-The word 'El' (אל) means 'god' in hebrew, and is also the name of an ancient middle eastern 
-Although their names are similar, El and [[Elodi\|Elodi]] are not the same person.
+## Meditaciones
 
+>“*Tengo ganas de gobernar a los humanos.[13] Me privaron de mi título y mis ritmos por atreverme a insistir en que no deberíamos matarlos, sino reacondicionarlos. Darles una nueva función[16] Los humanos son armas. Nosotros los cantores reverenciamos la Pasión, ¿no es así? ¿Cómo podemos entonces desechar tan excelente canalización de ella?[15] Me encanta su arte. Su forma de representarnos es divina, llena de tonos rojos y líneas negras. Parecemos demoníacos y temibles: ellos proyectan todo su miedo y su terror en nosotros.[11] Para los humanos, nuestros meros semblantes devienen símbolos. Hallamos resonancias de ello incluso en el arte de siglos antes de este Regreso.[17] Míralos retorcerse. Contempla su forcejeo, su negativa a rendirse. Los humanos se aferran a las rocas con el vigor de cualquier enredadera roshariana.[25] Los humanos son un poema. Una canción.[3] Para ser tan blandos, de alguna manera resultan fuertes.[5] Para ser tan variados, de alguna manera resultan intensos.[6] Para estar tan extraviados, de alguna manera resultan decididos.[7] Para estar tan confusos, de alguna manera resultan brillantes.[8] Para estar tan deslustrados, de alguna manera resultan resplandecientes.[9] Radiantes.[10] Por tanto, no me disgustan en absoluto los acontecimientos recientes.[26] Roshar estará unido en su dedicación a la guerra más importante.[19] Y yo marcharé con orgullo a la cabeza de una legión humana.[14] No se debería descartarlos, sino ayudarlos a alcanzar su potencial. Sus Pasiones finales.[27] Sí, tengo ganas de gobernar a los humanos.[28] Casi tantas como ganas tengo de servirte a ti, el Odium más reciente. A ti, que hace tan poco fuiste uno de ellos. Tú lo comprendes. Y tú eres a quien estaba esperando para adorar.[22] *”
+>\- Meditaciones de El, en el primero de los Diez Días Finales
 
-https://coppermind.net/wiki/El
+## Curiosidades
+
+- Su nombre deriva de la misma raíz que el término «Nahel».[29]
+
+- La palabra «El» (אל) significa «dios» en hebreo, y también es el nombre de una antigua deidad de Oriente Medio.
+
+- Aunque sus nombres sean similares, El y [[Elodi]] no son la misma persona.[30]

@@ -1,106 +1,106 @@
-|**Baon**|
+---
+url: "https://es.coppermind.net/wiki/Baon"
+---
+|**Baon **||
 |-|-|
-||
-|**Abilities**|[[Sand mastery\|Sand master]], [[Worldhopper\|Worldhopper]]|
-|**Aliases**|Vao, Blunt|
-|**Profession**|Soldier|
-|**Groups**|[[Seventeenth Shard\|Seventeenth Shard]], [[Dynasty\|Dynasty]]|
-|**Ethnicity**|[[Darksider\|Darksider]]|
-|**Nationality**|[[Iiarian\|Iiarian]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-WS_-_Baon.jpg]]||
+|**Capacidades **|[[Maestría de la arena\|Maestro de la arena]],[1] [[Saltamundos]]|
+|**Apodos **|Vao, Brusco|
+|**Oficio **|Soldado|
+|**Grupo **|[[Decimoséptima Esquirla]]🐱︎, [[Dinastía]][2]|
+|**Etnia **|[[Del Lado Oscuro\|del Lado Oscuro]]|
+|**Nacionalidad **|[[De Iiaria\|de Iiaria]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*You know a lot about war, dear man. Of course, that’s what you’re paid for, isn't it!*”
-\-Cynder to Baon.[3]
+>“*Sabe usted mucho sobre la guerra, buen hombre. Aunque claro, por eso se le paga, ¿verdad? *”
+>\- Cynder a Baon.[3]
 
+**Baon** es un soldado de [[Iiaria]] en el Lado Oscuro de [[Taldain]].
 
-**Baon** is a soldier from [[Iiaria\|Iiaria]] on the [[Darkside\|Darkside]] of [[Taldain\|Taldain]].
+## Apariencia y personalidad
 
-## Contents
+Baon es alto y musculoso, con hombros anchos. Tiene el pelo corto y oscuro y la piel morena, y lleva perilla.[4][5] Suele vestir un largo guardapolvo blanco sobre pantalones caqui, una camisa azul o gris y un chaleco azul con adornos dorados en el cuello. Suele llevar al menos dos pistoleras, a menudo bajo el brazo o a ambos lados de la cintura.[6]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Es perspicaz, habla con elocuencia y, en ocasiones, hace gala de un ingenio sarcástico.[5] También es pragmático y directo.[4]
 
-3. [[#Crisis in the Diem]] 
-3. [[#Search for Hoid]] 
+- Imágenes de Baon
 
+- ![[attachments/105px-WS_-_Baon.jpg]] 
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+de Botanicaxu Retrato
 
+- ![[attachments/80px-White_Sand_v1_Cover_Art.jpg]] 
 
-## Appearance and Personality
-Baon is tall and muscular, with broad shoulders. He has short, dark hair and dark skin, and wears a goatee. He typically wears a long white duster over khaki pants, a blue or gray shirt with a blue vest that has gold ornamentation at the collar. He typically has at least two holsters, often either underarm or on each side of his waist.
-He is perceptive, speaks eloquently, and sometimes displays a sardonic wit. He is also pragmatic and blunt.
+de Julius Gopez En la portada de *[[Arena Blanca\|Arena Blanca volúmen 1]]*
 
+- ![[attachments/77px-White_Sand_v2_Cover_Art.jpg]] 
 
-Images of Baon
+de Julius Gopez  En la portada de *[[Arena Blanca\|Arena Blanca volúmen 2]]*
 
+## Atributos y habilidades
 
+Baon tiene la habilidad de [[Saltamundos\|saltar mundos]],[7] así como la capacidad de usar la [[Maestría de la arena\|maestría de la arena]].[8]
 
- Portrait
-			
+Es un hábil soldado y tirador, y suele llevar armas de fuego. Temiendo que el uso de gafas de sol lo pusiera en desventaja en una pelea, Baon dejó de usarlas una vez que su grupo comenzó a cruzar el [[Kerla]], para obligarse a adaptarse al brillo del sol.[9] Es muy perceptivo y hábil leyendo el lenguaje corporal.[3]
 
+Se ha entrenado en muchas disciplinas y es un marino dotado.[10]
 
+## Historia
 
+### Crisis en el Diem
 
- On the *[[White Sand\|White Sand Volume 1]]* cover
-			
+Baon fue enviado por [[Skathan]] a [[Lado Diurno]] para investigar si los [[Diem\|maestros de la arena]] suponían una amenaza para la Dinastía.[11] La duquesa [[Khrissalla]] contrató a Baon para que la custodiara en su viaje al Lado Diurno para encontrar a los [[Maestría de la arena\|magos de la arena]] que buscaba el príncipe [[Gevalden]].[5] Baon emprendió el viaje a Lado Diurno con ambos propósitos igualmente en mente y no los consideró mutuamente excluyentes.[11]
 
+Cuando el capitán [[Deral]] y su lugarteniente intentaron vender su grupo a una patrulla fronteriza [[Dinastía\|Dinástica]], Baon los mató a ambos para asegurarse de que escapaban y no se ponía en peligro ninguna de las misiones.[11] Tomó las pistolas de Deral para sí mismo pensando que nadie se daría cuenta de lo que eran.[2]
 
+Antes de atracar en [[Dosha-Har'Ken]], Baon se percata de la conducta poco profesional de la escolta militar de Khrissalla, [[Flennid]] y [[Torth]], y advierte a Khriss de que causarán problemas. Mientras está en Dosha-Har'Ken, cubre la retirada de su grupo de un enfurecido [[A'kar]] cuando el profesor [[Cynder]] intenta usar la lengua sagrada [[Kerzta\|kerztiana]] para pedir información.[5] Mientras pasa por las afueras de [[Esh'Ker'Losh]], identifica con precisión un [[Zinkall\|zinkall]] como una pistola de dardos neumática basándose en la observación.[9]
 
+>“*Sí, pero son una desventaja de la que prefiero distanciarme tan pronto como pueda.*”
+>\- Baon a Khriss, sobre por qué renuncia a las gafas de sol en el Kerla[9]
 
- On the *[[White Sand\|White Sand Volume 2]]* cover
-			
+Después de que Flennid matara a su guía, [[Daazk]], y huyera con Torth y las provisiones de agua y comida del grupo, Baon y Cynder encuentran a [[Kenton]] inconsciente en una de las tiendas del Diem en la base del monte [[KraeDa]]. Baon observó que le hablaba en dinástico mientras estaba semilúcido, y comprobó que le entendían. A instancias de Baon, Kenton les mostró cómo obtener agua de las [[Parra dorim\|parras dorim]]. Kenton accedió entonces a guiar a Baon y a sus compañeros hasta [[Kezare]], la capital de [[Lossand]].[3] Cuando su grupo fue atacado por [[DaiKeen\|sacerdotes-guerreros]] kerztianos, Baon utilizó una de sus pistolas para matar a dos de los guerreros y ahuyentar al resto. Cuando llegaron a Kezare, el grupo se separó de Kenton, que se fue al [[Diem]].[6]
 
+Siguieron a [[N'Teese]], la guía que Kenton contrató, a través del [[Río Ry'DoAli\|Ry'do Ali]] y se dirigieron al barrio oscurense, [[Lonzare]]. N'Teese, por una tarifa de diez [[Lak\|laks]], llevó al grupo a reunirse con [[Loaten]]. Baon intentó unirse a Khriss en su encuentro con el hombre, pero los guardias de la puerta no le dejaron pasar. Khriss le dijo que estaba bien y entró. Cuando Khriss salía del despacho, Baon vislumbró a Loaten a través de la puerta y lo reconoció por lo que era, un traidor a la Dinastía. Inmediatamente sacó su pistola e hizo ademán de atacarle, Khriss le calmó y el grupo se apresuró a salir.[12]
 
-## Attributes and Abilities
-Baon has the ability to [[Worldhop\|worldhop]], as well as the ability to use [[Sand mastery\|sand mastery]].
-He is a skilled soldier and marksman, and usually carries firearms. Fearing that relying on sunglasses would put him at a disadvantage in a fight, Baon stopped wearing his spectacles once their party started crossing the [[Kerla\|Kerla]], to force himself to adjust the sun's brightness. He is very perceptive and skilled at reading body language.
-He has been trained in many disciplines and is a gifted sailor.
+Baon acompañó a Khriss en su intento de reunirse con los [[Taishin]] en busca de información sobre los Magos de Arena. Tras ser bloqueados por todos los demás Taishin, fueron al Diem, donde encontraron al nuevo [[Taishin\|Lord Mastrell]] en funciones, Kenton, y a los Magos de Arena que Khrissalla estaba buscando.[13] Baon siguió a Khriss hasta las habitaciones de los mastrell en el tercer piso del Diem y conoció a [[Aarik]] antes de quedar atrapado por una escalera rota y tener que ser bajado al suelo por arena dominada.[14]
 
-## History
-### Crisis in the Diem
-Baon was sent by [[Skathan\|Skathan]] to [[Dayside\|Dayside]] to investigate whether the [[Diem\|sand masters]] posed a threat to the Dynasty. Duchess [[Khrissalla\|Khrissalla]] hired Baon to guard her on her trip to Dayside to find the [[Sand mastery\|Sand Mages]] that Prince [[Gevalden\|Gevalden]] was looking for. Baon went on the journey to Dayside with both of these purposes equally in mind and did not consider them mutually exclusive.
-When Captain [[Deral\|Deral]] and his lieutenant attempted to sell their party to a [[Dynastic\|Dynastic]] border patrol, Baon killed both of them to ensure that they escaped and neither mission was jeopardized. He took Deral's pistols for himself thinking that no one would notice them for what they were.
-Before docking at [[Dosha-Har'Ken\|Dosha-Har'Ken]], Baon noticed the unprofessional conduct of Khrissalla's military escort, [[Flennid\|Flennid]] and [[Torth\|Torth]], and warns Khriss that they will cause problems. While in Dosha-Har'Ken, he covers their party's retreat from an angered [[A'kar\|A'kar]] when Professor [[Cynder\|Cynder]] tries using the [[Kerztian\|Kerztian]] holy language to ask for information. While passing the outskirts of [[Esh'Ker'Losh\|Esh'Ker'Losh]], he accurately identifies a [[Zinkall\|zinkall]] as a pneumatic dart gun based on observation.
+Baon acompañó a Khriss cuando interceptó a Kenton en su encuentro con [[Taishin\|lord artesano]] [[Rite]] en el Estudio Central.[14] Volvieron entonces para reunirse de nuevo con la [[Jueza suprema\|jueza suprema]] en nombre del Diem mientras Kenton viajaba a la [[Arena profunda\|arena profunda]]. [[Heelis]] aconseja que se reúnan con [[Nilto]] para ayudar a reparar la reputación del Diem con la gente común. Estaba presente cuando Nilto devolvió la pistola y el anillo del príncipe Gevalden a la duquesa Khrissalla. Cuando regresan a Lonzare, le aconseja que no entregue el arma al profesor Cynder.[15]
 
->“*Yes, but they are a disadvantage I'd distance myself from as soon as possible.*”
-\-Baon to Khriss, on why he forgoes sunglasses in the Kerla[9]
+[[Jon Acron]] acudió a Khriss para expresar su preocupación acerca de la fiabilidad de Baon, citando inconsistencias en la versión de Baon de los acontecimientos que rodearon la muerte del capitán Deral y su teniente, pero Khriss señala que la información no es concluyente.[15] Después de que Kenton regresara de sus viajes, se reúne con Baon y Khriss en su nuevo alojamiento en Lonzare.[16] Mientras partían juntos para regresar al Diem y buscar el dinero del tributo desaparecido, el grupo fue atacado por otro grupo de asesinos kerztianos. Baon reaccionó rápidamente, sacando a su grupo del peligro. Intentó desenfundar sus pistolas y unirse a la lucha, pero un asesino se fijó en él y le propinó una patada que lo tiró al suelo. Kenton utilizó su arena para recoger las pistolas de Baon de donde habían caído y las utilizó contra sus oponentes. Baon se recuperó a tiempo para matar a su agresor atravesándole el corazón con su cuchillo secundario. Tras la pelea, Khriss y Baon se dirigen al Diem para ayudar a Kenton a buscar el dinero del tributo desaparecido.[17]
 
-After Flennid killed their guide, [[Daazk\|Daazk]], and fled with Torth and the group's provisions of water and food, Baon and Cynder find [[Kenton\|Kenton]] unconcious in one of the Diem's tents at the based of Mount [[KraeDa\|KraeDa]]. Baon noted that Kenton spoke to him in Dynastic while semi-lucid, and verified that he was being understood. At Baon's prodding Kenton showed them how to get water from the [[Dorim vine\|dorim vines]]. Kenton then agreed to guide Baon and his companions to [[Kezare\|Kezare]], the capital of [[Lossand\|Lossand]]. When their group was attacked by Kerztian [[DaiKeen\|warrior-priests]], Baon used one of his pistols to kill two of the warriors and scare the rest of them away. When they arrived in Kezare the group parted ways with Kenton, who went to the [[Diem\|Diem]].
-They followed [[N'Teese\|N'Teese]], the guide Kenton arranged, across the [[Ry'Do Ali River\|Ry'do Ali]] and headed for the Darksider quarter, [[Lonzare\|Lonzare]]. N'Teese, for a ten [[Lak\|lak]] fee, brought the group to meet with [[Loaten\|Loaten]]. Baon tried to join Khriss in her meeting with the man, but the guards at the door would not let him through. Khriss told him that it was fine and entered. When Khriss was leaving the office, Baon caught a glimpse of Loaten through the door and recognized him for who he was, a traitor to the Dynasty. He immediately pulled out his pistol and made to attack him, Khriss calmed him down, and the group made a hasty exit.
-Baon accompanied Khriss as she attempted to meet with the [[Taishin\|Taishin]], searching for information on the Sand Mages. After being stonewalled by all of the other Taishin, they went to the Diem where they found the new acting [[/wiki/Taishin#The Lord Mastrell]], Kenton, and the Sand Mages Khrissalla was looking for. Baon followed Khriss to the Mastrell's suite on the third floor of the Diem and met [[Aarik\|Aarik]] before being stranded by a broken ladder and having to be lowerd to the ground by mastered sand.
-Baon accompanied Khriss when she intercepted Kenton at his meeting with [[/wiki/Taishin#The Lord Artisan]] [[Rite\|Rite]] at the Central Studio. They then returned to meet with the [[Lady Judge\|Lady Judge]] again on the Diem's behalf while Kenton was trvelling to the [[Deep sand\|deep sands]]. High Judge [[Heelis\|Heelis]] advises they meet with [[Nilto\|Nilto]] to help repair the Diem's reputation with the common people. He was present when Nilto returned Prince Gevalden's pistol and signet ring to Duchess Khrissalla. As they return to Lonzare, he advises her not to give the weapon into the care of Professor Cynder.
-[[Jon Acron\|Jon Acron]] came to Khriss to express concerns about Baon's trustworthiness, citing inconsistencies in Baon's version of the events surrounding the death of Captain Deral and his lieutenant, but Khriss notes that the information is inconclusive. After Kenton returned from his travels, he meets with Baon and Khriss at their new accomodations in Lonzare. While they were leaving together to return to the Diem and look for the missing tribute money, the group was attacked by another group of Kerztian assassins. Baon reacted quickly, pulling his charge out of harm's way. He tried to draw his pistols and join the fight, but an assassin noticed him and kicked him, knocking him to the ground. Kenton used his sand to pick up Baon's pistols from where they had fallen and used them against his opponents. Baon recovered in time to kill his assailant by stabbing him through his heart with his side knife. After the fight Khriss and Baon go to the Diem to help Kenton search for the missing tribute money.
+>“*Algún día, duquesa, tendrá que aprender a juzgar a la gente, no las caras o los títulos.*”
+>\- Baon a Khriss.[14]
 
->“*Someday, Duchess, you will need to learn how to judge people, and not faces or titles*”
-\-Baon to Khriss.[14]
+De vuelta en Lonzare Baon observa como Khriss realiza experimentos con arena blanca en su dormitorio convertido en laboratorio, también aprovecha para observar la arena a través del microscopio y ver la demostración de la emisión de luz de la arena, que Khriss cree que representa todos los colores de las [[Marcas estelares\|marcas estelares]]. Khriss y Baon hablaron entonces de los poderes de Skathan, y Baon admite que Skathan tenía el mismo aspecto cuando abandonó Iiaria que veinte años antes, cuando Baon era un niño. Después la acompañó a la fiesta de [[Taishin\|lord almirante]] [[Delius]] y luego se retira a la tienda de los sirvientes para esperarla.[17] Después de la fiesta, mientras Kenton investiga un disturbio en un lugar de trabajo de la [[Diario de Khrissalla\|Compañía de Albañiles]], Baon prepara sus pistolas y se dispone a defender a Khriss en caso de que el disturbio sea otra emboscada.[2]
 
-Back in Lonzare Baon watches as Khriss conducts experiments on white sand in her bedroom-turned-laboratory, he also takes the opportunity to observe the sand through the microscope and watch the demonstration of light emmission from sand, that Khriss believes to represent all of the colors of [[Starmarks\|starmarks]]. Khriss and Baon then discussed Skathan's powers, and Baon admits that Skathan looked the same when he left Iiaria as he did twenty years earlier when Baon was a child. Afterward he accompanied her to [[/wiki/Taishin#The Lord Admiral]] [[Delius\|Delius']] party and then retires to the servants tent to wait for her. After the party, while Kenton is investigating a disturbance at a worksite of the [[/wiki/Khrissalla%27s Journal#Lossand Professions]], Baon readies his pistols and prepares to defend Khriss should the disturbance be another ambush.
-The next day, while he was cleaning his pistols, Khriss offered to make more gunpowder since Baon was running out of charges, if they could procure some saltpeter. Khriss then noticed that his pistols were, specifically, [[Elis\|Elisian]] officer's pistols and she confronted Baon about the incident with Deral. Baon admitted to having killed the captain and his lieutenant, then admitted to having been sent to Elis by the Dynasty. They were interrupted by the return of Professors Acron and Cynder, who dropped the newly bought saltpeter. Without saying what his mission was, Baon took his pistols and left. Soon after his departure Khriss began to miss his company, assistance, and advice; she regretted his hasty departure, without a chance to explain himself.
-Later, Khriss confronted Nilto at the docks by loudly calling to him by his true name, Gevin. Acron, revealing himself as an assassin sent by Skathan to find and kill the missing prince, pulled out a pistol and moved to shoot Gevin. Baon reappeared then, and pushed a crate of fruit down onto Acron from atop a tall stack of crates, knocking the man to the ground. While he was talking to Khriss, Acron recovered and, still on the ground, fired at Baon, grazing him on his arm.
-After Acron's apparant death, Baon explained to Khriss that while he was indeed an agent of the Dynasty, his mission did not conflict with his obligation to guard Khriss, and so he was able to fulfill both of them. He explained that his mission to investigate the threat the sand masters posed to the Dynasty was complete, since he could report that the sand required the sun to be charged and would not work on Darkside. Khriss asked him to retake his position as her guard and he agreed. Later, at the Diem, Baon explained the he killed Deral, who was a traitor and planned to turn their party over to a Dynasty border patrol, because it would jeopardize both Khrissalla's mission and his own.
-Baon traveled with Khriss and Kenton to [[Lraezare\|Lraezare]] when they were chasing [[/wiki/Taishin#The Lord Merchant]] [[Vey\|Vey]] with Delius' assistance. When they were attacked by assassins on their journey back to Kezare, Baon was locked below decks with Ais, and was unable to join the fight. After Aarik intervened, joining the fight with ferocity and skill, Baon expressed surprise that the man was hiding such skill. He helped Ais return the bodies of the assassins to their boat, which their ship towed back to Kezare.
+Al día siguiente, mientras limpiaba sus pistolas, Khriss se ofreció a hacer más pólvora ya que Baon se estaba quedando sin cargas, si podían conseguir algo de salitre. Khriss se dio cuenta entonces de que sus pistolas eran, concretamente, pistolas de oficial [[Elis\|elisano]] y se enfrentó a Baon por el incidente con Deral. Baon admitió haber matado al capitán y a su teniente, y luego admitió haber sido enviado a Elis por la Dinastía. Fueron interrumpidos por el regreso de los profesores Acron y Cynder, que dejaron caer el salitre recién comprado. Sin decir cuál era su misión, Baon cogió sus pistolas y se marchó.[2] Poco después de su partida, Khriss empezó a echar de menos su compañía, su ayuda y sus consejos; lamentó su precipitada marcha, sin oportunidad de explicarse.[18]
 
->“*Merely surprised, Duchess. Merely surprised.*”
-\-Baon, after mastering sand for the first time.[8]
+Más tarde, Khriss se enfrentó a Nilto en los muelles llamándole en voz alta por su verdadero nombre, Gevin. Acron, que se reveló como un asesino enviado por Skathan para encontrar y matar al príncipe desaparecido, sacó una pistola y se dispuso a disparar a Gevin. Baon reapareció entonces y empujó una caja de fruta sobre Acron desde lo alto de una pila de cajas, tirando al hombre al suelo. Mientras hablaba con Khriss, Acron se recuperó y, aún en el suelo, disparó a Baon, rozándole en el brazo.[11]
 
-The group went to the [[Tower (Taldain)\|Tower]] to search for the missing [[Lord General\|Lord General]], [[Raagent\|Raagent]]. They found Raagent's corpse in the Tower's cellar, where he had been tortured to death by [[Sharezan\|Sharezan]]. On the way back to the Diem Baon theorized to Kenton that it was suspicious that one of his strongest supporters was murdered the day before the Taishin were to vote on the fate of the Diem. Kenton responded that he didn't think the Kerztians would do such a thing; but Baon maintained that if whoever was sending the assassins was really trying to disband the Diem, then killing a Taisha or one of Kenton's protectors would accomplish their goal as well. The next day he, together with Khriss, watched Kenton's duel with [[Drile\|Drile]] at the Diem. When Khriss was distraught about how Kenton was being dominated by Drile, Baon told her that she must not interfere as Kenton chose this fight with bravery and she must not rob him of his sacrifice for his people. Baon was also present for the Taishin vote on reversing the descision to disband the Diem, since it was held immediately after the duel.
-Two weeks later Baon, Khriss, and Cynder set sail for Elis, taking a few sand masters and three barrels of [[Investiture\|Invested]] sand with them. During the journey, at Khriss' prodding, an unnamed [[/wiki/Khrissalla%27s Journal#Sand Masters]] administers the test for sand mastery to Baon. To everybody's surprise, he succeeds with a massive release of power.
+Tras la aparente muerte de Acron, Baon explicó a Khriss que, aunque en realidad era un agente de la Dinastía, su misión no entraba en conflicto con su obligación de custodiar a Khriss, por lo que podía cumplir ambas. Explicó que su misión de investigar la amenaza que los maestros de la arena suponían para la Dinastía estaba completa, ya que podía informar de que la arena requería el sol para cargarse y no funcionaría en el Lado Oscuro. Khriss le pidió que retomara su puesto como su guardia y él aceptó. Más tarde, en el Diem, Baon le explicó que había matado a Deral, que era un traidor y planeaba entregar a su grupo a una patrulla fronteriza de la Dinastía, porque pondría en peligro tanto la misión de Khrissalla como la suya propia.[11]
 
-### Search for Hoid
-Baon joined the [[Seventeenth Shard\|Seventeenth Shard]] sometime after the preceding events. **Blunt** was the nickname [[Ishikk\|Ishikk]] assigned him when he was hunting for [[Hoid\|Hoid]] at the [[Purelake\|Purelake]] on [[Roshar\|Roshar]] with other members of the Seventeenth Shard. He was described as tall and broad-shouldered, but lean and muscled, with hair that was short and dark. Ishikk believed that the name he provided, **Vao**, was a false name. Baon was accompanied by [[Galladon\|Galladon]] and [[Demoux\|Demoux]]. Baon wondered if there was something to the abilities that the Purelakers ascribed to their fish, but Galladon thought he had a tendency to believe in superstition. Baon also spoke [[Selan\|Selan]] well.
-By 1175, the group had given up on finding Hoid and had left Roshar. Within the same year, the three returned to Roshar and traveled to [[Iri\|Iri]] shortly before the Fifth Journey. They collected a letter from Hoid, and the three decided to leave the planet again.
+Baon viajó con Khriss y Kenton a [[Lraezare]] cuando perseguían a [[Taishin\|lord mercader]] [[Vey]] con la ayuda de Delius.[19] Cuando fueron atacados por asesinos en su viaje de regreso a Kezare, Baon estaba encerrado bajo cubierta con Ais, y no pudo unirse a la lucha. Tras la intervención de Aarik, que se unió a la lucha con ferocidad y destreza, Baon se mostró sorprendido de que el hombre ocultara tal habilidad. Ayudó a Ais a devolver los cuerpos de los asesinos a su bote, que su barco remolcó de vuelta a Kezare.[10]
 
-## Trivia
-Long before the concept of the [[Cosmere\|cosmere]] was developed, Baon appeared as *Doram* in the first story Brandon ever wrote.
-Baon was previously called *Bowen* before the linguistics of Taldain were worked out.
-Brandon once said that Baon was not [[Investiture\|Invested]]. It is unclear whether this has changed, or if being able to master sand does not count as being Invested.
+>“*Solo sorprendido, duquesa. Solo sorprendido.*”
+>\- Baon, tras emplear la maestría de la arena por primera vez.[8]
 
+El grupo fue a la [[Torre (Taldain)\|Torre]] para buscar al desaparecido [[Lord general\|lord general]], [[Raagent]]. Encontraron el cadáver de Raagent en el sótano de la Torre, donde había sido torturado hasta la muerte por [[Sharezan]].[10] De regreso al Diem, Baon le comentó a Kenton que era sospechoso que uno de sus más firmes partidarios fuera asesinado el día antes de que los Taishin votaran sobre el destino del Diem. Kenton respondió que no creía que los kerztianos hicieran tal cosa; pero Baon sostuvo que si quienquiera que enviara a los asesinos estaba realmente tratando de disolver el Diem, entonces matar a un Taisha o a uno de los protectores de Kenton también lograría su objetivo.[20] Al día siguiente, junto con Khriss, presenció el duelo de Kenton con [[Drile]] en el Diem. Cuando Khriss estaba angustiada por cómo Kenton estaba siendo dominado por Drile, Baon le dijo que no debía interferir ya que Kenton eligió esta lucha con valentía y ella no debía robarle su sacrificio por su pueblo.[20] Baon también estuvo presente en la votación de los Taishin para revocar la decisión de disolver el Diem, ya que se celebró inmediatamente después del duelo.[1]
 
-https://coppermind.net/wiki/Baon
+Dos semanas después, Baon, Khriss y Cynder zarpan hacia Elis, llevando consigo a unos cuantos maestros de la arena y tres barriles de arena [[Investidura\|Investida]]. Durante el viaje, a instancias de Khriss, un anónimo [[Diario de Khrissalla\|lestrell]] administra la prueba de maestría de la arena a Baon. Para sorpresa de todos, tiene éxito con una liberación masiva de poder.[8]
+
+### Buscando a Hoid
+
+Baon se unió a la [[Decimoséptima Esquirla]] algún tiempo después de los acontecimientos anteriores.[21] **Brusco** era el apodo que [[Ishikk]] le asignó cuando estaba cazando a [[Hoid]] en el [[Lagopuro]] de [[Roshar]] con otros miembros de la [[Decimoséptima Esquirla]].[4][22] Se le describía como alto y ancho de hombros, pero delgado y musculoso, con el pelo corto y oscuro. Ishikk creía que el nombre que le había dado, **Vao**, era falso. Baon iba acompañado por [[Galladon]] y [[Demoux]].[7][23][24] Baon se preguntaba si había algo de cierto en las habilidades que los nativos de Lagopuro atribuían a sus peces, pero Galladon pensaba que él tenía tendencia a creer en supersticiones. Baon también hablaba bien el [[Sela Tales\|selano]].[4]
+
+## Curiosidades
+
+- Mucho antes de que se desarrollara el concepto del [[Cosmere]], Baon apareció como *Doram* en la primera historia que escribió Brandon.[25]
+
+- Baon se llamaba *Bowen* antes de que se resolviera la lingüística de Taldain.[22]
+
+- Brandon dijo una vez que Baon no estaba [[Investidura\|Investido]].[21] No está claro si esto ha cambiado, o si ser capaz de dominar la arena no cuenta como estar Investido.

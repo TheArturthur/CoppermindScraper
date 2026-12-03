@@ -1,18 +1,18 @@
-|**Hid**|
+---
+url: "https://es.coppermind.net/wiki/Hid"
+---
+|**Hid **||
 |-|-|
-|**Profession**|Guardsman|
-|**Groups**|[[Kholinar Wall Guard\|Kholinar Wall Guard]]|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Guardia|
+|**Grupo **|[[Guardia de la Muralla de Kholinar]]🐱︎|
+|**Residencia **|[[Kholinar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Hid** is a member of the [[Kholinar Wall Guard\|Kholinar Wall Guard]] on [[Roshar\|Roshar]]. He is a member of [[Noro\|Noro's]] squad, Platoon Seven, Squad Two.
+**Hid** es un miembro de la [[Guardia de la Muralla de Kholinar]] en [[Roshar]]. Es miembro de la escuadra de [[Noro]], Pelotón Siete, Escuadrón Dos.[1]
 
-## History
-Hid met Kaladin as a member of Noro's squad during the [[Siege of Kholinar\|Siege of Kholinar]]. He was present during the [[Fused\|Fused]] raids on the city wall, and was admonished by Noro to stay in formation with his shield during the attacks.  Hid was presumably present with the rest of the squad when Kaladin revealed his ability to draw in [[Stormlight\|Stormlight]] and when Highmarshal [[Azure\|Azure]] revealed how she supplied food for the army. It is not known if Hid was one of the few members of the Wall Guard that survived the battle at [[Kholinar Palace\|Kholinar Palace]].
+## Historia
 
-
-
-https://coppermind.net/wiki/Hid
+Hid conoció a Kaladin como miembro del escuadrón de Noro durante el [[Asedio a Kholinar\|asedio a Kholinar]]. Estuvo presente durante las incursiones de [[Fusionado\|Fusionados]] en la muralla de la ciudad y fue amonestado por Noro para que permaneciese en formación con su escudo durante los ataques.[1]  Es de suponer que Hid estaba presente con el resto del escuadrón cuando Kaladin reveló su habilidad para absorber [[Luz tormentosa\|luz tormentosa]] y cuando la alta mariscal [[Celeste]] reveló cómo suministraba alimentos al ejército.[2][3] Se desconoce si Hid fue uno de los pocos miembros de la Guardia de la Muralla que sobrevivió a la batalla en el [[Palacio de Kholinar]].

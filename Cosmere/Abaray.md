@@ -1,14 +1,14 @@
-|**Abaray**|
+---
+url: "https://es.coppermind.net/wiki/Abaray"
+---
+|**Abaray **||
 |-|-|
-|**Abilities**|[[Fused\|Fused]]|
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Fusionado]]|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[The Stormlight Archive]]*|
 
-**Abaray** is a [[Singer\|singer]] that lives on [[Roshar\|Roshar]] and is a member of the [[Fused\|Fused]].
-Millenia ago, Abaray was made into one of the Fused by [[Odium\|Odium]]. Like all Fused, he was granted access to the [[Surge\|Surges]] and [[Voidlight\|Voidlight]], as well as the ability to be reborn in the bodies of other singers. He fought in the [[Desolation\|Desolations]] against humankind, returning to [[Braize\|Braize]] with the other Fused at the end of each Desolation. As of the [[True Desolation\|True Desolation]], Abaray accompanied Odium's army in its invasion of [[Thaylen City\|Thaylen City]] and participated in the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. During the battle he provided Highlord [[Meridas Amaram\|Meridas Amaram]] with a small, uncut amethyst to use as a housing for the [[Unmade\|Unmade]] [[Yelig-nar\|Yelig-nar]].
+**Abaray** es un [[Cantor\|cantor]] que vive en [[Roshar]] y es miembro de los [[Fusionado\|Fusionados]].[1]
 
-
-
-https://coppermind.net/wiki/Abaray
+Hace milenios, [[Odium]] convirtió a Abaray en uno de los Fusionados.[1] Como todos los Fusionados, se le concedió acceso a las [[Potencias\|potencias]] y a la [[Luz del vacío\|luz del vacío]], así como la capacidad de renacer en los cuerpos de otros cantores. Luchó en las [[Desolación\|Desolaciones]] contra la humanidad, retornando a [[Braize]] con los otros Fusionados al final de cada una. A partir de la [[Verdadera Desolación]], Abaray acompañó al ejército de Odium en su invasión de la [[Ciudad Thaylen]] y participó en la [[Batalla de la Explanada Thayleña]]. Durante la batalla, proporcionó al brillante señor [[Meridas Amaram]] una pequeña amatista en bruto para que fuera alojamiento del [[Deshecho]] [[Yelig-Nar]].[1]

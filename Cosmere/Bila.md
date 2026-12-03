@@ -1,91 +1,82 @@
-|**Bila**|
+---
+url: "https://es.coppermind.net/wiki/Bila"
+---
+|**Bila **||
 |-|-|
-|**Spouse**|[[Thude\|Thude]]|
-|**Groups**|[[Council of Five\|Council of Five]]|
-|**Species**|[[Singer\|Singer]]|
-|**Nationality**|[[Listener\|Listener]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Familia **||
+|**Cónyuge **|[[Thude]]|
+|**Grupo **|[[Consejo de los Cinco]]🐱︎|
+|**Especie **|[[Cantor]]|
+|**Nacionalidad **|[[Oyente]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*Who cares? If the gods would help us kill those armies out there, then I'd swear to them right now.*”
-\-Bila to Eshonai[1]
+>“*¿A quién le importa? Si los dioses nos ayudaran a matar a esos ejércitos de ahí fuera, les juraría fidelidad ahora mismo. *”
+>\- Bila a Eshonai[1]
 
+**Bila** es una [[Oyente\|oyente]] en [[Roshar]]. Es la pareja en forma carnal de [[Thude]] durante dos semanas y más tarde forma parte de una pareja de guerra con él bajo el mando de [[Eshonai]], en su división personal.[1][2] Bila también es miembro del [[Consejo de los Cinco]],[3] y fue en misión a Narak durante la [[Segunda batalla de Narak]].[4] Esta misión condujo a la fundación de un estado oyente reconocido tanto por [[Odium]] como por la [[Coalición de monarcas\|coalición de monarcas]].[5]
 
-**Bila** is a [[Listener\|listener]] on [[Roshar\|Roshar]]. She is [[Thude\|Thude's]] mate for two weeks and is later part of a warpair with him under the command of [[Eshonai\|Eshonai]], in her personal division. Bila is also a member of the [[Council of Five\|Council of Five]], and went on a mission to Narak during the [[Second Battle of Narak\|Second Battle of Narak]]. This mission led to the foundation of a listener state recognized by both [[Odium\|Odium]] and the [[Coalition of monarchs\|Coalition of monarchs]].
-Bila often mocks Thude’s coat. After six years of war with the Alethi, Bila hates humans. She also hates Odium for having caused so much death.
+Bila se burla a menudo del gabán de Thude.[6] Tras seis años de guerra con los alezi, Bila odia a los humanos. También odia a Odium por haber causado tanta muerte.[3]
 
-## Contents
+## Historia
 
-1 History. [[#History]] 
+### Familia Primer Ritmo
 
-1. [[#First Rhythm Family]] 
-1. [[#War of Reckoning]] 
-1. [[#Journey to Narak]] 
+Bila nació en el seno de la familia [[Oyente\|Primer Ritmo]].[fn 1] Ella se relacionó con Eshonai y Thude desde una edad temprana. Durante el año 1166, Thude le pidió a Bila que adoptara la [[Forma carnal\|forma carnal]] con él, a lo que ella accedió. Pasaron las dos semanas siguientes en la forma, y aunque no tuvo hijos, sí creó un vínculo fuerte y duradero entre ellos.[7] Es probable que Bila perteneciera al primer grupo que adoptó la [[Forma de guerra\|forma de guerra]], o que lo hiciera poco después.
 
-1. [[#The Journey]] 
-1. [[#The Battle]] 
-1. [[#Freedom]] 
+>“*Voy a hacerlo un día de estos, Eshonai. Veré si Bila quiere venir conmigo. La vida tiene que ser algo más que trabajar los campos o cortar madera.*”
+>\- Thude a Eshonai al pedirle a Bila que tome la forma carnal con él[7]
 
+### Guerra de la Venganza
 
+Cuando comenzó la [[Guerra de la Venganza]], Bila, que ya había adoptado la forma de guerra anteriormente o la había adoptado (de nuevo) para este conflicto, se alistó para luchar. Lo hizo junto a Thude, que había sido su compañero tiempo atrás, y fue asignada a la división personal de Eshonai. Bila y Thude formaron una excelente pareja de guerra, y lucharon juntos durante toda la guerra. En algún momento, Thude sugirió a Eshonai que deberían enviar espías a los campos de guerra. Se ofreció voluntario, pero Eshonai no quiso que fuera, afirmando que era demasiado valioso por su experiencia. Después de esto, Bila se ofreció para ir, Thude se negó, diciendo a Bila que no podía imaginar perderla.[8]
 
+Tras seis años de lucha contra los humanos, Bila llegó a odiarlos, lamentando las muertes que la guerra había causado. Cuando Eshonai les mostró a ella y a Thude una gema, tallada según un diseño humano,[fn 2] con un tormentaspren en su interior, explicándoles que el spren podía dar lugar a una nueva forma, Bila se mostró escéptica, pero también declaró que no tenía ningún reparo en tomar formas de poder si le ayudaban en el campo de batalla. Bila y Eshonai discutieron sobre esto, casi llevando a Bila al punto de la insubordinación antes de que Thude interviniera ofreciendo comida.[1]
 
-2 Relationships. [[#Relationships]] 
+Más tarde, después de que Eshonai regresara de una alta tormenta, tras haber adoptado la nueva forma al permitir que un tormentaspren entrara en su gema corazón, eligió a doscientos soldados para que adoptaran también la forma. Sin embargo, por un raciocinio que ella misma desconocía, no eligió a miembros de su división personal. Quince días después, cuando reunió a los soldados oyentes y les dijo que adoptaran la forma tormenta, los soldados de su división personal, incluidos Bila y Thude, aceptaron. Sin embargo, Thude se acercó a Eshonai y le dijo que estaba preocupado y que lo que estaban haciendo no estaba bien. Ella lo puso a cargo de su división y le dijo que vigilara al grupo de oyentes que se había negado a aceptar la forma tormenta. Él aceptó y volvió al trabajo. Sin embargo, poco después, él y Bila, junto con el resto de su división, organizaron una fuga. Descendieron a los abismos y huyeron de Narak.[2] Poco antes de la siguiente alta tormenta, el grupo fue abordado por un pequeño grupo de abismoides, que ofrecieron su versión de una tregua y ayudaron a estos disidentes a salir de los abismos. Luego vagaron por las Llanuras durante un tiempo, evitando tanto a los humanos como a los Fusionados.[6] En un futuro cercano, tras su huida, Bila se convirtió en miembro de los Cinco.[3]
 
-2. [[#Thude]] 
-2. [[#Eshonai]] 
+Unos catorce meses después de su huida, algunos de los disidentes divisaron a otros cantores que se acercaban a su campamento. Una de estas, que resultó ser Venli, se acercó con el deseo de hablar con los Cinco. Thude fue el primero en hablar con ella y, aunque no confiaba en ella, le permitió ver a su madre y hablar con los ellos. Venli también trajo consigo un gran número de [[Alcanzadores\|spren Radiantes]]. Además, los Cinco permitieron que los otros cantores, incluidos cinco Fusionados que habían rechazado a Odium, se quedaran con ellos.[9]
 
+### Viaje a Narak
 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+#### El viaje
 
+Después de que varios de los suyos oyeran una voz, perteneciente a [[Piedra]], que les decía que buscaran el centro de las Llanuras Quebradas, los Cinco decidieron dirigirse allí. Con ellos, se llevaron a otros quince oyentes, varios abismoides y los Fusionados. Bila, al igual que el resto de los Cinco, designó a alguien como su sustituto en caso de no regresar. A medida que se acercaban a las mesetas centrales, algunos oyentes comenzaron a dudar de su misión, y los Cinco decidieron votar, preocupados de que Odium pudiera estar engañándolos. Bila estaba desconcertada por la insistencia de los otros en encontrar respuestas. A pesar de todo, los Cinco votaron unánimemente a favor de continuar. Tras llegar cerca de Narak, los Fusionados aceptaron la oferta de poder de Odium, que inconscientemente estaba dando a todos los Fusionados de la zona. Leshwi decidió que ellos debían quedarse atrás, en caso de que su presencia atrajera la atención de Odium, y los Cinco estuvieron de acuerdo.[10]
 
-## History
-### First Rhythm Family
-Bila was born into the [[/wiki/Listener#Families]] family. She became acquainted with both Eshonai and Thude from an early age. During the year 1166, Thude asked Bila to take [[Mateform\|mateform]] with him, to which she agreed. They spent the next two weeks in the form, and although it didn’t lead to any children, it did create a strong and lasting bond between them. It is likely that Bila was either a member of the first group that took [[Warform\|warform]], or took the form shortly after.
+Después de recorrer el último tramo, Venli se dio cuenta de que el sonido que había estado oyendo, relacionado con la voz que había hablado antes a varios oyentes, procedía de debajo de la meseta central, y creó un túnel hasta la fuente del sonido. Antes de bajar por el túnel, se decidió que los Cinco y Venli bajarían, mientras que el resto se quedaría atrás.[10] Al final del túnel había una caverna, en la que los Cinco encontraron un [[Pozo de Control\|gran lago de luz dorada]]. Mientras Venli contaba a los Cinco lo que sus spren decían sobre la [[Perpendicularidad\|perpendicularidad]], Bila impedía que Thude tocara el líquido. Antes de que pudieran decidir qué hacer a continuación, un guardia llegó corriendo por el túnel, diciéndoles que sus Fusionados habían sido descubiertos.[11]
 
->“*I’m going to do it one of these days, Eshonai. I’m going to see if Bila will go with me. Life is meant to be more then working the fields or chopping wood.*”
-\-Thude to Eshonai on asking Bila to take mateform with him[7]
+#### La batalla
 
-### War of Reckoning
-As the [[War of Reckoning\|War of Reckoning]] started, Bila, either having already taken warform previously or taking it (again) for this conflict, signed up to fight. She joined together with Thude, who had been her mate sometime before, and was assigned to Eshonai’s personal division. Bila and Thude formed an excellent warpair, and they fought together for the duration of the war. At some point, Thude suggested to Eshonai that they should try sending spies to the warcamps. He volunteered, but Eshonai didn’t want him to go, stating that he was to valuable because of his expertise. After this, Bila volunteered to go, Thude shut this offer down though, telling Bila that he couldn’t imagine losing her.
-After six years of fighting humans, Bila grew to hate them, lamenting the deaths the war had caused. When Eshonai showed her and Thude a gemstone, cut after human design, with a stormspren inside, explaining that the spren could lead to a new form, Bila appeared skeptical but also stated that she had no inhibitions against taking Forms of Power if they helped her on the battlefield. Bila and Eshonai argued about this, almost driving Bila to the point of insubordination before Thude intervened by offering food.
-Later, after Eshonai returned from a highstorm, having taken the new form by allowing a stormspren into her gemheart, she picked two hundred soldiers to take the form as well. However, for a reason she herself couldn’t quite place, she didn’t pick members of her personal division. Fifteen days later, when she gathered the listener soldiers and told them to take stormform, the soldiers in her personal division, including Bila and Thude, agreed. However, Thude did approach Eshonai, telling her that he was concerned, and that what they were doing wasn’t right. She put him in charge of her division and told him to Watch over the group of listeners who had refused to take stormform. He agreed and went back to work. A short while later however, he and Bila, along with the rest of their division, organised an escape. They climbed down into the chasms and fled from Narak. Shortly before the next Highstorm, the group was approached by a small group of chasmfiends, who offered their version of a truce and helped these dissenters out of the chasms. They then roamed around on the Plains for a while, avoiding both humans and Fused. At some point in the near future after their escape, Bila became a member of the Five.
-Roughly fourteen months after their escape, some of the dissenters spotted a number of other singers approaching their camp. One of these singers, who revealed herself to be Venli, stepped forward, wishing to speak with the Five. Thude was the first to speak to her, and, while not trusting her, allowed her to see her mother and talk to the Five. Venli also brought a great number of [[Reachers\|Radiant spren]] with her. Additionally, the Five allowed the other singers, including five Fused who had rejected Odium, to stay with them.
+Una vez descubiertos los Fusionados y los abismoides, los Cinco se apresuraron a subir por el túnel y, una vez en la superficie, sellaron el túnel que había creado Venli. Inmediatamente después de esto, el grupo fue descubierto por algunos Fusionados. Estos llevaron a los oyentes ante el comandante de las fuerzas de Odium en Narak, [[El]]. Este les hizo una oferta y una amenaza: Odium los destruiría una vez terminada la guerra, pero si ellos y sus abismoides lo ayudaban, Odium los dejaría impunes por su rebelión. Les dio tiempo para pensar y decidir qué opción tomar.[11] Los Cinco discutieron sobre la elección que debían hacer, y Bila se dio cuenta de que unirse a la batalla significaría ser utilizados como carne de cañón. Sin embargo, antes de que los Cinco llegaran a una conclusión clara, Venli ideó un astuto plan.[4]
 
-### Journey to Narak
-#### The Journey
-After several of their people heard a voice, belonging to the [[Stone\|Stone]], tell them to seek the center of the Shattered Plains, the Five decided to head to the center. With them, they took about fifteen other listeners, several chasmfiends and the Fused. Bila, like the rest of the Five, appointed someone as her replacement should he not return. As they neared the central plateaus, a few listeners began to doubt their mission, and the Five decided to vote, worried that Odium might be tricking them. Bila was baffled by the others’ insistence on finding answers. Regardless, the Five voted unanimously to continue. After arriving near Narak, the Fused accepted Odium’s offer of power, which he was subconsciously giving to every Fused in the area. Leshwi decided that the Fused should hold back, in case their presence would draw Odium’s eye, and the Five agreed.
-After they traveled the last bit, Venli realized that the sound that she had been hearing, which was linked to the voice that had spoken to several listeners earlier, came from underneath the central plateau, and she created a tunnel to the source of the sound. Before going down the tunnel, it was decided that the Five and Venli would go down, while the rest stayed back. At the end of the tunnel was a cavern, in which the Five found a [[Well of Control\|large pool of golden light]]. While Venli told the Five what her spren said about the [[Perpendicularity\|perpendicularity]], Bila stopped Thude from touching the liquid. Before they could decide what to do next, a guard came running down the tunnel, telling them that their Fused had been discovered.
+>“*Si nos unimos a esta batalla, nos usarán como carnaza en el centro de su asalto final. A nosotros y a los abismoides. Nos masacrarán.*”
+>\- Bila al resto de los Cinco[4]
 
-#### The Battle
-With the Fused and chasmfiends discovered, the Five rushed back up the tunnel, and once above ground, sealed up the tunnel Venli had created. Immediately after this, the group was spotted by a few Fused. These Fused carried the listeners to the Fused commander of Odium’s forces at Narak, [[El\|El]]. He gave them an offer and a threat, stating that Odium would destroy them after the war was over, but if they and their chasmfiends aided him, Odium would let them go unpunished for their rebellion against him. He gave them time to think and decide on which choice to make. The Five argued over what choice they should make, and Bila realised that joining the battle would mean being used as fodder. However. before the Five could come to a clear conclusion, Venli came up with a cunning plan.
+Su plan consistía en colaborar con las fuerzas humanas que defendían Narak. Los Cinco, de los que formaba parte Bila, enviaron a Venli a tratar con los alezi y, tras darse cuenta de que su plan no funcionaría, consiguió que los alezi aceptaran un nuevo plan.[12] Este nuevo plan consistía en firmar un tratado. Este entregaría las Llanuras Quebradas a los oyentes y daría a los alezi, que poco a poco estaban perdiendo Narak, una forma de mantener las Llanuras fuera del alcance de su enemigo y conservar algunos derechos, como la capacidad de seguir cultivando sus tierras.[5] A la mañana siguiente, los Cinco informaron a El de que (supuestamente) habían decidido aceptar su oferta, y se prepararon para la batalla. Los oyentes se subieron a sus abismoides y, actuando como segunda oleada, cargaron hacia la fortaleza humana.[13] Su ataque fue algo falso, ya que en realidad no intentaban matar a ningún humano, y del mismo modo, los humanos no intentaban matarlos a ellos. Se había acordado que los oyentes «obligarían» a los humanos a retirarse, durante lo cual los alezi entregarían discretamente a Venli el tratado firmado. Todo salió según lo planeado.[14]
 
->“*If we join this battle they’ll use us as fodder at the front of their final assault. Us and the chasmfiends. We’ll be slaughtered.*”
-\-Bila to the rest of the Five[4]
+#### Libertad
 
-Their plan involved working together with the human forces defending Narak. The Five, which Bila was a part of, sent Venli to treat with the Alethi, and, after realising that their plan would not work, she managed to get the Alethi to agree to a new plan. This new plan was to make a treaty. The treaty would give the Shattered Plains to the listeners and give the Alethi, who were slowly losing Narak, a way to keep the Plains out of the hands of their enemy and retain some rights, such as the ability to keep farming their lands. The next morning, the Five informed El that they had (supposedly) decided to take his offer, and they prepared for battle. The listeners climbed atop their chasmfiends and, acting as the second wave of forces, charged towards the human fortress. Their attack was somewhat fake, as they weren’t actually trying to kill any humans, and likewise, the humans weren’t really trying to kill them. It had been agreed upon that the listeners would ‘force’ the humans to retreat, during which the Alethi would discreetly give Venli the signed treaty. This went according to plan.
+Al terminar la batalla, Bila, al igual que los demás oyentes, se retiró y desmontó. El ordenó a los oyentes que se trasladaran a otra meseta y vigilaran la Puerta Jurada, para asegurarse de que los humanos no consiguieran recuperar Narak. Sin embargo, debido a la biología de los abismoides, que los deja cansados e incapaces de moverse, esto no pudo hacerse, y El les dijo que vigilaran la meseta desde donde se encontraban.[14]
 
-#### Freedom
-As the Battle ended, Bila, like the other listeners, retreated and dismounted. El commanded the listeners to move over to another plateau and guard the Oathgate, to make sure that the humans did not manage to take Narak back. Due to the chasmfiends’ biology, making them tired and incapable of moving, this couldn’t be done however, and El told them to watch the plateau from where they currently were.
+>“*¿Por qué la gente nunca puede dejarnos en paz y ya está?*”
+>\- Bila a Venli al ver llenarse la Perpendicularidad de Represalia[15]
 
->“*Why can’t anyone ever just leave us alone?*”
-\-Bila to Venli upon seeing Retribution’s perpendicularity fill[15]
+A la mañana siguiente, después de que el [[Duelo de campeones\|duelo de campeones]] hubiera comenzado, congelando efectivamente las fronteras, los oyentes se acercaron a El. Thude, un miembro de los Cinco, le mostró a El el tratado que habían hecho con la reina Jasnah de Alezkar el día anterior, pidiéndole formalmente a El que retirara sus fuerzas de las Llanuras Quebradas, que ahora estaban en posesión de los oyentes. El, obligado por la promesa de Odium e incapaz de arrebatar las Llanuras a los oyentes, aceptó y se retiró de inmediato. Con el establecimiento y reconocimiento de esta nación, Bila se convirtió en miembro del primer Consejo de los Cinco de la nueva nación oyente.[5] Al día siguiente, Bila se encontraba entre las personas que vieron cómo la Perpendicularidad de Odium, que se había vaciado, volvía a llenarse y se convertía en la Perpendicularidad de [[Represalia]].[15]
 
-The next morning, after the [[Contest of champions\|contest of champions]] had begun, effectively freezing borders, the listeners approached El. Thude, a member of the Five, showed El the treaty they had made with Queen Jasnah of Alethkar the day before, formally asking El to withdraw his forces from the Shattered Plains, which were now in listener possession. El, being bound by Odium’s promise and unable to take the Plains from the listeners, agreed and promptly withdrew. With the establishment and recognition of this nation, Bila became a member of the first Council of Five of the new listener nation. The next day, Bila was among the people who saw Odium’s perpendicularity, which had emptied, refill and turn into [[Retribution\|Retribution]]’s perpendicularity.
+## Relaciones
 
-## Relationships
 ### Thude
->“*I can’t lose you*”
-\-Thude to Bila[8]
 
-Bila and [[Thude\|Thude]] enjoy a close relationship because of the two week time period they spend together in [[Mateform\|mateform]]; after that, they also fight as a warpair while in [[Warform\|warform]]. The two also fled Narak together, and became members of the Five together. Additionally, the two were together when they travelled to Narak during the [[Second Battle of Narak\|Second Battle of Narak]]. It seems that Bila is the more careful one in their relationship, as she stops him from foolishly touching Odium’s perpendicularity.
+>“*No puedo perderte*”
+>\- Thude a Bila[8]
+
+Bila y [[Thude]] mantienen una estrecha relación debido al periodo de dos semanas que pasan juntos en [[Forma carnal\|forma carnal]]; después de eso, también luchan como pareja de guerra mientras están en [[Forma de guerra\|forma de guerra]].[1] También huyeron de Narak[2] y se convirtieron en miembros de los Cinco juntos.[3] Además, los dos estaban juntos cuando viajaron a Narak durante la [[Segunda batalla de Narak]].[4] Parece que Bila es la más cuidadosa en su relación, ya que le impide tocar tontamente la perpendicularidad de Odium.[10]
 
 ### Eshonai
-When [[Eshonai\|Eshonai]] shows Bila the captured stormspren, she notes that Bila does not care about her people's origins or the origin of the power this new form promises; she is focused only on the war with the Alethi. This frightens Eshonai, who knows there are others who think the same way, discounting the danger of the solution in the face of the immediate threat posed by the humans. After Eshonai demanded that every soldier take stormform, Bila agreed. However, before taking the form, Bila and a number of her friends fled Eshonai.
+
+Cuando [[Eshonai]] muestra a Bila el tormentaspren capturado, se da cuenta de que a Bila no le importan los orígenes de su pueblo ni el origen del poder que esta nueva forma promete; sólo está centrada en la guerra con los alezi. Esto asusta a Eshonai, que sabe que hay otros que piensan igual, descartando el peligro de la solución ante la amenaza inmediata que suponen los humanos.[1] Después de que Eshonai exigiera que todos los soldados adoptaran la forma tormenta, Bila accedió. Sin embargo, antes de adoptarla, Bila y varios de sus amigos huyeron de Eshonai.[2]
 
 ## Trivia
-In the alpha draft of Words of Radiance, Eshonai ended up surviving the Battle of Narak. The draft had a scene much like the one in Oathbringer where Venli goes to find her body, except it was Thude and Bila who found her, still alive. However, Brandon deleted that scene before it went to the beta read.
 
-
-https://coppermind.net/wiki/Bila
+- En el borrador alfa de Palabras Radiantes, Eshonai acabó sobreviviendo a la batalla de Narak. El borrador contenía una escena muy parecida a la de Juramentada, en la que Venli va a buscar su cuerpo, con la diferencia de que fueron Thude y Bila quienes la encontraron, aún con vida. Sin embargo, Brandon eliminó esa escena antes de que pasara a la lectura beta.[16]

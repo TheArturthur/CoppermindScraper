@@ -1,24 +1,26 @@
-|**Scrak**|
+---
+url: "https://es.coppermind.net/wiki/Scrak"
+---
+|**Scrak **||
 |-|-|
-|**Species**|[[Axehound\|Axehound]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Especie **|[[Sabueso-hacha]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*Blasted creature. Never would obey properly.*”
-\-Balat[1]
+>“*Maldita criatura, nunca obedece adecuadamente. *”
+>\- Balat[1]
 
+**Scrak** es una [[Sabueso-hacha\|sabueso-hacha]] en [[Roshar]] propiedad de [[Balat Davar]].[1]
 
-**Scrak** is an [[Axehound\|axehound]] on [[Roshar\|Roshar]] owned by [[Balat Davar\|Balat Davar]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-As an axehound, Scrak has six legs, an angular head, antennae, and a segmented hide. She belongs to one of the smaller, sleeker axehound breeds, although she still weighs nearly as much as a grown man.
-Scrak is loyal, playful, and mischievous. She trumpets when she sees her master and leans on him to get rubs behind her ear holes. She often plays around the sitting green at the [[House Davar\|Davar]] family manor, catching [[Songling\|songlings]] and rolling around with them before biting off their legs. She does tend to ignore Balat's commands on little things, such as failing to share her kills with him, but he does not get truly annoyed and sees her independent streak as a sign of intelligence.
+Scrak tiene un aspecto típico de sabueso-hacha, con seis patas, cabeza angulosa, antenas y piel segmentada.[1] Pertenece a una de las razas de sabuesos más pequeñas y estilizadas, aunque sigue pesando casi tanto como un hombre adulto.[1]
 
-## History
-It is not clear how Balat acquired Scrak, although he is known to have started breeding axehounds in his youth, presumably learning about it from his father [[Lin\|Lin]]. Although Balat sometimes exhibited cruelty towards animals (including axehounds), he was generally known to love the axehound pups that he bred.  Balat's attitude towards Scrak implied that he had owned her for a long time, likely since she was very young. 
-It is not known if Balat still had Scrak after the [[Ghostbloods\|Ghostbloods]] helped the Davar sons escape the strife in [[Jah Keved\|Jah Keved]] to meet up with [[Shallan\|Shallan]] in [[Urithiru\|Urithiru]].
+Scrak es leal, juguetona y traviesa. Trompetea cuando ve a su amo y se apoya en él para que le frote detrás de los agujeros de las orejas. Suele jugar en el jardín de la casa de la familia Davar, atrapando [[Cantarín salvaje\|cantarines salvajes]] y revolcándose con ellos antes de arrancarles las patas a mordiscos.[1] Tiende a ignorar las órdenes de Balat en cosas sin importancia, como no compartir sus matanzas con él, pero él no se enfada de verdad y ve su carácter independiente como un signo de inteligencia.[1]
 
+## Historia
 
+No está claro cómo Balat adquirió a Scrak, aunque se sabe que empezó a criar sabuesos-hacha en su juventud,[1] probablemente lo aprendió de su padre [[Lin]].[2] Aunque Balat a veces mostraba crueldad hacia los animales (incluidos los sabuesos-hacha),[3] era conocido por amar a los cachorros de estos que criaba.[4]  La actitud de Balat hacia Scrak implicaba que la poseía desde hacía mucho tiempo, probablemente desde que era muy joven.
 
-https://coppermind.net/wiki/Scrak
+No se sabe si Balat aún tenía a Scrak después de que los [[Sangre Espectral]] ayudasen a los hijos de Davar a escapar de la contienda en [[Jah Keved]] para reunirse con [[Shallan]] en [[Urithiru]].[5]

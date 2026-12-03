@@ -1,27 +1,29 @@
-|**Inin**|
+---
+url: "https://es.coppermind.net/wiki/Inin"
+---
+|**Inin **||
 |-|-|
-|**Family**|
-|**Parents**|[[Rinakin\|Rinakin]]|
-|**Species**|[[UrDail\|UrDail]]|
-|**Homeworld**|[[ReDawn (planet)\|ReDawn]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[ReDawn (novella)\|ReDawn]]*|
+|**Familia **||
+|**Padres **|[[Rinakin]]|
+|**Especie **|[[UrDail]]|
+|**Mundo natal **|[[ReAlba (planeta)\|ReAlba]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[ReAlba (novella)\|ReAlba]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[ReDawn (novella)\|ReDawn]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[ReAlba (novella)\|ReAlba]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*You’re here to help rescue my father? To help us turn the wind to our favor?*”
-\-Inin to Jorgen[1]
+>“*¿Venís a rescatar a mi padre? ¿A ayudar a que el viento gire a nuestro favor? *”
+>\- Inin a Jorgen[1]
 
+**Inin** es una piloto [[UrDail]] de [[ReAlba (planeta)\|ReAlba]]. Es hija de [[Rinakin]].[2]
 
-**Inin** is an [[UrDail\|UrDail]] pilot from [[ReDawn (planet)\|ReDawn]]. She is the daughter of [[Rinakin\|Rinakin]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Inin is late into her pregnancy, and wears a maternity jacket over her belly. She is fierce and strong-willed, and dislikes being treated like a child because she is pregnant, or any other suggestions that she is weak. She cares strongly for her father, and defends him tenaciously.
+Inin está en la recta final de su embarazo y lleva una chaqueta premamá sobre el vientre.[1] Es feroz y de carácter fuerte, y no le gusta que la traten como a una niña por estar embarazada ni que insinúen que es débil. Aprecia mucho a su padre y lo defiende con tenacidad.[3]
 
-## History
-She became pregnant, and Rinakin had wished he could retire from his position to help take care of the baby, but it was made impossible by the political situation.
-Inin was part of the group of [[Independence\|Independence]] faction members that [[Alanik\|Alanik]] and [[Skyward Flight\|Skyward Flight]] rescued from the Unity faction and the [[Superiority\|Superiority]]. She went to [[Wandering Leaf\|Wandering Leaf]] with Skyward Flight, and there listened to a broadcast from Rinakin, who announced that he was aligning with [[Nanalis\|Nanalis]] and the Unity faction, saying that they must unite and that Alanik should turn herself in. Inin strongly argued that Unity was making him say the message, and that he wasn’t doing it of his own free will.
+## Historia
 
+Ella se quedó embarazada, y Rinakin había deseado poder retirarse de su puesto para ayudar a cuidar del bebé, pero la situación política lo hizo imposible.[1]
 
-
-https://coppermind.net/wiki/Inin
+Inin formaba parte del grupo de miembros de la facción [[Independencia]] que [[Alanik]] y el [[Escuadrón Cielo]] rescataron de la facción Unidad y de la [[Supremacía]]. Fue a [[Hoja Errante]] con el Escuadrón Cielo, y allí escuchó una transmisión de Rinakin, que anunció que se alineaba con [[Nanalis]] y la facción Unidad, diciendo que debían unificarse y que Alanik debía entregarse. Inin argumentó enérgicamente que Unidad le estaba obligando a decir el mensaje, y que no lo estaba haciendo por voluntad propia.[1]

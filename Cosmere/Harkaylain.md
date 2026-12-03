@@ -1,16 +1,17 @@
-|**Harkaylain**|
+---
+url: "https://es.coppermind.net/wiki/Harkaylain"
+---
+|**Harkaylain **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Harkaylain** is a historical figure on [[Roshar\|Roshar]] who lived during the [[Heraldic Epochs\|Heraldic Epochs]].
+**Harkaylain** es una figura histórica de [[Roshar]] que vivió durante las [[Épocas Heráldicas]].
 
-## History
-A female [[Knight Radiant\|Knight Radiant]] mentioned Harkaylain to [[Dalinar\|Dalinar]] when he appeared as [[Heb\|Heb]] in the [[/wiki/Dalinar%27s visions#Starfalls]], which took place in the year 337 of the Eighth Epoch. Harkaylain was said to be able to predict [[Desolation\|Desolations]] with some accuracy.
-Dalinar later revisited the Starfalls vision, this time embodying the female Radiant. Dalinar claimed that there was a problem with the Radiant's "living" [[Shardplate\|Shardplate]], hoping that her companion, the [[Starfalls Windrunner\|Starfalls Windrunner]], would reveal some information about how it worked. However, the Windrunner told her to talk to Harkaylain or her [[Spren\|spren]] if she was having problems with her Plate.
-The two Radiants each mentioned Harkaylain in a seemingly familiar manner, which may indicate that he is also a Knight Radiant, but this has not been confirmed.
+## Historia
 
+Una [[Caballero Radiante]] mencionó a Harkaylain a [[Dalinar]] cuando este apareció como [[Heb]] en la [[Visiones de Dalinar\|visión de la Lluvia de estrellas]], que ocurrió en el año 337 de las Épocas Heráldicas. Se decía que Harkaylain era capaz de predecir [[Desolación\|Desolaciones]] con bastante precisión.[1]
 
+Más tarde, Dalinar volvió a visitar la visión de la Lluvia de estrellas, esta vez encarnando a la Radiante. Dalinar afirmó tener problemas con la [[Armadura esquirlada\|armadura]] «viva» de la Radiante con la esperanza de que su compañero, el [[Corredor del Viento de Lluvia de Estrellas]], le revelaría información acerca de su funcionamiento. No obstante, el Corredor del Viento le dijo que hablara con Harkaylain o con su [[Spren\|spren]] si algo no funcionaba bien con su armadura.[2]
 
-https://coppermind.net/wiki/Harkaylain
+Ambos Radiantes mencionaron a Harkaylain con bastante familiaridad, lo que podría indicar que también se trataba de un Caballero Radiante, pero esto aún no ha sido confirmado.

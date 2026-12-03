@@ -1,14 +1,14 @@
-|**Joret**|
+---
+url: "https://es.coppermind.net/wiki/Joret"
+---
+|**Joret **||
 |-|-|
-|**Abilities**|[[/wiki/Knights Radiant#Squires]] for [[Order of Skybreakers\|Order of Skybreakers]]|
-|**Groups**|[[Order of Skybreakers\|Skybreaker]] squire|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Caballeros Radiantes\|Escudero Radiante]] de la [[Orden de los Rompedores del Cielo]]|
+|**Grupo **|[[Orden de los Rompedores del Cielo\|Rompedor del Cielo]] escudero|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Joret** is a [[Skybreaker\|Skybreaker]] squire under the Skybreaker masters [[Ki\|Ki]] and [[Warren\|Warren]].
-He competes against [[Szeth\|Szeth]] in a martial competence test over the [[Purelake\|Purelake]], to test their ability with the [[Surge\|Surge]] of Gravitation. The squires have to throw bags of colored powder at each other and avoid being hit. Joret's tactic was to hover in one place defending a pole of bags. It didn't work well for him, as remaining still made him a target.
+**Joret** es un escudero [[Rompedor del Cielo]] a las órdenes de los maestros Rompedores del Cielo [[Ki]] y [[Warren]].[1]
 
-
-
-https://coppermind.net/wiki/Joret
+Compite contra [[Szeth]] en una prueba de competencia marcial sobre el [[Lagopuro]], para comprobar su habilidad con la [[Potencia]] de Gravitación. Los escuderos tienen que lanzarse bolsas de polvos de colores y evitar ser alcanzados. La táctica de Joret consistía en quedarse en un lugar defendiendo un poste de bolsas. No le funcionó bien, ya que el resto seguía convirtiéndole en un objetivo.[1]

@@ -1,36 +1,36 @@
-|**Cazzi**|
+---
+url: "https://es.coppermind.net/wiki/Cazzi"
+aliases:
+  - "Canzi"
+---
+|**Cazzi **||
 |-|-|
-|**Era**|[[Classical Scadrial\|Classical Scadrial]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Era **|Scadrial clásico|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
-The **Cazzi** are a people that lived in [[Classical Scadrial\|Classical Scadrial]], known for their culture centered around death and mortality. The Cazzi people and their religion, like all others, were erased by the Lord Ruler as he assimilated them into the Final Empire and the imperial faith.
+La religión del pueblo **cazzi**, (sin nombre, pero posiblemente cazzismo), es una religión en [[Scadrial clásico]].
 
-## Contents
+Los **cazzi** son un pueblo que vivía en [[Scadrial clásico]], conocidos por su cultura centrada en la muerte y la mortalidad.[1][2] El pueblo cazzi y su religión, como todos los demás, fueron borrados por el lord Legislador al asimilarlos al Imperio Final y a la fe imperial.
 
-1 Religion and Culture. [[#Religion and Culture]] 
+## Religión y Cultura
 
-1. [[#Culture]] 
-1. [[#Religion]] 
+### Cultura
 
+Los cazzi valoraban profundamente la importancia de la muerte y la mortalidad.[1][2]
 
-2 Trivia. [[#Trivia]] 
-3 Notes. [[#Notes]] 
+Tenían una casta de esclavos, en la que el lord Legislador basaba la vida de los skaa.[3] Actualmente se desconoce a quiénes tenían como esclavos y cómo se justificaba sistemáticamente el sistema.
 
+### Religión
 
-## Religion and Culture
-### Culture
-The Cazzi people deeply valued the importance of death and mortality.
-They kept a caste of slaves, on which the Lord Ruler based the lives of the skaa. Whom they kept as slaves and how the system was systemically justified is currently unknown.
+Los cazzi son un pueblo familiarizado con la muerte. Enseñan la belleza de la mortalidad, la importancia de la muerte y la función vital del cuerpo humano como partícipe del gran todo divino.[1][2] Entre sus prácticas se encuentran los «cantos fúnebres». Los cazzi creen que estos cantos ayudan a liberar los espíritus de los muertos de sus cadáveres, permitiéndoles regresar a la «**montaña de las almas**».[1].
 
-### Religion
-The Cazzi are a people familiar with death. They teach of the beauty of mortality, the importance of death, and the vital function of the human body as a partaker of the greater divine whole. **Death chants** are among their practices. These chants are believed by the Cazzi to help free the spirits of the dead from their corpses, allowing them to return to the "**mountain of souls**".
-They believe that all beings are part of a singular divine whole, and each body is a work of art created by a spirit that lives within the world. It is further taught that those with mental or physical disabilities have such disabilities due to being punished by the spirit for their evil. They believe in a form of body-soul dualism, teaching of a spirit which exists within the body and is capable of being separated from it. However, it appears that it does not naturally leave the body, and requires a death chant in order to free it from the flesh.
-As they valued the vital functions of the body as a partaker in the divine whole, they kept detailed diagrams and descriptions of the human body.
-Sazed used Cazzi teachings about the body to restore humans to their pre-ascension form.
+Creen que todos los seres forman parte de un todo divino singular, y que cada cuerpo es una obra de arte creada por un espíritu que vive en el mundo. Además, se enseña que las personas con discapacidades mentales o físicas las tienen debido a que han sido castigadas por el espíritu por su maldad.[2] Creen en una forma de dualismo cuerpo-alma, pues enseñan que existe un espíritu dentro del cuerpo y que es capaz de separarse de él. Sin embargo, parece que no abandona el cuerpo de forma natural, y requiere un canto fúnebre para liberarlo de la carne.[1]
 
-## Trivia
-In older versions of *[[The Hero of Ages\|The Hero of Ages]]*, they were referred to as the Canzi.
+Como valoraban las funciones vitales del cuerpo como partícipe del todo divino,[2] conservaban diagramas y descripciones detalladas del cuerpo humano.[4]
 
+Sazed usó las enseñanzas cazzi sobre el cuerpo para restaurar a los humanos a su forma previa a la ascensión.[4]
 
-https://coppermind.net/wiki/Cazzi
+## Curiosidades
+
+- En las versiones antiguas de *[[El Héroe de las Eras]]*, se les llamaba los canzi.

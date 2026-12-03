@@ -1,50 +1,46 @@
-|**Relis Ruthar**|
+---
+url: "https://es.coppermind.net/wiki/Relis_Ruthar"
+aliases:
+  - "Relis"
+---
+|**Relis Ruthar **||
 |-|-|
-|**Family**|
-|**Parents**|[[Ruthar\|Ruthar]], [[Jayla Ruthar\|Jayla]]|
-|**Siblings**|[[Ivanar Ruthar\|Ivanar Ruthar]]|
-|**Relatives**|[[Elit Ruthar\|Elit]]|
-|**Ancestors**|[[Sadees\|Sadees]]|
-|**Abilities**|[[Shardbearer\|Shardbearer]] |
-|**Titles**|[[Highprince\|Highprince]] of [[Alethkar\|Alethkar]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Familia **||
+|**Padres **|[[Ruthar]], [[Jayla Ruthar\|Jayla]]|
+|**Hermanos **|[[Ivanar Ruthar]]|
+|**Parientes **|[[Elit Ruthar\|Elit]]|
+|**Ancestros **|[[Sadees]][1]|
+|**Capacidades **|[[Portador de esquirlada]] (anteriormente)|
+|**Títulos **|[[Alto príncipe]] de [[Alethkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*“You win this bout, you take every Shard my family owns. What’s stronger? Your fear or your greed?”*
-\-“My pride,” Relis said. “No contest, Adolin.”
+>“*“You win this bout, you take every Shard my family owns. What’s stronger? Your fear or your greed?”  *
+>\- “My pride,” Relis said. “No contest, Adolin.”
 
+El **alto príncipe Relis Ruthar** es un [[Portador de esquirlada\|portador de esquirlada]] y [[Alto príncipe\|alto príncipe]] de [[Alezkar]] en [[Roshar]].[3] Es el hijo mayor del anterior alto príncipe [[Ruthar]].[4]
 
-**Highprince Relis Ruthar** is a [[Shardbearer\|Shardbearer]] and a [[Highprince\|highprince]] of [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. He is the eldest of former Highprince [[Ruthar\|Ruthar's]] sons.
+## Apariencia y personalidad
 
-## Contents
+Relis tiene un rostro ancho y notablemente plano con una nariz aplastada. Le gusta llevar ropa extravagante.[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Abilities. [[#Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+## Habilidades
 
+Relis es un duelista consumado y ganó el título de campeón en los [[Llanuras Quebradas\|campamentos de guerra]].[2] Tiene un conjunto completo de [[Armadura esquirlada\|armadura esquirlada]] y una [[Hoja esquirlada\|hoja esquirlada]], teñidas de un negro profundo. Prefiere la [[Posturas Básicas\|posición de la enredadera]] cuando lucha, una postura conocida por ser lenta y firme con estocadas rápidas.[5]
 
-## Appearance and Personality
-Relis has a wide, notably flat face with a squashed nose. He enjoys wearing flamboyant clothing.
+## Historia
 
-## Abilities
-Relis is an accomplished duelist, winning the title of champion at the [[/wiki/Shattered Plains#Warcamps]]. He has a complete set of [[Shardplate\|Shardplate]] and [[Shardblade\|Shardblade]], colored deep black. He prefers to use [[/wiki/Stances#Vinestance]] while fighting, a stance which is known to be slow and steady with quick lunges.
+>“*If you’re afraid, you don’t have to duel me alone. *”
+>\- Adolin a Relis[4]
 
-## History
->“*If you’re afraid, you don’t have to duel me alone.*”
-\-Adolin to Relis[4]
-
-
-During the time of the [[Vengeance Pact\|Vengeance Pact]] in the warcamps, Relis defeated [[Epinar\|Epinar]] to become the dueling champion and subsequently avoided fighting any important duels for about half a year. He refused to duel [[Adolin\|Adolin]] when [[Dalinar\|Dalinar]] finally allowed him to begin dueling as part of his tactic to weaken the other [[Highprince\|Highprinces]] by taking away their Shards. Feeling protective of his cousin [[Elit Ruthar\|Elit]], he became angry when Adolin then convinced Elit to duel him and made insulting remarks regarding Dalinar's sanity. After Adolin defeated Elit, Relis confronted Adolin and tried to get the fight invalidated. Adolin responded by enticing Relis to duel him himself, suggesting that he could win back Elit's [[Shardplate\|Shardplate]]. Relis initially resisted, but finally agreed when Adolin offered to fight him and "whomever" he brought at the same time.  Highjudge [[Istow\|Istow]] witnessed the agreement, binding Adolin to the duel with the six Kholin Shards (including the Plate Adolin had just won from Elit) on the line.
+Durante el tiempo del [[Pacto de la Venganza]] en los campamentos de guerra, Relis venció a [[Epinar]], se convirtió en campeón y entonces evitó participar en duelos importantes durante medio año.[2] Se negó a batirse en duelo con [[Adolin]] cuando [[Dalinar]] le permitió finalmente hacerlo como parte de su estrategia para debilitar a los otros [[Alto príncipe\|altos príncipes]] quitándoles sus esquirlas. Se sentía responsable por su primo [[Elit Ruthar\|Elit]] y se enfadó cuando Adolin convenció a Elit para batirse en duelo con él e hizo comentarios insultantes sobre la cordura de Dalinar.[2] Después de que Adolin venciera a Elit, Relis se enfrentó a Adolin e intentó invalidar el combate. Adolin respondió tentando a Relis para batirse en duelo y sugirió que podría recuperar la [[Armadura esquirlada\|armadura esquirlada]] de Elit. Inicialmente, Relis se resistió, pero finalmente lo aceptó cuando Adolin le ofreció luchar contra él y cualquier otro que escogiera. La alta jueza [[Istow]] fue testigo del acuerdo sobre el duelo, en el que se jugarían las seis esquirlas Kholin (incluyendo la armadura que Adolin acababa de ganar de Elit).[4]
 
 >“*What is it? What is it! No, I didn't kill you!*”
-\-Relis when Kaladin catches his Blade[6]
+>\- Relis cuando Kaladin coge su hoja[6]
 
-Two days later, Relis brought three others to the duel: Elit, [[Abrobadar\|Abrobadar]] and [[Jakamav\|Jakamav]]. Relis viewed the duel as punishment for Adolin rather than a matter of honor, but things turned against him when first [[Renarin\|Renarin]] and then [[Kaladin\|Kaladin]] joined the fight. He made the mistake of underestimating Kaladin, who was armed with only a spear and wearing no armor, as a threat. First, Kaladin drew Relis away from Adolin and the others and weakened his Shardplate with a Stormlight-reinforced kick. Kaladin defeated Elit while Relis rejoined the fight against Adolin, but he soon distracted Relis and Jakamav again long enough for Adolin to defeat Abrodabar. Near the end of the duel, when Relis saw that Adolin had managed to time his Plate locking up with getting an incapacitating hold on Jakamav, he ran for Renarin. Kaladin caught up to him in time for Relis to swing at him instead, but he caught Relis's blade between his bare hands; the resulting screaming from the blade was enough to make Relis retreat from the arena in forfeit.
-After the fight, Relis's father was embarrassed enough to send him back to [[Alethkar\|Alethkar]]. There, he fought against the [[Voidbringers\|Voidbringers]] as they encroached northward into [[Alethkar\|Alethkar]]. He attempted to rally the rest of the troops in the country, but they were forced back towards [[Herdaz\|Herdaz]].
-At an unknown point, Relis and his brother [[Ivanar Ruthar\|Ivanar]] confided in [[Wit\|Wit]] about their father's physical abuse. After his father forfeited his title and lands, Relis became Highprince Ruthar. Despite Relis's former antagonism towards the Kholins, he showed willingness to cooperate with them as a highprince.
+Dos días después, Relis apareció en el duelo con tres más: Elit, [[Abrobadar]] y [[Jakamav]].[5] Relis vio el duelo como una forma de castigar a Adolin en vez de un asunto de honor, pero las cosas se volvieron en su contra cuando [[Renarin]] y después [[Kaladin]] se unieron al combate. Cometió el error de subestimar la amenaza que suponía Kaladin, armado solo con una lanza y sin armadura. Primero, Kaladin hizo que Relis se alejara de Adolin y los otros, y debilitó su armadura esquirlada con una patada reforzada con luz tormentosa. Kaladin venció a Elit mientras Relis volvía a luchar con Adolin, pero enseguida volvió a distraer a Relis y Jakamav durante suficiente tiempo para que Adolin venciera a Abrodabar. Cerca del final del duelo, cuando Relis vio que Adolin había conseguido inmovilizar a Jakamav justo cuando su armadura se cerró, corrió hacia Renarin. Kaladin lo atrapó a tiempo para que Relis blandiera su espada contra él, pero cogió la hoja de Relis con sus manos desnudas; el grito resultante de la hoja fue suficiente para que Relis se rindiera al abandonar la arena.[6]
 
+Después del combate, el padre de Relis quedó tan avergonzado que lo envió de vuelta a [[Alezkar]].[7] Allí, luchó contra los [[Portadores del Vacío]] cuando empezaron a avanzar hacia el norte para llegar a [[Alezkar]]. Intentó reunir el resto de tropas del país, pero se vieron forzadas a volver a [[Herdaz]].[8]
 
-
-https://coppermind.net/wiki/Relis_Ruthar
+En un momento desconocido, Relis y su hermano [[Ivanar Ruthar\|Ivanar]] revelaron a [[Sagaz]] los abusos físicos de su padre.[3] Después de que su padre abandonara su título y tierras, Relis se convirtió en el alto príncipe Ruthar. Pese al antiguo antagonismo de Relis hacia los Kholin, se mostró dispuesto a cooperar con ellos como alto príncipe.[9]

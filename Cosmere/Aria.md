@@ -1,26 +1,28 @@
-|**Aria**|
+---
+url: "https://es.coppermind.net/wiki/Aria"
+---
+|**Aria **||
 |-|-|
-|**Profession**|Senator|
-|**Species**|[[Kitsen\|Kitsen]]|
-|**Homeworld**|[[Evershore (planet)\|Evershore]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Starsight\|Starsight]]*|
+|**Oficio **|Senadora|
+|**Especie **|[[Kitsen]]|
+|**Mundo natal **|[[Orilla Perpetua(planeta)\|Orilla Perpetua]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Estelar]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Evershore (novella)\|Evershore]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Perpetua]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*We will seek your influence upon the universe as it manifests in drawn lots to determine the vote. A wise solution, Unexalted One.*”
-\-Aria to Hesho[1]
+>“*Confiaremos en tu dominio sobre el universo, manifestado en nuestros votos aleatorios. Una solución sabia, ineminencia. *”
+>\- Aria a Hesho[1]
 
+**Aria** es una senadora [[Kitsen\|kitsen]].[1]
 
-**Aria** is a [[Kitsen\|kitsen]] senator.
+## Apariencia y personalidad
 
-## Appearance and Personality
-She has patterned light and dark fur and wears an elaborate outfit made of colorful silk which has a matching headdress. Despite the shift of kitsen governmental structure, Aria holds [[Hesho\|Hesho]] in high regard and continues to treat him like a king, seeking to fulfill his desires despite his encouragements otherwise.
-She appears to believe that the monarch's preferences can be determined by divine will.
+Tiene el pelaje claro y oscuro estampado y viste un elaborado traje de seda de colores con un tocado a juego. A pesar del cambio de la estructura gubernamental kitsen, Aria tiene en alta estima a [[Hesho]] y sigue tratándolo como a un rey, intentando cumplir sus deseos a pesar de que él la anima a lo contrario.[1]
 
-## History
-Before an upcoming decision on taxation changes, Aria speaks with Hesho to gauge his opinion on the vote's outcome. Despite Aria and the other senators having voted against the former king's wishes in a prior matter, the [[Superiority\|Superiority]] believed Hesho to still have undue influence over his current government. To try and dissuade the Superiority of this notion, Hesho suggested that Aria vote randomly so that their handlers would believe the choice to be her own.
+Parece creer que las preferencias del monarca pueden estar determinadas por la voluntad divina.[1]
 
+## Historia
 
-
-https://coppermind.net/wiki/Aria
+Antes de una decisión sobre cambios fiscales, Aria habla con Hesho para conocer su opinión sobre el resultado de la votación. A pesar de que ella y los demás senadores habían votado en contra de los deseos del antiguo rey en un asunto anterior, la [[Supremacía]] creía que Hesho seguía teniendo una influencia indebida sobre su actual gobierno. Para intentar disuadirlos de esta idea, Hesho sugirió que Aria votara al azar para que sus manipuladores creyeran que la elección era suya.[1]

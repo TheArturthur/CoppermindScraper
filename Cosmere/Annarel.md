@@ -1,13 +1,12 @@
-|**Annarel**|
+---
+url: "https://es.coppermind.net/wiki/Annarel"
+---
+|**Annarel **||
 |-|-|
-|**Died**|Killed by [[Bloody Tan\|Bloody Tan]], 341 [[Catacendre\|PC]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Fallecido **|Asesinado por [[Bloody Tan]], 341 [[Catacendro\|PC]][1]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Annarel** was a geologist who visited the [[Roughs\|Roughs]] of [[Scadrial\|Scadrial]].
-She vanished soon after [[Geormin\|Geormin]], also murdered by [[Bloody Tan\|Bloody Tan]]. Tan mummified her corpse, and pinned it to the wall with spikes in the tunnel of his lair in [[Feltrel\|Feltrel]]. Her corpse was posed kneeling, as if she were inspecting some rocks.
+**Annarel** fue una geóloga que visitó [[Los Áridos\|los Áridos]] de [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Annarel
+Desapareció poco después de [[Geormin]], también asesinado por [[Sangriento Tan]].[1] Tan momificó su cadáver y lo clavó en la pared con clavos en el túnel de su guarida en [[Feltrel]]. Su cadáver fue colocado de rodillas, como si estuviera inspeccionando unas rocas.

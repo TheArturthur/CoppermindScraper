@@ -1,19 +1,19 @@
-|**Inhanna**|
+---
+url: "https://es.coppermind.net/wiki/Inhanna"
+---
+|**Inhanna **||
 |-|-|
-|**Profession**|High Priestess|
-|**Residence**|[[T'Telir\|T'Telir]]|
-|**Nationality**|[[Hallandren\|Hallandren]]|
-|**Homeworld**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Warbreaker\|Warbreaker]]*|
+|**Oficio **|Suma sacerdotisa|
+|**Residencia **|[[T'Telir]]|
+|**Nacionalidad **|[[De Hallandren\|de Hallandren]]|
+|**Mundo natal **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El aliento de los dioses]]*|
 
-**Inhanna** is the high priestess of the [[Returned\|Returned]] known as [[Blushweaver\|Blushweaver]] on [[Nalthis\|Nalthis]].
+**Inhanna** es la suma sacerdotisa de la [[Retornado\|Retornada]] conocida como [[Tejesonrojos]] en [[Nalthis]].[1]
 
-## History
-At some point after joining Blushweaver's service, Inhanna approached her to ask if she wanted the storage tunnels under her palace connected to the main system of tunnels; Blushweaver declined, as she didn't want to have to put up with the digging noises.
-During the events of the [[Pahn Kahl rebellion\|Pahn Kahl rebellion]], Inhanna argued with [[Nanrovah\|Nanrovah]] in the [[/wiki/Hallandren#Court Assembly]] because she was in favor of war between [[Hallandren\|Hallandren]] and [[Idris\|Idris]]. She considered Idris to be a rebel enclave and resented the fact that they controlled the northern passes for trading as well as all of the workable copper mines. Inhanna was also concerned by the Idrians' continued claim that their king was the rightful ruler of [[Hallandren\|Hallandren]] and the fact that Idrian armies were so close to Hallandren.
+## Historia
 
+En algún momento después de unirse al servicio de Tejesonrojos, Inhanna se acercó a ella para preguntarle si quería que los túneles de almacenamiento bajo su palacio estuvieran conectados al sistema principal de túneles; Tejesonrojos se negó, ya que no quería tener que soportar los ruidos de excavación.[2]
 
-
-
-https://coppermind.net/wiki/Inhanna
+Durante los acontecimientos de la [[Rebelión Pahn Kahl\|rebelión Pahn Kahl]], Inhanna discutió con Nanrovah en la Asamblea de la Corte de Hallandren porque estaba a favor de la guerra entre Hallandren e Idris. Consideraba que Idris era un enclave rebelde y le molestaba que controlaran los pasos del norte para comerciar, así como todas las minas de cobre explotables. Inhanna también estaba preocupada por la continua afirmación de los idrianos de que su rey era el legítimo gobernante de [[Hallandren]] y por el hecho de que los ejércitos idrianos estuvieran tan cerca de Hallandren.[1]

@@ -1,13 +1,12 @@
-|**Instabam**|
+---
+url: "https://es.coppermind.net/wiki/Instabam"
+---
+|**Instabam **||
 |-|-|
-|**Died**|Killed by the [[Reckoners\|Reckoners]]|
-|**Powers**|[[Epic\|Epic]]|
-|**Homeworld**|[[Earth (Reckoners)\|Earth (Reckoners)]]|
-|**Introduced In**|*[[Firefight\|Firefight]]*|
+|**Fallecido **|Killed by the [[Reckoners]]|
+|**Poderes **|[[Épico]]|
+|**Mundo natal **|[[Tierra (Reckoners)]]|
 
-**Instabam** is an [[Epic\|Epic]] killed by the [[Reckoners\|Reckoners]] after he attacks them.
-He has potato-based powers.
+**Instabam** is an Epic killed by the [[Reckoners]] after he attacks them.[1]
 
-
-
-https://coppermind.net/wiki/Instabam
+He has potato-based powers.[2]

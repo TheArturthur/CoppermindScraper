@@ -1,88 +1,82 @@
-|**Melody Muns**|
+---
+url: "https://es.coppermind.net/wiki/Melody_Muns"
+aliases:
+  - "Melody"
+---
+|**Melody Muns **||
 |-|-|
-||
-|**Siblings**|[[William Muns\|William]], 2 others?|
-|**Abilities**|[[Rithmatics\|Rithmatics]]|
-|**Profession**|Student|
-|**Residence**|[[Armedius Academy\|Armedius Academy]]|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|![[attachments/200px-Melody_by_silversteampunk.jpg]]||
+|**Hermanos **|[[William Muns\|William]], otros 2?|
+|**Capacidades **|[[Rithmática]]|
+|**Oficio **|Estudiante|
+|**Residencia **|[[Academia Armedius]]|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
+|**Presentado en **|*[[El rithmatista]]*|
 
->“*Rithmatic this, Rithmatic that! Protect the kingdom, keep the wild chalklings at bay. Why does everything have to do with Rithmatics? Can't a girl spend some time thinking about something else for a while? *”
-\-Melody to Joel[1]
+>“*Rithmatic this, Rithmatic that! Protect the kingdom, keep the wild chalklings at bay. Why does everything have to do with Rithmatics? Can't a girl spend some time thinking about something else for a while?  *”
+>\- Melody to Joel[1]
 
+**Melody** es una estudiante en la [[Academia Armedius]] al mismo tiempo que [[Joel Saxon]].[2]
 
-**Melody** is a student at [[Armedius Academy\|Armedius Academy]] at the same time as [[Joel Saxon\|Joel Saxon]].
-She is a [[Rithmatics\|Rithmatist]], but is not very good at drawing circles and other defensive formations. However, she is gifted at drawing [[Chalkling\|chalklings]], especially . Joel once took a look at her notebook and found it full of castles and unicorns.
-Melody is [[William Muns\|William's]] sister. They are from the Floridian Atolls where their parents still live. Both of Melody's parents and all of her siblings are Rithmatists. Due to the great distance between their home and the Academy, they only come visit Melody once a year, when the [[Melee\|Melee]] happens. 
-Both parents as well as William's and Melody's siblings are Rithmatists, (unless that Melody has non-Rithmatist siblings that she did not tell Joel about which is unlikely but possible.) a fact that seems to be nearly impossible.
+Ella es [[Rithmática\|rithmatista]] pero no es muy buena dibujando círculos y otras formaciones defensivas. No obstante, posee un don para dibujar [[Tizoide\|tizoides]], especialmente unicornios. Joel pudo ver su cuaderno una vez, el cual estaba lleno de castillos y unicornios.
 
-## Contents
+Melody es la hermana de [[William Muns\|William]]. Ellos son de los Atolones Californianos, donde todavía residen sus padres. Tanto sus padres como todos sus hermanos también son rithmatistas. Debido a la gran distancia con la Academia, sus padres solo visitan a Melody una vez al año, durante la [[Melé\|melé]].
 
-1 History. [[#History]] 
+Tanto los padres como los hermanos de William y Melody son rithmatistas (a menos que Melody tenga hermanos no rithmatistas de los que no le haya hablado a Joel, lo cual es poco probable pero posible), un hecho que, según se menciona, parece ser "casi imposible" [3].
 
-1. [[#Student at Armedius]] 
-1. [[#Remedial Studies with Fitch]] 
-1. [[#Investigating the Missing Rithmatists]] 
-1. [[#The Scribbler]] 
-1. [[#Aftermath]] 
+## Historia
 
+![[attachments/250px-Melody_by_Lesya_BlackBird.jpg|]] 
 
-2 Notes. [[#Notes]] 
+### Estudiante en Armedius
 
+Melody conoció a Joel fuera de la clase del [[Layton\|profesor Layton]], antes de entrar a hablar con el profesor. Joel se sorprendió de que ella dibujara unicornios en su cuaderno, pensando que, en su lugar, debería estar practicando líneas rithmáticas.[1] Cuando [[Nalizar]] se convirtió en profesor titular, puso a Melody a cargo de entregar mensajes a los profesores en lugar de Joel. Hizo esto para castigarla por su mal desempeño y para mantener a Joel fuera de las clases rithmáticas, asignándole a ella realizar las entregas todos los días después de su optativa de verano.[4]
 
-## History
- 
-### Student at Armedius
-Melody met Joel for the first time outside [[Layton\|Professor Layton's]] class, before going inside to speak with the professor. Joel was surprised that she drew unicorns in her notebook, thinking she should be practicing her Rithmatic lines instead. When [[Nalizar\|Nalizar]] became a full professor, he put Melody in charge of delivering mail to professors instead of Joel to punish her for her poor performance in his class and to keep Joel out of the rithmatic classes, assigning her to perform the deliveries every day after her summer elective.
+### Clases de refuerzo con Fitch
 
-### Remedial Studies with Fitch
->“*I'm here. Let the flogging commence!*”
-\-Melody on her first day of remedial studies[5]
+>“*I'm here. Let the flogging commence! *”
+>\- Melody on her first day of remedial studies[5]
 
-
-As a student in what was once [[Fitch\|Professor Fitch's]] class, Melody was assigned to Fitch for remedial studies over the summer. Fitch set her to work tracing the [[/wiki/Rithmatics#Matson Defense]], which annoyed Melody. Fitch, however, said it was important for Melody to practice the basics. Joel, who was serving as an assistant to Fitch, was going through census records. Melody asked Joel if he wanted to swap tasks, but Fitch could hear her easily.
+Como estudiante en la clase que una vez fue del [[Fitch\|profesor Fitch]], Melody fue asignada a Fitch para clases de recuperación durante el verano. Fitch la puso a trabajar calcando la [[Rithmática\|Defensa Matson]], lo cual molestó a Melody. Fitch, sin embargo, dijo que era importante para ella practicar los aspectos básicos.  Joel, en función de asistente de Fitch, se encontraba revisando registros censales. Melody le preguntó a Joel si quería cambiar tareas, pero Fitch podía oírla con facilidad.[5]
 
 >“*Yes, Melody, it's not a completion -- at least, it's not a competition when you are involved. None at all.*”
-\-Joel bragging to Melody[6]
+>\- Joel bragging to Melody[6]
 
-Over the next week, she worked on tracing the Matson, [[/wiki/Rithmatics#Osborn]], [[/wiki/Rithmatics#Ballintain]], [[/wiki/Rithmatics#Sumsion]], and [[/wiki/Rithmatics#Eskridge]] defenses. Fitch taught Melody about keening, the art of figuring out what circle your opponent was drawing and figuring out which strategy would counter it. Melody and Joel competed, drawing defenses, and Fitch judging which would've won in a real duel. They grew quite competitive, Joel eventually insulting Melody and offending her greatly. Though Joel apologized, Melody didn't speak with him for a time. A few days later, when Melody was sitting at her customary solitary table at dinner, Joel asked her to help him get into the Rithmatic section of the campus library. Melody agreed, ostensibly because she just wanted to get a peek at Nalizar. Melody found out for Joel that Nalizar was researching new Rithmatic line theories, and also checked out a book for Joel, not knowing it was on the origins of Rithmatics. Joel complimented Melody on her skill with chalklings, and taught her the [[/wiki/Rithmatics#Jordan Defense]] to let her use them more effectively.
-Joel became involved in the investigations regarding missing Rithmatic students, but Melody was not privy to the same information. One night, when Melody was sitting alone at dinner, Joel invited her over to sit with him and [[Mrs. Saxon\|his mother]]. Joel asked about Rithmatic inception ceremonies, but Melody refused to say anything about them. They avoided the topic afterward, Melody declaring that they should get ice cream at a parlor off-campus.
+Durante la semana siguiente, Melody se dedicó a calcar las defensas Matson, [[Rithmática\|Osborn]], [[Rithmática\|Ballintain]], [[Rithmática\|Sumsion]] y [[Rithmática\|Eskridge]]. Fitch le enseñó sobre el "calar", el arte de descifrar qué círculo estaba dibujando su oponente para idear una estrategia de contraataque. Melody y Joel compitieron dibujando defensas y Fitch juzgó quién habría ganado en un duelo real. Su rivalidad se intensificó hasta que Joel terminó insultando a Melody y ofendiéndola enormemente.[6] Aunque Joel se disculpó, ella no le habló durante un tiempo. Pocos días después, mientras Melody se sentaba en su mesa solitaria habitual durante la cena, Joel le pidió ayuda para entrar en la sección rithmática de la biblioteca del campus. Melody accedió, supuestamente solo para echar un vistazo a Nalizar. Melody descubrió que Nalizar estaba investigando nuevas teorías de Líneas Rithmáticas y le sacó un libro prestado a Joel sin saber que trataba sobre los orígenes de la rithmática. Joel la felicitó por su habilidad con los tizoides y le enseñó la [[Rithmática\|Defensa Jordan]] para que pudiera usarlos con mayor eficacia.[7]
+Joel se involucró en las investigaciones sobre los estudiantes rithmatistas desaparecidos, pero a Melody no se le dio acceso a la misma información. Una noche, cuando Melody estaba sentada sola durante la cena, Joel la invitó a sentarse con él y [[Señora Saxon\|su madre]]. Joel preguntó sobre las ceremonias rithmáticas de Acogida, pero Melody se rehusó a hablar al respecto. Luego evitaron el tema y Melody declaró que debían ir a tomar un helado a una heladería fuera del campus.[3]
 
 >“*Oh, wow. You really **are** poor.*”
-\-Melody to Joel[8]
+>\- Melody to Joel[8]
 
-On their way to the parlor, Melody asked Joel about his inception ceremony, and why he wanted to be a Rithmatist. Joel couldn't afford the expensive ice cream, but Melody gave him money to pay for both of theirs. She let him keep the change, which was practically a fortune to Joel. They both saw a newspaper, which had an article from a reporter that had interviewed and tricked Fitch into revealing information about his investigation.
+Camino a la heladería, Melody le preguntó a Joel sobre su ceremonia de Acogida y por qué él quería ser rithmatista. Joel no podía pagar el helado caro, pero Melody le dio el dinero para pagar el de ambos y le dejó quedarse el cambio, una fortuna para Joel. Ambos vieron un periódico que contenía un artículo de una reportera que había entrevistado y engañado a Fitch para que revelara información sobre su investigación.[8]
 
-### Investigating the Missing Rithmatists
-When [[Charles Calloway\|Charles Calloway]] was kidnapped and Joel and Fitch went to investigate the crime scene, Melody was assigned to stay at Fitch's office and work on her tracings. However, she followed them to the scene, spying on them. She was caught, and interrogated by Inspector [[Harding\|Harding]]. He was suspicious that she might be the [[Scribbler\|Scribbler]], the person behind the kidnappings, but Joel vouched for her.
+### Investigando la desaparición de rithmatistas
+
+Cuando [[Charles Calloway]] fue secuestrado y Joel y Fitch fueron a investigar la escena del crimen, Melody fue asignada a quedarse en la oficina de Fitch para trabajar en sus trazados. Sin embargo, ella los siguió hasta la escena del crimen, espiándolos. Fue atrapada e interrogada por el inspector [[Harding]]. Este sospechó que ella podría ser el [[Garabatos]], la persona detrás de los secuestros, pero Joel respondió por ella.[9]
 
 >“*Joel! I have decided that I'm **brilliant**!*”
-\-Melody calling to Joel[10]
+>\- Melody calling to Joel[10]
 
-Melody had an idea, and wanted to tell Joel about it, but Joel was distracted. There had been unknown Rithmatic lines at the crime scenes, and he had recognized them from his dead father's workshop. Melody followed him down to the shop, and they found the lines drawn on a blackboard. Melody told Joel that his inception had been botched, since it hadn't been preformed on the Fourth of July. Melody convinced Joel to try and redo his inception. Melody was adamant that it would work.
+Melody tenía una idea y quería contársela a Joel, pero él estaba distraído. Había Líneas Rithmáticas desconocidas en las escenas del crimen y él las había reconocido al haberlas visto en el taller de su difunto padre. Melody lo siguió hasta el taller y ambos encontraron las líneas dibujadas en una pizarra. Melody le dijo a Joel que su ceremonia de Acogida había sido una chapuza, ya que no se había llevado a cabo en el Cuatro de Julio. Melody convenció a Joel para que intentara volver a pasar por su Acogida. Melody se mostró totalmente segura de que funcionaría.[10]
 
 >“*Tantrums are a noble and time-tested strategy. Particularly if you have a good set of lungs and are facing down a crotchety old priest.*”
-\-Melody after confronting Father Stewart[11]
+>\- Melody after confronting Father Stewart[11]
 
-Joel asked Father Stewart about redoing his inception, but Stewart was reluctant. When Melody argued on Joel's behalf however, she convinced him to agree with pure force of will.
-Joel accompanied Melody the next day as she ran her errands, and Melody told him about her family and her brother's death. Joel, who suspected Nalizar of being the Scribbler, theorized that Nalizar had been involved in her brother's death. Melody was angry, saying that Nalizar had nearly died trying to rescue him.
-The Scribbler attacked Joel the night before his inception, but they still went to the ceremony the next day. Melody attended, Joel getting permission for her to leave the lockdown that Harding had imposed at Armedius. When Joel finished his inception, he was not a Rithmatist. Melody was disappointed, having truly believed it would work.
+Joel le preguntó al padre Stewart acerca de rehacer su Acogida, pero Stewart se mostró reacio. Sin embargo, cuando Melody habló en favor de Joel, convenció a Stewart para que accediera simplemente por pura fuerza de voluntad [11].
+Al día siguiente, Joel acompañó a Melody mientras ella hacía sus recados y ella le habló sobre su familia y la muerte de su hermano. Joel, que sospechaba que Nalizar era el Garabatos, teorizó que Nalizar había estado involucrado en la muerte del hermano de Melody. Ella se enfadó, afirmando que Nalizar casi había muerto intentando rescatarlo. [12].
 
-### The Scribbler
->“*Oh dusts, oh dusts, oh dusts. We’re doomed. We’re going to die.*”
-\-Melody as the Scribbler attacked[14]
+El Garabatos atacó a Joel la noche anterior a su Acogida, pero aún así asistieron a la ceremonia al día siguiente. Melody estuvo presente, ya que Joel había conseguido permiso para que ella saliera del confinamiento que Harding había impuesto en Armedius. Cuando Joel terminó su Acogida, no se había convertido en un rithmatista. Melody se sintió decepcionada, pues creía verdaderamente que funcionaría [13].
 
+### El Garabatos
 
-Late that night, Melody and Joel were on a walk when they found Harding's men outside a dormitory unconcious. They realized that the Scribbler was attacking one of the dorms, and Melody went to get help while Joel went inside to confront the Scribbler. Joel found that Harding was the Scribbler, Nalizar arriving and being defeated by Harding. Melody arrived with Fitch, and freed Joel from a box of Lines of Forbiddance. While Fitch and Harding dueled, Joel helped Melody draw a maze of Lines of Forbiddance to occupy large numbers of Harding's wild chalklings. Fitch won the duel, and Joel threw a bucket of acid on Harding, which got rid of the Forgotten possessing him. The wild chalklings began to turn into students, which had been transformed. Melody hurridly dismissed her Lines of Forbiddance, and the Rithmatists were brought back. Included in the group was Melody's brother William, whom she joyfully embraced.
+>“*Oh dusts, oh dusts, oh dusts. We’re doomed. We’re going to die. *”
+>\- Melody as the Scribbler attacked[14]
 
-### Aftermath
->“*If we go out, we go out dramatically! Nine-pointer!*”
-\-Melody to Joel at the start of the Melee[16]
+Más tarde esa noche, Melody y Joel estaban dando un paseo cuando encontraron inconscientes a los hombres de Harding fuera de un dormitorio. Se dieron cuenta de que el Garabatos estaba atacando una de las residencias. En ese momento, Melody fue a buscar ayuda mientras Joel se dirigió al interior para enfrentarse al Garabatos. Joel descubrió que Harding era el Garabatos (Scribbler), y Nalizar llegó, pero Harding logró vencerlo. Melody llegó con Fitch y liberó a Joel de una caja hecha con Líneas de Prohibición [14]. Mientras Fitch y Harding se batían en duelo, Joel ayudó a Melody a dibujar un laberinto de Líneas de Prohibición para mantener ocupados a un gran número de los tizoides salvajes de Harding. Fitch ganó el duelo y Joel arrojó un cubo de ácido sobre Harding, lo cual eliminó al Olvidado que lo estaba poseyendo. Los tizoides salvajes comenzaron a convertirse en estudiantes, es decir, en aquellos que habían sido transformados. Melody se apresuró a disipar sus Líneas de Prohibición y los rithmatistas fueron traídos de vuelta. En el grupo se encontraba el hermano de Melody, William, a quien ella abrazó con alegría [15].
 
+### Las repercusiones
 
-As Fitch's only Rithmatist student, Melody was required to participate in the [[Melee\|Melee]]. In a move that was technically legal, Joel joined Melody's team at the last moment. They were placed at random in the center of the arena, the worst position. They worked together as a team during the melee, Joel drawing lines with his chalk and Melody tracing them with hers. Joel also drew Xs in various points to denote where Melody should draw chalklings. They drew a complex [[/wiki/Rithmatics#Easton Defense]], a nine-pointer. With both Joel’s mastery of Rithmatic defenses and Melody’s skill with chalklings, they won the melee, defeating Nalizar’s students and everyone else.
+>“*If we go out, we go out dramatically! Nine-pointer! *”
+>\- Melody to Joel at the start of the Melee[16]
 
-
-
-https://coppermind.net/wiki/Melody_Muns
+Como la única estudiante rithmatista de Fitch, Melody estaba obligada a participar en la [[Melé\|melé]]. En una maniobra técnicamente legal, Joel se unió al equipo de Melody en el último momento. Fueron colocados al azar en el centro de la arena, la peor posición. Trabajaron juntos como un equipo durante la melé, con Joel dibujando líneas con su tiza y Melody calcándolas con la suya. Joel también dibujaba equis en varios puntos para señalar dónde Melody debía trazar tizoides. Dibujaron una [[Rithmática\|Defensa Easton]] compleja, formada por un gran círculo de nueve puntos. Con el dominio de Joel en las defensas rithmáticas y la habilidad de Melody con los tizoides, ganaron la melé, derrotando a los estudiantes de Nalizar y a todos los demás [17].

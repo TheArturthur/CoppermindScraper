@@ -1,265 +1,142 @@
+"""Build the graph data for NodeGraphCoppermind from the Obsidian pages.
+
+Reads every markdown page written by CosmereWiki.py, turns each page into a
+node and each [[wiki link]] between two crawled pages into a link, and writes
+NodeGraphCoppermind/src/nodesData.json and linksData.json. No network needed.
+
+Usage:
+    python WikiToNodes.py [--pages Cosmere] [--out NodeGraphCoppermind/src]
+"""
+
+import argparse
 import json
-import requests
-from concurrent.futures import ThreadPoolExecutor, as_completed
-import time
-
-from bs4 import BeautifulSoup
-BaseURL = "https://coppermind.net"
-URL = "/wiki/Cosmere"
-
-headers = {
-    'User-Agent': "Scraping coppermids to visualize it. Contact me at Discord: Emtkjaer#6677"}
+import os
+import re
+from os.path import join
+
+# Tag ids are what the React app colours and filters by; keep them in English.
+# Each group lists the keywords (English and Spanish) that point to that tag.
+TAG_GROUPS = [
+    ["stormlight archive", "roshar", "archivo de las tormentas"],
+    ["alcatraz"],
+    ["mistborn", "scadrial", "scadrian", "nacidos de la bruma", "scadriano"],
+    ["mistborn era 1"],
+    ["mistborn era 2"],
+    ["elantris"],
+    ["rithmatist", "rithmatista"],
+    ["reckoners"],
+    ["legion", "legión"],
+    ["emperor's soul", "alma del emperador"],
+    ["warbreaker", "nalthis", "aliento de los dioses"],
+    ["white sand", "taldain", "arena blanca"],
+    ["first of the sun", "sixth of the dusk", "primero del sol", "sexto del ocaso"],
+    ["threnody", "trenodia"],
+    ["cosmere"],
+    # "Escuadrón" (Skyward's Spanish title) is skipped: it also means any squad.
+    ["skyward", "cytoverse", "citoverso"],
+    ["brandon sanderson"],
+    ["dark one"],
+]
+
+# [[Target]], [[Target\|text]], [[Target|text]] and caption links <<Target\|text>>
+LINK_RE = re.compile(r"(?:\[\[|<<)([^\]\[|\\>]+?)(?:\\?\|[^\]>]*)?(?:\]\]|>>)")
+
+
+def parse_page(path):
+    """Returns (front matter dict, body) for one markdown page."""
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    front = {"aliases": []}
+    if text.startswith("---\n"):
+        header, _, text = text[4:].partition("\n---\n")
+        key = None
+        for line in header.splitlines():
+            if line.startswith("  - ") and key == "aliases":
+                front["aliases"].append(json.loads(line[4:]))
+            elif ":" in line:
+                key, _, value = line.partition(":")
+                key = key.strip()
+                if value.strip():
+                    front[key] = json.loads(value.strip())
+    else:  # pages from the old scraper end with their URL instead
+        last = text.rstrip().rsplit("\n", 1)[-1]
+        if last.startswith("http"):
+            front["url"] = last
+    return front, text
+
+
+def find_book_tags(text):
+    text = text.lower()
+    page_tags = []
+    tag_count = 0
+    main_tag = ""
+
+    for group in TAG_GROUPS:
+        group_count = 0
+        for keyword in group:
+            if keyword in text:
+                if group[0] not in page_tags:
+                    page_tags.append(group[0])
+                group_count += text.count(keyword)
+                if group_count > tag_count:
+                    main_tag = group[0]
+                    tag_count = group_count
+
+    return {"mainTag": main_tag, "bookTags": page_tags}
+
+
+def build_graph(pages_dir):
+    pages = {}  # title -> (url, body)
+    resolve = {}  # link target (title or alias, lowercased) -> title
+
+    for name in sorted(os.listdir(pages_dir)):
+        if not name.endswith(".md"):
+            continue
+        title = name[:-3]
+        front, body = parse_page(join(pages_dir, name))
+        pages[title] = (front.get("url", ""), body)
+        resolve[title.lower()] = title
+        for alias in front["aliases"]:
+            resolve.setdefault(alias.lower(), title)
+
+    nodes = []
+    links = []
+    seen_links = set()
+    for title, (url, body) in pages.items():
+        val = 0
+        for match in LINK_RE.finditer(body):
+            target = resolve.get(match.group(1).strip().lower())
+            if target is None or target == title or target.startswith("attachments/"):
+                continue
+            val += 1
+            key = frozenset((title, target))
+            if key not in seen_links:
+                seen_links.add(key)
+                links.append({"source": title, "target": target})
+        nodes.append(
+            {"id": title, "name": title, "val": val, "url": url, "tags": find_book_tags(body)}
+        )
 
-nodes = []
-links = []
+    return nodes, links
 
 
-class Node:
-    val = 0
-    tags = []
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
+    parser.add_argument("--pages", default="Cosmere")
+    parser.add_argument("--out", default="NodeGraphCoppermind/src")
+    args = parser.parse_args()
 
-    def __init__(self, title, url):
-        self.title = title
-        self.url = url
+    nodes, links = build_graph(args.pages)
+    if not nodes:
+        raise SystemExit(f"No pages found in {args.pages}; run CosmereWiki.py first.")
 
-    def json(self):
-        return {"id": self.title, "name": self.title, "val": self.val, "url": self.url, "tags": self.tags}
+    with open(join(args.out, "nodesData.json"), "w", encoding="utf-8") as f:
+        json.dump(nodes, f, indent=4, ensure_ascii=False)
+    with open(join(args.out, "linksData.json"), "w", encoding="utf-8") as f:
+        json.dump(links, f, indent=4, ensure_ascii=False)
 
+    print(f"{len(nodes)} nodes and {len(links)} links written to {args.out}")
 
-class Link:
-    val = 0
-
-    def __init__(self, source, target):
-        self.source = source
-        self.target = target
-
-    def __eq__(self, other):
-        if isinstance(other, Link):
-            if (self.source == other.source and self.target == other.target) or (self.source == other.target and self.target == other.source):
-                return True
-        return False
-
-    def json(self):
-        return {"source": self.source, "target": self.target}
-
-
-wikiQueue = []
-urlContent = [[], [], [], []]
-
-
-def findBookTag(content):
-    try:
-        for wrap in content.find_all(class_="mw-references-wrap"):
-            wrap.decompose()
-    except:
-        pass
-
-    try:
-        for navbar in content.find_all(class_="navbar"):
-            navbar.decompose()
-    except:
-        pass
-
-    try:
-        content.find(class_="navaid").decompose()
-    except:
-        pass
-
-    contentText = content.text.lower()
 
-    tagsArray = [
-        ["stormlight archive", "roshar"],
-        ["alcatraz"],
-        ["mistborn", "scadrial", "scadrian"],
-        ["mistborn era 1"],
-        ["mistborn era 2"],
-        ["elantris"],
-        ["rithmatist"],
-        ["reckoners"],
-        ["legion"],
-        ["emperor's soul"],
-        ["warbreaker", "nalthis"],
-        ["white sand", "taldain"],
-        ["first of the sun", "sixth of the dusk"],
-        ["threnody"],
-        ["cosmere"],
-        ["skyward", "cytoverse"],
-        ["brandon sanderson"],
-        ["dark one"]]
-
-    pageTags = []
-
-    tagCount = 0
-    mainTag = ""
-
-    for tags in tagsArray:
-        tagGroup = 0
-        for tag in tags:
-            if (tag in contentText):
-                if tags[0] not in pageTags:
-                    pageTags.append(tags[0])
-
-                tagGroup += contentText.count(tag)
-
-                if tagGroup > tagCount:
-                    mainTag = tags[0]
-                    tagCount = tagGroup
-
-    return {"mainTag": mainTag, "bookTags": pageTags}
-
-
-def getTitle(url):
-
-    if url is None:
-        return None
-
-    if url in urlContent[0]:
-        return urlContent[1][urlContent[0].index(url)]
-
-    if ("File:" in url or "Artists" in url or "edit" in url or "/Cover" in url
-            or "#" in url or ":" in url or "wikipedia" in url):
-        return None
-
-    try:
-        pageHTML = requests.get(url=BaseURL + url, headers=headers)
-        doc = BeautifulSoup(pageHTML.text, "html.parser")
-        title = doc.find(id="firstHeading")
-        if title is not None:
-            title = title.text
-        else:
-            return None
-    except KeyError:
-        print("There was an Error1")
-        return None
-
-    if ("File:" in title or "Artists" in title or "#" in title or "edit" in title
-            or "/" in title or ":" in title or "wikipedia" in pageHTML.url):
-        urlContent[0].append(url)
-        urlContent[1].append(None)
-        urlContent[2].append(None)
-        urlContent[3].append(None)
-        return None
-
-    content = doc.find(class_="mw-parser-output")
-    if content is None:
-        return None
-
-    if title in urlContent[1]:
-        urlContent[0].append(url)
-        urlContent[1].append(title)
-        urlContent[2].append(None)
-        urlContent[3].append(pageHTML.url)
-        return title
-
-    urlContent[0].append(url)
-    urlContent[1].append(title)
-    urlContent[2].append(content)
-    urlContent[3].append(pageHTML.url)
-
-    wikiQueue.append(title)
-
-    print(f"Queued: {title :<28} from: {url}")
-
-    return title
-
-
-def refToLink(a, title):
-
-    try:
-        if a['class'][0] == "external" or a['class'][0] == "extiw" or a['class'][0] == "image":
-            return None
-    except KeyError:
-        pass
-
-    if len(a.find_parents(class_="navaid")) > 0:
-        return None
-
-    if len(a.find_parents(class_="navbar")) > 0:
-        return None
-
-    ref = a.get('href')
-    target = getTitle(ref)
-
-    if target:
-        return Link(title, target)
-
-    return None
-
-
-def pageToNode(title, content, node):
-
-    aTags = None
-    try:
-        aTags = content.find_all('a')
-    except:
-        print("There was an Error3")
-        return
-
-    if aTags is None:
-        return
-
-    processes = []
-    with ThreadPoolExecutor(max_workers=70) as executor:
-        for aTag in aTags:
-            processes.append(executor.submit(refToLink, aTag, title))
-
-        for link in as_completed(processes):
-            if link.result():
-                node.val += 1
-                if link.result() not in links:
-                    links.append(link.result())
-
-    node.tags = findBookTag(content)
-
-    nodes.append(node)
-
-
-def nodesToJson(nodes, links):
-
-    nodesJson = []
-    for node in nodes:
-        nodesJson.append(node.json())
-    nodeFile = open(f"NodeGraphCoppermind/src/nodesData.json",
-                    "w", encoding="utf-8")
-    nodesData = json.dumps(nodesJson, indent=4)
-
-    nodeFile.write(nodesData)
-    nodeFile.close()
-
-    linksJson = []
-    for link in links:
-        linksJson.append(link.json())
-    linkFile = open(f"NodeGraphCoppermind/src/linksData.json",
-                    "w", encoding="utf-8")
-    nodesData = json.dumps(linksJson, indent=4)
-
-    linkFile.write(nodesData)
-    linkFile.close()
-
-
-getTitle(URL)
-
-completed = 0
-start = time.time()
-while len(wikiQueue) > 0:
-
-    wikiPage = wikiQueue.pop(0)
-    print(f"\nQueue : {str(len(wikiQueue)) :<5} Completed:{completed :<5} | Curent: {wikiPage:<20}  | Time elapsed: {round(time.time() - start)}s | {round((time.time() - start) / 60)}m")
-
-    pageIndex = urlContent[1].index(wikiPage)
-    content = urlContent[2][pageIndex]
-
-    pageNode = Node(wikiPage, urlContent[3][pageIndex])
-
-    pageToNode(wikiPage, content, pageNode)
-
-    urlContent[2][urlContent[1].index(wikiPage)] = "Done"
-
-    completed += 1
-
-print(
-    f"Queue:{str(len(wikiQueue)) :<5} Completed:{completed :<5} | Time elapsed: {round(time.time() - start)}s | {round((time.time() - start) / 60)}m")
-
-nodesToJson(nodes, links)
-print("Nodes and links written")
-print(f"{len(nodes)} nodes and {len(links)} links. Total: {len(nodes)+len(links)}")
+if __name__ == "__main__":
+    main()

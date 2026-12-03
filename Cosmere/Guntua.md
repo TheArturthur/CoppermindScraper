@@ -1,16 +1,15 @@
-|**Guntua**|
+---
+url: "https://es.coppermind.net/wiki/Guntua"
+---
+|**Guntua **||
 |-|-|
-|**Profession**|Pirate|
-|**Species**|[[Heklo\|Heklo]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Cytonic\|Cytonic]]*|
+|**Oficio **|Pirata|
+|**Especie **|[[Heklo]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
 
-**Guntua** is a [[Heklo\|heklo]] pirate in the [[Belt\|belt]] of the [[Nowhere\|nowhere]], and is a pilot in the [[Broadsider Faction\|Broadsiders]].
+**Guntua** es un [[Heklo\|heklo]] pirata del [[Cinturón\|cinturón]] de la [[Ninguna-parte\|ninguna-parte]], y es piloto de los [[Facción de los Costaderos\|Costaderos]].[1]
 
-## History
-Guntua used to work at [[Surehold\|Surehold]], and was part of the large group that defected alongside [[Peg\|Peg]]. She joined up as a pilot in the Broadsider Faction, and piloted a powerful two-seat striker, which was equipped with formidable destructors and a twin booster. It was the best of Peg's ships. After a fea years in the Broadsiders, Guntua decided she wanted to take a step back from flying, and take a break to work on the ground crew. After [[Spensa Nightshade\|Spensa Nightshade]] became the pirate champion, she was allowed to take Guntua's old fighter.
+## Historia
 
-
-
-https://coppermind.net/wiki/Guntua
+Guntua trabajaba en [[Fuerteseguro]] y formó parte del numeroso grupo que desertó junto a [[Palo (Escuadrón)\|Palo]]. Se alistó como piloto en la facción Costadera, y pilotaba una poderosa nave de ataque biplaza, equipada con formidables destructores y un propulsor gemelo. Era la mejor de las naves de Palo. Tras fea años en los Costaderos, Guntua decidió que quería dar un paso atrás en el pilotaje, y tomarse un descanso para trabajar en el equipo de tierra. Después de que [[Spensa Nightshade]] se convirtiera en la campeona pirata, se le permitió tomar el viejo caza de Guntua.[1]

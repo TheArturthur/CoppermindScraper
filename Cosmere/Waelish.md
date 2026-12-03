@@ -1,13 +1,15 @@
-|**Waelish**|
+---
+url: "https://es.coppermind.net/wiki/Waelish"
+---
+|**Waelish **||
 |-|-|
-|**World of Origin**|[[Earth (Frugal Wizard)\|Earth (Frugal Wizard)]]|
+|**Mundo de origen **|Earth (Frugal Wizard)🐱︎|
 
-> [!info] This page or section needs to be updated with new information for *[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-The **Waelish** are a people on the [[Earth (Frugal Wizard)\|alternate medieval Earth]]. They are enemies of the [[Weswarans\|Weswarans]]. They are ruled by a king, the [[Black Bear\|Black Bear]], who has ruled unnaturally long. His kingdom is a dark forest.
-The war between the Waelish and the Weswarans led to the [[Battle of Badon\|battle of Badon]], where the monstrous wolf [[Fenris\|Fenris]] killed the goddess [[Friag\|Friag]].
-The Waelish are this alternate dimension's version of the Britons. [[John West\|John West]] recognizes the word as related to "Welsh".
+The **Waelish** are a people on the alternate medieval Earth. They are enemies of the Weswarans[1]. They are ruled by a king, the Black Bear,[2] who has ruled unnaturally long[3]. His kingdom is a dark forest[4].
 
+The war between the Waelish and the Weswarans led to the battle of Badon, where the monstrous wolf [[Fenris]] killed the goddess [[Friag]][5].
 
-
-https://coppermind.net/wiki/Waelish
+The Waelish are this alternate dimension's version of the Britons[1]. [[John West]] recognizes the word as related to "Welsh"[6].

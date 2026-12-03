@@ -1,30 +1,33 @@
-|**Tarson**|
+---
+url: "https://es.coppermind.net/wiki/Tarson"
+---
+|**Tarson **||
 |-|-|
-|**Died**|c 341 [[Catacendre\|PC]]|
-|**Abilities**|[[/wiki/Pewter#Allomantic Use]] |
-|**Groups**|[[Vanishers\|Vanishers]]|
-|**Ethnicity**|[[Koloss\|Koloss]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Fallecido **|c 341 [[Catacendro\|PC]]|
+|**Capacidades **|[[Peltre\|Brazo de peltre]]([[Sabio]])|
+|**Grupo **|[[Desvanecedores]]🐱︎|
+|**Etnia **|[[Koloss]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
-**Tarson** is a [[Koloss\|koloss-blooded]] [[Pewter\|pewter]] [[Misting\|Misting]] (aka a [[Pewterarm\|Pewterarm]]) on [[Scadrial\|Scadrial]]. He is a [[Pewter\|pewter]] [[Savant\|savant]].
+**Tarson** es un [[Koloss\|sangre koloss]] [[Brumoso\|brumoso]] de [[Peltre\|peltre]]  (también conocido como [[Brazo de peltre\|brazo de peltre]]) en [[Scadrial]].[1] Es un [[Sabio\|sabio]] de [[Peltre\|peltre]].[2]
 
-## Appearance and Personality
-Tarson is the child of a full koloss-blooded and a human Allomancer. He has a mottled, grey complexion, a thick neck and a solid build. He is easily identifiable as koloss-blooded. Tarson is shorter than average, but will continue to grow taller throughout his life due to his koloss blood.  He is in his twenties and has a faint Roughs accent.
-During the fight at the wedding Tarson carries both a shotgun and one of the aluminum pistols. He also wears an aluminum foil cover under his hat.
+## Apariencia y personalidad
 
->“* Of them all, only Tarson-dear, brutal Tarson-had anything resembling true loyalty.*”
-\- Miles about Tarson [5]
+Tarson es hijo de un koloss pura sangre y un humano alomante.[3] Tiene la tez moteada y grisácea, cuello grueso y una estructura sólida. Es fácilmente reconocible como sangre koloss. Tarson es más bajo que el promedio, pero seguirá creciendo más a lo largo de su vida debido a su sangre de koloss.  Está en la veintena y tiene un ligero acento de los Áridos.
 
+Durante la pelea en la boda, Tarson lleva consigo una escopeta y una de las pistolas de aluminio. También lleva una cubierta de papel de aluminio debajo de su sombrero.[4]
 
-Tarson is second in command of the [[Vanishers\|Vanishers]] under [[Miles Dagouter\|Miles Dagouter]]. Despite being second in command, Tarson does not take initiative or have an active leadership role in the Vanishers. He is described by one of the captured Vanishers as "not the boss of anything. He just hits stuff." Tarson acts more as Miles' enforcer. He carries out Miles' orders and reports back. He is more violent than most of the Vanishers, perhaps a combination of his koloss blood combined with the mentality of a Pewterarm to take direct action. Tarson needs Miles to explain any plan rather than just acting immediately.
+>“* De todos ellos, solo Tarson (el querido y brutal Tarson) tenía algo parecido a la verdadera lealtad. *”
+>\- Miles sobre Tarson [5]
 
-## History
-During the [[Yomen-Ostlin wedding dinner\|Yomen-Ostlin wedding dinner]], he shook down the guests for valuables, including [[Waxillium Ladrian\|Waxillium Ladrian]] and [[Wayne\|Wayne]]. Among the valuables he stole was Wayne's lucky hat. Using the drawings provided by Miles of various nobles, he groped and kidnapped [[Marasi Colms\|Marasi Colms]] at gunpoint. He realized the importance of Marasi's notebook (which has descriptions of Tarson and others Vanishers) and also took it with him. He held Marasi hostage until she broke free by slamming her head into his chin as he fired his gun at Waxillium, who then shot him in the arm.
-Tarson is later seen in the Vanisher's workshop with Miles. He reported when Wax and Wayne had found their first base in the factory, and that the men were beginning to have fears about Miles selling them out. Tarson was present during the heist of the [[Breaknaught\|Breaknaught]] and stopped Tekial engineers and guards from hindering the Vanishers.
-In the attack on the Vanishers' lair Tarson attacked Waxillium, but was distracted by the appearance of Wayne. Wayne took him on and fought him to a standstill with neither able to take the upper hand. Tarson directed the Vanishers to target Wayne, forcing him away. Later, Tarson used Marasi as a human shield as part of Miles's plan to force Waxillium to surrender.  He was killed when Wax managed to hit him in the head with a bullet deflected by another shot. The shot ruined Wayne's lucky hat.
+Tarson es el segundo al mando de los [[Desvanecedores]] bajo [[Miles Dagouter]]. A pesar de ser el segundo al mando, Tarson no toma la iniciativa ni tiene un papel de liderazgo activo en los Desvanecedores. Es descrito por uno de los Desvanecedores capturados como "no es jefe de nada. Solo pega".[6] Tarson actúa más como el ejecutor de Miles. Lleva a cabo las órdenes de Miles y luego informa. Es más violento que la mayoría de los Desvanecedores, tal vez una combinación de su sangre de koloss con la mentalidad de un brazo de peltre para tomar medidas directas. Tarson necesita que Miles le explique cualquier plan en lugar de actuar de inmediato.
 
+## Historia
 
+Durante el [[Banquete nupcial Yomen-Ostlin\|banquete nupcial Yomen-Ostlin]], sacudió a los invitados en busca de objetos de valor, incluyendo a [[Waxillium Ladrian]] y [[Wayne]]. Entre los objetos de valor que robó estaba el sombrero de la suerte de Wayne. Utilizando los dibujos de varios nobles proporcionados por Miles, agarró y secuestró a [[Marasi Colms]] a punta de pistola. Se dio cuenta de la importancia del cuaderno de Marasi (el cual tiene descripciones de Tarson y otros Desvanecedores) y también se lo llevó. Mantuvo a Marasi como rehén hasta que ella logró liberarse golpeando la cabeza contra su barbilla mientras él disparaba su pistola apuntando a Waxillium, quien luego le disparó en el brazo.[4][1]
 
-https://coppermind.net/wiki/Tarson
+Más tarde se ve a Tarson en el taller de los Desvanecedores con Miles. Él informó cuando Wax y Wayne encontraron su primera base en la fábrica, y que los hombres comenzaban a temer que Miles los traicionase. Tarson estuvo presente durante el asalto al [[Inexpugnable]] y detuvo a los ingenieros y guardias de Tekial para que no obstaculizasen a los Desvanecedores.
+
+En el ataque al escondite de los Desvanecedores, Tarson atacó a Waxillium, pero se distrajo por la aparición de Wayne. Wayne se enfrentó con él y lucharon hasta quedar en un punto muerto, sin que ninguno pudiese tomar ventaja. Tarson mandó a los Desvanecedores para que atacasen a Wayne, obligándolo a alejarse. Más tarde, Tarson usó a Marasi como escudo humano como parte del plan de Miles para obligar a Waxillium a rendirse.  Fue asesinado cuando Wax logró golpearlo en la cabeza con una bala desviada por otro disparo. El disparo arruinó el sombrero de la suerte de Wayne.[7]

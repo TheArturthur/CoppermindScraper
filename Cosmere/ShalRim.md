@@ -1,11 +1,12 @@
-|**ShalRim**|
+---
+url: "https://es.coppermind.net/wiki/ShalRim"
+aliases:
+  - "Shalrim"
+---
+|**ShalRim **||
 |-|-|
-|**Type**|Fabric|
-|**World of Origin**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Fabric|
+|**Mundo de origen **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-**ShalRim** is a [[Dayside\|Daysider]] fabric on [[Taldain\|Taldain]]. It is known for being strong as well as comfortable. [[Raagent\|Raagent]] preferred ShalRim over [[Darkside\|Darkside]] materials for his bed sheets. The material is strong enough that [[Sharezan\|Sharezan]] was able to use Raagent's ShalRim blanket to securely tie him up.
-
-
-
-https://coppermind.net/wiki/ShalRim
+**ShalRim** is a Daysider fabric on [[Taldain]]. It is known for being strong as well as comfortable. [[Raagent]] preferred ShalRim over Darkside materials for his bed sheets. The material is strong enough that [[Sharezan]] was able to use Raagent's ShalRim blanket to securely tie him up.[1]

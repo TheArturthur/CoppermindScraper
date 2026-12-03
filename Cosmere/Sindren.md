@@ -1,28 +1,35 @@
-|**Sindren**|
+---
+url: "https://es.coppermind.net/wiki/Sindren"
+---
+|**Sindren **||
 |-|-|
-|**Groups**|[[Vanishers\|Vanishers]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Grupo **|[[Desvanecedores]]🐱︎|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
-**Sindren** is a member of the [[Vanishers\|Vanishers]] in [[Elendel\|Elendel]].
+**Sindren** es un miembro de los [[Desvanecedores]] en [[Elendel]].[1]
 
-## Appearance and Personality
->“*Boss is always talking about how things will be better when he’s in charge, and how [[Elendel\|the city]] betrayed him, and stuff. But the city betrays everyone. That’s how life is.*”
-\-Sindren on Miles Dagouter's ideology.[1]
+## Apariencia y personalidad
 
-Sindren is a short young man with big ears and wide eyes. He has an accent of a man from the Inner Seventh Octant, with a touch of millworker to it. He is nervous and a touch jumpy, and has a voice that gets squeaky when he's nervous or under pressure.
-Sindren is not a hardened criminal, nor is he particularly competent at it. Sindren was only a member of the Vanishers for a couple weeks, and so is still mostly a normal young man instead of a professional thug. In fact, he is a touch gullible. With nothing more than a disguise and a simple change of accent, Wayne was able to trick him into revealing the Vanisher's home base and the name of the man who recruited them. 
-Sindren only joined the Vanishers for a bit of money, he does not care much about [[Miles Dagouter\|Miles Dagouter's]] idealogy, or getting payback from the city. He is resigned to the fact that life is unfair for the poor and lower classes.
+>“*El jefe está siempre hablando de cómo las cosas serán mejor cuando esté al mando, y cómo [[Elendel\|la ciudad]] lo traicionó, y esas cosas. Pero la ciudad traiciona a todo el mundo. Así es la vida. *”
+>\- Sindren sobre lo que piensa Miles Dagouter.[1]
 
-## History
-Sindren grew up in the Inner Seventh Octant of Elendel with a father that was probably a millworker.
-Sindren was recruited by [[Clamps\|Clamps]] into the Vanishers to make a little money. He stayed at a foundry in [[Longard\|Longard]] almost all the time, only leaving to go on raids, likely including the robbery at the [[Coolerim Playhouse\|Coolerim Playhouse]]. After about two weeks as a member of the gang, he participated in the raid on the [[Yomen-Ostlin wedding dinner\|Yomen-Ostlin wedding dinner]], and was captured by High Lord [[Waxillium Ladrian\|Waxillium Ladrian]] and [[Wayne\|Wayne]]. It seems likely that Wayne was the one that defeated Sindren, since his dueling canes are non-lethal. Sindren and five other members of the Vanishers were arrested by Captain [[Brettin\|Brettin]] and brought to the Fourth Octant constabulary precinct offices.
-[[Wayne\|Wayne]], in the guise of Captain Guffon Trenchant, talked his way past Brettin and into the interview rooms with the Vanishers. After tricking another Vanisher into disclosing that Sindren was most likely to talk, Wayne spoke to Sindren. Throwing up a [[Bendalloy\|time bubble]] around the two of them, Wayne convinced Sindren that he too was a member of the Vanishers. In their conversation, Sindren revealed that he had been recruited by Clamps and that the Vanishers had been working out of the Longard foundry
-Wayne, still pretending to be a Vanisher, told Sindren that by evening he should reveal everything he knew to the constables because he did not know anything damaging. Wayne told Sindren to confess after they promised him freedom in exchange for his confession in front of an honest solicitor named [[Arintol\|Arintol]]. He also told Sindren that the other Vanishers might not know that he had been instructed to confess, so that he should go to the [[Roughs\|Roughs]] as soon as he was free to start a new life at the mills.
-The constables found the foundry that same night, so Sindren presumably confessed, although it is unknown if he listened to the rest of Wayne's advice.
+Sindren es un joven bajo con grandes orejas y ojos anchos.[1] Tiene el acento de un hombre del Interior del Séptimo Octante, con un toque de trabajador de las fábricas. Está nervioso y un poco inquieto, y tiene una voz que se vuelve aguda cuando está en ese estado o bajo presión.
 
+Sindren no es un criminal curtido, ni es particularmente competente en ello.[1] Sindren había sido miembro de los Desvanecedores por un par de semanas, por lo que sigue siendo en su mayoría un joven normal en lugar de un matón profesional. De hecho, es un poco crédulo. Con nada más que un disfraz y un simple cambio de acento, Wayne fue capaz de engañarlo para que revelase la base de operaciones de los Desvanecedores y el nombre del hombre que los reclutó.
 
+Sindren se unió a los Desvanecedores solo por un poco de dinero, a él no le importa mucho lo que piense [[Miles Dagouter]] o vengarse de la ciudad.[1] Está resignado al hecho de que la vida es injusta para los pobres y las clases bajas
 
-https://coppermind.net/wiki/Sindren
+## Historia
+
+Sindren creció en el Interior del Séptimo Octante de Elendel con un padre que probablemente fue trabajador de las fábricas.[1]
+
+Sindren fue reclutado por [[Clamps]] en los Desvanecedores para hacer algo de dinero.[1] Estuvo un una fundición en [[Longard]] casi todo el tiempo, saliendo solo para ir a asaltos, probablemente incluyendo el robo en el [[Teatro Coolerim]].[2] Tras unas dos semanas como miembro de la banda,[1] participó en el asalto al [[Banquete nupcial Yomen-Ostlin\|banquete nupcial Yomen-Ostlin]],[3] y fue capturado por el Gran Señor [[Waxillium Ladrian]] y [[Wayne]]. Parece probable que Wayne fuese quien derrotó a Sindren, ya que sus bastones de duelo son no letales. Sindren y otros cinco miembros de los Desvanecedores fueron arrestados por el capitán [[Brettin]][4] y llevado a las oficinas de la comisaría del Cuarto Octante.[1]
+
+[[Wayne]], disfrazado como el Capitán Guffon Trenchant, convenció a Brettin y logró entrar a las salas de interrogatorios con los Desvanecedores.[1] Después de engañar a otro desvanecedor para que revelase que Sindren era el que hablaría más probablemente, Wayne habló con este. Arrojando una [[Bendaleo\|burbuja de velocidad]] alrededor de los dos, Wayne convenció a Sindren de que él también era un miembro de los Desvanecedores. En su conversación, Sindren reveló que había sido reclutado por Clamps y que los Desvanecedores habían estado trabajando en la fundición Longard.
+
+Wayne, todavía fingiendo ser un desvanecedor, le dijo a Sindren que a la tarde debería revelar todo lo que sabía a los policías ya que él no sabía nada comprometedor.[1] Wayne le dijo a Sindren que confesase después de que le prometiesen libertad a cambio de su confesión frente a un abogado honesto llamado [[Arintol]]. También le dijo a Sindren que los otros desvanecedores podrían no saber que se le había ordenado confesar, por lo que debería ir a [[Los Áridos\|los Áridos]] tan pronto como estuviese libre para comenzar una nueva vida en las fábricas.
+
+Los alguaciles encontraron la fundición esa misma noche,[5] por lo que presumiblemente Sindren confesó, aunque se desconoce si siguió el resto del consejo de Wayne.

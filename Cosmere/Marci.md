@@ -1,11 +1,11 @@
-|**Marci**|
+---
+url: "https://es.coppermind.net/wiki/Marci"
+---
+|**Marci **||
 |-|-|
-|**Groups**|[[Aspect\|Aspect]]|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
+|**Grupos **|[[Aspecto\|Aspectos]]|
+|**Mundo natal **|[[Tierra (Legión)]]|
 
-**Marci** is one of [[Stephen Leeds\|Stephen Leeds']] [[Aspects\|aspects]].
-[[J.C.\|J.C.]] suggests bringing her along to infiltrate [[Wode\|Walters and Ostman Detention Enterprises]].
+**Marci** is one of [[Stephen Leeds]]' aspects.[1]
 
-
-
-https://coppermind.net/wiki/Marci
+[[J.C.]] suggests bringing her along to infiltrate [[Wode\|Walters and Ostman Detention Enterprises]].[1]

@@ -1,18 +1,18 @@
-|**ChanGaar**|
+---
+url: "https://es.coppermind.net/wiki/ChanGaar"
+---
+|**ChanGaar **||
 |-|-|
-|**Related to**|[[Kandra\|Kandra]]|
-|**Type**|Ritual, Capital Punishment|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Kandra]]|
+|**Tipo **|Ritual, la pena capital|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
->“*Know that your greatest sin was that of rebellion... Because of you, the Trust has been endangered, as has every kandra of every generation!*”
-\-KanPaar during TenSoon's sentencing[1]
+>“*Debes saber que tu mayor pecado fue el de la rebelión. ¡Por tu causa, la Confianza ha sido puesta en peligro, igual que todos los kandra de todas las generaciones *”
+>\- KanPaar durante la sentencia de TenSoon[1]
 
+**ChanGaar** es un ritual de encarcelamiento utilizado por los [[Kandra\|kandra]] en [[Scadrial]] para castigar a quienes han cometido los crímenes más graves.[1]
 
-**ChanGaar** is an imprisonment ritual used by the [[Kandra\|kandra]] on [[Scadrial\|Scadrial]] to punish those who have committed the most serious of crimes.
-The ritual consists of breaking the offending kandra's bones and then sealing them in a pit with only a small hole for food. The kandra is left there for ten generations, after which they are starved to death.
-[[KanPaar\|KanPaar]] sentences [[TenSoon\|TenSoon]] to ChanGaar for rebelling against the council and betraying the secret of how to control the kandra to [[Vin\|Vin]]. However, TenSoon uses his superior strength and speed that his canine body provides him to escape before it could be carried out.
+El ritual consiste en romper los huesos del kandra culpable y luego sellarlos en un pozo con sólo un pequeño agujero para la comida. El kandra se deja allí durante diez generaciones, tras lo cual se le mata de hambre.[1]
 
-
-
-https://coppermind.net/wiki/ChanGaar
+[[KanPaar]] condena a [[TenSoon]] a ChanGaar por rebelarse contra el consejo y revelar a [[Vin]] el secreto de cómo controlar a los kandra. Sin embargo, TenSoon utiliza su fuerza superior y la velocidad que le proporciona su cuerpo canino para escapar antes de que pueda llevarse a cabo.[1]

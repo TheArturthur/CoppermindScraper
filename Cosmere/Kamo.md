@@ -1,12 +1,12 @@
-|**Kamo**|
+---
+url: "https://es.coppermind.net/wiki/Kamo"
+---
+|**Kamo **||
 |-|-|
-|**Type**|Plant, drug|
-|**World of Origin**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Planta, droga|
+|**Mundo de origen **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-**Kamo** is a [[Kerztian\|Kerztian]] herb found on [[Taldain\|Taldain]]. It can be used as a drug to heighten emotions.
-[[Sharezan\|Sharezan]] used kamo as part of a torture designed to frighten [[Raagent\|Raagent]] to death. The herb likely needs to be consumed to have a psychoactive effect, as [[Ais\|Ais]] was able to see traces of kamo on Raagent's lips.
+El **kamo** es una hierba [[Kerzta\|kerztiana]] que se encuentra en [[Taldain]]. Puede usarse como droga para aumentar las emociones.[1]
 
-
-
-https://coppermind.net/wiki/Kamo
+[[Sharezan]] utilizó el kamo como parte de una tortura diseñada para asustar a [[Raagent]] hasta la muerte. Es probable que sea necesario consumir la hierba para que tenga un efecto psicoactivo, ya que [[Ais]] pudo ver restos de kamo en los labios de Raagent.[1]

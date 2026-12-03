@@ -1,20 +1,21 @@
-|**Maxin**|
+---
+url: "https://es.coppermind.net/wiki/Maxin"
+---
+|**Maxin **||
 |-|-|
-|**Profession**|Thief|
-|**Groups**|Huqin's crew|
-|**Nationality**|[[Azish\|Azish]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Ladrón|
+|**Grupo **|Banda de Huqin|
+|**Nacionalidad **|[[De Azir\|de Azir]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Maxin** is a thief and member of Huqin's crew who attempts to rob the [[Bronze Palace\|Bronze Palace]] in [[Azir\|Azir]] on [[Roshar\|Roshar]].
+**Maxin** es un ladrón y miembro de la banda de Huqin que intenta robar en el [[Palacio de Bronce]] en [[Azir]], en [[Roshar]].[1]
 
-## Appearance and Personality
-Like the rest of [[Huqin\|Huqin's]] crew (except [[Lift\|Lift]]), he is Azish and has dark hair and skin. He is optimistic that the crew will be able to pull off their planned heist.
+## Apariencia y personalidad
 
-## History
-During the attempted heist of the [[Bronze Palace\|Bronze Palace]] in 1173, Maxin and [[Tigzikk\|Tigzikk]] were assigned to infiltrate the gardens disguised as scribes so they could mingle with the bureaucrats gathered there during the choosing of the [[Prime Aqasix\|Prime Aqasix]]. They were acting as lookouts; if anything seemed amiss, they would use whistles to warn the rest of the crew that was robbing the palace. It is not clear if Maxin and Tigzikk escaped the palace with Huqin after [[Nale\|Nale's]] intervention.
+Como el resto de la banda de [[Huqin]] (excepto [[Lift]]), es azishiano y tiene el pelo y la piel oscuros.[1] Se muestra optimista y confía en que el equipo pueda llevar a cabo el atraco planeado.[1]
 
+## Historia
 
-
-https://coppermind.net/wiki/Maxin
+Durante el intento de robo del [[Palacio de Bronce]] en 1173, Maxin y [[Tigzikk]] fueron asignados a infiltrarse en los jardines disfrazados de escribas para poder mezclarse con los burócratas allí reunidos durante la elección del [[Aqasix Supremo]].[1] Actuaban como vigías; si algo parecía raro, usaban silbatos para avisar al resto de la banda que estaba asaltando el palacio.[1] No está claro si Maxin y Tigzikk escaparon del palacio con Huqin tras la intervención de [[Nale]].

@@ -1,42 +1,36 @@
-|**Kalkis**|
+---
+url: "https://es.coppermind.net/wiki/Kalkis"
+---
+|**Kalkis **||
 |-|-|
-|**Related to**|The [[Lord Ruler\|Lord Ruler]]|
-|**Era**|[[Classical Scadrial\|Classical Scadrial]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Lord Legislador]]|
+|**Era **|Scadrial clásico|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Kalkis** are rumored [[Metal\|metal]] beings created by the [[Lord Ruler\|Lord Ruler]] on [[Scadrial\|Scadrial]].
-Kalkis are thought to have been created at some point during the [[Final Empire\|Final Empire]]. They supposedly stayed hidden until the post-[[Catacendre\|Catacendre]] era, when they were rediscovered by a Scadrian [[Noble\|nobleman]] named [[Stefan Sauvage\|Stefan Sauvage]]. Sauvage referred to them as "Unknown Constructs of Antiquity" and claimed to know the location of a living tribe of kalkis. Their existence has not been confirmed.
+Los **kalkis**[fn 1] son supuestos seres [[Metal\|metálicos]] creados por el [[Lord Legislador]] en [[Scadrial]].[1]
 
-## Contents
+Se cree que los kalkis fueron creados en algún momento durante el [[Imperio Final]]. Aparentemente se mantuvieron ocultos hasta la era del post-[[Catacendro]], cuando fueron descubiertos por un [[Noble\|noble]] scadriano llamado [[Stefan Sauvage]]. Este se refirió a ellos como "misteriosos artefactos de la antigüedad" y afirmó conocer la localización de una de sus tribus.[1] Su existencia no ha sido confirmada.
 
-1 History. [[#History]] 
+## Historia
 
-1. [[#Stefan Sauvage.27s Map]] 
-1. [[#The Ghastly Gondola Incident]] 
+### Mapa de Stefan Sauvage
 
+Sauvage encargó un gran mapa tapizado de [[Nueva Seran]] en el 336 [[Catacendro\|PC]].[2] Añadió un bolsillo secreto al mapa y adjuntó una carta a su hija [[Nicelle Sauvage\|Nicelle]] con instrucciones sobre cómo encontrar a los kalkis, pero se desconoce cómo o dónde los encontró él. Stefan murió en circunstancias desconocidas y dejó el mapa en herencia a Nicelle.[1]
 
-2 Veracity. [[#Veracity]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+### El funesto funicular
 
+>“*Mi queridísima Nicelle,  En esta misiva habré de desvelarte, por fin, el secreto de los misteriosos artefactos de la antigüedad...*”
+>\- Carta de Stefan Sauvage a Nicelle[1]
 
-## History
-### Stefan Sauvage's Map
-Sauvage commissioned a large tapestry map of [[New Seran\|New Seran]] in 336 [[Catacendre\|PC]]; he added a secret pocket to the map and enclosed a letter to his daughter [[Nicelle Sauvage\|Nicelle]] that included instructions on how to find the kalkis. Nothing is known of how or where he found them. Stefan died under unknown circumstances and left the map to Nicelle as her inheritance.
+Tras la muerte de Stefan, Nicelle (también conocida como Nicki Savage) parecía saber que su padre había escondido instrucciones en el mapa, y partió con la misión de continuar su investigación. En el 342 [[Catacendro\|PC]], estando en Nueva Seran, tuvo un altercado con [[Nazh]], que quería el mapa para fines cartográficos. Este parecía desconocer el bolsillo oculto, refiriéndose al objeto como "un estúpido mapa". Durante el forcejeo, que ocurrió en un funicular, el tapiz se rompió en dos pedazos, quedándose Nazh con el más grande (que posteriormente anotó para [[Khriss]]).[2] Nicelle conservó el pedazo que contenía el bolsillo oculto. Tras un breve encuentro con un hombre cuya descripción encaja con la de [[Hoid]], regresó a casa y leyó la carta de su padre.[1]
 
-### The Ghastly Gondola Incident
->“*My dearest Nicelle,In this letter I am at long last able to disclose to you the secrets of the Unknown Constructs of Antiquity...*”
-\-Stefan Sauvage's letter to Nicelle[1]
+## Veracidad
 
-After Stefan's death, Nicelle (also known as Nicki Savage) seemed to be aware that her father had hidden instructions in the map and set out on a "quest" to continue his research. In 342 [[Catacendre\|PC]], she was in New Seran and got into an altercation with [[Nazh\|Nazh]], who wanted the map for cartographic purposes. Nazh appeared to be ignorant of the hidden pocket, referring to it as "just a stupid map". The map was torn into two pieces during the scuffle, which took place on a gondola; Nazh absconded with the larger portion of the map (and later annotated it for [[Khriss\|Khriss]]), but Nicelle retained the piece with the hidden pocket. After briefly encountering a man matching [[Hoid\|Hoid's]] description, she went home and read her father's letter.
+Aunque los kalkis no son mencionados durante el [[Scadrial clásico]], esto no refuta su existencia; el planeta tiene grandes extensiones de terreno y una población relativamente pequeña.[3] [[Scadriano del sur\|Sociedades enteras]] coexistieron en Scadrial sin ningún contacto durante bastante más de mil años,[4] luego no es descabellado que una pequeña tribu de seres pudiese permanecer oculta durante incluso más tiempo.
 
-## Veracity
-Although kalkis are not mentioned by anyone who lived during [[Classical Scadrial\|Classical Scadrial]], that does not preclude their existence; the planet has large, diverse landmasses and a relatively small population. [[Southern Scadrian\|Entire societies]] lived with no contact for well over a thousand years, so it is feasible that a small tribe of beings could stay hidden for even longer.
-Nicelle's depiction of the incident with Nazh appeared as part of a serialized broadsheet story in the embellished style of [[Allomancer Jak\|Allomancer Jak]], making it difficult to separate fact from fiction; kalkis are otherwise unknown, and may be apocryphal. However, a gondola was in fact damaged in New Seran and Nazh had a ripped portion of Stefan's map, implying that parts of Nicelle's story were accurate.
+La descripción de Nicelle del incidente con Nazh figuraba en un periódico como parte de una historia publicada por entregas en el adornado estilo propio de [[Alomante Jak]], lo que hace difícil separar los hechos de la ficción.[5] Más allá de esta mención, los kalkis son desconocidos y bien podrían ser ficticios. Sin embargo, se sabe que efectivamente un funicular resultó dañado en Nueva Seran por esas fechas,[1] y que Nazh tenía una parte arrancada del mapa de Stefan,[2]  lo que implica que al menos algunas partes de la historia de Nicelle eran exactas.
 
-## Trivia
-Nicelle's story was written by [[Isaac Stewart\|Isaac Stewart]], and could be continued in a future novella.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Kalkis
+- La historia de Nicelle fue escrita por [[Isaac Stewart]], y puede que continúe en una futura novela corta.[6]

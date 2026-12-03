@@ -1,23 +1,27 @@
-|**OreSeur**|
+---
+url: "https://es.coppermind.net/wiki/OreSeur"
+---
+|**OreSeur **||
 |-|-|
-||
-|**Born**|Third Generation|
-|**Died**|1023 [[Final Empire\|FE]]|
-|**Abilities**|[[Blessing of Potency\|Blessing of Potency]]|
-|**Aliases**|[[Renoux\|Renoux]]|
-|**Groups**|[[Kelsier's crew\|Kelsier's crew]], [[Preservers\|Preservers]]|
-|**Species**|[[Kandra\|Kandra]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|![[attachments/200px-OreSeur.jpg]]||
+|**Nacido en **|Tercera Generación|
+|**Fallecido **|1023 [[Imperio Final\|IF]][1]|
+|**Capacidades **|[[Bendición de la Potencia]][2]|
+|**Apodos **|[[Renoux]]|
+|**Grupo **|[[Banda de Kelsier]]🐱︎, [[Preservadores]]🐱︎|
+|**Especie **|[[Kandra]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**OreSeur** is a [[Kandra\|kandra]] from [[Scadrial\|Scadrial]].
-His [[Contract\|contract]] is with [[Kelsier\|Kelsier]] at first. He mainly imitates Lord [[Renoux\|Renoux]] and keeps an eye on [[Vin\|Vin]] while she acts as Valette Renoux. Upon Kelsier's death, his contract is passed to [[Vin\|Vin]]. She is angry with him because he knew of Kelsier's plan to die and inspire the [[Skaa\|skaa]] to fight, but did not stop it, though OreSeur only acted in accordance with his contract. Eventually, Vin’s disgust at the idea of a kandra eating humans drives her to order OreSeur to ingest the bones of a wolfhound instead. Mid-transformation, he is secretly killed and replaced by [[TenSoon\|TenSoon]].
-His contract is assigned to [[Kelsier\|Kelsier]] by [[KanPaar\|KanPaar]] even though it would be to act against the [[Lord Ruler\|Lord Ruler]], due to the high price Kelsier was willing to pay for it. Being a rather rebellious member of the Third Generation, OreSeur is one of the few kandra willing to accept this job, and he leaves the [[Kandra Homeland\|Kandra Homeland]] after a long period of retirement to do it.
-Like [[TenSoon\|TenSoon]], he is of the third generation of Kandra and was thus over 700 years old at the time of his death.
+**OreSeur** es un [[Kandra\|kandra]] de [[Scadrial]].[3]
 
-## Trivia
-Brandon wanted to write a short story from OreSeur's perspective to explore the kandra's motives for taking Kelsier's contract, as well as his feelings after [[Rashek\|Rashek]] was killed.
+En un principio, su contrato era con [[Kelsier]]. Principalmente se dedicaba a imitar a lord [[Renoux]] y echarle un ojo a [[Vin]] mientras actuaba como Valette Renoux. Tras la muerte de Kelsier, su contrato pasa a [[Vin]], quien está enfadada con él porque conocía el plan de Kelsier para morir e inspirar a los [[Skaa\|skaa]] a luchar y no le paró los pies, a pesar de que OreSeur sólo actuaba según su contrato. Con el tiempo, el disgusto de Vin hacia la idea de un kandra comiendo humanos hace que ordene a OreSeur ingerir los huesos de un “perro lobo”. A la mitad de su transformación, este es asesinado y sustituido por TenSoon.[2]
 
+[[KanPaar]] fue el que dió su contrato a [[Kelsier]], a pesar de que esto fuera actuar en contra del [[Lord Legislador\|lord Legislador]], todo a causa del alto precio que Kelsier estaba dispuesto a pagar por él.[4] Siendo un miembro bastante rebelde de la Tercera Generación, OreSeur es uno de los pocos kandra dispuestos a aceptar este trabajo y abandona la [[Tierra Natal kandra\|Tierra Natal]] para hacerlo tras un largo periodo de retiro.[5]
 
-https://coppermind.net/wiki/OreSeur
+Al igual que TenSoon, OreSeur es un kandra de la tercera generación y tenía más de 700 años cuando murió.[4]
+
+## Curiosidades
+
+- Brandon quería escribir una historia corta desde el punto de vista de OreSeur para explorar las razones por las que los kandra aceptaron el contrato de Kelsier y mostrar también sus sentimientos tras el asesinato de [[Rashek]].[5]

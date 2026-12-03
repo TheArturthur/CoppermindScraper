@@ -1,94 +1,69 @@
-|**Anguila aérea**|
+---
+url: "https://es.coppermind.net/wiki/Anguila_aérea"
+aliases:
+  - "Skyeel"
+---
+|**Anguila aérea **||
 |-|-|
-||
-|**Capacidades**|Flight|
-|**Mundo de origen**|[[Roshar\|Roshar]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Anguilas-aereas.png]]||
+|**Capacidades **|Vuelo|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra\|El ritmo de la guerra]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Skyeels** are a flying creature on [[Roshar\|Roshar]], typically found in coastal regions. Adult skyeels are typically 4-5 feet long, but are known to grow as long as 7 feet.
+Las **anguilas aéreas** son unas criaturas voladoras de [[Roshar]], que suelen encontrarse en las regiones costeras. Las anguilas aéreas adultas suelen medir entre 1,2 y 1,5 metros de largo, pero se sabe que llegan a medir hasta 2,2 metros.[1]
 
-## Sumario
+## Apariencia y anatomía
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
-2 Behavior. [[#Behavior]] 
-3 Cultural References. [[#Cultural References]] 
+![[attachments/232px-Skyeel_by_Abigail_Barker.jpg|]] 
 
-3. [[#Idioms]] 
+Su aspecto es similar al de las anguilas morenas, pero tienen un par adicional de aletas más grandes a lo largo de sus costados con bolsas de aire escondidas debajo de ellas que las ayudan a volar. Estas bolsas se desinflan cuando la anguila aérea se sumerge y se rellenan cuando extrae gases más ligeros que el aire de su presa durante el proceso digestivo. Poseen un segundo conjunto de mandíbulas, conocidas como mandíbulas faríngeas.[2]
 
+Cuando vuelan, pequeños [[Spren\|suertespren]] con forma de punta de flecha suelen aparecer y lanzarse a su alrededor y pueden ser la razón por la que pueden volar, ya que «matemáticamente» deberían ser más pesadas de lo que realmente son.[3]
 
-4 Notes. [[#Notes]] 
+Las anguilas aéreas tienen el vientre pálido para camuflarse con el cielo desde abajo y piel moteada en el lomo que les permite confundirse con el agua que sobrevuelan desde arriba.[2]
 
+![[attachments/250px-Skyeels_by_Eccos.jpg|]] 
 
-## Appearance and Anatomy
- 
-Para more images, ver .
-They look similar to the moray eels, but have an extra pair of larger flowing fins along their sides with air pouches tucked under them that help the skyeel fly. These pouches deflate as the skyeel dives and are refilled as the skyeel extracts lighter-than-air gasses from its prey during the digestive process. Skyeels possess a second set of jaws, known as pharyngeal jaws.
-When they fly, small arrow-headed [[/wiki/Spren#Luckspren]] often appear and dart around them and may be the reason skyeels can fly, as "mathematically" they should be heavier than they actually are.
-Skyeels have pale bellies so that they camouflage with the sky from below and dappled skin on their back that lets them blend in with the water they fly over from above.
+## Comportamiento
 
+Las anguilas aéreas son gráciles en el aire, pero algo torpes en tierra.[1]
 
-## Behavior
- 
-Skyeels are graceful as they undulate through the air, but somewhat awkward on land.
-Their diet consists of fish, small rodents (such as rats and minks) and crabs. When a skyeel spots prey, they go into a sharp dive and coil around it as they snatch it up. It can take an hour or two for a skyeel to refill its gas pouches after diving. During this time, they usually find somewhere to hide. Skyeels are known to fight over their prey.
-Skyeels nest and watch carefully over their young, and they have a reputation for being vicious and repellant.
+Su dieta consiste en peces, pequeños roedores (como ratas y visones) y cangrejos.  Cuando detectan una presa, se lanzan en picado y se enroscan alrededor de ella para atraparla. Pueden tardar una o dos horas en rellenar sus bolsas de gas después de bucear. Durante este tiempo, suelen buscar un lugar donde esconderse.[2] Son conocidas por luchar por sus presas.[4]
 
-## Cultural References
-[[Sebarial\|Sebarial]]'s banner has its glyphs stylized to look like a skyeel.
-The  of a ship is referred to as the eel's nest.
+Las anguilas aéreas anidan y vigilan cuidadosamente a sus crías,[5] y tienen fama de ser viciosas y repelentes.[4][6] Sin embargo, la tripulación del *[[Vela Errante (barco año 1174)\|Vela Errante]]* tiene a bordo una anguila aérea como mascota para cazar ratas, y a la mayoría de la tripulación le gusta.[7]
 
-### Idioms
->“*Hundreds of arrows split the sky, dimming the sun. They arced and fell, dropping like skyeels upon their prey.*”
-\-[9]
+## Referencias culturales
 
+![[attachments/250px-Skyeel_by_Jennifer_Mellen.jpg|]] 
+El estandarte de [[Sebarial]] tiene sus glifos estilizados para parecerse a una anguila aérea.[8]
 
->“*...Szeth moved among them, graceful as a skyeel,...*”
-\-[10]
+El nido de cuervos de un barco es llamado «nido de anguilas».[9]
 
+### Expresiones
 
->“*Jasnah's words fought in her mind, like skyeels with only one rat between them.*”
-\-[4]
+>“*Cientos de saetas hendieron el aire, oscureciendo el sol. Trazaron un arco y cayeron, como anguilas aéreas sobre su presa. *”
+>\- [10]
 
+>“*...Szeth se movía entre ellos, grácil como una anguila aérea, ... *”
+>\- [11]
 
->“*...watching over her like nesting skyeels with a single pup.*”
-\-[5]
+>“*Las palabras de Jasnah batallaban en su mente, como anguilas aéreas con una sola rata para todas.  *”
+>\- [4]
 
+>“*...la vigilaban como si fueran anguilas aéreas que cuidaran de un solo polluelo. *”
+>\- [5]
 
->“*Nearby, Wyndle grew up around one of the bedposts, coiled like a skyeel.*”
-\-[11]
+>“*Cerca de ella, Wyndle creció en torno a uno de los postes de la cama, enroscado como una anguila aérea. *”
+>\- [12]
 
+>“*A su extraño modo, la armadura esquirlada se cerraba sola, como una anguila aérea que se enroscaba sobre su rata, tensándose cómodamente en torno a sus muñecas. *”
+>\- [13]
 
->“*In the strange manner of Shardplate, the armor constricted on its own, like a skyeel curling around its rat, pulling to a comfortable tightness around his wrists.*”
-\-[12]
+>“*[Re-Shephir] recordaba a los hombres, con una comprensión innata parecida a la del visón recién nacido, que sabe por instinto que debe temer a la anguila aérea. *”
+>\- [14]
 
-
->“*[Re-Shephir] remembered men—an innate understanding, much as newborn mink kits innately knew to fear the skyeel.*”
-\-[13]
-
-
->“*Help how? Summon Shardblades and swing them wildly in the air, like a farmer chasing skyeels?*”
-\-[14]
-
-
-## Notes
-
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
-
-
-
-https://es.coppermind.net/wiki/Anguila_a%C3%A9rea
+>“*—¿Ayudar cómo? ¿Invocando hojas esquirladas y blandiéndolas a lo loco, como un granjero persiguiendo anguilas aéreas? *”
+>\- [15]

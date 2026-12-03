@@ -1,14 +1,13 @@
-|**Reven**|
+---
+url: "https://es.coppermind.net/wiki/Reven"
+---
+|**Reven **||
 |-|-|
-|**Titles**|King of [[Seevis\|Seevis]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Títulos **|Rey de [[Seevis]]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-**Reven** is the  king of [[Seevis\|Seevis]], one of the Rim Kingdoms of [[Taldain\|Taldain]].
-After the death of the majority of the [[Diem\|Diem]], [[Kenton\|Kenton]] sought to preserve the [[Sand mastery\|sand masters]]. Kenton sought Lord [[Raagent\|Raagent]] for assistance, but Raagent knew that one of the Rim Kingdoms had been dealing with a mastrell. Raagent suspected that King Reven was going to hire the sand masters, and tried to hire them himself instead.
+**Reven** es el rey de [[Seevis]], uno de los Reinos Limítrofes de [[Taldain]].[1]
 
-
-
-https://coppermind.net/wiki/Reven
+Tras la muerte de la mayoría del [[Diem]], [[Kenton]] intentó preservar a los [[Maestría de la arena\|maestros de la arena]]. Kenton buscó la ayuda de lord [[Raagent]], pero este sabía que uno de los Reinos Limítrofes había estado tratando con un mastrell. Raagent sospechó que el rey Reven iba a contratar a los maestros de la arena, e intentó contratarlos él mismo en su lugar.[1]

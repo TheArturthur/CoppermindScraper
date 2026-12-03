@@ -1,23 +1,26 @@
-|**Meleran Khal**|
+---
+url: "https://es.coppermind.net/wiki/Meleran_Khal"
+aliases:
+  - "Meleran"
+---
+|**Meleran Khal **||
 |-|-|
-|**Family**|
-|**Parents**|[[General Khal\|General Khal]], [[Teshav\|Teshav]]|
-|**Siblings**|[[Halam\|Halam]], [[Aratin\|Aratin]]|
-|**Relatives**|[[Idani\|Idani]] |
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Familia **||
+|**Padres **|[[General Khal]], [[Teshav]]|
+|**Hermanos **|[[Halam]], [[Aratin]]|
+|**Parientes **|[[Idani]] (prima)|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-Captainlord **Meleran Khal** is the youngest son of [[General Khal\|General Khal]] and [[Teshav\|Teshav]].
+El capitán **Meleran Khal** es el hijo menor del [[General Khal]] y [[Teshav]].[1]
 
-## Appearance
-Meleran Khal is a powerfully built man who is balding by his thirties. He is around the same height as Adolin.
+## Apariencia
 
-## History
-Meleran Khal was born the youngest son of Teshav and Khal sometime around 1144, after his brothers [[Halam\|Halam]] and [[Aratin\|Aratin]]. Little of his history is known, but it likely he accompanied the rest of his family in the [[War of Reckoning\|War of Reckoning]] and followed them to [[Urithiru\|Urithiru]].
-While King [[Elhokar\|Elhokar]] was infiltrating [[Kholinar\|Kholinar]], he asked [[Shallan Davar\|Shallan Davar]] to use Lightweaving to disguise [[Adolin Kholin\|Adolin Kholin]] as Meleran Khal multiple times, since the two have a similar height.
+Meleran Khal es un hombre de complexión fuerte que se está quedando calvo a los treinta años.[1] Tiene más o menos la misma altura que Adolin.[2]
 
+## Historia
 
+Meleran Khal nació como hijo menor de Teshav y Khal alrededor de 1144, después de sus hermanos [[Halam]] y [[Aratin]].[1] Poco se sabe de su historia, pero es probable que acompañase al resto de su familia en la [[Guerra de la Venganza]] y los siguiese hasta [[Urithiru]].
 
-https://coppermind.net/wiki/Meleran_Khal
+Mientras el rey [[Elhokar]] se infiltraba en [[Kholinar]], le pidió a [[Shallan Davar]] que utilizase el tejido de luz para disfrazar a [[Adolin Kholin]] de Meleran Khal varias veces,[1] ya que ambos tienen una altura similar.[2]

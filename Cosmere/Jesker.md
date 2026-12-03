@@ -1,17 +1,19 @@
-|**Jesker**|
+---
+url: "https://es.coppermind.net/wiki/Jesker"
+---
+|**Jesker **||
 |-|-|
-|**Related to**|[[Duladel\|Duladel]], the [[Dor\|Dor]]|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Duladel]], el [[Dor]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo de origen **|[[Cosmere]]|
 
->“*Jesker teaches that only humans have the ability--or the curse--of being oblivious to the Dor*”
-\-Galladon explaining to Raoden about the Dor[1]
+>“*Jesker enseña que solo los humanos tienen la habilidad (o la maldición) de ser ajenos al Dor. *”
+>\- Galladon explicándole a Raoden sobre el Dor[1]
 
-**Jesker** is a religion practiced on [[Sel\|Sel]]. It is one of the oldest religions on Sel, and was effectively exterminated when the [[Duladel Republic\|Duladel Republic]] was overthrown by [[Hrathen\|Hrathen]]. Many call Jesker a 'primitive' religion, though saying this was considered offensive to its followers.
-Jesker appears to involve spirits. The [[Dor\|Dor]] is referred to as the Jesker "overspirit". Jesker is said to look to the Dor and attempt to understand it. Followers of the Jesker religion strive to bring themselves in harmony with the Dor and subsequently with nature, and taught that everything knew of the Dor, except humans, who could be oblivious to it. Jesker also ascribed importance to the heaven's movements, and according to [[Hrathen\|Hrathen]], worshipped the moon.
-The [[Jeskeri Mysteries\|Jeskeri Mysteries]] are a religious cult that was related to Jesker, but [[Galladon\|Galladon]] insists it is a mockery of true Jesker, who did not have any true understanding of the Dor.
-The Jeskeri priests also teach that the [[Elantrian\|Elantrians]] are damned.
+**Jesker** es una religión practicada en [[Sel]]. Es una de las religiones más antiguas de Sel,[2] y fue efectivamente exterminada cuando la [[República de Duladel]] fue derrocada por [[Hrathen]]. Muchos llaman a Jesker una religión "primitiva", aunque decir esto se consideraba ofensivo para sus seguidores.[3]
 
+Jesker parece involucrar espíritus.[4] Se hace referencia al [[Dor]] como el "sobreespíritu" de Jesker.[5] Se dice que Jesker mira al Dor e intenta comprenderlo.[6] Los seguidores de la religión se esfuerzan por estar en armonía con el Dor y, en consecuencia, con la naturaleza,[7] y enseñaban que todo conoce el Dor, excepto los humanos, que pueden ser ajenos a él.[1] Jesker también atribuía importancia a los movimientos del cielo y, según [[Hrathen]], adoraban a la luna.[8]
 
+Los [[Misterios Jeskeri]] son un culto religioso que estaba relacionado con Jesker, pero [[Galladon]] insiste en que es una burla del verdadero Jesker,[1] que no tenía ningún conocimiento verdadero del Dor.[9]
 
-https://coppermind.net/wiki/Jesker
+Cuando [[Raoden]] entró por primera vez en [[Elantris (ciudad)\|Elantris]], un elantrino dijo que todos los sacerdotes, incluido Jesker, decían que estaban condenados.[10] Puede que esto no sea indicativo del propio Jesker, ya que los arelenos tienen más experiencia con los Misterios que el difunto Jesker.

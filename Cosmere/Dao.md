@@ -1,22 +1,23 @@
-|**Dao**|
+---
+url: "https://es.coppermind.net/wiki/Dao"
+---
+|**Dao **||
 |-|-|
-||
-|**Abilities**|[[Splinter\|Splinter]] of [[Devotion\|Devotion]], [[Worldhopper\|Worldhopper]]|
-|**Bonded With**|[[Kaise\|Kaise]]|
-|**Groups**|[[Ghostbloods\|Ghostbloods]]|
-|**Species**|[[Seon\|Seon]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|![[attachments/Aon_Dao.svg]]||
+|**Capacidades **|[[Astilla]] de [[Devoción]], [[Saltamundos]]|
+|**Vinculado con **|[[Kaise]][1]|
+|**Grupo **|[[Los Sangre Espectral]]🐱︎|
+|**Especie **|[[Seon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-For the Aon, see [[/wiki/Aon#Dao]].
-**Dao** is a [[Seon\|seon]], a magical being from [[Sel\|Sel]]. He is bonded to [[Kaise\|Kaise]], an [[Arelene\|Arelene]], and joins her in the service of the [[Ghostbloods\|Ghostbloods]] on [[Scadrial\|Scadrial]]. He is named for [[/wiki/Aon#Dao]], which means "stability" or "security".
-Dao shares the characteristics and abilities of other seons. His "body" consists of a glowing, melon-sized sphere of shimmering white light with Aon Dao faintly visible at its center. He moves by floating, and is able to link to other seons to instantly communicate across great distances and even different [[Realmatic Theory\|realms]]. Dao speaks with a soft masculine voice, and does not appear to speak the language of the northern Scadrians.
+**Dao** es un [[Seon\|seon]], un ser mágico de [[Sel]]. Está vinculado a [[Kaise]], una [[Areleno\|arelena]], y se une a ella al servicio de los [[Sangre Espectral]] en [[Scadrial]].[1][2] Recibe su nombre del [[Aon\|aon Dao]], que significa "estabilidad" o "seguridad". [3][fn 1]
 
-## History
-Dao was not seen in [[Kaise\|Kaise's]] youth on [[Sel\|Sel]]. He is first seen at her side when she is an adult member of the [[Ghostblood\|Ghostbloods]] using the codename "Codenames Are Stupid". The pair were members of a mission on [[Scadrial\|Scadrial]] to resist [[Trell (Trellism)\|Trell]] and undermine the [[Set\|Set]], in a team that included [[Moonlight\|Moonlight]] and [[TwinSoul\|TwinSoul]]. Dao was primarily used to facilitate fast communication between members.
-Dao met [[Marasi Colms\|Marasi Colms]] after [[Moonlight\|Moonlight]] brought her to the Ghostblood safehouse. Dao spoke to Marasi in the [[Aonic\|Aonic]] language; Kaise translated and told Marasi that he had complimented her hair. Marasi, who heard his name as "Dae-oh", was generally baffled by Dao's existence. After linking to [[Kelsier's seon\|Kelsier's seon]], facilitating a conversation between the various present Ghostbloods and Kelsier, Kaise and Dao went to send messages to the Ghostblood members around the Basin, sending those inside [[Elendel\|Elendel]] to help [[Steris Harms\|Steris Harms]] evacuate the city.
+Dao comparte las características y habilidades de otros seones. Su "cuerpo" consiste en una esfera resplandeciente, del tamaño de un melón, de luz blanca y brillante, en cuyo centro se ve débilmente a aon Dao. Se mueve flotando, y es capaz de enlazarse con otros seones para comunicarse instantáneamente a través de grandes distancias e incluso de diferentes [[Teoría Realmática\|reinos]].  Dao habla con una suave voz masculina y no parece hablar el idioma de los scadrianos del norte.[2]
 
+## Historia
 
+A Dao no se le vio en la juventud de [[Kaise]] en [[Sel]]. Se le ve por primera vez a su lado cuando ella es un miembro adulto de los [[Sangre Espectral]] que utiliza el nombre en clave "Los-Nombres-En-Código-Son-Una-Idiotez". Ambos formaban parte de una unidad en [[Scadrial]] para resistir a [[Trell (trellismo)\|Trell]] y socavar al [[El Grupo\|Grupo]], en un equipo que incluía a [[Luzdeluna]] y [[AlmaDoble]]. Dao se utilizó principalmente para facilitar la comunicación rápida entre los miembros.[2]
 
-https://coppermind.net/wiki/Dao
+Dao conoció a [[Marasi Colms]] después de que [[Luzdeluna]] la llevara al refugio de los Sangre Espectral. Dao habló con Marasi en lengua [[Aónico\|aónica]]; Kaise tradujo y le dijo que le había hecho un cumplido sobre su pelo. Marasi, que oía su nombre como "Dae-oh", en general estaba desconcertada por su existencia. Después de conectar con el [[Seon de Kelsier\|seon de Kelsier]], facilitando una conversación entre los diversos Sangre Espectral presentes y Kelsier, Kaise y Dao fueron a enviar mensajes a los miembros de los Sangre Espectral de la Cuenca, enviando a los que estaban dentro de [[Elendel]] para ayudar a [[Steris Harms]] a evacuar la ciudad.[2]

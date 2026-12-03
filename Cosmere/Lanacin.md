@@ -1,17 +1,18 @@
-|**Lanacin**|
+---
+url: "https://es.coppermind.net/wiki/Lanacin"
+---
+|**Lanacin **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Titles**|Lanacin the Surefooted|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Títulos **|Lanacin el del Seguro Pie|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Lanacin the Surefooted** is a historical figure on [[Roshar\|Roshar]].
-He is said to have killed a [[Shardbearer\|Shardbearer]] and won a [[Shardblade\|Shardblade]]. He was presumably [[Alethi\|Alethi]], as there is a monument to Lanacin in southwest [[Kholinar\|Kholinar]].
-[[Kaladin\|Kaladin]] knew of his story, and believed that the stories of men like Lanacin and [[Evod Markmaker\|Evod Markmaker]] indicated that opportunities for [[Darkeyes\|darkeyes]] had decreased over time in Alethkar.
-Either Lanacin the Surefooted or [[Evod Markmaker\|Evod Markmaker]] actually poisoned a Shardbearer to obtain their Shards, although this isn't well known.
+**Lanacin el del Seguro Pie** es una figura histórica de [[Roshar]].[1]
 
+Se dice que mató a un [[Portador de esquirlada\|portador de esquirlada]] y ganó una [[Hoja esquirlada\|hoja esquirlada]].[1][2] Es de suponer que era [[Alezi\|alezi]], ya que hay un monumento a Lanacin en el suroeste de [[Kholinar]].[3]
 
+[[Kaladin]] conocía su historia y creía que las historias de hombres como Lanacin y [[Evod Marcador]] indicaban que las oportunidades para los [[Ojos oscuros\|ojos oscuros]] habían disminuido con el tiempo en Alezkar.[2]
 
-https://coppermind.net/wiki/Lanacin
+Lanacin el del Seguro Pie o [[Evod Marcador]] realmente envenenaron a un portador de esquirlada para obtener sus esquirlas, aunque esto no es muy conocido.[4]

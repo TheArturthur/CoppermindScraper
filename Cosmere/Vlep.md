@@ -1,42 +1,33 @@
-|**Vlep**|
+---
+url: "https://es.coppermind.net/wiki/Vlep"
+---
+|**Vlep **||
 |-|-|
-|**Profession**|Pirate|
-|**Species**|[[Heklo\|Heklo]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Cytonic (book)\|Cytonic]]*|
+|**Oficio **|Pirata|
+|**Especie **|[[Heklo]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Citónica (libro)\|Citónica]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Cytonic (book)\|Cytonic]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Citónica (libro)\|Citónica]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Vlep** is a heklo pirate in the [[Belt\|belt]] of the [[Nowhere\|nowhere]], and is the leader of the [[Cannonade Faction\|Cannonade Faction]].
+**Vlep** es un pirata heklo en el [[Cinturón\|cinturón]] de la [[Ninguna-parte\|ninguna-parte]], y es el líder de la [[Facción de los Cañoneros]].[1]
 
-## Contents
+## Historia
 
-1 History. [[#History]] 
+### Capturando a Spensa
 
-1. [[#Capturing Spensa]] 
-1. [[#Pirate Faction Politics]] 
+Vlep y una banda de piratas tendieron una emboscada a [[Spensa Nightshade]] en un fragmento de selva cuando ella emergió de un portal de la ninguna-parte, y con el tiempo la sometieron. Vlep interrogó a Spensa, quien le hizo creer que era de la Supremacía y que buscaba a un fugitivo, [[Gul'zah]]. Vlep registró a Spensa, encontrando y embolsándose su icono de realidad, [[Zeen Nightshade\|la insignia de su padre]], así como un puñado de cenizas de realidad. Otros miembros del grupo propusieron disparar a Spensa, pero Vlep argumentó que debía ser valiosa para la Supremacía y que debían pedir un rescate por ella en la base minera. Volvieron a sus naves mientras Vlep hablaba con Spensa, pero fueron interrumpidos cuando uno de los piratas de la facción se desplomó, con la cara derretida.[1] Vlep intentó usar las cenizas de realidad en el pirata [[Burl (especie)\|burl]], haciendo que los demás ataran a Spensa. Cuando los ojos del burl empezaron a brillar en blanco, los piratas decidieron marcharse rápidamente, y Vlep se dispuso a disparar a Spensa con su rifle. Se distrajo con la oportuna llegada de [[Chet]], que cargó contra el campamento montado en un [[Grig\|grig]].[2] Mientras Vlep y los demás se distraían con el grig, Spensa abordó a Vlep por la espalda y le robó su icono de realidad. Vlep consiguió escapar a una de sus naves y huir del grig.[3]
 
+### Política de la facción pirata
 
-2 Notes. [[#Notes]] 
+>“*Lucharemos contra tu piloto, Palo. Mi campeón es mejor que cualquiera de vosotros. Se hace llamar Sombraoscura. *”
+>\- Vlep a Palo[4]
 
+Cuando [[Hesho]] entró en la ninguna-parte, sin recuerdos, fue recogido por Vlep y la Facción Cañonera. Vlep reconoció su habilidad y lo reclutó, y Hesho se convirtió rápidamente en el campeón pirata, derrotando a [[Gremm]]. Antes del duelo entre Spensa y Hesho, Vlep ofreció a Spensa la oportunidad de unirse a su facción, sin darse cuenta de quién era.[4] Después de que Spensa ganara, y [[Palo (Escuadrón)\|Palo]] hablara con los otros líderes de facción sobre un asalto combinado a [[Fuerteseguro]], Vlep se negó a escuchar, abandonando la arena abruptamente con el resto de su facción.[5]
 
-## History
-### Capturing Spensa
-Vlep and a band of pirates ambushed [[Spensa Nightshade\|Spensa Nightshade]] on a jungle fragment when she emerged from a nowhere portal, and eventually subdued her. Vlep questioned Spensa, who led him to believe that she was from the Superiority, and was searching for a fugitive, [[Gul'zah\|Gul'zah]]. Vlep searched Spensa, finding and pocketing her reality icon, [[Zeen Nightshade\|her father's pin]], as well as a handful of reality ashes. Others in the group proposed shooting Spensa, but Vlep argued that Spensa must be valuable to the Superioirty, and that they should ransom her at the mining base. They returned to their ships as Vlep talked with Spensa, but were interrupted when one of the Cannonade pirates collapsed, their face melting. Vlep tried using the reality ashes on the [[Burl (species)\|burl]] pirate, having the others tie Spensa up. As the burl's eyes began to glow white, the pirates decided to leave quickly, and Vlep moved to shoot Spensa with his rifle. He was distracted by the timely arrival of [[Chet\|Chet]], who charged into the camp on a [[Grig\|grig]]. While Vlep and the others were distracted by the grig, Spensa tackled Vlep from behind and stole back her reality icon. Vlep managed to escape to one of his ships, and flee from the grig.
+>“*Ya deberías haber aprendido a no hacer tratos con piratas, Lorn*”
+>\- Vlep a Lorn tras retirarse[6]
 
-### Pirate Faction Politics
->“*We’ll fight your pilot, Peg. My champion is better than any of you. He calls himself Darkshadow.*”
-\-Vlep to Peg[4]
-
-
-When [[Hesho\|Hesho]] entered the nowhere, with no memories, he was picked up by Vlep and the Cannonade Faction. Vlep recognized his skill and recruited him, and Hesho quickly became the pirate champion, defeating [[Gremm\|Gremm]]. Before Spensa and Hesho’s duel, Vlep offered Spensa the chance to join his faction, not realize who she was. After Spensa won, and [[Peg\|Peg]] spoke with the other faction leaders about a combined assault on [[Surehold\|Surehold]], Vlep refused to listen, leaving the arena abruptly with the rest of his faction.
-
->“*You should know better than to make deals with pirates, Lorn.*”
-\-Vlep to Lorn after withdrawing[6]
-
-Though the other pirate factions sided with Peg and formed a combined assault on Surehold, Vlep allied himself with [[Lorn (Skyward)\|Lorn]] and the Superiority defense force. After Spensa defeated Hesho again during the battle, Vlep offered to leave the battle if Peg offered him immunity. Peg agreed, and Vlep gathered up his downed ships to leave. He tried to take Hesho with him, who refused and stayed with Spensa, changing his alliegience. Vlep was annoyed with Hesho, but left the battle with the rest of his faction. After the battle, when the pirates had taken control of Surehold, Peg still considered Vlep and the Cannonade Faction to be a possible threat.
-
-
-
-https://coppermind.net/wiki/Vlep
+Aunque las demás facciones piratas se pusieron del lado de Palo y formaron un asalto combinado contra Fuerteseguro, Vlep se alió con [[Lorn]] y la fuerza de defensa de la Supremacía. Después de que Spensa derrotara de nuevo a Hesho durante la batalla, Vlep se ofreció a abandonar la batalla si Palo le ofrecía inmunidad. Esta accedió, y Vlep recogió sus naves derribadas para marcharse. Intentó llevarse consigo a Hesho, que se negó y se quedó con Spensa, cambiando de aliado. Vlep se enfadó con él, pero abandonó la batalla con el resto de su facción.[6] Después de la batalla, cuando los piratas se habían hecho con el control de Fuerteseguro, Palo seguía considerando a Vlep y a la facción de la Cañonera como una posible amenaza.[7]

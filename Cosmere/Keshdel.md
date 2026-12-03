@@ -1,14 +1,12 @@
-|**Keshdel**|
+---
+url: "https://es.coppermind.net/wiki/Keshdel"
+---
+|**Keshdel **||
 |-|-|
-|**Family**|
-|**Children**|[[Reendel\|Reendel]]|
-|**Profession**|craftsman|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Familia **||
+|**Hijos **|[[Reendel]]|
+|**Oficio **|artesano|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-**Keshdel** is a craftsman on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]] and the father of [[Reendel\|Reendel]].
-
-
-
-https://coppermind.net/wiki/Keshdel
+**Keshdel** es un artesano del [[Lado Diurno]] de [[Taldain]] y padre de [[Reendel]].[1]

@@ -1,14 +1,13 @@
-|**Nalanar**|
+---
+url: "https://es.coppermind.net/wiki/Nalanar"
+---
+|**Nalanar **||
 |-|-|
-|**Profession**|Military officer|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Oficial militar|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Nalanar** is a [[Lighteyes\|lighteyed]] military commander from [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]]. He is referred to as "Brightlord"; since he commands an army, he is of a high [[Dahn\|dahn]]. 
-His forces fought against [[Dalinar Kholin\|Dalinar Kholin's]] army at [[Slickrock\|Slickrock]], barely losing the battle. One of his former infantrymen, [[Geved\|Geved]], met Dalinar in [[Vedenar\|Vedenar]] after the Veden civil war. They discussed Slickrock and the [[Thrill\|Thrill]].
+**Nalanar** es un comandante militar [[Ojos claros\|ojos claros]] de [[Jah Keved]], en [[Roshar]]. Se le llama «brillante señor»;[1] puesto que dirige un ejército, es de un alto [[Dahn\|dahn]].
 
-
-
-https://coppermind.net/wiki/Nalanar
+Sus fuerzas lucharon contra el ejército de [[Dalinar Kholin]] en [[Rocadiza]], perdiendo la batalla por poco.[1] Uno de sus antiguos soldados de infantería, [[Geved]], conoció a Dalinar en [[Vedenar]] tras la guerra civil de Veden. Hablaron de Rocadiza y de [[La Emoción\|la Emoción]].[1]

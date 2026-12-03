@@ -1,12 +1,9 @@
-|**Sonic Snare**|
+---
+url: "https://es.coppermind.net/wiki/Sonic_Snare"
+---
+|**Sonic Snare **||
 |-|-|
-|**Abilities**|[[Epic\|Epic]]|
-|**Homeworld**|[[Earth (Reckoners)\|Earth (Reckoners)]]|
-|**Introduced In**|*[[The Reckoners\|The Reckoners]]*|
+|**Capacidades **|[[Épico]]|
+|**Mundo natal **|[[Tierra (Reckoners)]]|
 
-For the [[Motivator\|motivator]] with the same name, see [[Sonic snare\|Sonic snare]].
-**Sonic Snare** is an [[Epic\|Epic]]. He has the power to hear all sounds across a large area, and is able to hear everything going on throughout an entire city. [[/wiki/Motivator#Sonic Snare]] has been made from his cells, indicating that he is likely dead.
-
-
-
-https://coppermind.net/wiki/Sonic_Snare
+**Sonic Snare** is an Epic. He has the power to hear all sounds across a large area, and is able to hear everything going on throughout an entire city. A motivator has been made from his cells, indicating that he is likely dead.[1]

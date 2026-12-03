@@ -1,15 +1,14 @@
-|**Panos Maheras**|
+---
+url: "https://es.coppermind.net/wiki/Panos_Maheras"
+---
+|**Panos Maheras **||
 |-|-|
-|**Family**|
-|**Parents**|[[Mrs. Maheras\|Mrs. Maheras]]|
-|**Siblings**|[[Dion Maheras\|Dion Maheras]]|
-|**Died**||
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
-|**Introduced In**|*Legion: Skin Deep*|
+|**Familia **||
+|**Padres **|Mrs. Maheras|
+|**Hermanos **|[[Dion Maheras]]|
+|**Fallecido **|[1]|
+|**Mundo natal **|[[Tierra (Legión)]]|
 
-**Panos Maheras** is an engineer at [[I3\|I3]]. Panos is an open-source enthusiast and an avid maker. He participates regularly in online forums for things such as  and in maker conventions. He believes in a very extreme version of freedom of information, even going so far as to not leave a password on his computer. He is of Greek descent.
+**Panos Maheras** is an engineer at [[I3]].[2] Panos is an open-source enthusiast and an avid maker. He participates regularly in online forums for things such as Linux and in maker conventions. He believes in a very extreme version of freedom of information, even going so far as to not leave a password on his computer. He is of Greek descent.[3]
+
 He was killed in a ski accident and his body was stolen.
-
-
-
-https://coppermind.net/wiki/Panos_Maheras

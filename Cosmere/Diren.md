@@ -1,18 +1,19 @@
-|**Diren**|
+---
+url: "https://es.coppermind.net/wiki/Diren"
+---
+|**Diren **||
 |-|-|
-|**Died**|Burned to death by [[Hrathen\|Hrathen]]|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Profession**|Farmer|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Fallecido **|Quemado hasta morir por [[Hrathen]][1]|
+|**Capacidades **|[[Elantrino]]|
+|**Oficio **|Granjero|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Diren** is an [[Elantrian\|Elantrian]] on [[Sel\|Sel]].
-Prior to his [[Shaod\|Shaod]] he worked on [[Aor Plantation\|Aor Plantation]]. After about eight months he is brought to [[Hrathen\|Hrathen]] to be questioned so he can learn about Elantris. After this he is taken by [[Dilaf\|Dilaf]], who cuts his face deeply several times, leading to Diren losing his sanity.
-He is nearly executed by [[Dilaf\|Dilaf]] during a congregation, which is stopped by [[Hrathen\|Hrathen]] to ensure that the crowd does not enter an uncontrollable zealous fervor. Diren is then put out of his misery by [[Hrathen\|Hrathen]] personally.
+**Diren** es un [[Elantrino\|elantrino]] en [[Sel]].[1]
 
+Antes de su [[Shaod]] trabajó en la [[Plantación de Aor]]. Después de unos ocho meses es llevado a [[Hrathen]] para ser interrogado y así poder aprender sobre Elantris. Después de esto es capturado por [[Dilaf]], que le hace varios cortes profundos en la cara, lo que lleva a Diren a perder la cordura.[1]
 
-
-https://coppermind.net/wiki/Diren
+Casi es ejecutado por [[Dilaf]] en medio de una reunión, lo que es detenido por [[Hrathen]] para asegurarse de que la multitud no entre en un fervor incontrolable. Diren es entonces sacado de su miseria por [[Hrathen]] personalmente.[1]

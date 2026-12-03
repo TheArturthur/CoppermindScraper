@@ -1,13 +1,12 @@
-|**Helenntion**|
+---
+url: "https://es.coppermind.net/wiki/Helenntion"
+---
+|**Helenntion **||
 |-|-|
-|**Nationality**|[[Khlenni\|Khlenni]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Nacionalidad **|[[De Khlennium\|de Khlennium]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Helenntion** was a member of the Council of [[Khlennium\|Khlennium]] on [[Scadrial\|Scadrial]]. He was one of the last survivors of the Council, although the timeline of Khlennium's dissolution after the [[Ascension of the Lord Ruler\|Ascension of the Lord Ruler]] is unclear.
-[[Tindwyl\|Tindwyl]] found a useful piece of information in his biography while she and [[Sazed\|Sazed]] were researching the [[Terris Prophecies\|Terris Prophecies]]. The biography contained a direct quote from a prophecy that had previously been overlooked because the text used the Khlenni term *Rabzeen* to refer to the Hero of Ages.
+**Helenntion** era un miembro del Consejo de [[Khlennium]] en [[Scadrial]].[1] Fue uno de los últimos supervivientes del Consejo, aunque la cronología de la disolución de Khlennium tras la [[Ascensión del lord Legislador]] no está clara.
 
-
-
-https://coppermind.net/wiki/Helenntion
+[[Tindwyl]] encontró algo de información útil en su biografía mientras ella y [[Sazed]] investigaban las [[Profecías de Terris\|profecías de Terris]]. La biografía contenía una cita directa de una profecía que se había pasado por alto porque el texto usaba el término khlenni *Rabzeen* para referirse al Héroe de las Eras.[1]

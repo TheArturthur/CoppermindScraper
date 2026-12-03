@@ -1,13 +1,13 @@
-|**Stenford**|
+---
+url: "https://es.coppermind.net/wiki/Stenford"
+---
+|**Stenford **||
 |-|-|
-|**Ruled by**|Thegn|
-|**Nation**|[[Weswara\|Weswara]]|
-|**World**|[[Earth (Frugal Wizard)\|Earth (Frugal Wizard)]]|
+|**Gobernado por **|Thegn|
+|**Nación **|[[Weswara]]|
+|**Mundo **|Tierra (Frugal Wizard)|
 
-> [!info] This page or section needs to be updated with new information for *[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Stenford** is a small town, of which [[Ealstan\|Ealstan]] is [[Thegn\|thegn]].
-
-
-
-https://coppermind.net/wiki/Stenford
+**Stenford** is a small town, of which [[Ealstan]] is [[Thegn\|thegn]].[1]

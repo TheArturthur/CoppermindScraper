@@ -1,22 +1,26 @@
-|**Bluth**|
+---
+url: "https://es.coppermind.net/wiki/Bluth"
+---
+|**Bluth **||
 |-|-|
-|**Died**|Tanatishes 1173|
-|**Profession**|Mercenary|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Tanatishes 1173[1]|
+|**Oficio **|Mercenario|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Bluth** was a mercenary in the service of the [[Thaylen\|Thaylen]] slaver [[Tvlakv\|Tvlakv]] on [[Roshar\|Roshar]].
+**Bluth** era un mercenario al servicio del esclavista  [[Thaylen\|tayhleño]] [[Tvlakv]] en [[Roshar]].[2]
 
-## Appearance and Personality
-Bluth is described as "slab-faced" and having "eyes like beads of dark glass."
+## Apariencia y personalidad
 
-## History
-He was in service to Tvlakv while the slaver was travelling across the [[Unclaimed Hills\|Unclaimed Hills]] to the [[Shattered Plains\|Shattered Plains]] with [[Kaladin\|Kaladin]] enslaved. On Tvlakv's orders he murdered a slave who fell ill when [[Kaladin\|Kaladin]] attempted to save the slave's life. He was afraid of Kaladin, due to his reputation from having a *shash* slave brand, as well as his reputation for having escaped from ten previous masters.
-Later, after Kaladin had been sold to [[Highprince\|Highprince]] [[Torol Sadeas\|Sadeas's]] army to become a [[Bridge crew\|bridgeman]], Bluth was still part of Tvlakv's expedition when [[Shallan Davar\|Shallan Davar]] stumbled into their camp after she was shipwrecked. During this time, Shallan used Bluth as if he were her personal footman or servant, even though Tvlakv hadn't given any instructions for Bluth to serve Shallan. 
-Tvlakv's group eventually comes under pursuit by a group of deserters. During a period of relative calm, Shallan begins drawing a sketch of Bluth—her first sketch of a person after being shipwrecked. She was unsatisfied with the sketch, deciding that Bluth was a bad way to restart her collection. She redraws Bluth idealized as a spearman in an army and shows him the picture: not as he is, but as he once might have been, a hero. Bluth later steals this picture.
-Tvlakv's group eventually comes across another caravan that has been attacked by a second group of bandits. When the bandits attack again, Bluth is at first distracted by looking at the stolen drawing, leading Shallan to initially assume he is hiding an ability to read glyphs. Shallan orders Bluth to take her to the deserters, where she convinces the deserters to help them repel the bandit attack. Bluth joins in the defense with sudden enthusiasm, but is killed. As Shallan examines his body, she finds her stolen drawing of him and realizes the truth. She changes her assessment of him, deciding that Bluth wasn’t a bad way to restart her collection after all, and had been able to, in a small way, become a hero in the end.
+Bluth es descrito como «de rostro impenetrable» y con «ojos como perlas de cristal oscuro.»[3]
 
+## Historia
 
+Estaba al servicio de Tvlakv mientras el esclavista viajaba por las [[Colinas Irreclamadas]] hacia las [[Llanuras Quebradas]] con [[Kaladin]] esclavizado.[2][4] Bajo las órdenes de Tvlakv asesinó a un esclavo que cayó enfermo cuando [[Kaladin]] trató de salvarle la vida.[4] Tenía miedo de Kaladin, debido a su reputación por tener una marca de esclavo *shash*, así como su reputación por haber escapado de diez maestros previos.[2][4]
 
-https://coppermind.net/wiki/Bluth
+Más tarde, después de que Kaladin fuese vendido al ejército del [[Alto príncipe\|alto príncipe]] [[Torol Sadeas\|Sadeas]] para convertirse en  [[Cuadrilla del puente\|hombre de los puentes]], Bluth era aún parte de la expedición de Tvlakv cuando [[Shallan Davar]] apareció en su campamento después de que su barco naufragara.[5] Durante ese tiempo, Shallan usaba a Bluth como si fuese su sirviente o lacayo personal, aunque Tvlakv no le había dado ninguna instrucción a Bluth de servir a Shallan.
+
+El grupo de Tvlakv en algún momento fue perseguido por un grupo de desertores. Durante un periodo de relativa calma, Shallan empezó a hacer un boceto de Bluth, su primer boceto de una persona tras el naufragio.[6] No quedó satisfecha con el dibujo, decidiendo que Bluth era una mala manera de reiniciar su colección.[6] Vuelve a dibujar a Bluth idealizado como lancero en un ejército y le enseña el dibujo: no como es, sino como lo que fue una vez, un héroe.[6][1] Bluth más tarde robó el dibujo.[7][1]
+
+El grupo de Tvlakv más tarde se cruzó con otra caravana que había sido atacada por un segundo grupo de bandidos. Cuanbdo los bandidos volvieron a atacar, Bluth se distrajo viendo el dibujo robado, lo que le lleva a Shallan a suponer que él inicialmente estaba ocultando su habilidad para leer glifos. Shallan ordenó a Bluth llevarla con los desertores, donde los convence para repeler el ataque de los bandidos.[7] Bluth se une a la defensa con un entusiasmo repentino pero es asesinado.[7][1] Cuando Shallan examina su cuerpo, encuentra su retrato de él robado y se da cuenta de la verdad. Entonces, cambia su opinión sobre él, decidicendo que Bluth no era una mala manera de reiniciar su colección después de todo, y que, en cierta medida, había sido capaz de convertirse en un héroe al final.[1][8]

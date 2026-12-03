@@ -1,34 +1,30 @@
-|**Idotris**|
+---
+url: "https://es.coppermind.net/wiki/Idotris"
+---
+|**Idotris **||
 |-|-|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hope of Elantris\|The Hope of Elantris]]*|
+|**Capacidades **|[[Elantrino]]|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[La esperanza de Elantris]]*|
 
-**Idotris** is an [[Elantrian\|Elantrian]] who lives in [[New Elantris\|New Elantris]] on [[Sel\|Sel]] during the period of the incomplete [[Shaod\|Shaod]].
+**Idotris** es un [[Elantrino\|elantrino]] que vive en [[Nueva Elantris]] en [[Sel]] durante el periodo de la incompleta [[Shaod]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Idotris tiene las mismas características visuales que otros elantrinos incompletos, como la piel grisácea y el pelo ralo y calvo. Es un joven adolescente, pero el estado de su cuerpo hace difícil discernir su edad. Generalmente es hosco y gruñón, y a veces responde a las conversaciones con gruñidos. [[Matisse]] cree que mantiene una actitud negativa porque quiere luchar junto a [[Dashe]], pero en lugar de eso se le agrupa con muchos niños más pequeños en el [[Nido]]. A pesar de su bravuconería, Idotris se muestra visiblemente asustado en varias ocasiones cuando cree que puede estar en peligro. Matisse confía en él para realizar tareas de vigilancia en el [[Nido]], y generalmente sigue sus instrucciones aunque se queje antes.[1]
 
+Su nombre se basa en el [[Aon\|aon Ido]], que significa misericordia o perdón.[2]
 
-## Appearance and Personality
-Idotris bears the same visual characteristics as other incomplete Elantrians, including gray skin and limp, balding hair. He is a young teenager, but the condition of his body makes it difficult to discern his age. He is generally sullen and grumpy, and sometimes responds to conversation with grunts. [[Matisse\|Matisse]] believes he maintains a negative attitude because he wants to fight alongside [[Dashe\|Dashe]] but is instead grouped with many younger children at the [[Roost\|Roost]]. Despite his bravado, Idotris is visibly frightened on several occasions when he believes that he may be in danger. Matisse trusts him to perform lookout duties at the [[Roost\|Roost]], and he generally follows her instructions even if he complains first.
-His name is based on [[/wiki/Aon#Ido]], which means mercy or forgiveness.
+## Atributos y habilidades
 
-## Attributes and Abilities
-Idotris and the other residents of the Roost are seen alive immediately before the full restoration of AonDor and Elantris. They presumably all gained the inherent powers of restored Elantrians, including the ability to use [[AonDor\|AonDor]].
+Idotris y los otros residentes del Nido son vistos con vida inmediatamente antes de la restauración completa del AonDor y Elantris.[1] Es de suponer que todos ellos obtuvieron los poderes inherentes a los elantrinos restaurados, incluida la capacidad de utilizar el [[AonDor]].[3]
 
-## History
-Idotris lived at the Roost in Matisse's care during [[Raoden\|Raoden's]] rule over New Elantris as Lord Spirit, when the Elantrians began to make improvements to the crumbling city. As one of the older children in the facility, he and other teenagers were tasked with ensuring that the younger children did not sneak out of the sleeping room. One night, Idotris saw some of the adult Elantrians practicing [[AonDor\|AonDor]]. He told Matisse that it was pointless since [[Aon\|Aons]] did not work. However, Raoden and Galladon had actually begun to understand the effect of the [[Reod\|Reod]] on AonDor.
-Idotris was later seen stationed at the front door of the Roost, throwing rocks at a slug, while [[Ashe\|Ashe]] read the children a story. He stayed up later than the other teenage lookouts and was still present when Matisse and [[Taid\|Taid]] realized that something was seriously wrong in the city. Matisse told him to rouse the children even though they had just fallen asleep; Idotris unhappily complied. Ashe informed Matisse that [[Fjordell\|Fjordell]] soldiers were attacking the city. Idotris was terrified, but he was enlisted to carry a lantern and help lead the other children away from danger. They left the Roost, but Matisse realized that the soldiers would be able to see Idotris's lantern, and sent Ashe to tell him to extinguish it. Matisse and Ashe distracted the soldiers, and Ashe helped Idotris lead the children to a hidden library nearby.
+## Historia
 
+Idotris vivió en el Nido al cuidado de Matisse durante el gobierno de [[Raoden]] sobre Nueva Elantris como el señor Espíritu, cuando los elantrinos empezaron a hacer mejoras en la ruinosa ciudad. Como uno de los niños mayores de las instalaciones, él y otros adolescentes tenían la tarea de asegurarse de que los niños más pequeños no se escaparan del dormitorio. Una noche, Idotris vio a algunos de los elantrinos adultos practicando el [[AonDor]]. Le dijo a Matisse que no tenía sentido, ya que los [[Aon\|aones]] no funcionaban. Sin embargo, Raoden y Galladon habían empezado a comprender el efecto del [[Reod]] sobre el AonDor.[1]
 
-
-https://coppermind.net/wiki/Idotris
+Más tarde se vio a Idotris apostado en la puerta principal del Nido, lanzando rocas a una babosa, mientras [[Ashe]] leía un cuento a los niños. Se quedó despierto hasta más tarde que los demás vigías adolescentes y seguía presente cuando Matisse y [[Taid]] se dieron cuenta de que algo iba muy mal en la ciudad. Matisse le dijo que despertara a los niños a pesar de que acababan de dormirse; Idotris obedeció descontento. Ashe informó a Matisse de que los soldados [[Fjordell\|fjordell]] estaban atacando la ciudad. Idotris estaba aterrorizado, pero fue reclutado para llevar una linterna y ayudar a alejar a los otros niños del peligro. Salieron del Nido, pero Matisse se dio cuenta de que los soldados podrían ver la linterna de Idotris y envió a Ashe a decirle que la apagara. Matisse y Ashe distrajeron a los soldados, y Ashe ayudó a Idotris a llevar a los niños a una biblioteca oculta cercana.[1]

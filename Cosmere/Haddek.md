@@ -1,33 +1,24 @@
-|**Haddek**|
+---
+url: "https://es.coppermind.net/wiki/Haddek"
+---
+|**Haddek **||
 |-|-|
-|**Abilities**|[[Feruchemy\|Feruchemist]] |
-|**Titles**|[[First Generation\|First Generation]]|
-|**Species**|[[Kandra\|Kandra]]|
-|**Nationality**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hero of Ages\|The Hero of Ages]]*|
+|**Capacidades **|[[Feruquimia\|Feruquimista]] (anteriormente)[1]|
+|**Títulos **|[[Primera Generación]]|
+|**Especie **|[[Kandra]]|
+|**Nacionalidad **|[[De Terris\|de Terris]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Héroe de las Eras]]*|
 
-**Haddek** is a member of the [[First Generation\|First Generation]] of the [[Kandra\|kandra]] and acts as the leader of the Firsts.
+**Haddek** es el lider de la [[Primera Generación]] de [[Kandra\|kandra]], también llamados los Primeros.
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance & Personalty. [[#Appearance .26 Personalty]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+En vez de un [[Cuerpo verdadero]], Haddek y el resto de Primeros usan sus propios huesos.[2]
 
+## Historia
 
-## Appearance & Personalty
-Instead of a [[True Body\|True Body]], Haddek, like the other Firsts, wears his own original bones.
+Antes de la [[Ascensión del lord Legislador]] era uno de los porteadores que trabajaba con [[Rashek]].*[expandir]* Uno de los cambios que hace Rashek durante su Ascensión es convertir a Haddek en un espectro de la bruma, para después otorgarle Bendiciones [[Hemalúrgico\|hemalúrgicas]], chaciéndole uno de los miembros de la Primera Generación de kandra.
 
-## History
-Before the [[Ascension of the Lord Ruler\|Ascension of the Lord Ruler]] he was one of [[Rashek\|Rashek's]] fellow packmen. The changes made by Rashek during his Ascension included making Haddek into a mistwraith, and then after this he was given [[Hemalurgic\|Hemalurgic]] Blessings, and became a member of the First Generation of kandra.
-During the [[Battle of Hathsin\|Battle of Hathsin]], Haddek teaches [[Sazed\|Sazed]] the original [[Terris prophecies\|Terris prophecies]] and aids the discovery of [[Ruin\|Ruin's]] true intentions. However, once it became clear that Ruin had begun to influence the kandra, Haddek declared that the [[Resolution\|Resolution]] had come, prompting most of the kandra to remove their blessings.
-
-## Trivia
-Haddek is the only named member of the First Generation
-
-
-
-https://coppermind.net/wiki/Haddek
+Durante la [[Batalla de Hathsin]], Haddek le enseña las [[Profecías de Terris\|profecías de Terris]] originales a [[Sazed]], y también ayuda a descubrir las intenciones reales de [[Ruina]]. Una vez que queda claro que Ruina está empezando a influenciar a los kandra, Haddek declara la llegada de la [[Resolución]], lo que hace que la mayoría de los kandra se quiten las bendiciones.[3]

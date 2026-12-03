@@ -1,18 +1,21 @@
-|**Ethid**|
+---
+url: "https://es.coppermind.net/wiki/Ethid"
+---
+|**Ethid **||
 |-|-|
-|**Profession**|Scion & Scholar|
-|**Groups**|[[Veristitalian\|Veristitalians]]|
-|**Nationality**|[[Azish\|Azish]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Vástago & Erudito|
+|**Grupo **|[[Veristitaliano\|Veristitalianos]]🐱︎[1]|
+|**Nacionalidad **|[[De Azir\|de Azir]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Ethid** is a scion in [[Azir\|Azir]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-Scion Ethid likely spent much time wandering from village to village in Azir, blessing each of them. In 1173, Scion Ethid attended the holy conclave in the [[Bronze Palace\|Bronze Palace]] of [[Azimir\|Azimir]] to choose a new [[Prime Aqasix\|Prime Aqasix]]. Ethid was asked by a [[Vizier\|vizier]] to write a prayer of guidance to [[Yaezir\|Yaezir]] asking for help choosing the correct Prime, as the previous two had been assassinated by the [[Szeth\|One All White]].
-Ethid is a scholar that studies men of conquest, especially great kings like [[Gavilar\|Gavilar]]. Upon the arrival of the [[Knights Radiant\|Knights Radiant]] she starts to study them. She intends to create detailed drawings of each Radiant Order's [[Spren\|Spren]] and tries to study [[Lift\|Lift]]. She also has been tracking the Herald [[Nale\|Nale]]. 
-She is a scholar of the [[Veristitalian\|Veristitalian]] group, and a friend of [[Jasnah Kholin\|Jasnah Kholin]] and [[Jochi\|Jochi]].
-Some colleagues of Jasnah, likely including Ethid, convinced the [[Stump\|Stump]] to visit Azimir and let them make sketches of her spren.
+**Ethid** es una vástago en [[Azir]], en [[Roshar]], durante la [[Era de la Soledad]].[2]
 
+La vástago Ethid probablemente pasó mucho tiempo deambulando de pueblo en pueblo en Azir, bendiciendo a cada uno de ellos.[2] En 1173, La vástago Ethid asistió al sagrado cónclave en el [[Palacio de Bronce]] de [[Azimir]] para elegir a un nuevo [[Aqasix Supremo]]. Un [[Visir\|visir]] le pidió a Ethid que escribiese una plegaria de guía a [[Yaezir]] pidiéndole ayuda para elegir a un Supremo correcto, ya que los os anteriores habían sido asesinados por el [[Szeth\|Asesino de Blanco]].
 
+Ethid es una erudita que estudia a los conquistadores, especialmente a grandes reyes como [[Gavilar]]. Con la llegada de los [[Caballeros Radiantes]], comienza a estudiarlos. Tiene la intención de crear dibujos detallados de cada [[Spren\|spren]] de las órdenes radiantes y trata de estudiar a [[Lift]]. También ha estado siguiendo al Heraldo [[Nale]].
 
-https://coppermind.net/wiki/Ethid
+Es una erudita [[Veristitaliano\|veristitaliana]], y amiga de [[Jasnah Kholin]] y [[Jochi]].[1]*[expandir]*
+
+Algunos colegas de Jasnah, probablemente incluyendo a Ethid, convencieron a la [[Tocón]] para visitar Azimir y permitirles hacer bocetos de su spren.[3]

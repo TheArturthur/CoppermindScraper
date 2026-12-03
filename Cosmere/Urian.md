@@ -1,33 +1,29 @@
-|**Urian**|
+---
+url: "https://es.coppermind.net/wiki/Urian"
+---
+|**Urian **||
 |-|-|
-|**Titles**|[[Highprince\|Highprince]] of [[Jah Keved\|Jah Keved]]|
-|**Residence**|[[Vedenar\|Vedenar]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer ]]*|
+|**Títulos **|[[Alto príncipe]] de [[Jah Keved]]|
+|**Residencia **|[[Vedenar]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-Nan **Urian** is a [[Veden\|Veden]] [[Highprince\|Highprince]].
+Nan **Urian** es un [[Alto príncipe\|alto príncipe]] [[Veden\|veden]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Es alto y tiene el pelo corto y negro. Se lo describe como «estirado» y viste un uniforme militar de estilo similar al de los [[Alezi\|alezi]]. Urian utiliza el honorífico veden «Nan», por lo que es el primogénito de su familia, y parece ser más expresivo que su hermano menor.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-He is tall and has short black hair. He is described as "prim" and wears a military uniform similar in style to those of the [[Alethi\|Alethi]]. Urian uses the Veden honorific "Nan" and is therefore the firstborn in his family, and he seems to be more vocal than his younger brother.
+Tiene conocimientos de estrategia militar y habla [[Alezi\|alezi]].[1]
 
-## Attributes and Abilities
-He has some knowledge of military strategy, and he speaks [[Alethi\|Alethi]].
+## Historia
 
-## History
-Urian and his brother are among the many new Highprinces in Jah Keved that are appointed by King [[Taravangian\|Taravangian]] after the previous nobility was wiped out during the Veden War of Succession. Urian's predecessor was poisoned. Dalinar first meets Urian during his brief visit to survey the damage in [[Vedenar\|Vedenar]].
-The brothers attend a war council in the [[Gallery of Maps\|Gallery of Maps]] in [[Urithiru\|Urithiru]] with Taravangian and other leaders of [[Dalinar\|Dalinar's]] coalition. Urian petitions the council to protect a strip of Veden land to the east of the [[Horneater Peaks\|Horneater Peaks]] that [[Aladar\|Aladar]] was ready to cede to the [[Singer\|singer]] army. Urian argues that the land has strategic value since it is fertile and protected from [[Highstorm\|highstorms]], and it can be used as a base to recruit [[Horneater\|Horneater]] troops. He also says that it would serve as a staging area for further attacks on Jah Keved were it to fall into enemy hands, and that defending the area will give the rest of the nation needed time to recover. Dalinar has previously fought battles in the region, and agrees with Urian's assessment.
-Dalinar soon realizes that [[Thaylen City\|Thaylen City]] is actually the likely target of [[Odium\|Odium's]] forces. When he asks if any nations have ships available to head off the enemy fleet, one of the Veden highprinces (presumably Urian) mentions that Taravangian has a number of ships in Vedenar. He cautions that Jah Keved lost hundreds of sailors during the civil war, and may not have enough crew remaining to sail all of the available ships.
+Urian y su hermano se encuentran entre los muchos nuevos altos príncipes de Jah Keved que son nombrados por el rey [[Taravangian]] después de que la nobleza anterior fuese aniquilada durante la Guerra de Sucesión veden.[1][2] El predecesor de Urian fue envenenado.[1] Dalinar conoce por primera vez a Urian durante su breve visita para inspeccionar los daños en [[Vedenar]].[1]
 
+Los hermanos asisten a un consejo de guerra en la [[Galería de Mapas]] en [[Urithiru]] con Taravangian y otros líderes de la coalición de [[Dalinar]]. Urian solicita al consejo que proteja una franja de tierra veden al este de los [[Picos Comecuernos]] que [[Aladar]] estaba dispuesto a ceder al ejército de [[Cantor\|cantor]]. Urian argumenta que la tierra tiene valor estratégico ya que es fértil y está protegida de las [[Alta tormenta\|altas tormentas]], pudiendo ser utilizada como base para reclutar tropas [[Comecuernos\|comecuernos]]. También afirma que serviría de base para nuevos ataques contra Jah Keved si cayese en manos enemigas, y que la defensa de la zona dará al resto de la nación el tiempo necesario para recuperarse. Dalinar ha luchado anteriormente en batallas en la región, y está de acuerdo con la valoración de Urian.[1]
 
-
-https://coppermind.net/wiki/Urian
+Dalinar pronto se da cuenta de que [[Ciudad Thaylen]] es en realidad el objetivo más probable de las fuerzas de [[Odium]]. Cuando pregunta si alguna nación tiene barcos disponibles para hacer frente a la flota enemiga, uno de los altos príncipes Veden (presumiblemente Urian) menciona que Taravangian tiene varios barcos en Vedenar. Advierte de que Jah Keved perdió cientos de marineros durante la guerra civil, y puede que no le quede tripulación suficiente para navegar en todos los barcos disponibles.[1]

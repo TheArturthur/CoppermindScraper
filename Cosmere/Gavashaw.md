@@ -1,14 +1,14 @@
-|**Gavashaw**|
+---
+url: "https://es.coppermind.net/wiki/Gavashaw"
+---
+|**Gavashaw **||
 |-|-|
-|**Died**|1173|
-|**Residence**|[[Bornwater\|Bornwater]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|1173[1]|
+|**Residencia **|[[Aguanatal]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Gavashaw** was a criminal in [[Bornwater\|Bornwater]] on [[Roshar\|Roshar]].
-He was set up as a rival to [[Makkek\|Makkek]] by the local lord in [[Kneespike\|Kneespike]], and was given a large mansion in the east of Bornwater. [[Szeth\|Szeth]] was sent by Makkek to assassinate him, but when Szeth infiltrated the mansion he found Gavashaw's head on a table in the bedroom. He was then confronted by a masked member of the [[Diagram (group)\|Diagram]] who revealed that they had killed both Gavashaw and Makkek and that his master ([[Taravangian\|Taravangian]]) now controlled Szeth's [[Oathstone\|Oathstone]].
+**Gavashaw** era un criminal en [[Aguanatal]], en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Gavashaw
+El señor local en [[Puntarrodilla]] lo estableció como rival de [[Makkek]], y se le dio una gran mansión en el este de Aguanatal. [[Szeth]] fue enviado por Makkek para asesinarlo, pero cuando Szeth se infiltró en la mansión, encontró la cabeza de Gavashaw en una mesa en el dormitorio. Luego fue confrontado por un miembro enmascarado del [[Diagrama (grupo)\|Diagrama]] quien reveló que había matado tanto a Gavashaw como a Makkek y que su amo ([[Taravangian]]) ahora controlaba la [[Piedra Jurada\|piedra jurada]] de Szeth.[1]

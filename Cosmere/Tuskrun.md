@@ -1,13 +1,14 @@
-|**Tuskrun**|
+---
+url: "https://es.coppermind.net/wiki/Tuskrun"
+---
+|**Tuskrun **||
 |-|-|
-|**Type**|Animal|
-|**World of Origin**|[[First of the Sun\|First of the Sun]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Animal|
+|**Mundo de origen **|[[Primero del Sol]]|
+|**Universo **|[[Cosmere]]|
 
-**Tuskrun** is a predatory species on [[First of the Sun\|First of the Sun]].
-They are native to the isles of the [[Pantheon\|Pantheon]], including [[Patji (island)\|Patji]]. Tuskrun are nearly the size of humans and hunt in packs, primarily during the day. They follow predictable movement patterns unless they are attracted by the blooming of one of [[Cakoban's finger\|Cakoban's fingers]]. It is possible that they are omnivorous, as tuskrun make mounds while rooting around in the ground.
-The trapper [[First of the Sky\|First of the Sky]] was killed by a tuskrun pack on Patji that had been attracted by blooming Cakoban's fingers.
+El **tuskrun** es una especie depredadora de [[Primero del Sol]].[1]
 
+Son nativos de las islas del [[Panteón]], incluida [[Patji (isla)\|Patji]].[1] Los tuskrun son casi del tamaño de los humanos y cazan en manada, principalmente durante el día. Siguen patrones de movimiento predecibles, a menos que se sientan atraídos por el florecimiento de uno de los dedos de Patji. Es posible que sean omnívoros, ya que hacen montículos mientras hurgan en el suelo.
 
-
-https://coppermind.net/wiki/Tuskrun
+El trampero [[Primero del Cielo]] fue asesinado por una manada de tuskrun en Patji que había sido atraída por los [[Dedo de Patji\|dedos de Patji]].[1]

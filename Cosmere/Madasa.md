@@ -1,15 +1,12 @@
-|**Madasa**|
+---
+url: "https://es.coppermind.net/wiki/Madasa"
+---
+|**Madasa **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Madasa** is a historical figure on [[Roshar\|Roshar]] from a time prior to the [[Day of Recreance\|Day of Recreance]]. They are mentioned in *[[Words of Radiance (in-world)\|Words of Radiance]]* in connection to the [[Order of Bondsmiths\|Order of Bondsmiths]]. It is not clear if Madasa was actually a [[Knight Radiant\|Knight Radiant]] or some other contemporary authority figure.
+**Madasa** es un personaje histórico de [[Roshar]] anterior al [[Día de la Traición]]. Se menciona en *[[Palabras radiantes (in-world)\|Palabras radiantes]]* en relación con la [[Orden de los Forjadores de Vínculos]]. No está claro si Madasa era en realidad un [[Caballero Radiante]] o alguna otra figura de autoridad de la época.[1]
 
->“* But as for the [[Bondsmith\|Bondsmiths]], they had members only three, which number was not uncommon for them; nor did they seek to increase this by great bounds, for during the times of Madasa, only one of their order was in continual accompaniment of [[Urithiru\|Urithiru]] and its thrones. Their spren was understood to be specific, and to persuade them to grow to the magnitude of the other orders was seen as seditious.*”
-\- from Words of Radiance, chapter 16, page 14[1]
-
-
-
-
-https://coppermind.net/wiki/Madasa
+>“* En cuanto a los [[Forjadores de Vínculos]], solo tenían tres miembros, un número que no era extraño en ellos. Tampoco buscaban aumentarlo con grandes obligaciones, pues durante los tiempos de Madasa, solo uno de su orden estaba acompañado continuamente de [[Urithiru]] y sus tronos. Se entendía que sus spren eran específicos, y convencerlos de que crecieran hasta la magnitud de las otras órdenes se consideraba sedicioso. *”
+>\- De Palabras radiantes, capítulo 16, página 14[1]

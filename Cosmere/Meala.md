@@ -1,20 +1,21 @@
-|**Meala**|
+---
+url: "https://es.coppermind.net/wiki/Meala"
+---
+|**Meala **||
 |-|-|
-|**Profession**|Head maid|
-|**Residence**|[[Kae\|Kae]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Oficio **|Criada|
+|**Residencia **|[[Kae]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Meala** is the head maid of [[Iadon\|Iadon's]] palace in [[Arelon\|Arelon]] on [[Sel\|Sel]].
+**Meala** es la doncella principal del palacio de [[Iadon]] en [[Arelon]] en [[Sel]].[1][2]
 
-## Appearance and Personality
-She is young and thin, and very polite. Sarene thinks she looks more like an accountant than a maid.
+## Apariencia y personalidad
 
-## History
-[[Sarene\|Sarene]] questioned Meala about why her room was not being cleaned regularly. Meala told her that maids had been suddenly disappearing for no apparent reason. This was one of several factors that made Sarene suspicious of Iadon, and ultimately led to her discovery that he was a follower of the [[Jeskeri Mysteries\|Jeskeri Mysteries]] and had been ritually sacrificing the missing maids.
+Es joven y delgada, y muy educada.[2] Sarene cree que se parece más a un contable que a una criada.[2]
 
+## Historia
 
-
-https://coppermind.net/wiki/Meala
+[[Sarene]] preguntó a Meala por qué su habitación no se limpiaba con regularidad.[2] Meala le dijo que las criadas habían desaparecido de repente sin motivo aparente.[2] Este fue uno de los factores que hicieron que Sarene sospechara de Iadon, y que finalmente la llevó a descubrir que era un seguidor de los [[Misterios Jeskeri]] y que había estado sacrificando ritualmente a las criadas desaparecidas.[3]

@@ -1,18 +1,20 @@
-|**Kaves Kholin**|
+---
+url: "https://es.coppermind.net/wiki/Kaves_Kholin"
+aliases:
+  - "Kaves"
+---
+|**Kaves Kholin **||
 |-|-|
-|**[[House Kholin\|House Kholin]]**|
-|**Relatives**|[[Dalinar's father\|Dalinar's father]], [[Gavilar\|Gavilar]], [[Dalinar\|Dalinar]], [[Elhokar\|Elhokar]], [[Jasnah\|Jasnah]], [[Adolin\|Adolin]], [[Renarin\|Renarin]], [[Gavinor\|Gavinor]]|
-|**Ancestors**|[[Sadees\|Sadees]]|
-|**Died**|Executed|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**[[Casa Kholin]] **||
+|**Parientes **|[[Padre de Dalinar]], [[Gavilar]], [[Dalinar]], [[Elhokar]], [[Jasnah]], [[Adolin]], [[Renarin]], [[Gavinor]]|
+|**Ancestros **|[[Sadees]]|
+|**Fallecido **|Ejecutado[1]|
+|**Residencia **|[[Kholinar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-Brightlord **Kaves Kholin** is a distant [[House Kholin\|Kholin]] relative that lives in [[Kholinar\|Kholinar]] during the [[Era of Solitude\|Era of Solitude]].
-During his time as a lesser lord in Kholinar, Kaves wielded only middling power. However, he had greater ambitions and often sought to increase his influence within the city, much to the annoyance of the royal members of his family. As such, there was little love lost between Kaves and the main branch of House Kholin.
-Following the arrival of the [[True Desolation\|True Desolation]] and the [[Siege of Kholinar\|besieging]] of Kholinar by the [[Voidbringers\|Voidbringers]], Kaves Kholin, like many other lighteyes, sought an audience with Queen [[Aesudan\|Aesudan]], who had retreated into her palace and not been seen for some time. He came to the palace accompanied by several attendants, but was captured and executed on the queen's orders along with his retainers. His corpse, as well as those of his attendants, were placed in a wine cellar within the palace and allowed to rot and be scavenged by cremlings. The bodies were discovered by [[Shallan Davar\|Shallan Davar]] during her attempt to infiltrate the palace. She brought this news back Adolin and Elhokar, who guessed one of the corpses likely belonged to Kaves, but mourned little for his death.
+El brillante señor **Kaves Kholin** es un pariente lejano de los [[Casa Kholin\|Kholin]] que vive en [[Kholinar]] durante la [[Era de la Soledad]].[2][1]
 
+Durante su etapa como señor menor en Kholinar, Kaves sólo ejerció un poder modesto.[2] Sin embargo, tenía ambiciones mayores y a menudo trataba de aumentar su influencia dentro de la ciudad, para disgusto de los miembros reales de su familia. Como resultado, había poco amor perdido entre Kaves y la rama principal de la casa Kholin.
 
-
-https://coppermind.net/wiki/Kaves_Kholin
+Tras la llegada de la [[Verdadera Desolación]] y el [[Asedio a Kholinar\|asedio a Kholinar]] por los [[Portadores del Vacío]], Kaves Kholin, como muchos otros ojos claros, buscó una audiencia con la reina [[Aesudan]],[2] que se había retirado a su palacio y no había sido vista desde hacía algún tiempo.[3] Llegó a palacio acompañado de varios asistentes,[2] pero fue capturado y ejecutado por orden de la reina junto con sus criados.[1] Su cadáver, así como los de sus asistentes, fueron depositados en una bodega del palacio para que se pudrieran y fueran carroña para los cremlinos.[4] Los cuerpos fueron descubiertos por [[Shallan Davar]] durante su intento de infiltrarse en el palacio. Llevó estas noticias a Adolin y Elhokar, que supusieron que uno de los cadáveres probablemente pertenecía a Kaves, pero lamentaron poco su muerte.[2]

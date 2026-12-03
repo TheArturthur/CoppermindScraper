@@ -1,47 +1,40 @@
-|**Ishikk**|
+---
+url: "https://es.coppermind.net/wiki/Ishikk"
+---
+|**Ishikk **||
 |-|-|
-|**Profession**|Fisherman|
-|**Residence**|[[Fu Abra\|Fu Abra]]|
-|**Ethnicity**|[[Selay\|Selay]]|
-|**Nationality**|[[Purelaker\|Purelaker]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Pescador|
+|**Residencia **|[[Fu Abra]]|
+|**Etnia **|[[Selay]]|
+|**Nacionalidad **|[[De Lagopuro\|de Lagopuro]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*Ishikk was a Purelaker, first and foremost. By tide and sun he was.*”
-\-Ishikk[1]
+>“*Ishikk era lagopureño. Primero y sobre todo. Por las mareas y el sol que lo era. *”
+>\- Ishikk[1]
 
+**Ishikk** es un pescador que vive en el [[Lagopuro]], en [[Roshar]].
 
-**Ishikk** is a fisherman who lives in the [[Purelake\|Purelake]] on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Contents
+Suele llevar sandalias de lago y pantalones hasta la rodilla. Lleva barba incipiente y va sin camiseta para exponerse al sol lo máximo posible.[1] Como es oriundo de [[Lagopuro]], presumiblemente tiene la piel con ondulaciones distintiva del pueblo [[Selay\|selay]].[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Como muchos lagopureños, Ishikk vive la vida a un ritmo lento y no entiende por qué los extranjeros siempre tienen prisa. Es muy pragmático; disfruta de su vida en el Lagopuro y suele centrarse en la pesca. Como es habitual en su pueblo, prefiere estar a la luz del sol; también le gusta sumergir los pies en el agua en todo momento, incluso mientras come en el interior de los edificios. No puede comprender por qué la gente vive en las regiones más frías de [[Roshar]], pero también se alegra de que el Lagopuro no esté abarrotado. Habla selay y no tiene ningún interés en aprender otras lenguas.[1]
 
-3. [[#Interactions with the Worldhoppers]] 
+El nombre de Ishikk deriva del [[Heraldo]] [[Ishar]], al que a veces se conoce como "Ishi".[3] Es un devoto seguidor de [[Nu Ralik]], aunque profesa culto a [[Vun Makak]] según la tradición lagopureña.[1]
 
+## Atributos y habilidades
 
-4 Notes. [[#Notes]] 
+Ishikk tiene mucha experiencia con la ecología del [[Lagopuro]]. Es capaz de moverse por el lago con facilidad, evitando los peligros naturales. Observa las mareas y es capaz de refugiarse durante las [[Alta tormenta\|altas tormentas]]. Es un gran conocedor de los peces que viven en el lago. Su especialidad son los peces exóticos, como el [[Gordo cort\|gordo cort]] y el [[Kolgril\|kolgril]], que parecen tener habilidades sobrenaturales[1] a través de vínculos con [[Spren\|spren]].[4]
 
+## Historia
 
-## Appearance and Personality
-He usually wears lake sandals and knee-length breeches. He has chin stubble, and goes shirtless in order to maximize his exposure to the sun. As he is native to the [[Purelake\|Purelake]], he presumably has the rippled skin of the [[Selay\|Selay]] people.
-Like many Purelakers, Ishikk lives life at a slow pace and does not understand why foreigners are always in a hurry. He is very pragmatic; he enjoys his life in the Purelake and is usually focused on his fishing. As is common for his people, he prefers to be in the sunlight; he also likes to submerge his feet in water at all times, even while eating inside of buildings. He cannot fathom why people live in colder regions of [[Roshar\|Roshar]], but he is also glad that the Purelake is not crowded. He speaks Selay and does not have any interest in learning other languages.
-Ishikk's name is derived from the [[Herald\|Herald]] [[Ishar\|Ishar]], who is sometimes known as "Ishi". He is a devout follower of [[Nu Ralik\|Nu Ralik]], although he professes to worship [[Vun Makak\|Vun Makak]] in the Purelaker tradition.
+![[attachments/400px-Ishikk_Purelake_by_Connor_Chamberlain.jpg|]] 
+Ishikk pasaba la mayor parte del tiempo solo, haciendo rafting por el [[Lagopuro]] y pescando. Pescó algunos peces comunes, pero sobre todo buscó especies más inusuales. Normalmente dormía en su balsa de [[Fu Abra]], pero le gustaba visitar otros lugares del Lagopuro. No deseaba atarse a una esposa y con frecuencia regalaba [[Kolgril\|kolgril]] y otros pescados valiosos a [[Maib]], la dueña de un café que frecuentaba, para asegurarse de que ella no tuviese influencia para intimidarle y obligarle a casarse. Admitió que le gustaba su comida y que algún día se dejaría atrapar por ella.[1]
 
-## Attributes and Abilities
-Ishikk is very experienced with the ecology of the [[Purelake\|Purelake]]. He is able to move through the lake with ease, avoiding natural hazards. He is observant of the tides and is able to shelter himself during [[Highstorm\|highstorms]]. He is particularly knowledgeable regarding the fish that live in the lake. His expertise includes exotic fish such as the [[Stumpy cort\|stumpy cort]] and [[Kolgril\|kolgril]] that seem to have supernatural abilities, through bonds with [[Spren\|spren]].
+### Interacciones con los saltamundos
 
-## History
- 
-Ishikk spent most of his time on his own, rafting around the [[Purelake\|Purelake]] and fishing. He caught some common fish, but primarily sought more unusual species. He usually slept on his raft in [[Fu Abra\|Fu Abra]], but enjoyed visiting other places in the Purelake. He did not wish to be tied down by a wife and frequently gave [[Kolgril\|kolgril]] and other valuable fish to [[Maib\|Maib]], the owner of a cafe that he frequented, to ensure that she wouldn't have the leverage to bully him into a marriage. He admitted that he liked her food and that someday he might let her catch him.
+En algún momento hacia el final de la [[Era de la Soledad]], Ishikk fue abordado por tres hombres inusuales. Su aspecto no concordaba con ninguna etnia [[Roshar\|roshariana]]. Creyendo que le habían dado nombres falsos, Ishikk los llamó en su lugar "Gruñón", "Brusco" y "Pensador", basándose en sus personalidades.[1] En realidad, el trío eran [[Saltamundos\|saltamundos]] y agentes de la [[Decimoséptima Esquirla]]: [[Galladon]] de [[Sel]], [[Baon]] de [[Taldain]], y [[Demoux]] de [[Scadrial]].[5][6] A Ishikk le parecían extraños, pero pensaba lo mismo de la mayoría de los extranjeros. No se dio cuenta de quiénes eran en realidad,[7] asumiendo que eran de otra parte de Roshar.[1]
 
-### Interactions with the Worldhoppers
-At some point towards the end of the [[Era of Solitude\|Era of Solitude]], Ishikk was approached by three unusual men. Their appearance was not consistent with any [[Roshar\|Rosharan]] ethnicities. Believing that they had given him false names, Ishikk instead called them "Grump", "Blunt", and "Thinker" based on their personalities. The trio were in fact [[Worldhoppers\|worldhoppers]] and agents of the [[Seventeenth Shard\|Seventeenth Shard]]—[[Galladon\|Galladon]] from [[Sel\|Sel]], [[Baon\|Baon]] from [[Taldain\|Taldain]], and [[Demoux\|Demoux]] from [[Scadrial\|Scadrial]]. Ishikk found them odd, but he felt that way about most foreigners. He did not realize who they really were, and assumed they were from another part of Roshar.
-Because Ishikk traveled to various places around the lake, the three men hired him as an agent to search for [[Hoid\|Hoid]], although they did not fully explain Hoid's identity to Ishikk. Ishikk worked for the men for at least five months, visiting various villages and asking after anyone with Hoid's characteristics, but he did not find anything of interest. Hoid was actually aware that the Seventeenth Shard was looking for him in the area, and was amused because they had followed a false lead.
-
-
-
-https://coppermind.net/wiki/Ishikk
+Como Ishikk viajaba a varios lugares alrededor del lago, los tres hombres lo contrataron como agente para buscar a [[Hoid]], aunque no le explicaron del todo la identidad de Hoid. Ishikk trabajó para los hombres durante al menos cinco meses, visitando varias aldeas y preguntando por cualquiera con las características de Hoid, pero no encontró nada de interés.[1] En realidad, Hoid era consciente de que la Decimoséptima Esquirla lo estaba buscando por la zona y se divirtió porque habían seguido una pista falsa.[5]

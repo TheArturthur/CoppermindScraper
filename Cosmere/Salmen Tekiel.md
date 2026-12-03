@@ -1,15 +1,14 @@
-|**Salmen Tekiel**|
+---
+url: "https://es.coppermind.net/wiki/Salmen_Tekiel"
+---
+|**Salmen Tekiel **||
 |-|-|
-|**[[House Tekiel\|House Tekiel]]**|
-|**Relatives**|[[Tevidian Tekiel\|Tevidian Tekiel]], [[Kale Tekiel\|Kale Tekiel]], [[Vin\|Vin]], [[Vin's sister\|Vin's sister]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**[[Casa Tekiel]] **||
+|**Parientes **|[[Tevidian Tekiel]], [[Kale Tekiel]], [[Vin]], [[Hermana de Vin]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Salmen Tekiel** was a [[Noble\|nobleman]] on [[Scadrial\|Scadrial]] during the [[Final Empire\|Final Empire]], who may or may not have existed.
-Kelsier spread a rumor to [[Hoid\|Hoid]] of a covert relationship between him and [[Shan Elariel\|Shan Elariel]] to try and create controversy. Kelsier may have invented the name.
+**Salmen Tekiel** fue un [[Noble\|noble]] de [[Scadrial]] durante el [[Imperio Final]], que puede o no haber existido.
 
-
-
-https://coppermind.net/wiki/Salmen_Tekiel
+Kelsier le contó un rumor a [[Hoid]] sobre una relación encubierta entre él y [[Shan Elariel]] para tratar de crear controversia.[1] Kelsier pudo haberse inventado el nombre.

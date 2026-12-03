@@ -1,19 +1,20 @@
-|**Johnst**|
+---
+url: "https://es.coppermind.net/wiki/Johnst"
+---
+|**Johnst **||
 |-|-|
-|**Died**|Killed and replaced by [[Bleeder\|Bleeder]].|
-|**Profession**|Farmer|
-|**Residence**|[[Elendel Basin\|Elendel Basin]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Fallecido **|Asesinado y suplantado por [[Sangradora]].[1]|
+|**Oficio **|Granjero|
+|**Residencia **|[[Cuenca de Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Johnst** is a farmer in the [[Elendel Basin\|Elendel Basin]].
+**Johnst** es un granjero de la [[Cuenca de Elendel]].[1]
 
-## History
-In 342 [[Catacendre\|PC]], Johnst was arrested for using explosives to destroy a dam near [[Corbeau\|Corbeau]]. His sabotage left dozens dead, flooded the region, destroyed crops, and caused grain shortages. Johnst claimed that he only wanted to ruin his neighbor's harvest, and that the explosion was larger than he had intended.
-He behaved erratically during his trial and was unable to remember the names of his children. His lawyers tried to claim that he had gone insane, but he was sentenced to be hanged. Afterwards, he refused a final meal and asked that the execution be over with quickly. His grave was desecrated two days after his burial, allegedly by those who lost family in the flooding.
-[[Marasi\|Marasi]] and [[MeLaan\|MeLaan]] deduced from his story that he had been killed and replaced by [[Bleeder\|Bleeder]]. They postulated that she had used him to try to sow further chaos in the Elendel Basin.
+## Historia
 
+En el 342 [[Catacendro\|PC]], Johnst fue arrestado por usar explosivos para destruir un embalse cerca de [[Corbeau]]. El incidente dejó docenas de muertos, inundó la región, destruyó cosechas y causó escasez. Johnst declaró que solo pretendía arruinar la cosecha de un vecino, pero que la explosión fue mayor de lo que esperaba.[1]
 
+Durante el juicio se comportó de forma errática y fue incapaz de recordar los nombres de sus hijos. Sus abogados intentaron alegar que se había vuelto loco, pero finalmente fue condenado a morir en la horca. Después, se negó a una última comida y pidió una ejecución rápida. Su tumba fue profanada dos días después de su entierro, supuestamente por quienes perdieron familiares en la inundación.[1]
 
-https://coppermind.net/wiki/Johnst
+[[Marasi]] y [[MeLaan]] dedujeron por su historia que había sido asesinado y suplantado por [[Sangradora]]. Propusieron que esta lo había usado para sembrar más caos en la Cuenca.[1]

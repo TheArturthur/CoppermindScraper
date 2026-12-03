@@ -1,23 +1,28 @@
-|**Dadradah**|
+---
+url: "https://es.coppermind.net/wiki/Dadradah"
+---
+|**Dadradah **||
 |-|-|
-|**Type**|Religion|
-|**Era**|[[Classical Scadrial\|Classical Scadrial]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Religión|
+|**Era **|Scadrial clásico|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
->“* They thought art drew one closer to God, they were most interested in color and hue, and they were fond of writing poetry describing the colors they saw in the world around them.*”
-\- Sazed preaching to Clubs[1]
+>“*Pensaban que el arte acercaba a Dios. Les interesaban el color y sus tonalidades, y les gustaba escribir poemas para describir los colores que veían en el mundo a su alrededor. *”
+>\- Sazed predicando a Clubs[1]
 
+**Dadradah** era una antigua religión de [[Scadrial]].
 
-**Dadradah** was an ancient religion from [[Scadrial\|Scadrial]].
-The Dadradah followers were found through many countries and peoples. They believed that there was only one God, and that practicing art was the only right way to worship or draw closer to that God, being an artist even was a higher calling than being a priest. Dadradah followers had a fascination for color and hue, and were fond of poetry that described this.
-While preparing for the [[Battle of Luthadel\|Battle of Luthadel]], Sazed proposed the Dadradah religion to [[Clubs\|Clubs]]. He thought this suitable because Clubs's woodworking was also a form of art. Sazed then gave him a simple wooden disk with the carved picture of a brush on it, which was a symbol of the Dadradah faith.
-When [[Sazed\|Sazed]] recreated Scadrial during the [[Final Ascension\|Final Ascension]] he was able to restore the plants, sky and landscape to their original state, using Dadradah poems as a guideline.
+Los seguidores dadradah se encontraban en muchos países y pueblos. Creían que sólo había un Dios, y que la práctica del arte era la única forma correcta de adorar o acercarse a ese Dios, y que ser artista era incluso una vocación más elevada que la de ser sacerdote. Los seguidores de esta religión tenían una fascinación por el color y el matiz, y eran aficionados a la poesía que los describía.[1]
 
-## Trivia
-Dadradah was a motivation for [[Warbreaker\|Warbreaker]].
-The Dadradah and [[Astalsi\|Astalsi]] religions are "branches of a more ancient religion".
-Dadradah is influenced by [[Nalthian\|Nalthian]] ideas, but did not originate there.
+Mientras se preparaba para la [[Batalla de Luthadel]], Sazed propuso la religión dadradah a [[Clubs]]. Le pareció adecuado porque el trabajo en madera de Clubs era también una forma de arte. Sazed le dio entonces un sencillo disco de madera con el dibujo tallado de un pincel, que era uno de los símbolos de esta fe.[1]
 
+Cuando [[Sazed]] recreó Scadrial durante la [[Ascensión Final]] fue capaz de restaurar las plantas, el cielo y el paisaje a su estado original, utilizando los poemas dadradah como guía.[2]
 
-https://coppermind.net/wiki/Dadradah
+## Curiosidades
+
+- Dadradah fue una motivación para [[El aliento de los dioses]].[3]
+
+- Las religiones dadradah y [[Astalsi\|astalsi]] son "ramas de una religión más antigua".[4]
+
+- Dadradah está influenciada por las ideas [[Nalthis\|nalthianas]], pero no se originó allí.[5]

@@ -1,22 +1,22 @@
-|**Nanalis**|
+---
+url: "https://es.coppermind.net/wiki/Nanalis"
+---
+|**Nanalis **||
 |-|-|
-|**Profession**|Council President of [[ReDawn (planet)\|ReDawn]]|
-|**Species**|[[UrDail\|UrDail]]|
-|**Homeworld**|[[ReDawn (planet)\|ReDawn]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[ReDawn (novella)\|ReDawn]]*|
+|**Oficio **|Presidenta del Consejo de [[ReAlba (planeta)\|ReAlba]]|
+|**Especie **|[[UrDail]]|
+|**Mundo natal **|[[ReAlba (planeta)\|ReAlba]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[ReAlba (novella)\|ReAlba]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[ReDawn (novella)\|ReDawn]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[ReAlba (novella)\|ReAlba]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*We call ourselves Unity and Independence, but we all enjoy the benefits of both freedom and peace. The real enemies are those who seek to divide ReDawn, who threaten our peace, and who put the prosperity of all denizens in jeopardy. Progress for ReDawn! May her enemies be swiftly silenced for the good of us all.*”
-\-Nanalis’ message at a sporting event[1]
+>“*Nos hacemos llamar Unidad e Independencia, pero el planeta entero disfruta de los beneficios que ofrecen tanto la libertad como la paz. Los verdaderos enemigos son quienes pretenden dividir ReAlba, quienes amenazan nuestra paz, quienes ponen en peligro la prosperidad de toda la ciudadanía. *”
+>\- El mensaje de Nanalis en un evento deportivo[1]
 
+**Nanalis** es la Presidenta del Consejo de UrDail, la principal figura gubernamental del planeta, y es relativamente nueva en el cargo. También es la suma canciller de la facción de la Unidad en el gobierno de ReAlba.[1]
 
-**Nanalis** is the Council President of the Council of UrDail, the leading government figure on the planet, and is relatively new to the position. She is also the High Chancellor of the Unity faction in ReDawn’s government.
+## Historia
 
-## History
-As part of the Unity faction, Nanalis sought to unite ReDawn and ally with the Superiority, in opposition to the Independence faction. She made a statement at a sporting event attended by [[Alanik\|Alanik]] and [[Rinakin\|Rinakin]], calling the people in the Unity faction their enemies trying to divide ReDawn, saying that they must be silenced. She orginized the kidnapping of Rinakin, and instated a bipartisan cooperation with the Superiority, in order to elevate ReDawn to the galactic stage. She used a Dione to impersonate Rinakin using a holographic bracelet modeled after technology taken from [[M-Bot\|M-Bot]], and had them make statements as Rinakin aligning himself with Nanalis and the Unity faction.
-
-
-
-https://coppermind.net/wiki/Nanalis
+Como parte de la facción Unidad, Nanalis intentó unir ReAlba y aliarse con la Supremacía, en oposición a la facción Independencia. Hizo una declaración en un evento deportivo al que asistieron [[Alanik]] y [[Rinakin]], llamando a la gente de la facción Unidad sus enemigos, tratando de dividir ReAlba, diciendo que deben ser silenciados.[1] Organizó el secuestro de Rinakin, e instauró una cooperación bipartidista con la Supremacía, con el fin de elevar a ReAlba al escenario galáctico.[2] Utilizó une dione para hacerse pasar por Rinakin usando un brazalete holográfico creado según la tecnología tomada de [[M-Bot]], e hizo que hicieran declaraciones como que Rinakin se alineaba con Nanalis y la facción de la Unidad.[3]

@@ -1,11 +1,11 @@
-|**Justin**|
+---
+url: "https://es.coppermind.net/wiki/Justin"
+---
+|**Justin **||
 |-|-|
-|**Groups**|[[Aspect\|Aspect]]|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
+|**Grupos **|[[Aspecto\|Aspectos]]|
+|**Mundo natal **|[[Tierra (Legión)]]|
 
-**Justin** is one of [[Stephen Leeds\|Stephen Leeds']] [[Aspect\|aspects]].
-Something traumatic has happened to him and [[Ignacio\|Ignacio]] leading to them not being present.
+**Justin** is one of [[Stephen Leeds]]' aspects.[1]
 
-
-
-https://coppermind.net/wiki/Justin
+Something traumatic has happened to him and [[Ignacio]] leading to them not being present.

@@ -1,16 +1,17 @@
-|**Fin**|
+---
+url: "https://es.coppermind.net/wiki/Fin"
+---
+|**Fin **||
 |-|-|
-|**Profession**|Groom|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Mozo de cuadra|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Fin** is a groom in the employ of King [[Elhokar Kholin\|Elhokar Kholin]] during the [[War of Reckoning\|War of Reckoning]] on [[Roshar\|Roshar]].
-He is around twelve years old. He is [[Darkeyed\|darkeyed]], and has sandy hair with a few hints of black.
-During the course of [[Highprince\|Highprince]] [[Torol Sadeas\|Torol Sadeas's]] investigation into the broken girth strap of Elhokar's saddle, he interviewed Fin. Fin told him that he personally put the king's favorite saddle on his horse, but he noticed that the saddle had been changed before the head grooms took the horse to the [[House Kholin\|Kholin]] warcamp. Sadeas brought a very nervous Fin to one of the king's feasts to give his testimony. This proved to be a crucial piece of evidence proving Dalinar's innocence in the attempt on Elhokar's life.
+**Fin** es un mozo de cuadra empleado por el rey [[Elhokar Kholin]] durante la [[Guerra de la Venganza]] en [[Roshar]].[1]
 
+Tiene unos doce años. Es [[Ojos oscuros\|ojos oscuros]], y tiene el pelo color arena con algunos toques de negro.[1]
 
-
-https://coppermind.net/wiki/Fin
+A lo largo de la investigación del [[Alto príncipe\|alto príncipe]] [[Torol Sadeas]] sobre la correa rota de la silla de montar de Elhokar, entrevistó a Fin.[1] Fin le dijo que personalmente colocó la silla de montar favorita del rey en su caballo, pero notó que la silla de montar había sido cambiada antes de que los jefes de establos llevaran al caballo al campamento de guerra de los [[Kholin]]. Sadeas llevó a Fin, que estaba muy nervioso, a uno de los festines del rey para dar su testimonio. Esto resultó ser una pieza crucial de evidencia que demostró la inocencia de Dalinar en el intento de asesinato contra Elhokar.[1]

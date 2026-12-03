@@ -1,15 +1,14 @@
-|**Simol**|
+---
+url: "https://es.coppermind.net/wiki/Simol"
+---
+|**Simol **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“* When Simol was informed of the arrival of the [[Edgedancers\|Edgedancers]], a concealed consternation and terror, as is common in such cases, fell upon him; although they were not the most demanding of orders, their graceful, limber movements hid a deadliness that was, by this time, quite renowned; also, they were the most articulate and refined of the [[Knights Radiant\|Radiants]].*”
-\- From Words of Radiance, chapter 20, page 12[1]
+>“* Cuando Simol fue informado de la llegada de los [[Danzantes del Filo]], una oculta sensación de consternación y terror, como es común en estos casos, se abatió sobre él. Aunque no era la más exigente de las órdenes, sus movimientos ágiles y gráciles ocultaban una letalidad que para entonces había alcanzado ya cierta reputación. Además, eran los más elocuentes y refinados de los [[Caballeros Radiantes\|Radiantes]]. *”
+>\- De Palabras radiantes, capítulo 20, página 12[1]
 
-**Simol** is a historical figure mentioned in *[[Words of Radiance (in-world)\|Words of Radiance]]*. He lived on [[Roshar\|Roshar]] at some point prior to the [[Day of Recreance\|Day of Recreance]].
-Simol was presumably a person of some importance, and the [[Order of Edgedancers\|Order of Edgedancers]] visited him or his lands. When he heard that they were coming, he was terrified.
+**Simol** es una figura histórica mencionada en *[[Palabras radiantes (in-world)\|Palabras radiantes]]*.[1] Vivió en [[Roshar]] en algún momento anterior al [[Día de la Traición]].
 
-
-
-https://coppermind.net/wiki/Simol
+Simol era presumiblemente una persona de cierta importancia, y la [[Orden de los Danzantes del Filo]] lo visitaron a él o a sus tierras. Cuando se enteró de que venían, se aterrorizó.[1]

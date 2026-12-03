@@ -1,14 +1,13 @@
-|**Selvest Vif**|
+---
+url: "https://es.coppermind.net/wiki/Selvest_Vif"
+---
+|**Selvest Vif **||
 |-|-|
-|**Siblings**|[[Fronks Vif\|Fronks Vif]]|
-|**Profession**|Doctor|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Hermanos **|[[Fronks Vif]]|
+|**Oficio **|Médico|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Doctor **Selvest Vif** is  a doctor on [[Scadrial\|Scadrial]].
-He, along with his brother [[Fronks Vif\|Fronks]], is one of the makers of [[Vif Sparkle Tonic\|Vif Sparkle Tonic]].
+El doctor **Selvest Vif** es  un médico en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Selvest_Vif
+Es uno de los fabricantes de la [[Tónica gaseosa Vif\|tónica gaseosa Vif]], junto con su hermano [[Fronks Vif\|Fronks]].[1]

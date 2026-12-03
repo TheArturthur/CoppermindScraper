@@ -1,110 +1,97 @@
-|**Fabrial supresor**|
+---
+url: "https://es.coppermind.net/wiki/Fabrial_supresor"
+---
+|**Fabrial supresor **||
 |-|-|
-||
-|**Tipo de [[Fabrial\|Fabrial]]**||
-|**Mundo de origen**|[[Roshar\|Roshar]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Navani's_Notebook_-_The_Crystal_Pillar_Room.jpg]]||
+|**Tipo de [[Fabrial]] **|[[Reductor]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-A **suppression fabrial** is a specialized device on [[Roshar\|Roshar]] that can suppress [[Surgebinding\|Surgebinding]].
+Un **fabrial supresor** es un dispositivo especializado de [[Roshar]] que puede suprimir la [[Potenciación\|potenciación]].[1]
 
-## Sumario
+## El fabrial del Hermano
 
-1 The Sibling's Fabrial. [[#The Sibling.27s Fabrial]] 
+### Diseño y efectos
 
-1. [[#Design and Effects]] 
-1. [[#Inversion]] 
+El ejemplo más destacable de un fabrial supresor es un poderoso dispositivo que forma parte del [[Hermano]] y se usa para proteger [[Urithiru]].[2][3] La forma física del fabrial es una distintiva construcción de [[Piedrabase\|granates]] engarzados en la columna cristalina en el corazón de Urithiru, un lugar anteriormente llamado [[Montañas de Ur\|Ur]].[4][5] Está situado en un lugar visible de la columna, a la altura de los ojos.[6] Destruir las gemas elimina los efectos del fabrial.[7] A diferencia de los fabriales creados por humanos, las gemas de este no contienen [[Spren\|spren]] atrapados.[8]
 
+>“*Mi forma se distorsiona. [...] Las protecciones espirituales de la torre siguen activas al menos en parte y, como determinamos hace meses, los mavset-im no podemos vestir nuestras múltiples imágenes estando cerca de Urithiru.*”
+>\- Un Enmascarado durante la invasión de Urithiru[9]
 
-2 Fused Replicas. [[#Fused Replicas]] 
+Cuando el fabrial está activo, tanto los [[Ritmo\|ritmos]] como el uso de [[Luz del vacío\|luz del vacío]] son alterados por un campo de supresión.[2][10] Este típicamente incapacita a los [[Fusionado\|Fusionados]], los [[Regio\|Regios]] y los [[Deshecho\|Deshechos]] que se encuentren dentro de su rango.[1][11] Algunos de los Deshechos, así como otros individuos altamente Investidos, son capaces de resistir sus efectos.[3][1] Este fabrial puede tener diferentes niveles de potencia, desde simplemente detener la [[Potenciación\|potenciación]] de algunos de los Fusionados hasta dejarles inconscientes.[9] Los Regios también pierden sus formas.[12] Mientras esté activo, se trastocan los ritmos y el del Hermano puede enloquecer a los cantores.[2][12] Odium es incapaz de localizar gente mientras se encuentren dentro de la torre.[13]
 
-2. [[#Design]] 
-2. [[#Effects]] 
+El campo de supresión tiene un área de efecto limitada que se origina en el fabrial y termina abruptamente en una «barrera invisible».[14] Se desconoce qué mecanismo concreto emplea el Hermano para dar energía a su sistema central (incluyendo al fabrial), pero tiene que ver con la [[Luz de torre\|luz de torre]].[15] Teniendo en cuenta sus efectos, este fabrial probablemente entraría en la categoría de los [[Fabrial\|fabriales reductores]].[16] Parece tener un nivel de poder variable; con el poder suficiente, su campo de efecto puede abarcar la totalidad de la torre, además de un área que se extiende hacia fuera durante, por lo menos, cientos de metros.[14][17] No se sabe de potenciadores que no empleen luz del vacío y sean afectados por el fabrial.[18]
 
+El fabrial no es infalible. Algunos de los Deshechos son capaces de resistir sus efectos, así como otros individuos altamente [[Investidura\|Investidos]].[3][1] Además, el campo supresor creado por el fabrial afecta a todas las [[Potencia\|Potencias]], aunque no de la misma manera. Por ejemplo, cuando el Hermano fue debilitado durante la [[Verdadera Desolación]], las ilusiones de los *[[Mavset-im\|mavset-im]]* que emplean la [[Iluminación]] se distorsionaban cerca de la torre, mientras que los *[[Makay-im\|makay-im]]* que usan la [[Cohesión]] seguían siendo capaces de emplear sus poderes de manera efectiva.[9] Es muy posible que este hecho tenga que ver con la relación entre cada Potencia y [[Honor]] y [[Cultivación]].[3][19]
 
-3 History. [[#History]] 
+### Inversión
 
-3. [[#Early History]] 
-3. [[#True Desolation]] 
+>“*Cuando esa Fusionada me tocó, corrompió una parte de mí al tono de Odium. En otros tiempos no habría sido posible, pero ahora lo es. Llena mi organismo con la luz de Odium, dañándome. Corrompiéndome. *”
+>\- El Hermano[10]
 
+![[attachments/300px-Raboniel_by_Petar_Penev.jpg|Raboniel y otros Fusionados entrando en Urithiru a través del campo de supresión debilitado]] 
+Es posible corromper al Hermano e invertir el fabrial, provocando que incapacite a los usuarios de [[Luz tormentosa\|luz tormentosa]] en lugar de a los de luz del vacío, incluyendo a los [[Caballeros Radiantes]].[1][20][10] Se puede lograr introduciendo luz del vacío en el sistema del Hermano, cambiando algunas de sus partes al tono de [[Odium]]. Hacerlo solía ser imposible, pero el Hermano perdió su capacidad de crear luz de torre durante la [[Falsa Desolación]], debilitándole y haciendo que [[Rabeniel]] se percatara de que podía hacerse con el sistema.[10][15] Los efectos del fabrial se perciben como una opresiva presión de oscuridad tanto en spren como en potenciadores.[21][2][22] Los Radiantes dentro del campo de supresión son incapaces de potenciar o invocar armas esquirladas, y normalmente acaban quedándose inconscientes.[10][14]
 
-4 Notes. [[#Notes]] 
+La inversión del fabrial revela algunas propiedades adicionales de sus efectos. Otros fabriales que emplean luz tormentosa dejan de funcionar si se encuentran dentro del campo de supresión.[3] Los fabriales que dependen de spren [[Sja-anat\|Iluminados]] pueden continuar siendo usados, pero sólo si emplean luz del vacío.[23][24] Aquellas personas vinculadas a una hoja esquirlada muerta dejan de poder invocarla, aunque las hojas sin vincular no se verán afectadas.[17][25] Los Radiantes no pueden invocar su hoja esquirlada ni su [[Armadura esquirlada\|armadura esquirlada]].[26] Las [[Puerta Jurada\|Puertas Juradas]] no se desactivan con el fabrial y pueden ser controladas con una [[Hoja de Honor\|hoja de Honor]].[2][7]
 
+Los Radiantes afectados que permanecen conscientes son capaces de absorber luz tormentosa y mantenerla en sus cuerpos. Esta continuará curándoles,[27] aunque los efectos de curación disminuyen si la corrupción del Hermano aumenta.[24][22][28] Los spren que tienen un [[Vínculo Nahel\|vínculo Nahel]] con un Radiante son empujados al [[Reino Cognitivo]] y entran en un estado similar a un sueño profundo.[2] Aquellos Radiantes que hayan progresado lo suficiente con sus [[Palabras Inmortales\|juramentos]] son capaces de resistir los efectos, y es posible que sus spren puedan permanecer en el [[Reino Físico]] con algo de esfuerzo.[1][2][3]
 
-## The Sibling's Fabrial
-Para más información, ver [[/wiki/Sibling#Suppression Fabrial]].
-### Design and Effects
-The most notable example of a suppression fabrial is a powerful device that is part of the [[Sibling\|Sibling]] and is used to protect [[Urithiru\|Urithiru]]. The physical form of the fabrial is a distinctive construction of [[/wiki/Polestone#garnet]] set into the crystal pillar at the heart of Urithiru, a place formerly called [[Ur\|Ur]]. It is placed prominently on the pillar, near eye level. Destroying the gems removes the fabrial's effects. Unlike fabrials created by humans, the gems do not contain trapped [[Spren\|spren]].
+Si un [[Cantor\|cantor]] es tanto un Radiante como un Regio, sentirá un «muro» que impide que use luz tormentosa,[29] pero por lo demás no le afectará el supresor, incluso en su Primer Ideal.[28] Quienes usen una hoja de Honor seguirán siendo capaces de acceder a sus Potencias e invocar su hoja.[30][31] [[Lift]], una potenciadora única que emplea [[Luz de vida\|luz de vida]] en lugar de luz tormentosa, es incapaz de usar la [[Abrasión]][21] y sólo puede emplear la [[Progresión]] con grandes dificultades.[18] Se desconoce la razón por la cual el fabrial parece afectar a Lift aunque esté sintonizado con la luz tormentosa.
 
->“*My form is disrupted. [...] The tower’s spiritual protections are at least partially in effect—and as we determined months ago, the mavset-im cannot bear our many images while near Urithiru.*”
-\-A Masked One, during the invasion of Urithiru[9]
+## Prototipos de supresores
 
-When the fabrial is active, [[Rhythm\|rhythms]] and the use of [[Voidlight\|Voidlight]] are disrupted by a suppression field. This typically incapacitates [[Fused\|Fused]], [[Regal\|Regals]], and [[Unmade\|Unmade]] that are inside its range. The suppression field has a finite area of effect originating at the fabrial, with an abrupt "invisible wall" at its limit. The exact mechanism that the Sibling uses to fuel their core systems (including the fabrial) is unclear, but it involves . Based on its effects, the fabrial would presumably fall into the category of a [[/wiki/Fabrial#Diminishers]]. The fabrial seems to have a variable power level; with sufficient power the field can encompass the entirety of the massive tower plus an area extending outwards at least hundreds of yards. Surgebinders that do not use Voidlight are not known to be affected.
-The fabrial is not completely foolproof. Some of the Unmade are able to resist the effects, as can other highly  individuals. Additionally, the suppression field created by the fabrial affects all , but it does not do so equally. For example, when the Sibling was weakened during the [[True Desolation\|True Desolation]], the *[[Mavset-im\|mavset-im]]* that use  had their illusions disrupted near the tower, while the *[[Makay-im\|makay-im]]* that use Cohesion were still able to use their powers effectively. This is likely related to the relationship of each Surge to [[Honor\|Honor]] and [[Cultivation\|Cultivation]].
+En el interior de Urithiru, se construyen prototipos de supresores más pequeños dentro de las murallas.[32][33]
 
-### Inversion
->“*When that Fused touched me, she corrupted part of me to the tone of Odium. This wouldn’t have been possible, once—but it is now. She fills my system with his Light, ruining me. Corrupting me.*”
-\-The Sibling[10]
+### Diseño
 
+Los supresores de luz del vacío de Urithiru tienen el tamaño de un plato llano y están hechos de granates y metal.[32] Llevan grabados los glifos de vacío y supresión.
 
-  Raboniel and other Fused entering Urithiru through the weakened suppression field
-It is possible to corrupt the Sibling and invert the fabrial, causing it to incapacitate users of [[Stormlight\|Stormlight]] rather than Voidlight, including [[Knights Radiant\|Knights Radiant]]. This is accomplished by pushing Voidlight into the Sibling's system, shifting parts of it to the tone of [[Odium\|Odium]]. This was once impossible, but the Sibling lost their ability to create Towerlight during the [[False Desolation\|False Desolation]], weakening them, and [[Raboniel\|Raboniel]] realized that she could overtake their system. The effects of the fabrial feel like an oppressive pressure of darkness on both spren and Surgebinders. Radiants inside of the suppression field are unable to Surgebind or summon a Shardweapon, and are usually knocked unconscious.
-The inversion of the fabrial reveals a few additional properties of its effects. Other fabrials, which are typically fueled with Stormlight, stop working within the suppression field. Fabrials made from [[Sja-anat\|Enlightened]] spren can still be used, but only if they are fueled with Voidlight. People who have bonded a dead Shardblade are unable to summon it, though an unbonded one will remain unaffected. The [[Oathgate\|Oathgates]] are not disabled by the fabrial, and they can be operated with an [[Honorblade\|Honorblade]].
-Affected Radiants that remain conscious are able to breathe in Stormlight and hold it in their bodies. It will continue to heal them, although the internal healing effects diminish if the Sibling's corruption increases. Spren that have a [[Nahel bond\|Nahel bond]] with a Radiant are pushed into the [[Cognitive Realm\|Cognitive Realm]] and enter a deep sleep-like state. Radiants that are far enough in their  are able to resist the effects, and their spren may be able to remain in the [[Physical Realm\|Physical Realm]] with some effort.
-If a [[Singer\|singer]] is both a Radiant and a Regal, they feel a "wall" that prevents the use of Stormlight, but they are otherwise unaffected by the suppressor, even at the First Ideal. Those using an Honorblade will still be able to Surgebind and summon their blade. [[Lift\|Lift]], a unique Surgebinder who uses  instead of Stormlight, is unable to use  and can only use [[Progression\|Progression]] with great difficulty. The reason that the fabrial seems to affect Lift when it is attuned to Stormlight is unclear.
+### Efectos
 
-## Fused Replicas
->“*You have nearly perfected the suppression fabrials. Do not forget, it is technology I discovered from the tower itself thousands of years ago. I have a plan to use it in a more dramatic way. As the Sibling is essentially a deadeye, I should be able to turn the tower's defenses against its owner.*”
-\-Raboniel[1]
+Los prototipos de supresores son capaces de interrumpir el uso de la luz del vacío.[32]
 
+## Réplicas de los Fusionados
 
-Raboniel discovered suppression technology thousands of years before the [[True Desolation\|True Desolation]] by studying the defenses of Urithiru. Although Raboniel was put to "sleep" before perfecting a replica fabrial (because she was thought to have gone mad), other Fused were able to use her research to create an unknown number of small-scale prototypes.
+>“*Tenéis casi perfeccionados los fabriales supresores. No olvidéis que se trata de una tecnología que yo descubrí a partir de la propia torre, hace miles de años. Tengo un plan para emplearla de un modo más drástico. Dado que el Hermano es en esencia un ojomuerto, debería serme posible volver las defensas de la torre en contra de sus propietarios. *”
+>\- Rabeniel[1]
 
-### Design
-The suppression fabrials used by the Fused are portable and relatively delicate. They include four cut garnets arranged in a layout similar to that of the Sibling's fabrial. The garnets are set into a cylindrical shaft; two angular pieces extend from the top of the shaft, making the entire device superficially resemble a tuning fork. The fabrial is activated by twisting a gem at its base and glows violet-black with Voidlight when in use. The devices are made of an unknown metal or alloy; if they are assumed to be diminisher fabrials, they likely include [[Tin\|tin]]. They can be given tripod legs. The Fused use [[Sja-anat\|Enlightened]] [[Spren\|spren]] to power the devices.
+Rabeniel descubrió la tecnología de supresión miles de años antes de la [[Verdadera Desolación]] estudiando las defensas de Urithiru.[1] Aunque Rabeniel fue «dormida» antes de lograr perfeccionar un fabrial réplica (porque se creía que se había vuelto loca), otros Fusionados consiguieron usar sus investigaciones para crear algunos prototipos a pequeña escala.[34][35][2] Requieren un spren muy raro para funcionar.[34]
 
-### Effects
-Like the inverted Urithiru fabrial, the replicas affect Radiants who Surgebind with Stormlight. They also affect Lift. Presumably, they could be repurposed to stop Fused from Surgebinding.
-The replicated effects are generally similar to those of the Sibling's fabrial. Radiants feel a smothering sensation and abruptly lose the ability to Surgebind. Their bonded spren lose their sapience and cannot be summoned as a Shardblade. Radiants and spren that are farther along in their Oaths have some resistance to these effects. Stormlight inside of a Radiant's body remains there, and can still provide a few benefits such as substituting for oxygen. The primary limitation of the replicas is that their range is much smaller than the Sibling's original design, roughly the size of a room. Some of the effects may be less pronounced than those of the Sibling's fabrial; [[Kaladin\|Kaladin]] and [[Syl\|Syl]] seem to have more difficulty resisting the effects of the original fabrial as compared to one of the replicas.
+### Diseño
 
-## History
-### Early History
->“*It is an aspect of Ur, the Tower. A defense set up to prevent the Fused—and the Unmade, depending on circumstances—from entering it.*”
-\-The Sibling[10]
+Los fabriales de supresión empleados por los Fusionados son portátiles y relativamente delicados.[8] Incluyen cuatro granates dispuestos de manera similar a la del fabrial del Hermano.[8][4][6] Los granates están engarzados en una vara cilíndrica; dos piezas angulares se extienden desde la parte superior de la vara, haciendo que el dispositivo se parezca vagamente a un diapasón.[6] El fabrial se activa girando una gema en su base y brilla en los tonos violeta y negro de la luz del vacío cuando se usa.[36] Los dispositivos están hechos de un metal o aleación desconocidos;[36] de asumir que son fabriales reductores, probablemente contendrían [[Estaño\|estaño]].[37][16] Se les pueden dar patas a modo de trípode.[36] Los Fusionados utilizan [[Spren\|spren]] [[Sja-anat\|Iluminados]] como fuente de energía de estos dispositivos.[4]
 
+### Efectos
 
-The Sibling's original fabrial was considered part of their being. It was one of a number of fabrials that were integral to the defenses of Urithiru, and took many years to perfect. It was created to prevent Fused and potentially the Unmade from entering the tower. The fabrial seems to have functioned well throughout the [[Desolation\|Desolations]], as the Fused were well aware of its effects. During the [[False Desolation\|False Desolation]], the imprisonment of [[Ba-Ado-Mishram\|Ba-Ado-Mishram]] ripped out both [[Connection\|Connection]] and [[Identity\|Identity]] from the [[Singer\|singers]]; this had unintended consequences, including injuring the Sibling such that they could no longer create the Towerlight that fueled Urithiru's systems, including the fabrial.
-At some point (presumably during the [[Heraldic Epochs\|Heraldic Epochs]]), the Fused scholar Raboniel was able to somehow study the Sibling's defenses, and she discovered the underlying technology of the suppression fabrial. The Sibling was aware of Raboniel's level of knowledge, and was afraid of her. Around the time of the [[Last Desolation\|Last Desolation]], Raboniel was thought to have gone mad, and was compelled to stay asleep indefinitely. However, after the other Fused returned to Roshar during the True Desolation, they were able to build an unknown number of prototype suppression fabrials based on her research, and nearly perfected them.
+Como el fabrial de Urithiru invertido, las réplicas afectan a los Radiantes que potencian con luz tormentosa.[3] También Pueden ser readaptados para detener la potenciación de los Fusionados.[1][4][26] Quienes empleen una hoja de Honor continuarán siendo capaces de potenciar e invocar a su hoja.[34]
 
-### True Desolation
-After the [[Coalition of monarchs\|coalition of monarchs]] moved into Urithiru, they were able to identify the garnet structure in the crystal pillar as a distinct fabrial. Navani deduced that it was related to defense from the Fused, but she did not know exactly what it did or how to activate it.
+Los efectos replicados en general son similares a los del fabrial del Hermano. Los Radiantes tienen una sensación de sofoco y repentinamente pierden la capacidad de potenciar. Sus spren vinculados pierden su sapiencia y dejan de poder ser invocados como hojas esquirladas, y los Radiantes no pueden invocar a la armadura esquirlada.[38][26] Aquellos Radiantes y spren que hayan avanzado más en sus juramentos tienen cierta resistencia a estos efectos.[36][38] La luz tormentosa que se halle dentro del cuerpo de un Radiante permanecerá allí y seguirá proporcionándole ciertos beneficios, como ser una sustituta del oxígeno. La limitación principal de las réplicas es que su rango es mucho menor que el del diseño original del Hermano, más o menos el tamaño de una habitación. Algunos de los efectos podrían ser menos potentes que los del fabrial del Hermano; [[Kaladin]] y [[Syl]] parecen tener más dificultades resistiendo los efectos del fabrial original en contraposición a los de una de las réplicas.[36][2]
 
->“*It feels like that fabrial I found in Hearthstone. But it’s obviously on a much grander scale, and more powerful, if it’s knocking out Radiants. The one I faced must have been some kind of prototype.*”
-\-Kaladin[2]
+## Historia
 
-  Navani bonding the Sibling allowed the restoration of the fabrial
-In 1175, one of the prototype fabrials was tested in [[Hearthstone\|Hearthstone]] during an attempted ambush of [[Kaladin\|Kaladin]] by [[Lezian\|Lezian]] and other singers. The fabrial worked as intended, but Kaladin was still able to defeat Lezian without his powers. Coincidentally, the only Radiants present at the time were [[Godeke\|Godeke]] (who was unconscious) and [[Lift\|Lift]]; this likely obscured the full effects of the replica, as Kaladin and Lift were the only Radiants who were later able to resist the Sibling's corrupted fabrial. Kaladin's team was able to deactivate the fabrial and deliver it to [[Navani\|Navani]] for study. The Nine were unhappy that the device had been lost, especially since [[Leshwi\|Leshwi]] pointed out that it could lead the humans to new discoveries. Lezian, in an attempt to save face, incorrectly claimed that the device had not worked.
-Despite Navani's knowledge of fabrials, the design of the Fused fabrial baffled her at first, although she noted its similarities to the garnets in the Sibling's crystal pillar. She had [[Rushu\|Rushu]] and other top scholars study the fabrial; they were able to identify the Enlightened spren in the fabrial, although it refused to interact with them. By this time, Navani assumed that the fabrial in the pillar was also a suppression device, but she could still not figure out how to activate it.
-Around the same time, Raboniel unexpectedly reappeared and immediately proposed a plan to the  to invert the Sibling's fabrial and invade Urithiru. Although the council was somewhat skeptical at first, they allowed Raboniel to proceed. After testing the edges of the tower's defenses, Raboniel and her strike team were able to infiltrate the tower and reach the crystal pillar room. The Sibling was aware of the incursion, but could not strengthen the fabrial enough to keep the Fused out. With a great deal of effort, Raboniel was able to break through the Sibling's resistance and infuse the pillar with Voidlight, targeting the suppression fabrial first. Her inversion of the fabrial suppressed the use of Stormlight, leaving the tower's Radiants unconscious. Navani suggested a last-ditch effort to recapture the pillar room and fix the fabrial, but the plan failed despite a noble effort by [[Teofil\|Teofil]] and his squad. [[Dalinar\|Dalinar]] and other Radiants who were away from the tower could not approach it without losing their powers.
-Navani was captured, but she was able to speak to the Sibling, who explained what Raboniel had done. After working with Raboniel to make several research breakthroughs regarding the nature of [[Lights\|Lights]], Navani was able to convince the Sibling to form a [[Nahel bond\|Nahel bond]] with her, making Navani a  and restoring the pair's ability to create Towerlight. She was able to force the Voidlight out of the Sibling's system using the [[/wiki/Lights#The Tones]] of , and her practical knowledge of fabrials allowed her to immediately return the suppression fabrial to its original purpose, surprising the Fused and restoring control of the tower to the coalition.
+### Historia temprana
 
-## Notes
+>“*Es un aspecto de Ur, la Torre. Una defensa establecida para impedir que los Fusionados, y los Deshechos, dependiendo de las circunstancias, entren en ella. *”
+>\- El Hermano[10]
 
-> [!info] ¡Esta página está completa!Esta página contiene todo el conocimiento que tenemos sobre este tema en este momento.
-Big Smooth (talk) 22:26, 25 July 2023 (UTC)
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
+El fabrial original del Hermano se consideraba parte de su ser. Era uno de varios de los fabriales fundamentales para las defensas de Urithiri, y perfeccionarlo llevó muchos años.[11] Fue creado para prevenir que los Fusionados (y, potencialmente, los Deshechos) entraran en la torre.[10] El fabrial parece haber funcionado bien a lo largo de las [[Desolación\|Desolaciones]], ya que los Fusionados conocían bien sus efectos.[9] Durante la [[Falsa Desolación]], la captura de [[Ba-Ado-Mishram]] les arrancó tanto la [[Conexión]] como la [[Identidad]] a los [[Cantor\|cantores]];[39] esto tuvo consecuencias no intencionales, como por ejemplo una herida al Hermano de tal magnitud que el spren ya no pudo continuar creando la luz de torre que alimentaba los sistemas de Urithiru, incluyendo al propio fabrial.[10]
 
+En algún momento (posiblemente durante las [[Épocas Heráldicas]]), la erudita Fusionada Rabeniel fue capaz, de algún modo, de estudiar las defensas del Hermano y descubrió la tecnología subyacente de los fabriales de supresión.[1] El Hermano era consciente del nivel de conocimientos de Rabeniel y le tenía miedo.[3] En torno a la [[Última Desolación]], se pensaba que Rabeniel se había vuelto loca y fue forzada a mantenerse dormida de manera indefinida. Sin embargo, tras el retorno del resto de Fusionados a Roshar durante la Verdadera Desolación, estos fueron capaces de construir una cantidad desconocida de prototipos de fabriales de supresión basándose en la investigación de Rabeniel y casi lograron perfeccionarlos.[1]
 
+### Auténtica Desolación
 
-https://es.coppermind.net/wiki/Fabrial_supresor
+Tras la mudanza de la [[Coalición de monarcas\|coalición de monarcas]] a Urithiru, pudieron identificar la estructura de granates en la columna de cristal como un fabrial aparte. Navani dedujo que estaba relacionado con la defensa contra los Fusionados, pero no sabía exactamente ni lo que hacía ni cómo activarlo.[4]
+
+>“*Me da la misma sensación que aquel fabrial que encontré en Piedralar. Pero es evidente que a mucha mayor escala, y también con más fuerza, si está tumbando a Radiantes. El que vi yo debía de ser una especie de prototipo.*”
+>\- Kaladin[2]
+
+![[attachments/200px-Navani_by_greatunknown.png|El vínculo de Navani con el Sibling posibilitó la restauración del fabrial]] 
+En 1175, uno de los fabriales prototipo fue puesto a prueba en [[Piedralar]] durante un intento de emboscada a [[Kaladin]] por parte de [[Lezian]] y otros cantores. El fabrial funcionó como se esperaba, pero aun así Kaladin pudo derrotar a Lezian sin sus poderes. 
+The fabrial worked as intended, but Kaladin was still able to defeat Lezian without his powers. Casualmente, los únicos Radiantes presentes en ese momento fueron [[Godeke]] (que estaba inconsciente) y [[Lift]];[36] posiblemente esto opacara los efectos reales de la réplica, ya que más tarde tanto Kaladin como Lift fueron los únicos Radiantes capaces de resistir la corrupción del fabrial del Hermano.[10] El equipo de Kaladin pudo desactivar el fabrial y dárselo a [[Navani]] para que lo estudiara.[36] A los Nueve les disgustó la pérdida de ese dispositivo, especialmente teniendo en cuenta el apunte de [[Leshwi]] de que podría llevar a que los humanos realizaran nuevos descubrimientos. Lezian, en un intento de salvar su reputación, afirmó incorrectamente que el dispositivo no había funcionado.[1]
+
+A pesar del conocimiento de Navani sobre fabriales, el diseño del fabrial Fusionado al principio la desconcertó, aunque se percató de sus similitudes con los granates en la columna de cristal del Hermano.[8] Hizo que [[Rushu]] y otros de sus mejores eruditos estudiaran el fabrial; así, fueron capaces de identificar al spren Iluminado en su interior, aunque este se negó a interaccionar con ellos. Para entonces, Navani ya daba por sentado que el fabrial de la columna también era un dispositivo supresor, aunque no era capaz de averiguar cómo activarlo.[4]
+
+Por esas mismas fechas, Rabeniel reapareció de manera inesperada e inmediatamente propuso a los [[Nueve]] un plan para invertir el fabrial del Hermano e invadir Urithiru. Aunque al principio el consejo se mostraba escéptico, permitieron que Rabeniel procediera adelante con el plan.[1] Tras probar los límites de las defensas de la torre, Rabeniel y su equipo de ataque se infiltraron en la torre y alcanzaron la sala de la columna de cristal.[9][20] El Hermano era consciente de esta incursión, pero no pudo fortalecer el fabrial lo suficiente como para mantener a raya a los Fusionados.[10] Con muchísimo esfuerzo, Rabeniel logró atravesar la resistencia del Hermano e infundir la columna con luz del vacío, haciendo del fabrial supresor su primer objetivo.[20] Su inversión del fabrial suprimió el uso de luz tormentosa, haciendo que los Radiantes de la torre cayeran incosncientes. Navani propuso un último intento desesperado de reconquistar la sala de la columna y arreglar el fabrial,[3] pero su plan falló a pesar del loable esfuerzo de [[Teofil]] y sus hombres.[40] [[Dalinar]] y otros Radiantes que se encontraban lejos de la torre no podían acercarse a ella sin perder sus poderes.[14][17]
+
+Navani fue capturada, pero pudo seguir comunicándose con el Hermano, que le explicó lo que había hecho Rabeniel.[10] Tras trabajar con la Fusionada para llegar a numerosos descubrimientos en sus investigaciones respecto a la naturaleza de las [[Luces\|luces]], Navani fue capaz de convencer al Hermano de que estableciera un [[Vínculo Nahel\|vínculo Nahel]] con ella, convirtiéndola en una [[Forjador de Vínculos\|Forjadora de Vínculos]] y restableciendo la capacidad de ambos de crear luz de torre. Así, fue capaz de expulsar la luz del vacío del sistema del Hermano  usando el [[Luces\|tono]] de la [[Antiluz del vacío\|antiluz del vacío]], y sus conocimientos prácticos sobre fabriales le permitieron reencauzar al fabrial de supresión a su propósito original, tomando por sorpresa a los Fusionados y restableciendo el control de la torre a la coalición.[41][11]

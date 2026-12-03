@@ -1,68 +1,63 @@
-|**Ruthar**|
+---
+url: "https://es.coppermind.net/wiki/Ruthar"
+---
+|**Ruthar **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Jayla\|Jayla]]|
-|**Children**|[[Relis\|Relis]], [[Ivanar\|Ivanar]]|
-|**Relatives**|[[Elit\|Elit]]|
-|**Ancestors**|[[Sadees\|Sadees]]|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Titles**|[[Highprince\|Highprince]] of [[Alethkar\|Alethkar]] |
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Familia **||
+|**Cónyuge **|[[Jayla]]|
+|**Hijos **|[[Relis]], [[Ivanar]][1]|
+|**Parientes **|[[Elit]]|
+|**Ancestros **|[[Sadees]][2]|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Títulos **|[[Alto príncipe]] de [[Alezkar]] (previamente)|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*If you spend your life knocking people down, you eventually find they won't stand up for you.*”
-\-Wit to Ruthar[1]
+>“*Si te pasas la vida arrollando a la gente, resulta que al final nadie se alza en tu defensa. *”
+>\- Sagaz a Ruthar[1]
 
+**Ruthar** es un antiguo [[Alto príncipe\|alto príncipe]] de [[Alezkar]] en [[Roshar]].[1] Su [[Principado Ruthar\|principado]] está en la frontera occidental de Alezkar.[3] Sus colores son el rojo y el azul claro.[4]
 
-**Ruthar** is a former [[Highprince\|highprince]] of [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. His [[Ruthar princedom\|princedom]] is on Alethkar's western border. His colors are red and light blue.
+## Apariencia y personalidad
 
-## Contents
+Ruthar es fornido, de ojos azules y con una barba negra corta alrededor de su boca.[5][6] Su cabello oscuro peinado y brazos fuertes le dan un aspecto aceitoso.[6] A pesar de su alto rango político y militar, viste de forma muy informal.[4]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Ruthar es agresivo, abusivo y dispuesto a contradecir abiertamente a aquellos con mayor autoridad. Tiene una opinión inflada de su propio sentido militar, pues nunca ha servido como soldado.[1]
 
-3. [[#The War of Reckoning]] 
-3. [[#True Desolation]] 
+## Atributos y habilidades
 
+Ruthar tiene una [[Hoja esquirlada\|hoja esquirlada]] y es competente usándola.[7] En su juventud tuvo algo de talento para los duelos, aunque nunca al nivel de [[Dalinar]] o [[Aladar]].[8]
 
-4 Notes. [[#Notes]] 
+## Historia
 
+Ruthar ganó su posición como alto príncipe algo antes de que [[Gavilar]] unificara Alezkar. Ya estaba casado con [[Jayla Ruthar\|Jayla]] y tenía a su hijo [[Relis]] en 1145, cuando combatió en el bando de Gavilar contra [[Kalanor]] y [[Gallam]], matando a este último y consiguiendo tanto su [[Hoja esquirlada\|hoja esquirlada]] como su [[Armadura esquirlada\|armadura esquirlada]] para Relis.[9]
 
-## Appearance and Personality
-Ruthar is brawny and blue-eyed with a short black beard around his mouth. His dark slicked hair and burly arms give him an oily look. Despite his high political and military rank, he dresses very informally.
-Ruthar is aggressive, abusive, and willing to contradict those with higher authority openly. He has an inflated opinion of his own military sense, as he has never served as a soldier.
+### La guerra de la Venganza
 
-## Attributes and Abilities
-Ruthar has a [[Shardblade\|Shardblade]] and is proficient in its use. In his younger years, he had somewhat of a talent for dueling, though not on the same level as [[Dalinar\|Dalinar]] or [[Aladar\|Aladar]].
+Tras el asesinato de Gavilar y el posterior juramento del [[Pacto de la Venganza]], Ruthar y los otros altos príncipes acompañaron al rey [[Elhokar]] a las [[Llanuras Quebradas]]. Él y los otros empezaron a recelar de [[Dalinar]] por su fácil acceso e influencia sobre el rey.[5] [[Torol Sadeas]] usó esto para empujar a los altos príncipes contra Dalinar[10] y consiguió convencer a Ruthar de unirse a sus conspiraciones para socavar a Dalinar.[11]
 
-## History
-Ruthar gained his position as highprince sometime before [[Gavilar\|Gavilar]] united Alethkar. He was already married to [[Jayla Ruthar\|Jayla]] and had his son [[Relis\|Relis]] by 1145, when he fought on Gavilar's side against [[Kalanor\|Kalanor]] and [[Gallam\|Gallam]], the latter of whom he killed to gain both [[Shardblade\|Shardblade]] and [[Shardplate\|Shardplate]] for Relis.
-
-### The War of Reckoning
-After Gavilar's assassination and the subsequent swearing of the [[Vengeance Pact\|Vengeance Pact]], Ruthar and the other highprinces accompanied King [[Elhokar\|Elhokar]] to the [[Shattered Plains\|Shattered Plains]]. He and the others began to resent [[Dalinar\|Dalinar]] for his easy access to and influence over the king. [[Torol Sadeas\|Torol Sadeas]] used this to inflame the other highprinces against Dalinar and succeeded in enticing Ruthar into joining his plots to undermine Dalinar.
-As the Alethi went on plateau runs and fought skirmishes with the [[Parshendi\|Parshendi]] over [[Chasmfiend\|chasmfiend]] [[Gemheart\|gemhearts]], Ruthar and [[Roion\|Roion]] teamed up on one particular run. [[Adolin\|Adolin]], on Dalinar's suggestion, accompanied them to lend them the power of another [[Shardbearer\|Shardbearer]] as a gesture of friendship, though Ruthar ended up blaming Adolin's and [[Jakamav\|Jakamav's]] "stunt" for the loss of the gemheart. Sadeas also wanted to team up with Ruthar to use the excursion as an opportunity to scheme with the man, and by the time of [[Shallan\|Shallan's]] arrival to the warcamps, Ruthar and [[Aladar\|Aladar]] were solidly his allies.
+Cuando los alezi hacían carreras en las llanuras y tenían escaramuzas con los [[Parshendi\|parshendi]] por las [[Gema corazón\|gemas corazóns]] de los [[Abismoide\|abismoides]], Ruthar y [[Roion]] se unieron en una carrera en particular. [[Adolin]], por sugerencia de Dalinar, los acompañó para dejarles el poder de un [[Portador de esquirlada\|portador de esquirlada]] como gesto de amistad, aunque Ruthar acabó culpando la "stunt" de Adolin' y [[Jakamav]] de la pérdida de la gema corazón.[12] Sadeas también quería formar equipo con Ruthar para usar su expedición como oportunidad para tramar con el hombre,[11] y en el momento de la llegada de [[Shallan]] a los campamentos de guerra, Ruthar y [[Aladar]] eran sus sólidos aliados.[13]
 
 >“*Give it up, Ruthar. She's too young for you. Though with you involved, I’m sure it **would** be brief.*”
-\-Sebarial about Shallan[6]
+>\- Sebarial sobre Shallan[6]
 
-Ruthar balked at Elhokar's restrictions on the warcamps and, in a meeting with all the highprinces and the king, took the lead in vocalizing Sadeas' arguments and trying to persuade the neutral highprinces to join them. He also tried to hoodwink Shallan into accepting his hospitality, but she in turn manipulated [[Sebarial\|Sebarial]] into accepting her into his household as Sebarial embarrassed Ruthar in front of the group.
-As Adolin turned to dueling in order to win Shards from the other highprinces, he focused on taking Shards away from Sadeas, Ruthar, and Aladar. Ruthar lost his first set of Plate when Adolin defeated Ruthar's nephew [[Elit\|Elit]]; this angered Relis enough that he confronted Adolin, who unwittingly agreed to a full disadvantaged duel. Relis and his allies lost to Adolin, [[Renarin\|Renarin]], and [[Kaladin\|Kaladin]], resulting in Ruthar losing all of his Shards save for his own Blade. After Relis' defeat, a shamed Ruthar sent his son back to Alethkar. Sadeas, seeking another way to undermine Dalinar after Ruthar's and Aladar's loss of so many Shards, released annotated copies of [[Dalinar's visions\|Dalinar's visions]] at one of Elhokar's feasts. Ruthar refused to join Dalinar on his expedition to [[Stormseat\|Stormseat]] that culminated in the [[Battle of Narak\|Battle of Narak]], the end of the [[War of Reckoning\|War of Reckoning]], and the discovery of [[Urithiru\|Urithiru]]. He did, however, move into Urithiru when Dalinar called for the warcamps to migrate to the tower.
+Ruthar se resistió a las restricciones de Elhokar en los campamentos de guerra, en una reunión con los altos príncipes y el rey, fue vocero de los argumentos de Sadeas intentando persuadir a los altos príncipes neutrales de unirse a ellos. También trató de engañar a Shallan para aceptar su hospitalidad, pero ella en su lugar manipuló a [[Sebarial]] para aceptarla en su casa pues Sebarial avergonzó a Ruthar frente al grupo.[6]
 
-### True Desolation
-Ruthar continued to attend policy and strategy meetings in Urithiru after Sadeas' murder, though he remained hostile to Dalinar and took pleasure in provoking Aladar, who had switched sides to become Dalinar's ally. Because he didn't have the sense to avoid engaging in a verbal spar with [[Jasnah\|Jasnah]] at one of the meetings of monarchs, Dalinar had a leap of intuition that allowed the coalition to meet [[Odium\|Odium's]] forces at [[Thaylen City\|Thaylen City]] instead of at [[Jah Keved\|Jah Keved]], where they previously thought Odium would attack.
-After the coalition's victory in the [[Battle of Thaylen Field\|Battle of Thaylen Field]] and their efforts throughout the subsequent year, Ruthar accompanied the Alethi army as they marched on [[Emul\|Emul]]. He was the only highprince to do so, as he was the least trusted by the Kholins, and Dalinar had sent the others out to oversee different operations.
+Cuando Adolin se dedicó a batir duelos para conseguir las esquirlas de los otros altos príncipes, se concentró en quitarle las esquirlas a Sadeas, Ruthar y Aladar. Ruthar perdió su primer conjunto de armadura cuando Adolin derrotó a su sobrino [[Elit]]; esto enfureció lo suficiente a Relis como para enfrentarse a Adolin, quien neciamente aceptó un duelo en completa desventaja.[8] Relis y sus aliados perdieron contra Adolin, [[Renarin]] y [[Kaladin]],[14] lo que resultó en que Ruthar perdiera todas sus esquirlas salvo su propia hoja.[7] Tras la derrota de Relis, un avergonzado Ruthar envió a su hijo de vuelta a Alezkar.[15] Sadeas, buscando otra forma de minar a Dalinar tras la pérdida de tantas esquirlas de Ruthar y Aladar, publicó copias anotadas de las [[Visiones de Dalinar\|visiones de Dalinar]] en uno de los festines de Elhokar.[7] Ruthar se negó a unirse a Dalinar en su expedición a [[Sedetormenta]] que culminó con la [[Batalla de Narak\|batalla de Narak]], el fin de la [[Guerra de la Venganza\|guerra de la Venganza]], y el descubrimiento de [[Urithiru]].[16] Sin embargo, se mudó a Urithiru cuando Dalinar llamó a los campamentos para mudarse a la torre.[17]
+
+### Verdadera Desolación
+
+Ruthar continuó asistiendo a las reuniones de política y estrategia en Urithiru tras el asesinato de Sadeas, aunque permaneció hostil a Dalinar y se deleitó provocando a Aladar, que había cambiado de bando para convertirse en aliado de Dalinar.[18] Como no tuvo la sensatez de evitar entrar en un duelo verbal con [[Jasnah]] en una de las reuniones de monarcas, Dalinar tuvo un golpe de intuición que permitió a la coalición enfrentarse a las fuerzas de [[Odium]] en [[Ciudad Thaylen]] en lugar de en [[Jah Keved]], donde previamente pensaron que Odium atacaría.[19]
+
+Tras la victoria de la coalición en la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]] y sus esfuerzos durante el siguiente año, Ruthar acompañó al ejército alezi en su marcha sobre [[Emul]]. Fue el ´7unico alto príncipe en hacerlo, pues era en quien menos confiaban los Kholin, y Dalinar había enviado a los demás a supervisar diferentes operaciones.[20][1]
 
 >“*We **deserve** the judgments of the Almighty, after giving the throne to a godless wh—*”
-\-Ruthar about Jasnah[1]
+>\- Ruthar sobre Jasnah[1]
 
-Jasnah, aware of Ruthar's continuing hostility, carefully laid out a trap for him so he would disgrace himself. She made sure he saw her giving suggestions and discussing strategy with the [[Dieno\|Mink]]; having been forbidden from partaking in the war planning that day, he grew steadily more frustrated until he snapped and loudly declared his dissatisfaction with having an atheist woman leading the country and partaking in masculine arts. Jasnah directed [[Wit\|Wit]] to insult him until Ruthar demanded a trial by combat. Though Dalinar reminded him that he risked forfeiting his title and lands if he killed Wit, Ruthar was insistent; Wit instead chose to elect a champion to fight for him and gave the opportunity to Jasnah. Ruthar, outraged at Jasnah's audacity, refused to fight and dropped his sword, so Jasnah stabbed him through the neck. Renarin quickly healed Ruthar, who was then stripped of his title and replaced as highprince by his son Relis.
-
-
-
-https://coppermind.net/wiki/Ruthar
+Jasnah, conocedora de la hostilidad continua de Ruthar, colocó cuidadosamente una trampa para hacerlo caer en desgracia. Se aseguró de que la viera haciendo sugerencias y discutiendo estrategias con el [[Dieno\|Visón]]; habiéndosele prohibido a él participar en la planificación ese día, su frustración fue creciendo hasta que explotó expresando su insatisfacción con tener a una mujer atea liderando el país y participando en las artes masculinas. Jasnah ordenó a [[Sagaz]] insultarlo hasta que Ruthar exigió un juicio por combate. Aunque Dalinar le recordó el riesgo de perder sus títulos y tierras si mataba a Sagaz, Ruthar siguió insistiendo; Sagaz en su lugar optó por elegir campeón para el duelo y le dio la oportunidad a Jasnah. Ruthar, ultrajado por la audacia de Jasnah, se negó a luchar y tiró su espada, así que Jasnah lo apuñaló en el cuello. Renarin rápidamente curó a Ruthar, que fue después despojado de su título y sustituido como alto príncipe por su hijo Relis.[1]

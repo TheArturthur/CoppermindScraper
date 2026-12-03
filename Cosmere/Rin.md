@@ -1,17 +1,18 @@
-|**Rin**|
+---
+url: "https://es.coppermind.net/wiki/Rin"
+---
+|**Rin **||
 |-|-|
-|**Profession**|Guard captain|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Capitán de la guardia|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-**Rin** is a captain of [[House Davar\|House Davar's]] guards in [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]].
+**Rin** es un capitán de la guardia de la [[Casa Davar\|casa Davar]] en [[Jah Keved]], [[Roshar]].[1]
 
-## History
-In 1172, after [[Luesh\|Luesh]] infiltrated the Davar household, an increasingly unhinged [[Lin Davar\|Lin Davar]] hired new guards including Rin and [[Levrin\|Levrin]]. The new guards, led by Rin, were violent, intimidating, and highly loyal to Lin. [[Balat Davar\|Balat Davar]] remarked that the old guards that the Davar children had grown up with (including [[Beal\|Beal]] and [[Ten\|Ten]]) were more friendly, and that he did not like the new guards; Rin especially frightened Balat.
-Balat revealed that he had recently seen [[Helaran\|Helaran]], who had told Balat that he would probably not see him for a long time. Lin subsequently took Rin aside and asked him to travel to [[Valath\|Valath]] to find and assassinate Helaran and bring him his head. Lin promised Helaran's [[Shardblade\|Shardblade]] to Rin as payment for the deed. [[Malise Gevelmar\|Malise Gevelmar]] overheard the plot and confronted Lin, who began berating her; Lin whispered something else to Rin before he departed.
+## Historia
 
+En 1172, después de que [[Luesh]] se infiltrase en la casa de los Davar, un cada vez más desquiciado [[Lin Davar]] contrató nuevos guardias entre los que se encontraban Rin y [[Levrin]]. Los nuevos guardias, dirigidos por Rin, eran violentos, intimidantes y muy leales a Lin. [[Balat Davar]] comentó que los viejos guardias con los que los niños Davar habían crecido[2] (incluidos [[Beal]] y [[Ten]]) eran más amistosos, y que no le gustaban los nuevos guardias; Rin asustaba especialmente a Balat.[1]
 
-
-https://coppermind.net/wiki/Rin
+Balat reveló que había visto recientemente a [[Helaran]], quien le había dicho a Balat que probablemente no lo vería en mucho tiempo. Posteriormente, Lin se llevó a Rin aparte y le pidió que viajase a [[Valath]] para encontrar y asesinar a Helaran y traerle su cabeza. Lin prometió la [[Hoja esquirlada\|hoja esquirlada]] de Helaran a Rin como pago por la hazaña. [[Malise Gevelmar]] escuchó la conspiración y se enfrentó a Lin, que empezó a regañarla; Lin le susurró algo más a Rin antes de marcharse.[1]

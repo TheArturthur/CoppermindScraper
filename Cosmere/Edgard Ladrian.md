@@ -1,104 +1,94 @@
-|**Edgard Ladrian**|
+---
+url: "https://es.coppermind.net/wiki/Edgard_Ladrian"
+aliases:
+  - "Brisa"
+---
+|**Edgard Ladrian **||
 |-|-|
-||
-|**[[House Ladrian\|House Ladrian]]**|
-|**Spouse**|[[Allrianne Cett\|Allrianne Cett]]|
-|**Descendants**|[[Edwarn\|Edwarn]], [[Waxillium\|Waxillium]], [[Telsin\|Telsin]], [[Hinston\|Hinston]], [[Maxillium Ladrian\|Maxillium]], [[Tindwyl Ladrian\|Tindwyl]]|
-|**Abilities**|[[/wiki/Brass#Allomantic Use]]|
-|**Aliases**|Breeze, Counselor of Gods|
-|**Groups**|[[Preservers\|Preservers]], Venture army, [[Originators\|Originators]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|![[attachments/200px-Breeze.jpg]]||
+|**[[Casa Ladrian]] **||
+|**Cónyuge **|[[Allrianne Cett]]|
+|**Descendientes **|[[Edwarn]], [[Waxillium]], [[Telsin]], [[Hinston]], [[Maxillium Ladrian\|Maxillium]], [[Tindwyl Ladrian\|Tindwyl]]|
+|**Capacidades **|[[Latón\|Aplacador]]|
+|**Apodos **|Brisa, Consejero de los Dioses|
+|**Grupo **|[[Preservadores]]🐱︎, Ejército de Venture, [[Originadores]]🐱︎|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Imperio Final]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
->“*My dear friend, the entire point of life is to find ways to get other people to do your work for you. Don't you know anything about basic economics?*”
-\-Breeze to Hammond.[1]
+>“*Mi querido amigo, el sentido de la vida es lograr que otros hagan el trabajo por ti. ¿Sabes algo de economía básica? *”
+>\- Brisa a Hammond.[1]
 
+**Edgard Ladrian**, más conocido como **Brisa**, es un miembro de la [[Banda de Kelsier\|banda de Kelsier]] en [[Scadrial]].[2] Es un [[Brumoso\|brumoso]] de [[Latón\|latón]] (también denominado [[Aplacador\|aplacador]]).
 
-**Edgard Ladrian**, better known as **Breeze**, is a member of [[Kelsier's crew\|Kelsier's crew]] on [[Scadrial\|Scadrial]]. He is a [[Brass\|brass]] [[Misting\|Misting]] (aka a [[Soother\|Soother]]).
+## Apariencia y personalidad
 
-## Contents
+![[attachments/200px-Breeze_portrait.png|]] 
+Se le suele describir como "corpulento", aunque ha perdido peso en varios momentos.[3] Lleva ropa muy colorida, y tiene el pelo negro y bigote.*[expandir]* Brisa suele ser perezoso, y se deleita en conseguir que la gente haga cosas que él no quiere, como traerle bebidas.[3] Muchos le consideran un manipulador debido a sus habilidades para aplacar, pero en el fondo, Brisa es un hombre amable y cariñoso.[4]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+## Atributos y habilidades
 
-3. [[#Early Life]] 
-3. [[#Kelsier.27s Crew]] 
-3. [[#Elend.27s Crew]] 
-3. [[#The Siege of Urteau]] 
-3. [[#Post Catacendre]] 
+![[attachments/230px-MB-Deckbuilder_Card_-_Soother_by_Deandra_Scicluna.jpg|*Aplacador*]] 
+Es un [[Aplacador\|aplacador]] y calma sutilmente a todas las personas con las que se cruza. Esto hace que mucha gente desconfíe de él. Son reacios a hacer cosas por él, ya que les preocupa que les esté aplacando.[3] [[Kelsier]] y muchos de los miembros de su banda creen que es uno de los aplacadores más hábiles de [[Scadrial]]. Ayuda a enseñar a [[Vin]] algunos de los aspectos más profundos de sus habilidades. Tiene un refinado e intrincado control sobre su poder, y es hábil para aplacar a la gente sin que se dé cuenta. Se lo hace a Vin en algunas ocasiones.[5] Puede influir en varios cientos de personas a la vez. Sus habilidades para aplacar son una segunda naturaleza para él, y en muchos casos aplaca sin poder evitarlo.[6]
 
+## Historia
 
-4 Relationships. [[#Relationships]] 
+### Vida temprana
 
-4. [[#Clubs]] 
-4. [[#Ham]] 
-4. [[#Allrianne Cett]] 
-4. [[#House Ladrian]] 
+La edad de Brisa nunca se indica explícitamente, pero puede estimarse. Afirma que "[[Allrianne]] tiene la mitad de su edad" [6] y que ha pasado 30 años en los bajos fondos.[7] Esto implica una fecha de nacimiento entre 980 [[Imperio Final\|IF]] (suponiendo que se unió a los bajos fondos a los 14 años) y 988 [[Imperio Final\|IF]] (el doble literal de la edad de Allrianne). Como noble de pura cepa,[8][9][10] es bastante seguro suponer que no se unió a los bajos fondos antes de los 10 años y que 30 años en la clandestinidad no pueden significar menos de 26 años, incluso si está redondeando por décadas en lugar de los 5 años más habituales. Esto sitúa la fecha más tardía en 988 [[Imperio Final\|IF]], pero probablemente sea más bien alrededor de 984 [[Imperio Final\|IF]]. Sin embargo, durante el [[Asedio de Luthadel\|asedio de Luthadel]] Vin observa que el pelo de Brisa no está encaneciendo a pesar de que tiene más de cuarenta años.[11]
 
+En algún momento, su familia atravesó tiempos difíciles y su hermano se volvió contra ella traicionándola y entregándola a una casa rival.[12] Brisa escapó y se escondió, uniéndose a una banda de ladrones mientras se hacía pasar por medio-skaa. Tras impresionarles con su habilidad para imitar a los nobles, acabó uniéndose a la banda de Kelsier.
 
-5 Notes. [[#Notes]] 
+### La banda de Kelsier
 
+Brisa fue invitado por Dockson a asistir a la reunión de Kelsier en la antigua guarida de Camon. Él y Ham llegaron casi al mismo tiempo y conocieron a [[Vin]]. Ella se enfadó cuando se dio cuenta de que la estaba aplacando. Cuando Kelsier le explicó su plan, Brisa se unió a su banda.[3]
 
-## Appearance and Personality
- 
-He is commonly described as "portly", though he has lost weight at various points. He wears extremely colorful clothes, and has black hair and a mustache. Breeze is often lazy, and delights in getting people to do things he doesn’t want to do, such as fetching him drinks. He is viewed by many as a manipulator due to his skills with Soothing, but at his core; Breeze is a kind and caring man.
+![[attachments/300px-Breeze_by_Elisgardor.jpg|]] 
+En la banda de Kelsier, Brisa era utilizado a menudo para relacionarse con los nobles, y tenía varios alias entre las distintas familias nobles.[1] Durante el derrocamiento del [[Imperio Final]], operó con un equipo de aplacadores y encendedores para reclutar skaa para su ejército.[5] Durante una de las reuniones, enseñó a Vin a utilizar el cinc y el latón. Después de la rebelón, cuando Elend se convirtió en rey, Brisa le ayudó a escribir sus discursos, ya que era muy hábil con la persuasión, incluso sin utilizar sus habilidades. En algún momento se marchó para espiar a [[Ashweather Cett\|Cett]]. Inició una relación con [[Allrianne Cett\|su hija]] mientras estaba a su servicio. Cuando Cett intentó invadir [[Luthadel]], se reunió con la banda. Intentó rechazar a Allrianne debido a la enorme diferencia de edad entre ellos, pero se vio envuelto en un estrecho conflicto cuando ella llegó suplicando protección.[13] Más tarde se descubrió que era una [[Cinc\|encendedora]], y que había estado alterando las emociones de Brisa.[6] No está claro cuánto de su afecto por ella se debe a una atracción genuina y cuánto se debe a este encendido, pero ella considera su conquista de Brisa uno de sus logros más orgullosos.[14] Brisa solía aplacar a los miembros de la banda para que tuvieran más confianza, aunque no quería que nadie lo supiera porque perdería su reputación de indiferente.[15]
 
-## Attributes and Abilities
-  *Soother*
-He is a [[Soother\|Soother]], and he subtly Soothes many of the people he comes across. This leads him to be mistrusted by many people, including (at first) [[Clubs\|Clubs]]. People are sometimes reluctant to do anything for him, as they are worried he might be Soothing them. He is believed by [[Kelsier\|Kelsier]] and many of his crew to be one of the most skilled Soothers on [[Scadrial\|Scadrial]]. He helps to teach [[Vin\|Vin]] some of the more in-depth aspects of Soothing. He has a refined and intricate control over his Soothing, and is skilled at Soothing people without them noticing. He does this to Vin on a few occasions. He was able to influence several hundred people at once. His Soothing abilities are second nature to him, and in many cases he Soothes without being able to help it.
+![[attachments/200px-Breeze_by_mushimallo.jpeg|]] 
 
-## History
-### Early Life
-Breeze's age is never explicitly stated, but can be estimated. He claims that "[[Allrianne\|Allrianne]] is half his age" and that he has spent 30 years in the underground. This implies a birth date between 980 [[Final Empire\|FE]] (assuming he joined the underground at the age of 14) and  988 [[Final Empire\|FE]] (a literal double of Allrianne's age). As a full blooded nobleman, it is fairly safe to assume he did not join the underground before the age of 10 and that 30 years in the underground can mean no less than 36 years, even if he is rounding by decades rather than the more usual 5 years. This puts the very latest date at 988 [[Final Empire\|FE]], but it is probably more around 984 [[Final Empire\|FE]]. However, during the [[Siege of Luthadel\|Siege of Luthadel]] Vin notes that Breeze's hair is not turning gray despite him being in his mid-forties.
-At some point, his family fell on hard times, and his brother turned on the family by betraying them to a rival house. Breeze escaped and went into hiding, joining a thieving crew while posing as a half-skaa. After impressing them with his ability to imitate noblemen, he eventually joined Kelsier's crew.
+### Banda de Elend
 
-### Kelsier's Crew
-Breeze was invited by Dockson to attend Kelsier's meeting in Camon's old lair. He and Ham arrived around the same time and met [[Vin\|Vin]]. She got angry when she realized he was Soothing her. When Kelsier explained his plan, Breeze joined his crew.
+Durante el [[Asedio de Luthadel]], Brisa actuó como asesor de Elend y reforzó su confianza durante las apariciones públicas,[15] ayudando habitualmente a controlar el ánimo de la multitud durante las mismas. Sin embargo, el tiro le salió por la culata cuando [[Ashweather Cett\|Cett]] señaló que Elend tenía aplacadores entre la multitud tras su discurso al inicio de la elección para rey.[16] Durante la [[Batalla de Luthadel]], Brisa colocó a sus aplacadores en varios escuadrones para reforzar la guarnición, haciendo él mismo lo mismo[17] hasta que finalmente se quebró cuando Clubs fue asesinado por un koloss en la lucha, provocando que quedara catatónico hasta que Ham consiguió encontrarlo y ponerlo a salvo.[4]
 
- 
-In the crew, Breeze was often used by Kelsier to interact with nobles, and he had several aliases among the different noble families. During the overthrow of the [[Final Empire\|Final Empire]], he operated with a team of Soothers and Rioters to recruit skaa for their army. During one of the meetings he taught Vin how to use zinc and brass. After the rebellion when Elend became king, Breeze helped him write his speeches, as he was very skilled with persuasion even without using his Soothing. At some point he left to spy on [[Ashweather Cett\|Cett]]. He began a relationship with [[Allrianne Cett\|Allrianne Cett]] while he was in the service of Lord Cett. When Cett attempted to invade [[Luthadel\|Luthadel]], he reunited with the crew. He tried to deny Allrianne because of the huge age difference between them, but was brought into close contact when she arrived begging for protection. It was later discovered that she was a [[Zinc\|Rioter]], and had been Rioting Breeze's emotions. It is unclear how much of his affection for her is due to genuine attraction for her and how much is due to this Rioting, but she considers her conquest of Breeze one of her proudest accomplishments. Breeze often Soothed members of the crew to make them more confident, although he did not want anybody to know about this because he would lose his reputation for being uncaring.
+### El asedio de Urteau
 
- 
-### Elend's Crew
-During the [[Siege of Luthadel\|Siege of Luthadel]], Breeze acted as an advisor to Elend and bolstered his confidence during public appearances, routinely helping control the mood of the crowd during them. This backfired, however, when [[Ashweather Cett\|Cett]] pointed out that Elend had Soothers in the crowd following his speech at the start of the election for king. He also attended a protest at .
-During the [[Battle of Luthadel\|Battle of Luthadel]], Breeze placed his Soothers in various squads to bolster the garrison, doing the same himself until he eventually broke when Clubs was killed by a koloss in the fighting, causing him to become catatonic until Ham managed to find him and bring him to safety.
+Brisa llegó a Urteau con [[Sazed]] y [[Allrianne]] para continuar la tarea de tomar la ciudad de manos del [[El Ciudadano\|Ciudadano]]. Al llegar, Brisa se dio cuenta de que Fantasma había hecho un gran trabajo en la ciudad, y estaba mucho más seguro de sí mismo. Brisa pasó su tiempo en Urteau yendo a tabernas secretas con la banda para aplacar a los allí reunidos, pero también para obtener toda la información posible.[18][19]
 
-### The Siege of Urteau
-Breeze arrived in Urteau with [[Sazed\|Sazed]] and [[Allrianne\|Allrianne]] to continue the task of taking over the city from the [[Citizen\|Citizen]]. Upon arriving Breeze noticed that Spook had done a great deal on the city, and was much more confident in himself. Breeze spent his time in Urteau going to secret taverns with the crew in order to Soothe those gathered there, but also to learn as much information as possible.
-During a Noble execution, Breeze notices that he feels the urge to rise up as a rebel, but he recognizes the touch on his emotions as Allrianne Rioting him and many others. Breeze tells her that 'now is not the time', but then works with her to Soothe their fears, while she Riots their sense to calm the crowds when the fires start to get out of hand.
-After the fires and while Spook is recovering from his burns wounds, Breeze spends his days making proclamations and listening to disputes. Breeze rules in Urteau, though [[Quellion\|Quellion]] is still in  authority.
+Durante una ejecución de los nobles, Brisa se da cuenta de que siente el impulso de levantarse y rebelarse, pero reconoce el toque en sus emociones por parte de Allrianne que lo está encendiendo a él y a muchos otros. Brisa le dice que «ahora no es el momento»,[20] pero luego trabaja con ella para aplacar sus miedos, mientras ella enciende sus sentidos para calmar a la multitud cuando los incendios empiezan a descontrolarse.[21]
 
-### Post Catacendre
-After the Catacendre, Breeze becomes the **Counselor of Gods** to the Lord Mistborn. He establishes the Ladrian House and continues his life with Allrianne. Breeze wrote most of Spook’s speeches. He also wrote seven volumes on political treatises.
-At some point after his death, [[VenDell\|VenDell]] took his hands, and still has them by 342 PC.
+Después de los incendios y mientras Fantasma se recupera de sus heridas por quemaduras, Brisa pasa sus días haciendo proclamas y escuchando disputas. Brisa gobierna en Urteau, aunque [[Quellion]] sigue siendo la autoridad.[22]
 
-## Relationships
+### Post-Catacendro
+
+Tras el Catacendro, Brisa se convierte en el *Consejero de los Dioses* del lord Nacido de la bruma.[23] Establece la Casa Ladrian y continúa su vida con Allrianne.[10] Brisa escribió la mayoría de los discursos de Fantasma.[24] También escribió siete volúmenes de tratados políticos.[23]
+
+En algún momento después de su muerte, [[VenDell]] tomó sus manos, y todavía las tiene en el año 342 PC.[25]
+
+## Relaciones
+
 ### Clubs
->“*Do you know what it’s like, Clubs...Being a Soother?*”
-\-Breeze to Clubs during a drinking session[27]
 
+>“*¿Sabes lo que significa ser un aplacador, Clubs? *”
+>\- Brisa a Clubs durante una charla para beber[26]
 
-Clubs and Breeze have a special relationship, that originally started out strained, as Clubs did not trust Breeze due to his Soothing and manipulation skills. However, their relationship grows into a solid friendship, to the point where they end up drinking together every night. Breeze appreciates the fact that any interaction with Clubs will be genuine due to the coppercloud. During the Battle of Luthadel, Clubs saves Breeze from death by pushing him out of the way of a Koloss' sword, which resulted in Clubs nearly being cut in-two.
+Clubs y Brisa tienen una relación especial, que al principio empezó siendo tensa, ya que Clubs no confiaba en Brisa debido a sus habilidades para aplacar y manipular. [27] Sin embargo, su relación se convierte en una sólida amistad, hasta el punto de que acaban bebiendo juntos todas las noches.[6] Brisa agradece el hecho de que cualquier interacción con Clubs será genuina gracias a la nube de cobre. Durante la Batalla de Luthadel, Clubs salva a Brisa de la muerte empujándolo para que no se acerque a la espada de un koloss, lo que provocó que Clubs casi se partiera en dos.[28]
 
 ### Ham
->“*Honestly, Hammond. I think your jokes are getting worse as you age. One too many hits on the head while sparring, I suspect.*”
-\-Breeze to Hammond after his long time in Fadrex City.[11]
 
+>“*Sinceramente, Hammond, creo que tus chistes son cada vez peores a medida que te haces viejo. Demasiados golpes en la cabeza mientras entrenas, sospecho. *”
+>\- Brisa a Hammond tras su larga estancia en Ciudad Fadrex.[11]
 
-Breeze has an interesting relationship with Ham. The two often spend much of their time talking and traveling to and from meetings together. While Breeze can be, at times, annoyed with Ham's warrior philosophy mentality; he enjoys the majority of their time together. They are overall, good friends and colleagues.
+Brisa tiene una relación interesante con Ham. Los dos suelen pasar gran parte de su tiempo hablando y viajando juntos hacia y desde las reuniones. Aunque Brisa puede estar, a veces, molesto con la mentalidad de filosofía de guerrero de Ham, disfruta de la mayor parte del tiempo que pasan juntos. En general, son buenos amigos y colegas.
 
 ### Allrianne Cett
-  *Charm*
-Breeze met Allrianne during his time in the Western Dominance at [[Fadrex City\|Fadrex City]] and in [[Ashweather Cett\|Ashweather Cett's]] army. Allrianne cares deeply for Breeze, and goes as far as to abandon her father's army encampment, to seek asylum from Emperor Elend to be near Breeze. Allrianne uses her Rioting as regularly and effortlessly as Breeze uses his Soothing. So much in fact, that Breeze initially kept Allrianne at arms length because he couldn't tell whether or not she was manipulating his emotions to make him fall in love with her. Breeze feels guilty for his affection for Allrianne, and considers himself a "dirty old man" for his relationship with her. However, he does allow himself to love her following the events of the Siege of Luthadel.
 
-### House Ladrian
-It was believed that he is a half-[[Skaa\|skaa]], but is truly a nobleman in hiding by the name of **Edgard Ladrian**. After the Final Ascension, he becomes known as the **Counselor of Gods**, and founds [[House Ladrian\|House Ladrian]]. He is the ancestor of [[Waxillium Ladrian\|Waxillium Ladrian]]. One of his hands was given to a [[VenDell\|Kandra]], and is still in use after the Catacendre.
+![[attachments/230px-MB-Deckbuilder_Card_-_Charm_by_Deandra_Scicluna.png|*Encanto*]] 
+Brisa conoció a Allrianne durante su estancia en el Dominio Occidental en [[Ciudad Fadrex]] y en el ejército de [[Ashweather Cett]]. Allrianne se preocupa profundamente por Brisa, y llega a abandonar el campamento del ejército de su padre, para pedir asilo al emperador Elend para estar cerca de Brisa.[13] Allrianne utiliza su encendido de emociones con tanta regularidad y sin esfuerzo como Brisa utiliza su aplacamiento. De hecho, Brisa inicialmente mantuvo a Allrianne alejada porque no podía saber si estaba manipulando sus emociones para que se enamorara de ella. Brisa se siente culpable de su afecto por Allrianne, y se considera un «viejo verde» por su relación con ella. Sin embargo, se permite amarla tras los acontecimientos del asedio de Luthadel.[29]
 
+### Casa Ladrian
 
-
-https://coppermind.net/wiki/Edgard_Ladrian
+Se creía que era un medio-[[Skaa\|skaa]], pero en realidad es un noble oculto con el nombre de **Edgard Ladrian**.[8][9][10] Tras la Ascensión Final, pasa a ser conocido como el **Consejero de los Dioses**,[30] y funda la [[Casa Ladrian]]. Es el antepasado de [[Waxillium Ladrian]]. Una de sus manos fue entregada a un [[VenDell\|kandra]], y sigue en uso después del Catacendro.[25]

@@ -1,16 +1,16 @@
-|**Avaran**|
+---
+url: "https://es.coppermind.net/wiki/Avaran"
+---
+|**Avaran **||
 |-|-|
-|**Profession**|Leatherworker|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Peletero|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*El camino de reyes*|
 
-**Avaran** is an darkeyed [[Alethi\|Alethi]] leatherworker on [[Roshar\|Roshar]].
+**Avaran** es un peletero ojos oscuros [[Alezi\|alezi]] de [[Roshar]].[1]
 
-## History
-Avaran and his partner [[Yis\|Yis]] worked in [[Dalinar\|Dalinar's]] warcamp, one working on larger leather pieces, while the other handled fine details. He and Yis also had several apprentices working under their direction. They were consulted by [[Adolin Kholin\|Adolin Kholin]] during the investigation into King [[Elhokar Kholin\|Elhokar Kholin's]] broken saddle strap. Avaran and Yis both agreed that the strap had been cut. Avaran explained that he believed it likely happened accidentally by misfitting or improper storage of the saddle, but it was possible that it had been cut intentionally.
+## Historia
 
-
-
-https://coppermind.net/wiki/Avaran
+Avaran y su compañero [[Yis]] trabajaban en el campamento de guerra de [[Dalinar]], uno de ellos se encargaba de las piezas de cuero más grandes, mientras que el otro se ocupaba de los detalles más finos.[1] Él y Yis también tenían varios aprendices trabajando bajo su dirección. Fueron consultados por [[Adolin Kholin]] durante la investigación sobre la correa rota de la montura del rey [[Elhokar Kholin]]. Tanto Avaran como Yis coincidían en que la correa había sido cortada. Avaran explicó que creía que probablemente se había producido accidentalmente, por un mal ajuste o un almacenamiento inadecuado de la montura, pero que era posible que se hubiera cortado intencionadamente.

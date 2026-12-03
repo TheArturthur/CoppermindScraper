@@ -1,152 +1,155 @@
-|**Talenel**|
+---
+url: "https://es.coppermind.net/wiki/Talenel"
+aliases:
+  - "Talenelat"
+  - "Taln"
+---
+|**Talenel **||
 |-|-|
-||
-|**Abilities**|[[Cognitive Shadow\|Cognitive Shadow]], [[Shardbearer\|Shardbearer]]|
-|**Titles**|[[Herald\|Herald]] of the [[Almighty\|Almighty]], Herald of War, Herald of Soldiers, Bearer of Agonies, Patron of the [[Order of Stonewards\|Stonewards]], Ancient of Stones, Great Prince|
-|**Aliases**|Talenelat'Elin, Taln, Talat, Stonesinew, Tuk, Talmut, Talenel'Elin|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Taln_Endsheet.jpg]]||
+|**Capacidades **|[[Sombra cognitiva]], [[Portador de esquirlada]]|
+|**Títulos **|[[Heraldo]] del [[Todopoderoso]], Heraldo de la Guerra,[1] Heraldo de los Soldados,[2] Portador de Todas las Agonías, Patrón de los [[Orden de los Custodios de la Piedra\|Custodios de la Piedra]], El Antiguo de las Piedras,[3] Gran Príncipe[4][5]|
+|**Apodos **|Talenelat'Elin, Taln, Talat, Tendón de Piedra, Tuk, Talmut, Talenel'Elin|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*What a gift you gave them! Time to recover, for once, between Desolations. Time to progress. They never had a chance before. But this time ... yes, maybe they do.*”
-\-Taln[6]
+>“*¡Qué regalo les hicisteis! Tiempo para recuperarse, por una vez, entre Desolaciones. Tiempo para progresar. Antes nunca habían tenido la menor oportunidad. Pero esta vez… sí, tal vez la tengan. *”
+>\- Taln[6]
 
+**Talenel**, conocido como  **Talenelat'Elin** en el [[Vorinismo\|vorinismo]], **Tuk** en [[Tukar]] y apodado **Taln** o **Talat**, es uno de los diez [[Heraldo\|Heraldos]] del [[Todopoderoso]] y patrón de la [[Orden de los Custodios de la Piedra]].[7][8] A menudo recibe los títulos de **Heraldo de la Guerra**[1] o **Heraldo de los Soldados**.[2] Durante el [[Aharietiam]], fue abandonado por el resto de los Heraldos y se vio obligado a permanecer solo en [[Condenación]].[9] Regresó poco antes de la llegada de la [[Tormenta eterna\|tormenta eterna]], con la mente destrozada por la tortura, para traer la advertencia de la inminente [[Verdadera Desolación]].[7]
 
-**Talenel**, known as  **Talenelat'Elin** in [[Vorinism\|Vorinism]] and **Tuk** in [[Tukar\|Tukar]] and nicknamed **Taln** or **Talat**, is one of the ten [[Herald\|Heralds]] of the [[Almighty\|Almighty]] and patron of the [[Order of Stonewards\|Order of Stonewards]]. He is often titled the **Herald of War**, or the **Herald of Soldiers**. At [[Aharietiam\|Aharietiam]], he was abandoned by the rest of the Heralds and forced to stay in [[Damnation\|Damnation]] alone. He returned shortly before the arrival of the [[Everstorm\|Everstorm]], his mind ruined by torture, to bring warning of the upcoming [[True Desolation\|True Desolation]].
+## Apariencia y personalidad
 
-## Contents
+![[attachments/300px-Stoneward_by_Petar_Penev.png|Taln como el patrón de los Custodios de la Piedra]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+### Apariencia
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+Taln es un hombre alto,[5] de pelo oscuro y complexión robusta, con brazos gruesos como los de un soldado u obrero.[10] Tiene la piel oscura, pareciendo casi [[Makabaki\|makabaki]], y sus ojos son también de color marrón oscuro. Además, Taln lleva barba.[7] Es musculoso y tiene las manos llenas de callos.[11] Tras su reaparición en [[Roshar]] en la [[Era de la Soledad]] tiene un aspecto desaliñado, con las uñas rotas,[12] el pelo largo, enmarañado,[7] e hirsuto,[10] así como trozos de madera y hojas enredadas en su barba.[7] Su vestimenta a su regreso no es más que un trozo de tela harapiento enrollado a la cintura. Los ojos de Taln parecen salvajes y enloquecidos[7] y se mantiene con la espalda recta y la cabeza erguida cuando es consciente de su entorno.[5] Cuando Taln está en su estupor sus ojos están apagados e inexpresivos[12] y se sienta encorvado y malhumorado.[10] Taln habla un alezi perfecto con acento del norte.[12]
 
+### Personalidad
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+Se sabía que Taln era una persona de voz suave y afectuosa antes del [[Aharietiam]]. De entre los Heraldos, ocupaba la posición menos regia antes de la fundación del [[Juramento]]. Algo lo impulsó a intentar matar a [[Cultivación]]; sentía animadversión hacia [[Honor]], culpándolo de la destrucción en [[Ashyn]]. Además, estuvo dispuesto a asumir el papel de [[Heraldo]], aun sabiendo el sufrimiento que experimentaría, para que nadie más tuviese que sufrir en su lugar.[13]
 
-2. [[#Herald of War]] 
-2. [[#Shardwielding and Surgebinding]] 
+Como patrón de los [[Custodios de la Piedra]], Taln era un hombre que ejemplificaba los rasgos que ellos consideraban valiosos, como la determinación, la fuerza y la fiabilidad.[8] También era abnegado, y a menudo moría durante las [[Desolación\|Desolaciones]] para conseguir victorias que se creían imposibles.[9] Cuando los hombres luchaban y morían, nada podía impedir que Taln luchara junto a ellos.[14] Esta inclinación a la tozudez, así como su altruismo, son probablemente lo que permitió a Taln resistir la tortura en [[Condenación]] durante más de cuatro mil años para evitar que una Desolación llegara a Roshar.[3] Al darse cuenta de que había sido traicionado por los otros Heraldos, Taln solo sintió alegría porque a la humanidad se le había dado un extenso tiempo para recuperarse y podría finalmente tener una oportunidad de derrotar a [[Odium]] en la [[Verdadera Desolación]].[6]
 
+Tras la tortura en Condenación, la mente de Taln quedó muy dañada. Tras regresar a [[Roshar]], Taln solo mostró verdadera consciencia a su llegada a [[Kholinar]][7] y en unas pocas ocasiones más.[5][10] El hecho de que [[Dalinar]] abriera la [[Perpendicularidad de Honor]] le permitió recuperar temporalmente la lucidez.[15] La mayor parte del tiempo, Taln repite embotado un mantra sobre las Desolaciones que se avecinan y los preparativos que debe hacer la humanidad para luchar contra los [[Portadores del Vacío]].[12] A veces habla susurrando, a veces gritando, pero siempre con la mirada perdida. Sus pensamientos son confusos y dispersos, resultando en ocasiones absurdos. A menudo piensa en el tiempo que pasó siendo torturado, y parece percibir el mundo a su alrededor como si estuviera en llamas. Reconoce vagamente que ha regresado demasiado tarde para detener la Desolación que se avecina. Los reflejos de batalla de Taln parecen todavía agudos, y puede reaccionar a los ataques, como cuando salvó la vida de [[Amaram]] atrapando un dardo al vuelo,[5] aunque la lucha en sí misma lo aterroriza.[14] Taln también puede reaccionar a la [[Potenciación\|potenciación]] realizada en su proximidad con conmoción y agresividad, aunque es capaz de reconocer a la persona potenciadora como un [[Caballeros Radiantes\|Radiante]].[10] Del mismo modo, se sabe que la llegada de una [[Cumbrespren\|cumbrespren]] ha proporcionado a Taln algunos momentos de lucidez.[16] Sin embargo, en estas situaciones, Taln pronto vuelve a su estado de ausencia de respuesta y es incapaz de ser activado de nuevo.[5][10] Es capaz de realizar algunos movimientos limitados en este estado, como tumbarse, pero pasa la mayor parte del tiempo simplemente sentado.[10] Su trauma ha hecho que algunos lo descarten como un simple loco.[10][12]
 
-3 History. [[#History]] 
+## Atributos y habilidades
 
-3. [[#Early Life]] 
-3. [[#Herald of the Almighty]] 
-3. [[#Aharietiam]] 
-3. [[#Return to Kholinar]] 
-3. [[#Travel to the Shattered Plains]] 
-3. [[#Held By Amaram]] 
-3. [[#The Battle of Thaylen Field]] 
-3. [[#Battle of Azimir]] 
+![[attachments/250px-Taln_by_Ari_Ibarra.jpeg|]] 
 
+### Heraldo de la Guerra
 
-4 Culture. [[#Culture]] 
-5 Taln's Mantra. [[#Taln.27s Mantra]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+Como uno de los [[Heraldo\|Heraldos]] del [[Todopoderoso]], Taln es una [[Sombra cognitiva\|sombra cognitiva]] capaz de resucitar.[17] Al morir, regresa a [[Condenación]] para ser torturado incesantemente,[9] y vuelve a [[Roshar]] cuando él o cualquier otro Heraldo cede. No envejece, al igual que los demás Heraldos.[14] Es el único Heraldo que nunca se ha rendido.[18][19]
 
+Como Heraldo de la Guerra, Taln era uno de los luchadores más hábiles de [[Roshar]].[12] Era, sin lugar a dudas, el luchador más formidable de los Heraldos.[20] Sus reflejos son inhumanamente rápidos y es incluso más fuerte de lo que sugiere su enorme complexión, capaz de abrir las puertas de Kholinar por sí solo.[5][7] Es capaz de moverse a velocidades increíbles, llegando a desplazarse tan rápido que el aire desplazado a su paso puede romper ventanas.[11] Es un luchador increíble incluso sin armas, y es capaz de enfrentarse a docenas de Fusionados con sus propias manos.[21] En su día fue un comandante competente, capaz de ganar batallas que se creían imposibles incluso a costa de su propia vida.[9] También destacaba formando soldados y ayudó a preparar a los guerreros de la humanidad para las Desolaciones.[12]
 
-## Appearance and Personality
-  Taln as patron of the Stonewards
-### Appearance
-For more images, see [[Talenel/Gallery\|/Gallery]].
-Taln is a tall, dark-haired, stoutly built man, with thick arms like a soldier or laborer. He is dark-skinned, appearing almost [[Makabaki\|Makabaki]] in coloration and his eyes are a dark brown color as well. Taln also wears a beard. He is well-muscled, and his hands are covered in calluses. After his reappearance on [[Roshar\|Roshar]] in the [[Era of Solitude\|Era of Solitude]] he is disheveled looking, with broken nails, long, matted, and ragged hair, as well as bits of wood and leaves tangled in his beard. His clothing at his return is merely a ragged piece of cloth wrapped around his waist. Taln's eyes appear wild and mad and he stands with a straight back and his head upright when he is aware of his surroundings. When Taln is in his stupor, his eyes are dull and expressionless and he sits, slumped and morose. Taln speaks perfect Alethi with a northern accent.
+### Empleo de esquirlada y potenciación
 
-### Personality
-Taln was known to be soft-spoken and caring prior to [[Aharietiam\|Aharietiam]]. Of the Heralds, he held the least regal position prior to the founding of the [[Oathpact\|Oathpact]]. Something drove him to attempt to kill [[Cultivation\|Cultivation]]; and he held animosity towards [[Honor\|Honor]], blaming him for the destruction on [[Ashyn\|Ashyn]]. Furthermore, he was willing to take on the role of [[Herald\|Herald]], while knowing the suffering he would experience, so that nobody else would have to suffer in his place.
-As patron of the [[Stonewards\|Stonewards]], Taln was a man who exemplified the traits they found valuable, including resolve, strength, and dependability. He was also self-sacrificing, often being killed during [[Desolation\|Desolations]] in order to achieve victories thought to be impossible. When men fight and die, nothing could prevent Taln from fighting alongside them. This penchant for stubbornness as well as his selflessness are likely what allowed Taln to resist the torture in [[Damnation\|Damnation]] for over four thousand years to prevent a Desolation from coming to Roshar. Upon his realization that he had been betrayed by the other Heralds, Taln felt only joy that mankind had been given enormous time to recover and might finally have a chance at defeating [[Odium\|Odium]] in the [[True Desolation\|True Desolation]].
-After the torture in Damnation, Taln's mind was heavily damaged. Upon his return to [[Roshar\|Roshar]], Taln displayed true awareness only at his arrival in [[Kholinar\|Kholinar]] and a handful of other times. [[Dalinar\|Dalinar]] opening [[Honor's Perpendicularity\|Honor's Perpendicularity]] allowed him to temporarily become fully lucid. Most of the time Taln spends dully repeating a mantra about the coming Desolations and the preparations that mankind must make to fight the [[Voidbringers\|Voidbringers]]. Sometimes he speaks at a whisper, sometimes at a shout, but always he stares unseeingly. His thoughts are confused and scattered, at times nonsensical. He often thinks of his time being tortured, and seems to perceive the world around him as being on fire. He has some dim recognition that he has returned too late to stop the coming Desolation. Taln's battle reflexes seem sharp still, and he may still react to attacks, such as when he saved [[Amaram\|Amaram's]] life by snatching a dart out of the air, although fighting itself terrifies him. Taln may also react to [[Surgebinding\|Surgebinding]] done in his vicinity with shock and aggression, although he is able to recognize the person Surgebinding as a [[Knights Radiant\|Radiant]]. Similarly, the arrival of a [[Peakspren\|Peakspren]] has been known to give Taln a few lucid moments. However, in these instances, Taln soon lapses back into his waking non-responsiveness and is unable to be roused again. He is capable of some limited movement in this state, such as lying down, but spends most of his time merely sitting. His trauma has caused many to dismiss him as a simple madman.
+Como Heraldo, Talenel tiene acceso a su [[Hoja de Honor\|hoja de Honor]], una espada Investida que le fue otorgada por la [[Esquirla]] [[Honor]]. Como todas las [[Hoja esquirlada\|hojas esquirladas]], es capaz de cortar cualquier material sin esfuerzo. Esto aumentó su ya de por sí gran potencia en el campo de batalla, especialmente contra los [[Tronador\|tronadores]], ya que su hoja puede cortar sus cuerpos de piedra con facilidad. Al haber pasado siglos utilizando la hoja de Honor en la lucha contra los [[Portadores del Vacío]], Taln tenía una gran experiencia en su uso. El Padre Tormenta lo considera, indiscutiblemente, el mejor duelista de todos los Heraldos.[20]
 
-## Attributes and Abilities
- 
-### Herald of War
-For more information about general Heraldic powers, see [[/wiki/Herald#Abilities]].
-As one of the [[Herald\|Heralds]] of the [[Almighty\|Almighty]], Taln is a [[Cognitive Shadow\|Cognitive Shadow]] capable of resurrection. Upon death, he returns to [[Damnation\|Damnation]] to be tortured unceasingly, and returns to [[Roshar\|Roshar]] when he or any other Herald breaks. He is ageless, like the other Heralds. He is the only Herald who has never broken.
-Serving as the Herald of War, Taln was one of the most skilled fighters on [[Roshar\|Roshar]]. He was the most formidable fighter among the Heralds without dispute. His reflexes are inhumanly quick, and he is even stronger than his massive build would suggest, able to throw open the gates of Kholinar on his own. He is capable of moving at incredible speeds, and can move so fast that the air displacement of his passing can shatter windows. He is an incredible fighter even without a weapon, and is capable of taking on dozens of Fused with his bare hands. He was once a capable commander, able to win battles thought to be unwinnable, even at the cost of his own life. He also excelled at training soldiers, and helped prepare mankind's warriors for the Desolations.
+La hoja de Honor permitió a Taln acceder a las [[Potenciación\|potencias]] de [[Potenciación\|Cohesión]] y [[Potenciación\|Tensión]]. A diferencia de los [[Caballeros Radiantes]], no necesitaba la luz tormentosa, ya que su potenciación estaba alimentada directamente por Honor.[22] Se desconoce si esto se ha visto afectado por la muerte de [[Honor]]. Lo que sus potencias hacían no está claro en este momento. En su mejor momento, es probable que no hubiera nadie en el [[Cosmere]] que pudiera haberlo derrotado en un combate uno contra uno.[23]
 
-### Shardwielding and Surgebinding
-As a Herald, Talenel has access to his [[Honorblade\|Honorblade]], an Invested weapon given to him by the [[Shard\|Shard]] [[Honor\|Honor]]. Like all [[Shardblade\|Shardblades]], it's able to cut through any material effortlessly. This increased his already great potency on the battlefield, particularly against [[Thunderclast\|thunderclasts]], as his Blade can cut their stone bodies easily. Having spent centuries using the Honorblade in the fight against the [[Voidbringers\|Voidbringers]], Taln was highly experienced in its use. The Stormfather considers him to be indisputably the greatest duelist among all the Heralds.
-The Honorblade granted Taln access to the [[Surge\|Surges]] of [[/wiki/Surgebinding#Cohesion]] and [[/wiki/Surgebinding#Tension]]. Unlike the [[Knights Radiant\|Knights Radiant]], he had no need for [[Stormlight\|Stormlight]], as his Surgebinding was powered directly by Honor. It's unknown if this has been impacted by Honor's death. What his Surges did is unclear at this point. In his prime, there was likely nobody in the [[Cosmere\|cosmere]] who could defeat him in one-on-one combat.
-Like the other Heralds, he would have, over time, developed the ability to draw upon the power of Roshar itself, not simply the Surges of Honor. Around four thousand five hundred fifty years before the Night of Sorrows, Honor granted him, and the other Heralds, greater access to the power of the Surges and to the powers of Roshar.
-Taln's Honorblade was swapped. The weapon he arrived with in [[Kholinar\|Kholinar]] was shaped like an enormous spike, long, narrow, and straight. The weapon he arrived with on the Shattered Plains was wide and cleaver-like, and screams when touched by a Radiant, marking it as a dead Shardblade. The Stormfather confirms the Shardblade Taln had when he reached the Shattered Plains was not an Honorblade, but does not know what happened to it.. At some point on his journey from Kholinar to the Shattered Plains, [[Ylt\|Ylt]] and the [[Eyes of Pala\|Eyes of Pala]] swapped his Blade.
+Al igual que los demás Heraldos, con el tiempo habría desarrollado la capacidad de recurrir al poder de la propia Roshar, y no simplemente a las potencias del Honor.[24] Alrededor de cuatro mil quinientos cincuenta años antes de la Noche de las Penas, Honor le concedió a él y a los demás Heraldos un mayor acceso al poder de las potencias y al poder de Roshar.[24]
 
-## History
-  Being tortured on <<Braize\|Braize>>
-### Early Life
-Talenel was born on Roshar over seven-thousand years before the True Desolation, and was a soldier and bodyguard. His grandmother was born on [[Ashyn\|Ashyn]], and he blamed [[Honor\|Honor]] for its destruction. Sometime before joining the Oathpact, Taln attempted to kill [[Cultivation\|Cultivation]], but did not succeed. As a result of his attempt, his soul became warped. At some point, Taln also received a weapon from [[Kalak\|Kalak]], but lost it. Later on, Taln was dismissed from the front lines and forbidden from having a weapon, and became a horse keeper.
+La Hoja de Honor de Taln fue fruto de un cambiazo. El arma con la que llegó a [[Kholinar]] tenía la forma de una enorme lanza, larga, estrecha y recta.[7] Sin embargo, el arma con la que llegó a las Llanuras Quebradas era ancha y con forma de cuchilla,[25] y grita cuando la toca un Radiante, lo que la delata como una hoja esquirlada muerta.[26] En un momento de su viaje desde Kholinar a las Llanuras Quebradas Ylt y Los Ojos de Pala intercambiaron su hoja.[27] El Padre Tormenta confirma que la hoja esquirlada que Taln llevaba cuando llegó a las Llanuras Quebradas no era una hoja de Honor, pero no se sabe qué pasó con ella.[18]
 
->“*I will protect the people of this land, I will hold back the darkness. Not for Honor. But I’ll do it.*”
-\-Taln joining the Oathpact[13]
+## Historia
 
-Taln was not initially intended to be among the Heralds, but Nale suggested him as the tenth Herald after [[Hoid\|Hoid]] refused to become one. Though [[Tanavast\|Tanavast]] didn’t like the idea, Nale argued that Taln had interacted with the gods in the past, as Tanavast had wanted, and that Taln would represent the common people that they would protect. Nale wanted someone who would understand the struggles of the common man, and who would provide contrary opinions, as he was the only Herald who was not a king, scholar, or general. The others who would become Heralds, along with Hoid and Honor, approached Taln to ask him to join the Oathpact. Taln initially rejected Honor’s offer, but then asked what the price would be. Once Taln learned of the suffering he’d also be taking on, and that they would choose someone else if he refused, he accepted their offer and joined the Oathpact as a Herald. Taln swore to protect the people, but he did not swear his oath to Honor like the other Heralds.
+![[attachments/400px-Taln_on_Braize_by_Ari_Ibarra.png|Siendo torturado en <<Braize\|Braize>>]] 
 
-### Herald of the Almighty
-As Herald, he and the others fought in a series of Desolations against the [[Voidbringer\|Voidbringers]] and [[Odium\|Odium]] in defense of mankind. During each Desolation, Taln trained soldiers to fight the Voidbringers. After each Desolation, Taln and the others returned to [[Braize\|Braize]], where they were tortured. Each time, if Taln himself was killed during the fighting, he automatically returned to Braize. After several Desolations, the [[Knights Radiant\|Knights Radiant]] were founded by [[Surgebinding\|Surgebinders]] with [[Ishar\|Ishar's]] help and Taln became patron of the [[Order of Stonewards\|Order of Stonewards]], who shared access to the same Surges he possessed. Throughout all the Desolations, Taln never once broke under torture during his time on Braize.
+### Primeros años
+
+Talenel nació en [[Roshar]] unos siete mil años antes de la Verdadera Desolación,[28][29][30] y era soldado y guardaespaldas.[31] Su abuela nació en [[Ashyn]], y él culpó a [[Honor]] de su destrucción.[13] Algún tiempo antes de unirse al Juramento, Taln intentó matar a [[Cultivación]], pero no lo consiguió. Como resultado de su intento, su alma se deformó. En algún momento, Taln también recibió un arma de [[Kalak]], pero la perdió. Más tarde, Taln fue expulsado del frente y se le prohibió portar armas, por lo que se convirtió en cuidador de caballos.[13]
+
+>“*Protegeré a la gente de esta tierra. Contendré la oscuridad. No por Honor. Pero lo haré.*”
+>\- Taln uniéndose al Juramento[13]
+
+En un principio, Taln no estaba destinado a formar parte de los Heraldos, pero Nale lo propuso como décimo Heraldo después de que [[Hoid]] se negara a convertirse en uno. Aunque a [[Tanavast]] no le gustó la idea, Nale argumentó que Taln había interactuado con los dioses en el pasado, como Tanavast había querido, y que Taln representaría a la gente común a la que protegerían. Nale quería a alguien que comprendiera las luchas de la gente común y que aportara opiniones contrarias,[13] ya que era el único Heraldo que no era rey, erudito ni general.[32][31] Los otros que se convertirían en Heraldos, junto con Hoid y Honor, se acercaron a Taln para pedirle que se uniera al Juramento. Taln rechazó inicialmente la oferta de Honor, pero luego preguntó cuál sería el precio. Cuando Taln se enteró del sufrimiento que tendría que asumir y de que elegirían a otro si se negaba, aceptó la oferta y se unió al Juramento como Heraldo.[13] Taln juró proteger al pueblo, pero no hizo su juramento a Honor como los demás Heraldos.[13]
+
+### Heraldo del Todopoderoso
+
+Como Heraldo, él y los demás lucharon en una serie de Desolaciones contra los [[Portadores del Vacío]] y [[Odium]] en defensa de la humanidad.[33] Durante cada Desolación, Taln entrenaba soldados para luchar contra los Portadores del Vacío.[12] Después de cada Desolación, Taln y los demás regresaban a [[Braize]], donde eran torturados.[9] En cada ocasión, si el propio Taln moría durante la lucha, regresaba automáticamente a Braize. Después de varias Desolaciones, los [[Caballeros Radiantes]] fueron fundados por [[Potenciación\|potenciadores]] con la ayuda de [[Ishar]][34] y Taln se convirtió en patrón de la [[Orden de los Custodios de la Piedra]], que compartían el acceso a las mismas potencias que él poseía.[8] A lo largo de todas las Desolaciones, Taln nunca se quebró bajo tortura durante su tiempo en Braize.[35]
 
 ### Aharietiam
-After around three-thousand years of Desolations, during [[Aharietiam\|Aharietiam]], also known as the Last Desolation, Talenel chose to attempt to hold a passage by a northern waterway, a near impossible task. While he managed to defend it successfully, he was killed in the fighting and returned to Damnation. However, Taln was the only Herald to die in this Desolation. All of the other surviving Heralds, wearied by millennia of torture, all agreed that they did not want to return to Braize. Honor informed them that as long as one Herald remained bound to the Oathpact, it could end the cycle of Desolations, as one was a number of power in the Cosmere. The other Heralds agreed to abandon Taln to suffer in Braize alone and become the sole bearer of the Oathpact. They abandoned their Honorblades, and Taln alone remained bound to the Oathpact and returned to Damnation to be tortured.
 
-### Return to Kholinar
-  Taln arriving in <<Kholinar\|Kholinar>>
->“*Who am I? I . . . I am Talenel’Elin, Stonesinew, Herald of the Almighty. The [[True Desolation\|Desolation]] has come. Oh, God . . . it has come. And I have failed.*”
-\-Talenel[7]
+Tras unos tres mil años de Desolaciones,[20] durante [[Aharietiam]] (también conocido como la Última Desolación), Talenel decidió intentar defender un paso por una vía fluvial del norte, una tarea casi imposible.[9] Aunque consiguió defenderlo con éxito, murió en combate y regresó a Condenación. Sin embargo, Taln fue el único Heraldo que murió en esta Desolación. Todos los demás Heraldos supervivientes, agotados por milenios de tortura, acordaron que no querían regresar a Braize. Honor les informó de que mientras un Heraldo permaneciera ligado al Juramento, podría poner fin al ciclo de las Desolaciones, ya que uno era un número de poder en el Cosmere. Los demás Heraldos aceptaron abandonar a Taln para que solo él sufriera en Braize y se convirtiera en el único portador del Juramento. Abandonaron sus hojas de Honor, y Taln fue el único que permaneció ligado al Juramento, regresando a Condenación para ser torturado.[35]
 
+### Regreso a Kholinar
 
-Around Tanat 1167, [[Chanarach\|Chanarach]] died and returned to Braize. Around the Tanat 1174 of the Vorin Calendar, not long after the [[Battle of the Tower\|Battle of the Tower]], Chanarach broke and she and Taln both returned to Roshar from Damnation. Taln was covered in condensation and had twigs and leaves stuck in his beard as he quickly rushed to [[Kholinar\|Kholinar]], cutting through the city gate with his [[Honorblade\|Honorblade]] to give warning to the [[Alethi\|Alethi]] that the [[True Desolation\|True Desolation]] was upon them. [[Hoid\|Hoid]] knew when and where Taln would arrive and was waiting in Kholinar for him. After his proclamation, Taln promptly collapsed.
+![[attachments/200px-The_Lost_Herald_by_Petar_Penev.jpg|Taln llegando a <<Kholinar\|Kholinar>>]] 
 
-### Travel to the Shattered Plains
-After his arrival in Kholinar, Taln was apprehended by the men of [[House Kholin\|House Kholin]]. Taln displayed no awareness following his collapse, repeating his mantra with no regard for his surroundings. Due to the odd circumstances of his arrival and his possession of a Shardblade, Taln was brought to the Shattered Plains by Bordin, one of Dalinar Kholin's most trusted servants. Hoid accompanied them for a portion of the journey, but along the way ran off into the hills. At some point between Taln's arrival in Kholinar and his arrival at the Shattered Plains, [[Ylt\|Ylt]] and the [[Eyes of Pala\|Eyes of Pala]], swapped Taln's Honorblade with a regular Shardblade. Bordin brought Taln to Dalinar and Elhokar Kholin, who tried to question him on his past and the origin of his Blade, but they determined nothing. Dalinar and Elhokar did not put any thought into his claims that he was a Herald, believing him a simple madman. Dalinar sent Taln to a monastery in his warcamps in the care of his ardents, hoping they could do something to alleviate his madness. Dalinar also took Taln's Shardblade, bonding it himself as a part of his investigation into Kaladin's claims that Amaram was a murderer and a thief.
+>“*¿Quién soy? Yo… Yo soy Talenel’Elin, Tendón de Piedra, Heraldo del Todopoderoso. La [[Verdadera Desolación\|Desolación]] ha llegado. Oh, Dios…, ha llegado. Y he fracasado. *”
+>\- Talenel[7]
 
->“*One of Ishar’s Knights. I remember… He founded them? Yes. Several Desolations ago. No longer just talk. It hasn’t been talk for thousands of years. but… When…*”
-\-Taln after seeing Shallan take in Stormlight.[10]
+Alrededor de Tanat 1167, [[Chanarach]] murió y volvió a Braize. En torno al Tanat 1174 del calendario vorin, no mucho después de la [[Batalla de la Torre\|batalla de la Torre]], Chanarach se quebró y tanto ella como Taln volvieron a Roshar desde Condenación.[7] Taln estaba mojado como si hubiera nadado una gran distancia y tenía ramitas y hojas clavadas en la barba mientras se apresuraba hacia [[Kholinar]], abriéndose paso por la puerta de la ciudad con su [[Hoja de Honor\|hoja de Honor]] para advertir a los [[Alezi\|alezi]] de la llegada de la [[Verdadera Desolación]]. [[Hoid]] sabía cuándo y dónde llegaría Taln y lo estaba esperando en Kholinar. Taln se desplomó inmediatamente tras su anuncio.[7]
 
-The ardents placed Taln in a small, dimly lit cell in their monastery where he remained unresponsive despite their care. Once Taln was placed in the monastery, several groups became aware of his presence on the Shattered Plains. The [[Ghostbloods\|Ghostbloods]] became aware of him somehow and were interested in him because he had drawn the attention of the king and Dalinar. Their source provided them with sketches of Taln. The Sons of Honor became aware when Dalinar ordered Bordin go drinking with some Amaram's men and talk about Taln. As part of his investigation into Amaram, Dalinar wished Bordin to spread the lie that Taln had mentioned a cache of Shardblades on the Plains. This news spread to Amaram, who contacted Bordin and had him bring him to see Taln in the monastery.  At this same time, Shallan Davar visited Taln on the behalf of the Ghostbloods. Shallan recorded his mantra but was unable to get a reaction out of him until she drew in some [[Stormlight\|Stormlight]], provoking a sudden and violent reaction from Taln, who shoved her into a wall. Appearing semi-lucid, Taln identified her as a Radiant, but quickly lapsed back into his mantra shortly afterwards. Shallan decided that she believed him to be a simple madman. While Shallan was still in the room with Taln, Amaram and Bordin arrived to see Taln, so she concealed herself in the cell with Lightweaving. Upon seeing Taln, Amaram determined that he believed the man to be a Herald, but was unable to get him to speak or interact at all. Wishing to recover the fictitious Blades, Amaram left Taln in the cell.
+### Viaje a las Llanuras Quebradas
 
-### Held By Amaram
- 
-A few weeks later, after the [[Battle of Narak\|Battle of Narak]], Amaram broke into the monastery, cutting through the wall of Taln's cell with his Shardblade. While Amaram tried to get Taln on his feet and into the carriage, Iyatil attempted to assassinate Amaram with a blowgun. Taln reflexively caught both darts with his hands, and Iyatil fled. Taln seemed to be conscious for a moment, examining the dart with interest, but then he returned to his stupor. Amaram was unable to rouse him and so he put him into his carriage, heading for [[Urithiru\|Urithiru]].
-Amaram smuggled Taln through the Oathgate at Narak and to Urithiru, and afterwards he brought him with him to [[Thaylen City\|Thaylen City]] where Amaram was supervising the reconstruction of the city following the damage of the [[Everstorm\|Everstorm]]. Taln was kept in a tent built against the city wall under the guard of Sadeas soldiers. During this time, the Ghostbloods learned of Taln's location, information Mraize shared with the Herald [[Shalash\|Shalash]].
+Tras su llegada a Kholinar, Taln fue apresado por los hombres de la [[Casa Kholin\|casa Kholin]]. Tras su desmayo, Taln no mostró signo alguno de consciencia, limitándose a repetir su mantra sin prestar atención a lo que lo rodeaba.[12] Debido a las extrañas circunstancias de su llegada y a que tenía en su posesión una hoja esquirlada, Taln fue llevado a las Llanuras Quebradas por Bordin, uno de los sirvientes de mayor confianza de Dalinar Kholin. Hoid los acompañó durante una parte del viaje, pero por el camino se escapó hacia las colinas. En algún momento entre la llegada de Taln a Kholinar y su llegada a las Llanuras Quebradas, Ylt y los Ojos de Pala, cambiaron la hoja de Honor de Taln por una hoja esquirlada normal.[27][36] Bordin llevó a Taln ante Dalinar y Elhokar Kholin, quienes intentaron interrogarlo acerca de su pasado y el origen de su hoja, pero no lograron sacar en claro nada.[12] Dalinar y Elhokar no dieron importancia a sus afirmaciones de que era un Heraldo, creyéndolo un simple loco. Dalinar envió a Taln a un monasterio en su campamento de guerra al cuidado de sus fervorosos, esperando que pudieran hacer algo para aliviar su locura. Dalinar también tomó la espada esquirlada de Taln, vinculándola él mismo como parte de su investigación sobre las acusaciones de Kaladin de que Amaram era un asesino y un ladrón.[25]
 
-### The Battle of Thaylen Field
->“*Four thousand years? Ash… Ash. What a wonderful thing.*”
-\-Taln to Shalash[6]
+>“*Uno de los Caballeros de Ishar. Recuerdo… ¿Los fundó él? Sí. Hace varias Desolaciones. Ya no se habla más. No se habla desde hace miles de años. Pero… Cuando…*”
+>\- Taln tras ver a Shallan absorbiendo luz tormentosa.[10]
 
+Los fervorosos recluyeron a Taln en una celda pequeña y poco iluminada de su monasterio, donde permaneció apático a pesar de sus cuidados.[10] Una vez que Taln fue ingresado en el monasterio, varios grupos se percataron de su presencia en las Llanuras Quebradas. Los [[Sangre Espectral]] tuvieron conocimiento de él de alguna manera y se interesaron por él porque había llamado la atención del rey y de Dalinar.[10] Su fuente les proporcionó bocetos de Taln. Por su parte, los Hijos de Honor se enteraron cuando Dalinar ordenó a Bordin que fuera a beber con algunos hombres de Amaram y hablara de Taln.[25] Como parte de su investigación sobre Amaram, Dalinar quiso que Bordin difundiera la mentira de que Taln había mencionado un alijo de hojas esquirladas en las Llanuras. Esta noticia llegó a oídos de Amaram, que se puso en contacto con Bordin para que le llevara a ver a Taln al monasterio.[37] En ese mismo momento, Shallan Davar visitó a Taln en nombre de los Sangre Espectral.[10] Shallan registró su mantra, pero no consiguió que reaccionara hasta que absorbió [[Luz tormentosa\|luz tormentosa]], lo que provocó una repentina y violenta reacción de Taln, que la empujó contra una pared. Aparentemente semilúcido, Taln la identificó como Radiante, pero enseguida volvió a caer en su mantra. Shallan decidió que lo creía un simple loco. Mientras ella seguía en la habitación con Taln, Amaram y Bordin llegaron para verlo, por lo que Shallan se ocultó en la celda con tejido de luz.[37] Al ver a Taln, Amaram determinó que creía que el hombre era un Heraldo, pero fue incapaz de hacerlo hablar o interactuar en absoluto. Deseando recuperar las hojas ficticias, Amaram dejó a Taln en la celda.
 
-During the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Ash snuck into Taln's tent, which was left unguarded when Sadeas's soldiers were corrupted by Odium. She attempted to rouse Taln with no success. When Dalinar Ascended, swearing the Third Ideal of the Bondsmiths and summoning [[Honor's Perpendicularity\|Honor's Perpendicularity]], this seemed to awaken Taln. Ash explained that the Heralds had abandoned them, but he expressed only joy at the opportunity their betrayal had given mankind. He felt Dalinar waiting for them, although he did not know who was calling to him. He and Ash walked onto the battlefield, where they were recognized as Heralds by the Stormfather and Dalinar. Shortly thereafter, Taln's lucidity faded again, and he hid cowering from the fighting. After the battle was over, Ash tried to get Taln through the Oathgate, hoping to bring him to Ishar, who she believed could help him. However as they waited in line, they felt the true death of Jezrien and Taln began to whimper and collapse. As they inadvertently caused a commotion, they were recognized by [[Jasnah Kholin\|Jasnah Kholin]], who compared their faces to drawings she had received from Hoid. Taln and Ash both accompanied Dalinar to the [[Emuli offensive\|Emuli offensive]], so that Jasnah could try and get historical information out of them.
+### Retenido por Amaram
 
-### Battle of Azimir
-  Taln's final stand
->“*And for the first time in over four thousand years, the Bearer of Agonies *fought back*.*”
-\-Ash watching Taln attack the Fused[11]
+![[attachments/200px-Taln_by_Caio_Santos.jpg|]] 
+Unas semanas más tarde, tras la [[Batalla de Narak\|batalla de Narak]], Amaram irrumpió en el monasterio y atravesó la pared de la celda de Taln con su hoja esquirlada.[37] Mientras Amaram intentaba poner a Taln en pie y subirlo al carro, Iyatil intentó asesinar a Amaram con una cerbatana. Taln atrapó por reflejo ambos dardos con sus manos, e Iyatil huyó. Taln pareció estar consciente por un momento, examinando el dardo con interés, pero luego regresó a su estupor. Incapaz de volver a despertarlo, Amaram lo subió a su carro en dirección a [[Urithiru]].
 
+Amaram llevó a Taln clandestinamente a través de la Puerta Jurada de Narak hasta Urithiru, y después lo llevó con él a [[Ciudad Thaylen]], donde estaba supervisando la reconstrucción de la ciudad tras los daños de la [[Tormenta eterna\|tormenta eterna]]. Taln permaneció en una tienda construida contra la muralla de la ciudad bajo la vigilancia de los soldados de Sadeas. Durante este tiempo, los Sangre Espectral se enteraron de la ubicación de Taln, información que Mraize compartió con la Heraldo [[Shalash]].[38]
 
-After returning from Emul, Taln and Ash were kept in an Azish hospital in Azimir, near the Oathgate. During the [[Battle of Azimir\|Battle of Azimir]], [[Abidi\|Abidi the Monarch]] entered into the room where Ash and Taln were sitting. He ordered his Fused to kill them, and Taln stopped muttering his usual mantra. Taln stood up, causing Abidi to immediately flee. Taln proceeded to launch into battle, killing dozens of Fused with his bare hands by ripping apart their chests and crushing their gemhearts. Ash joined him in battle, wielding a sword. They were both killed in the fight, but managed to kill almost every Fused in the city, of eight different brands. When Adolin found his body upon a pile of Fused corpses, Taln had been pierced by a dozen lances, and still held the crushed skull of a Fused in his hand.
-With the formation of the new Oathpact by Kaladin and Ishar, Taln’s mind joined Kaladin and the other Heralds on a restored version of Ashyn, before it was destroyed. There, the Fused could not reach him, thus giving him an opportunity to recover. While Taln told Kaladin that he forgave the other Heralds for their betrayal, he still did not want to talk to them immediately, needing time to recover.
+### La Batalla de la Explanada Thayleña
 
-## Culture
-As one of the Heralds, Taln has impacted mythology and culture in a variety of ways across all of Roshar. In the [[Vorin\|Vorin]] nations, he is known as **Talenelat'Elin** and **Stonesinew**. There, he is revered as a warrior who helped to drive the Voidbringers from Roshar and has now taken the fight to the [[Tranquiline Halls\|Tranquiline Halls]] with the other Heralds. Like all Heralds, he has temples dedicated to himself in major cities like [[Thaylen City\|Thaylen]] and [[Kholinar\|Kholinar]]. Temple art of him sometimes depicts him facing off against hundreds of voidbringers, fighting alone. The [[Order of Talenelat\|Order of Talenelat]] is a lay devotary based in Alethkar, dedicated to him. Taln is also the namesake of a major Rosharan constellation, [[Taln's Scar\|Taln's Scar]]. Traditionally, he's associated with the number 9 (tanat) the [[Ten Essences\|Essence]] of Talus, and the Divine Attributes of Dependable and Resourceful.
-Some people refer to Taln as the **Bearer of Agonies**, and swear by his name, while the [[Sons of Honor\|Sons of Honor]] call him the **Great Prince**. "Taln's palms" and "Taln's nails" are both rarely-used exclamations. "Talat's hand" appears to be a related one.
-He is referred to as the **Ancient of Stones** in the [[Diagram (literature)\|Diagram]]. It is unclear if this title is unique to the Diagram, or if it is in more general use amongst Vorins.
-While his role in the western culture isn't well-known, he is counted among the lesser gods under [[Tashi\|Tashi]]. In [[Tashikk\|Tashikk]], one of the traditional ten pancakes eaten during the [[Weeping\|Weeping]] are dedicated to him.
+>“*¿Cuatro mil años? Ash… Ash. Qué cosa tan maravillosa. *”
+>\- Taln a Shalash[6]
 
-## Taln's Mantra
- 
-Below is the full text of Taln's mantra that he repeats when he is in his stupor. There is some variation to it, but this is the typical form it takes.
+Durante la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], Ash se coló en la tienda de Taln, que quedó sin vigilancia cuando los soldados de Sadeas fueron corrompidos por Odium.[32] Intentó despertar a Taln sin éxito.[39] Cuando Dalinar ascendió, jurando el Tercer Ideal de los Forjadores de Vínculos e invocando la [[Perpendicularidad de Honor]], esto pareció despertar a Taln.[6] Ash explicó que los Heraldos los habían abandonado, pero Taln expresó su alegría por la oportunidad que su traición había dado a la humanidad. Sintió que Dalinar los esperaba, aunque no sabía quién lo llamaba. Él y Ash entraron en el campo de batalla, donde fueron reconocidos como Heraldos por el Padre Tormenta y Dalinar. Poco después, la lucidez de Taln se desvaneció de nuevo, y se escondió acobardado de los combates. Una vez terminada la batalla, Ash intentó llevar a Taln a través de la Puerta Jurada con la esperanza de llevarlo ante Ishar, quien creía que podría ayudarlo. Sin embargo, mientras esperaban en la cola, sintieron la verdadera muerte de Jezrien y Taln empezó a gemir y a derrumbarse. Al causar involuntariamente una conmoción, fueron reconocidos por [[Jasnah Kholin]], que comparó sus rostros con los dibujos que había recibido de Hoid.[14] Taln y Ash acompañaron a Dalinar a la [[Ofensiva emuli\|ofensiva emuli]], para que Jasnah pudiera intentar obtener información histórica de ellos.[40]
 
->“*I am Talenel'Elin, Herald of War. The time of the Return, the [[Desolation\|Desolation]], is near at hand. We must prepare. You will have forgotten much, following the destruction of the times past. [[Kalak\|Kalak]] will teach you to cast bronze, if you have forgotten this. We will [[Soulcast\|Soulcast]] blocks of metal directly for you. I wish we could teach you steel, but casting is so much easier than forging, and you must have something we can produce quickly. Your stone tools will not serve against what is to come. [[Vedel\|Vedel]] can train your surgeons, and [[Jezrien\|Jezrien]] . . . he will teach you leadership. So much is lost between Returns . . . I will train your soldiers. We should have time. [[Ishar\|Ishar]] keeps talking about a way to keep information from being lost following Desolations. And you have discovered something unexpected. We will use that. Surgebinders to act as guardians . . . Knights . . . The coming days will be difficult, but with training, humanity will survive. You must bring me to your leaders. The other [[Heralds\|Heralds]] should join us soon.*”
-\-Talenel'Elin[12]
+### Batalla de Azimir
 
+![[attachments/450px-Taln_and_Ash_in_the_Battle_of_Azimir_by_Caio_Santos.jpg|La última resistencia de Taln]] 
 
-## Trivia
-Taln will be the focus character of the ninth book of [[The Stormlight Archive\|The Stormlight Archive]].
-Taln's portrait used in the chapter arches is called the Soldier by the [[Dragonsteel Entertainment\|Dragonsteel Entertainment]] staff.
-Taln was a major viewpoint character in *[[The Way of Kings Prime\|The Way of Kings Prime]]*.
-Taln is Brandon's favorite [[Herald\|Herald]], and besides [[Dalinar\|Dalinar's]] story, is the story he looks most forward to telling.
-Taln is one of the most worthy characters in the [[Cosmere\|Cosmere]] to lift Mjolnir, Thor's Hammer.
-Taln is also one of the characters in the Cosmere who would best take over for Frodo as ringbearer in *Lord of the Rings*.
+>“*Y, por primera vez en más de cuatro mil años, el Portador de Todas las Agonías *contraatacó* *”
+>\- Ash viendo a Taln atacar a los Fusionados[11]
 
+Tras volver de Emul, Taln y Ash fueron recluidos en un hospital azishiano en Azimir, cerca de la Puerta Jurada. Durante la [[Batalla de Azimir\|batalla de Azimir]], [[Abidi\|Abidi el Monarca]] entró en la habitación donde estaban sentados Ash y Taln. Ordenó a sus Fusionados que los mataran, y Taln dejó de murmurar su mantra habitual. Se levantó, provocando la huida inmediata de Abidi. Taln procedió a lanzarse al combate, matando a docenas de Fusionados con sus propias manos, desgarrándoles el pecho y aplastando sus gemas corazón. Ash se unió a él en la batalla, blandiendo una espada. Ambos murieron en el combate, pero consiguieron acabar con casi todos los Fusionados de la ciudad, pertenecientes a ocho marcas diferentes. Cuando Adolin encontró su cuerpo sobre una pila de cadáveres de Fusionados, Taln había sido atravesado por una docena de lanzas, y todavía sostenía el cráneo aplastado de un Fusionado en la mano.[21]
 
-https://coppermind.net/wiki/Talenel
+Con la formación del nuevo Juramento por Kaladin e Ishar, la mente de Taln se unió a la de Kaladin y los demás Heraldos en una versión restaurada de Ashyn, antes de que fuera destruida. Allí, los Fusionados no podían llegar hasta él, dándole así la oportunidad de recuperarse. Aunque Taln le dijo a Kaladin que perdonaba a los otros Heraldos por su traición, no quería hablar con ellos de inmediato, pues necesitaba tiempo para recuperarse.[41]
+
+## Cultura
+
+Como uno de los Heraldos, Taln ha influido en la mitología y la cultura de diversas maneras en todo Roshar. En las naciones [[Vorinismo\|vorin]] es conocido como **Talenelat'Elin** y **Tendón de Piedra**.[5][10] Allí es venerado como un guerrero que ayudó a expulsar a los Portadores del Vacío de Roshar y que ahora ha llevado la lucha a los [[Salones Tranquilos]] con los demás Heraldos.[33] Como el resto de Heraldos, tiene templos dedicados a él en ciudades importantes como [[Ciudad Thaylen\|Thaylen]] y [[Kholinar]].[2][42] El arte de los templos lo representa, en ocasiones, enfrentándose en solitario a cientos de Portadores del Vacío.[2] La [[Vorinismo\|Orden de Talenelat]] es un devotario laico dedicado a él con sede en Alezkar.[43] Taln es también el homónimo de una importante constelación roshariana, la [[Cicatriz de Taln]].[44] Tradicionalmente, está asociado con el número 9 (tanat), la [[Diez Esencias\|Esencia]] del Astrágalo, y los Atributos Divinos de Formal y Emprendedor.[45]
+
+Hay quienes se refieren a Taln como el **Portador de Todas las Agonías** y juran por su nombre, mientras que los [[Hijos de Honor]] lo llaman el **Gran Príncipe**.[4][5] «Por las palmas de Taln» y «por las uñas de Taln» son exclamaciones poco utilizadas.[46][47] «Por la mano de Talat» parece ser una expresión relacionada.[43]
+
+En el [[Diagrama (literatura)\|Diagrama]] se refieren a él como **El Antiguo de las Piedras**. No está claro si este es un título único para el Diagrama, o si es de uso popular entre los vorin.[3]
+
+Aunque su papel en la cultura occidental no es muy conocido, se lo considera uno de los dioses menores por debajo de [[Tashi]].[48] En [[Tashikk]], una de las diez tortitas tradicionales que se comen durante [[El Llanto\|el Llanto]] está dedicada a él.[49]
+
+## El mantra de Taln
+
+![[attachments/200px-Talenel_-_XII._The_Hanged_Man.jpg|]] 
+A continuación se encuentra el texto completo del mantra de Taln que repite cuando está en su estupor. Tiene algunas variaciones, pero esta es la forma típica que adopta.
+
+>“*Soy Talenel'Elin, Heraldo de la Guerra. La época del Retorno, la [[Desolación]], se acerca. Debemos prepararnos. Habréis olvidado mucho, tras la destrucción de los tiempos pasados. [[Kalak]] os enseñará a forjar bronce, si lo habéis olvidado. Moldearemos bloques de metal directamente para vosotros. Ojalá pudiéramos enseñaros en acero, pero [[Moldear almas\|moldear almas]] es mucho más fácil que forjar, y necesitáis algo que podamos producir rápidamente. Vuestras herramientas de piedra no servirán contra lo que ha de venir. [[Vedel]] puede instruir a vuestros cirujanos, y [[Jezrien]]... os enseñará liderazgo. Se ha perdido tanto entre los Retornos... Entrenaré a vuestros soldados. Deberíamos tener tiempo. [[Ishar]] sigue hablando de un modo de impedir que se pierda la información tras las Desolaciones. Y habéis descubierto algo inesperado. Usaremos eso. [[Potenciador\|Potenciadores]] que actúen como guardianes... Caballeros... Los próximos días serán difíciles, pero con entrenamiento, la humanidad sobrevivirá. Debéis traerme a vuestros líderes. Los otros [[Heraldo\|Heraldos]] se nos unirán pronto. *”
+>\- Talenel'Elin[12]
+
+## Curiosidades
+
+- Taln será el personaje central en el noveno libro de [[El archivo de las tormentas]].[50]
+
+- El retrato de Taln que se utiliza en los arcos de los capítulos recibe el nombre de Soldado por el personal de [[Dragonsteel Entertainment]] staff.[51]
+
+- Taln era un personaje principal en *[[El camino de los reyes Prime]]*.
+
+- Taln es el [[Heraldo]] favorito de Brandon y, además de la historia de [[Dalinar]], es la historia que más ganas tiene de contar.[52][53]
+
+- Taln es uno de los personajes del [[Cosmere]] más dignos de levantar a Mjolnir, el martillo de Thor.[54]
+
+- Taln es también uno de los personajes del Cosmere que mejor podría sustituir a Frodo como Portador del Anillo en *El Señor de los Anillos*.

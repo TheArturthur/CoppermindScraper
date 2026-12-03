@@ -1,17 +1,15 @@
-|**Rine Hatham**|
+---
+url: "https://es.coppermind.net/wiki/Rine_Hatham"
+---
+|**Rine Hatham **||
 |-|-|
-|**Family**|
-|**Relatives**|Highprince [[Hatham\|Hatham]]|
-|**Titles**|Highlord|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Familia **||
+|**Parientes **|Alto príncipe [[Hatham]]|
+|**Títulos **|Alto señor|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-This article contains information about the Alethi highlord. For the [[Fused\|Fused]] with the same given name, see [[Rine\|Rine]]. For the Alethi highprince, see [[Hatham\|Hatham]].
-Highlord **Rine Hatham** is a [[Lighteyes\|lighteyes]] living in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. He is presumably related to Highprince [[Hatham\|Hatham]].
-King [[Gavilar Kholin\|Gavilar Kholin]] promised Rine that he would have an audience during his [[Assassination of Gavilar\|feast]] to discuss a border dispute involving some misdrawn maps, but Gavilar was busy and did not make time to meet with him before it was too late.
+El alto señor **Rine Hatham** es un [[Ojos claros\|ojos claros]] que vive en [[Alezkar]], [[Roshar]]. Es de suponer que está emparentado con el alto príncipe [[Hatham]].[1]
 
-
-
-https://coppermind.net/wiki/Rine_Hatham
+El rey [[Gavilar Kholin]] prometió a Rine que tendría una audiencia durante su [[Asesinato de Gavilar\|fiesta]] para discutir una disputa fronteriza relacionada con unos mapas mal dibujados, pero Gavilar estaba ocupado y no hizo tiempo para reunirse con él antes de que fuese demasiado tarde.[1]

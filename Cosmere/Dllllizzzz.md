@@ -1,15 +1,15 @@
-|**Dllllizzzz**|
+---
+url: "https://es.coppermind.net/wiki/Dllllizzzz"
+---
+|**Dllllizzzz **||
 |-|-|
-|**Profession**|Pirate|
-|**Species**|[[Resonant\|Resonant]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Cytonic (book)\|Cytonic]]*|
+|**Oficio **|Pirata|
+|**Especie **|[[Resonante]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Citónica (libro)\|Citónica]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Cytonic (book)\|Cytonic]]* and *[[Defiant (book)\|Defiant]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Citónica (libro)\|Citónica]]* y *[[Desafiante (libro)\|Desafiante]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Dllllizzzz** is a [[Resonant\|resonant]] pirate in the [[Belt\|belt]] of the [[Nowhere\|nowhere]]. Dllllizzzz is a good friend of [[Shiver\|Shiver]], and is extremely loyal to [[Peg\|Peg]].
-
-
-
-https://coppermind.net/wiki/Dllllizzzz
+**Dllllizzzz** es un [[Resonante\|resonante]] pirata en el [[Cinturón\|cinturón]] de la [[Ninguna-parte\|ninguna-parte]].[1] Dllllizzzz es buen amigo de [[Escalofrío]] y extremadamente leal a [[Palo (Escuadrón)\|Palo]].

@@ -1,24 +1,28 @@
-|**Kwati**|
+---
+url: "https://es.coppermind.net/wiki/Kwati"
+---
+|**Kwati **||
 |-|-|
-|**Died**|Nan 1174|
-|**Profession**|Minister|
-|**Ethnicity**|[[Azish\|Azish]]|
-|**Nationality**|[[Marabethian\|Marabethian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|Nan 1174[1]|
+|**Oficio **|Ministro|
+|**Etnia **|[[De Azir\|de Azir]]|
+|**Nacionalidad **|[[De Marabezia\|de Marabezia]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Kwati** is a corrupt government official who lives at the [[Purelake\|Purelake]] on [[Roshar\|Roshar]].
+**Kwati** es un empleado corrupto del gobierno que vive en el [[Lagopuro]], en [[Roshar]].[1]
 
-## Appearance and Personality
-Minister Kwati is a tall and beefy man. He wears a [[Marabethian\|Marabethian]] wrap and an [[Azish\|Azish]] coat, and is identifiable as a nobleman. He speaks the Azish language and has an overbearing, haughty attitude. Although he lives in the Purelake region, it is likely that he is originally Azish.
+## Apariencia y personalidad
 
-## History
-[[Ki\|Ki]] referred to Kwati as the "high minister" of a small town on the northern border of the [[Purelake\|Purelake]], presumably in [[Marabethia\|Marabethia]]. A coalition of rulers had agreed to allow the [[Order of Skybreakers\|Order of Skybreakers]] to perform law enforcement functions in the area. The local population consisted of nonviolent [[Reshi\|Reshi]] people, so criminals were not usually executed. Instead, convicts from across the region were sent to a prison facility in the town administered by Kwati, who was paid tribute to run the prison. He gave the prisoners forehead tattoos to make them easily identifiable.
-When some of the prisoners escaped, Kwati sent a message via [[Spanreed\|spanreed]] to the Skybreakers, asking them to find the criminals and kill them, since execution was the penalty for escape. The Skybreakers arrived in a few hours, and planned to use the situation as a test for their squires. Once they arrived, Kwati complained that it took them too long.
-[[Szeth\|Szeth]] found and killed one of the escaped criminals; the convict was emaciated and smelly, and told Szeth that the criminals did not have outside help in their escape. Szeth returned to the town and observed the prison, which was extremely dark inside and had a repulsive odor. He also noticed that there was only a single guard posted in the entire prison. Szeth confronted Kwati about the conditions in the prison, and Kwati tried to dismiss him. However, Szeth persisted, accusing Kwati of pocketing the money intended to fund prison operations. The lack of guards in the prison allowed the prisoners to make weapons in secret, and to form their own economy wherein weaker people did not get any food.
-Szeth correctly surmised that Ki was already aware of Kwati's embezzlement. The Skybreakers had not acted sooner because technically Kwati had not committed a crime until the prison conditions became so bad that they motivated and enabled the prisoners to escape. Deducing that Kwati was also guilty was part of the Skybreaker test; after Ki confirmed that Kwati was set to be executed, Szeth killed him using [[Nightblood\|Nightblood]]. This completely destroyed Kwati's body, as well as his soul.
+El ministro Kwati es un hombre alto y fornido. Lleva un manto [[Marabezio\|marabezio]] y una capa [[Azir\|azishiana]], pudiéndosele identificar como un noble. Habla la lengua azishiana y tiene una actitud prepotente y altanera.[1] Aunque vive en la región de Lagopuro, es probable que sea originario de Azir.
 
+## Historia
 
+[[Ki]] se refirió a Kwati como el "alto ministro" de una pequeña ciudad en la frontera norte del [[Lagopuro]], presumiblemente en [[Marabezia]]. Una coalición de gobernantes había acordado permitir a la [[Orden de los Rompedores del Cielo]] desempeñar funciones policiales en la zona. La población local estaba formada por [[Reshi\|reshi]] no violentos, por lo que los criminales no solían ser ejecutados. En su lugar, los reclusos de toda la región fueron enviados a un centro penitenciario de la ciudad administrado por Kwati, a quien se pagó un tributo por dirigir la prisión. Les hizo tatuajes en la frente para que fueran fácilmente identificables.[1]
 
-https://coppermind.net/wiki/Kwati
+Cuando algunos de los prisioneros escaparon, Kwati envió un mensaje a través de [[Vinculacañas\|vinculacaña]] a los Rompedores del Cielo, pidiéndoles que encontrasen a los criminales y los matasen, ya que la ejecución era la pena impuesta por la fuga. Tardaron unas horas en llegar y planeaban utilizar la situación como prueba para sus escuderos. Cuando llegaron, Kwati se quejó de que habían tardado demasiado.[1]
+
+[[Szeth]] encontró y mató a uno de los criminales fugados; el convicto estaba demacrado y maloliente, y le dijo a Szeth que los criminales no tuvieron ayuda externa en su huida. Szeth regresó a la ciudad y observó la prisión, cuyo interior era extremadamente oscuro y desprendía un olor repulsivo. También se dio cuenta de que solo había un guardia en toda la prisión. Szeth se enfrentó a Kwati por las condiciones de la prisión y este intentó despacharlo. Sin embargo, Szeth persistió, acusando a Kwati de embolsarse el dinero destinado a financiar las operaciones de la prisión. La falta de guardias en la prisión permitió a los presos fabricar armas en secreto y formar su propia economía, en la que los más débiles no recibían alimentos.[1]
+
+Szeth supuso correctamente que Ki ya estaba al corriente del desfalco de Kwati. Los Rompedores del Cielo no habían actuado antes porque técnicamente Kwati no había cometido ningún delito hasta que las condiciones de la prisión fueron tan malas que motivaron y permitieron la fuga de los presos. Deducir que Kwati también era culpable formaba parte de la prueba de los Rompedores del Cielo; después de que Ki confirmase que Kwati iba a ser ejecutado, Szeth lo mató usando a [[Sangre Nocturna]].[1] Esto destruyó por completo el cuerpo de Kwati, así como su alma.[1][2]

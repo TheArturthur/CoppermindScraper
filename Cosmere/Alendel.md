@@ -1,11 +1,10 @@
-|**Alendel**|
+---
+url: "https://es.coppermind.net/wiki/Alendel"
+---
+|**Alendel **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Alendel** is a city in the [[Elendel Basin\|Elendel Basin]]. It is northeast of [[Elendel\|Elendel]], and is likely named after [[Alendi\|Alendi]].
-
-
-
-https://coppermind.net/wiki/Alendel
+**Alendel** es una ciudad de la [[Cuenca de Elendel]].[1] Está al noreste de [[Elendel]], y lleva el nombre de [[Alendi]].

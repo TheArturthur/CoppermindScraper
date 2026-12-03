@@ -1,20 +1,22 @@
-|**Lady Gardre**|
+---
+url: "https://es.coppermind.net/wiki/Lady_Gardre"
+---
+|**Lady Gardre **||
 |-|-|
-|**Groups**|[[Set\|Set]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Grupo **|[[El Grupo]]🐱︎|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Lady Gardre** is a member of the [[Elendel\|Elendel]] Senate on [[Scadrial\|Scadrial]]. She served on the Governor's Council. [[Steris Harms\|Steris Harms]] suspects her to be the [[Set\|Set's]] spy.
+**Lady Gardre** es una miembro del Senado de [[Elendel]] en [[Scadrial]].[1] Servía en el Consejo del Gobernador. [[Steris Harms]] sospecha que ella es una espía del [[El Grupo\|Grupo]].[2]
 
-## Appearance and Personality
-Lady Gardre is a plump woman. She is a reasonable and rational politician, much less of a war-hawk than her other counterparts in the Council. 
+## Apariencia y personalidad
 
-## History
-After Steris informed Governor [[Varlance\|Varlance]] about a threat to the city, he established a Governor’s Select Council to investigate the issue. This Council included Lady Gardre, [[Darlin Cett\|Lord Cett]] and [[Mari Hammondess\|Lady Hammondess]]. Throughout the Council's discussions, Steris suspected one of them to be a spy for the Set but could not decide who. When the Council unanimously declared that war with [[Bilming\|Bilming]] was inevitable, Steris surmised that Gardre was most likely to be the spy, her reasonable nature a front for Set's subterfuge.
-With a bomb threat on [[Elendel\|Elendel]] imminent, Gardre excused herself from the council shortly before they decided to use the [[Bands of Mourning\|Bands of Mourning]]. She seemingly did not return. This and Steris' deductions hint that she was actually the spy, but it is not explicitly confirmed.
+Lady Gardre es una mujer regordeta. [3] Es una política razonable y racional, mucho menos belicosa que sus homólogos del Consejo.
 
+## Historia
 
+Después de que Steris informara al gobernador [[Varlance]] sobre una amenaza para la ciudad, éste estableció un Consejo Privado del Gobernador para investigar el asunto. Este Consejo incluía a lady Gardre, [[Darlin Cett\|lord Cett]] y [[Mari Hammondess\|lady Hammondess]].[1] A lo largo de los debates del Consejo, Steris sospechó que uno de ellos era un espía del Grupo, pero no pudo decidir quién. Cuando el Consejo declaró unánimemente que la guerra con [[Bilming]] era inevitable, Steris supuso que lo más probable era que Gardre fuera la espía, y que su naturaleza razonable era una tapadera para los subterfugios del Grupo.[3]
 
-https://coppermind.net/wiki/Lady_Gardre
+Ante la inminencia de una amenaza de bomba en [[Elendel]], Gardre se excusó del consejo poco antes de que decidieran utilizar los [[Brazales de Duelo (in-world)\|Brazales de Duelo]]. Al parecer, no regresó. Esto y las deducciones de Steris apuntan a que ella era realmente la espía, pero no se confirma explícitamente.[2]

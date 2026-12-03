@@ -1,31 +1,26 @@
-|**Graeo**|
+---
+url: "https://es.coppermind.net/wiki/Graeo"
+---
+|**Graeo **||
 |-|-|
-|**Titles**|Count|
-|**Residence**|[[Teoras\|Teoras]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Nationality**|[[Teo\|Teo]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Títulos **|Conde|
+|**Etnia **|[[Aónico]]|
+|**Nacionalidad **|[[De Teod\|de Teod]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-Count **Graeo** is a young member of the [[Teo\|Teo]] court on [[Sel\|Sel]]. He is a former fiancé of [[Sarene\|Sarene]].
+El conde **Graeo** es un joven miembro de la corte de [[Teod]] y antiguo prometido de [[Sarene]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Graeo no era un hombre muy inteligente y, aunque era adulto, actuaba con bastante sencillez, casi como un niño.[1] Sin embargo, era sincero y siempre hacía todo lo posible por triunfar en el mundo, aunque no era tan inteligente como los que le rodeaban.
 
+Graeo fue lo bastante valiente como para cortejar a Sarene, a pesar de que ella había humillado muchas veces a los hombres de la corte.[1] Después de que ella rompiera su compromiso, Graeo se convirtió en un ermitaño debido a su vergüenza y bochorno.
 
-## Appearance and Personality
-Graeo was not a terribly bright man, and although he was an adult, he seemed more like a child. However, he was earnest and always tried to do the right thing, hoping to succeed in the world even though he was not as intelligent as those around him. His name is based off of [[/wiki/Aon#Aeo]], meaning bravery.
+## Historia
 
-## History
-Sarene went through a period where she tried to rein in her personality and shed her reputation as an abrasive troublemaker. Graeo was brave enough to court Sarene, even though she had often humiliated the men of the court and most people did not believe that she had seriously changed. Sarene liked Graeo despite his dim wit, and they eventually became engaged to one another. However, Sarene did not love Graeo. She realized that she should not enter into a marriage under false pretenses, especially since her true personality would end up stifling him. After she broke off their engagement, Graeo left the Teo court, retreated to his estate, and became a recluse for three years due to his shame and embarrassment. Sarene's reputation was damaged even further as rumors spread that she had intentionally made a fool of Graeo, and she entered into diplomatic service to escape the court.
+Cuando [[Sarene]] empezó a intentar ser más accesible a los hombres de la corte, Graeo empezó a cortejarla.[1] A pesar de que ninguno de sus amigos pensaba que ella hubiera cambiado seriamente, Graeo y Sarene acabaron prometiéndose. Sin embargo, Sarene no le amaba y creía que su presencia sería asfixiante para Graeo, por lo que puso fin a su compromiso. Graeo, creyendo que Sarene le había estado tomando el pelo, abandonó la corte de Teod y se retiró a su finca, que no abandonó durante tres años.
 
-## Trivia
-Brandon was not entirely happy with the expository nature of Sarene's narrative about Graeo, but he left in the book since it helps fill in some gaps about her past.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Graeo
+- El nombre de Graeo se basa en el [[Aon\|aon Aeo]], que significa valentía.[2]

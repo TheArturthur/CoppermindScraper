@@ -1,13 +1,12 @@
-|**Invia**|
+---
+url: "https://es.coppermind.net/wiki/Invia"
+---
+|**Invia **||
 |-|-|
-|**Profession**|Scholar|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Erudito|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Invia** is a scholar on [[Roshar\|Roshar]].
-Her writings on the [[Order of Willshapers\|Order of Willshapers]] were discussed in the book *[[Words of Radiance (in-world)\|Words of Radiance]]*. She wrote that they were "capricious, frustrating, unreliable". The author of *Words of Radiance* agreed that they were erratic, but believed that Invia's view may have been intolerant; individual Willshapers were inconsistent in temperament, more so than other Orders of the [[Knights Radiant\|Knights Radiant]].
+**Invia** es una erudita en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Invia
+Sus escritos sobre la [[Orden de los Escultores de Voluntad]] se trataron en el libro *[[Palabras radiantes (in-world)\|Palabras radiantes]]*. Escribió que eran "caprichosos, frustrantes y poco fiables". El autor de *Palabras Radiantes* estaba de acuerdo en que eran erráticos, pero creía que la opinión de Invia podía haber sido intolerante; los individuos de los Escultores de Voluntad tenían un temperamento incoherente, más que otras órdenes de los [[Caballeros Radiantes]].[1]

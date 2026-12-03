@@ -1,23 +1,24 @@
-|**Balubal Razon**|
+---
+url: "https://es.coppermind.net/wiki/Balubal_Razon"
+---
+|**Balubal Razon **||
 |-|-|
-|**Died**|Murdered|
-|**Profession**|Inventor|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
-|**Introduced In**|*[[Legion (book)\|Legion]]*|
+|**Fallecido **|Murdered[1]|
+|**Oficio **|Inventor|
+|**Mundo natal **|[[Tierra (Legión)]]|
+|**Presentado en **|*Legion*|
 
->“*A man seeking to meld science and faith, the first person—perhaps in the history of mankind—to actually find a way to apply science to the ultimate truths of religion.*”
-\-Tobias speaking about Balubal Razon[2]
+>“*A man seeking to meld science and faith, the first person—perhaps in the history of mankind—to actually find a way to apply science to the ultimate truths of religion. *”
+>\- Tobias speaking about Balubal Razon[2]
 
-
-**Balubal Razon** is an inventor on Earth.
+**Balubal Razon** is an inventor on Earth.[3]
 
 ## Appearance and Personality
-He is abrasive, argumentative, and very protective when it comes to his equipment. His parents were both ethnically Filipino, but he is a second-generation American. He is both a scientist and a deeply religious Catholic.
+
+He is abrasive, argumentative, and very protective when it comes to his equipment.[4] His parents were both ethnically Filipino, but he is a second-generation American. He is both a scientist and a deeply religious Catholic.[3]
 
 ## History
-He went to the University of Maine and received a PhD in physics, without honors. He invented a camera that could take pictures of the past. He convinced [[Azari Laboratories\|Azari Laboratories]] to fund the development of a prototype. After eighteen months, he finally developed a working prototype, which he promptly stole.
-He took the camera to Israel to fulfill his goal: learning the truth about Christianity and the resurrection. He was kidnapped by [[Salic\|Salic]], a member of the terrorist organization , who wanted to use the device to disprove Christianity, thus destabilizing the region. The terrorists originally pretended to be Christian fundamentalists to gain his trust, but imprisoned and tortured him after he discovered their true identities. He chose to die rather than give up the secrets of the camera.
 
+He went to the University of Maine and received a PhD in physics, without honors. He invented a camera that could take pictures of the past. He convinced Azari Laboratories to fund the development of a prototype. After eighteen months, he finally developed a working prototype, which he promptly stole.[3]
 
-
-https://coppermind.net/wiki/Balubal_Razon
+He took the camera to Israel to fulfill his goal: learning the truth about Christianity and the resurrection. He was kidnapped by [[Salic]], a member of the terrorist organization Abu Sayyaf, who wanted to use the device to disprove Christianity, thus destabilizing the region.[1] The terrorists originally pretended to be Christian fundamentalists to gain his trust, but imprisoned and tortured him after he discovered their true identities. He chose to die rather than give up the secrets of the camera.[1]

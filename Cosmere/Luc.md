@@ -1,14 +1,14 @@
-|**Luc**|
+---
+url: "https://es.coppermind.net/wiki/Luc"
+---
+|**Luc **||
 |-|-|
-|**Powers**|[[Rithmatics\|Rithmatics]]|
-|**Profession**|Student|
-|**Residence**|[[Armedius Academy\|Armedius Academy]]|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|**Poderes **|[[Rithmática]]|
+|**Oficio **|Student|
+|**Residencia **|[[Academia Armedius]]|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
+|**Presentado en **|*The Rithmatist*|
 
-**Luc** is a Rithmatics student at [[Armedius Academy\|Armedius Academy]].
-Luc and [[John (Rithmatist)\|John]] were in a math class with [[Joel Saxon\|Joel Saxon]]. Both he and John sat in the back corner of the room, and did not like being in class with non-Rithmatists.
+**Luc** is a Rithmatics student at Armedius Academy.[1]
 
-
-
-https://coppermind.net/wiki/Luc
+Luc and John were in a math class with [[Joel Saxon]]. Both he and John sat in the back corner of the room, and did not like being in class with non-Rithmatists.[1]

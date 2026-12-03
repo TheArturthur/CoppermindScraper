@@ -1,16 +1,16 @@
-|**Javie**|
+---
+url: "https://es.coppermind.net/wiki/Javie"
+---
+|**Javie **||
 |-|-|
-|**Profession**|Professor|
-|**Groups**|[[Set\|Set]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Oficio **|Profesor|
+|**Grupo **|[[El Grupo]]🐱︎|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Brazales de Duelo]]*|
 
-Professor **Javie** is an engineer and member of the [[Set\|Set]].
+El profesor **Javie** es un ingeniero y miembro del [[El Grupo\|Grupo]].[1]
 
-## History
-Professor Javie made a study of engineering and taught somewhere, potentially [[Elendel University\|Elendel University]]. At some point he came into contact with the [[Set\|Set]], and joined their ranks. He traveled to the city of [[Dulsing\|Dulsing]] in the [[Elendel Basin\|Elendel Basin]] to visit the Set compound that had been built around the wreck of *[[Brunstell\|Brunstell]]*. Javie came to lead the team of engineers along with Lady [[Stansi\|Stansi]]. It was hoped that he and his team would be able to discern the means by which the ship flew and perhaps replicate it. He was given a tour of the ship along with Stanoux, Stansi, and two other scientists, by [[Irich\|Irich]]. Like the rest of the scienctists, he appeared concerned by Irich's talk of dominating the Basin. Irich assuaged his fears by assuring them that the technology was better off in their hands than those of Elendel and appealing to his sense of curiosity about what they could learn from the ship. He and the rest of the group began investigating their ship as Irich left them to deal with another matter.
+## Historia
 
-
-
-https://coppermind.net/wiki/Javie
+El profesor Javie estudió ingeniería y dio clases en algún sitio, probablemente la [[Universidad de Elendel]].[1] En algún momento, entró en contacto con [[El Grupo\|el Grupo]], y se unió a sus filas.[1] Viajó a la ciudad de [[Dulsing]] en la [[Cuenca de Elendel]] para visitar el recinto que había construido el Grupo alrededor de los restos de la *[[Brunstell]]*. Javie se convirtió en el líder del equipo de ingenieros junto con lady [[Stansi]]. Se esperaba que su equipo y él fueran capaces de discernir la forma en que la nave volaba para tratar de replicarla. [[Irich]] les hizo un tour de la nave a él, Stanoux, Stansi y otros dos científicos. Como el resto de los científicos, Javie parecía preocupado por la charla de Irich sobre dominar la Cuenca. Irich mitigó sus miedos diciéndoles que era mejor que esa tecnología estuviese en sus manos que en las de los de Elendel y recurriendo a su curiosidad acerca de lo que podrían aprender de la nave. El resto del grupo y él comenzaron a investigar la nave cuando Irich les dejó para atender otro asunto.

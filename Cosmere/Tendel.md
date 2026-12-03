@@ -1,18 +1,18 @@
-|**Tendel**|
+---
+url: "https://es.coppermind.net/wiki/Tendel"
+---
+|**Tendel **||
 |-|-|
-|**Died**|killed in the [[Kerztian\|Kerztian]] massacre|
-|**Abilities**|[[Sand mastery\|Sand master]]|
-|**Titles**|Mastrell|
-|**Groups**|[[Diem\|Diem]]|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Fallecido **|Asesinado en la masacre [[Kerzta\|kerztiana]][1]|
+|**Capacidades **|[[Maestría de la arena\|Maestro de la arena]]|
+|**Títulos **|Mastrell|
+|**Grupo **|[[Diem]]🐱︎|
+|**Residencia **|[[Kezare]]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-Senior Mastrell **Tendel** is a [[Sand mastery\|sand master]] on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]]. He is apparently in charge of coordinating the entrance exams for prospective sand masters looking to join the [[Diem\|Diem]].
-Tendel, along with [[/wiki/Taishin#The Lord Mastrell]] [[Praxton\|Praxton]], is present for the entrance exam of [[Kenton\|Kenton]], [[Traiben\|Traiben]], and [[Drile\|Drile]]. He is impressed by Drile's power, remarking that it has been years since he has seen a child so powerful. Upon finding out that Drile is [[Reenst Rile\|Reenst Rile's]] son, he remarks that Drile is a "profitable catch in more way than one."  When Kenton is barely able to manifest sand powers, he sympathetically apologizes to Praxton, who brushes off the comment. He, along with most of the Diem was killed by [[Kerztian\|Kerztian]] [[DaiKeen\|warrior-priests]] when they attacked a weakened Diem.
+El mastrell **Tendel** es un [[Maestría de la arena\|maestro de la arena]] en el [[Lado Diurno]] de [[Taldain]]. Al parecer, se encarga de coordinar los exámenes de ingreso para los futuros maestros de la arena que desean unirse al [[Diem]].
 
-
-
-https://coppermind.net/wiki/Tendel
+Tendel, junto con [[Taishin\|Taishin#El lord mastrelllord mastrell]] [[Praxton]], asiste al examen de ingreso de [[Kenton]], [[Traiben]] y [[Drile]]. Queda impresionado por el poder de Drile, comentando que hacía años que no veía a un niño tan poderoso. Al enterarse de que Drile es hijo de [[Reenst Rile]], comenta que es una "pesca provechosa en más de un sentido". [2] Cuando Kenton apenas puede manifestar poderes con la arena, se disculpa compasivamente ante Praxton, que se desentiende del comentario. Él, junto con la mayor parte del Diem, fue asesinado por los [[DaiKeen\|sacerdotes guerreros]] [[Kerztiano\|kerztianos]] cuando atacaron a un Diem debilitado.[3]

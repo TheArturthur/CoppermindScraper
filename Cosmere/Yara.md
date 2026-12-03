@@ -1,14 +1,13 @@
-|**Yara**|
+---
+url: "https://es.coppermind.net/wiki/Yara"
+---
+|**Yara **||
 |-|-|
-|**Profession**|[[Ardent\|Ardent]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|[[Fervoroso]]|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-Sister **Yara** is an [[Ardent\|ardent]] on [[Roshar\|Roshar]]. She is in charge of visitation requests at the [[Devotary of Mercy\|Devotary of Mercy]].
-When [[Kaladin\|Kaladin]] and [[Teft\|Teft]] came looking for [[Noril\|Noril]], the [[Kuno\|ardent]] at the door told them that unless they were [[Lighteyes\|lighteyes]] of at least the third [[Dahn\|dahn]] they would have to submit a form to Yara before he could let them see Noril.
+La hermana **Yara** es una [[Fervoroso\|fervorosa]] en [[Roshar]]. Se encarga de las solicitudes de visita en el [[Devotario de la Piedad]].[1]
 
-
-
-https://coppermind.net/wiki/Yara
+Cuando [[Kaladin]] y [[Teft]] llegaron buscando a [[Noril]], el [[Kuno\|fervoroso]] de la puerta les dijo que, a menos que fuesen [[Ojos claros\|ojos claros]] de al menos el tercer [[Dahn\|dahn]], tendrían que entregar un formulario a Yara antes de que les dejase ver a Noril.[1]

@@ -1,75 +1,71 @@
-|**TenSoon**|
+---
+url: "https://es.coppermind.net/wiki/TenSoon"
+---
+|**TenSoon **||
 |-|-|
-||
-|**Family**|
-|**Children**|[[MeLaan\|MeLaan]]|
-|**Born**|Third Generation|
-|**Abilities**|[[Blessing of Presence\|Blessing of Presence]], [[Blessing of Potency\|Blessing of Potency]]|
-|**Titles**|Guardian of the Ascendant Warrior|
-|**Aliases**|[[OreSeur\|OreSeur]], [[Gorglen\|Gorglen]]|
-|**Groups**|[[Preservers\|Preservers]]|
-|**Species**|[[Kandra\|Kandra]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|![[attachments/200px-Tensoon_portrait.png]]||
+|**Familia **||
+|**Hijos **|[[MeLaan]]|
+|**Nacido en **|Tercera Generación|
+|**Capacidades **|[[Bendición de la Presencia]], [[Bendición de la Potencia]]|
+|**Títulos **|Guardián de la Guerrera Ascendente|
+|**Apodos **|[[OreSeur]], [[Gorglen]]|
+|**Grupo **|[[Preservadores]]🐱︎|
+|**Especie **|[[Kandra]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Lost Metal\|The Lost Metal]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*You are His Ruin. I am His Preservation.*”
-\-TenSoon to Waxillium Ladrian[1]
+>“*Tú eres su Ruina, yo soy su Conservación. *”
+>\- TenSoon a Waxillium Ladrian[1]
 
+**TenSoon** es un [[Kandra\|kandra]] de la Tercera Generación. Fue uno de los kandra más experimentados debido a la duración de su servicio sobre el terreno. Durante el [[Imperio Final]] poseía dos [[Bendición\|Bendiciones]], la Bendición de la Potencia[2] y la Bendición de la Presencia. Crió a [[MeLaan]].[3] Tras el [[Catacendro]] se le conoce como el **Guardián de la Guerrera Ascendente**.[4]
 
-**TenSoon** is a [[Kandra\|kandra]] of the Third Generation. He was one of the most experienced kandra due to the length of his field service. He held two [[Blessing\|Blessings]] during the [[Final Empire\|Final Empire]], the Blessing of Potency and the Blessing of Presence. He raised [[MeLaan\|MeLaan]]. He is known as the **Guardian of the Ascendant Warrior** after the [[Catacendre\|Catacendre]].
+## Apariencia y personalidad
 
+![[attachments/200px-TenSoon_by_Shayndlart.jpeg|]] 
 
-## Contents
+>“*Ya no se me da demasiado bien ser... humano. *”
+>\- TenSoon [5]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes & Abilities. [[#Attributes .26 Abilities]] 
-3 History. [[#History]] 
+TenSoon a menudo adquiere la forma de un sabueso.[6] Incluso cuando adquiere forma humana, TenSoon habla con una voz grave y áspera y suele gruñir a otros.[1][7][5] Tras el Catacendro, TenSoon ha perdido práctica hablando con otros.[8] También se mueve de manera más torpe en forma humana, y está más acostumbrado a tener cuerpos con cuatro patas.[7]
 
-3. [[#Early Life]] 
-3. [[#Pre Catacendre]] 
-3. [[#Post Catacendre]] 
+## Atributos y habilidades
 
+TenSoon es un kandra de la Tercera Generación. Como tal, no tiene un cuerpo fijo y puede adoptar la forma de alguien siempre que tenga sus huesos. TenSoon ha trabajado como espía e impostor durante todo un milenio y es capaz de hacerse pasar por alguien tan perfectamente que incluso sus amigos más cercanos son incapaces de notar la diferencia. Su capacidad de cambiar de forma no tiene parangón entre todos los kandra y puede cambiar de cuerpo en segundos.[1]. TenSoon fue creado con la [[Bendición de la Presencia]]. Más tarde obtuvo la [[Bendición de la Potencia]] de [[OreSeur]]. Se desconoce si sigue teniendo la [[Bendición de la Potencia]] después de la Ascensión Final.
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+## Historia
 
+![[attachments/300px-TenSoon's_Judgement_by_Marc_Mestre.jpg|Siendo juzgado por otros <<Kandra\|kandra>>]] 
 
-## Appearance and Personality
- 
-For more images, see [[TenSoon/Gallery\|/Gallery]].
->“*I don’t do … human very well anymore.*”
-\-TenSoon[5]
+### Vida temprana
 
+TenSoon nació en el siglo III del Imperio Final como parte de la 3ª generación.[9] TenSoon y los demás kandra intentaron vivir entre los humanos, pero éstos temían las habilidades que tenían los kandra y empezaron a cazarlos. Ante la amenaza de extinción, los kandra ofrecieron sus servicios al pueblo.[10] TenSoon estaba presente cuando se redactaron los primeros contratos de servicios.
 
-TenSoon often takes the form of a wolfhound. Even when taking a human form, TenSoon speaks in a gravelly, rough voice and tends to growl at others. Post Catacendre, TenSoon has fallen out of practice talking with others. He also moves more awkwardly in a human form, as he is more accustomed to having a four-legged body.
+### Pre Catacendro
 
-## Attributes & Abilities
-TenSoon is a kandra of the Third Generation. As such, he has no fixed body and can take on the form of someone as long as he has their bones. TenSoon has worked as a spy and imposter for a whole millennium and is able to impersonate somebody so perfectly that even their closest friends are unable to tell the difference. His ability to change forms is unmatched among all kandra, and he can change bodies within seconds. TenSoon was created with the [[Blessing of Presence\|Blessing of Presence]]. Later he gained the [[Blessing of Potency\|Blessing of Potency]] from [[OreSeur\|OreSeur]]. It’s unknown if he still has the [[Blessing of Potency\|Blessing of Potency]] after the Final Ascension.
+Cuando Elend Venture regresa de uno de los bailes ve a su padre, Straff Venture, en su despacho, hablando con TenSoon. En ese momento, TenSoon lleva el cuerpo de un sirviente de la casa Hasting.[11]
 
-## History
-  Getting judged by the other <<Kandra\|kandra>>
-### Early Life
-TenSoon was born in the third century of the Final Empire as a part of the Third Generation. TenSoon and the other Kandra tried to live among the humans, but the humans were afraid of the Kandra's abilities and began to hunt them. In the face of extinction, the Kandra offered their services to the people. TenSoon was present when the first service contracts were drawn up.
+Su [[Contrato\|contrato]] era con lord [[Straff Venture]],[11] y fue utilizado por [[Zane Venture]] para imitar a [[OreSeur]], el cómplice kandra de [[Vin]]. También tomó la Bendición de OreSeur, la Bendición de la Potencia, después de matarlo.[12] TenSoon conservó la posesión de los huesos de [[Kelsier]] tras la muerte de OreSeur. Llevó los huesos de un  sabueso mientras estaba a su «servicio», y llegó a gustarle.[13] Traicionó el Contrato al contarle a Vin los secretos de los kandra y al desobedecer a su maestro, Zane. Regresó a la [[Tierra Natal kandra]] y fue encarcelado con [[ChanGaar]] y juzgado por sus crímenes. Se rebeló y escapó para ayudar a Vin a cumplir las profecías del [[Profecías de Terris\|Héroe de las Eras]].
 
-### Pre Catacendre
-When Elend Venture returns from one of the balls, he sees his father, Straff Venture, in his office, speaking to TenSoon. At the time, TenSoon is wearing the body of a servant from House Hasting.
-His [[Contract\|Contract]] was with Lord [[Straff Venture\|Straff Venture]], and was used by [[Zane Venture\|Zane Venture]] to imitate [[OreSeur\|OreSeur]], [[Vin\|Vin's]] kandra accomplice. He also took OreSeur's Blessing, the Blessing of Potency, after killing him. TenSoon retained possession of [[Kelsier's bones\|Kelsier's bones]] after OreSeur's death. He wore the bones of a  whilst in Vin’s 'service', and came to like them. He betrayed the Contract by telling Vin the secrets of the kandra, and by disobeying his master, Zane. He returned to [[Kandra Homeland\|Kandra Homeland]] and was imprisoned with [[ChanGaar\|ChanGaar]] and tried for his crimes. He rebelled and escaped to help Vin fulfil the prophecies of the [[Hero of Ages\|Hero of Ages]]. 
-He encountered [[Sazed\|Sazed]] before this and shared some knowledge with him, who he saw as the "Announcer." He then took Sazed to the homeland of the Kandra.
-After failing to make it back to [[Luthadel\|Luthadel]] and despairing, he turned back around and returned to the [[Kandra Homeland\|Kandra Homeland]] in time to help free [[Sazed\|Sazed]] from the treachery of the Second Generation. After this he took the true body of a fifth generation guard and once again played the part of another kandra in order to fool [[KanPaar\|KanPaar]]. His ruse succeeded until [[Ruin\|Ruin]] took direct control of his body and began to choke [[Sazed\|Sazed]] to death. This then forced him to carry out the [[Resolution\|Resolution]] and remove his own blessings, thus turning back into a [[Mistwraith\|Mistwraith]]. He was later restored, though his memories surrounding the event had degrading due to being without his spikes for over an hour.
+Antes de ese evento se encontró con [[Sazed]], a quien veía como el "Anunciador", y le impartió algunos conocimientos. Luego llevó a Sazed hasta la patria de los kandra.
 
-### Post Catacendre
-His actions in the events of the Catacendre came to be known by the kandra as the "Remarked Duplicity." He is known among Kandra for being the best impersonator and for the speed at which he can change bones. TenSoon has degraded memories from the time right before his spikes were removed.
+Tras fracasar en su intento de volver a [[Luthadel]] y sumido en la desesperación, dio media vuelta y regresó a la [[Tierra Natal kandra]] a tiempo de ayudar a liberar a [[Sazed]] de la traición de la Segunda Generación. Después de esto, tomó el cuerpo verdadero de un guardia de la quinta generación y una vez más se hizo pasar por otro kandra para engañar a [[KanPaar]]. Su artimaña tuvo éxito hasta que [[Ruina]] tomó el control directo de su cuerpo y comenzó a asfixiar a [[Sazed]] hasta la muerte. Esto le obligó entonces a llevar a cabo la [[Resolución]] y eliminar sus propias bendiciones, convirtiéndose así de nuevo en un [[Espectro de la bruma\|espectro de la bruma]].[14] Fue restaurado más tarde, aunque sus recuerdos respecto a esos eventos estaban deteriorados debido a haber estado sin sus bendiciones durante más de una hora.[8]
 
-  <<Soonie pup\|Soonie pups>>
-[[Waxillium Ladrian\|Waxillium Ladrian]] met TenSoon who was imitating Captain [[Brettin\|Brettin]] after the arrest of [[Miles Dagouter\|Miles Dagouter]]. Brettin was killed in an unrelated matter, so [[Harmony\|Harmony]] had TenSoon impersonate him. TenSoon did not have the opportunity to observe Brettin prior to his death, and so it was an imperfect impersonation. Those who knew Brettin could detect something off about him. TenSoon used Brettin's bones to submit a backdated request to the Senate for a citywide deputized forbearance for Wax. This freed Wax from any charges incurred during his investigation of the [[Vanishers\|Vanishers]], as well as granted him powers of investigation and arrest. He informed Wax of this action after Wax and Marasi's final confrontation with Miles. Brettin, still being impersonated by TenSoon, retired after Miles' execution, and presumably his bones were laid to rest.
-During the hunt for [[Paalm\|Paalm]] he met Wax to guide him to the Kandra Homeland in an attempt to find more information on Bleeder. He first appeared in the form of a very large wolfhound and changed into a human form, then back to the wolfhound. Wax observed him change bones in mere seconds. He helped Wax escape from [[Chimera\|chimeras]] through the remnants of the [[Pits of Hathsin\|Pits of Hathsin]].
-Slightly prior to and during the events of the attack on [[Elendel\|Elendel]] by the [[Set\|Set]] via the [[Pewternaut\|Pewternaut]] A16, TenSoon is revealed by [[Steris\|Steris]] to be imitating Constable [[Gorglen\|Gorglen]]. He acts as an intermediary between the Southern Scadrians and members of Elendel council during this time, making the decision to fetch the [[Bands of Mourning\|Bands of Mourning]] in an effort to try and stop the bomb that threatens Elendel. TenSoon stayed with Governor [[Varlance\|Varlance]] and Steris as they worked to evacuate the Elendel harbor and city, even when the Senators and Vice-Governor [[Adawathwyn\|Adawathwyn]] fled.
+### Post-Catacendro
 
-## Trivia
-TenSoon's wolfhound form is that of a large, wolf-like dog -- not an Irish Wolfhound.
+Sus acciones durante los sucesos del Catacendro llegaron a ser conocidas por los kandra como la "Insigne Duplicidad". [15] Es conocido entre los kandra por ser el mejor suplantador y por la rapidez con la que puede cambiar de huesos. Los recuerdos de TenSoon de la época justo antes de que le quitaran los clavos se han visto degradados.[8]
 
+![[attachments/250px-Soonie_pups.jpg|<<Cachorrito Soonie\|Cachorritos Soonie>>]] 
+[[Waxillium Ladrian]] conoció a TenSoon, que imitaba al capitán [[Brettin]], tras la detención de [[Miles Dagouter]]. Brettin fue asesinado en un asunto no relacionado, así que [[Armonía]] hizo que TenSoon se hiciera pasar por él.[16] TenSoon no tuvo la oportunidad de observalo antes de su muerte, por lo que fue una suplantación imperfecta. Los que conocían a Brettin pudieron detectar algo raro en él. TenSoon utilizó los huesos de Brettin para presentar una solicitud al Senado de una indulgencia para Wax en toda la ciudad, pero con la fecha retrasada.[17] Esto liberó a Wax de cualquier cargo en el que hubiera incurrido durante su investigación de los [[Desvanecedores]], además de otorgarle poderes de investigación y arresto. Informó a Wax de esta acción tras el enfrentamiento final de Wax y Marasi con Miles. Brettin, aún suplantado por TenSoon, se retiró tras la ejecución de Miles,[18] y presumiblemente sus huesos fueron enterrados.
 
-https://coppermind.net/wiki/TenSoon
+Durante la caza de [[Paalm]] se encontró con Wax para que le guiara a la Tierra Natal kandra en un intento de encontrar más información sobre Sangradora. Primero apareció en forma de sabueso muy grande y cambió a una forma humana, y luego volvió a convertirse en sabueso. Wax observó cómo cambiaba de huesos en cuestión de segundos. Ayudó a Wax a escapar de las [[Quimera\|quimeras]] a través de los restos de los [[Pozos de Hathsin]].[1]
+
+Un poco antes y durante los acontecimientos del ataque a [[Elendel]] por [[El Grupo\|el Grupo]] a través del [[Peltrenauta]] A16, TenSoon es revelado por [[Steris]] como imitador del agente [[Gorglen]].[7] Actúa como intermediario entre los scadrianos del sur y los miembros del consejo de Elendel durante este tiempo, tomando la decisión de ir a buscar los [[Brazales de Duelo (in-world)\|Brazales de Duelo]] en un esfuerzo por tratar de detener la bomba que amenaza a Elendel.[19] TenSoon permaneció con el gobernador [[Varlance]] y Steris mientras trabajaban para evacuar el puerto y la ciudad de Elendel, incluso cuando los senadores y el vicegobernador [[Adawathwyn]] huyeron.[5]
+
+## Curiosidades
+
+- La forma de sabueso de TenSoon es la de un perro grande, parecido a un lobo, no un lobero irlandés.[20]

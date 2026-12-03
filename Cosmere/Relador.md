@@ -1,26 +1,26 @@
-|**Relador**|
+---
+url: "https://es.coppermind.net/wiki/Relador"
+---
+|**Relador **||
 |-|-|
-|**Died**|Before the [[Recreance\|Recreance]]|
-|**Abilities**|[[Order of Windrunners\|Windrunner]], [[Shardbearer\|Shardbearer]]|
-|**Bonded With**|[[Sylphrena\|Sylphrena]]|
-|**Groups**|[[Knight Radiant\|Knight Radiant]] |
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|Antes de la [[Traición]]|
+|**Capacidades **|[[Orden de los Corredores del Viento\|Corredor del Viento]], [[Portador de esquirlada]]|
+|**Vinculado con **|[[Sylphrena]]|
+|**Grupo **|[[Caballero Radiante]] ([[Orden de los Corredores del Viento\|Corredores del Viento]])|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*I’ve ... been remembering what it was like when Relador, my old knight, died. How it made me sleep for so many years, straight through the Recreance. I keep wondering, will that happen to me again?*”
-\-Sylphrena to Kaladin[1]
+>“*He estado… recordando cómo fue cuando murió Relador, mi antiguo caballero. Cómo me hizo dormir tantos años, durante toda la Traición. No dejo de preguntarme si volverá a pasarme. *”
+>\- Sylphrena a Kaladin[1]
 
+**Relador** fue el [[Orden de los Corredores del Viento\|Corredor del Viento]] [[Vínculo Nahel\|vinculado]] a [[Sylphrena]] antes de la [[Traición]].[1]
 
-**Relador** is the [[Order of Windrunners\|Windrunner]] that was [[Nahel bond\|bonded]] to [[Sylphrena\|Sylphrena]] before the [[Recreance\|Recreance]].
+## Historia
 
-## History
-Relador was a kindly, elderly man. Syl bonded him soon after she was "born" as one of the first [[Honorspren\|honorspren]] created by the [[Stormfather\|Stormfather]]. Due to his advanced age, Syl believed that he should not have been fighting in the [[Desolation\|Desolations]], and he was indeed killed in his first battle. Upon his death, his bond with Syl was broken and she experienced significant trauma, including pain and memory loss. Because of her relative youth, she was not able to weather the loss of her knight; she instead felt so alone that she lost herself and began to drift until she went to "sleep".
+Relador era un anciano bondadoso. Syl se vinculó a él poco después de «nacer» como una de las primeras [[Honorspren\|honorspren]] creadas por el [[Padre Tormenta]].[2] Debido a su avanzada edad, Syl creía que no debería haber estado luchando en las [[Desolación\|Desolaciones]], y de hecho fue asesinado en su primera batalla.[3][1] A su muerte, su vínculo con Syl se rompió y ella experimentó un trauma significativo, incluyendo dolor y pérdida de memoria.[3] Debido a su relativa juventud, no fue capaz de sobrellevar la pérdida de su caballero; en cambio, se sintió tan sola que se perdió y empezó a ir a la deriva hasta que se quedó «dormida».[2][1]
 
-## Legacy
-Due to Relador's death, Syl was not bonded when the other [[Knights Radiant\|knights]] and [[Spren\|spren]] soon decided to break their bonds. She was therefore the only [[Honorspren\|honorspren]] who did not become a [[Deadeye\|deadeye]] on the Day of Recreance. Her slumber lasted around one thousand years, until she was found by the [[Stormfather\|Stormfather]].
-Although Syl actively tried to forget the pain of losing Relador, her bond with [[Kaladin\|Kaladin]] helped restore her memories, and she was able to recall bits and pieces of her former knight, including being with him in [[Urithiru\|Urithiru]]. She realized that she could draw on her difficult experience to try and help Kaladin with his depression.
+## Legado
 
+Debido a la muerte de Relador, Syl no estaba vinculada cuando los otros [[Caballeros Radiantes\|caballeros]] y [[Spren\|spren]] decidieron romper sus vínculos al poco tiempo. Por lo tanto, fue la única [[Honorspren\|honorspren]] que no se convirtió en [[Ojomuerto\|ojomuerta]] en el Día de la Traición.[4] Su letargo duró unos mil años, hasta que fue encontrada por el [[Padre Tormenta]].[2]
 
-
-https://coppermind.net/wiki/Relador
+Aunque Syl intentó activamente olvidar el dolor de perder a Relador, su vínculo con [[Kaladin]] la ayudó a recuperar la memoria,[5] y fue capaz de recordar fragmentos de su antiguo caballero, incluyendo haber estado con él en [[Urithiru]].[3] Se dio cuenta de que podía aprovechar su dura experiencia para intentar ayudar a Kaladin con su depresión.[3]

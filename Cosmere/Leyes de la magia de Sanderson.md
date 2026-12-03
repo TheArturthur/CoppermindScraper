@@ -1,77 +1,58 @@
-[[Brandon\|Brandon]] has so far written three articles pertaining to the usage of magic in writing. They aren't hard rules, but rather guidelines Brandon uses when writing. They can also be used for writing in general, not just for magic systems.
+---
+url: "https://es.coppermind.net/wiki/Leyes_de_la_magia_de_Sanderson"
+---
+[[Brandon]] ha escrito hasta ahora tres artículos relacionados con el uso de la magia en la escritura. No son reglas estrictas, sino más bien directrices que Brandon utiliza al escribir. También pueden aplicarse a la escritura en general, no solo para sistemas de magia.[1][2][3]
 
-## Sumario
+## Primera ley de Sanderson
 
-1 Sanderson's First Law. [[#Sanderson.27s First Law]] 
-2 Sanderson's Second Law. [[#Sanderson.27s Second Law]] 
+Si los personajes (especialmente los personajes con punto de vista) resuelven un problema mediante el uso de la magia, se debe hacer que el lector comprenda cómo funciona dicha magia. De lo contrario, la magia puede constituir un *deus ex machina*.
 
-2. [[#Limitations]] 
-2. [[#Weaknesses and costs]] 
+Idealmente, la magia se explica al lector antes de que se use para resolver un conflicto. Al igual que una espada o una gran suma de dinero, la magia es una herramienta útil. Comprender las herramientas que tiene un personaje a su disposición ayuda al lector a entender sus acciones. Esto evita preguntas como «¿De dónde sacó eso?» o «¿Cómo lo hizo?».
 
+La «magia misteriosa» (también llamada «magia blanda»), aquella que no tiene reglas claramente definidas, no debería resolver problemas en el género de fantasía, aunque sí puede *crearlos*. La magia blanda suele utilizarse en obras de fantasía para generar una sensación de asombro y maravilla, y su funcionamiento no lo conocen ni el lector ni la mayoría de los personajes. Brandon ha dicho que el uso de la magia en las obras de J.R.R. Tolkien y George R.R. Martin es un buen ejemplo de sistemas de magia blanda.
 
-3 Sanderson's Third Law. [[#Sanderson.27s Third Law]] 
+La «magia dura», por el contrario, tiene reglas explícitas descritas por el autor, lo que permite al lector comprender cómo funciona la magia y evita la sensación de que «todo se soluciona mágicamente». En su lugar, es el ingenio y la experiencia de los personajes lo que resuelve los problemas. Esto convierte la magia en una herramienta que puede usarse para resolver conflictos y enriquecer la historia. Según Brandon, L.E. Modesitt Jr. y Melanie Rawn escriben de esta manera.
 
-3. [[#Extrapolation]] 
-3. [[#Interconnection]] 
-3. [[#Streamlining]] 
+El punto intermedio es una situación en la que el lector conoce algunos de los límites y posibilidades de la magia, pero no entiende del todo su funcionamiento. Brandon ha citado la magia de la saga Harry Potter de J.K. Rowling como un excelente ejemplo.
 
+## Segunda ley de Sanderson
 
-4 Sanderson's Zeroth Law. [[#Sanderson.27s Zeroth Law]] 
-5 Notes. [[#Notes]] 
+Las limitaciones de un sistema de magia son más interesantes que sus capacidades. Lo que la magia *no puede* hacer es más interesante que lo que *sí puede*.
 
+### Limitaciones
 
-## 
+Las grandes limitaciones en los sistemas de magia cumplen múltiples funciones; por ejemplo, generan conflicto. Obligan a los personajes a esforzarse por alcanzar sus objetivos y, si el sistema mágico está limitado, tanto el escritor como los personajes tendrán que ser más ingeniosos. Sanderson pone como ejemplo su propio sistema de acero y hierro alománticos: permiten una forma de telequinesis, pero con algunas restricciones. Los personajes solo pueden empujar o atraer objetos en línea recta hacia o desde sí mismos, y los objetos deben estar hechos de metal. Esto obliga a los personajes a esforzarse más y fomenta una mejor escritura.
 
-If characters (especially viewpoint characters) solve a problem by use of magic, the reader should be made to understand how that magic works. Otherwise, the magic can constitute a *deus ex machina*.
-Ideally, the magic is explained to the reader before it is used to resolve a conflict. Much like a sword or a large sum of money, magic is a useful tool. Understanding the tools available to a character helps the reader understand the character's actions. It avoids questions like, "Where did he get that?" or "How did he do that?"
-"Mysterious magic" (or "soft magic"), which has no clearly defined rules, should, in genre fantasy, not solve problems, although it may *create* them. Soft magic in genre fantasy is usually used to create a sense of awe and wonder, and the workings of it aren't known to the reader and most characters. Brandon has said that J.R.R. Tolkien and George R.R Martin's use of magic is a good example of a soft magic system.
-"Hard magic" on the other hand has rules explicitly described by the author, meaning that the reader can understand the magic so that solving problems with it doesn't seem to "mystically make everything better". Instead, it's the characters' wit and experience that solves the problems. This makes magic a tool which can be used to solve problems and enhance the story. L.E. Modesitt Jr. and Melanie Rawn, according to Brandon, write in this way.
-The middle ground is a situation where the reader knows some of the limits and possibilities of the magic but doesn't understand its workings. Brandon has cited the magic in J.K. Rowling's Harry Potter series as a great example.
+Un sistema de magia excelente también genera tensión, ya que el desenlace no es obvio y la escena resulta mucho más dramática. Por ejemplo, ver a Superman pelear contra un enemigo cualquiera no genera mucha tensión. Pero, si ese enemigo tiene criptonita, la tensión aumenta significativamente.
 
-## 
+También pueden aportar profundidad tanto a los personajes como al sistema en sí. Por ejemplo, un personaje cuyo poder es volar, pero con una limitación: solo puede volar cuando está feliz. Su estado de ánimo y su capacidad de volar ahora están relacionados directamente con la trama.
 
-The limitations of a magic system are more interesting than its capabilities. What the magic *can't* do is more interesting than what it *can*.
+Las limitaciones sobre lo que la magia puede hacer pueden ser simples: que no funcione cuando se está cansado, que solo pueda usarse bajo la luz del sol; pero las más complejas suelen ser más interesantes. Sanderson nos da un ejemplo con *Las crónicas de Belgarath* de David Eddings: la Voluntad y la Palabra. Es una magia casi ilimitada, con poder prácticamente infinito. Puedes crear casi cualquier cosa, pero no puedes deshacer o destruir. Esta limitación define el sistema de magia en su totalidad y revela al lector algo esencial sobre la propia naturaleza de la magia.
 
-### Limitations
-Great limitations on magic systems will do many things, they will for example create struggle. It'll make characters work for their goals and if the magic system is limited it’ll make the writer and the character have to be more clever. Sanderson offers his own Allomantic Steel and Iron as examples of this: They allow you telekinesis with a few limitations, the characters can only push or pull directly away or toward themselves and the objects must be made of metal. This forces characters to work harder and encourages better writing.
-An excellent magic system will also create tension, as the outcome is not obvious and makes the whole scene appear more dramatic. For example: Superman fighting an enemy is not very tense. But Superman fighting an enemy with Kryptonite is a lot more tense.
-It can also create depth in the characters and the system alike. For example: A character whose power is flight. But impose a limitation where she can only fly when she is happy. Her mood and ability to fly are both now directly tied into the plot.
-Limitations on what the magic can do can be simple - can't use when too tired, can only be used in the sunlight- but more complex ones are more interesting. Sanderson gives us an example from David Eddings' The Belgariad: the "Will and the Word". A nearly limitless magic with nigh infinite power. You can make just about anything but cannot unmake or destroy. This limitation shapes the magic as a whole and tells the reader something of the magic's very nature.
+### Debilidades y costes
 
-### Weaknesses and costs
-Weaknesses and costs alike make a magic system more interesting. Weaknesses are generally harder to keep sensible and the kryptonite example has become a staple of easy storytelling. Brandon encourages writers to make up more interesting weaknesses than "Lose powers if x". Costs on the other hand are a great way of limiting a character and the use of the magic. In [[The Wheel of Time\|the Wheel of Time]] series the cost is that the users of the magic will slowly go insane. Although the metals in [[Allomancy\|Mistborn]] and the Stormlight in [[The Stormlight Archive\|The Stormlight Archive]] may sound like costs, they are actually limitations. Metals and Stormlight aren’t crucial to the characters or the plot outside of magic, and thus only limit the abilities of the user.
+Las debilidades y los costes hacen que un sistema de magia sea más interesante. Las debilidades suelen ser más difíciles de mantener de forma coherente, y el ejemplo de la criptonita se ha vuelto un recurso fácil y predecible en la narrativa. Brandon anima a los escritores a inventar debilidades más interesantes que simplemente «pérdida de poderes si ocurre X». Los costes, en cambio, son una excelente forma de limitar tanto al personaje como el uso de la magia. En [[La Rueda del Tiempo]] el coste es que los usuarios de la magia pierdan la cordura lentamente. Aunque los metales en [[Alomancia\|Mistborn]] y la luz tormentosa en [[El archivo de las tormentas]] puedan parecer costes, en realidad son limitaciones. Los metales y la luz tormentosa no son cruciales para los personajes ni para la trama fuera del uso mágico; por lo tanto, solo limitan las habilidades del usuario.
 
-## 
+## Tercera ley de Sanderson
 
-"A brilliant magic system for a book is less often one with a thousand different powers and abilities -- and is more often a magic system with relatively few powers that the author has considered in depth."
+«Un sistema de magia brillante para un libro no suele ser aquel que tiene mil poderes y habilidades diferentes, sino que suele ser un sistema con relativamente pocos poderes que el autor ha analizado en profundidad».
 
-### Extrapolation
-It is important to consider the effects that a magic will have on a world. If for example your magic can create food out of thin air, what will that cause, what will happen? How will it affect trade, politics, warfare, education and social norms? Asking these questions and working out what effects your magic system will add depth to your world.
+### Extrapolación
 
-### Interconnection
-Another important point is to be interconnected. Try to make the powers of a character seem like a coherent whole rather than separate abilities. In *Mistborn*, for example, magics were designed to be what thieves would want and then the powers named accordingly. Tying your powers together thematically is an important part of worldbuilding and expands the world, rather than adding to it.
+Es importante considerar los efectos que tendrá la magia en un mundo. Si, por ejemplo, tu sistema de magia puede crear comida de la nada, ¿qué provocará eso?, ¿qué sucederá? ¿Cómo afectará al comercio, la política, la guerra, la educación y las normas sociales? Hacerse estas preguntas y determinar qué efectos tiene tu sistema de magia añadirá profundidad a tu mundo.
 
-### Streamlining
-Streamlining is also important in any magic system. Combining pre-existing magics and powers is often better than adding new ones. A different culture reacting to a magic entirely differently than what has been shown so far, is often better than a culture with its own unrelated magic system. For example: a simple heat-generating magic may be used by different cultures in very different ways. A warlike culture might use it for assault or for forging weapons, a peaceful one for heating and preparing food, for merchants for making products, nomads for powering transportation and so on.
-Remember, however, not to streamline too far as that will make the single culture or character seem too packed and might decrease their plausibility.
+### Interconexión
 
-## Sanderson's Zeroth Law
+Otro punto importante es la interconexión. Intenta que los poderes de un personaje parezcan un todo coherente en lugar de habilidades separadas. En *[[Mistborn]]*, por ejemplo, las magias se diseñaron pensando en lo que querrían los ladrones y los poderes se nombraron en consecuencia. Vincular los poderes temáticamente es una parte importante de la construcción de mundos y expande el mundo en lugar de limitarse a añadir elementos.
 
-Brandon has, in his online lectures, described his ultimate rule as that of making magic "awesome" (in the colloquial sense), and further implied that said "awesomeness" takes precedence over exact obedience to the other three laws. This rule is primarily to be understood in the sense of beginning with an interesting (i.e. "awesome") idea, and building the magic system or fantastical technology upon said idea from there, rather than to simply disregarding the previously mentioned laws - rather, those laws should bend to the "awesomeness" of the idea, and not take priority over it, thus keeping the idea behind the magic system "awesome".
-The naming of this law is a reference to Isaac Asimov's Zeroth Law of his Three Laws of Robotics.
+### Simplificación
 
-## Notes
+La simplificación también es importante en cualquier sistema de magia. Combinar magias y poderes preexistentes suele ser mejor que añadir otros nuevos. Que una cultura diferente reaccione a una magia de forma totalmente distinta a lo mostrado hasta ahora suele ser mejor que una cultura con su propio sistema de magia no relacionado. Por ejemplo: un sistema de magia sencillo que genere calor puede ser utilizado por diferentes culturas de formas muy distintas: Una cultura belicosa podría usarlo para el asalto o para forjar armas, una pacífica para calentar y preparar comida, los mercaderes para fabricar productos, los nómadas para alimentar el transporte y demás, etc.
 
-A este meta-artículo todavía le falta información. Por favor, ayuda a The Coppermind .
-|**Mundo Real**|
-|-|-|
-|**[[Dragonsteel Entertainment\|Dragonsteel Entertainment]]**|[[Brandon Sanderson\|Brandon Sanderson]] · [[Emily Sanderson\|Emily Sanderson]] · [[Peter Ahlstrom\|Peter Ahlstrom]] · [[Isaac Stewart\|Isaac Stewart]] · [[Kara Stewart\|Kara Stewart]] · [[Ben McSweeney\|Ben McSweeney]] · [[Karen Ahlstrom\|Karen Ahlstrom]] · [[Adam Horne\|Adam Horne]]|
-|**Industria Editorial**|[[Joshua Bilmes\|Joshua Bilmes]] · [[Moshe Feder\|Moshe Feder]] · [[Irene Gallo\|Irene Gallo]]|
-|**Artistas de portadas de EEUU**|Jon Foster · Chris McGrath · Michael Whelan · Scott Brundage · Miranda Meeks · Sam Weber · Charlie Bowater · Jahbulani Ori · Alex Allen · Marc Tauss · Kevin Keele · Danny Schlitz · Matt Taylor |
-|**Artista de portadas internacionales**|Sam Green · Dominik Broniek · Alain Brion · Federico Musetti · Jian Guo · Marc Simonetti · Sergey Shikin · Jan Patrik Krasny · Marina Vidal · Péter Kovács · Julia Lloyd · Yasen Stoilov|
-|**Artistas de imágenes internas**|Dan dos Santos · Shawn Boyles · Greg Call · Hayley Lazo · Steve Argyle · Howard Lyon · Aliya Chen|
-|**Otros**|[[17thshard.com\|17th Shard]] · [[Arcanum\|Arcanum]] · [[Theoryland Interview Database\|Theoryland Interview Database]] · [[RAFO\|RAFO]] · |
+Recuerda, no obstante, no simplificar demasiado, ya que eso hará que esa única cultura o personaje parezca demasiado cargado y podría disminuir su verosimilitud.
 
+## Ley Cero de Sanderson
 
+Brandon ha descrito, en sus lecciones en línea, su regla definitiva como la de hacer que la magia sea «genial» (en el sentido coloquial), e implicó además que dicha «genialidad» tiene precedencia sobre la obediencia exacta de las otras tres leyes.[2] Esta regla debe entenderse primordialmente en el sentido de comenzar con una idea interesante (es decir, «genial») y construir el sistema de magia o la tecnología fantástica sobre dicha idea a partir de ahí, en lugar de simplemente ignorar las leyes mencionadas anteriormente; más bien, esas leyes deben doblegarse ante la «genialidad» de la idea y no tener prioridad sobre ella, manteniendo así la idea tras el sistema de magia como algo «genial».[4]
 
-https://es.coppermind.net/wiki/Leyes_de_la_magia_de_Sanderson
+El nombre de esta ley es una referencia a la Ley Cero de las Tres Leyes de la Robótica de Isaac Asimov.

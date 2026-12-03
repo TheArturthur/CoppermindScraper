@@ -1,175 +1,188 @@
-|**Terris**|
+---
+url: "https://es.coppermind.net/wiki/Terris"
+aliases:
+  - "De Terris"
+  - "Montañas de Terris"
+  - "Terrisano"
+---
+|**Terris **||
 |-|-|
-||
-|**Ethnicity**|Terris|
-|**Capital**|[[Tathingdwen\|Tathingdwen]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-House_War_-_Terris_Steward.png]]||
+|**Etnia **|Terris|
+|**Capital **|[[Tathingdwen]]|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[The Lost Metal\|The Lost Metal]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Terris** is a state of [[Scadrial\|Scadrial]] populated by [[Feruchemy\|Feruchemists]] before the Ascension of the [[Lord Ruler\|Lord Ruler]], and the term for the ethnic group that once inhabited it.
+**Terris** es un estado de [[Scadrial]] poblado por [[Feruquímico\|feruquímicos]] antes de la ascensión del [[Lord Legislador\|lord Legislador]], y el término de la etnia que lo habitó en su día.[1]
 
-## Contents
+## Etimología
 
-1 Etymology. [[#Etymology]] 
-2 History. [[#History]] 
+Terris parece derivar del verbo en infinitivo *Terr* que significa *Conservar*, que también es el nombre antiguo de Conservación,[2] haciendo referencia a su veneración por Conservación y la importancia de ésta para su cultura.
 
-2. [[#Classical Scadrial]] 
-2. [[#Final Empire]] 
-2. [[#After the Collapse]] 
-2. [[#Genocide]] 
-2. [[#Post-Catacendre]] 
+## Historia
 
+El pueblo de Terris tiene una larga y variada historia que abarca múltiples eras de Scadrial. Sus antepasados fueron creados por [[Ruina]] y [[Conservación]] en algún momento después de la creación de Scadrial, que vinieron a poblar el planeta.[3][4] Sin embargo, no se sabe con exactitud cuándo se produjo la etnogénesis terrisana, pero se sabe que ya eran un grupo establecido desde hacía tiempo en la época de la Ascensión del lord Legislador.
 
-3 People. [[#People]] 
-4 Culture. [[#Culture]] 
+### Scadrial Clásico
 
-4. [[#Clothing]] 
+Durante el final de la Era Clásica de Scadrial, el pueblo terrisano vivía en las montañas de Terris y estaba sujeto a la opresión de muchos estados y pueblos diferentes, incluyendo [[Khlennium]]. Esto ha inculcado un odio hacia la gente de estos estados, particularmente entre la generación más joven, que cree que su pueblo fue convertido en esclavo de poderes extranjeros.[5][6][7] Sin embargo, la cultura khlenni aún influía en la cultura terrisana, y algunos comerciaban con Khlennium y adoptaron su modo de vestir.[7]
 
-4. [[#Jewelry]] 
+Obtuvieron la feruquimia al menos doscientos años antes de la Ascensión del lord Legislador, aunque posiblemente la poseyeron durante mucho más tiempo.[8]
 
+Cuando [[Alendi]] llegó a Terris para impedir que [[La Profundidad\|la Profundidad]] consumiera el mundo, lo llevaron a las regiones montañosas para buscar el [[Pozo de la Ascensión]].[9] Cuando llegaron, [[Rashek]] traicionó y mató a Alendi y tomó el poder del Pozo para sí mismo.[10] Tras darse cuenta de que su Ascensión había arruinado el mundo, se erigió como protector de la humanidad, iniciando la época del [[Imperio Final]].*[Falta cita]*
 
-4. [[#Language]] 
-4. [[#Religion]] 
+### Imperio Final
 
-4. [[#Post-Catacendre Religion]] 
+En el Imperio Final, la población terrisana restante fue sometida a una intensa opresión por parte del estado. Fueron criados selectivamente para reducir sus habilidades feruquímicas. Muchos fueron castrados para evitar que tuvieran hijos. Una parte de la población de eunucos era formada y empleada como mayordomos. Oocupaban un lugar inusual en el imperio final, y se les daba el título de 'Vaht'.[11]
 
+Los terrisanos intentaron conservar su cultura a pesar de la opresión, y preservar la memoria de las culturas y religiones que fueron destruidas por Rashek en sus conquistas y esfuerzos de asimilación.
 
-4. [[#Feruchemy]] 
-4. [[#Food]] 
-4. [[#Terris Fundamentalists]] 
+### Después del Colapso
 
+Tras la caída del [[Lord Legislador\|lord Legislador]], el [[Sínodo]] se reveló y comenzó a conducir a su pueblo de vuelta a las costumbres anteriores al Imperio Final.[12] Los terrisanos juraron que nunca aceptarían otro amo ni serían ciudadanos de otro imperio, permitiéndose el autogobierno. Esto se debió en gran parte a los recuerdos de la opresión que sufrieron bajo el Imperio Final y a los programas de cría a los que se sometió a su pueblo, que les hicieron poco dignos de confianza frente a potencias externas.[13] Debido a esto, muchos terrisanos rechazaron el Nuevo Imperio, al no confiar en que les permitiera autonomía y libertad frente a la opresión.[13]
 
-5 Steward and breeding programs. [[#Steward and breeding programs]] 
+### Genocidio
 
-5. [[#Steward program]] 
-5. [[#Breeding program]] 
-
-
-6 Settlements. [[#Settlements]] 
-7 Notable People. [[#Notable People]] 
-8 Notes. [[#Notes]] 
-
-
-## Etymology
-Terris appears to be derived from the Terris infinitive verb *Terr* meaning *To Preserve*, which is also the ancient name for Preservation, referencing their veneration of Preservation and the importance of it to their culture.
-
-## History
-The Terris people have a long and varied history reaching across multiple eras of Scadrial. Their ancestors were created by [[Ruin\|Ruin]] and [[Preservation\|Preservation]] at some point after the creation of Scadrial, who came to populate the planet. It is not known exactly when Terris ethnogenesis occurred, however, but they are known to be a long established group by the time of the Lord Ruler's Ascension. 
-
-### Classical Scadrial
-During the late Classical Era of Scadrial, the Terris people lived in the Terris mountains and were subject to oppression by many different states and peoples, including [[Khlennium\|Khlennium]]. This has instilled a hatred for the people of these states, particularly among the younger generation, who believe their people were made like slaves to foreign powers. However, Khlenni culture still influenced Terris culture, and some Terris people traded with Khlennium and took on Khlenni fashion.
-They gained Feruchemy at least two hundred years before the Ascension of the Lord Ruler, though they possibly possessed it for far longer.
-When [[Alendi\|Alendi]] came to Terris to stop the [[Deepness\|Deepness]] from consuming the world, they took him up into the mountainous regions to seek the [[Well of Ascension\|Well of Ascension]]. When they arrived, [[Rashek\|Rashek]] betrayed and killed Alendi and took the power of the Well for himself. After realizing that his Ascension had ruined the world, he set himself up as the protector of humanity, beginning the time of the [[Final Empire\|Final Empire]].
-
-### Final Empire
-In the Final Empire, the remaining Terris population became subject to intense oppression by the state. It is unclear how they fared during the Empire’s early history, but during the sixth century [[Final Empire\|FE]] the [[Steel Ministry\|Steel Ministry]] proposed the steward program as a means of population control. After that, the Canton of Inquisition ruled the Terris Dominance, overseeing the genealogies, the breeding program, and the steward program. The Terris were selectively bred to reduce the Feruchemical abilities. Many being emasculated for the purposes of preventing them from having children. A portion of the eunuch population was trained and employed as stewards. Stewards held an unusual place in the final empire, and were given the title 'Vaht'.
-The Keepers, an organisation of Feruchemists who worked to preserve knowledge, were founded during the third century [[Final Empire\|FE]]. The Keepers and their ruling council, the Synod, clandestinely ruled the Terris people, directing them to be patient and resilient. Some Terris were frustrated that their hidden leaders focused on maintaining their conquered state.
-
-### After the Collapse
-After the fall of the [[Lord Ruler\|Lord Ruler]], the Canton of Inquisition attempted to set itself up as the government. However, the Synod emerged from hiding and took their place as the leaders of the Terris people. Unprepared for this stolid resistance from the Terris people, the fledgling Ministry government collapsed, and many obligators left the dominance looking for the Inquisitors, who had left after the Collapse. Over the following year, the Synod governed, the Keepers taught openly, and the breeding and steward programs were abolished. The Terris people swore they would never take another master or be citizens of another empire, allowing themselves to engage in self-rule. This was largely motivated by the memories of oppression under the Final Empire, and the breeding programs their people were put through, making them untrustworthy towards external powers. Due to this, many Terris people rejected the New Empire, not trusting it to allow them autonomy and freedom from oppression.
-
-### Genocide
-After [[Ruin\|Ruin]] was released, he took control of the [[Steel Inquisitors\|Steel Inquisitors]] and the [[Koloss\|Koloss]]. He sent some Inquisitors, along with an army of koloss to the newly free Terris and slaughtered the Feruchemists. Nearly a quarter of all Terris were killed, and the remaining people fled the mountains and headed towards the central dominance, away from the deadly mists and looking for [[Tindwyl\|Tindwyl]], the last known member of the Synod. They settled at the Pits of Hathsin.
+Después de que [[Ruina]] fuera liberado, tomó el control de los [[Inquisidores de acero\|inquisidores de acero]] y de los [[Koloss\|koloss]]. Envió a algunos inquisidores a la recién liberada Terris y masacró a los feruquímicos.[14][13] Los que quedaron huyeron de las montañas y se dirigieron hacia el Dominio Central, lejos de las brumas mortales, y se asentaron en los Pozos de Hathsin.
 
 ### Post-Catacendre
-Around one-fifth of the [[Originators\|Originators]], those who survived the war against Ruin and the Catacendre, were Terris. Many of the Originators taught their children the Terris language, and over time the language was revived from its dead state.
-With the Lord Ruler's Terris breeding program and laws against intermarriage ended, the Terris were no longer an entirely isolated population in post-[[Catacendre\|Catacendre]] Scadrial. Feruchemical and Allomantic genes combined to allow for [[Twinborn\|Twinborn]] who have both [[Allomancy\|Allomancy]] and Feruchemy. 
-While many Terris fully integrated into Basin culture and society, some Terris still maintained an endogamous culture of their own distinct from the majority of the society of the Basin. Most major cities in the Basin have their own Terris enclaves, such as [[The Village\|The Village]] in Elendel. A Terris Synod existed in the Village; this Synod had no official control over other Terris enclaves, and would claim to have more authority than it actually possessed. Due to their endogamy, mixed race people remained rare, despite the legalization of such relationships.
-They came to be desirable on staff, and especially amongst political cabinets. This is due to the fact that many people believe that it looks good for them to have diversity in their staff, using them for public image alone. Some Terris people have pointed out how this is merely using them as a medal.
 
-## People
-The Terris people are recognized for their darker skin, but it doesn't tend as dark as one would find on [[Roshar\|Roshar]] or [[Taldain\|Taldain]]. Their characterization as being dark-skinned is not accurate, as they vary wildly between shades and tones. They have more diversity in skin tone than those of [[Central Dominance\|Central Dominance]] heritage. Due to these factors, it is difficult to tell a Terris person by their skin tone alone. However, in the Post-Catacendre era, due to a mixture of their endogamy, and the fact that most dark skinned people who survived the Catacendre were Terris, they became more associated with darker skin.
-Their hair is usually black or auburn.
-They are also, notably, a rather tall people. Terris people often have a willowy build. Ancient paintings, during the post-Catacendre era, show Terris people with exaggerated elongated features. Some Terris women wear their hair in a braid, and some men keep their head shaved.
-[[Feruchemy\|Feruchemy]] is passed down through Terris bloodlines. 
+Alrededor de una quinta parte de los [[Originadores]], los que sobrevivieron a la guerra contra Ruina y Catacendro, eran terrisanos.[15] Muchos enseñaron a sus hijos la lengua terrisaba, y con el tiempo la lengua revivió de su estado muerto.[16]
 
+Con el fin del programa de cría de Terris del lord Legislador y de las leyes contra los matrimonios mixtos, en la época posterior al [[Catacendro]] los terrisanos dejan de ser una población totalmente aislada. Los genes feruquímicos y alománticos se combinaron para dar lugar a los [[Nacidoble\|nacidobles]] que poseen tanto [[Alomancia\|alomancia]] como feruquimia.
 
-## Culture
-Many Terris people wish to stay isolated in order to maintain their cultural and genetic heritage. In fact, many choose to marry among their own people instead of marrying those of other ethnicities. Some Terris people are exclusionary towards mixed-race people. After the Catecendre, many Terris people do not adopt surnames, instead using Terrisborn when a surname is needed.  The Terris originally lived in eight-sided huts.
-They are known to be a rather reserved people, with a strong emphasis on order and stability. They value respectful dignity, meekness, ubmission, and being candid. The Terris celebrate the inherent value of people, places, and cultures. Most Terris value perfectionism either as an ideal, a survival mechanism, or both. For some, meditation serves as a way to center themselves. Following from this, their speech patterns try to avoid offence, and often indicate uncertainty. Various Terris people see their culture as inherent to the Terris people, and see those who adopt the Imperial culture to be denying who they are. Communal homes often include siblings, twins and triplets tended to be very close, as well as different generations and multiple romantic or platonic partners. Diversity in gender expression, sexuality, and relationship structures is common among the Terris. During the Final Empire, this manifested particularly strong in the non-steward populations, and while the inner villages expressed this openly, the male-only outer villages upheld an appearance of program conformity for the obligators.
-Some believe that Old Terris still remains in the world, left by Harmony as a promised land for them to discover. Some towns in the Elendel Basin that are inhabited by Terris people are ruled by [[Synod\|Synods]]. Terris culture greatly values medical knowledge, and their healers and midwives are as highly respected as Terris elders.
+Sin embargo, muchos terrisanos seguían manteniendo una cultura endogámica, distinta de la mayoría de la sociedad de la Cuenca. [[La Aldea]] es un importante enclave terrisano en Elendel[15][17] donde existía un Sínodo terrisano;[16] que no tenía ningún control oficial sobre otros enclaves terrisanos, y proclamaba tener más autoridad de la que realmente poseía.[18] Debido a su endogamia, los mestizos siguieron siendo raros, a pesar de la legalización de tales relaciones.[15]
 
-### Clothing
-The [[Tinningdar\|tinningdar]] is a common robe worn by the Terris people distinguished by a colorful overlapping V pattern down the front. This pattern is often embroidered. The tinningdar is often worn alongside a belt, and has long sleeves. New versions of the Tinningdar, created around the year 342 [[Catacendre\|PC]], are more daring. During the Final Empire, these were often known as "steward's robes." During this era, the colors of the robe represent the colors of the House the steward serves. The Tinningdar is only worn by adults and old youths, younger children tend to wear simple white smocks.
-Other Terris forms of clothing are also known to be colorful, and often incorporate the traditonal V-pattern. It is also common to wear colorful caps.
-Khlenni fashion became popular in late Classical Scadrial, brought into Old Terris via trade between the two nations.
+Llegaron a ser deseables en el personal, y especialmente entre los gabinetes políticos. Esto se debe al hecho de que muchos creen que les favorece tener diversidad en su plantilla, utilizándolos sólo por imagen pública. Algunos terrisanos han señalado que esto no es más que utilizarlos como medalla.[19]
 
-#### Jewelry
-They tend to wear a large amount of jewelry such as rings, earrings, and other pieces of jewelry. During the Pre-Catacendre era, it was common to practice ear stretching, to accommodate for more or larger earrings.
+## Población
 
-### Language
-The Terris language died out due to the assimilation efforts of the Lord Ruler, though records and knowledge of it remained amongst Keepers. Following the Catacendre, many were taught the language in their youth, allowing for it to, over time, be revived.
-The language is known to have at least three gendered third-person pronouns, with at least one gender-neutral pronoun.
+Los terrisanos son reconocidos por su piel más oscura,[20][21][22][23] pero no tiende a ser tan oscura como la que se encontraría en [[Roshar]] o [[Taldain]].[24] Su descripción como personas de piel oscura no es exacta, ya que varían mucho entre sombras y tonos.[22][25] Tienen más diversidad en el tono de piel que los de herencia del [[Dominio Central]].[21][24] Debido a estos factores, es difícil distinguir a una persona terrisana sólo por su tono de piel.[22] Sin embargo, en la era Post-Catacendro, debido a una mezcla de su endogamia, y el hecho de que la mayoría de las personas de piel oscura que sobrevivieron al Catacendro eran terrisanos,[fn 1] se asociaron más con la piel oscura.[24]
 
-*Vaht-* A title for a Terris steward
-*Terr-* To Preserve
-*Kredik Shaw-* Hill of a Thousand Spires
-*Shanwan-* Secret
-It is common practice in the Terris language, and in Terris culture, to say "I think" often, as shown by Sazed. They often also speak in complex compound sentences, and frequently hedging to indicate uncertainty. This avoidance of offending with language is a known Terris speech pattern.
-They have long vowels, and it is common for the first vowel in a name to be long.
-The Terris *a* is somewhere between harsh and soft.
-Due to their familiarity with iron, they have seven different words to describe it.
+Al menos algunos terrisanos tienen el pelo negro.[25][26]
 
-### Religion
-Much of what was known about Terris religion was lost upon the Ascension of the Lord Ruler as he attempted to assimilate everyone to the imperial faith. However, the Terris people continued to try and remember their old practices, and over time managed to uncover more of their ancestral faith. Despite losing their religion, they unknowingly maintained its precepts in Terris culture, temperance, faith, and understanding.
-They believed in a set of texts known as the Terris Prophecies, passed down from their god, Preservation, in order to stop Ruin and protect the world. The central idea behind the prophecies is that, eventually, a savior known as the Hero of Ages would arrive and use the power sealed in the [[Well of Ascension\|Well of Ascension]] to save the world. This legend was also present to some degree in Khlennium, where the called this prophesized saviour the Rabzeen.
-[[Realmatic theory\|Realmatic theory]] was part of the ancient Terris religion.
-The Terris term for [[Preservation\|Preservation]] was "Terr" as it meant "to preserve" in their language.
+También es un pueblo bastante alto.[27][25] Suelen ser de complexión delgada.[17] Las pinturas antiguas, posteriores a la época de Catacendro, los muestran con rasgos exageradamente alargados.[16] Algunas mujeres terrisanas llevan el pelo recogido en una trenza, y algunos hombres mantienen la cabeza rapada.[28]
 
-#### Post-Catacendre Religion
->“*...Metal is your life. Metal is your soul. You preserve us, and so we will be yours.*”
-\- Tellingdwar giving the evening recitation[35]
+La [[Feruquimia\|feruquimia]] se transmite a través de las líneas de sangre de los terrisanos. 	
+*[expandir]*
 
-Post-Catacendre religious practices changed from the pre-Final Empire practices, though they continue to worship Preservation, who they believe preserves them and their people. They do evening recitations of worship for Preservation.
-[[Fortune\|Fortune]], [[Investiture\|Investiture]], [[Identity\|Identity]], and [[Connection\|Connection]] are major catechisms of both Feruchemy and Terris belief. Though they do not teach what all of these do, holding them to be beyond human understanding, much like God.
+## Cultura
 
-### Feruchemy
-Terris culture treats Feruchemy with great reverence, leading to traditionalists refusing to use their powers for pay. This has led to for-hire Feruchemists being rare.
+Muchos terrisanos desean permanecer aislados para mantener su herencia cultural y genética.[24][8][15] De hecho, muchos eligen casarse entre los suyos en lugar de hacerlo con los de otras etnias.[15] Algunos son excluyentes con los mestizos.[28] Después del Catecendro, muchas personas de Terris no adoptan apellidos, sino que utilizan «Terrisano» cuando se necesita uno.[29][30]
 
-### Food
-Little is known about Terris food, but it is likely similar to Mediterranean food and probably involves noodles.
+Son conocidos por ser un pueblo bastante reservado,[31] con un fuerte énfasis en el orden y la estabilidad.[28][16] Valoran la dignidad respetuosa, la mansedumbre, la ubmisión y la franqueza. Por ello, sus pautas de habla tratan de evitar la ofensa, y a menudo indican incertidumbre.[32] Varios ven su cultura como algo inherente al pueblo terrisano, y ven a los que adoptan la cultura imperial como una negación de lo que son.[16]
 
-### Terris Fundamentalists
-There is a group referred to as Terris Fundamentalists who live in the mountains of post-Catacendre Scadrial. They appear to return even closer to their cultural and ancestral roots than the other Terris enclaves around the Basin.
+Algunos creen que la Vieja Terris aún permanece en el mundo, dejada por Armonía como una tierra prometida por descubrir.[16]
 
-## Steward and breeding programs
-From the sixth century FE onward, the Terris were forced into two programs designed to manage the Terris people.
+### Vestimenta
 
-### Steward program
-The Steward program was a program designed to, as its name suggests, create docile Terris stewards for the nobility. Most male Terris were castrated soon after birth, and the survivors were raised as stewards. The children in this program were cloistered from other parts of Terris culture until their early teens; during that time, they underwent rigorous schooling in the etiquette and society of the Final Empire. This demanding training required the import of goods to simulate courtly functions, such as food, fine clothing, instruments, instruction manuals, and expensive wines and teas.
+El [[Tinningdar\|tinningdar]][16] es una túnica común usada por los terrisanos que se distingue por un colorido patrón de V superpuesta en la parte delantera.[33][34] A menudo, este patrón está bordado. El tinningdar se suele llevar junto con un cinturón, y tiene mangas largas.[35] Las nuevas versiones, creadas alrededor del año 342 [[Catacendro\|PC]], son más atrevidas.[31] Durante el Imperio Final, solían conocerse como «túnicas de mayordomo».[36] Durante esta época, los colores de la túnica representan los colores de la Casa a la que sirve el mayordomo. El tinningdar sólo lo llevan los adultos y los jóvenes de edad avanzada, los niños más pequeños suelen llevar simples blusones blancos.[16]
 
-### Breeding program
-The Lord Ruler’s breeding program aimed both to eliminate Feruchemy and to create a servile population. No births were permitted outside the breeding program, and obligators monitored the population closely. Children born in the program were sequestered in Ministry buildings and raised under strict surveillance and exacting, segregated curricula. When young Terris reached their early teens, non-steward male teens were exiled to the outer villages while most female teens joined Terris communities in Tathingdwen and the inner villages. The teen stewards also joined the inner villages, continuing their practice and training until they were purchased by a noble house.
-A small minority of young Terris who displayed exceptional docility, elegance, and temperance were selected to be Terris parents. When selecting breeding program “fathers,” the obligators toured the outer villages for candidates with the desired traits. Meanwhile, those assigned to be “Terris mothers” were moved to another Ministry facility and given fertility drugs. The obligators forced them to bear children, often with pregnancies engineered to produce twins or triplets. A Terris mother could bear dozens of children in a lifetime, raising them in Ministry buildings under strict supervision. Keepers infiltrated the Ministry’s steward program and breeding program, seeking budding Feruchemists and teaching them to hide their abilities. The Keepers also worked to undermine the Ministry genealogies and place Feruchemists in the breeding program. Midwives in the breeding program worked to develop and refine medical practices, enabling them to ease suffering and care for Terris mothers.
+Otras formas de vestir de los terrisanos también son conocidas por su colorido[37][38], y a menudo incorporan el tradicionalpatrón en V.[39] También es habitual llevar sombreros de colores.[38]
 
-## Settlements
-The capital of the Terris Dominance is [[Tathingdwen\|Tathingdwen]], and there are also a lot of small villages across the Dominance, such as [[Myrshek Village\|Myrshek Village]]. Most of their villages are populated by Terris women who weren’t chosen for the breeding program and stewards who weren’t sold to a noble house. The most remote villages are populated exclusively by Terris men.
-By 341 PC, the Terris live throughout the Elendel Basin, and within cities such as Elendel. These settlements, even the enclaves, have a degree of autonomy granted to them by the government, allowing the Terris to police themselves without the interference of the local constabulary. The Terris settlement in Elendel is known as [[The Village\|the Village]]. Other Terris enclaves include [[Tathingdwel\|Tathingdwel]] and [[Mycondwel\|Mycondwel]], Terris-majority cities in the foothills of the [[Channerel Range\|Channerel Range]]; , a progressive enclave and suburb of [[Bilming\|Bilming]]; and the , a trendy neighborhood in [[New Seran\|New Seran]] that lost full enclave status c. end of the 3rd century PC.
+La moda khlenni se hizo popular a finales de la Scadrial Clásica, llevada a la Vieja Terris a través del comercio entre las dos naciones.[7]
 
-## Notable People
-Notable Terrispeople and people with significant Terris heritage. For a complete list, see Category:Terris.
+#### Joyas
 
+Suelen llevar una gran cantidad de joyas, como anillos,[40] pendientes,[15][41] y otras piezas de bisutería. Durante la era Pre-Catacendro, era común practicar el estiramiento de orejas, para poder llevar más pendientes o más grandes.[33][42][43]
 
-[[Rashek\|Rashek]]
-[[Kwaan\|Kwaan]]
-[[Sazed\|Sazed]]
-[[Tindwyl\|Tindwyl]]
-[[Vwafendal\|Vwafendal]]
-[[Waxillium Ladrian\|Waxillium Ladrian]]
-[[Telsin Ladrian\|Telsin Ladrian]]
-[[Maxillium Ladrian\|Maxillium Ladrian]]
-[[Tindwyl Ladrian\|Tindwyl Ladrian]]
-[[Wayne\|Wayne]]
-[[Miles Dagouter\|Miles Dagouter]]
-[[Axindweth\|Axindweth]]
-[[Aslydin\|Aslydin]]
-[[Handerwym\|Handerwym]]
-[[Tellingdwar\|Tellingdwar]]
-[[Gereh\|Gereh]]
-[[Forch\|Forch]]
+### Idioma
 
+La lengua terrisana se extinguió debido a los esfuerzos de asimilación del lord Legislador, aunque entre los guardadores quedaron registros y conocimientos de la misma. Tras el Catacendro, a muchos se les enseñó la lengua en su juventud, lo que permitió que, con el tiempo, reviviera.[16]
 
+Se sabe que la lengua terrisana tiene al menos tres pronombres de género en tercera persona, con al menos un pronombre de género neutro.[44][45][46]
 
-https://coppermind.net/wiki/Terris
+- *Vaht-* Un título para un mayordomo de Terris[11]
+
+- *Terr-* Conservar[2]
+
+- *Kredik Shaw-* La Colina de las Mil Agujas
+
+- *Shanwan-* Secreto[47]
+
+Es una práctica común en la lengua y cultura de Terris, decir "creo" a menudo, como muestra Sazed.[48] También suelen hablar con frases compuestas complejas, y con frecuencia hacen acotaciones para indicar incertidumbre. Esta forma de evitar ofender con el lenguaje es un patrón de habla terrisana conocido.[32]
+
+Tienen vocales largas, y es habitual que la primera vocal de un nombre sea larga.[49]
+
+La *a* de Terris es entre áspera y suave.[50]
+
+Debido a su familiaridad con el hierro, tienen siete palabras diferentes para referirse a él.[51]
+
+### Religión
+
+Gran parte de lo que se sabía sobre la religión de Terris se perdió tras la Ascensión del lord Legislador, ya que intentó integrar a todo el mundo en la fe imperial. Sin embargo, los terrisanos continuaron intentando recordar sus antiguas prácticas, y con el tiempo consiguieron descubrir más de su fe ancestral.[6]
+
+Creían en un conjunto de textos conocidos como las **Profecías de Terris**, transmitidas por su dios, Conservación, con el fin de detener a Ruina y proteger el mundo. La idea central detrás de las profecías es que, con el tiempo, un salvador conocido como el Héroe de las Eras llegaría y usaría el poder sellado en el [[Pozo de la Ascensión (in-world)\|Pozo de la Ascensión]] para salvar al mundo. Esta leyenda también estaba presente hasta cierto punto en Khlennium, donde llamaban a este profetizado salvador el Rabzeen.[52]
+
+La [[Teoría Realmática]] formaba parte de la antigua religión Terris.[53][54]
+
+El término terrisano para [[Conservación]] era «Terr», ya que significaba «preservar» en su idioma.[2]
+
+#### Religión Post-Catacendro
+
+{{quote
+|...El metal es vuestra vida. El metal es vuestra alma. Velas por nosotros, por eso te pertenecemos.
+|Tellingdwar dando la recitación vespertina[28]
+
+Las prácticas religiosas posteriores al Catacendro cambiaron con respecto a las anteriores al Imperio Final, aunque siguen adorando a Conservación, que creen que los preserva a ellos y a su pueblo.[28] Realizan recitaciones nocturnas de adoración a Conservación.[28]
+
+[[Fortuna]], [[Investidura]], [[Identidad]] y [[Conexión]] son catecismos principales tanto en la feruquimia como en la creencia terrisana. Aunque no enseñan lo que todos estos hacen, sosteniendo que están más allá de la comprensión humana, al igual que Dios.[8]
+
+### Feruquimia
+
+La cultura terrisana trata a la feruquimia con gran reverencia, lo que lleva a los tradicionalistas a negarse a usar sus poderes por dinero. Esto ha llevado a que los feruquimistas a sueldo sean raros.[55]
+
+### Comida
+
+Se sabe poco sobre la comida de Terris, pero es probable que sea similar a la comida mediterránea y probablemente incluya fideos.[56]
+
+### Fundamentalistas de Terris
+
+Existe un grupo denominado fundamentalistas terrisanos que vive en las montañas de Scadrial post-Catacendro.[57] Parecen regresar aún más a sus raíces culturales y ancestrales que los otros enclaves terrisanos alrededor de la Cuenca.
+
+## Asentamientos
+
+La capital del Dominio de Terris es [[Tathingdwen]],[58][59] y también hay muchas aldeas pequeñas en todo el Dominio.[60][59]
+
+En el año 341 PC, los terrisanos viven en toda la Cuenca de Elendel, y dentro de ciudades como Elendel. Estos asentamientos, incluso los enclaves, tienen cierto grado de autonomía concedido por el gobierno, lo que permite a los terrisanos controlarse a sí mismos sin la interferencia de la policía local. El asentamiento terrisano en Elendel se conoce como [[La Aldea\|la Aldea]].[16]
+
+## Personajes destacados
+
+Terrisanos notables y personas con una importante herencia de Terris. Para ver una lista completa, véase Categoría:Terris.
+
+- [[Rashek]]
+
+- [[Kwaan]]
+
+- [[Sazed]]
+
+- [[Tindwyl]]
+
+- [[Vwafendal]]
+
+- [[Waxillium Ladrian]]
+
+- [[Telsin Ladrian]]
+
+- [[Maxillium Ladrian]]
+
+- [[Tindwyl Ladrian]]
+
+- [[Wayne]]
+
+- [[Miles Dagouter]]
+
+- [[Axindweth]]
+
+- [[Aslydin]]
+
+- [[Handerwym]]
+
+- [[Tellingdwar]]
+
+- [[Gereh]]
+
+- [[Forch]]

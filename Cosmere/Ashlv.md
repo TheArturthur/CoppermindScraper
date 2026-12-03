@@ -1,24 +1,27 @@
-|**Ashlv**|
+---
+url: "https://es.coppermind.net/wiki/Ashlv"
+---
+|**Ashlv **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Tozbek\|Tozbek]]|
-|**Profession**|Sailor|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Ashlv_by_Deepteadraws.jpg]]||
+|**Familia **||
+|**Cónyuge **|[[Tozbek]]|
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Ashlv** is a [[Thaylen\|Thaylen]] woman on [[Roshar\|Roshar]]. She is a crewmember of the *[[Wind's Pleasure\|Wind's Pleasure]]*, a ship captained by her husband,[[Tozbek\|Tozbek]].
+**Ashlv** es una mujer thayleña en [[Roshar]]. Es miembro de la tripulación del *[[Placer del Viento]]*, un barco capitaneado por su marido, [[Tozbek]].[1]
 
-## Appearance and Personality
-Ashlv is a small woman with long white Thaylen eyebrows that she wears curled down to her cheeks. She is seen wearing a headscarf and a bright yellow blouse and skirt while aboard the ship.
-When the sailors flirted with [[Shallan Davar\|Shallan Davar]] and embarrassed her, Shallan suspects that Ashlv later admonished them. Other than this, she was a quiet presence.
+## Apariencia y personalidad
 
-## History
-Ashlv worked on the cargo ship *Wind's Pleasure* with Tozbek and half a dozen other sailors. She and Tozbek usually shared the ship's largest cabin. She performed duties such as registering the ship when it made port. She was also aware that the ship's ledgers were not in good order, and shrewdly recruited Shallan to perform some scribing work in exchange for safe passage out of [[Kharbranth\|Kharbranth]].
-Tozbek was heard asking the thugs hired by the [[Ghostbloods\|Ghostbloods]] to spare Ashlv's life during their attack on the *Wind's Pleasure*, but her fate is unknown.
+Ashlv es una mujer menuda de largas cejas thayleñas blancas que lleva rizadas hasta las mejillas. A bordo, se la observa con un pañuelo cubriéndole el pelo y vistiendo una falda y una blusa de color amarillo brillante.[2]
 
+[[Shallan]] sospecha que, después de que los marineros coquetearan con ella y la avergonzaran, Ashlv los regañó por ello.[1] Más allá de eso, solía pasar desapercibida.[2]
 
+## Historia
 
-https://coppermind.net/wiki/Ashlv
+Ashlv trabajó en el buque de carga *Placer del Viento* con Tozbek y media docena de marineros.[1] Ella y Tozbek solían compartir el camarote más grande del barco.[3] La mujer se encargaba de tareas como registrar el barco cuando llegaban al puerto.[2] También era consciente que los libros de contabilidad del barco necesitaban un repaso, y astutamente reclutó a Shallan para que le hiciera de escriba a cambio de pasaje seguro para salir de  [[Kharbranth]].[4]
+
+Se escuchó a Tozbek pedir a los matones contratados por los [[Sangre Espectral]] que le salvaran la vida a Ashlv durante el ataque al *Placer del Viento*, pero desconocemos su suerte.[5]

@@ -1,12 +1,11 @@
-|**Lord Barrington**|
+---
+url: "https://es.coppermind.net/wiki/Lord_Barrington"
+---
+|**Lord Barrington **||
 |-|-|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Lord Barrington** is the namesake of a common type of carriage in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-The standard fully-enclosed horse-drawn carriage is called a [[Barrington carriage\|Barrington]]. [[House Ladrian\|House Ladrian's]] coaches are Barringtons, as are many of the coaches at [[Ashweather Carriage and Coach\|Ashweather Carriage and Coach]].
+**Lord Barrington** es el homónimo de un tipo común de carruaje en [[Elendel]], en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Lord_Barrington
+El carruaje habitual totalmente cerrado y tirado por caballos se llama [[Carruaje Barrington\|Barrington]]. Los carruajes de la [[Casa Ladrian]] son Barringtons, como muchos de los de [[Carruajes y Diligencias Ashweather]].[1]

@@ -1,25 +1,28 @@
-|**Ashe**|
+---
+url: "https://es.coppermind.net/wiki/Ashe"
+---
+|**Ashe **||
 |-|-|
-||
-|**Abilities**|[[Splinter\|Splinter]] of [[Devotion\|Devotion]]|
-|**Bonded With**|[[Sarene\|Sarene]], [[Sarene's mother\|Sarene's mother]] |
-|**Species**|[[Seon\|Seon]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
-For the [[Aon\|Aon]], see [[/wiki/Aon#Ashe]].
-**Ashe** is a [[Seon\|seon]], a magical being on [[Sel\|Sel]]. He is bonded to [[Sarene\|Sarene]].
+|![[attachments/200px-Sarene_by_Bernardo_Curvello.jpg]]||
+|**Capacidades **|[[Astilla]] de [[Devoción]]|
+|**Vinculado con **|[[Sarene]], [[Madre de Sarene]] (anteriormente)|
+|**Especie **|[[Seon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-## Appearance and Personality
-  With <<Sarene\|Sarene>>
-For more images, see [[Ashe/Gallery\|/Gallery]].
-Like all seons, Ashe is a sentient, melon-sized ball of light. The glowing character [[/wiki/Aon#Ashe]] forms the center of Ashe's body, although it is partially obscured by his light. He has a deep voice, always perfectly enunciating his words.
-Ashe is reserved and cautious, and often displays displeasure when he perceives Sarene to be acting recklessly. He concerns himself with Sarene's safety above all and cares for her very much.
-He considers [[Teod\|Teod]] his home, though he moves to [[Arelon\|Arelon]] with Sarene after her marriage to [[Raoden\|Raoden]]. He lived in Arelon for a brief time, long before being bound to Sarene.
+**Ashe** es un [[Seon\|seon]], un ser «mágico» procedente de [[Sel]]. Está vinculado a [[Sarene]].[1]
 
-## History
-Ashe plays a key role in Sarene's efforts to thwart [[Hrathen\|Hrathen's]] takeover of Arelon. Among other things, Ashe deduces that Raoden is the one truly in charge of [[Elantris (city)\|Elantris]], saves Sarene from [[Iadon\|Iadon's]] [[Jeskeri Mysteries\|Jesker cultists]] by alerting [[Eondel\|Eondel]] of her whereabouts, acts as a courier between Sarene and [[Kiin\|Kiin]] while she is temporarily sequestered in Elantris, and gives Raoden the exact trajectory necessary for him to teleport to Teod and rescue Sarene from [[Dilaf\|Dilaf]] and his [[Dakhor\|Dakhor]] monks. Ashe also saves many Elantrian children by leading them to the secret library, under the direction of [[Matisse\|Matisse]].
+## Apariencia y personalidad
 
+![[attachments/300px-Sarene_Fencing_by_Elisgardor.jpg|Junto a <<Sarene\|Sarene>>]] 
 
+Como todos los seones, Ashe es una esfera de luz (viva y consciente) del tamaño de un melón. El brillante símbolo del [[Aon\|Aon Ashe]] constituye el centro del cuerpo de este seon, aunque está oculto en parte por su propia luz. Tiene una voz profunda, la cual siempre articula a la perfección las palabras que dice.[1]
 
-https://coppermind.net/wiki/Ashe
+Ashe es reservado y cauto, y en ocasiones muestra su descontento cuando percibe que Sarene está actuando de manera temeraria. Se preocupa por encima de todo por la seguridad de Sarene y cuida muchísimo de ella.[2]
+
+Piensa en la nación de [[Teod]] como su hogar,[3] aunque se traslada a [[Arelon]] junto a Sarene tras el matrimonio de esta con [[Raoden]]. Ya había vivido en Arelon durante un breve período, mucho tiempo antes de vincularse a Sarene.[1]
+
+## Historia
+
+Ashe desempeña un papel clave en los esfuerzos de Sarene por impedir que [[Hrathen]] se haga con el poder en Arelon. Entre otras cosas, Ashe deduce que es Raoden quien de verdad está al mando de la ciudad de [[Elantris (ciudad)\|Elantris]],[4] salva a Sarene de los [[Misterios Jeskeri\|cultistas jeskeri]] de [[Iadon]] tras alertar a [[Eondel]] de su paradero,[2] actúa como mensajero entre Sarene y [[Kiin]] cuando ella es recluida temporalmente en Elantris[5] y le facilita a Raoden la trayectoria exacta que éste necesitaba para teletransportarse a Teod y rescatar a Sarene de las manos de [[Dilaf]] y sus monjes [[Dakhor\|dakhor]].[3]

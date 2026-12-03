@@ -1,13 +1,13 @@
-|**Lady Mulgrave**|
+---
+url: "https://es.coppermind.net/wiki/Lady_Mulgrave"
+---
+|**Lady Mulgrave **||
 |-|-|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-**Lady Mulgrave** is a noblewomen that lives in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-During the time of [[Bleeder\|Bleeder's]] terrorist attacks in Elendel, Lady Mulgrave attended [[Lady ZoBell\|Lady ZoBell's]] [[Lady ZoBell's party\|party]]. Lady [[Steris Harms\|Steris Harms]] gave her a very particular smile as she and Lord [[Waxillium Ladrian\|Waxillium Ladrian]] passed her at the party.
+**Lady Mulgrave** es una noble que vive en [[Elendel]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Lady_Mulgrave
+Durante los ataques terroristas de [[Sangradora]] en Elendel, lady Mulgrave asistió a la [[Fiesta de lady ZoBell\|fiesta]] de [[Lady ZoBell\|lady ZoBell]] .[1] Lady [[Steris Harms]] le dedicó una sonrisa muy particular mientras ella y lord [[Waxillium Ladrian]] pasaban por su lado en la fiesta.

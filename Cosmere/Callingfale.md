@@ -1,12 +1,12 @@
-|**Callingfale**|
+---
+url: "https://es.coppermind.net/wiki/Callingfale"
+---
+|**Callingfale **||
 |-|-|
-|**Region**|[[Roughs\|The Roughs]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Los Áridos]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Callingfale** is a city in the northern [[Roughs\|Roughs]]. It is north of [[True Madil\|True Madil]] and east of the [[Tyrian Sea\|Tyrian Sea]].
-[[Wayne\|Wayne]] was shot in the foot at Callingfale.
+**Callingfale** es una ciudad del norte de [[Los Áridos\|los Áridos]].[1] Está al norte de [[Verdadero Madil]] y al este del [[Mar Tirio\|mar Tirio]].
 
-
-
-https://coppermind.net/wiki/Callingfale
+A [[Wayne]] le dispararon en el pie en Callingfale.[2]

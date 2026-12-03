@@ -1,18 +1,21 @@
-|**Fedik**|
+---
+url: "https://es.coppermind.net/wiki/Fedik"
+---
+|**Fedik **||
 |-|-|
-|**Achievements**|Discoverer of [[Ruin's Perpendicularity\|Ruin's Perpendicularity]]|
-|**Era**|[[Classical Scadrial\|Classical Scadrial]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Logros **|Descubridor de la [[Perpendicularidad de Ruina]]|
+|**Era **|[[Scadrial clásico]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Fedik** was a [[Scadrian\|Scadrian]] who lived during the [[Classical Scadrial\|classical era]].
-Fedik is known only from [[Alendi's journal\|Alendi's journal]]. He was a member of the party that traveled with [[Alendi\|Alendi]] to the [[Well of Ascension\|Well of Ascension]] shortly before the [[Ascension of the Lord Ruler\|Ascension of the Lord Ruler]]. He was suspicious of the party's [[Terris\|Terrismen]] guides, fearing that they would abandon the group in the mountains. This implies that Fedik was from [[Khlennium\|Khlennium]] or one of the other nations that supported Alendi's quest.
-During the journey, Fedik discovered [[Ruin's Perpendicularity\|Ruin's Perpendicularity]]. He was curious about it, but Alendi did not allow him to take a sample of the waters. Fedik was subsequently stabbed in the chest by a mist spirit wielding an "invisible knife" that had been following the group. Alendi wondered if the spirit had been angered by Fedik's interest in the Perpendicularity. Fedik survived the stabbing and continued on the expedition, but he was traumatized by both his wound and the sight of the spirit; Alendi feared that he would accidentally wander off of a cliffside.
-Alendi was the only other person that saw the mist spirit stab Fedik. [[Rashek\|Rashek]] spread rumors that Alendi was the actual perpetrator, causing Alendi to question his own sanity.
+**Fedik** fue un [[Scadrial\|scadriano]] que vivió durante la [[Scadrial clásico\|época clásica]].
 
-## Trivia
-The identity of the mist spirit that stabbed Fedik is unclear. Brandon has [[RAFO\|RAFO'd]] most questions about it, such as whether it was [[Preservation\|Preservation]] or [[Ruin\|Ruin]] and the possibility of the knife being a [[Hemalurgy\|Hemalurgic spike]]. It is not the same mist spirit later seen by [[Vin\|Vin]] and [[Elend\|Elend]].
+A Fedik sólo se le conoce por el [[Diario de Alendi\|diario de Alendi]]. Fue miembro del grupo que viajó con [[Alendi\|él]] al [[Pozo de la Ascensión (in-world)\|Pozo de la Ascensión]] poco antes de la [[Ascensión del lord Legislador]].[1] Sospechaba de los guías [[Terris\|terrisanos]] de la expedición, pues temía que abandonaran al grupo en las montañas.[1] Esto implica que Fedik era de [[Khlennium]] o de una de las otras naciones que apoyaban la búsqueda de Alendi.[2]
 
+Durante el viaje, Fedik descubrió la [[Perpendicularidad de Ruina]]. Sentía curiosidad por ella, pero Alendi no le permitió tomar una muestra de las aguas.[3] Posteriormente, Fedik fue apuñalado en el pecho por un espíritu de la bruma que blandía un "cuchillo invisible" y que había estado siguiendo al grupo.[4]{{book ref|mb1|29}[5] Alendi se preguntó si el espíritu se había enfadado por el interés de Fedik en la perpendicularidad.[3] Fedik sobrevivió al apuñalamiento y continuó la expedición, pero estaba traumatizado tanto por su herida como por la visión del espíritu;[5] Alendi temía que se despeñara accidentalmente por un acantilado.[1]
 
-https://coppermind.net/wiki/Fedik
+Alendi fue la única otra persona que vio al espíritu de la bruma apuñalar a Fedik. [[Rashek]] difundió el rumor de que el autor real era Alendi, lo que hizo que éste se cuestionara su propia cordura.[5]
+
+## Curiosidades
+
+- La identidad del espíritu de la bruma que apuñaló a Fedik no está clara. Brandon hacontestado con un [[RAFO]] la mayoría de las preguntas al respecto, sobre si fue [[Conservación]] o [[Ruina]][6] y sobre la posibilidad de que el cuchillo fuera un [[Hemalurgia\|clavo hemalúrgico]].[7] No es el mismo espíritu de bruma que vieron más tarde [[Vin]] y [[Elend]]. [4]

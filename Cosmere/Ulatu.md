@@ -1,18 +1,19 @@
-|**Ulatu**|
+---
+url: "https://es.coppermind.net/wiki/Ulatu"
+---
+|**Ulatu **||
 |-|-|
-|**Type**|Garment|
-|**Origin**|[[Jah Keved\|Jah Keved]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Prenda|
+|**Origen **|[[Jah Keved]]🐱︎|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-An **ulatu** is a traditional men's garment worn in [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]].
+Una **ulatu** es una prenda tradicional masculina usada en [[Jah Keved]], en [[Roshar]].[1]
 
-## Design
-Ulatu are knee-length skirts. They can be made from silk, and are often worn with a simple shirt and a long robe or coat. [[Shallan\|Shallan]] notes that her great-grandfathers would have worn mink pelts with their ulatu. The ulatu has some similarities to the [[Takama\|takama]], but ulatu are typically shorter in length.
+## Diseño
 
-## Use
-Contemporary Veden fashion is closely aligned with that of [[Alethkar\|Alethkar]] and the ulatu is seen as outdated. The only Veden men seen wearing it are [[Lin Davar\|Lin Davar]] and three toughs led by [[Mill\|Mill]] that attempt to collect payment for [[Jushu\|Jushu's]] debts from Lin.
+Las ulatu son faldas hasta la rodilla.[1][2] Pueden ser de seda y suelen llevarse con una camisa sencilla y una túnica o abrigo largo.[1] [[Shallan]] señala que sus bisabuelos habrían llevado pieles de visón con su ulatu.[1] La ulatu tiene algunas similitudes con la [[Takama\|takama]], pero las ulatu suelen ser más cortas.[3]
 
+## Usos
 
-
-https://coppermind.net/wiki/Ulatu
+La moda veden contemporánea está estrechamente alineada con la de [[Alezkar]][4] y la ulatu se considera anticuada.[1] Los únicos hombres veden vistos llevándola son [[Lin Davar]] y tres matones liderados por [[Mill]] que intentan cobrar a Lin el pago de las deudas de [[Jushu]].[1][2]

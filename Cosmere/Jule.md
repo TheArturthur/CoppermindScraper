@@ -1,13 +1,13 @@
-|**Jule**|
+---
+url: "https://es.coppermind.net/wiki/Jule"
+---
+|**Jule **||
 |-|-|
-|**Residence**|[[Diggen's Point\|Diggen's Point]]|
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Residencia **|[[Punta de Diggen]]|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Trenza del mar Esmeralda]]*|
 
-**Jule** is a citizen of [[Diggen's Point\|Diggen's Point]] on [[Lumar\|Lumar]].
-Jule once lost the roof of his house during a storm - [[Lem\|Lem]] helped him replace it. He has, on more than one occasion, paid off [[Gremmy\|Gremmy's]] bar tab at [[Brick\|Brick's]] tavern.
+**Jule** es un ciudadano de [[Punta de Diggen]] en [[Lumar]].[1]
 
-
-
-https://coppermind.net/wiki/Jule
+Una vez Jule perdió el tejado de su casa durante una tormenta; [[Lem]] lo ayudó a reemplazarlo. En más de una ocasión ha pagado la cuenta de [[Gremmy]] en la taberna de [[Ladrillo]].[1]

@@ -1,22 +1,24 @@
-|**Tlik**|
+---
+url: "https://es.coppermind.net/wiki/Tlik"
+---
+|**Tlik **||
 |-|-|
-|**Died**|Nanishah 1174|
-|**Profession**|Security guard|
-|**Residence**|[[Thaylen City\|Thaylen City]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|Nanishah 1174[1][2]|
+|**Oficio **|Vigilante de seguridad|
+|**Residencia **|[[Ciudad Thaylen]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Tlik** is a guard at the [[Thaylen Gemstone Reserve\|Thaylen Gemstone Reserve]] in [[Thaylen City\|Thaylen City]] on [[Roshar\|Roshar]].
+**Tlik** es un guardia de la [[Reserva Thayleña de Gemas]] en [[Ciudad Thaylen]], [[Roshar]].[1]
 
-## Appearance and Personality
-Tlik seemed friendly with [[Rysn\|Rysn]], presumably since she entered the vault often to perform accounting work. He chuckled when he saw that [[Chiri-Chiri\|Chiri-Chiri]] had sneaked into the vault, and joked that the many spheres in the vault must seem like a buffet to a [[Larkin\|larkin]].
+## Apariencia y personalidad
 
-## History
-Tlik was stationed inside the Reserve's [[Sphere\|Sphere]] Vault on the day of the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. He guarded the inner door, and was armed with a crossbow to prevent entry. He allowed [[Rysn Ftori\|Rysn Ftori]] and [[Vstim\|Vstim]] to enter using a passcode, accompanied by a member of the queen's guard.
-He followed them in and helped transfer Rysn from her wheelchair to a smaller palanquin-style chair, which he and the queen's guard carried deeper into the vault. After Vstim opened a vault containing the [[King's Drop\|King's Drop]], the queen's guard suddenly killed Tlik in cold blood by stabbing him in the neck before taking the gemstone. Another guard, [[Fladm\|Fladm]], attempted to shoot the thief, who returned fire with Tlik's crossbow. Tlik's murderer was revealed to be one of the [[Fused\|Fused]], a [[Mavset-im\|mavset-im]].
+Tlik parecía tener amistad con [[Rysn]], presumiblemente porque ella entraba a menudo en la cámara acorazada para realizar trabajos de contabilidad. Se rió al ver que [[Chiri-Chiri]] se había colado en la cámara acorazada, y bromeó diciendo que las numerosas esferas de la cámara debían parecerle como un bufé a un [[Larkin\|larkin]].[1]
 
+## Historia
 
+Tlik estaba apostado dentro de la cámara de la Reserva de [[Esfera\|esferas]] es día de la [[Batalla de la Explanada Thayleña]]. Vigilaba la puerta interior y estaba armado con una ballesta para impedir la entrada. Permitió que [[Rysn Ftori]] y [[Vstim]] entrasen utilizando un código de acceso, acompañados por un miembro de la guardia de la reina.[1]
 
-https://coppermind.net/wiki/Tlik
+Los siguió y ayudó a trasladar a Rysn de su silla de ruedas a una silla más pequeña, tipo palanquín, que él y el guardia de la reina llevaron al interior de la cámara acorazada. Después de que Vstim abriese una cámara acorazada que contenía la [[Lágrima del Rey]], el guardia de la reina mató repentinamente a Tlik a sangre fría apuñalándolo en el cuello antes de llevarse la gema. Otro guardia, [[Fladm]], intentó disparar al ladrón, que devolvió el fuego con la ballesta de Tlik. El asesino de Tlik resultó ser uno de los [[Fusionado\|Fusionados]], un [[Mavset-im\|mavset-im]].[1]

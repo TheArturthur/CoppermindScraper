@@ -1,14 +1,14 @@
-|**Dukaler**|
+---
+url: "https://es.coppermind.net/wiki/Dukaler"
+---
+|**Dukaler **||
 |-|-|
-|**Groups**|[[Luthadel Assembly\|Luthadel Assembly]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Grupo **|[[Asamblea de Luthadel]]🐱︎|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-Lord **Dukaler** is a [[Noble\|noble]] and member of the [[Luthadel Assembly\|Luthadel Assembly]] after the [[Collapse\|Collapse]] of the [[Final Empire\|Final Empire]].
-He votes for Lord [[Penrod\|Penrod]] to replace [[Elend\|Elend]] as King of Luthadel during the [[Siege of Luthadel\|Siege of Luthadel]].
+Lord **Dukaler** es un [[Noble\|noble]] y miembro de la [[Asamblea de Luthadel]] tras el [[Colapso]] del [[Imperio Final]].
 
-
-
-https://coppermind.net/wiki/Dukaler
+Vota por lord [[Penrod]] para sustituir a [[Elend]] como rey de Luthadel durante el [[Asedio de Luthadel\|asedio a la ciudad]].[1]

@@ -1,13 +1,13 @@
-|**RaiDomo Mai**|
+---
+url: "https://es.coppermind.net/wiki/RaiDomo_Mai"
+---
+|**RaiDomo Mai **||
 |-|-|
-|**Ingredients**|Meat, vegetables (notably [[RaiDel\|RaiDel]] peppers)|
-|**Origin**|[[JinDo\|JinDo]]|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Ingredientes **|Carne, verduras (en particular pimientos [[RaiDel]])|
+|**Origen **|[[JinDo]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**RaiDomo Mai** is a [[JinDo\|JinDo]] dish on [[Sel\|Sel]], whose name means "meat with fiery skin."
-It is made with meat and vegetables, including [[RaiDel\|RaiDel]] peppers, boiled in a red sauce.
+**RaiDomo Mai** es un plato de [[JinDo]] en [[Sel]],[1] cuyo nombre significa "carne con piel feroz".
 
-
-
-https://coppermind.net/wiki/RaiDomo_Mai
+Se elabora con carne y verduras, incluidos pimientos [[RaiDel]], hervidos en una salsa roja.

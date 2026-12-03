@@ -1,36 +1,31 @@
-|**Gremmy**|
+---
+url: "https://es.coppermind.net/wiki/Gremmy"
+---
+|**Gremmy **||
 |-|-|
-|**Profession**|Dockworker|
-|**Residence**|[[Diggen's Point\|Diggen's Point]]|
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Oficio **|Estibador|
+|**Residencia **|[[Punta de Diggen]]|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Trenza del mar Esmeralda]]*|
 
-**Gremmy** is a citizen of [[Diggen's Point\|Diggen's Point]] on [[Lumar\|Lumar]]. He is a Dockworker on the island, and thus is able to help [[Tress\|Tress]] escape the **Rock**.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Trenza del mar Esmeralda]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Gremmy** es un ciudadano de [[Punta de Diggen]] en [[Lumar]].[1] Es un estibador en la isla y así puede ayudar a [[Trenza]] a escapar de **la Roca**.[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+## Apariencia y personalidad
 
-2. [[#Diggen.27s Point and Tress.27 Escape]] 
-2. [[#Tress.27 Return]] 
+Gremmy y su jefe [[Sor]] se describen como los extremos opuestos de una tachuela. Gremmy es un hombre de cuerpo rechoncho y cabeza plana, que luce un corte de pelo que dice "¿Qué es lo más barato?". Puede ser un individuo nervioso a veces, y al menos una vez ha necesitado ayuda con su cuenta en la [[Taberna de Ladrillo\|taberna de Ladrillo]], donde a menudo se encuentra con Sor.[1]
 
+## Historia
 
-3 Notes. [[#Notes]] 
+### Punta de Diggen y la fuga de Trenza
 
+Gremmy vivió en Punta de Diggen durante un periodo de tiempo desconocido. Aunque, como la mayoría de los residentes de Punta de Diggen, vivió en la Roca la mayor parte de su vida. Fue incapaz de marcharse, debido a la orden del [[Rey glauco\|rey glauco]] y del **duque**.[3]
 
-## Appearance and Personality
-Gremmy, and his boss [[Sor\|Sor]] are described as the opposite ends of a tack. Gremmy is a squat-bodied, flat-headed man, who sports a haircut that says "What's the cheapest?" He can be a nervous individual on occasion, and has needed help with his bar tab from [[Brick's Tavern\|Brick's Tavern]], where he is often found with Sor, at least once.
+Mediante el uso de favores silenciosos y libros de contabilidad invisibles por parte de [[Lem]], Gremmy; junto con Sor y [[Ladrillo]], llegaron a casa de [[Trenza]] y pidieron ayudarla a escapar de [[Punta de Diggen]]. Gremmy logra esto rodando un sexto barril junto a otros cinco barriles de cerveza, que contenían a [[Gret]], la hija de Sor, y plumas para amortiguar su respiración. La *inspectora* fue capaz de oír a Gret dentro del barril y le dio una patada, revelando su interior. Esto hizo que Gremmy se desmoronase y comenzase a llorar. Sin embargo, Gremmy, Sor, Ladrillo y Gret sabían que se trataba de una treta, ya que la [[Inspectora\|inspectora]], era en realidad Trenza disfrazada.[1]
 
-## History
-### Diggen's Point and Tress' Escape
-Gremmy lived on Diggen's Point for an unknown period of time. Though, like most residents of Diggen's Point, he lived on The Rock for most of her life. Unable to leave, per the [[Verdant King\|Verdant King]] and **The Duke's** instructions.
-Through [[Lem\|Lem]] cashing in on silent favors and invisible ledgers, Gremmy; along with Sor and [[Brick\|Brick]] arrived at [[Tress\|Tress']] house, and demanded to assist her in her escape of [[Diggen's Point\|Diggen's Point]]. Gremmy accomplishes this by rolling a sixth keg alongside five other barrels of ale, which contained [[Gret\|Gret]], Sor's daughter, and feathers, to muffle her breathing. The "inspector" was able to hear Gret inside the barrel and kicked it over, revealing her inside. This caused Gremmy to break down and start crying. However, Gremmy, Sor, Brick and Gret all knew this was a ruse, as the [[Inspector\|Inspector]], was in fact Tress in disguise.
+### El regreso de Trenza
 
-### Tress' Return
-Tress returns to Diggen's Point, as captain of the *[[Two Cups\|Two Cups]]* but only for a short time. During her return, she takes special care to thank Gremmy, [[Brick\|Brick]], [[Gret\|Gret]], and [[Sor\|Sor]] for their assistance in helping her initially escape **The Rock.**
-
-
-
-https://coppermind.net/wiki/Gremmy
+Trenza regresa a Punta de Diggen, como capitana del *[[Dos tazas]]*, pero sólo por poco tiempo. Durante su regreso, tiene especial cuidado en agradecer a Gremmy, [[Ladrillo]], [[Gret]] y [[Sor]] su ayuda para escapar inicialmente de **la Roca**.[4]

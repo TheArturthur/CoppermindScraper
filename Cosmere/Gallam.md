@@ -1,14 +1,13 @@
-|**Gallam**|
+---
+url: "https://es.coppermind.net/wiki/Gallam"
+---
+|**Gallam **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]] |
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Capacidades **|[[Portador de esquirlada]] (anteriormente)|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Gallam** is an [[Alethi\|Alethi]] [[Shardbearer\|Shardbearer]] allied with [[Kalanor\|Kalanor]]. He fought [[Gavilar Kholin\|Gavilar Kholin's]] army in 1145.
-Highprince [[Ruthar\|Ruthar]] killed Gallam, and won both [[Shardblade\|Shardblade]] and [[Shardplate\|Shardplate]] for his son, [[Relis Ruthar\|Relis]].
+**Gallam** es un [[Portador de esquirlada\|portador de esquirlada]] [[Alezi\|alezi]] aliado con [[Kalanor]]. Luchó contra el ejército de [[Gavilar Kholin]] en 1145.[1]
 
-
-
-https://coppermind.net/wiki/Gallam
+El altopríncipe [[Ruthar]] mató a Gallam, y ganó tanto la [[Hoja esquirlada\|hoja esquirlada]] como la [[Armadura esquirlada\|armadura esquirlada]] para su hijo, [[Relis Ruthar\|Relis]].[1][2]

@@ -1,15 +1,15 @@
-|**Jasalai**|
+---
+url: "https://es.coppermind.net/wiki/Jasalai"
+---
+|**Jasalai **||
 |-|-|
-|**Groups**|Kholin army|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Grupo **|Ejército de Kholin|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-Brightness **Jasalai** is the leader of the Kholin warcamp at the [[Shattered Plains\|Shattered Plains]] on [[Roshar\|Roshar]] after [[Dalinar Kholin\|Dalinar Kholin]] moves to [[Urithiru\|Urithiru]].
-She is described as tall and stately. She leads Dalinar and [[Navani\|Navani]] on a tour of the warcamp before Dalinar talks to [[Kadash\|Kadash]]. Dalinar is pleased that the warcamp seems to be in good shape despite the coming of the [[Everstorm\|Everstorm]].
+La brillante **Jasalai** es la líder del campamento de guerra Kholin en las [[Llanuras Quebradas]] de [[Roshar]] después de que [[Dalinar Kholin]] se traslade a [[Urithiru]].[1]
 
-
-
-https://coppermind.net/wiki/Jasalai
+Se la describe como alta y señorial. Conduce a Dalinar y [[Navani]] en un recorrido por el campamento de guerra antes de que este hable con [[Kadash]]. Dalinar se alegra de que el campamento de guerra parezca estar en buen estado a pesar de la llegada de la [[Tormenta eterna\|tormenta eterna]].[1]

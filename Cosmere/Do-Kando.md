@@ -1,30 +1,26 @@
-|**Do-Kando**|
+---
+url: "https://es.coppermind.net/wiki/Do-Kando"
+---
+|**Do-Kando **||
 |-|-|
-|**Type**|Religious/philosophical text|
-|**Author**|[[Keseg\|Keseg]]|
-|**Language**|[[JinDo\|JinDo]]|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Religious/philosophical text|
+|**Autor **|[[Keseg]]|
+|**Idioma **|[[JinDo]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-The ***Do-Kando*** is the ancient holy book of [[Shu-Keseg\|Shu-Keseg]], a religion on [[Sel\|Sel]].
+El ***Do-Kando*** es el antiguo libro sagrado del [[Shu-Keseg]], una religión de [[Sel]].[1]
 
-## Contents
+## Contenido
 
-1 Contents. [[#Contents]] 
-2 Legacy. [[#Legacy]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Es una de las obras más antiguas de la literatura de Sel, y se cree que sólo fue precedida por *[[Wyrn el rey]]*.[2] El libro consiste en las enseñanzas del filósofo religioso de [[JinDo]] [[Keseg]] (también conocido como Keshu o KeHwo), recogidas por sus dos discípulos principales, [[Dereth]] y [[Korath]].[3] Keseg se basó en el valor tradicional JinDo de la unidad y aplicó los conceptos de un dios único y omnipotente y un ministerio organizado.[3] La obra de Keseg fue considerada revolucionaria aunque su principal intención era clarificar las creencias JinDo existentes.[3]
 
+## Legado
 
-## Contents
-It is among the earliest extant pieces of Selish literature, thought to be preceded only by *[[Wyrn the King\|Wyrn the King]]*. The book consists of the teachings of the [[JinDo\|JinDo]] religious philosopher [[Keseg\|Keseg]] (also known as Keshu or KeHwo), as recorded by his two primary disciples, [[Dereth\|Dereth]] and [[Korath\|Korath]]. Keseg drew from the traditional JinDo value of unity and applied the concepts of a single, omnipotent god and an organized ministry. Keseg's work was considered revolutionary even though his primary intent was to clarify existing JinDo beliefs.
+[[Dereth]] y [[Korath]] interpretaron las enseñanzas de Keseg de forma diferente[4] y escribieron sus propios libros sagrados, el *[[Do-Dereth]]* y el *[[Do-Korath]]*. Estos libros siguen siendo la base de las dos religiones más practicadas en la [[Opelon]] moderna.[5][6] Los [[Shu-Dereth\|derethi]] todavía utilizan el *Do-Kando* en cierta medida junto con el *Do-Dereth*.[7]
 
-## Legacy
-[[Dereth\|Dereth]] and [[Korath\|Korath]] interpreted Keseg's teachings differently and wrote their own holy books, the *[[Do-Dereth\|Do-Dereth]]* and the *[[Do-Korath\|Do-Korath]]*. These books remain the basis for the two religions most commonly practiced in modern [[Opelon\|Opelon]]. The [[Shu-Dereth\|Derethi]] still use the *Do-Kando* to some extent alongside the *Do-Dereth*.
-While explaining his supposed conversion to Shu-Dereth to [[Hrathen\|Hrathen]], [[Dilaf\|Dilaf]] claimed that a Derethi [[Arteth\|arteth]] gave him a copy of both the *Do-Kando* and the *Do-Dereth* and that he read them in one night.
+Mientras explicaba su supuesta conversión al Shu-Dereth a [[Hrathen]], [[Dilaf]] afirmó que un [[Arteth\|arteth]] derethi le dio una copia tanto del *Do-Kando* como del *Do-Dereth* y que los leyó en una noche.[7]
 
-## Trivia
-In the original printings of *[[Elantris (book)\|Elantris]]*, this book was referred to as the *Do-Keseg* in chapter 3 and *Do-Kando* in chapter 43. The Tenth Anniversary edition of *Elantris* changed both references to *Do-Kando*.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Do-Kando
+- En las ediciones originales de *[[Elantris (libro)\|Elantris]]*, este libro se denominaba *Do-Keseg* en el capítulo 3[7] y *Do-Kando* en el capítulo 43.[2]. La edición del Décimo Aniversario de *Elantris* cambió ambas referencias a *Do-Kando*.

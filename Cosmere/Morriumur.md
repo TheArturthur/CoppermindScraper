@@ -1,56 +1,50 @@
-|**Morriumur**|
+---
+url: "https://es.coppermind.net/wiki/Morriumur"
+---
+|**Morriumur **||
 |-|-|
-||
-|**Titles**|Callsign: Complains|
-|**Profession**|Superiority pilots|
-|**Groups**|[[Flowers of Night's Last Kiss Flight\|Flowers of Night's Last Kiss Flight]]|
-|**Species**|[[Dione\|Dione]]|
-|**Homeworld**|[[Starsight (station)\|Starsight (space station)]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Starsight\|Starsight]]*|
+|||
+|**Títulos **|Identificador: Quejica|
+|**Oficio **|Piloto de la Supremacía|
+|**Grupo **|[[El Último Beso de las Flores Nocturnas]]|
+|**Especie **|[[Dione]]|
+|**Mundo natal **|[[Visión Estelar\|Estación Visión Estelar]]|
+|**Universo **|[[Citoverso]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Starsight\|Starsight]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Estelar]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*It's easy to say that when you have an entire life to live. I've only got a few months to prove myself.*”
-\-Morriumur to Spensa[1]
+>“*It's easy to say that when you have an entire life to live. I've only got a few months to prove myself. *”
+>\- Morriumur to Spensa[1]
 
+**Morriumur** es une [[Dione\|dione]] que vive en [[Visión Estelar]]. Es un croquis y sólo lleva unos meses con vida. Se une a la Flota de Visión Estelar para intentar demostrar que su naturaleza agresiva puede ser un beneficio para su familia.[2][3]
 
-**Morriumur** is a [[Dione\|dione]] who lives on [[Starsight (station)\|Starsight]]. They are a draft and have only been alive for a few months. They join the Starsight Fleet to try and prove that their aggressive nature can be a benefit to their family.
+## Apariencia y personalidad
 
-## Contents
+Morriumur es un joven croquis con la cara dividida por el centro, siendo la derecha de color carmesí mientras que la izquierda es de un tono azulado. Tiene una constitución alta y musculosa.[4] Debido a que es dione, se espera que no sea agresive, pero el croquis actual de su personalidad es muy agresive para los estándares dione.[5] Siente que tiene que demostrar su valía y teme que vuelvan a rehacer el croquis porque no quiere olvidar a sus amigos.[6] A veces maldice profusamente, pero no cuando sabe que otros puede escuchar.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+## Atributos y habilidades
 
-3. [[#Early Life and Recruitment]] 
-3. [[#Flowers of Night.27s Last Kiss]] 
-3. [[#Arrival of the Delver]] 
+Morriumur es un croquis, y debido a su naturaleza de mente dual e inmune a las alucinaciones del laberinto de un [[Zapador\|zapador]].[7]
 
+## Historia
 
-4 Notes. [[#Notes]] 
+### Vida temprana y reclutamiento
 
+Cuando Morriumur nació, heredó algunas habilidades de vuelo de su padre izquierdo, que era piloto comercial. Morriumur nació con una personalidad agresiva, por lo que quería demostrar su valía.[8] Para ello, Morriumur se presentó voluntario para formar parte de un nuevo programa de reclutamiento de pilotos cuando tenía dos meses. Para entrar en el programa, Morriumur participó en una prueba de habilidad orquestada por Winzik. Morriumur y unos quinientos futuros pilotos participaron en una batalla contra drones krell, con el objetivo de permanecer con vida durante treinta minutos.[9] [[Brade]] utilizó la nave de Morriumur como ancla para realizar un giro brusco con una [[Lanza de luz\|lanza de luz]], enviando a la nave de Morriumur a una colisión con un asteroide. La colisión dañó uno de sus propulsores y apagó sus luces de emergencia, dejando a Morriumur incapaz de rendirse y abandonar la prueba. Emitó una llamada de socorro por la línea de comunicaciones general y fue rescatade por [[Spensa Nightshade]], [[Hesho]] y [[Vapor]]. Morriumur permaneció con Hesho y Spensa durante el resto del combate, y superó la prueba.[2]
 
-## Appearance and Personality
-Morriumur is a young dione draft with their face split down the center, the right being a crimson color while the left is a blue shade. They have a tall and muscular build. Because they are a dione, they are expected to be non-aggressive, but the current draft of their personality is very aggressive by dione standards. They feel that they have to prove themself and fear being re-drafted because they do not wish to forget their friends. They sometimes curse profusely, but not when they know others can hear them.
+Tras la prueba, Morriumur impidió que Spensa gritara a Winzik por la prueba, y ambos fueron a comer juntos. Spensa, haciéndose pasar por la  piloto [[UrDail]] [[Alanik]], hizo muchas preguntas a Morriumur sobre los croquis dione y su reproducción, que Morriumur respondió. Se les unieron Hesho y su tripulación, y los tres acordaron ser aliados.[8]
 
-## Attributes and Abilities
-Morriumur is a draft, and because of their dual-minded nature they are immune to the hallucinations of a [[Delver\|delver's]] maze.
+### El Último Beso de las Flores Nocturnas
 
-## History
-### Early Life and Recruitment
-When Morriumur was born, they inherited some flying skills from their leftparent, who was a commercial pilot. Morriumur was born with an aggressive personality, and therefore wanted to prove themself. To do this, Morriumur volunteered to be a part of a new pilot recruitment program when they were two months old. In order to make it into the program, Morriumur participated in a skill test orchestrated by Winzik. Morriumur and around five hundred other prospective pilots engaged in a battle against Krell drones, with the objective of staying alive for thirty minutes. [[Brade\|Brade]] used Morriumur's ship as an anchor to perform a sharp turn with a [[Light-lance\|light-lance]], sending Morriumur's ship into a collision with an asteroid. The collision damaged one of their boosters and knocked out their emergency lights, leaving Morriumur unable to surrender and leave the test. They put out a distress call on the general comm line, and were rescued by [[Spensa Nightshade\|Spensa Nightshade]], [[Hesho\|Hesho]], and [[Vapor\|Vapor]]. Morriumur stayed with Hesho and Spensa for the remainder of the fight, and passed the test.
-After the test, Morriumur stopped Spensa from yelling at Winzik about the test, and the two went and ate together. Spensa, posing as the [[UrDail\|UrDail]] pilot [[Alanik\|Alanik]], asked Morriumur many questions about dione drafts and dione reproduction, which Morriumur answered. They were joined by Hesho and his crew, and the three of them agreed to be allies.
+Morriumur fue asignado originalmente para estar en su propio escuadrón, pero Spensa argumentó en su favor, y convenció a los oficiales para poner a Morriumur en su escuadrón, junto con Brade, Hesho, y Vapor.[10] El primer día de entrenamiento oficial, Morriumur y los demás miembros de su escuadrón embarcaron en la *[[Pesos y Medidas]]*, la nave de transporte más rápido que la velocidad de la luz que les llevó a los campos de entrenamiento. En ruta, Hesho rebautizó su escuadrón con el nombre de El Último Beso de las Flores Nocturnas.[3] Spensa declaró que todo el mundo debería tener un identificador, y le dio a Morriumur el identificador "Quejica", que Morriumur aceptó abatido.[11] El escuadrón se organiza y realiza algunas maniobras básicas, y luego comienza a formar el régimen de entrenamiento para luchar contra [[Zapador\|zapadores]]. Aunque se suponía que debían practicar la navegación por un laberinto de zapador construido para simular la lucha contra un zapador, Spensa hizo que el escuadrón trabajara en formaciones y maniobras en su lugar, debido a que el grupo necesitaba trabajar en los fundamentos de volar como una unidad cohesionada. Morriumur no lo hace especialmente bien, y dispara accidentalmente a Spensa durante los ejercicios.[5]
 
-### Flowers of Night's Last Kiss
-Morriumur was originally assigned to be in their own solo flight, but Spensa argued on their behalf, and convinced the officials to put Morriumur on her flight, along with Brade, Hesho, and Vapor. On the first day of official training, Morriumur and the others in their flight boarded the *[[Weights and Measures\|Weights and Measures]]*, the FTL transport ship that took them to the training grounds. En route, Hesho renamed their flight to Flowers of Night's Last Kiss. Spensa declared that everyone should have a callsign, and gave Morriumur the callsign "Complains", which Morriumur despondently accepted. The flight organizes themselves and does some basic maneuvers, then begins the training regimen for fighting [[Delver\|delvers]]. Though they were supposed to practice navigating a constructed delver maze to simulate fighting a delver, Spensa had the flight work on formations and maneuvers instead, due to the group needing work on the fundamentals of flying as a cohesive unit. Morriumur doesn't perform particularly well, and accidentally shoots at Spensa during the exercises.
-On a day off from training, Morriumur visited Spensa's living quarters to talk to her. Morriumur expressed their self-doubt to Spensa, wondering if they're worth training, and Spensa said that they are. Morriumur took Spensa for a walk to visit a water garden, and the two discussed Morriumur's parents and the nature of the Superiority. Upon returning to Spensa's apartment, Morriumur spotted [[Doomslug\|Doomslug]], Spensa's pet [[Taynix\|taynix]]. Morriumur was appalled, and warned Spensa that taynix are extremely deadly, but Spensa reassured them that the creature just closely resembles a taynix. Morriumur warned Spensa to keep it hidden, then leaves. Some time later, Morriumur participated in another practice session with the delver maze, this time being observed by several high-ranking Superiority officials.
+En un día libre del entrenamiento, Morriumur visitó la vivienda de Spensa para hablar con ella. Morriumur expresó sus dudas a Spensa, preguntándose si merece la pena entrenarle, y Spensa dijo que sí. Morriumur llevó a Spensa a dar un paseo para visitar un jardín acuático, y ambos hablaron de los padres de Morriumur y de la naturaleza de la Supremacía. Al regresar al apartamento de Spensa, Morriumur vio a [[Babosa Letal]], la [[Taynix\|taynix]] mascota de Spensa. Morriumur se horrorizó y advirtió a Spensa de que los taynix son extremadamente mortales, pero Spensa le aseguró que la criatura sólo se parecía mucho a un taynix. Morriumur advirtió a Spensa que lo mantuviera oculto, y luego se marchó.[12] Algún tiempo después, Morriumur participó en otra sesión de prácticas con el laberinto del zapador, esta vez siendo observado por varios altos cargos de la Supremacía.
 
-### Arrival of the Delver
-After a decoy drone created by Spensa was found aboard the *[[Weights and Measures\|Weights and Measures]]*, Winzik issued an order for all pilots to report to the *Weights and Measures* for immediate departure. He announced that the drone contained a weapon that was human in origin, and they were going to hyperjump to [[Detritus\|Detritus]] and wipe out the [[Defiant Defense Force\|human military force]] there. Morriumur was worried, telling Spensa that they were trained to fight Delvers, not humans. At the last minute, Morriumur chose not to go and decided they were done being a pilot.
-Morriumur went back to their family, who decided that they didn't like the current draft of Morriumur. Their family decided that they should try again, and they all gathered to say goodbye. Though they assured Morriumur that they shouldn't take it as a rejection, but Morriumur couldn't help but see it that way. Their family saw them as too aggressive, and were disappointed that they'd chosen to become a pilot. As Morriumur got into the drafting pod and was about to be redrafted, the entire room shook. Morriumur looked and saw that a delver was attacking Starsight. Though both halves of their mind told them to flee, instead Morriumur went to help stop the delver. They boarded an unarmed shuttle equipped with an industrial light-lance, then flew out towards the delver. Spensa and Vapor tried to get to the delver's heart, but got separated. Spensa became disoriented by the visions projected into her mind by the delver, but Morriumur came to her rescue. Because of Morriumur's nature as a draft, the delver projected two different visions to the different halves of their brain. Morriumur was able to easily see through the projections, and guide Spensa to the delver's heart. There was air and gravity inside the heart, and Morriumur got out of their ship to get Spensa out of her cockpit. There was a deep black hole in the heart, which Morriumur helped Spensa jump into.
-Shortly after, the delver vanished, and Spensa appeared floating in space. Morriumur acted quickly, pulling Spensa into their ship's cockpit. Morriumur returned to Starsight carrying Spensa, and was greeted with cheers. They were confused, thinking people would be angry when they flew into battle. Once Morriumur became a celebrity, their family changed their minds about redrafting them, and the draft of Morriumur was born as a newborn purple dione.
+### Llegada del zapador
 
+Después de que un dron señuelo creado por Spensa fuera encontrado a bordo de la nave *[[Pesos y Medidas]]*, Winzik emitió una orden para que todos los pilotos se presentaran en dicha nave para partir inmediatamente. Anunció que el dron contenía un arma de origen humano, y que iban a realizar un hipersalto a [[Detritus]] y acabar con la [[Fuerza de Defensa Desafiante\|fuerza militar humana]] de allí. Morriumur estaba preocupado, y le dijo a Spensa que les habían entrenado para luchar contra los zapadores, no contra los humanos.[13] En el último momento, Morriumur optó por no ir y decidió que había dejado de ser piloto.[14]
 
+Morriumur volvió con su familia, que decidió que no le gustaba el croquis actual de Morriumur. Su familia decidió que debían intentarlo de nuevo, y todos se reunieron para despedirse. Aunque le aseguraron a Morriumur que no debía tomárselo como un rechazo, Morriumur no pudo evitar verlo así. Su familia le veía demasiado agresivo, y le decepcionaba que hubiera elegido ser piloto. Cuando Morriumur se metió en la cápsula de reclutamiento y estaba a punto de ser rehecho, toda la sala tembló. Morriumur miró y vio que un zapador estaba atacando a Visión Estelar.[6] Aunque ambas mitades de su mente le decían que huyera, en lugar de eso Morriumur fue a ayudar a detener al zapador. Subió a bordo de una lanzadera desarmada equipada con una lanza de luz industrial y voló hacia el zapador. Spensa y Vapor intentaron llegar al corazón del zapador, pero se separaron. Spensa quedó desorientada por las visiones que el zapador proyectaba en su mente, pero Morriumur acudió en su ayuda. Debido a la naturaleza de Morriumur como croquis, el zapador proyectó dos visiones diferentes a las distintas mitades de su cerebro. Morriumur pudo ver fácilmente a través de las proyecciones y guiar a Spensa hasta el corazón del zapador. Había aire y gravedad dentro del corazón, y Morriumur salió de su nave para sacar a Spensa de su cabina. Había un profundo agujero negro en el corazón, al que Morriumur ayudó a Spensa a saltar.[7]
 
-https://coppermind.net/wiki/Morriumur
+Poco después, el zapador desapareció y Spensa apareció flotando en el espacio. Morriumur actuó con rapidez, metiendo a Spensa en la cabina de su nave. Morriumur regresó a Visión Estelar llevando a Spensa, y fue recibido con vítores. Estaban confusos, pensando que la gente se enfadaría cuando volaran a la batalla. Una vez que Morriumur se convirtió en una celebridad, su familia cambió de opinión sobre volver a crearlo, y el croquis de Morriumur nació como une dione púrpura recién nacide.[15]

@@ -1,84 +1,73 @@
-|**Hesho**|
+---
+url: "https://es.coppermind.net/wiki/Hesho"
+---
+|**Hesho **||
 |-|-|
-||
-|**Titles**|Your Normalness, Unexalted One Who Is Not King, Unexalted One|
-|**Aliases**|Darkshadow, Mask|
-|**Groups**|[[Flowers of Night's Last Kiss Flight\|Flowers of Night's Last Kiss Flight]]|
-|**Species**|[[Kitsen\|Kitsen]]|
-|**Homeworld**|[[Evershore (planet)\|Evershore]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Starsight\|Starsight]]*|
+|||
+|**Títulos **|Su normaleza,[1] su ineminencia que no es rey,[2] ineminencia[2]|
+|**Apodos **|Sombraoscura, Exiliado Enmascarado|
+|**Grupo **|[[El Último Beso de las Flores Nocturnas]]|
+|**Especie **|[[Kitsen]]|
+|**Mundo natal **|[[Orilla Perpetua(planeta)\|Orilla Perpetua]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Estelar]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Cytonic (book)\|Cytonic]]*, *[[Evershore (novella)\|Evershore]]*, and *[[Defiant (book)\|Defiant]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Citónica (libro)\|Citónica]]*, *[[Perpetua]]*, y *[[Desafiante (libro)\|Desafiante]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*I have been . . . overruled. What a curious experience.*”
-\-Hesho, after his crewmembers convince him to spare Spensa[3]
+>“*Me han. . . desautorizado. Qué experiencia más curiosa. *”
+>\- Hesho, después de que sus compañeros le convenzan de que perdone a Spensa[3]
 
+**Hesho** es un capitán [[Kitsen\|kitsen]] y antiguo rey de una monarquía absoluta de su especie. Trabajando en un nave que formaba parte de la flota de la [[Supremacía]], fue trasladado a la [[Ninguna-parte\|ninguna-parte]] en un ataque de los [[Zapador\|zapadores]] y se unió a la [[Facción de los Cañoneros]], convirtiéndose en el campeón pirata durante un breve periodo de tiempo.[4][5]
 
-**Hesho** is a [[Kitsen\|kitsen]] captain and the former king of an absolute monarchy of his species. Working upon a ship training in the [[Superiority\|Superiority]] fleet, he was transferred to the [[Nowhere\|nowhere]] in a [[Delver\|delver]] attack and joined with the [[Cannonade Faction\|Cannonade Faction]], becoming the pirate champion for a short time.
+![[attachments/300px-Hesho_and_bodyguard_by_Brent_Donoho.jpg|]] 
 
- 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+>“*Aunque has combatido de forma admirable, te derrotaré y compondré un poema para tu funeral. . . para tu fiesta de jubilación. *”
+>\- Hesho durante su duelo con Spensa[5]
 
-2. [[#Leader of the kitsen]] 
+Hesho tiene el pelaje blanco con un patrón rojo en el hocico y las orejas.[6] Suele vestir ropas de seda de aspecto formal, como otros miembros del gobierno kitsen.[7][6][2] Su voz, al menos según la interpreta un alfiler traductor, es sorprendentemente grave para un ser tan pequeño y suena aristocrática y regia.[7]
 
+A pesar de que la estructura de gobierno de los kitsen ha cambiado a una democracia, Hesho sigue siendo tratado, y actúa, como un rey. Sus compañeros de tripulación le muestran una gran deferencia; tiene un séquito de otros kitsen que le dan de comer,[6] le abanican,[8] y le llevan de un lado a otro,[9] todo lo cual él acepta incuestionablemente como lo que le corresponde. Aunque el comportamiento de Hesho ha reflejado en gran medida su condición previa de monarca, intenta animar a su pueblo a la democracia y a tomar sus propias decisiones.[2] Se toma con calma el desafío a sus decisiones e intenta activamente escuchar e incorporar los deseos de los que le rodean.[3] Cuando se enfrentó a la traición de Spensa, se basó en las opiniones de los otros kitsen y superó sus sentimientos heridos para hacer lo correcto y apoyarla en la batalla.[3]
 
-3 History. [[#History]] 
+## Atributos y habilidades
 
-3. [[#King Hesho]] 
-3. [[#Captain Hesho]] 
-3. [[#Rescue from the nowhere]] 
+>“*Todos debemos aceptar que tenemos el potencial de hacer cosas terribles. Forma parte de comprender nuestro lugar en el universo, nuestro acervo y nuestra naturaleza. Pero en esa aceptación yace la fuerza, pues el potencial puede rechazarse. Todo héroe que pudo ser un monstruo es más heroico por las decisiones que tomó para emprender un camino distinto. *”
+>\- Hesho [10]
 
+Hesho tiene habilidad para la poesía. Se presenta como un humilde poeta y afirma que habría sido poeta en otra vida.[11][9] Su formación poética se manifiesta en los elaborados nombres que da a las cosas, como *[[El Último Beso de las Flores Nocturnas]]* (para lo que la Supremacía llamó Escuadrón Quince)[9] o *El Viento que se Entremezcla con el Último Aliento de un Hombre* (para [[Vapor]]).[12]
 
-4 Relationships. [[#Relationships]] 
+### Líder de los kitsen
 
-4. [[#Spensa]] 
+Como antiguo rey de una parte considerable de su planeta natal, sigue teniendo una gran lealtad e influencia dentro de la nación y es de suponer que podría conseguir que su gobierno y su pueblo hicieran cualquier cosa que estuviera en su mano por él.
 
+Pasó la mayor parte de su vida preparándose para convertirse en el monarca de su nación,[2] y esa historia se nota mucho en su forma de comportarse y en la de los kitsen que le rodean. Aunque oficialmente es sólo un miembro de un gobierno democrático en el momento en que viaja al programa piloto de reclutamiento de la [[Supremacía]],[7] sigue recibiendo un trato especial por parte de los demás kitsen. A pesar de ello, parece creer sinceramente que lo mejor para su pueblo será alejarse de una monarquía, al menos dadas las normas de la Supremacía al respecto, y se esfuerza en consecuencia para ayudar a que el proceso avance. Por ejemplo, intenta animar a la senadora [[Aria]] a que tome una decisión política por su cuenta, pero ella se muestra confusa e incapaz de aportar ninguna idea que no implique simplemente hacer lo que él quiere.[2]
 
-5 See Also. [[#See Also]] 
-6 Notes. [[#Notes]] 
+## Historia
 
+### Rey Hesho
 
-## Appearance and Personality
->“*Though you have fought admirably, I will defeat you, and compose poetry for your funeral[...]for your retirement party.*”
-\-Hesho during his duel with Spensa[5]
+El reino de Hesho ocupaba más de un tercio del [[Planeta natal kitsen\|planeta natal kitsen]]. Tres semanas antes de viajar a [[Visión Estelar]], abandonó el trono, convirtiéndose en miembro de la asamblea democrática kitsen y capitán de una nave.[12][9] El estatus de Hesho como antiguo rey de su pueblo es algo cuestionable, ya que parece llevar el título sólo de nombre,[6] y el nuevo senado tiende a votar unánimemente en contra de sus deseos en un aparente intento de demostrar que son independientes.[9] Está decidido a convencer a todos a su alrededor de que ya no es el monarca de su pueblo.[8]
 
+### Capitán Hesho
 
-Hesho has white fur with a pattern in red on his snout and ears. He often wears formal-looking silk clothing, like others in the kitsen government. His voice, at least as rendered by a translator pin, is surprisingly deep for such a small being and sounds aristocratic and regal.
-Despite the kitsen's change in government structure to a democracy, Hesho is still treated, and acts, like a king. His fellow crew members show him great deference; he has an entourage of other kitsen who feed him, fan him, and drive him around, all of which he accepts unquestionably as his due. Although Hesho's behavior has largely reflected his prior status as a monarch, he does genuinely try to encourage his people towards democracy and making their own decisions. He takes defiance against his decisions in stride and actively tries to listen to, and incorporate the desires of those around. When faced with betrayal by Spensa, he drew on the opinions of the other kitsen and pushed through his hurt feelings to ultimately do the right thing and support her in battle.
+Hesho viaja a Visión Estelar con un contingente de unos cincuenta de sus antiguos súbditos, incluida su portadora de escudo, [[Kauri]], y una senadora, [[Aria]], para demostrar que su raza es digna de la ciudadanía primaria dentro de la [[Supremacía]].[7][11] Entabla amistad con Spensa, que con el tiempo se convierte en una alianza. Esta alianza sobrevive tras la muerte de Hesho a manos de [[Brade]] durante el ataque de [[Winzik]] a [[Detritus]]. Kauri toma el mando del [[Nada a Contracorriente en un Arroyo que Refleja el Sol]] tras su muerte, aunque no está claro si fue designada formalmente como su sucesora como capitana de los kitsen o si simplemente tomó el mando temporalmente hasta el final de la batalla.[13]
 
-## Attributes and Abilities
->“* All people must accept that we have the potential to do terrible things. It is part of seeing our place in the universe, our heritage, and our natures. But in that acceptance, we gain strength, for potential can be refused. Any hero who could have been a monster is more heroic for the choices he or she made to walk another road. *”
-\- Hesho [10] 
+### Rescate de la ninguna-parte
 
-Hesho has skill in poetry. He introduces himself as a humble poet and claims that he would have been a poet in another life. His poetic background shows up in the elaborate names he bestows on things, such as *[[Flowers of Night's Last Kiss Flight\|Flowers of Night's Last Kiss]]* (for what the Superiority dubbed Flight Fifteen) or *The Wind That Mingles with a Man's Dying Breath* (for [[Vapor\|Vapor]]).
+Para sorpresa de Spensa, se revela que sobrevivió a su aparente muerte y fue succionado a la ninguna-parte, donde perdió la memoria. Se convirtió en piloto de caza estelar de los Cañoneros, una de las organizaciones piratas de la ninguna-parte, pero más tarde ayudó a Spensa después de que ella le dijera quién era. Consigue escapar de la ninguna-parte con Spensa y Babosa Letal hacia Detritus.
 
-### Leader of the kitsen
-As the former king of a considerable portion of his entire home planet, he continues to command great loyalty and influence within the nation and would presumably be able to get his government and people to do just about anything within their power for him.
-He spent most of his life preparing to become the monarch of his nation, and that history very much shows in the way he and the kitsen around him behave. Even though he is officially just one member of a democratic government by the time he travels to the [[Superiority\|Superiority's]] pilot recruitment program, he is still treated specially by the other kitsen. In spite of that, he seems to genuinely believe that it will be best for his people to move away from a monarchy, at least given the Superiority's rules on the matter, and he makes efforts accordingly to help the process along. For example, he tries to encourage Senator [[Aria\|Aria]] to make a policy decision on her own, but she is confused and unable to come up with any ideas that don't involve just doing what he wants.
+## Relaciones
 
-## History
-### King Hesho
-Hesho's kingdom took up over a third of the [[Kitsen homeworld\|kitsen homeworld]]. Three weeks before traveling to [[Starsight (station)\|Starsight]], he stepped away from the throne, becoming instead a member of the kitsen democratic assembly and a ship captain. Hesho's status as former king of his people is somewhat questionable, as he seems to bear the title in all but name, and the new senate tends to unanimously vote against his wishes in an apparent attempt to prove that they are independent. He is determined to convince all around him that he is no longer the monarch of his people.
-
-  With Skyward Flight
-### Captain Hesho
-Hesho travels to Starsight with a contingent of around fifty of his former subjects, including his shieldbearer, [[Kauri\|Kauri]], and a senator, [[Aria\|Aria]], to prove that their race is worthy of primary citizenship within the [[Superiority\|Superiority]]. He forms a friendship with Spensa, which eventually morphs into an alliance. This alliance survives past Hesho's death at the hands of [[Brade\|Brade]] during [[Winzik\|Winzik's]] attack on [[Detritus\|Detritus]]. Kauri takes command of the [[Swims Against the Current in a Stream Reflecting the Sun\|Swims Against the Current in a Stream Reflecting the Sun]] following his death, though it is unclear whether she was formally designated as his successor as the kitsen's captain or if she simply temporarily took command until the end of the battle.
-
-### Rescue from the nowhere
-To Spensa's surprise, he is revealed to have survived in his apparent death and was sucked in the nowhere, where he lost his memory. He became a starfighter for Cannonade, one of the pirate organizations of the nowhere, but later aided Spensa after she told him who he was. He  successfully escapes from the nowhere with Spensa and Doomslug to Detritus.
-
-## Relationships
 ### Spensa
-After Hesho discovers that "[[Alanik\|Alanik]]" was actually the human [[Spensa\|Spensa]] all along, he becomes outraged and terrified and appears to be on the verge of shooting her. The members of his crew, however, talk him out of doing so -- the first seen instance of other kitsen going against his wishes in any meaningful way. Despite his kingly tendencies, he takes their desires into account and continues to work with Spensa, describing the experience of being overruled as curious.
 
-## See Also
-[[Gaualako-An\|Gaualako-An]]
-[[Kitsen\|Kitsen]]
-[[Kauri\|Kauri]]
+Cuando Hesho descubre que "[[Alanik]]" era en realidad la humana [[Spensa]], se indigna y aterroriza, y parece a punto de dispararle. Sin embargo, los miembros de su tripulación le convencen para que no lo haga: es la primera vez que se ve a otros kitsen ir en contra de sus deseos de forma significativa. A pesar de sus tendencias de rey, tiene en cuenta sus deseos y continúa trabajando con Spensa, describiendo la experiencia de ser desautorizado como curiosa.[3]
 
+## Ver también
 
-https://coppermind.net/wiki/Hesho
+- [[Gaualako-An]]
+
+- [[Kitsen]]
+
+- [[Kauri]]

@@ -1,21 +1,23 @@
-|**Nuluba**|
+---
+url: "https://es.coppermind.net/wiki/Nuluba"
+---
+|**Nuluba **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Vormel\|Vormel]]|
-|**Profession**|Pirate|
-|**Species**|[[Varvax\|Varvax]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Cytonic (book)\|Cytonic]]*|
+|**Familia **||
+|**Cónyuge **|[[Vormel]]|
+|**Oficio **|Pirata|
+|**Especie **|[[Varvax]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Citónica (libro)\|Citónica]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Cytonic (book)\|Cytonic]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Citónica (libro)\|Citónica]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Nuluba** is a [[Varvax\|varvax]] pirate in the [[Belt\|belt]] of the [[Nowhere\|nowhere]]. She is a member of the [[Broadsider Faction\|Broadsider Faction]], working on the ground crew of [[Cutlass Flight\|Cutlass Flight]] alongside [[Maksim\|Maksim]].
+**Nuluba** es una [[Varvax\|varvax]] pirata del [[Cinturón\|cinturón]] de la [[Ninguna-parte\|ninguna-parte]]. Es miembro de la [[Facción de los Costaderos]], y trabaja en la tripulación de tierra de [[Escuadrón Alfanje]] junto a [[Maksim]].[1]
 
-## History
-### Before Becoming a Pirate
-Nuluba used to do customer analysis for the methane utility farms on [[Tuma\|Tuma]], in an irrelevant department. She had access to a lot of information, including population statistics for several planets. She became too curious about the data, and started asking too many questions. One of her jobs was looking at population statistics for species of “lesser intelligence”, who were deemed “aggressive”. The Superiority said that those species killed each other often through intraspecies murder, but Nuluba found that to not be the case. Nuluba started gathering proof, and was proud of her revolutionary research about how wrong their assumptions of “aggressive” species were. The Superiority threw her into the nowhere to keep her quiet, before she even got to see her mate, [[Vormel\|Vormel]], again. Afterward she joined with the pirates, in the Broadsider faction.
+## Historia
 
+### Antes de convertirse en pirata
 
-
-https://coppermind.net/wiki/Nuluba
+Nuluba solía hacer análisis de clientes para las granjas de metano de [[Tuma]], en un departamento irrelevante. Tenía acceso a mucha información, incluidas las estadísticas de población de varios planetas. Se volvió demasiado curiosa con los datos y empezó a hacer demasiadas preguntas. Uno de sus trabajos consistía en examinar las estadísticas de población de las especies de "menor inteligencia", consideradas "agresivas". La Supremacía decía que esas especies se mataban entre sí a menudo mediante asesinatos intraespecies, pero Nuluba descubrió que no era así. Empezó a reunir pruebas, y estaba orgullosa de su revolucionaria investigación sobre lo erróneas que eran sus suposiciones sobre las especies "agresivas". La Supremacía la arrojó a ninguna-parte para mantenerla callada, antes incluso de que pudiera volver a ver a su compañero, [[Vormel]]. Después se unió a los piratas, en la facción Costadera.[2]

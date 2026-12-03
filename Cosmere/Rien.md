@@ -1,14 +1,14 @@
-|**Rien**|
+---
+url: "https://es.coppermind.net/wiki/Rien"
+---
+|**Rien **||
 |-|-|
-|**Profession**|Soldier|
-|**Groups**|[[Dalinar's elites\|Dalinar's elites]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Soldado|
+|**Grupo **|[[Élites de Dalinar]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Rien** is one of [[Dalinar's elites\|Dalinar's elites]] during the battle with [[Kalanor\|Kalanor]] in 1145.
-Just before the engagement, Rien, along with the other elites, asks [[Dalinar\|Dalinar]] for orders, and Dalinar tells him to stay out of his way.
+**Rien** es uno de los miembros de la [[Élites de Dalinar\|élite de Dalinar]] durante la batalla con [[Kalanor]] en 1145.[1]
 
-
-
-https://coppermind.net/wiki/Rien
+Antes del enfrentamiento, Rien, junto con otros miembros de la élite, le pide órdenes a [[Dalinar]], y éste le contesta que no le moleste.[1]

@@ -1,153 +1,139 @@
-|**Turinad Sebarial**|
+---
+url: "https://es.coppermind.net/wiki/Turinad_Sebarial"
+aliases:
+  - "Sebarial"
+  - "Turinad"
+---
+|**Turinad Sebarial **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Palona\|Palona]]|
-|**Ancestors**|[[Sadees\|Sadees]]|
-|**Titles**|[[Highprince\|Highprince]] of [[Alethkar\|Alethkar]], [[Highprince of Commerce\|Highprince of Commerce]]|
-|**Groups**|Sebarial army|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Sebarial_by_Marie_Seeberger.jpg]]||
+|**Familia **||
+|**Cónyuge **|[[Palona]]|
+|**Ancestros **|[[Sadees]][1]|
+|**Títulos **|[[Alto príncipe]] de [[Alezkar]], [[Alto Príncipe de Comercio]]|
+|**Grupo **|Ejército de Sebarial|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*I hate [the other highprinces]. But I try to hate everyone. That way, I don't risk leaving out anyone particularly deserving.*”
-\-Sebarial to Shallan Davar[2]
+>“*Los odio [a los otros altos príncipes]. Pero procuro odiar a todo el mundo. Así no corro el riesgo de dejar fuera a alguien que se lo merezca especialmente. *”
+>\- Sebarial a Shallan Davar[2]
 
+El **alto príncipe Turinad[3] Sebarial** es un [[Alto príncipe\|alto príncipe]] de [[Alezkar]], en [[Roshar]]. Su estandarte, de color negro sobre dorado,[4] está formado por los [[Glifos\|glifos]] sebes* y laial* estilizados como una [[Anguila aérea\|anguila aérea]].[2]
 
-**Highprince Turinad Sebarial** is a [[Highprince\|highprince]] of [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. His banner, colored black on gold, consists of the *[[/wiki/Glyphs/Index#Sebes]]* and *[[/wiki/Glyphs/Index#Laial]]* [[Glyphs\|glyphs]] stylized as a [[Skyeel\|skyeel]].
-Sebarial's princedom lies in southern Alethkar. A large force of civilians and only a minimum of soldiers comprise his commerce-centric warcamp at the [[Shattered Plains\|Shattered Plains]]; his is the southernmost warcamp, approximately an hour from [[Dalinar\|Dalinar's]] via carriage.
+El principado de Sebarial se encuentra en el sur de Alezkar.[5] Una gran cantidad de civiles y solo un mínimo de soldados componen su campamento de guerra centrado en el comercio en las [[Llanuras Quebradas]];[2] el suyo es el campamento de guerra más meridional, ubicado aproximadamente a una hora en carruaje del de [[Dalinar]].[6]
 
-## Contents
+## Apariencia y Personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Sebarial es regordete y barbudo. En apariencia es un hombre muy insoportable, grosero, perezoso y vulgar, y da la impresión de ser un necio, aunque en realidad es bastante inteligente y muy astuto. Evita mostrar públicamente su interés por la política alezi, pero en privado sí le presta atención.[7] Suele llevar un atuendo con una [[Takama\|takama]] hasta algún tiempo después de su traslado a [[Urithiru]] y su participación en la administración del lugar, tras lo cual comienza a vestir ropas de un estilo similar al de un mercader de [[Thaylen]]; esto podría ser resultado de la influencia de [[Palona]].[8]
 
-3. [[#Vengeance Pact]] 
-3. [[#Battle of Narak]] 
-3. [[#Urithiru]] 
-3. [[#Battle of Thaylen Field and Aftermath]] 
+Aunque el propio Sebarial no es muy religioso, sus [[Fervoroso\|fervorosos]] son bastante devotos.[9] Asimismo, aunque él mismo es inútil en la batalla, se encarga de que sus soldados estén bien entrenados. El talento de Sebarial es que sabe contratar a las personas adecuadas para cada trabajo.[10] Con el tiempo, demuestra ser fiable a la hora de conseguir resultados. En el fondo, quiere ser útil. [8]
 
+- Imaágenes de Sebarial
 
-4 Relationships. [[#Relationships]] 
+- ![[attachments/120px-Sebarial_sketches.jpg]] 
 
-4. [[#Palona]] 
-4. [[#Shallan]] 
+de User: Sheep
 
+- ![[attachments/52px-Sebarial_takama.jpg]] 
 
-5 Quotes. [[#Quotes]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+de User: Sheep
 
+- ![[attachments/120px-Sebarial_by_Marie_Seeberger.jpg]] 
 
-## Appearance and Personality
-Sebarial is plump and bearded. He is outwardly a very obnoxious, rude, lazy, and vulgar man and comes across as a fool, though he is actually quite intelligent and very sly. He avoids publicly showing his interest in Alethi politics, but privately he does pay attention. He typically wears an outfit featuring a [[Takama\|takama]] until some time after the move to [[Urithiru\|Urithiru]] and his involvement in administration there, after which he begins wearing clothing of a style similar to that of a [[Thaylen\|Thaylen]] merchant; this could be a result of [[Palona\|Palona's]] influence.
-Though Sebarial himself is not very religious, his [[Ardent\|ardents]] are quite devout. Likewise, though he himself is useless in battle, he sees to it that his soldiers are well trained. Sebarial's genius is that he knows how to hire the right people for a job. Over time, he proves himself reliable in getting things accomplished. Underneath his flippant exterior, he wants to be useful.
+de Marie Seeberger
 
+- ![[attachments/120px-Dance_by_Elisgardor.jpg]] 
 
-Images of Sebarial
+de Elisgardor Con [[Palona]]
 
+- ![[attachments/120px-Calm_Among_the_Chaos_by_Marie_Seeberger.jpg]] 
 
+de Marie Seeberger Durante la [[Batalla de Narak\|batalla de Narak]]
 
+## Atributos y habilidades
 
+Sebarial es un astuto y hábil hombre de negocios. Consigue satisfacer todas las necesidades de manufactura y agricultura de los campamentos de guerra, obteniendo grandes beneficios para sí mismo. *[expandir]*
 
+## Historia
 
+Sebarial accedió a su cargo de alto príncipe en algún momento antes de que [[Gavilar]] consiguiera unir y asumir el reinado de Alezkar, y no se mostró comprometido en lo referente a su apoyo. El día de la batalla de Gavilar y Dalinar contra [[Kalanor]], Sebarial alegó problemas de suministro para justificar su ausencia, pero Dalinar lo conocía lo suficiente como para saber que solo evitaba tomar partido en la guerra.[11] Años más tarde, Sebarial asistió al funeral de Gavilar y parecía esperar que Dalinar, conocido por su embriaguez en aquella época, provocara algún tipo de altercado.[12]
 
+### Pacto de la Venganza
 
+>“*Anguila astuta. Mientras los demás luchan en la guerra, tú fundamentas una economía. *”
+>\- Shallan a Sebarial[2]
 
+Sebarial acompañó a los demás altos príncipes alezi a las Llanuras Quebradas para cumplir el [[Pacto de la Venganza]] Sin embargo, como reconocía que las batallas por las [[Gema corazón\|gemas corazón]] significaban que Alezkar nunca abandonaría por completo los campamentos de guerra, prefirió centrarse en la construcción de molinos, granjas y otras fábricas en lugar de participar en las carreras por las mesetas; su floreciente economía mantenía mercados, viviendas totalmente construidas e incluso campos de [[Lavis\|lavis]] al suroeste del campamento. Su campamento de guerra, que reflejaba su predicción de la presencia semipermanente de Alezkar allí, estaba construido de forma mucho más parecida a una ciudad que cualquiera de los otros, con calles rectas y edificios diseñados con tejados, esquinas y lados redondeados para repeler mejor los vientos de las [[Alta tormenta\|altas tormentas]].[2][6]
 
+Tras el primer atentado del [[Asesino de Blanco]] contra la vida del rey [[Elhokar]], el rey y los altos príncipes se reunieron para tratar el asunto. A Sebarial, cuya contribución a la reunión se limitaba a picar algo y hacer comentarios ingeniosos, se le presentó una oportunidad inesperada cuando [[Shallan Davar]] llegó en medio de la reunión; buscando una forma de evitar vivir bajo la atenta mirada de [[Dalinar]]. Alegó que Sebarial había sido el primero en ofrecerle un lugar donde quedarse en las Llanuras Quebradas. Tras observar el modo en que los demás habían intentado arrebatársela, él afirmó tener un parentesco lejano con Shallan y confirmó su historia.[7] Tras compartir un viaje en carruaje de vuelta a su campamento de guerra, Sebarial le dio a Shallan alojamiento en su mansión y un puesto como empleada suya encargada de administrar sus finanzas personales.[2][13]
 
+>“*Tengo un presentimiento respecto a ti, Dalinar, viejo amigo. Creo que es aconsejable estar cerca de ti. Algo va a suceder aquí en las Llanuras, y la oportunidad surge como el amanecer.*”
+>\- Sebarial a Dalinar[14]
 
+Sebarial pasaba gran parte de su tiempo holgazaneando, evitando poner en orden sus libros de contabilidad o encargarse de otros detalles de la organización de su casa. [15] Asistía a actos importantes, como el duelo de [[Adolin]] contra otros cuatro [[Portador de esquirlada\|portadores de esquirlada]][16], pero por lo demás era conocido por eludir sus responsabilidades. [17] Por ello, Dalinar se sorprendió cuando Sebarial trajo a su ejército para que se uniera a él en su expedición a [[Sedetormenta]] para poner fin a la guerra con los [[Parshendi\|parshendi]] y descubrir [[Urithiru]]. [14]
 
+![[attachments/300px-Calm_Among_the_Chaos_by_Marie_Seeberger.jpg|Relajándose durante la batalla]] 
 
+### Batalla de Narak
 
+Aunque Sebarial no participó personalmente en los combates, participó en las sesiones de planificación táctica mientras avanzaban hacia la ciudad de Narak.[18] Cuando llegó la [[Batalla de Narak\|batalla]], Dalinar le ordenó que permaneciera en la tienda de mando y le dio a [[Teleb]] el mando de su ejército con [[Rust Elthal\|Rust]] y [[Serugiadis]], otros dos portadores de esquirlada, para que lo ayudaran. Sebarial pareció irónicamente reconfortado al ver a través de la fachada de confianza que Dalinar había mostrado a los demás altos príncipes.[10]
 
-
-
-
-
-
- With [[Palona\|Palona]]
-
-
-
-
-
- During the [[Battle of Narak\|Battle of Narak]]
-
-
-
-## Attributes and Abilities
-Sebarial is a shrewd, skilled businessman. He successfully maneuvers his way into providing all of the manufacturing and farming needs of the warcamps, earning a hefty profit for himself. 
-
-## History
-Sebarial gained his role as highprince sometime before [[Gavilar\|Gavilar]] managed to unite and take the kingship of Alethkar, and he was noncommittal in his support. The day of Gavilar and Dalinar's battle against [[Kalanor\|Kalanor]], Sebarial cited supply issues as the reason he hadn't shown up, but Dalinar knew him well enough to know he was just avoiding choosing a side in the war. Years later, Sebarial attended Gavilar's funeral service and seemed to expect Dalinar, who was known for his drunkenness at the time, to make some kind of disruption.
-
-### Vengeance Pact
->“*You sly eel. While the others fight a war, you’ve been building an economy.*”
-\-Shallan to Sebarial[2]
-
-
-Sebarial accompanied the other Alethi highprinces to the Shattered Plains in pursuit of the [[Vengeance Pact\|Vengeance Pact]]. However, because he recognized that the battles for the [[Gemheart\|gemhearts]] meant Alethkar would never completely abandon the warcamps, he preferred to focus on building mills, farms, and other manufactories in lieu of participating in plateau runs; his burgeoning economy supported markets, fully constructed tenements, and even [[Lavis\|lavis]] fields to the southwest of the camp. His warcamp, reflecting his prediction of Alethkar's semi-permanent presence there, was built much more like a city than any of the others, with straight streets and buildings designed with rounded roofs, corners, and sides to better repel winds from [[Highstorm\|highstorms]].
-After the [[Assassin in White\|Assassin in White's]] first attempt on, ostensibly, King [[Elhokar\|Elhokar's]] life, the king and the highprinces convened to discuss matters. Sebarial, whose contributions to the meeting were confined to snacking and making pithy remarks, was faced with an unexpected opportunity when [[Shallan Davar\|Shallan Davar]] arrived in the middle of the meeting; seeking a way to avoid living under [[Dalinar\|Dalinar's]] watchful eye, she alleged that Sebarial had been the first to offer her a place to stay on the Shattered Plains. Having observed the way the others had been trying to snatch her up, he claimed a distant relation to Shallan and confirmed her story. After sharing a carriage ride back to his warcamp, Sebarial gave Shallan rooms in his manor and a position as one of his clerks tasked with organizing his personal finances.
-
->“*I've got a feeling about you, Dalinar old man. I think it's wise to stay close to you. Something's going to happen out there on the Plains, and opportunity rises like the dawn.*”
-\-Sebarial to Dalinar[14]
-
-Sebarial spent a fair amount of his time in idleness, avoiding putting his ledgers in order or seeing to other details of organizing his household. He did attend important functions, including [[Adolin\|Adolin's]] duel against four other [[Shardbearer\|Shardbearers]], but was otherwise noted for shirking his responsibilities. Because of this, Dalinar was shocked when Sebarial brought his army to join him on his expedition to [[Stormseat\|Stormseat]] to end the war with the [[Parshendi\|Parshendi]] and discover [[Urithiru\|Urithiru]].
-
-  Relaxing during the battle
-### Battle of Narak
-Though Sebarial did not partake in fighting personally, he participated in tactical planning sessions as they moved towards the city of Narak. When the [[Battle of Narak\|battle]] arrived, Dalinar ordered him to stay in the command tent and gave [[Teleb\|Teleb]] command of his army with [[Rust Elthal\|Rust]] and [[Serugiadis\|Serugiadis]], two other Shardbearers, to help him. Sebarial seemed ironically comforted to see through Dalinar's confident front that he had shown the other highprinces.
-When it became clear that the Parshendi had successfully summoned an [[Everstorm\|Everstorm]] and the Alethi knew they needed to get onto the [[Oathgate\|Oathgate]] plateau, Sebarial managed to organize his and [[Roion\|Roion's]] armies into an orderly march onto the plateau before sitting down with [[Palona\|Palona]] to eat fruit and drink some wine from Dalinar's stores. He and the other survivors moved into Urithiru and shortly sent word to the warcamps summoning the inhabitants to the tower; his warcamp emptied as everyone obeyed.
+Cuando quedó claro que los parshendi habían convocado con éxito una [[Tormenta eterna\|tormenta eterna]] y los alezi supieron que necesitaban llegar a la meseta de la [[Puerta Jurada]], Sebarial consiguió organizar a su ejército y el de [[Roion]] en una marcha ordenada hacia la meseta antes de sentarse con [[Palona]] a comer fruta y beber vino de los almacenes de Dalinar.[19] Él y los demás supervivientes se trasladaron a Urithiru y en breve enviaron un mensaje a los campamentos de guerra convocando a los habitantes a la torre; su campamento de guerra se vació cuando todos obedecieron.[20]
 
 ### Urithiru
->“*I will note that this Desolation of yours is going to undermine years of my business planning.*”
-\-Sebarial to Shallan[21]
 
-After the Battle of Narak, Sebarial was one of the few survivors Dalinar felt he could fully trust. Because of this, Dalinar called him and [[Aladar\|Aladar]] to the site when Sadeas' body was discovered by members of [[Bridge Four\|Bridge Four]]. In the ensuing discussion, Dalinar named Sebarial [[Highprince of Commerce\|Highprince of Commerce]], recognizing his savvy for managing economic matters. Since the battle had decimated the Alethi troops, Sebarial gave most of his army to Dalinar to be integrated into the Kholin army and kept only a single division for himself. He also attended Dalinar and [[Navani\|Navani's]] wedding. Bridge Four later discovered the body of [[Vedekar Perel\|Vedekar Perel]], and because he was from Sebarial's army, Dalinar and Navani informed him of the murder and the investigation [[Adolin\|Adolin]] was to head.
-Sebarial offered Shallan a room with a balcony in his section of Urithiru, which she gratefully accepted, although she often skipped dining with him and Palona and she only had the most rudimentary furnishings. He himself decorated his quarters extravagantly and hired the services of such people as musicians and masseuses. Sebarial operated his section much the same as his warcamp, keeping commerce flowing at all hours; in fact, in his position as Highprince of Commerce, he shrewdly understood the merchants' motivation behind their complaints at Navani's plans for an orderly market and tacitly approved the formation of the [[Breakaway\|Breakaway]]. He also subsidized liquor sales with low taxes and supplied Dalinar with reports on the tower's commerce. Sebarial intended to return some of his labor force to the warcamps in anticipation of trade opportunities there, and he ended up taking control of the surrounding forest, although without [[Parshmen\|parshmen]] he lacked the proper labor force to produce the needed amount of lumber.
-Navani organized a meeting of the monarchs at Urithiru, to which Sebarial and Palona were invited. They arrived at the last minute without chairs and immediately found the food table, where Sebarial stood for most of the meeting and inserted several sarcastic remarks into the conversation. Although he had already devised a plan for taxing the use of the [[Oathgate\|Oathgates]], Navani gave that responsibility over to Queen [[Fen\|Fen]] instead of to him.
-Because Dalinar's restored memories of his actions at [[Rathalas\|Rathalas]] were so painful he retreated from the public for a while, four of the highprinces--including Sebarial, Aladar, [[Hatham\|Hatham]], and [[Bethab\|Bethab]], who sent his [[Mishinah\|wife]] in his stead--approached Navani with their concerns. They discussed such problems as the infrastructure of the tower, the lack of supplies and labor, and the business of Dalinar becoming highking, all while making it clear that the heart of the problem was a doubt as to Dalinar's motives and capability. During the meeting, Navani was able to allay their concerns, especially after Sebarial voiced his real question: whether Dalinar's plans were all "secretly a way for him to dominate the world."
+>“*Debo recalcar que esta Desolación tuya va a socavar años y años de mi planificación empresarial.*”
+>\- Sebarial a Shallan[21]
 
-### Battle of Thaylen Field and Aftermath
->“*Oh my. Now **this** should be interesting.*”
-\-Sebarial on Queen Jasnah[31]
+Tras la batalla de Narak, Sebarial fue uno de los pocos supervivientes en los que Dalinar sentía que podía confiar plenamente. Por ello, Dalinar lo llamó a él y a [[Aladar]] para que acudieran al lugar en que los miembros del [[Puente Cuatro]] descubrieron el cadáver de Sadeas. En la discusión posterior, Dalinar nombró a Sebarial [[Alto Príncipe de Comercio]], reconociendo su habilidad para gestionar asuntos económicos.[22] Como la batalla había diezmado las tropas alezi, Sebarial entregó la mayor parte de su ejército a Dalinar para que lo integrara en el ejército Kholin y conservó solo una división para sí mismo.[23] También asistió a la boda de Dalinar y [[Navani]].[24] Más tarde, el Puente Cuatro descubrió el cadáver de [[Vedekar Perel]] y, como pertenecía al ejército de Sebarial, Dalinar y Navani lo informaron del asesinato y de la investigación que [[Adolin]] iba a dirigir.[25]
 
-Navani and the highprinces successfully kept the tower running until Dalinar was well enough to fill his role again. Dalinar took a small group to [[Thaylen City\|Thaylen City]] to attend the ill-fated meeting of the [[Coalition of monarchs\|coalition of monarchs]] when [[Taravangian\|Taravangian]] leaked information to each group aimed at undermining their trust in him; during that time, Sebarial remained at Urithiru. He was at the tower when an invasion of Parshendi arrived with the intent of keeping the Alethi from sending reinforcements to the [[Battle of Thaylen Field\|Battle of Thaylen Field]] through the Oathgate to Thaylen City, and he followed Aladar's lead in pulling troops up higher into Urithiru.
-After the battle was won, the coalition met again in Urithiru. While the Kholins discussed who would take over the rule of Alethkar, Sebarial pretended to sleep while Palona delighted herself in recent gossip. Sebarial was pleased that the Kholins chose Jasnah, taking pleasure in the others' looks of worry.
-A year later, Sebarial stayed behind at Urithiru to aid with the tower's administration while Dalinar and the rest of the coalition's army went to [[Emul\|Emul]] to take back strategic land. He and Navani watched the army transfer to [[Azir\|Azir]] together, discussing Taravangian and then Palona. As they entered the tower once more, Navani asked him to oversee the old warcamps and bring them completely under the coalition's control. Before leaving, Sebarial brought up the fact that Palona wouldn't marry him, and Navani advised him to let her see his sincerity. After the [[Fused\|Fused]] started destroying the bridges and raiding caravans on the way from the warcamps to Urithiru, Sebarial put together a team to establish a safer route. Sebarial also came to suspect that [[/wiki/Fused#Brands]] had seized control of the underworld in the remnant warcamps, compromising supply lines to Urithiru. He ordered his men to infiltrate the worst gambling dens and criminal hideouts.
+Sebarial le ofreció a Shallan una habitación con balcón en su sección de Urithiru, que ella aceptó agradecida, aunque a menudo se saltaba las cenas con él y Palona y solo disponía del mobiliario más rudimentario.[26] Él, por su parte, decoró sus estancias de forma extravagante y contrató los servicios de músicos y masajistas.[21][27] Sebarial gestionaba su sección de manera muy similar a su campamento de guerra, manteniendo el flujo comercial a todas horas; de hecho, en su posición de Alto Príncipe de Comercio, comprendió astutamente la motivación de los mercaderes tras sus quejas por los planes de Navani de crear un mercado ordenado y aprobó tácitamente la formación de [[El Apartado]].[28] También subvencionó la venta de licor con bajos impuestos y proporcionó a Dalinar informes sobre el comercio de la torre. Sebarial pretendía hacer volver a parte de su mano de obra a los campamentos de guerra en previsión de las oportunidades comerciales que allí se presentaban, y acabó haciéndose con el control del bosque circundante,[21][29] aunque sin [[Parshmenios\|parshmenios]] carecía de la mano de obra adecuada para producir la cantidad de madera necesaria.[3]
 
-## Relationships
+Navani organizó una reunión de los monarcas en Urithiru, a la que fueron invitados Sebarial y Palona. Llegaron en el último momento sin sillas y enseguida encontraron la mesa de la comida, donde Sebarial permaneció de pie durante la mayor parte de la reunión e insertó varios comentarios sarcásticos en la conversación. Aunque ya había ideado un plan para cobrar impuestos por el uso de las [[Puerta Jurada\|Puertas Juradas]],[21] Navani cedió esa responsabilidad a la reina [[Fen]] en vez de a él.[30]
+
+Como a Dalinar le dolían tanto los recuerdos restaurados de sus acciones en [[Rathalas]], se retiró de la escena pública durante un tiempo, cuatro de los altos príncipes -entre ellos Sebarial, Aladar, [[Hatham]] y [[Bethab]] (que envió a su [[Mishinah\|esposa]] en su lugar) se acercaron a Navani con sus preocupaciones. Discutieron problemas como la infraestructura de la torre, la falta de suministros y mano de obra, y el asunto de que Dalinar se convirtiera en alto rey, al tiempo que dejaban claro que el núcleo del problema era la duda sobre los motivos y la capacidad de Dalinar. Durante la reunión, Navani pudo disipar sus preocupaciones, sobre todo después de que Sebarial expresara su verdadera duda: si los planes de Dalinar eran todos «una estratagema secreta para que domine el mundo».[3].
+
+### Batalla de la Explanada Thayleña y consecuencias
+
+>“*Vaya, vaya. **Esto** sí que debería ser interesante.*”
+>\- Sebarial sobre la reina Jasnah[31]
+
+Navani y los altos príncipes consiguieron mantener la torre en funcionamiento hasta que Dalinar se recuperó lo suficiente para volver a desempeñar su papel. Dalinar llevó a un pequeño grupo a [[Ciudad Thaylen]] para asistir a la malograda reunión de la [[Coalición de monarcas\|coalición de monarcas]] cuando [[Taravangian]] filtró información a cada grupo con el fin de minar su confianza en él;[32] durante ese tiempo, Sebarial permaneció en Urithiru. Se encontraba en la torre cuando llegó una invasión de parshendi con el propósito de impedir que los alezi enviaran refuerzos a la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]] a través de la Puerta Jurada a Ciudad Thaylen, y siguió el ejemplo de Aladar al replegar a las tropas a los niveles superiores de Urithiru.[33]
+
+Una vez ganada la batalla, la coalición volvió a reunirse en Urithiru. Mientras los Kholin discutían quién asumiría el gobierno de Alezkar, Sebarial fingía dormir mientras Palona se deleitaba con los últimos cotilleos. Sebarial se alegró de que los Kholin eligieran a Jasnah, disfrutando con las miradas de preocupación de los demás.[31]
+
+Un año después, Sebarial se quedó en Urithiru para ayudar en la administración de la torre mientras Dalinar y el resto del ejército de la coalición se dirigían a [[Emul]] para recuperar tierras estratégicas. Él y Navani observaron juntos el traslado del ejército a [[Azir]], mientras hablaban de Taravangian y luego de Palona. Al entrar de nuevo en la torre, Navani le pidió que supervisara los antiguos campos de guerra y los pusiera completamente bajo el control de la coalición. Antes de marcharse, Sebarial sacó a relucir el hecho de que Palona no quería casarse con él, y Navani le aconsejó que le mostrara su sinceridad.[8] Después de que los [[Fusionado\|Fusionados]] comenzaran a destruir los puentes y a asaltar las caravanas que iban desde los campamentos de guerra hasta Urithiru, Sebarial reunió a un equipo para establecer una ruta más segura.[34] También comenzó a sospechar que los [[Fusionado\|Enmascarados]] habían tomado el control de los bajos fondos en los campamentos de guerra restantes, comprometiendo las líneas de suministro a Urithiru. Ordenó a sus hombres que se infiltraran en las peores casas de juego y escondites criminales.[35]
+
+## Relaciones
+
 ### Palona
->“*If a man takes nothing in his life seriously, it makes a woman wonder. What is **she**? Another joke? Another whim?*”
-\-Navani to Sebarial[8]
 
+>“*Si un hombre no se toma nada de su vida en serio, una mujer se hace preguntas. ¿Qué es ella? ¿Otra broma? ¿Otro capricho? *”
+>\- Navani a Sebarial[8]
 
-[[Palona\|Palona]] is Sebarial's [[Herdaz\|Herdazian]] mistress. She calls him "Turi." And also sometimes "the idiot." She has a much more active hand in running the day-to-day workings of the manor than Sebarial does. They enjoy witty banter and seem genuinely fond of each other despite their outward griping. Palona perfectly complements Sebarial's dichotomy of outward indolence masking inward cleverness with her own lack of arrogance as she takes full advantage of her wealth. Until the [[Contest of champions\|Contest of champions]], she consistently refuses any offer of marriage, however much Sebarial privately but sincerely wishes her to accept. When Dalinar returns from the Spiritual Realm, Sebarial and Palona are wearing a Herdazian wedding ribbon around their wrists, presumably having just married. 
+[[Palona]] es la amante [[Herdaz\|herdaziana]] de Sebarial. Lo llama «Turi» y, a veces, «el idiota». Tiene una participación mucho más activa que Sebarial en el funcionamiento cotidiano de la mansión. Disfrutan del intercambio de pullas ingeniosas y parecen tenerse un afecto sincero a pesar de sus rencillas externas.[2] Palona complementa a la perfección la dicotomía de Sebarial, en la que la indolencia exterior oculta la astucia interior, con su propia falta de arrogancia, ya que aprovecha al máximo su posición económica.[15]  Hasta el [[Duelo de campeones\|duelo de campeones]], ella rechaza sistemáticamente cualquier oferta de matrimonio, por mucho que Sebarial desee en privado, pero sinceramente, que ella acepte.[8] Cuando Dalinar regresa del Reino Espiritual, Sebarial y Palona llevan un lazo de boda herdaziano en la muñeca, presumiblemente recién casados.[36]
 
 ### Shallan
->“*It could be worse... I could be boring as well as expensive.*”
-\-Shallan to Sebarial[7]
 
+>“*Podría ser peor. Yo podría ser aburrida además de cara. *”
+>\- Shallan a Sebarial[7]
 
-[[Shallan Davar\|Shallan Davar]] maneuvers Sebarial into hosting her when she arrives on the Shattered Plains, gambling that he would agree to take her in if he sees it as an opportunity to get one up on [[Dalinar\|Dalinar]]. He claims a distant relation to her, and she begins calling him "Uncle Sebarial." She also specifies a large weekly stipend of three [[Broam\|broams]], which Palona ensures that they pay. Shallan cleans up Sebarial's ledgers for him and lures him with information on [[Urithiru\|Urithiru]] in the event she needs to rely on him to get out onto the [[Shattered Plains\|Shattered Plains]] herself. She continues to ally herself with Sebarial while in Urithiru, although she gets involved in her own projects and doesn't do much more scribe work for him.
+[[Shallan Davar]] convence a Sebarial para que la acoja cuando llegue a las Llanuras Quebradas, apostando a que accederá a acogerla si lo ve como una oportunidad de ganarse a [[Dalinar]]. Afirma tener un parentesco lejano con ella, y ella empieza a llamarle "tío Sebarial". También especifica un gran estipendio semanal de tres [[Broam\|broams]], que Palona se asegura de que le paguen.[7] Shallan revisa los libros de contabilidad de Sebarial y lo atrae con información sobre [[Urithiru]] por si necesitara contar con él para salir ella misma a las [[Llanuras Quebradas]].[13] Continúa aliándose con Sebarial mientras está en Urithiru, aunque se involucra en sus propios proyectos y no hace mucho más trabajo de escriba para él.[21]
 
-## Quotes
->“*Onward, then! To glory and some such nonsense. If we find riches, remember that I get my part! I got here before Aladar. That has to count for something.*”
-\-Sebarial to Dalinar, Roion, and Amaram[14]
+## Citas
 
+>“*¡Adelante, pues! A la gloria y todas esas tonterías. ¡Si encontramos riquezas, recordad que quiero mi parte! Llegué aquí antes que Aladar. Eso tiene que contar para algo. *”
+>\- Sebarial a Dalinar, Roion, y  Amaram[14]
 
->“*Trust a coward to know the smartest way to stay out of fighting.*”
-\-Sebarial about Roion.[18]
+>“*Fiaos de un cobarde que sabe cuál es la forma más inteligente de mantenerse apartado de una pelea.  *”
+>\- Sebarial sobre Roion.[18]
 
+## Curiosidades
 
-## Trivia
-Sebarial and [[Ashweather Cett\|Ashweather Cett]] together would "make a good comedy show."
-
-
-https://coppermind.net/wiki/Turinad_Sebarial
+- Sebarial y [[Ashweather Cett]] juntos «harían un buen espectáculo cómico».[37]

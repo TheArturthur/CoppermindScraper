@@ -1,202 +1,206 @@
-|**Jezrien**|
+---
+url: "https://es.coppermind.net/wiki/Jezrien"
+aliases:
+  - "Jezerezeh"
+  - "Primer Kadasix"
+  - "Yaezir"
+  - "Yaysi"
+---
+|**Jezrien **||
 |-|-|
-||
-|**Children**|[[Shalash\|Shalash]]|
-|**Died**|Nanabah 1174|
-|**Abilities**|[[Cognitive Shadow\|Cognitive Shadow]], [[Shardbearer\|Shardbearer]] |
-|**Titles**|[[Herald\|Herald]] of the [[Almighty\|Almighty]], Herald of Kings, Father of Storms, Kadasix of Kings, Prime Kadasix, Patron of the [[Windrunners\|Windrunners]], Bringer of water and life, Master of the storms|
-|**Aliases**|Jezerezeh, Yaezir, Ahu, Yaysi, Yesoran|
-|**Homeworld**|[[Ashyn\|Ashyn]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Jezrien_Endpage.jpg]]||
+|**Hijos **|[[Shalash]][1][2]|
+|**Fallecido **|Nanabah 1174[1][3]|
+|**Capacidades **|[[Sombra cognitiva]], [[Portador de esquirlada]] (antiguamente)|
+|**Títulos **|[[Heraldo]] del [[Todopoderoso]], Heraldo de los Reyes, Padre de las Tormentas, Kadasix de los Reyes, Kadasix Supremo, Patrón de los [[Corredores del Viento]]|
+|**Apodos **|Jezerezeh, Yaezir, Ahu, Yaysi, Yesoran|
+|**Mundo natal **|[[Ashyn]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
->“*We chose this burden willingly. Well, we can choose to drop it if we wish.*”
-\-Jezrien on the Oathpact[5]
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+>“*Escogimos voluntariamente esta carga. Bueno, podemos decidir dejarla si queremos. *”
+>\- Jezrien sobre el Juramento[4]
 
-**Jezrien**, also known as **Jezerezeh'Elin**, **Yaezir**, **Yaysi**, and **Yesoran**, is one of the ten [[Herald\|Heralds]] of [[The Almighty\|the Almighty]] and the Patron of the [[Order of Windrunners\|Order of Windrunners]]. Jezrien fights in multiple [[Desolation\|Desolations]], defending mankind from the [[Voidbringer\|Voidbringers]] and returning to [[Damnation\|Damnation]] between Desolations to be tortured. After centuries of combat, Jezrien abandons the [[Oathpact\|Oathpact]] with eight of the other Heralds, pretending the Voidbringers have been defeated once and for all. He goes into hiding, gradually losing his mind, while the rest of the world revere his memory and he becomes a figure of legend over the following millennia.
+**Jezrien**, también conocido como **Jezerezeh'Elin**, **Yaezir**, **Yaysi** y **Yesoran**, es uno de los diez [[Heraldo\|Heraldos]] del [[Todopoderoso]][4] y el patrón de la [[Orden de los Corredores del Viento]].[5] Jezrien lucha en múltiples [[Desolación\|Desolaciones]], defendiendo a la humanidad de los [[Portadores del Vacío]] y regresando a [[Condenación]] entre Desolaciones para ser torturado.[6] Tras siglos de combate, Jezrien abandona el [[Juramento]] con otros ocho Heraldos, fingiendo que los Portadores del Vacío habían sido derrotados de una vez por todas.[4] Se esconde, perdiendo poco a poco el juicio,[7] mientras el resto del mundo veneraba su memoria y se convierte en una figura de leyenda durante los siguientes milenios.[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+![[attachments/250px-Jezrien_by_Shuravf.jpg|]] 
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+### Apariencia
 
+Jezrien tiene ojos oscuros[8] y pelo negro.[4]  Es alto y parece casi [[Alezi\|alezi]], aunque su piel es un poco más oscura que la de un hombre típico alezi y sus rasgos tampoco cuadran del todo.[8] Como [[Heraldo]], Jezrien parece tener unos treinta años y lleva una barba negra corta y bien perfilada.[4] Aparenta seguridad[8] y tiene un porte de nobleza.[4] Suele llevar ropas finas de color blanco y azul,[8] aunque a menudo están manchadas y carbonizadas por la batalla.[4] Habla con una voz profunda y tranquila que tiene un sonido regio.[4]
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+Después de abandonar el [[Juramento]] y empezar a vivir como mendigo, la barba de Jezrien se volvió larga y desaliñada,[9][10] con vetas en negro y gris.[11] Su pelo se volvió enmarañado, sucio y olía peor que el abono.[9] Las ropas de Jezrien estaban reducidas a meros retazos. A menudo arrastra las palabras, o se cree que lo que dice son sinsentidos.[9][11]
 
-2. [[#Herald of Kings]] 
-2. [[#Shardwielding and Surgebinding]] 
+### Personalidad
 
-2. [[#Odium Surgebinding]] 
-2. [[#Honor Surgebinding]] 
+>“*Mejor que sufra un hombre y no diez. *”
+>\- Respuesta de Jezrien al abandono de Taln[4]
 
+Se cree que Jezrien fue uno de los mejores hombres que han existido. Al unirse al Juramento, era un hombre honorable y verdadero.[4] La especialidad de Jezrien era el liderazgo; era un gran instructor en la guía de los hombres.[12] Era un hombre dispuesto a admitir sus errores y a hacer causa común con los que habían sido sus enemigos, como lo había hecho con Nale, diciendo que era el hombre más honorable que conocía.[13] Tras siglos de tortura, Jezrien se vio dañado por la angustia y el dolor.[4] Tenía miedo de volver a [[Braize]] y enfrentarse de nuevo a los tormentos de los [[Portadores del Vacío]], lo que le llevó a tomar la decisión de abandonar el Juramento y dejar a [[Taln]] solo en Braize. Incluso había llegado a tal punto que estaba dispuesto a mentir a los humanos supervivientes, diciéndoles que él y los demás Heraldos habían logrado la victoria final. Parecía estar angustiado por su propia cobardía ante el final del [[Juramento]] y avergonzado por haber dejado sufrir a Taln.[4]
 
+Durante los siguientes milenios, sucumbió a la locura.[7] Para cuando llegó la [[Era de la Soledad]], la mente de Jezrien, otrora aguda, se había embotado por completo.[9][11] Hablaba sin sentido y sin ningún significado claro detrás de sus palabras.[9] Parecía tener cierta apariencia de lucidez, refiriéndose a los diversos [[Deshecho\|Deshechos]], pero no se sabe con certeza cuánta conciencia tenía. A veces parecía hablar con galimatías, pero es posible que estuviese hablando en una lengua antigua, como el [[Canto del alba\|canto del alba]].
 
+## Atributos y habilidades
 
-3 History. [[#History]] 
+![[attachments/250px-Jezrien_by_Esther_Schrader.jpg|]] 
 
-3. [[#Life on Alashwa]] 
-3. [[#Early Days on Roshar]] 
-3. [[#Herald of the Almighty]] 
-3. [[#Aharietiam]] 
-3. [[#Era of Solitude and the True Desolation]] 
+>“*Los Heraldos brillan como el sol, empuñan las hojas de Honor, y hablan con la voz de mil trompetas. Podían derribar edificios con una orden, obligar a las tormentas a obedecer, y sanar al contacto. *”
+>\- Pensamientos de Shallan Davar sobre los Heraldos[14]
 
+### Heraldo de los Reyes
 
-4 Relationships. [[#Relationships]] 
+Ya que Jezrien sirvió como el Heraldo de los Reyes, es probable que fuera uno de los mejores líderes e instructores de liderazgo que jamás haya existido; entrenó a los líderes de la humanidad a su regreso antes de cada [[Desolación]].[12] Como uno de los Heraldos del [[Todopoderoso]], es casi imposible matar realmente a Jezrien. En realidad, el Jezrien que existía era una [[Sombra cognitiva\|sombra cognitiva]].[15] Antes de romper el [[Juramento]], al morir era devuelto a Condenación para ser torturado,[4] siendo su cuerpo inmortal constantemente restaurado.[16] A juzgar por las habilidades de los otros Heraldos, posee reflejos[17],fuerza[18][19] y velocidad sobrehumana.[20]sobrehumanos.[18]
 
-4. [[#The Heralds]] 
+Incluso después de abandonar el Juramento, Jezrien se mantiene atemporal y parece tan joven como el día en que se convirtió en Heraldo.[4] Sin embargo, su inmortalidad no es inexpugnable. Jezrien fue sellado por el [[Cuchillo de Vyre\|cuchillo de Vyre]] en una gema.[1] Según [[Kalak]], una vez que Jezrien fue sellado, su conexión con los otros Heraldos se cortó;[21] como resultado, su alma se descompuso en un alma ordinaria sin Conexión válida con los [[Reino Espiritual\|Reinos Espiritual]] o [[Reino Físico\|Físico]].[22] Con el paso de las semanas se desvaneció en el [[Más Allá]], muriendo finalmente de verdad.[3] El resto de su espíritu atrapado en la gema murió por la introducción de [[Antiluz\|antiluz]] en la gema por parte de el Fusionado El.[23]
 
-4. [[#Nale]] 
-4. [[#Shalash]] 
+A través de su Conexión con Honor, accede a la constantemente renovadora Investidura del Reino Espiritual, bloqueando su alma y su cuerpo a la edad en la que se convirtió en Heraldo.[24] Se desconoce si puede usar esta Investidura para potenciar Artes Investidas.
 
+### Portar esquirlada y potenciación
 
-4. [[#Dalinar Kholin]] 
-4. [[#Elodi]] 
-4. [[#Makibak]] 
+#### Potenciación de Odium
 
+Durante su vida en Ashyn, Odium le concedió potencias, sin las reglas o restricciones que definirían su potenciación con Honor.[25] Sin embargo, actualmente se desconocen los detalles exactos de estas potencias. No obstante, se sabe que ralentizaron en gran medida su envejecimiento, tanto mental como físico.[26] Tras la destrucción, se comprometió a no volver a utilizar estas potencias de nuevo.*[Falta cita]*
 
-5 Culture. [[#Culture]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+#### Potenciación de Honor
 
+Como Heraldo, Jezrien poseía una [[Hoja de Honor\|hoja de Honor]], una variedad de [[Hoja esquirlada\|hoja esquirlada]] que le había sido otorgada por la [[Esquirla]] [[Honor]].[27] Esta hoja de Honor es capaz de cortar cualquier material (piedra, acero o incluso seres vivos) sin esfuerzo.[11] Esto permitió a Jezrien ser un enemigo formidable en el campo de batalla, especialmente contra los [[Tronador\|tronadores]], ya que su hoja puede cortar sus cuerpos de piedra con facilidad.[28] Como ha pasado mucho tiempo usando la hoja de Honor en la lucha contra los [[Portadores del Vacío]], Jezrien tiene mucha experiencia en el uso de su hoja y su habilidad en los duelos sólo puede ser igualada por los otros Heraldos.[29] A diferencia de la mayoría de hojas esquirladas, esta hoja de Honor también le permitía a Jezrien acceder a las [[Potencia\|Potencias]] de [[Adhesión]] y [[Gravitación]].[27]
 
-## Appearance and Personality
- 
-### Appearance
-For more images, see [[Jezrien/Gallery\|/Gallery]].
-Jezrien has dark eyes and black hair.  He is tall and appears almost [[Alethi\|Alethi]], although his skin is a little darker than a typical Alethi man and his features are slightly off. As a [[Herald\|Herald]], Jezrien appears to be about thirty years old and wore a short, neatly-trimmed black beard. He stands confidently with a royal bearing. He often wears fine white and blue clothing, although it is oftentimes stained and charred by battle. He speaks with a deep, calm voice that has a regal sound to it.
-After he abandoned the [[Oathpact\|Oathpact]] and started living as a beggar, Jezrien's beard grew long and scraggly, streaked with black and gray. His hair became matted and filthy and he smelled like garbage. Jezrien's clothes are reduced to ragged scraps. His words are often slurred or believed to be gibberish.
+Al no haber hecho juramentos a un [[Spren\|spren]], podía hacer con su hoja lo que quisiera, sin tener en cuenta ningún juramento.[30] Sin embargo, el hecho de que sus poderes no estuvieran otorgados por un [[Vínculo Nahel\|vínculo Nahel]] le impedía tener escuderos.[31] Jezrien tampoco necesitaba [[Luz tormentosa\|luz tormentosa]], ya que su capacidad de [[Potenciación\|potenciación]] estaba alimentada directamente por Honor.[32] Se desconoce cómo habría afectado a esto la muerte de Honor. Desde que renunció a su hoja de Honor cuando abandonó el Juramento, Jezrien es incapaz de utilizar Potencias.
 
-### Personality
->“*Better that one man should suffer than ten.*”
-\-Jezrien's response to Taln's abandonment[5]
+Al igual que los demás Heraldos, con el tiempo desarrolló la capacidad de recurrir a la potencia de la propia Roshar, no sólo a las potencias de Honor.[33] Alrededor de cuatro mil quinientos cincuenta años antes de la Noche de las Penas, Honor le concedió a él y a los demás Heraldos un mayor acceso al poder de las potencias y a los poderes de Roshar.[33] Después de esto, se les llamó Desencadenados.[34]
 
+## Historia
 
-Jezrien is widely believed to have been one of the best men to have ever lived. Upon joining the Oathpact, he was an honorable and true man.  Jezrien's specialty was leadership; he was a great instructor on the guidance of men. He is a man willing to admit his mistakes and make common cause with those that had been his enemies, as had, with Nale, saying that Nale was the most honorable man he knew. After centuries of torture, Jezrien became damaged by anguish and grief. He was afraid to return to [[Braize\|Braize]] and face the torments of the [[Voidbringer\|Voidbringers]] again. This led Jezrien to make the choice to abandon the Oathpact and leave [[Taln\|Taln]] alone on Braize. He had even reached such a point that he was willing to lie to the surviving humans that he and the other Heralds had achieved final victory. He seemed distraught by his own cowardice at the ending of the [[Oathpact\|Oathpact]] and ashamed of leaving Taln to suffer.
-In the millennia that followed, he succumbed to insanity. By the [[Era of Solitude\|Era of Solitude]], Jezrien's once sharp mind had been dulled thoroughly. He spoke nonsensically and without any clear meaning behind his words. He seemed to have some semblance of lucidity, referencing the various [[Unmade\|Unmade]], but it is uncertain how much awareness he had. He appeared to speak gibberish at times, but it is possible that he is speaking in an ancient language, such as the [[Dawnchant\|Dawnchant]].
+![[attachments/350px-Aharietiam_by_Micah_Epstein.jpg|Jezrien abandonando el <<Juramento\|Juramento>>]] 
 
-## Attributes and Abilities
- 
->“*The Heralds glow like the sun, wield the Honorblades, and speak with the voices of a thousand trumpets. They could cast down buildings with a command, force the storms to obey, and heal with a touch.*”
-\-Shallan Davar's thoughts on the Heralds[15]
+### Vida en Alaswha
 
+Jezrien nació en [[Ashyn]], originalmente conocida como Alaswha, más de ocho mil años antes de la [[Verdadera Desolación]].[35][36][25][37] En algún momento del pasado Jezrien gobernó como rey de una de las muchas ciudades-estado que salpicaban el planeta.[4][37] Se desconoce si Jezrien se casó alguna vez, pero tuvo al menos una hija, [[Shalash]].[2][1]
 
-### Herald of Kings
-As Jezrien served as the Herald of Kings, it is likely Jezrien was one of the best leaders and instructors of leadership that has ever lived; he trained mankind's leaders upon his return before each [[Desolation\|Desolation]]. As one of the Heralds of [[The Almighty\|the Almighty]], it is nearly impossible to truly kill Jezrien. In truth, the Jezrien that existed was a [[Cognitive Shadow\|Cognitive Shadow]]. Before breaking the [[Oathpact\|Oathpact]], upon his death he was returned to Damnation to be tortured, with his immortal body being constantly restored. Judging by the abilities of the other Heralds, he possesses superhuman reflexes and strength, and speed.
-Even after abandoning the Oathpact, Jezrien remains ageless, and appears as youthful as the day he became a Herald. His immortality is not impregnable, however. Jezrien was sealed away by [[Vyre's knife\|Vyre's knife]] into a gemstone. According to [[Kalak\|Kalak]], once Jezrien was sealed, his [[Connection\|Connection]] to the other Heralds was severed; as a result, his soul decomposed into an ordinary soul with no valid Connection to the [[Spiritual Realm\|Spiritual]] or [[Physical Realm\|Physical Realms]]. Over the weeks he faded into the [[Beyond\|Beyond]], at last truly dying. The remainder of his spirit trapped in the gemstone was killed by the injection of [[Anti-Light\|Anti-Light]] into the gemstone by the Fused El.
-Through his Connection to Honor, he taps into the constantly rejuvenating Investiture of the Spiritual Realm, locking his soul, and his body, at the age in which he became Herald. It is unknown if he can use this Investiture to power Invested Arts.
+Con el tiempo, unos ocho mil años antes de la Noche de las Penas, acudió a la llamada de un [[Imperio de Odium\|creciente imperio]] que había conquistado muchas ciudades-estado por todo el planeta. Aceptó su oferta, y su ciudad-estado se convirtió en una de las entidades políticas constituyentes del imperio.[25][37] En algún momento, obtuvo el poder de las potencias, lo que ralentizó enormemente su envejecimiento y prolongó su vida.[26][25][37] Esto probablemente ocurrió cuando se unió al imperio.*[Falta cita]* Al formar parte del imperio, colaboró en su expansión hegemónica por Alaswha.
 
-### Shardwielding and Surgebinding
-#### Odium Surgebinding
-During his life on Ashyn, he was granted Surges by Odium, unbound by the rules or restrictions that would define his Surgebinding under Honor. However, the exact details of these Surges are currently unknown. It is, however, known to have greatly slowed his aging, both mental and physical. Following the scouring, he pledged to not use these Surges again.
+Él y [[Nale]] pasaron algún tiempo en lados opuestos de este conflicto, ya que Nale y su pueblo decidieron rechazar las ofertas del imperio, pero Jezrien llegó finalmente a la conclusión de que se había equivocado.[13]
 
-#### Honor Surgebinding
-As a Herald, Jezrien possessed an [[Honorblade\|Honorblade]], a variety of [[Shardblade\|Shardblades]] given to him by the [[Shard\|Shard]] [[Honor\|Honor]]. This Honorblade is able to cut through any material, stone, steel, or even living things effortlessly. This allowed Jezrien to be a formidable foe on the battlefield, particularly against [[Thunderclast\|thunderclasts]], as his Blade can cut their stone bodies with ease. As he had spent an enormous amount of time using the Honorblade in the fight against the [[Voidbringer\|Voidbringers]], Jezrien is very experienced in using his Blade and his skill at dueling can only be matched by the other Heralds. Unlike most Shardblades, this Honorblade also granted Jezrien access to the [[Surge\|Surges]] of [[Adhesion\|Adhesion]] and [[Gravitation\|Gravitation]].
-As he was not sworn to a [[Spren\|spren]], he was able to do with his Blade what he liked, without regard for any oaths. His Surgebinding, however, was still restricted by Honor to prevent the same mistakes that occured on Ashyn, though these restrictions would be loosened following the destruction of Natanatan. The fact that his powers were not granted by a [[Nahel bond\|Nahel bond]] prevented him from having squires. Jezrien also had no need for [[Stormlight\|Stormlight]], as his [[Surgebinding\|Surgebinding]] was powered directly by Honor. It is unknown how this would have been impacted by Honor's death. Since giving up his Honorblade when he gave up the Oathpact, Jezrien is unable to Surgebind.
-Like the other Heralds, over time, developed the ability to draw upon the power of Roshar itself, not simply the Surges of Honor. Around four thousand five hundred fifty years before the Night of Sorrows, Honor granted him, and the other Heralds, greater access to the power of the Surges and to the powers of Roshar. Following this, he was referred to as being Unchained.
+Siete mil cien años antes de la Noche de las Penas, Alaswha fue devastada por las potencias otorgadas por Odium y Honor. [[Zoral]] pereció en la devastación y Jezrien tomó las riendas como rey del imperio. Tras esto, hizo las paces con [[Makibak]] y su pueblo, y viajó con ellos a [[Roshar]].[37]
 
-## History
-  Jezrien abandoning the <<Oathpact\|Oathpact>>
-### Life on Alashwa
-Jezrien was born on [[Ashyn\|Ashyn]], originally known as Alaswha, over eight thousand years before the [[True Desolation\|True Desolation]]. At some point in the past Jezrien ruled as a king of one of the many city-states which dotted the planet. It is unknown if Jezrien was ever married, but he had at least one child, [[Shalash\|Shalash]].
-Eventually, around eight thousand years before the Night of Sorrows, he heeded the call of a [[Odium's empire\|growing empire]] that had conquered many city states across the planet. He accepted their offer, and his city-state became one of the constituent political entities that made up the empire. At some point, he gained the power of Surges, and this immensely slowed down his aging and prolonged his life. This likely occurred when he joined the empire. As he became a part of the empire, he assisted in its hegemonic expansion across Alaswha.
-He and [[Nale\|Nale]] spent some time on opposite sides of this conflict, as Nale and his people decided to turn down the empire's offers, but Jezrien ultimately came to the conclusion that he had been in the wrong.
-Seven thousand one hundred years before the Night of Sorrows, Alaswha was devastated by the Surges granted by Odium and Honor. [[Zoral\|Zoral]] perished in the scouring and Jezrien took up the reigns as the king of the empire. Following this, he made peace with [[Makibak\|Makibak]] and his people, and travelled with them to [[Roshar\|Roshar]].
+### Primeros días en Roshar
 
-### Early Days on Roshar
->“*There’s already war, my friend. Stay on your side of the mountains.*”
-\-Elodi to Jezrien[27]
+>“*Ya hay guerra, amigo mío. Quedaos en vuestro lado de las montañas.*”
+>\- Elodi a Jezrien[26]
 
-After the destruction of Ashyn, Jezrien led his people to Roshar with Ishar's help. At the time he looked to be in his late twenties, though he was over nine-hundred years old. He, and the rest of humanity, were granted the land that would come to be known as [[Shinovar\|Shinovar]] as their territory. Some singers openly accepted the humans, and even offered for them to go to the east and live amongst singers, albiet as lower class servants. An offer of which Jezrien adamantly refused.
-In time, tensions would develop between humans and singers. These were furthered by human expansionary ambitions, and the murder of a singer by a human. This was responded to by the singers killing thirty humans. [[Elodi\|Elodi]] attempted peaceful negotiations after this event, but Jezrien turned down all of his offers.
-Around fifty years after his arrival on Roshar, the [[First Desolation\|First Desolation]] began, and he joined in this growing war between humans and singers. This war would last for several decades.
+Tras la destrucción de Ashyn, Jezrien condujo a su pueblo a Roshar con la ayuda de Ishar. Por aquel entonces aparentaba unos veinte años, aunque tenía más de novecientos.[10][25][37] A él y al resto de la humanidad se les concedió como territorio la tierra que se conocería como [[Shinovar]].*[Falta cita]* Algunos cantores aceptaron abiertamente a los humanos, e incluso les ofrecieron ir al este y vivir entre cantores, aunque como sirvientes de clase inferior. Una oferta que Jezrien rechazó rotundamente.[26]
 
-### Herald of the Almighty
->“*I swear this oath to you, Honor, I will hold back the darkness. I will protect this land.*”
-\-Jezrien making his oath to become a Herald[25]
+Con el tiempo, surgieron tensiones entre humanos y cantores. Estas tensiones se agravaron por las ambiciones expansionistas de los humanos y el asesinato de un cantor a manos de un humano. Los cantores respondieron matando a treinta humanos. [[Elodi]] intentó negociar pacíficamente tras este suceso, pero Jezrien rechazó todas sus ofertas.[26]
 
+Unos cincuenta años después de su llegada a Roshar, comenzó la [[Primera Desolación]], y él se unió a esta creciente guerra entre humanos y cantores.[26] Esta guerra duraría varias décadas.[38]
 
-After mankind began to lose its fight against [[Odium\|Odium's]] immortal [[Fused\|Fused]], forty-three years into the First Desolation, Jezrien and [[Ishar\|Ishar]] formed a plan to counter this threat. Jezrien invited Nale to join them, believing that Nale's honor was above reproach. Jezrien and nine companions asked [[Honor\|Honor]] for the ability to seal the [[Voidbringer\|Voidbringers]] on [[Braize\|Braize]]. Honor agreed, the [[Oathpact\|Oathpact]] was founded, and Jezrien and his nine companions became [[Heralds\|Heralds]] of the Almighty and were given their [[Honorblade\|Honorblades]]. Over an unknown length of time following the founding of the Oathpact, they pushed away the Fused, and then went to [[Braize\|Braize]] along with the other Heralds to seal the Fused away.
-Jezrien was tortured with the rest of the Heralds between every [[Desolation\|Desolation]] until one of them broke under it and gave the Fused to return to Roshar. When that happened, Jezrien and the other Heralds returned to guide mankind in the fight against the Voidbringers. Jezrien would aid their leaders in learning how to effectively guide their peoples. When the [[Spren\|spren]] began to bond with humans to grant them [[Surgebinding\|Surgebinding]], Jezrien became the Patron of the [[Windrunners\|Windrunners]], the Order of the [[Knights Radiant\|Knights Radiant]] that bore the same powers as Jezrien.
-He never saw the true end of a Desolation, always returning to Braize during the Desolation, after humanity was deemed fit to continue the fight on their own. He, along with the other Heralds, often chose to return to Braize after a major battle with substantial Fused casualties. Then the cycle would begin once more. 
-Eventually, he began to draw upon the powers of Roshar itself. Around four thousand five hundred and fifty years before the Night of Sorrows, a mere fifty years before the Last Desolation, Honor loosened the restrictions upon his Surgebinding, greatly increasing his power and his destructive capacity. This unchaining likely contributed to the destruction wrought by the Last Desolation.
+### Heraldo del Todopoderoso
+
+>“*Te hago este juramento a ti, Honor. Contendré la oscuridad. Protegeré esta tierra. *”
+>\- Jezrien haciendo su juramento para convertirse en Heraldo[24]
+
+Después de que la humanidad empezara a perder su lucha contra los inmortales [[Fusionado\|Fusionados]] de [[Odium]], cuarenta y tres años después de la Primera Desolación,[38] Jezrien e [[Ishar]] formaron un plan para contrarrestar esta amenaza.[13] Jezrien invitó a Nale a unirse a ellos, creyendo que el honor de Nale era irreprochable.[13] Jezrien y nueve compañeros pidieron a [[Honor]] la capacidad de sellar a los [[Portadores del Vacío]] en [[Braize]].[6] Honor accedió, se fundó el [[Juramento]], y Jezrien y sus nueve compañeros se convirtieron en [[Heraldo\|Heraldos]] del Todopoderoso y recibieron sus [[Hoja de Honor\|hojas de Honor]].[39] Durante un período de tiempo desconocido tras la fundación del Juramento, expulsaron a los Fusionados, y luego fueron a [[Braize]] junto con los otros Heraldos para encerrar a los Fusionados.*[Falta cita]*
+
+Jezrien fue torturado con el resto de los Heraldos entre cada [[Desolación]] hasta que uno de ellos se quebró bajo ella y permitió que los Fusionados regresaran a Roshar. Cuando eso ocurrió, Jezrien y los demás Heraldos volvieron para guiar a la humanidad en la lucha contra los Portadores del Vacío. Jezrien ayudaría a sus líderes a que aprendieran a guiar eficazmente a sus pueblos.[12] Cuando los [[Spren\|spren]] empezaron a vincular a los humanos para concederles la [[Potenciación\|potenciación]], Jezrien se convirtió en el Patrón de los [[Corredores del Viento]], la Orden de los [[Caballeros Radiantes]] que poseía los mismos poderes que Jezrien.[5]
+
+Nunca vio el verdadero final de una Desolación, siempre volvía a Braize durante la Desolación, después de que la humanidad fuera considerada apta para continuar la lucha por su cuenta. Él, junto con los demás Heraldos, solía optar por regresar a Braize tras una gran batalla en la que los Fusionados sufrían numerosas bajas. [40] Entonces, el ciclo comenzaba una vez más.
+
+Con el tiempo, empezó a recurrir a los poderes de la propia Roshar.[33] Alrededor de cuatro mil quinientos cincuenta años antes de la Noche de las Penas, apenas cincuenta años antes de la Última Desolación,[11] Honor aflojó las restricciones de su potenciación, aumentando enormemente su poder y su capacidad destructiva.[33] Este desencadenamiento probablemente contribuyó a la destrucción causada por la Última Desolación.[4][34]
 
 ### Aharietiam
->“*I will lead the charge for the Tranquiline Halls. You will not see me again, but think not on that now! You have won your peace. Revel in it! Rebuild. Go now, help your fellows. Carry with you the light of your Herald king's words. We are victorious, at long last, over evil!*”
-\-Jezrien to the survivors of Aharietiam[9]
 
+>“*¡Encabezaré la carga hacia los Salones Tranquilos! No volveréis a verme, ¡mas ahora no penséis en eso! Os habéis ganado la paz. ¡Gozadla! Reconstruid. Marchad ahora y ayudad a vuestros congéneres. Portad con vosotros la luz de las palabras de vuestro rey Heraldo. ¡Por fin hemos salido victoriosos sobre la maldad!  *”
+>\- Jezrien a los supervivientes de Aharietiam[8]
 
-Many [[Desolation\|Desolations]] after the beginning of the Oathpact, around three thousand years after the First Desolation, Jezrien and the other [[Herald\|Heralds]] save for [[Talenel\|Talenel]], who had died, decided that they could no longer withstand the torture they faced in between Desolations. This decision was accepted by [[Honor\|Honor]], who they discussed it with. He informed them that the Oathpact would be kept as long as one of the kept their oaths, but that it would be left cracked and damaged.
-They agreed to abandon their oaths, leaving Talenel alone in Damnation. Though Jezrien wished that others could take their place instead, and appeared sick and distraught at the concept of abandoning Talenel. But he did so regardless, unable to continue experiencing torture under the Fused. He felt deep pain after making his decision, and Ishar tried to assist him, and the other Heralds, by taking a portion of the pain unto himself.
-Jezrien was chosen by the rest to wait and see if [[Kalak\|Kalak]] had survived and to pass on word to him of their decision. After explaining their decision to Kalak, Jezrien summoned his Honorblade and left it stuck point-first into the ground, before heading off by himself.
+Muchos [[Desolación\|Desolaciones]] después del comienzo del Juramento, unos tres mil años después de la Primera Desolación,[29] Jezrien y los demás [[Heraldo\|Heraldos]] excepto [[Talenel]], que había muerto, decidieron que ya no podían soportar la tortura a la que se enfrentaban entre Desolación y Desolación.[4] Esta decisión fue aceptada por [[Honor]], con quien la discutieron. Les informó de que el Juramento se mantendría mientras uno de ellos mantuviera sus juramentos, pero que quedaría agrietado y dañado.[40]
 
-  <<Moash\|Moash>> killing Jezrien
-### Era of Solitude and the True Desolation
->“*Praise Yaezir, Herald of Kings. May he lead in wisdom. If he ever stops drooling.*”
-\-Nale's mention of Jezrien to the viziers of Azir[43]
+Acordaron abandonar sus juramentos, dejando a Talenel solo en Condenación a pesar de que Jezrien deseaba que otros ocuparan su lugar,[40] y parecía enfermo y angustiado ante la idea de abandonar a Talenel. Pero lo hizo a pesar de todo, incapaz de seguir experimentando la tortura bajo los Fusionados.[40] Sintió un profundo dolor después de tomar su decisión, e Ishar trató de ayudarlo, y a los otros Heraldos, asumiendo una parte del dolor.[40][41]
 
+Jezrien fue elegido por los demás para ver si [[Kalak]] había sobrevivido y comunicarle su decisión. Tras explicarle su decisión, Jezrien invocó su hoja de Honor y la dejó clavada en el suelo con la punta hacia abajo, antes de partir en solitario.
 
-Following the abandonment of his Blade, Jezrien spread the word of their victory to the survivors of the [[Last Desolation\|Last Desolation]]. While Jezrien was never killed and returned to Damnation after Aharietiam, avoiding death for four and a half millennia, he seems to have succumbed to the same madness plaguing the other Heralds. Jezrien became a drunk beggar who lived in a [[Beggars' Porch\|Beggars' Porch]] in the [[Kholinar Palace\|Kholinar Palace]]. He was known as **Ahu** by then, and was occasionally the drinking companion of [[Highprince\|Highprince]] [[Dalinar Kholin\|Dalinar Kholin]] when Dalinar was trying to drink clandestinely or could not find more alcohol.
-Jezrien attended the [[Beggar's Feast\|Beggar's Feast]] on the night that King [[Gavilar Kholin\|Gavilar Kholin]] was [[Assassination of Gavilar\|assassinated]], speaking incoherently to [[Szeth\|Szeth]] before collapsing.
-Six years later, after the capture of [[Kholinar\|Kholinar]] by the Voidbringers, Jezrien was stabbed by [[Moash\|Moash]] with a [[Raysium\|raysium]] knife. Jezrien was initially unfazed by the wound, but quickly realized that he had been mortally wounded, screaming and dying quite suddenly, his soul transferred into the gem. At the moment of Jezrien's sealing, his [[Connection\|Connection]] with the other Heralds was broken and caused them to feel a painful tearing sensation and they all knew that he was dead. While the Fused were initially successful in trapping Jezrien's soul, their plan ultimately failed. With the Oathpact severed and Honor dead, Jezrien's soul could not exist long without his body. Within weeks his mind had faded and he was truly gone, destroying most of the Oathpact in the process.
-The remainder of his spirit trapped in the gemstone was killed by the injection of [[Anti-Light\|Anti-Light]] into the gemstone by the Fused El in the days leading up to the Night of Sorrows.
-His position would later be taken up by [[Kaladin Stormblessed\|Kaladin Stormblessed]] on Palahanah 1175 with the reforging of the Oathpact.
+![[attachments/200px-Mad_Herald_by_Xabi_Gazte.jpg|<<Moash\|Moash>> matando a Jezrien]] 
 
-## Relationships
- 
-### The Heralds
+### Era de la Soledad y la Verdadera Desolación
+
+>“*Alabado sea Yaezir, Heraldo de Reyes. Que gobierne con sabiduría. Si alguna vez deja de babear. *”
+>\- Mención a Jezrien por parte de Nale a los visires de Azir[42]
+
+Tras el abandono de su hoja, Jezrien difundió la noticia de su victoria entre los supervivientes de la Última Desolación.[6] Aunque Jezrien nunca fue asesinado ni regresó a Condenación después de Aharietiam, evitando la muerte durante cuatro milenios y medio,[6] parece haber sucumbido a la misma locura que aqueja a los demás Heraldos.[7] Jezrien se convirtió en un mendigo borracho que vivía en el [[Pórtico de los Mendigos]] del [[Palacio de Kholinar\|palacio de Kholinar]].[9] Por aquel entonces era conocido como **Ahu**, y ocasionalmente era compañero de bebida del alto príncipe [[Dalinar Kholin]] cuando éste intentaba beber clandestinamente o no encontraba más alcohol.[9][10]
+
+Jezrien asistió al [[Banquete de los Mendigos]] la noche en que el rey [[Asesinato de Gavilar\|Gavilar Kholin]] fue asesinado, y habló incoherentemente con [[Szeth]] antes de desmayarse.[11]
+
+Seis años después, tras la toma de [[Kholinar]] por los Portadores del Vacío, Jezrien fue apuñalado por [[Moash]][1] con un cuchillo de [[Raysio\|raysio]].[43] Al principio, Jezrien no se inmutó por la herida, pero rápidamente se dio cuenta de que había sido herido mortalmente, gritando y falleciendo repentinamente,[1] su alma transferida a la gema.[43][44] En el momento del sellado de Jezrien, su [[Conexión]] con los otros Heraldos se rompió[21] y les hizo sentir una dolorosa sensación de desgarro, y todos supieron que estaba muerto.[1] Aunque los Fusionados tuvieron éxito inicialmente en atrapar el alma de Jezrien, su plan finalmente fracasó. Con el Juramento roto y  Honor [[Astilla\|Astillado]], el alma de Jezrien no podía existir mucho tiempo sin su cuerpo.[3] En pocas semanas su mente se había desvanecido y se había ido de manera definitiva, destruyendo el Juramento en el proceso.[45]
+
+El resto de su espíritu atrapado en la gema murió por la introducción de [[Antiluz\|antiluz]] en la gema por parte del os Fusionado El en los días previos a la Noche de las Penas.[23]
+
+Su puesto sería ocupado más tarde por [[Kaladin Bendito por la Tormenta]] en Palahanah 1175 con el reforzamiento del Juramento.*[Falta cita]*
+
+## Relaciones
+
+![[attachments/200px-Jezrien_by_Caio_Santos.jpg|]] 
+
+### Los Heraldos
+
 #### Nale
->“* He will help. Nale is one of the most honorable men I’ve ever known.*”
-\- Jezrien on Nale[48]
 
+>“* Ayudará. Nale es uno de los hombres más honorables que he conocido jamás. *”
+>\- Jezrien sobre Nale[46]
 
-Jezrien and Nale spent centuries on the opposite side of the war on Alaswha. Jezrien was the man who offered to help bring Nale, Makibak, and their people off of Ashyn and to Roshar following the scouring, despite their centuries of conflict. He came to see Nale as an honorable man, considering him the most honorable man he had ever known, and considered the chance to oppose him to be a privilege. Nale respected Jezrien in return, though this respect would decay in the millennia following the Last Desolation, as the king's sanity began to degrade.
+Jezrien y Nale pasaron siglos en el lado opuesto de la guerra en Alaswha. Jezrien fue el hombre que se ofreció a ayudar a Nale, Makibak y su pueblo a salir de Ashyn y llegar a Roshar tras la devastación, a pesar de sus siglos de conflicto.[37] Llegó a ver a Nale como un hombre respetable, considerándolo el hombre más honorable que había conocido, y consideraba un privilegio tener la oportunidad de oponerse a él.[46][13] A cambio, Nale respetaba a Jezrien, aunque este respeto decayó en los milenios que siguieron a la Última Desolación, cuando la cordura del rey comenzó a degradarse.[42]*[expandir]*
 
 #### Shalash
-He has a tense relationship with Shalash.
 
+Tiene una relación tensa con Shalash.
 
 ### Dalinar Kholin
->“*No, that is Ahu, I was fond of him. A kindly drunk who shared wine with me during some of the dark days *”
-\- Dalinar on Jezrien[11]
 
+>“*No, de verdad que es Ahu. Me caía bien. Era un borracho amable que compartió su vino conmigo durante algunos días oscuros. *”
+>\- Dalinar sobre Jezrien[10]
 
-As Ahu, he and Dalinar Kholin were drinking companions. Dalinar describes him as being a "kindly drunk," and spoke about how he shared drinks with him during his dark days. Dalinar additionally refers to him as a "drinking buddy," though he considered him to be strange and insane.
-Jezrien stated that he likes Dalinar, due to the pain he sees in his eyes, which he can likely empathize with.
+Como Ahu, Dalinar Kholin y él eran compañeros de bebida. Dalinar lo describe como un «borracho amable», y habla de cómo compartió copas con él durante sus días oscuros.[9][10][47] Dalinar se refiere a él como «compañero de copas», aunque lo consideraba extraño y demente.
+
+Jezrien declaró que Dalinar le caía bien, debido al dolor que veía en sus ojos.[9]
 
 ### Elodi
-Elodi was a friend to Jezrien. However, their relationship had tension to it when singers murdered thirty humans in retribution for theft and the murder of a singer. Tension also existed in how Elodi wanted Jezrien and his people to come east, in return for being treated as lower class servants in order to learn their ways, which Jezrien vehemently rejects.
+
+Elodi era amigo de Jezrien. Sin embargo, su relación fue tensa cuando los cantores asesinaron a treinta humanos en venganza por el robo y asesinato de un cantor. La tensión también existía en cómo Elodi quería que Jezrien y su gente fueran al este, a cambio de ser tratados como sirvientes de clase baja para aprender sus costumbres. Lo que Jezrien rechaza con vehemencia.[26]*[expandir]*
 
 ### Makibak
->“*I hope, that you lead them off a cliff, you bastard.*”
-\-Makibak to Jezrien[38]
 
-Makibak and Jezrien fought on the opposite side of a war on Ashyn for nine centuries. Makibak despised Jezrien due to these centuries of conflict, and wished for the death of him and his people. However, he ultimately agreed to travel to Roshar with them, for the sake of his people.
+>“*Espero que te los lleves a un precipicio y los tires, malnacido. *”
+>\- Makibak a Jezrien[37]
 
-## Culture
-  Jezrien's chapter icon
->“*You call him the Stormfather, here in Alethkar, or Jezerezeh'Elin. He was king of the Heralds. Master of the storms, bringer of water and life, known for his fury and his temper, but also for his mercy.*”
-\-Sigzil on Jezrien[4]
+Makibak y Jezrien lucharon en el bando opuesto de una guerra en Ashyn durante nueve siglos. Makibak despreciaba a Jezrien debido a estos siglos de conflicto, y deseaba su muerte y la de su pueblo. Sin embargo, finalmente accedió a viajar a Roshar con ellos, por el bien de su pueblo.[37]
 
+## Cultura
 
-Over the millennia that have passed since [[Aharietiam\|Aharietiam]] Jezrien has become mythologized across [[Roshar\|Roshar]]. He is known as one of the greatest humans to have ever lived. In the Vorin kingdoms of the east, Jezrien has been conflated with the concept of the [[Stormfather\|Stormfather]], so many believe them to be one and the same. He has come to be known as **Jezerezeh'Elin,** the **Herald of Kings**, and men swear by his name and burn [[Glyphwards\|glyphwards]] in prayer to him. He is associated with the number Jes, the essence Zephyr, the gemstone sapphire, and the divine attributes Protecting and Leading. He is commonly depicted in art and sculpture with the other nine [[Herald\|Heralds]]. In some cases, when a serious crime is committed, men may be strung out during a highstorm to be judged by Jezrien. If they survive, they were innocent, although men typically do not survive the [[Highstorm\|highstorm]]. [[Vorin\|Vorin]] people who have interacted more directly with the Stormfather have come to realize that the two are not one and the same.
+![[attachments/Jezrien.jpg|Icono de capítulo de Jezrien]] 
 
->“*[The Emuli] worship Jezrien, though they don't accept him as a figure from the Vorin religion. They name him the only god.*”
-\-Teft about Emul[4]
+>“*Aquí en Alezkar lo llamáis el Padre Tormenta. O Jezerezeh’Elin. Era el rey de los Heraldos. Señor de las tormentas, dador de agua y vida, conocido por su furia y su temperamento, pero también por su misericordia. *”
+>\- Sigzil sobre Jezrien[48]
 
+Durante los milenios que han pasado desde el [[Aharietiam]] Jezrien se ha mitificado en todo [[Roshar]]. Se le conoce como uno de los más grandes humanos que han existido.[1] En los reinos vorin del este, Jezrien se ha confundido con el concepto del [[Padre Tormenta]], por lo que muchos creen que son lo mismo. Se le conoce como **Jezerezeh'Elin,** el **Heraldo de los Reyes**, y los hombres juran en su nombre[49][50] y queman [[Glifoguardas\|glifoguardas]] al rezarle.[51] Se le asocia con el número Jes, la esencia Céfiro, la gema zafiro y los atributos divinos Proteger y Liderar.[52] Se le suele representar en el arte y la escultura con los otros nueve [[Heraldo\|Heraldos]].[11] En algunos casos, cuando se comete un delito grave, los hombres pueden ser atados durante una alta tormenta para ser juzgados por Jezrien. Si sobreviven, son inocentes, aunque normalmente no sobreviven a la alta tormenta.[53] Los creyentes vorin que han interactuado más directamente con el Padre Tormenta se han dado cuenta de que son entidades diferentes.[54]
 
-In [[Emul\|Emul]], Jezrien is worshipped as their only god, possibly under the name **Prime Kadasix**. They hold that he named their kingdom as well as its capital, [[Sesemalex Dar\|Sesemalex Dar]].
-In [[Azir\|Azir]] and the other [[Makabak\|Makabaki]] kingdoms, Jezrien is known as **Yaezir, Kadasix of Kings**. They believe that each new [[Prime Aqasix\|Prime Aqasix]] is chosen by the will of Yaezir, and that he will guide them in their search for the person he has already ordained to be the Prime. He is depicted as a Makabaki man in Azir.
-The [[Iri\|Iriali]] and [[Rira (country)\|Rirans]] also revere Jezrien on some level, calling him **Yaysi**.
-The [[Shin\|Shin]] revere Jezrien as **Yesoran**, and **Yesoran-son-God**. He is revered in a monastery south of [[Ayabiza\|Ayabiza]], and is considered the king of the Heralds.
+>“*[Los Emuli] Adoran a Jezrien, aunque no lo aceptan como una figura de la religión vorin. Lo consideran el único dios. *”
+>\- Teft sobre Emul[48]
 
-## Trivia
-Jezrien's portrait used in the chapter arches is called the King by the [[Dragonsteel Entertainment\|Dragonsteel Entertainment]] staff.
-There is a winehouse in Urithiru named [[Jez's Duty\|Jez's Duty]] after Jezrien.
+En [[Emul]], Jezrien es adorado como su único dios, posiblemente bajo el nombre de **Kadasix Supremo**.[48][55] Sostienen que dio nombre a su reino así como a su capital, [[Sesemalex Dar]].[48]
 
+En [[Azir]] y los demás reinos [[Makabak\|makabaki]], Jezrien es conocido como **Yaezir, Kadasix de los Reyes**.[56][57] Creen que cada [[Aqasix Supremo]] es elegido por voluntad de Yaezir, y que éste les guiará en la búsqueda de la persona que ya ha ordenado para ser el Supremo.[56] Se le representa como un hombre makabaki en Azir.[58]
 
-https://coppermind.net/wiki/Jezrien
+Los [[Iriali\|iriali]] y los [[Rira (país)\|riranos]] también veneran a Jezrien de algún modo, llamándole **Yaysi**.[59]
+
+Los [[Shin\|shin]] veneran a Jezrien como **Yesoran**,[60] y **Yesoran-hijo-Dios**.[61] Se le venera en un monasterio al sur de [[Ayabiza]],[62] y se le considera el rey de los Heraldos.[61]
+
+## Curiosidades
+
+- El retrato de Jezrien que se utiliza en los arcos de los capítulos es llamado el Rey por el equipo de [[Dragonsteel Entertainment]].[63]
+
+- Hay una cantina en Urithiru llamada [[El Deber de Jez]], en honor a Jezrien.[64]

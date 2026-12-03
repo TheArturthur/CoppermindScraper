@@ -1,56 +1,53 @@
-|**Alm**|
+---
+url: "https://es.coppermind.net/wiki/Alm"
+---
+|**Alm **||
 |-|-|
-||
-|**Ethnicity**|Makabaki|
-|**Ruled by**|[[Prime Aqasix\|Prime Aqasix]] [[Yanagawn\|Yanagawn]]|
-|**Region**|[[Makabak\|Makabak]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Alm_locator.png]]||
+|**Etnia **|Makabaki|
+|**Gobernado por **|[[Aqasix Supremo]] [[Yanagawn]]|
+|**Región **|[[Makabak]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Alm** is a kingdom in southwestern [[Roshar\|Roshar]] that is a member nation of the [[/wiki/Azir#Politics]].
+**Alm** es un reino del suroeste de [[Roshar]] que es una nación miembro del [[Azir\|imperio azishiano]].[1][2]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 Culture. [[#Culture]] 
-3 Politics. [[#Politics]] 
-4 History. [[#History]] 
+Alm es una pequeña nación que limita con [[Yezier]] y [[Liafor]]. También es adyacente a [[Shinovar]], aunque ambas naciones están separadas por las [[Montañas Brumosas]]. La mayor parte del territorio de Alm se encuentra entre un gran río y las montañas. También tiene una pequeña costa en una bahía conectada con el [[Mar de Aimia\|mar de Aimia]].[1] La tierra es lo suficientemente fértil para los cultivos, y el gran río en el sureste de Alm proporciona sustento adicional.[3] También existe un tipo de fruta que solo crece en Alm; esta fruta suele secarse antes de consumirse y, en ocasiones, se utiliza para elaborar vino.[4]
 
-4. [[#Heraldic Epochs]] 
-4. [[#Era of Solitude]] 
-4. [[#The True Desolation]] 
+Alm tiene una superficie de unos 144.000 km2.[5]
 
+## Cultura
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+Dado que la población de Alm es étnicamente makabaki, sus habitantes suelen tener la piel y el pelo oscuros,[6] y el idioma local es presumiblemente parte de la familia de lenguas azishianas.[7] Alm y la cercana nación de [[Desh]] se consideran más rurales que otras naciones azishianas, y la moda local consiste en ropas más ligeras y discretas que las de sus vecinos.[8] Su población es increíblemente pequeña y no produce exportaciones de relevancia.[3]
 
+Los habitantes de Alm se enorgullecen de ser autosuficientes. Alm no tiene grandes ciudades, y su familia diplomática designada vive en un pintoresco palacio cerca de la frontera compartida con Yezier. Los ciudadanos viven en pequeños pueblos o en apartadas granjas, cultivando las tierras cercanas.[3] Por lo general, muestran poco interés por la competencia y la vanidad. Cuando alguien experimenta un acontecimiento importante en su vida, como la mayoría de edad, el matrimonio o la muerte de un ser querido, es costumbre viajar al río del sureste para sentir la naturaleza transitoria de la vida, y luego dirigirse a las montañas del oeste para experimentar una sensación de permanencia.[4]
 
-## Geography
-Alm is a small nation bordered by [[Yezier\|Yezier]] and [[Liafor\|Liafor]]. It is also adjacent to [[Shinovar\|Shinovar]], although the two nations are separated by the [[Misted Mountains\|Misted Mountains]]. Most of Alm's territory lies between a large river and the mountains. It also has a small coastline on a bay connected to the [[Aimian Sea\|Aimian Sea]]. The land is fertile enough for crops, and the large river in southeastern Alm provides additional sustenance. There are also a type of fruit that only grows in Alm, this fruit is often dried before it’s eaten, and sometimes made into wine.
-Alm has an area around 144,000 km.
+## Política
 
-## Culture
-Since Alm's population is ethnically Makabaki, its people generally have dark skin and hair, and the local language is presumably a part of the Azish language family. Alm and the nearby nation of [[Desh\|Desh]] are considered to be more rural than other Azish nations, and local fashion consists of clothing that is muted and lighter than that of their neighbors. Its population is incredibly small, and it doesn’t produce any noteworthy exports.
-The people of Alm pride themselves on being self-sustained. Alm has no major cities, and its designated diplomat family lives in a quaint palace near the shared border with Yezier. Citizens live in small villages or on remote homesteads, farming the nearby land. They are generally disinterested in competition and vanity, so they prefer to wear muted colors. When someone experiences a major life event such as coming of age, marriage, or the death of a loved one, it’s customary to travel to the river in the southeast to feel the transitory nature of life, then travel to the mountains in the west to feel a sense of permanence.
+Como miembro del Imperio azishiano, Alm es autónoma, pero reconoce al [[Aqasix Supremo]] como su emperador y, en general, sigue el liderazgo de [[Azimir]] en la política internacional.[9][2] Alm sigue siendo un enigma para la mayor parte de Roshar.[3] Para mantener buenas relaciones con Azimir y su Palacio de Bronce, Alm envía paquetes de frutas secas y embajadores. A cambio, Azimir ha enviado con frecuencia [[Cantores\|cantores]] esclavizados, aunque, sin que Azimir lo sepa, estos son liberados inmediatamente al llegar a Alm.[4] Durante la Verdadera Desolación, Alm se convirtió en secreto en un refugio para cantores que no desean apoyar a ninguno de los bandos del conflicto mundial. A pesar de ello, el pueblo de Alm procura mantener toda la protección a la que tiene derecho como parte del imperio.[10]
 
-## Politics
-As a member of the Azish Empire, Alm is self-governing, but recognizes the [[Prime Aqasix\|Prime Aqasix]] as their emperor and generally follows [[Azir\|Azir]]’s lead in international politics. Alm remains an enigma to most of Roshar. To maintain good relations with Azir and its Bronze Palace, Alm sends bundles of dried fruits and ambassadors. In turn, Azir has often sent enslaved [[Singer\|singers]], although, unbeknownst to Azir, these are freed immediately upon their arrival in Alm. During the True Desolation, Alm secretly became a hub for singers who wish to support neither side of the global conflict. Despite this, the people from Alm strive to maintain any protection it is entitled to as part of the empire.
+## Historia
 
-## History
-### Heraldic Epochs
-During the [[Silver Kingdoms\|Silver Kingdoms]] era, Alm was part of [[Makabakam\|Makabakam]].
+### Épocas heráldicas
 
-### Era of Solitude
-During the [[Era of Solitude\|Era of Solitude]], it joined other Makabaki nations to form the Azish Empire.
-At some point after the [[Recreance\|Recreance]] and the subsequent [[Scouring of Aimia\|scouring of Aimia]], Alm experienced an influx of refugees from Aimia, although it is not certain when exactly this occurred and at what rate. It is also unclear how many refugees immigrated to Alm and what impact this might have had on the local culture and population.
-[[Lift\|Lift]] once visited Alm and enjoyed her time there, since relatively few people attempted to murder her.
+Durante la era de los [[Reinos Plateados]], Alm formó parte de [[Makabakam]].[11]
 
-### The True Desolation
-Due to their location on the western edge of Roshar, [[Steen\|Steen]] and Alm were the first nations to report the arrival of the [[Everstorm\|Everstorm]], which worried [[Ghenna\|Ghenna]] and the government of [[Tashikk\|Tashikk]].
-Both Alm and Desh had ambassadors in [[Azimir\|Azimir]] when [[Yanagawn\|Yanagawn]] agreed to visit [[Urithiru\|Urithiru]]. After a while, the nation secretly became a hub for singers who wish to support neither side of the global conflict.
+### Era de la Soledad
 
-## Trivia
-At around 144,000 km, it is comparable in area to .
+Durante la [[Era de la Soledad]], se unió a otras naciones makabaki para formar el imperio azishiano.[9]
 
+En algún momento después de la [[Traición]] y la posterior [[La destrucción de Aimia\|destrucción de Aimia]], Alm experienced an influx of refugees from Aimia, Alm experimentó una afluencia de refugiados de Aimia, aunque no se sabe con certeza cuándo ocurrió exactamente y a qué ritmo.[12] Tampoco está claro cuántos refugiados emigraron a Alm y qué impacto pudo tener esto en la cultura y la población locales.
 
-https://coppermind.net/wiki/Alm
+[[Lift]] visitó una vez Alm y disfrutó de su estancia allí, ya que relativamente poca gente intentó asesinarla.[8]
+
+### Verdadera Desolación
+
+Debido a su ubicación en el borde occidental de Roshar, [[Steen]] y Alm fueron las primeras naciones en informar de la llegada de la [[Tormenta eterna\|tormenta eterna]], lo que preocupó a [[Ghenna]] y al gobierno de [[Tashikk]].[13]
+
+Tanto Alm como Desh tenían embajadores en [[Azimir]] cuando [[Yanagawn]] aceptó visitar [[Urithiru]].[2] Con el tiempo, la nación se convirtió en secreto en un centro para cantores que no desean apoyar a ninguno de los bandos del conflicto mundial.[10]
+
+## Curiosidades
+
+- Con unos 144 000 km2,[5] es comparable en extensión a Tayikistán.

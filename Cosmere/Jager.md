@@ -1,15 +1,16 @@
-|**Jager**|
+---
+url: "https://es.coppermind.net/wiki/Jager"
+---
+|**Jager **||
 |-|-|
-|**Profession**|DDF pilots|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Piloto de la FDD|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-Callsign **Jager** is a member of [[Nightmare Flight\|Nightmare Flight]] along with [[Nose\|Nose]], [[Tunestone\|Tunestone]], [[Sushi\|Sushi]], [[Bog\|Bog]], and [[Nord\|Nord]]..
-They graduated [[Flight School\|Flight School]] in the previous class to [[Skyward Flight\|Skyward Flight]].
-[[Jorgen Weight\|Jorgen Weight]] hoped to use it as his own callsign until finding out that it was in use.
-During their training, Skyward Flight was paired with Nightmare Flight, however, Jager was not present during this exercise. The flightleader, Nose, offered [[Spensa\|Spensa]] and [[FM\|FM]] spots on Nightmare Flight as they were down several members, suggesting that Jager may have died.
+Identificador **Jager** es miembro del Escuadrón Pesadilla junto con [[Napia]], [[Afinadora]], [[Sushi]], [[Lodazal]] y [[Nord]].[1][2].
 
+Se graduó en la [[Escuela de vuelo\|escuela de vuelo]] en la promoción anterior al [[Escuadrón Cielo]].[2]
 
+[[Jorgen Weight]] esperaba utilizarlo como su propio identificador hasta que descubrió que estaba en uso.[2]
 
-https://coppermind.net/wiki/Jager
+Durante su entrenamiento, el Escuadrón Cielo fue emparejado con el Escuadrón Pesadilla, sin embargo, Jager no estaba presente durante este ejercicio. El lider de escuadrón, Napia, ofreció a [[Spensa]] y [[FM]] puestos en el Escuadrón Pesadilla ya que habían perdido varios miembros, lo que sugiere que Jager podría haber muerto.[1]

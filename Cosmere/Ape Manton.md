@@ -1,26 +1,28 @@
-|**Ape Manton**|
+---
+url: "https://es.coppermind.net/wiki/Ape_Manton"
+---
+|**Ape Manton **||
 |-|-|
-||
-|**Residence**|[[Roughs\|The Roughs]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|||
+|**Residencia **|[[Roughs]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*He wouldn't take the hand of a [[Metalborn\|Metalborn]] trying to save him from slipping to his death.*”
-\-Waxillium Ladrian[1]
+>“*No le daría la mano a un [[Nacido del metal\|nacido del metal]] ni aunque estuviera colgando al borde de un precipicio y este se la tendiera para salvarlo. *”
+>\- Waxillium Ladrian[1]
 
+**Ape Manton** es un criminal al que el gran señor [[Waxillium Ladrian]] persiguió durante su época de vigilante en los Áridos de [[Scadrial]].[2] Tanto ladrón como cazador de alomantes, Ape era un enemigo peligroso que estuvo a punto de sacar lo mejor de Wax.[3]
 
-**Ape Manton** is a criminal which High Lord [[Waxillium Ladrian\|Waxillium Ladrian]] pursued during his time as a lawman in the [[Roughs\|Roughs]] of [[Scadrial\|Scadrial]]. Both a thief and an Allomancer hunter, the Ape was a dangerous foe that nearly got the better of Wax.
+## Apariencia y personalidad
 
-## Appearance and Personality
-Nothing is known about Ape Manton's physical appearance. However, Manton makes use of a jagged reversed mah, the [[Steel alphabet\|Steel alphabet]] character for [[Gold\|gold]], as his symbol. Typically, the symbol is painted in red, and may indicate where the Ape has recently committed a crime.
-However, the Ape's personality is better known. His dominant personality trait is a hatred for [[Allomancer\|Allomancers]]. The origin of this hatred is unknown. Ape would not take the aid of an Allomancer for any reason, not even to save his own life. This allows Wax to dismiss the possibility that the Ape is in collusion with the Set; he would never work with a group attempting to breed Allomancers. It is currently unknown if the Ape also extends his hatred to [[Feruchemist\|Feruchemists]].
+No se sabe nada sobre el aspecto físico de Ape Manton. Sin embargo, Manton hace uso de una mah invertida y dentada, el carácter del [[Alfabeto de acero\|alfabeto de acero]] para el [[Oro\|oro]], como su símbolo.[4] Normalmente, el símbolo está pintado en rojo, y puede indicar que Ape ha cometido un crimen recientemente.
 
-## History
-The Ape lived as a criminal in the Roughs, possibly near [[Weathering\|Weathering]], at some point during his past. He spent his time hunting down [[Allomancer\|Allomancers]]. At some point, he crossed paths with Waxillium Ladrian, serving as a lawman. During this case, Manton painted a stagecoach with his symbol, a reverse mah. Wax was captured during this investigation and tortured by the Ape for several nights. Wax somehow managed to escape and capture Manton. Manton was locked up securely in the jail at [[True Madil\|True Madil]]. Despite his victory, the torture took its toll on Waxillium and his memories of it would remain clear and painful for years. This account of Wax's police work was among those sent to [[Elendel\|Elendel]] recorded, where it was read by Lady [[Marasi Colms\|Marasi Colms]].
-Years later, Lady [[Steris Harms\|Steris Harms]] compiled biographies of many of Wax's old enemies, including the Ape, in order to prepare for their wedding. She hoped to invite one of them to the wedding ceremony so that she could plan for a disturbance.
-Around six months later, [[Edwarn Ladrian\|Edwarn Ladrian]] used Wax's history with Ape Manton to try to distract Wax from his search for his sister, [[Telsin\|Telsin]]. The [[Set\|Set]] blamed the explosion they set to injure [[ReLuur\|ReLuur]] on Ape Manton. Edwarn also had his agents rob [[Farthing Mansion\|Farthing Mansion]] in [[New Seran\|New Seran]], stealing some valuables and painting the Ape's symbol on the wall of the mansion. The theft was reported in the broadsheet [[The New Ascendancy\|The New Ascendancy]]. When Wax and his allies arrived in the city, Edwarn's plan almost succeeded. Wax saw the symbol in the paper and hurried to Farthing Mansion with Marasi, but decided to focus his investigations on the Set and his uncle. Later, while eavesdropping on a conversation between Edwarn and Lady [[Kelesina Shores\|Kelesina Shores]], Wax realized that the Set had been attempting to distract him and came to believe that the Ape had never been in New Seran.
+Sin embargo, la personalidad de Ape es más conocida. Su rasgo de personalidad dominante es el odio hacia los [[Alomante\|alomantes]].[1] El origen de este odio es desconocido. Ape no aceptaría la ayuda de un alomante por ningún motivo, ni siquiera para salvar su propia vida. Esto permite a Wax descartar la posibilidad de que Ape esté en connivencia con el Grupo; nunca trabajaría con un grupo que intentara criar alomantes. Actualmente se desconoce si extiende su odio también a los [[Feruquímico\|feruquímicos]].
 
+## Historia
 
+Ape vivió como criminal en los Áridos, posiblemente cerca de [[Erosión]], en algún momento de su pasado. Se dedicó a cazar alomantes.[1] En algún momento, se cruzó con Waxillium Ladrian, actuando como vigilante.[3] Durante este caso, Manton pintó una diligencia con su símbolo, una mah invertida. Wax fue capturado durante esta investigación y torturado por Ape durante varias noches. Wax consiguió escapar de alguna manera y capturarle. Manton fue encerrado de forma segura en la cárcel de [[Verdadero Madil]]. A pesar de su victoria, la tortura hizo mella en Waxillium y sus recuerdos permanecieron claros y dolorosos durante años. Este relato de la labor policial de Wax fue uno de los que se enviaron registrados a [[Elendel]], donde fue leído por lady [[Marasi Colms]].
 
-https://coppermind.net/wiki/Ape_Manton
+Años después, lady [[Steris Harms]] recopiló las biografías de muchos de los antiguos enemigos de Wax, incluido Ape, para preparar su boda.[2] Esperaba invitar a uno de ellos a la ceremonia nupcial para poder prever un alboroto..
+
+Alrededor de seis meses después, [[Edwarn Ladrian]] utilizó la historia de Wax con Ape Manton para intentar distraerle de la búsqueda de su hermana, [[Telsin]].[5] [[El Grupo]] culpó a Ape Manton de la explosión que provocaron para herir a [[ReLuur]].[6] Edwarn también hizo que sus agentes asaltaran la [[Mansión Farthing]] en [[Nueva Seran]], robando algunos objetos de valor y pintando su símbolo en la pared de la mansión. El robo fue denunciado en el periódico *[[El Nuevo Ascendiente]]*.[7] Cuando Wax y sus aliados llegaron a la ciudad, el plan de Edwarn casi tuvo éxito.[1] Wax vio el símbolo en el periódico y se apresuró a ir a la Mansión Farthing con Marasi, pero decidió centrar sus investigaciones en el Grupo y en su tío. Más tarde, mientras escuchaba a escondidas una conversación entre Edwarn y lady [[Kelesina Shores]], Wax se dio cuenta de que el Grupo había intentado distraerle y llegó a creer que nunca había estado en Nueva Seran.[5]

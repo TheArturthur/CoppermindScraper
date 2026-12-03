@@ -1,16 +1,16 @@
-|**Jenin**|
+---
+url: "https://es.coppermind.net/wiki/Jenin"
+---
+|**Jenin **||
 |-|-|
-|**Groups**|[[Dalinar's elites\|Dalinar's elites]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Grupo **|[[Élites de Dalinar]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“*Hate shooting horses. Like throwing a thousand broams into the storming ocean, Brightlord.*”
-\-Jenin to Dalinar Kholin[1]
+>“*Odio disparar a caballos. Más que tirar mil broams al tormentoso océano, brillante señor. *”
+>\- Jenin a Dalinar Kholin[1]
 
-**Jenin** is one of [[Dalinar's elites\|Dalinar's elites]]. He was present during the attack where they recruited [[Teleb\|Teleb]].
-He is referred to as a striker. When Dalinar and the elites approached Brightlord [[Yezriar\|Yezriar]], Jenin unhooked his shortbow and shot Yezriar's horse. Jenin lamented that it was a terrible waste of money, and Dalinar said he would buy Jenin two horses when they were finished.
+**Jenin** es uno de los [[Élites de Dalinar]]. Estuvo presente durante el ataque en el que reclutaron a [[Teleb]].[1]
 
-
-
-https://coppermind.net/wiki/Jenin
+Se sabe que es un *striker*.[fn 1] Cuando Dalinar y los élites se acercaron al brillante señor [[Yezriar]], Jenin desenganchó su arco corto y disparó a la yehua de Yezriar. Jenin se lamentó de que aquello fuese un terrible despilfarro de dinero, y Dalinar le dijo que le compraría dos caballos cuando acabasen.[1]

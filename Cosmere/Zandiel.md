@@ -1,12 +1,10 @@
-|**Zandiel**|
+---
+url: "https://es.coppermind.net/wiki/Zandiel"
+---
+|**Zandiel **||
 |-|-|
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Zandiel** is a [[Singer\|singer]] on [[Roshar\|Roshar]]. In 1175, [[Leshwi\|Leshwi]] had Zandiel provide sketches of the *[[Fourth Bridge\|Fourth Bridge]]* to the [[/wiki/Fused#Culture]].
-
-
-
-https://coppermind.net/wiki/Zandiel
+**Zandiel** es un [[Cantor\|cantor]] de [[Roshar]]. En 1175, [[Leshwi]] hizo que Zandiel proporcionara bocetos del *[[Cuarto Puente]]* a los [[Fusionado\|Nueve]].[1]

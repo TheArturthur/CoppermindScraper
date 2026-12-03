@@ -1,18 +1,17 @@
-|**Ambersair**|
+---
+url: "https://es.coppermind.net/wiki/Ambersair"
+---
+|**Ambersair **||
 |-|-|
-|**Type**|Weapon|
-|**Creator**|[[Ranette\|Ranette]]|
-|**Owner**|[[Waxillium Ladrian\|Waxillium Ladrian]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Arma|
+|**Creador **|[[Ranette]]|
+|**Propietario **|[[Waxillium Ladrian]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*"What of your Ambersairs? I made you one of those, didn't I?"*
-\- "You did. I lost it fighting Miles Dagouter earlier today."
+>“*"¿Y tu Ambersairs? Te hice uno de esos, ¿no?" *
+>\- "Lo hiciste. Lo perdí luchando contra Miles Dagouter hoy."
 
+Un **Ambersair** es un revólver en [[Scadrial]].[1]
 
-An **Ambersair** is a revolver on [[Scadrial\|Scadrial]].
-[[Ranette\|Ranette]] made an Ambersair for [[Waxillium Ladrian\|Waxillium Ladrian]], which he lost while fighting [[Miles Dagouter\|Miles Dagouter]] on a train. After Wax was given [[Vindication\|Vindication]], he typically used a [[Sterrion\|Sterrion]] as his secondary weapon, and was not seen using an Ambersair again.
-
-
-
-https://coppermind.net/wiki/Ambersair
+[[Ranette]] hizo un Ambersair para [[Waxillium Ladrian]], que perdió mientras luchaba contra [[Miles Dagouter]] en un tren.[1] Después de que Wax recibiera a [[Vindicación]], solía utilizar un [[Sterrion]] como arma secundaria,[2] y no se le volvió a ver utilizando un Ambersair.

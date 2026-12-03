@@ -1,35 +1,30 @@
-|**Logna**|
+---
+url: "https://es.coppermind.net/wiki/Logna"
+---
+|**Logna **||
 |-|-|
-||
-|**Family**|
-|**Siblings**|[[Woden\|Woden]]|
-|**Relatives**|[[Friag\|Friag]], [[Thunor\|Thunor]]|
-|**Aliases**|Thokk|
-|**Homeworld**|[[Earth (Frugal Wizard)\|Earth (Frugal Wizard)]]|
-|**Introduced In**|*[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*|
+|![[attachments/200px-John's_Soggy_Sacrifice_by_Steve_Argyle.jpg]]||
+|**Familia **||
+|**Hermanos **|[[Woden]]|
+|**Apodos **|Thokk|
+|**Mundo natal **|[[Tierra (Mago frugal)]]|
+|**Presentado en **|*[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*!Be aware that in its current state, it may not include all additional content yet.
+**Logna**, conocida como **Thokk** en su alias humano, es una deidad adorada por los [[Weswaranos\|weswaranos]]. También se la conoce como «madre de monstruos» y «ladrona de palabras».[1] Se refiere a [[Woden]] como su hermano, pero actúa en su contra.[2]
 
-**Logna**, known as **Thokk** in her human alias, is a deity worshiped by the [[Weswarans\|Weswarans]]. She is called "mother of monsters" and "stealer of words". She refers to [[Woden\|Woden]] as her brother, but works against him.
+## Atributos y habilidades
 
-## Contents
+Logna puede alterar las probabilidades y manipular objetos pequeños como un espectro, aunque es más poderosa que la mayoría de ellos.[3] Puede crear fuego para quemar letras en la tierra, conocido como «el fuego de Logna»; los [[Weswaranos\|weswaranos]] lo reconocen como algo distinto del fuego de [[Thunor]], que quema cualquier forma de escritura.[4] Logna puede crear un cuerpo para interactuar con la gente, pero la presencia excesiva de personas o cosas procedentes de dimensiones «superiores» lo impide. La destrucción de un teléfono le impidió volver a materializarse hasta el día siguiente, y además es incapaz de afectar a [[Ulric Stromfin]].[5] 
+Sin embargo, cuando está materializada, puede tocar objetos tecnológicos de dimensiones «superiores» de forma limitada; por ejemplo, puede usar un ordenador portátil, aunque le queme los dedos. También tiene el poder de «robar cualquier palabra», lo que le permite descubrir contraseñas.[6]
 
-1 Attributes and Abilities. [[#Attributes and Abilities]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+## Historia
 
+Logna llegó originalmente a la dimensión habitada por los weswaranos en un pasado muy lejano, nadando contra corriente desde otras realidades. Ella influyó en el salto dimensional «aleatorio» de [[John West]], provocando que llegara a esa dimensión.[6] Durante sus viajes, le ayudó haciéndose pasar por un espectro, y también le acompañó disfrazada de Thokk. [[Ealstan]] reconoció que Thokk era Logna, aunque John no lo hizo.[5]
 
-## Attributes and Abilities
-Logna can alter probabilities and manipulate small objects like a wight, though more powerfully than most wights. She can create fire to burn letters into the ground, known as "Logna's Fire"; this is recognized by the [[Weswarans\|Weswarans]] as distinct from [[Thunor\|Thunor's]] fire that burns up writing. She can form a body to interact with people, but too much presence of people or things from "upstream" dimensions prevents this. Destroying a phone prevented her from re-forming a body until the next day, and she is unable to affect [[Ulric Stromfin\|Ulric Stromfin]]. However, she can touch technological objects from upstream to a small degree when embodied; she can use a laptop, though it burns her fingers. She has the power to "steal any word", which allows her to discover passwords.
+Tras la derrota de los hordaleses liderados por Woden, Logna explica que John puede continuar viviendo en esta dimensión sin dañar a los espíritus si se mantiene en constante movimiento, y que su presencia protegerá a [[Sefawynn]] de la venganza de Woden. Esto permite a John quedarse y casarse con Sefawynn.[2][6] Logna comienza a investigar la tecnología de los portales dimensionales.[6]
 
-## History
-Logna originally arrived in the dimension inhabited by the Weswarans in the distant past, swimming upstream from other realities. She influenced [[John West\|John West's]] "random" dimensional jump, causing him to arrive in that dimension. During his travels, she assisted him, pretending to be a wight. She also accompanied him in disguise as Thokk. [[Ealstan\|Ealstan]] recognized that Thokk was Logna, though John did not.
-After the Hordamen led by Woden are defeated, Logna explains that by continuously moving around, John can continue to live in this dimension without harming the wights, and his presence will protect [[Sefawynn\|Sefawynn]] from Woden's retaliation. This allows John to stay and marry Sefawynn. Logna begins researching the dimensional portal technology.
+## Curiosidades
 
-## Trivia
-Logna may be the Weswaran equivalent of  from real-world Norse mythology, or possibly an amalgamation of Loki and the *jötunn* . Logna is called "mother of monsters", and in Norse mythology the wolf  is the son of Loki and Angrboða. This also implies that [[Fenris\|Fenris]] is likely Logna's son.
-Thökk is a mythological alias and disguise likely used by Loki in Norse mythology.
+- Logna podría ser el equivalente weswarano de Loki de la mitología nórdica del mundo real, o posiblemente una amalgama entre Loki y la *jötunn* Angrboða. A Logna se la conoce como «madre de monstruos», y en la mitología nórdica el lobo Fenrir es el hijo de Loki y Angrboða.[7] Esto también implica que [[Fenris]] probablemente es hijo de Logna.
 
-
-https://coppermind.net/wiki/Logna
+- Thökk es un alias mitológico y un disfraz que probablemente utilizaba Loki en la mitología nórdica.[8]

@@ -1,13 +1,12 @@
-|**Qido**|
+---
+url: "https://es.coppermind.net/wiki/Qido"
+---
+|**Qido **||
 |-|-|
-|**Type**|Container|
-|**Function**|Carries water|
-|**Owners**|[[Sand mastery\|Sand masters]]|
-|**World of Origin**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Recipiente|
+|**Función **|Transporte de agua|
+|**Propietarios **|[[Maestría de la arena\|Maestros de la arena]]|
+|**Mundo de origen **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-A **qido** is a type of waterskin used on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]]. It has a horn-like shape. [[Sand mastery\|Sand masters]] attempting the [[Mastrell's Path\|Mastrell's Path]] are allowed to carry only a single qido during the test. The plural of qido is qidoin.
-
-
-
-https://coppermind.net/wiki/Qido
+Un **qido** es un tipo de odre utilizado en el [[Lado Diurno]] de [[Taldain]]. Tiene forma de cuerno. Los [[Maestría de la arena\|maestros de la arena]] que intentan la [[Senda del Mastrell]] tienen permitido llevar solo un qido durante la prueba.[1] El plural de qido es qidoin.[2]

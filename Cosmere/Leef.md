@@ -1,14 +1,13 @@
-|**Leef**|
+---
+url: "https://es.coppermind.net/wiki/Leef"
+---
+|**Leef **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Leef** is a member of the wall guard at [[Feverstone Keep\|Feverstone Keep]] in ancient [[Roshar\|Roshar]]. During one of [[Dalinar's visions\|Dalinar's visions]], he experiences the [[Day of Recreance\|Day of Recreance]] from Leef's point of view.
+**Leef** es un miembro de la guardia de la muralla de la [[Fortaleza de la Fiebre de Piedra\|fortaleza de la Fiebre de Piedra]] en la antigua [[Roshar]].[1] Durante una de las [[Visiones de Dalinar\|visiones de Dalinar]], experimenta el [[Día de la Traición]] desde el punto de vista de Leef.[1]
 
-## Appearance and Personality
-Leef is of low rank, and he wears a simple uniform consisting of a cloth skirt, a leather jerkin, a cloak, and a bronze cap. He wields a spear with a high-quality steel spearhead. Like several of his fellow guardsmen, he is not known for staying alert. He is disliked by his colleagues.
+## Apariencia y personalidad
 
-
-
-https://coppermind.net/wiki/Leef
+Leef es de bajo rango y viste un uniforme sencillo compuesto por una falda de tela, un jubón de cuero, una capa y un gorro de bronce. Empuña una lanza con punta de acero de alta calidad. Como varios de sus compañeros de la guardia, no es conocido por permanecer alerta. No cae bien entre sus colegas.[1]

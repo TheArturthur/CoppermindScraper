@@ -1,18 +1,21 @@
-|**Derethil**|
+---
+url: "https://es.coppermind.net/wiki/Derethil"
+---
+|**Derethil **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-> [!info] This page or section deals with theories or speculation.Please read carefully and note that this is not necessarily canonical.
+> [!info] Esta página o sección usa información basada en teorías y especulaciones
+Se recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
 
-**Derethil** was a western king on [[Roshar\|Roshar]], who ruled during the [[Desolation\|Desolations]] He had fair skin and light eyes. He fought the [[Voidbringer\|Voidbringers]] alongside the [[Herald\|Heralds]] and [[Knights Radiant\|Knights Radiant]].
-After a Desolation, he commissioned the ship *[[Wandersail\|Wandersail]]* and sailed westward, seeking the origin of the Voidbringers. He set off into a [[Highstorm\|highstorm]], and after sailing sometime through the storm, they found themselves crashed on an island in an archipelago surrounding a whirlpool. The island's people called themselves the [[Uvara\|Uvara]], the People of the Great Abyss. They nursed the survivors from the *Wandersail* back to health. The Uvarans punished all failure of any type with execution at the command of their emperor. Derethil discovered that the Uvaran emperor was dead, which caused chaos and rioting among the Uvarans because they had to take responsibility for the brutal murders that they committed in his name. They escaped on the *Wandersail* with [[Nafti\|Nafti]], the crew's guide and caretaker.
-The story of his travels to the isles of Uvara was told by [[Hoid\|Hoid]] to [[Kaladin\|Kaladin]], possibly using [[Yolish Lightweaving\|Yolish Lightweaving]].
-This story deals heavily with taking responsibility for one's actions, and has parallels to [[Szeth\|Szeth's]] turmoil, who was forced to go through an almost identical realization during the [[Battle of Narak\|Battle of Narak]]. It also parallels Kaladin's choosing to blame various sources, such as [[Lighteyes\|lighteyes]] or the Almighty for his misfortune.
+**Derethil** era un rey occidental en [[Roshar]],[1] que gobernó durante las [[Desolación\|Desolaciones]]. Tenía la piel y los ojos claros. Luchó contra los [[Portadores del Vacío]] junto a los [[Heraldo\|Heraldos]] y los [[Caballeros Radiantes]].[1]
 
+Después de una Desolación, encargó el barco *[[Vela Errante]]* y navegó hacia el oeste, buscando el origen de los Portadores del Vacío. Se adentró en una [[Alta tormenta\|alta tormenta]] y después de navegar durante un tiempo a través de la tormenta, se encontraron varados en una isla en un archipiélago alrededor de un remolino. La gente de la isla se llamaba a sí misma los [[Uvara]], el Pueblo del Gran Abismo. Cuidaron a los supervivientes del *Vela Errante* hasta que se recuperaron. Los uvaran castigaban cualquier tipo de fracaso con la pena de muerte, por orden de su emperador. Derethil descubrió que el emperador uvara estaba muerto, lo que causó caos y disturbios entre los mismos porque tenían que asumir la responsabilidad por los brutales asesinatos que cometieron en su nombre. Escaparon en el *Vela Errante* con [[Nafti]], guía y cuidadora de la tripulación.[1]
 
+La historia de sus viajes a las islas de Uvara fue contada por [[Hoid]] a [[Kaladin]], usando posiblemente [[Tejer luz (Yolen)\|tejido de luz de Yolen]].[1]
 
-https://coppermind.net/wiki/Derethil
+Esta historia trata en gran medida sobre asumir la responsabilidad por las propias acciones y tiene paralelos con la confusión de [[Szeth]], quien se vio obligado a llegar a una conclusión casi idéntica durante la [[Batalla de Narak]].[2] También presenta paralelismos con la elección de Kaladin de culpar a otros, como los [[Ojos claros\|ojos claros]] o el Todopoderoso, por su infortunio.

@@ -1,36 +1,31 @@
-|**Kyril**|
+---
+url: "https://es.coppermind.net/wiki/Kyril"
+---
+|**Kyril **||
 |-|-|
-|**Abilities**|[[Fused\|Fused]]|
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Fusionado]]|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“* Kyril—who is running the inspections—well, he might be mad too, actually.*”
-\- Cultivationspren dock registrar[1]
+>“* Kyril es quien lleva las inspecciones... aunque bueno, es posible que él también esté loco, en realidad. *”
+>\- cultivacispren de la administración portuaria[1]
 
+**Kyril** es un [[Fusionado]] que realiza inspecciones en [[Celebrant]], [[Shadesmar]].[1]
 
-**Kyril** is a [[Fused\|Fused]] who performs inspections in [[Celebrant\|Celebrant]] in [[Shadesmar\|Shadesmar]].
+## Apariencia y personalidad
 
-## Contents
+Tiene la piel veteada de un [[Cantor\|cantor]]. Es severo y dominante, además de tener muy mal genio. Como muchos fusionados, puede no estar completamente cuerdo.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+La marca de Fusionado de Kyril no está clara, pero es capaz de volar,[1] dando a entender que puede ser un *[[Shanay-im\|shanay-im]]*.
 
-## Appearance and Personality
-He has the marbled skin of a [[Singer\|singer]]. He is stern and overbearing, and has a very short temper. Like many Fused, he may not be completely sane.
+## Historia
 
-## Attributes and Abilities
-Kyril's brand of Fused is not clear, but he is capable of flying, implying that he may be a *[[Shanay-im\|shanay-im]]*. 
+Kyril se encontraba entre los Fusionados que fueron liberados de [[Braize]] hacia el comienzo de la [[Verdadera Desolación]]. A él y a otro Fusionado, al que se señaló como demente, se les asignó visitar regularmente Celebrant para inspeccionar los barcos y asegurarse de que los [[Spren\|spren]] agentes locales seguían obedeciendo correctamente a los [[Portadores del Vacío]].[1]
 
-## History
-Kyril was among the Fused that was freed from [[Braize\|Braize]] towards the beginning of the [[True Desolation\|True Desolation]]. He and another Fused, who was noted to be insane, were assigned to regularly visit Celebrant to inspect ships and ensure that local [[Spren\|spren]] officials were continuing to obey the [[Voidbringer\|Voidbringers]] properly.
-Kyril had been visiting Celebrant for several months by the time he arrived there to track down the group that had fled [[Kholinar\|Kholinar]] through [[Shadesmar\|Shadesmar]], including [[Kaladin\|Kaladin]], [[Shallan\|Shallan]], [[Adolin\|Adolin]], [[Azure\|Azure]], [[Syl\|Syl]], and [[Pattern\|Pattern]]. Kyril examined Captain [[Ico's ship\|Ico's ship]] and found traces of human habitation there, including remains of food and a [[Hydrator\|hydrator]]. He attempted to threaten [[Ico\|Ico]] for information, but accidentally started a fire instead.
-After leaving the blazing ship, he stormed into the office of the dock registrar. He encountered several members of Shallan's team, but she was able to avoid detection using her [[/wiki/Surgebinding#Illumination]] abilities. Kyril demanded to know why he wasn't informed of humans arriving in the city, but the registrar covered for the group, only replying that Kyril hadn't asked him for the information. The Fused ordered the registrar to put out the fire, then told him he would be sacked. He left and flew towards the city market searching for the humans. After the group reconvened, they boarded the *[[Honor's Path\|Honor's Path]]*, despite Syl's status as a fugitive among the [[Honorspren\|honorspren]]. Kyril returned to the port, but did not approach his quarry, seemingly afraid of the honorspren. He saw the group board the ship, but he did not follow, instead flying away in a different direction. He presumably relayed what he had seen to his superiors, as the Fused subsequently engaged in a large-scale pursuit of the *Honor's Path*.
+Kyril llevaba varios meses visitando Celebrant cuando llegó allí para localizar al grupo que había huido de [[Kholinar]] a través de [[Shadesmar]], incluidos [[Kaladin]], [[Shallan]], [[Adolin]], [[Celeste]], [[Syl]] y [[Patrón]]. Kyril examinó el barco del capitán [[Ico]] y encontró rastros de presencia humana, incluidos restos de comida y un [[Hidrador\|hidrador]]. Intentó amenazar a [[Ico]] para obtener información, pero provocó un incendio accidentalmente.[1]
 
-
-
-https://coppermind.net/wiki/Kyril
+Tras abandonar el barco en llamas, irrumpió en el despacho del registrador del muelle. Se encontró con varios miembros del equipo de Shallan, pero ella pudo evitar ser detectada usando sus habilidades de [[Potenciación\|tejido de luz]]. Kyril exigió saber por qué no se lo había informado de la llegada de humanos a la ciudad, pero el registrador encubrió al grupo, limitándose a responder que Kyril no le había pedido la información. El Fusionado ordenó al registrador que apagase el fuego y luego le dijo que sería despedido. Se marchó y voló hacia el mercado de la ciudad en busca de los humanos. Después de que el grupo se reuniera de nuevo, abordaron el *[[Sendero de Honor]]*, a pesar de la condición de Syl como fugitiva entre los [[Honorspren\|honorspren]]. Kyril regresó al puerto, pero no se acercó a su presa, aparentemente temeroso de la honorspren. Vio al grupo subir al barco, pero no lo siguió, sino que se alejó volando en otra dirección.[1] Es de suponer que transmitió lo que había visto a sus superiores, ya que posteriormente los Fusionados emprendieron una persecución a gran escala del *Sendero de Honor*.[2]

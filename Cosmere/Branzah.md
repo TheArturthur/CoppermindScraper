@@ -1,13 +1,13 @@
-|**Branzah**|
+---
+url: "https://es.coppermind.net/wiki/Branzah"
+---
+|**Branzah **||
 |-|-|
-|**Type**|Plant|
-|**Native to**|[[Shattered Plains\|Shattered Plains]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Planta|
+|**Nativo de **|[[Llanuras Quebradas]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Branzahs** are a type of plant native to the [[Shattered Plains\|Shattered Plains]] of [[Roshar\|Roshar]].
-Branzahs live in cracks and crevices in the rock. They are flowering plants with claw-like branches. After a [[Highstorm\|highstorm]], they extend their branches out of the cracks they live inside.
+**Branzahs** son un tipo de planta nativa de las [[Llanuras Quebradas]] de [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Branzah
+Las branzahs viven en grietas y recovecos de las rocas.[1] Son plantas con flores y ramas como garras. Tras una [[Alta tormenta\|alta tormenta]], extienden sus ramas fuera de las rocas en las que viven.

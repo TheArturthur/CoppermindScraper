@@ -1,12 +1,12 @@
-|**Darrelnai**|
+---
+url: "https://es.coppermind.net/wiki/Darrelnai"
+---
+|**Darrelnai **||
 |-|-|
-|**Era**|[[Classical Scadrial\|Classical Scadrial]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Era **|[[Scadrial clásico]]|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Darrelnai** was a location in the domain of King [[Wednegon\|Wednegon]], after the [[Ascension of the Lord Ruler\|Ascension of the Lord Ruler]], and presumably prior to that in [[Classical Scadrial\|Classical Scadrial]]. It may have been the name of Wednegon's kingdom, or a city within it. 
-Prior to the Ascension, the [[Deepness\|Deepness]] hurt Darrelnai's food stores, which caused persistent issues after the Lord Ruler's rise. Wednegon blames this lack of food for why his soldiers could not fight off the koloss. It is said that Wednegon was the last leader to fight off the Lord Ruler in military combat, so it is not clear how long Darrelnai survived if the Deepness still affected it so long after the Ascension.
+**Darrelnai** era una localización en el dominio del rey [[Wednegon]], tras la [[Ascensión del lord Legislador]] y presumiblemente previa a esta en el [[Scadrial clásico]].[1] Puede que fuese el nombre del reino de Wednegon o una ciudad en él.
 
-
-
-https://coppermind.net/wiki/Darrelnai
+Antes de la Ascensión, [[La Profundidad\|la Profundidad]] mermó las reservas de de comida de Darrelnai, lo que causó problemas persistentes tras el alzamiento del Lord Legislador.[1] Wednegon señaló esta escasez de comida como la causa por la que sus soldados no podían enfrentarse a los koloss. Se dice que Wednegon fue el último líder en que se enfrentó al lord Legislador en combate militar, así que no está claro cuánto sobrevivió Darrelnai si la Profundidad seguía afectándola tanto después de la Ascensión.

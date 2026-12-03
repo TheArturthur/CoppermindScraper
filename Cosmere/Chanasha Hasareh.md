@@ -1,15 +1,17 @@
-|**Chanasha Hasareh**|
+---
+url: "https://es.coppermind.net/wiki/Chanasha_Hasareh"
+aliases:
+  - "Chanasha"
+---
+|**Chanasha Hasareh **||
 |-|-|
-|**Profession**|Merchant|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|Mercader|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Chanasha Hasareh** is a merchant on [[Roshar\|Roshar]]. She found modest success hiring out her [[Chull\|chull]] teams to caravans crossing the [[Shattered Plains\|Shattered Plains]] after most of the [[Alethi\|Alethi]] relocated to [[Urithiru\|Urithiru]].
-Chanasha is [[Lighteyes\|lighteyed]], although she is of a low [[Dahn\|dahn]]. She is presumably of the [[Vorin\|Vorin]] faith, as she wears a [[Safehand\|safehand]] sleeve. She is not the smiling type, and seems to be known as a shrewd negotiator. She always carries a reed in her pocket and never lets a day go by without reconciling her accounts. Her name is derived from the herald [[Chanaranach\|Chanaranach]].
-She was bribed to hide in a secure location for a month while [[Shallan\|Shallan]] impersonated her as part of an attempt to infiltrate the [[Sons of Honor\|Sons of Honor]].
+**Chanasha Hasareh** es una mercader de [[Roshar]]. Consiguió un éxito modesto al alquilar sus equipos de [[Chull\|chull]] a las caravanas que cruzaban las [[Llanuras Quebradas]] después de que la mayoría de los [[Alezi\|alezi]] se trasladaran a [[Urithiru]].[1]
 
+Chanasha es [[Ojos claros\|ojos claros]], aunque es de un [[Dahn\|dahn]] bajo. Es presumiblemente de la fe [[Vorin\|vorin]], pues lleva una manga de [[Mano segura\|mano segura]]. No es sonriente, y parece ser conocida como una negociadora hábil. Siempre lleva una caña en su bolsillo y nunca deja pasar un día sin repasar sus cuentas.[1][2] Su nombre deriva del heraldo [[Chanaranach]].[2]
 
-
-https://coppermind.net/wiki/Chanasha_Hasareh
+Fue sobornada para esconderse en un lugar seguro durante un mes mientras [[Shallan]] se hacía pasar por ella en su intento de infiltrarse en los [[Hijos de Honor]].[1]

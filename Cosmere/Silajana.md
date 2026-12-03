@@ -1,15 +1,16 @@
-|**Silajana**|
+---
+url: "https://es.coppermind.net/wiki/Silajana"
+---
+|**Silajana **||
 |-|-|
-|**Abilities**|Control of [[Roseite\|roseite]]|
-|**Bonded With**|[[Aether\|Roseite Aetherbound]]|
-|**Homeworld**|[[Dhatri\|Dhatri]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Capacidades **|Control de [[Rosaíta\|rosaíta]]|
+|**Vinculado con **|[[Éter\|Etervínculo de rosaíta]]|
+|**Mundo natal **|[[Dhatri]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Silajana** is one of the primal [[Aether\|aethers]] from [[Dhatri\|Dhatri]], being one of the roseite aethers. Like all aethers he predates the [[Shattering\|Shattering]], though the aethers' religious followers argue they even predate [[Adonalsium\|Adonalsium]]. He was eager to assist the [[Ghostbloods\|Ghostbloods]] in their mission to prevent [[Autonomy\|Autonomy]] from taking over [[Scadrial\|Scadrial]], but also seemed reluctant to simply kill soldiers of the [[Set\|Set]] and asked his aetherbound to offer them surrender.
+**Silajana**  es uno de los [[Éter\|éteres]] primordiales de [[Dhatri]], siendo uno de los éteres de rosaíta.[1] Como todos los éteres, es anterior a la [[Fragmentación]], aunque los seguidores religiosos de los éteres sostienen que son incluso anteriores a [[Adonalsium]].[2] Estaba ansioso por ayudar a los [[Sangre Espectral]] en su misión de impedir que [[Autonomía]] se apoderase de [[Scadrial]],[1][3] pero también se mostró reacio a simplemente matar a soldados del [[El Grupo\|Grupo]] y pidió a su etervínculo que les ofreciese la rendición.[4]
 
-## Notable Aetherbound
-[[Prasanva\|Prasanva]]
+## Etervínculos destacados
 
-
-https://coppermind.net/wiki/Silajana
+- [[Prasanva]][1]

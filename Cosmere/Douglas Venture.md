@@ -1,14 +1,13 @@
-|**Douglas Venture**|
+---
+url: "https://es.coppermind.net/wiki/Douglas_Venture"
+---
+|**Douglas Venture **||
 |-|-|
-|**Family**|[[House Venture\|House Venture]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Familia **|[[Casa Venture]]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Douglas Venture** is a member of [[House Venture\|House Venture]] in the [[Elendel\|Elendel]] nobility on [[Scadrial\|Scadrial]].
-Venture is a man that cannot handle his liquor. He was also a sort-of friend of High Lord [[Waxillium Ladrian\|Waxillium Ladrian]]. Wax's fiancée, Lady [[Steris Harms\|Steris Harms]], was concerned about the possibility of a disturbance at their wedding, and attempted to plan a small controlled problem that they could handle. Wax suggested that they invite Douglas Venture so that he could cause a drunken disturbance at the after-party. Steris agreed and Venture was invited.
+**Douglas Venture** es miembro de la [[Casa Venture]], perteneciente a la nobleza de [[Elendel]], en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Douglas_Venture
+Venture es un hombre con tolerancia nula al alcohol.[1] También era, más o menos, amigo del Gran Señor [[Waxillium Ladrian]]. La prometida de Wax, lady [[Steris Harms]], estaba preocupada porque se produjese un altercado en su boda, así que intentó planear un pequeño problema que pudieran controlar. Wax sugirió invitar a Douglas Venture para que este causara alboroto cuando se emborrachase en la fiesta. Steris estuvo de acuerdo con ello e invitaron a Venture.

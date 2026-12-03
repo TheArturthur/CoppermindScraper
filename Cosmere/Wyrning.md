@@ -1,12 +1,12 @@
-|**Wyrning**|
+---
+url: "https://es.coppermind.net/wiki/Wyrning"
+---
+|**Wyrning **||
 |-|-|
-|**Type**|Currency|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Moneda|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Wyrnings** are a gold currency minted in [[Fjordell\|Fjordell]].
-The coin has an image of [[Wyrn (title)\|Wyrn]] [[Wulfden the Fourth\|Wulfden the Fourth's]] head stamped on one side.
+Los **wyrnings** son una moneda de oro acuñada en [[Fjorden]].[1]
 
-
-
-https://coppermind.net/wiki/Wyrning
+La moneda tiene una imagen de la cabeza [[Wyrn (título)\|Wyrn]] [[Wulfden IV]] estampada en una cara.[2]

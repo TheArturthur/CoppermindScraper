@@ -1,58 +1,50 @@
-|**Valam**|
+---
+url: "https://es.coppermind.net/wiki/Valam"
+---
+|**Valam **||
 |-|-|
-|**Children**|[[Sudi Valam\|Sudi Valam]], [[Redin\|Redin]]|
-|**Died**|Ishab 1173|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Titles**|[[Highprince\|Highprince]] of [[Jah Keved\|Jah Keved]], King of [[Jah Keved\|Jah Keved]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Hijos **|[[Sudi Valam]], [[Redin]]|
+|**Fallecido **|Ishab 1173[1]|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Títulos **|[[Alto príncipe]] de [[Jah Keved]], Rey de [[Jah Keved]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
->“*So the night will reign, for the choice of honor is life...*”
-\-Valam's final words, a Death Rattle[1]
+>“*Así la noche reinará, pues la opción del honor es la vida… *”
+>\- Últimas palabras de Valam, un susurro de muerte[1]
 
+El brillante señor **Valam** es un alto príncipe [[Veden\|veden]] en [[Roshar]] que más tarde se convierte en rey.[2][1] El [[Principado Valam\|principado Valam]] incluye en particular las tierras de la [[Casa Davar\|casa Davar]].[2]
 
-Brightlord **Valam** is a [[Veden\|Veden]] highprince on [[Roshar\|Roshar]] who later becomes king. [[Valam princedom\|Valam princedom]] notably includes the lands of [[House Davar\|House Davar]].
+## Apariencia y personalidad
 
-## Contents
+>“*Voy a nombrar a este idiota mi heredero. ¡Ja! ¡A ver qué tal les sienta a los otros altos príncipes! *”
+>\- Valam, sobre Taravangian[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+La apariencia de Valam no se conoce hasta que está en su lecho de muerte, momento en el que ha perdido el pelo y tiene las mejillas extremadamente hundidas. Parece inteligente, pero también dominante y vengativo. Trata especialmente mal a su hijo bastardo [[Redin]].[1]
 
-3. [[#House Davar.27s Decline]] 
-3. [[#Veden Civil War and Death]] 
+## Atributos y habilidades
 
+Tiene una [[Hoja esquirlada\|hoja esquirlada]]. No se le ve usarla, pero sigue teniéndola cuando muere.[1] Se desconoce el destino posterior de su hoja.
 
-4 Notes. [[#Notes]] 
+## Historia
 
+Valam era un poderoso aristócrata. Tenía diez terratenientes [[Ojos claros\|ojos claros]] que dirigían casas nobles en [[Principado Valam\|su principado]]. Cada uno de estos nobles intentaba constantemente ganarse su favor contribuyendo económicamente al principado a través de diversos métodos, como los textiles de [[Revilar]] y la minería de [[Lin Davar]].[3][4] También lo temían; empleaba a su hijo [[Redin]] como implacable ejecutor y asesino.[5][1] Valam pasaba la mayor parte del tiempo en la capital de [[Vedenar]] y solo visitaba ocasionalmente su lejano principado.[6][3]
 
-## Appearance and Personality
->“*I'm making this idiot my heir. Ha! Let the other highprinces chew on that.*”
-\-Valam, on Taravangian[1]
+### Decadencia de la Casa Davar
 
+La [[Casa Davar\|casa Davar]] fue una de las casas que juraron lealtad a Valam. Tras la muerte de la [[Madre de Shallan\|madre de Shallan]], la casa se vio sumida en la confusión y empezó a decaer económicamente.[5] Para entonces, Valam tenía probablemente más de setenta años (su hija [[Sudi Valam\|Sudi]] era una viuda de cincuenta)[7] y su salud le estaba fallando. Ya no proporcionaba a los Davar la misma protección que antes.[2] Además, Redin sospechaba que Lin había matado a su mujer y probablemente lo habría destituido si hubiera tenido alguna prueba.[7] [[Revilar]] sintió la debilidad de Lin y lo obligó a hacer un terrible negocio. Lin, cada vez más inestable, también repudió a su heredero, [[Helaran]].[3]
 
-Valam's appearance is not known until he is on his deathbed, at which point he has lost his hair and has extremely sunken cheeks. He seems to be intelligent, but also domineering and vengeful. He treats his bastard son [[Redin\|Redin]] particularly poorly.
+Estos factores presumiblemente llevaron a Lin a cerrar un trato con los [[Sangre Espectral]], con [[Luesh]] utilizando en secreto un [[Moldeador de almas\|moldeador de almas]] para crear artificialmente valiosos depósitos minerales en las tierras de Davar, mejorando significativamente la situación financiera de la familia, que antes era desesperada.[8][5] Lin fue capaz de aprovechar el nombre restaurado de la casa Davar para ganar influencia política en el principado; incluso se planteó obligar a su hijo [[Balat]] a casarse con Sudi Valam a pesar de los treinta años de diferencia de edad.[7] Lin probablemente se estaba posicionando para convertirse en [[Alto príncipe\|alto príncipe]],[9] pero su muerte acabó con cualquier amenaza al reinado de Valam.
 
-## Attributes and Abilities
-He possesses a [[Shardblade\|Shardblade]]. He is not seen using it, but he still has it when he dies. The subsequent fate of his Blade is unknown.
+### Guerra civil veden y muerte
 
-## History
-Valam was a powerful aristocrat. He had ten landed [[Lighteyed\|lighteyed]] men who led noble houses in [[Valam princedom\|his princedom]]. Each of these nobles constantly tried to curry his favor by contributing economically to the princedom through various methods, such as [[Revilar\|Revilar's]] textiles and [[Lin Davar\|Lin Davar's]] mining. They also feared him; he employed his son [[Redin\|Redin]] as a ruthless enforcer and assassin. Valam spent most of his time in the capital of [[Vedenar\|Vedenar]], only occasionally visiting his distant princedom.
+>“*¡En el corazón, tormentas! No pienso quedarme aquí tendido y permitir que Taravangian soborne a mis propios criados para que me envenenen. ¡Hazlo, muchacho! ¿O no puedes ocuparte de una cosa sencilla que…?*”
+>\- Valam ordenando a Redin que lo mate[1]
 
-### House Davar's Decline
-[[House Davar\|House Davar]] was one of the houses who pledged fealty to Valam. After the death of [[Shallan's mother\|Shallan's mother]], the house was in turmoil and began to decline financially. By this time, Valam was likely in his seventies (his daughter [[Sudi Valam\|Sudi]] was a widow in her fifties) and his health was failing him. He no longer provided the Davars with the same protection as he once did. Additionally, Redin suspected that Lin had killed his wife and would have likely removed him if he had any proof. [[Revilar\|Revilar]] sensed Lin's weakness and forced him into a terrible business deal. Lin, who was becoming increasingly unstable, also disowned his heir, [[Helaran\|Helaran]].
-These factors presumably led to Lin striking a deal with the [[Ghostbloods\|Ghostbloods]], with [[Luesh\|Luesh]] secretly using a [[Soulcaster\|Soulcaster]] to artificially create valuable mineral deposits on Davar land, significantly improving the family's previously dire financial situation. Lin was able to leverage the restored name of House Davar to gain political influence in the princedom; he even considered forcing his son [[Balat\|Balat]] to marry Sudi Valam despite a thirty year age difference. Lin was likely positioning himself to become [[Highprince\|highprince]], but his death ended any threat to Valam's reign.
+A pesar de la edad y la mala salud de Valam, participó en la guerra de sucesión que siguió al asesinato del rey [[Hanavanar]] y de seis altos príncipes veden por [[Szeth]].[6] Tanto los Sangre Espectral como el [[Diagrama (grupo)\|Diagrama]] lo vigilaban de cerca, y los informes indicaban que su salud estaba empeorando.[10][1] Dirigió una importante fuerza militar que sitió [[Vedenar]]. Los demás altos príncipes restantes intentaron la misma táctica, lo que dio lugar a meses de combates brutales, espoleados por [[La Emoción\|la Emoción]].[1] La batalla prácticamente destruyó la ciudad,[10] pero Valam se convirtió en el rey de Jah Keved.[1]
 
-### Veden Civil War and Death
->“*Through my storming heart! I won't lie here and let Taravangian coax my own servants into poisoning me. Do it, boy! Or can’t you do a single thing that—*”
-\-Valam ordering Redin to kill him[1]
+Sin embargo, su reinado duró poco, ya que su estado físico siguió empeorando y empezó a toser sangre. En su lecho de muerte recibió la visita de [[Taravangian]], que había estado enviando ayuda a la ciudad. Valam estuvo lúcido hasta el final y expresó cierto arrepentimiento por su ambición de convertirse en rey. Se dio cuenta de algunos aspectos del plan de Taravangian, comprendiendo que había construido de forma encubierta su propio caso para convertirse en el rey veden y que probablemente pronto lo envenenaría, si no lo había hecho ya. En efecto, las acciones de Taravangian habían sido expuestas en el [[Diagrama (literatura)\|Diagrama]] como un paso hacia la unificación del mundo. A pesar del desprecio de Valam por Taravangian, lo nombró heredero al trono. Entonces ordenó a Redin que lo matase con un puñal en el corazón, reprendiendo airadamente a su hijo cuando vacilaba. Sus últimas palabras fueron un [[Susurro de muerte\|susurro de muerte]], sorprendiendo a Taravangian.[1]
 
-Despite Valam's age and ill health, he participated in the war of succession that followed the murder of King [[Hanavanar\|Hanavanar]] and six Veden highprinces by [[Szeth\|Szeth]]. He was closely monitored by both the Ghostbloods and the [[Diagram (group)\|Diagram]], with reports indicating that his health was failing. He commanded a significant military force that laid siege to [[Vedenar\|Vedenar]]. The other remaining highprinces attempted the same tactic, leading to months of brutal combat, spurred on by the [[Thrill\|Thrill]]. The battle all but destroyed the city, but Valam became the King of Jah Keved.
-His reign was short-lived, however, as his physical condition continued to decline and he began coughing up blood. He was visited on his deathbed by [[Taravangian\|Taravangian]], who had been sending aid to the city. Valam was lucid until the end and expressed some regret for his ambition to become king. He saw through aspects of Taravangian's plan, realizing that he had surreptitiously built his own case to become the Veden king and would probably soon have him poisoned, if he hadn't already. Taravangian's actions had indeed been laid out in the [[Diagram (literature)\|Diagram]] as a step towards unifying the world. Despite Valam's disdain for Taravangian, he named the man the heir to the throne. He then ordered Redin to kill him with a knife through the heart, angrily chastising his son when he hesitated. His final words were a [[Death Rattle\|Death Rattle]], surprising Taravangian.
-[[Mrall\|Mrall]] mentioned that Valam's treatment of Redin was cruel; Taravangian noted that forcing his son to commit patricide destroyed any claim he could have made to the throne.
-
-
-
-https://coppermind.net/wiki/Valam
+[[Mrall]] mencionó que el trato de Valam a Redin fue cruel; Taravangian señaló que obligar a su hijo a cometer parricidio destruyó cualquier reclamación que éste pudiese haber hecho al trono.[1]

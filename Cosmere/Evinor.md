@@ -1,15 +1,14 @@
-|**Evinor**|
+---
+url: "https://es.coppermind.net/wiki/Evinor"
+---
+|**Evinor **||
 |-|-|
-|**Died**|1173|
-|**Titles**|[[Highprince\|Highprince]] of [[Jah Keved\|Jah Keved]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Fallecido **|1173|
+|**Títulos **|[[Alto príncipe]] de [[Jah Keved]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-Highprince **Evinor** is a highprince of [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-In 1173, Evinor was killed by [[Szeth\|Szeth]] on the orders of King [[Taravangian\|Taravangian]], along with King [[Hanavanar\|Hanavanar]] and five other Veden highprinces.
+El alto príncipe **Evinor** es un Alto príncipe de [[Jah Keved]], en [[Roshar]], durante la [[Era de la Soledad]].[1]
 
-
-
-https://coppermind.net/wiki/Evinor
+En 1173, Evinor fue asesinado por [[Szeth]] por orden del rey [[Taravangian]], junto al rey [[Hanavanar]] y otros cinco altos príncipes Veden.[1]

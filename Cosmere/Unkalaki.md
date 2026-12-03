@@ -1,203 +1,219 @@
-|**Unkalaki**|
+---
+url: "https://es.coppermind.net/wiki/Unkalaki"
+aliases:
+  - "Comecuernos"
+---
+|**Unkalaki **||
 |-|-|
-|**Species**|[[Singer\|Singers]], Human|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Especie **|[[Cantor\|Cantores]], Humanos[1]|
+|**Mundo de origen **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-Horneater redirects here. For the planned [[Rock\|Rock]] novella, see [[Unpublished works\|Unpublished works]].
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-The **Unkalaki**, also known as **Horneaters** or **Peakfolk**, are a race of people on the world of [[Roshar\|Roshar]]. They live on the tops of mountains called the [[Horneater Peaks\|Horneater Peaks]] in [[Jah Keved\|Jah Keved]].
+Los **Unkalaki**, o también conocidos como **comecuernos** o **gente de los Picos**,[2][3] como prefieren referirse a sí mismos, son una raza de gente en el mundo de [[Roshar]]. Viven en las cimas de las montañas llamadas [[Picos Comecuernos]] en [[Jah Keved]].[4]
 
-## Contents
+## Apariencia y anatomía
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
+Los unkalaki son una raza humana con sangre [[Cantor\|cantora]] en sus ancestros.[5] Como resultado, tienen una tendencia mayor a ser asexuales que otras razas sin ancestros cantores.[6] Además, parecen capaces de oír levemente los [[Ritmo\|ritmos]] de Roshar,[7] aunque sigue siendo incierto si son capaces de distinguirlos o atribuirles ciertos sentimientos.
 
-1. [[#The Sighted]] 
+Los rasgos normalmente asociados con los comecuernos son piel pálida, estatura alta y pelo rojo.[8] Sus líneas se cruzaron con las de los [[Veden\|veden]] en algún punto; en la era de la [[Verdadera Desolación]], la coloración tradicional veden incluye rasgos como pelo rojo y pecas, heredados de los comecuernos.[9] También se sabe que los comecuernos tienen barbas bifurcadas.[10] Debido a su herencia cantora, los unkalaki tienen piezas de mandíbula extra al final de sus bocas que los ayudan a comer caparazones.[11] Esta es la razón por la que son llamados comecuernos.
 
+### Los Videntes
 
-2 Culture. [[#Culture]] 
+Alguos comecuernos nacen con la habilidad de ver a los [[Spren\|spren]] normalmente invisibles como [[Sylphrena]]. Estos indioviduos reciben el nombre de *alaii'iku*, o los [[Vidente\|videntes]].[12] Esta habilidad congénita es hereditaria, extremadamente rara, y parece un don otorgado específicamente a la extensa familia a la que pertenece [[Lunamor]].[13][14] Algunos de los unkalaki (aunque posiblemente solo los videntes) se consideran 'guardianes del estanque', que seguramente se refiera a la [[Perpendicularidad de Cultivación]].[15] También hay un papel específico de «guardiana del estanque» que la abuela de [[Cuerda]] desempeñó una vez.[16]
 
-2. [[#Occupation]] 
-2. [[#Calendar]] 
-2. [[#Other]] 
-2. [[#Architecture and farming]] 
-2. [[#Cuisine]] 
+## Cultura
 
-2. [[#Food]] 
-2. [[#Drink]] 
+### Ocupación
 
+La ocupación de un comecuernos está determinada por el orden de nacimiento. Los primeros y segundos hijos consiguen comida, los terceros son artesanos y los cuartos y más jóvenes guerreros.[17][7] Si los hermanos mueren, los más jóvenes avanzan en el orden de profesiones, lo que significa que un hijo que empezase su entrenamiento como guerrero podría verse forzado a abandonar su carrera para convertirse en artesano si su hermano mayor muriera. No está completamente claro cómo encajan las hijas en este sistema. Esta regulación refleja el status social de cada profesión en la sociedad comecuernos. Las funciones básicas como conseguir comida son las que más se valoran, mientras que profesiones relacionadas con la guerra son vistas como las menos importantes. Por tanto, un tercer hijo artesano como [[Roca]] se niega a convertirse en un lancero como el resto del [[Puente Cuatro]], pues estaría «por debajo de él».
 
+Los comecuernos, cuando viven fuera de los Picos, prefieren dedicarse a lo mismo como unidad familiar.[18] Trabajan en una variedad de profesiones, de masajistas y sirvientes a guardias.[19][18]
 
+### Estructura política y militar
 
-3 Politics. [[#Politics]] 
+>“*Los nuatoma consideran una gran vergüenza que no tengamos espadas. Quieren esas armas con todas sus fuerzas. Se cree que el primer nuatoma que consiga una hoja esquirlada será rey, algo que no tenemos desde hace muchísimos años. Ningún pico lucharía contra otro pico donde un hombre tuviera una de las benditas espadas.*”
+>\- Roca a Kaladin y Teft[20]
 
-3. [[#Government]] 
-3. [[#Military]] 
+Los unkalaki están organizados en estructuras sociales similares a clanes. Los líderes de estos clanes son llamados [[Nuatoma]]. Los parientes de un Nuatoma lo sirven y actúan como su casa. Los nuatomas regularmente abandonan la tierra natal comecuernos para tratar de ganar esquirlas en duelos con [[Portador de esquirlada\|portadores de esquirlada]]. El primer Nuatoma en ganar una hoja esquirlada se convertirá en rey de los unkalaki.[20] Es incierto si los Nuatomas son cuartos hijos o su condición los excluye del sistema de profesiones normal.
 
+Desde la [[Verdadera Desolación]], los unkalaki han conseguido dos conjuntos de [[Armadura esquirlada\|armadura esquirlada]]. El primero es obtenido por [[Roca]] durante la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], donde usa un [[granarco] para matar a [[Meridas Amaram]].[21] Aunque también gana la [[Hoja esquirlada\|hoja esquirlada]] [[Juramentada (hoja esquirlada)\|Juramentada]], se la devuelve a [[Dalinar Kholin]] como pago de una deuda[22] El segundo conjunto fue descubierto por [[Cuerda]] en la [[Expedición a Akinah\|expedición a Akinah]].[23] Cuando Cuerda vincula la armadura esquirlada, se convierte en la primera portadora de esquirlada de su pueblo en mucho tiempo.[24]
 
-4 Religion and Mythology. [[#Religion and Mythology]] 
+El gobernante de [[Jah Keved]] puede reclutar tropas de la población de comecuernos, que es la razón por la que los veden se resisten a ceder los Picos Comecuernos a las fuerzas de [[Odium]].[25] Los unkalaki también han ayudado a la [[Coalición de monarcas\|coalición de monarcas]] proveyendo de lotes de flechas a sus ejércitos. Estas flechas son únicas, emplumadas con blancas «plumas de ganso».[26]
 
-4. [[#The Story of the Horneater Peaks]] 
+### Calendario
 
+Utilizan un calendario diferente al vorin, otro cuyo primer año se desconoce. En algún punto entre aproximadamente el 1158 y el 1173 en el calendario vorin, consideran que se inicia un nuevo milenio.[27][23][28]
 
-5 Language. [[#Language]] 
+### Otro
 
-5. [[#Names]] 
-5. [[#Terms]] 
+En algún momento, [[Roca]] le habla al [[Puente Cuatro]] sobre el sistema de duelos unkalaki, diciendo que los dos hombres beberían cerveza terrosa y cantarían hasta que uno se rindiera. LA clave es que, al final del duelo, ninguno recordaría por qué estaban peleando.[29]
 
+Los nombres unkalaki son normalmente frases enteras en forma de poema, lo que los hace difíciles de recordar para aquellos acostumbrados a los nombres [[Alezi\|alezi]]. Los insultos con rima y estructura similar al nombre poema de la parte insultada son especialmente valorados en los conflictos entre comecuernos.[29]
 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+Roca lleva un estilo de barba llamado *humaka'aban*, que dice que es el orgullo de todo unkalaki. Kaladin lo describe como largas patillas que se curvan hasta el mentón. El propio mentón y el área alrededor de los labios limpiamente afeitados. Roca parece reticente con la idea de que otros además de los comecuernos puedan llevar este estilo de barba.[30]
 
+Los unkalaki participan en intercambios con los habitantes de [[Shadesmar]], y el [[Aluminio\|aluminio]] es una de las comodidades que han recibido.[31] De hecho, hay un clan de comecuernos que vive en Shadesmar, incluyendo un puñadpo que vive en [[Integridad Duradera]] durante el tiempo de la política aislacionista de la fortaleza.[32]
 
-## Appearance and Anatomy
-The Unkalaki are a human race with [[Singer\|singer]] blood in their ancestry. As a result, they have a higher tendency to be asexual than other races without singer ancestors. Furthermore, they seem to be able to faintly hear the [[Rhythm\|rhythms]] of Roshar, although it remains unclear whether they are able to distinguish them or attribute them to certain feelings. The Unkalaki are also fortified with resistance to poisons and toxins native to Roshar, and they have a legendary alcohol tolerance.
-Features that are often associated with Horneaters are pale skin, tall stature, and red hair. Their lines mixed with that of the [[Veden\|Vedens]] at some point; by the era of the [[True Desolation\|True Desolation]], traditional Veden coloring includes such features as red hair and freckles, inherited from the Horneaters. Horneaters are also known to have forked beards. Because of their singer heritage, the Unkalaki have extra jaw pieces at the back of their mouths which help them eat shells. This is the reason they are called Horneaters.
+## Cocina
 
-### The Sighted
-Some Horneaters are born with the ability to see normally invisible [[Spren\|spren]] like [[Sylphrena\|Sylphrena]]. These individuals are called *alaii'iku*, or the [[Sighted\|Sighted]]. This congenital ability is hereditary, extremely rare, and seems to be a gift given specifically to the extended family to which [[Lunamor\|Lunamor]] belongs. Some of the Unkalaki (although possibly only the Sighted) consider themselves 'Guardians of the Pool', which likely refers to [[Cultivation's Perpendicularity\|Cultivation's Perpendicularity]]. There is also a specific role of "watcher of the pool" which [[Cord\|Cord's]] grandmother once served as.
+Los unkalaki reccibieron su nombre común «comecuernos» debido a su habilidad para comer los duros caparazones de los crustáceos. [[Roca]] atribuye esta habilidad a su dientes inusualmente fuertes, pero es debido a las piezas extra de mandíbula situadas al final de sus bocas[11]. La cocina unkalaki utiliza menos especias que la cocina [[Alezi\|alezi]].[20] Una receta de estofado que divulga Roca consiste solo en «Coger todo lo que haya por ahí y meter en cacerola. No dejar que ningñun tarado por el aire toque los condimentos».[33]
 
-## Culture
-### Occupation
-A Horneater's occupation is determined by birth order. First and second sons obtain farm, raise livestock or hunt, third sons are craftsmen, and fourth sons and younger are warriors. If siblings die, the younger ones advance in this order of professions, meaning a son that started training as a warrior would be forced to abandon his career in order to become a craftsman if his older brother died. This regulation reflects the social status of each type of profession in the Horneater culture. Basic functions like gathering food are valued the most, while professions related to warfare are seen as least important. Therefore, a third son craftsman like [[Rock\|Rock]] refuses to become a spearman soldier like the rest of [[Bridge Four\|Bridge Four]] because it would be "beneath him". Every Unkalaki hunting party is led by a [[Kaluk'i'iki\|kaluk'i'iki]], an expert huntress who thinks with all her senses.
-When Unkalaki daughters come of age, they visit the nuatoma’s spouse, who acts as an occupational matchmaker. Roles for daughters are more open than those of sons, and jobs are determined based on aptitude, interest, and the village’s needs.
-Horneaters, when making a living outside of the Peaks, prefer to work in the same business as a family unit. They work in a variety of professions, from masseuses and servants to guards.
+>“*Vuestra comida tiene tantas especias que no se puede saborear nada más. ¡Bien podríais comer piedras sazonadas con pimienta! *”
+>\- Roca a Kaladin y Teft[20]
 
-### Calendar
-They make use of a different calendar than the Vorin calendar, with their first year being a different, currently unknown year. Some point between c. 1158 and 1173 in the Vorin calendar is considered the start of a new millennium, under their own system.
+En general, las bebidas comecuernos tienen un fuerte e inmediatamente abrumador saber y olor.[34] La cerveza comecuernos tiene la reputación de derretir dientes y vasos. [4] Además, la más fuerte de las bebidas comecuernos es el blanco comecuernos. Un claro licor destilado, es el alcohol conocido más fuerte de Roshar (con la posible excepción de algunos vinos violetas). Es conocido por quitar pintura,  y aparentemente puede ser mortal para los no unkalaki.[7][19] También hay una bebida no alcohólica llamada [[Shiki\|shiki]], que es de color marrón y se sirve fría,[7] y una bebida parecida al té que sabe a grano hervido pero es una vieja receta tradicional.[35]
 
-### Other
-At one point, [[Rock\|Rock]] tells [[Bridge Four\|Bridge Four]] about the Unkalaki dueling system, saying that the two men would drink [[Mudbeer\|mudbeer]] and sing until one of them gives up. The point is that by the end of the duel, no one will recall why they were fighting.
-Unkalaki names are usually entire sentences in the form of poems, which makes them hard to remember for people who are used to [[Alethi\|Alethi]] names. Insults with similar rhyme and structure as the poem name of the insulted party are valued especially highly in conflicts among Horneaters.
-Rock wears a beard style called *humaka'aban*, which he says is the pride of every Unkalaki. Kaladin describes it as long sideburns that curve down to the chin. The chin itself and the area around the lips are cleanly shaven. Rock seems reluctant to the idea that other people besides Horneaters could wear the beard style. Horneater fashion may be surprising to foreigners, who expect their homeland to be freezing. Due to the Horneater oceans however, their homeland is warm. This is reflected in their fashion, which has an almost tropical flair. They are known to wear kilts.
-Unkalaki engage in trade with inhabitants of [[Shadesmar\|Shadesmar]], and [[Aluminum\|aluminum]] is one of the commodities they have received. In fact, there is a clan of Horneaters that lives in Shadesmar, including a handful that reside in [[Lasting Integrity\|Lasting Integrity]] during the time of the fortress' isolationist policy.
+## Religión y Mitología
 
-### Architecture and farming
-Unkalaki villages are generally configured in wedge shapes around the oceans to maximize their protection from the cold. Farming takes place inside villages. Crops requiring the highest humidity and warmest conditions are planted in rows closest to the shores, with more frost-resistant crops skirting the outer border of the microclimate. Each village has a communal expedition supply shed located near its outer border. Villagers borrow outerwear, footwear, and hunting equipment before venturing into the freezing cold. The shared boots in these sheds are known to be especially odorous..
+Los comecuernos tienes tres poderosos grupos de dioses de los que  una vez buscaron ayuda: los dioses de las aguas, los dioses de las montañas y los dioses de los árboles.[4] Las historias unkalaki enseñan que los dioses no pueden ser combatidos sino que deben ser siempre engañados.[36] Lunu'anaki es el nombre del dios unkalaki del viaje y el engaño que no puede herir a un hombre. Roca vio a [[Hoid]] emerger de la [[Perpendicularidad de Cultivación]] y llegó a la conclusión de que debía ser Lunu'anaki.[4] Los [[Spren\|spren]] también son adorados por los unkalaki como dioses; Roca ofrece construir un altar para [[Sylphrena]] en un momento.[37][4] Los unkalaki también tienen bastantes leyendas sobre un grupo llamado [[Insomne\|Dioses Que No Duermen]]; que son peligrosas y reservadas entidades que guardan terribles tesoros y están compuestas por un enjambre de [[Cremlino\|cremlinos]] que comparten una mente.[14] Lunu'anaki advitrió a los comecuernos de este grupo en el tiempo de la abuela de [[Cuerda]].[16] Además de aprender sobre estos dioses, los comecuernos reciben ocasionalmente monjes de [[Jah Keved]], que predican el [[Vorinismo\|vorinismo]].[38]
 
-### Cuisine
-#### Food
-The Unkalaki received their common name "Horneaters" due to their ability to eat the hard shells of crustaceans. [[Rock\|Rock]] ascribes this ability to their unusually strong teeth, but it is due to the extra jaw pieces at the back of their mouths. Unkalaki cuisine utilizes less spices than [[Alethi\|Alethi]] cuisine. One stew recipe that Rock divulges consists only of "Take everything you have, and put him in pot. Don’t let anyone airsick touch seasonings." Besides soups, Unkalaki also eat root vegetables, roast geese for special occasions and hunt animals such as [[Chull\|chulls]], in addition to providing meat, the chull shells and horns are consumed as a source of supplemental minerals.
+Los lagos calentados de forma natural de los Picos Comecuernos son llamados océanos por los locales. Hay un océano en cada uno de los picos. Bajo el agua normal está las llamadas *aguas de vida*. Se dice que están conectadas con los dioses, y los comecuernos que nadan en los océanos pueden ocasionalmente ver el *lugar de los dioses* (esto es probablemente un acceso a [[Shadesmar]] por la [[Perpendicularidad]] de [[Cultivación]]). Se dice que nadar en los océanos es letal para los foráneos, aunque, de acuerdo con [[Sigzil]], esto es solo porque los unkalaki ejecutan a cualquier forastero que nade en sus océanos.[4]
 
->“*Your food here, it has so many spices that you cannot taste anything else. Might as well be eating stones powdered with pepper!*”
-\-Rock to Kaladin and Teft[30]
+Hay antiguas canciones unkalaki que hacen referencia a cuando la [[Esquirla del Amanecer]] fue traída a Roshar. Es posible que estas canciones sean consideradas sagradas por los unkalaki.[15]
 
+Según las leyendas unkalaki, cuando alguien tense el [[Arco de las Horas]] anunciará los "años de cambio."[36] Las leyendas unkalaki hablan de un antiguo [[Pacto de los Siete Picos\|pacto de los Siete Picos]] que fue hecho con dioses. El Fal'ala'liki'nor, quien tensó el Arco de las Horas, podría estar envuelto en estos tratados.[36]
 
-#### Drink
-In general, Horneater beverages have a quite sharp and immediately overpowering taste and smell. Horneater lager has the reputation to melt teeth and cups.  Also, strongest among the Horneater beverages is the Horneater white. A clear, distilled moonshine, it is the strongest known alcohol on Roshar (with the possible exception of some violet wines). It is known to strip paint, and can apparently be deadly to non-Unkalaki. There is also a non-alcoholic beverage called [[Shiki\|shiki]], which is brown in color and is served chilled, and a tea-like beverage that tastes of boiled grain but is an old, traditional recipe.
+### La historia de los Picos Comecuernos
 
-## Politics
-### Government
->“*The nuatoma, they see our lack of Shards as a great shame. They want these weapons very badly. It is believed that the nuatoma who first obtains a Shardblade would become king, a thing we have not had for many years. No peak would fight another peak where a man held one of the blessed Blades.*”
-\-Rock to Kaladin and Teft[30]
+Roca le cuenta al [[Puente Cuatro]] la historia de cómo los unkalaki reclamaron los Picos Comecuernos.
 
-The Unkalaki are organized in clan-like social structures. The leaders of these clans are called [[Nuatoma\|Nuatoma]]. The relatives of a Nuatoma serve him and act as his household. Although most Unkalaki clans are patriarchal, a few mountains are governed by nuatomas of other genders. Nuatomas regularly leave the Horneater homeland in attempts to win Shards in duels with [[Shardbearer\|Shardbearers]]. The first Nuatoma to win a Shardblade would become the king of the Unkalaki. It is unclear if Nuatomas are fourth sons or if their position excludes them from the normal profession system.
-Farming and chull hunting are the main industries of the Horneater Peaks. The nation’s economy is largely closed, since transporting large quantities of produce and animal products down steep, icy mountainsides is neither feasible nor lucrative. As a result, liquor is the only major export of the Horneater Peaks. The beverage known as [[Horneater white\|Horneater white]] is famous for having one of the highest alcohol concentrations of all the libations on Roshar.
+Los unkalaki estaban al borde de la extinción debido a su naturaleza beligerante de esa época. Tenían un líder llamado *tana'kai* que habló con los tres tipos de dioses más poderosos de Roshar y les pidió refugio. Eran los dioses de los árboles, las aguas y las montañas respectivamente.[4]
 
-### Military
-Since the [[True Desolation\|True Desolation]], the Unkalaki have obtained two sets of [[Shardplate\|Shardplate]]. The first is obtained by [[Rock\|Rock]] during the [[Battle of Thaylen Field\|Battle of Thaylen Field]], where he uses a [[Grandbow\|grandbow]] to kill [[Meridas Amaram\|Meridas Amaram]]. While he also wins the [[Shardblade\|Shardblade]] [[Oathbringer (Shardblade)\|Oathbringer]], he returns this to [[Dalinar Kholin\|Dalinar Kholin]] in repayment of a debt. The second set is discovered by [[Cord\|Cord]] on the [[Expedition to Akinah\|expedition to Akinah]]. When Cord bonds the Shardplate, she becomes the first Shardbearer among her people in a very long time.
-The ruler of [[Jah Keved\|Jah Keved]] is able to levy troops from the population of Horneaters, which is one reason why the Vedens argue against ceding the Horneater Peaks to [[Odium\|Odium's]] forces. The Unkalaki have also aided the [[Coalition of monarchs\|coalition of monarchs]] by supplying batches of arrows for their armies. These arrows are unique, being fletched with white "goosefeathers." Occasional skirmishes break out between warriors of neighboring peaks, but the Unkalaki aren’t known to engage in international warfare, and therefore they lack practical experience in large-scale conflicts.
+Tanto los dioses de los árboles como los de las aguas se negaron a darles refugio pues no podían garantizar la seguridad de los unkalaki. Los dioses de las montañas no rechazaron la propuesta directamente pero dijeron al *tana'kai* que sus faldas eran lugar solo para espíritus, y que no podían albergar vida. El *tana'kai* resuelve el dilema pidiendo a los dioses de las aguas que pongan lagos en las cimas de las montañas, los dioses de las montañas los calentarían con energía térmica del interior de la tierra y los dioses de los árboles llevarían frutos comestibles en las ahora áreas habitables de los picos de las montañas. Los dioses estuvieron complacidos con la solución, y los comecuernos se mudaron a los Picos.[4]
 
-## Religion and Mythology
-The Horneaters have three powerful sets of gods they once sought aid from: the gods of the waters, the gods of the mountains, and the gods of the trees. Unkalaki stories teach that gods cannot be fought but must always be tricked. Lunu'anaki is the name of the Unkalaki god of travel and mischief who cannot hurt man. Rock saw [[Hoid\|Hoid]] emerge from [[Cultivation's Perpendicularity\|Cultivation's Perpendicularity]] and came to the conclusion that he must be Lunu'anaki. Offworld visitors are considered deities. [[Spren\|Spren]] are also worshipped by the Unkalaki as gods; Rock offers to build a shrine for [[Sylphrena\|Sylphrena]] at one point. Unkalaki also have fairly extensive legends of a group called the [[Sleepless\|Gods Who Sleep Not]] who are dangerous, secretive entities that guard terrible treasures and are composed of a swarm of [[Cremling\|cremlings]] that share one mind. Lunu'anaki warned the Horneaters of this group during the time of [[Cord\|Cord's]] grandmother.
-Naturally heated lakes on the Horneater Peaks are called oceans by the locals. There is an ocean on each of the peaks. Underneath the normal water is the so-called *Water of life*. It is said to be connected to the gods, and Horneaters who swim in the oceans can sometimes see the *Place of the Gods* (this is likely access to [[Shadesmar\|Shadesmar]] via [[Cultivation\|Cultivation's]] [[Perpendicularity\|Perpendicularity]]). Swimming in the oceans is said to be lethal to outsiders, though, according to [[Sigzil\|Sigzil]], this is only because the Unkalaki execute any outsiders who swim in their oceans.
-There are ancient Unkalaki songs that refer to when the [[Dawnshard\|Dawnshard]] was brought to Roshar. It is possible these songs are considered sacred to the Unkalaki.
-According to Unkalaki legends, when someone draws the [[Bow of Hours\|Bow of Hours]] it heralds "years of change." Unkalaki legends speak of an ancient [[Pact of the Seven Peaks\|pact of the Seven Peaks]] which was made with gods. The Fal'ala'liki'nor, One Who Draws the Bow of Hours, may be involved with these treaties. In addition to learning about these gods, Horneaters receive occasional monks from [[Jah Keved\|Jah Keved]], who preach [[Vorinism\|Vorinism]] to them. Due to this, a small number of Horneaters practices [[Vorinism\|Vorinism]].
+Se desconoce si estos tres grupos de dioses están relacionados con las tres [[Esquirla\|Esquirlas]] de Roshar.
 
-### The Story of the Horneater Peaks
-Rock tells members of [[Bridge Four\|Bridge Four]] the story of how the Unkalaki claimed the Horneater Peaks. 
-The Unkalaki were at the brink of extinction due to their belligerent nature at that time. They had a leader called *tana'kai* who talked to the three most powerful kinds of gods on Roshar and asked them for shelter. They were the gods of the trees, the waters, and the mountains respectively.
-Both the gods of the trees and the gods of the waters refuse to give them shelter since they cannot guarantee the safety of the Unkalaki. The gods of the mountains do not outright decline the request but tell the *tana'kai* that his slopes are places only for spirits, and they cannot sustain life. The *tana'kai* solves the dilemma by asking the gods of the waters to place lakes on the peaks of the mountains, the mountain gods to heat them with their thermal energy from the depths of the earth, and the gods of the forests to bring edible plants to the now habitable areas on the mountain peaks. The gods were pleased with this solution, and the Horneaters moved to the peaks.
-Whether these three sets of gods are related to the three [[Shard\|Shards]] on Roshar is unknown.
+## Idioma
 
-## Language
-The Unkalaki language is part of the Dawnate language family, with distant roots in the [[Dawnchant\|Dawnchant]]. Though the vocabulary is distinctive, it shares similar grammar with the [[Shin\|Shin]] and [[Parshendi\|Parshendi]] languages. The language has a musical cadence and expansive vocabulary.
-When speaking Alethi or Veden, one feature of the Unkalaki 'accent' is a tendency to use gendered pronouns (e.g. "he") in places where a non-gendered pronoun ("it") would be more appropriate. This is due to the fact the Unkalaki Language uses . This system appears to be Masculine–feminine contrast, with most nouns leaning towards masculine.
-Unkalaki is a , meaning that pronouns can be dropped if the subject is known and/or easily inferable.
-Unkalaki names show a feature of , combining a large amount of morphemes in order to encode significant degree of information into a word. Various basic words in their language appear to reflect this feature as well. 
-The reduplication of vowels seems to indicate the distinction between long and short vowels. The ' in most words seem to depict .
-Sentences tend to start with a verb, meaning that Unkalaki is likely a  or  language.
+El idioma unkalaki es parte de la familia lingüística Alborea, con raíces lejanas en el [[Canto del alba]]. Aunque el vocabulario es distinto, comparte gramática similar con los lenguajes [[Shin]] y [[Parshendi]].[39]
 
-### Names
-Typical Unkalaki names are quite long, forming a poem.
+Cuando hablan alezi o veden, un rasgo del 'acento' unkalaki es una tendencia a usar pronombres de género (p.e. "él") en lugares donde un pronombre neutro sería más apropiado[40][NdT 1]. Esto es debido a que la lengua unkalaki utiliza género gramatical. Este sistema parece ser de contraste masculino-femenino, con la mayoría de los nombres inclinados al masculino.[41]
 
-[[Lunamor\|Numuhukumakiaki'aialunamor]] - Rock's real name, shortened to Lunamor, describes a very special rock.
-Lunu'anaki - The god of travel and mischief who cannot hurt man, probably a name for [[Hoid\|Hoid]]. He warned of the [[Sleepless\|Gods Who Sleep Not]] in the time of Cord's grandmother.
-Unulukuak'kina'autu'atai - One of [[Shallan\|Shallan's]] aliases, meaning yet unknown.
-[[Tuaka\|Tuaka'li'na'calmi'nor]] - Lunamor's wife, shortened to Tuaka, translated as Song.
-[[Hualinam'lunanaki'akilu\|Hualinam'lunanaki'akilu]] - Lunamor's first daughter, translated as Cord.
-[[Kuma'tiki\|Kuma'tiki]] - Lunamor's second daughter, a type of shell found in the Horneater Peaks.
-[[Kef'ha\|Kef'ha]] - An Unkalaki Nuatoma, died in a fight against [[Torol Sadeas\|Torol Sadeas]].
-[[Sinaku'a\|Sinaku'a]]
-[[Tifi\|Tifi]]
-[[Kali'kalin\|Kali'kalin]]
-### Terms
-*afah'liki* - probably means “god”, likely related to *mafah'liki*
-*alaii'iku* - "Sighted", can see spren 
-*ali'i'kamura*
->“*With *ali'i'kamura* to protect, perhaps it will be safe.*”
-\-Rock[18]
+El unkalaki es una lengua pro-drop, lo que significa que los pronombres pueden ser omitidos si el sujeto es conocido o se puede inferir fácilmente.[42]
 
+Los nombres unkalaki muestran un rasgo de aglutinación[NdT 2], combinando una gran cantidad de morfemas para codificar un importante grado de información en una palabra. Varias palabras básicas en su lengua parecen reflejar también este rasgo.
 
-*alil’tiki’i*
-*ana'kai*
->“*You're crazy! You're *ana'kai* crazy.*”
-\-Ur[21]
+La reduplicación de vocales parece indicar la distinción entre vocales largas y cortas. El ' en la mayoría de las palabras parece representar oclusiones glotales.
 
+Las frases tienden a empezar con un verbo, lo que significa que el unkalaki es probablemente una lengua de tipo VSO o VOS.[42]
 
-*apaliki’tokoa’a* - [[Luckspren\|luckspren]], known by Unkalaki to lead to treasure and be associated with the [[Sleepless\|Sleepless]], it includes the root liki, translating to Cognitive.
-*Fal’ala’liki’nor* - He who drew the [[Bow of Hours\|Bow of Hours]] at the dawn of the new millennium, heralding the years of change. A title used to refer to Lunamor.
-*holetental* - Likely related to the [[Knights Radiant\|Radiants]] or spren.
->“*Is not thing to learn. Is of the *holetental*. For him only.*”
-\-Lunamor on Kaladin's Surgebinding[51]
+### Nombres
 
+Los nombres típicos unkalaki son bastante largos, formando un poema.[29]
 
-*humaka'aban* - A beard style. Long sideburns that curve down to the chin. The chin itself and the area around the lips are cleanly shaven.
-*Kama*
-*Kali'kalin'da*
-*kaluk'i'iki* - Only a woman can be called this title. Unkalaki matriarch huntresses.
->“*When you are able to travel that far without being eaten by [[Chasmfiend\|chasmfiend]] or killed in floods, I shall name you my *kaluk'i'iki*.*”
-\-Rock to Kaladin[18]
+- [[Lunamor\|Numuhukumakiaki'aialunamor]] - El nombre real de Roca, acortado como Lunamor, describe una roca muy especial.[29]
 
+- Lunu'anaki - El dios del viaje y el engaño que no puede herir a un hombre, probablemente un nombre para [[Hoid]].[4] Advirtió sobre los [[Insomne\|Dioses Que No Duermen]] en el tiempo de la abuela de Cuerda.[16]
 
-*Kuma'tiki* - A kind of shell found on the Horneater peaks
-*liki* - Most likely translates to Cognitive.
-*mafah'liki* - Unkalaki concept of [[Spren\|spren]], it includes the root *liki*, translating to Cognitive.
->“*Uma'ami tukuma mafah'liki...*”
-\-the beginning of a respectful phrase about spren[7]
+- Unulukuak'kina'autu'atai - Uno de los alias de [[Shallan]], de significado aún desconocido.[43]
 
+- [[Tuaka\|Tuaka'li'na'calmi'nor]] - Esposa de Lunamor, abreviado como Tuaka, traducido como Canción.[7]
 
-*mala’lini’ka* - unknown meaning, expressed by Cord when learning that [[Rysn\|Rysn]] can speak [[Veden\|Veden]]
-*mohoray*
-*namavau*
-*[[Nuatoma\|nuatoma]]* - Unkalaki concept of nobility or ruling class, the same as [[Alethi\|Alethi]] [[Lighteyes\|lighteyes]].
-*Oo'kali'laa'e* - unknown meaning, presumably a swear. 
-*tana'kai* - Similar to a king, but has further meanings.
-*toa* - Physical.
-*tuanalikina* - Fourth son and younger
-*tukuma*
-*tuli’iti’na* - it appears this translates to "foolish lowlander talk"
-*tuma'alki* - likely translates to "weak" or "of poor quality".
->“*Spices they have for us to requisition are *tuma'alki*!*”
-\-Rock[41]
+- [[Hualinam'lunanaki'akilu]] - Primera hija de Lunamor, traducido como Cuerda.[16]
 
+- [[Kuma'tiki]] - La segunda hija de Lunamor, un tipo de caparazón encontrado en los Picos Comecuernos.[7]
 
-*Ula'makai* - Captain
-*Uli'tekanaki*
->“*I cannot fight. What man could do this thing before the *Uli'tekanaki*?*”
-\-Rock[18]
+- [[Kef'ha]] - Un Nuatoma unkalaki, muerto en la batalla contra [[Torol Sadeas]].
 
+- [[Sinaku'a]]
 
-*uma'ami*
-*umalakai'ki*
-*umarti'a* - A cousin of someone.
->“*Umalakai'ki! Kama mohoray namavau—*”
-\-Lunamor's exclamation when Kaladin awakens [53]
+- [[Tifi]]
 
+- [[Kali'kalin]][44]
 
-## Trivia
-The Unkalaki peoples are a mixture of Hawaiian, Scottish, and Russian cultures.
+### Términos
 
+- *afah'liki* - probablemente significa “dios”, posiblemente relacionado con *mafah'liki*
 
-https://coppermind.net/wiki/Unkalaki
+- *alaii'iku* - "Vidente", puede ver spren [45]
+
+- *ali'i'kamura*
+
+>“*Con *ali'i'kamura* protegiéndonos, tal vez sea seguro. *”
+>\- Roca[17]
+
+- *alil’tiki’i*
+
+- *ana'kai*
+
+>“*¡Estás loca!¡Estás *ana'kai* loca!. *”
+>\- Ur[19]
+
+- *apaliki’tokoa’a* - [[Suertespren\|suertespren]], conocidos por los unkalaki por llevar a tesoros y estar asociados con los [[Insomne\|Insomnes]]. Incluye la raíz liki, traducico como Cognitivo.[46]
+
+- *Fal’ala’liki’nor* - Aquel que tensó el [[Arco de las Horas]] en el amanecer del nuevo milenio, anunciando los años de cambio. Un título usado para referirse a Lunamor.
+
+- *holetental* - Probablemente relacionado con los [[Caballeros Radiantes\|Radiantes]] o spren.
+
+>“*No es cosa que se aprenda. Es cosa del *holentetal*. Para él solamente. *”
+>\- Lunamor sobre la Potenciación de Kaladin[47]
+
+- *humaka'aban* - Un estilo de barba. Largas patillas que se curvan hasta el mentón. El propio mentón y el área alrededor de los labios limpiamente afeitados.[30]
+
+- *Kama*[48]
+
+- *Kali'kalin'da*
+
+- *kaluk'i'iki* - Solo una mujer puede llevar este título. Matriarca cazadora unkalaki.
+
+>“*cuando puedas viajar hasta allí sin ser devorado por un [[Abismoide\|abismoide]] o arrastrado por una riada, te nombraré mi*kaluk'i'iki*. *”
+>\- Roca a Kaladin[17]
+
+- *Kuma'tiki* - Un tipo de caparazón encontrado en los Picos Comecuernos[7]
+
+- *liki* - Seguramente se traduzca como Cognitivo.[46]
+
+- *mafah'liki* - Concepto unkalaki de [[Spren\|spren]].[12] Incluye la raiz *liki*, traducción de Cognitivo.[46]
+
+>“*Uma'ami tukuma mafah'liki... *”
+>\- el inicio de una frase respetuosa sobre spren[7]
+
+- *mala’lini’ka* - significado desconocido, expresado por Cuerda cuando aprendió que [[Rysn]] podía hablar [[Veden\|veden]][14]
+
+- *mohoray*[49]
+
+- *namavau*[20]
+
+- *[[Nuatoma\|nuatoma]]* - Concepto unkalaki de nobleza o clase gobernante, lo mismo que un [[Alezi\|alezi]] [[Ojos claros\|ojos claros]].[20]
+
+- *Oo'kali'laa'e* - significado desconocido, presumiblemente una maldición. [50]
+
+- *tana'kai* - Similar a un rey, pero tiene significados más allá.[4]
+
+- *toa* - Físico.[46]
+
+- *tuanalikina* - Cuarto hijo y más joven[7]
+
+- *tukuma*[7]
+
+- *tuli’iti’na* - parece que se traduce como «dicho llanero tarado»[14]
+
+- *tuma'alki* - Probablemente se traduzca como «débil» o «de poca calidad».
+
+>“*Las especias que quieren que requisemos son *tuma'alki*! *”
+>\- Roca[37]
+
+- *Ula'makai* - Capitán
+
+- *Uli'tekanaki*
+
+>“*No puedo luchar. ¿Qué hombre haría eso ante el *Uli'tekanaki*? *”
+>\- Roca[17]
+
+- *uma'ami*[7]
+
+- *umalakai'ki*[49]
+
+- *umarti'a* - Un primo de alguien.[20]
+
+>“*Umalakai'ki! Kama mohoray namavau— Exclamación de *”
+>\- Lunamor cuando Kaladin despierta [49]
+
+## Curiosidades
+
+- El pueblo unkalaki es una mezcla de las culturas hawaiana, escocesa y rusa.[51]
+
+## Notas del traductor

@@ -1,83 +1,89 @@
-|**Chanarach**|
+---
+url: "https://es.coppermind.net/wiki/Chanarach"
+aliases:
+  - "Chana"
+  - "Chanaranach"
+---
+|**Chanarach **||
 |-|-|
-||
-|**[[House Davar\|House Davar]]**|
-|**Spouse**|[[Lin Davar\|Lin]]|
-|**Children**|[[Helaran\|Helaran]], [[Balat\|Balat]], [[Jushu\|Jushu]], [[Wikim\|Wikim]], [[Shallan\|Shallan]]|
-|**Abilities**|[[Cognitive Shadow\|Cognitive Shadow]], [[Shardbearer\|Shardbearer]]|
-|**Titles**|[[Herald\|Herald]] of the [[Almighty\|Almighty]], Patron of the [[Dustbringers\|Dustbringers]], Herald of the Common Man|
-|**Aliases**|Chana, Chanaranach, Chan-a-rach|
-|**Homeworld**|[[Ashyn\|Ashyn]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Chanarach_Endsheet.png]]||
+|**[[Casa Davar]] **||
+|**Cónyuge **|[[Lin Davar\|Lin]]|
+|**Hijos **|[[Balat]], [[Jushu]], [[Wikim]], [[Shallan]]|
+|**Capacidades **|[[Sombra cognitiva]], [[Portador de esquirlada]]|
+|**Títulos **|[[Heraldo]] del [[Todopoderoso]], Patrona de los [[Portadores del Polvo]], Heraldo del Hombre Corriente[1]|
+|**Apodos **|Chana, Chanaranach, Chan-a-rach[2]|
+|**Mundo natal **|[[Ashyn]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*Chana help the man or woman who stood between [[Navani\|Navani]] and one of her own.*”
-\-Dalinar[3]
+>“*Que Chana ayudara al hombre o la mujer que se interpusiera entre Navani y uno de los suyos. *”
+>\- Dalinar[3]
 
+**Chanarach**,  también conocida como **Chanaranach'Elin** en el vorinismo y apodada  **Chana**, es uno de los diez [[Heraldo\|Heraldos]] del [[Todopoderoso]] en [[Roshar]], y la patrona de la [[Orden de los Portadores del Polvo]].[4][5] En tiempos más recientes, se casó con [[Lin Davar]] y vivió con él en las tierras de Davar con sus cuatro hijos y el hijo mayor de Lin, que éste tuvo con otra mujer.[6]
 
-**Chanarach**, known as **Chanaranach'Elin** in Vorinism and nicknamed **Chana**, is one of the ten [[Herald\|Heralds]] of the [[Almighty\|Almighty]] on [[Roshar\|Roshar]], and the patron of the [[Order of Dustbringers\|Order of Dustbringers]]. In more recent times, she married [[Lin Davar\|Lin Davar]] and lived with him on the Davar Estate with their four children and Lin's eldest son whom he had with another woman.
+## Apariencia y personalidad
 
-## Contents
+![[attachments/200px-Chana_by_Esther_Schrader.jpg|]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Chana nació en [[Ashyn]], y lo abandonó por [[Roshar]] cuando el planeta fue arrasado por la [[Potenciación\|potenciación]] de los humanos, por lo que es probable que tenga una edad similar a la de los otros [[Heraldo\|Heraldos]].[7][8][9] Las ilustraciones vorin tienden a presentarla como una mujer joven.[10] Las representaciones vorin también la muestran vistiendo una armadura azul y empuñando una espada recta de hoja bifurcada. La [[Mano segura\|mano segura]] de Chana no está cubierta en estas representaciones,[11] mientras que otras Heraldos femeninas sí la llevan cubierta.[12][13][14][15]
 
-3. [[#Herald of the Almighty]] 
-3. [[#Homemaker]] 
-3. [[#The Night of King Gavilar.27s Assassination]] 
-3. [[#Shallan.27s Wedding]] 
-3. [[#Spiritual Realm]] 
+Durante los primeros años de su estancia en Roshar, Chana tenía el carácter de una soldado. En el presente, los recuerdos que Shallan tiene de Chana la describen como dulce y abiertamente femenina. En realidad, Chana era una persona errática, que a menudo discutía a gritos con su marido [[Lin]] y alucinaba con la idea de que su hija Shallan había heredado de ella el Juramento, liberándola de la inmortalidad.[16] A pesar de estar gravemente enferma mentalmente, se preocupa de verdad por sus hijos; se llama a sí misma egoísta por querer una familia a pesar de que [[Ishar]] le advirtió de que acabaría haciéndoles daño.[6]
 
+## Atributos y habilidades
 
-4 Culture. [[#Culture]] 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+![[attachments/250px-Chanarach_by_Shuravf.jpg|]] 
 
+Como [[Heraldo]], Chanaranach es inmortal y capaz de regresar de la muerte, aunque a costa de una nueva Desolación.[17] Era una luchadora capaz y blandía una [[Hoja de Honor\|hoja de Honor]] que la convertía en una [[Potenciador\|potenciadora]], otorgándole el uso de las [[Potencia\|potencias]] de [[División]] y [[Abrasión]].[18] Sin embargo, ha desechado su espada, quedando así sin acceso a la potenciación.[19]
 
-## Appearance and Personality
- 
-For more images, see [[Chanarach/Gallery\|/Gallery]].
-Chana was born on [[Ashyn\|Ashyn]], and left it for [[Roshar\|Roshar]] when the planet was razed by human [[Surgebinding\|Surgebinding]], making her likely of similar age to the other [[Herald\|Heralds]]. Vorin artwork tends to present her as a young woman. Vorin depictions also show her wearing blue armor and holding a straight sword with a bifurcated blade. Chana's [[Safehand\|safehand]] is not covered in these depictions, while other female Heralds do have their safehand covered.
-During the early years of their time on Roshar, Chana had the disposition of a soldier. In the present, Shallan's memories of Chana describe her as being sweet and overtly feminine. The reality was that Chana was an erratic individual, often getting into shouting arguments with her husband [[Lin\|Lin]] and was delusional that her daughter Shallan had inherited the Oathpact from her, freeing her from immortality. Despite being severely mentally unwell, she genuinely cares for her children; calling herself selfish for wanting a family despite [[Ishar\|Ishar]] warning her she would ultimately hurt them.
+Tal vez debido a su poder sobre la Abrasión, Chanaranch es conocida por ser increíblemente rápida, ya que el hecho de que [[Fugaz]] la gane en una carrera a pie se considera un logro digno de mención.[2]
 
-## Attributes and Abilities
- 
-For the abilities all Heralds share, see [[/wiki/Herald#Abilities]].
-As a [[Herald\|Herald]], Chanaranach is immortal and capable of returning from death, though at the cost of a Desolation. She was a capable fighter, and wielded an [[Honorblade\|Honorblade]] that made her a [[Surgebinder\|Surgebinder]], granting her the use of the [[Surge\|Surges]] of [[Division\|Division]] and [[Abrasion\|Abrasion]]. She has discarded her Blade, however, leaving her without Surgebinding.
-Perhaps due to her power over Abrasion, Chanarach is known for being incredibly fast, as [[Fleet\|Fleet]] beating her in a foot race is considered a noteworthy achievement.
+## Historia
 
-## History
- She lived in [[Shinovar\|Shinovar]] for a period, before humanity began to expand outward, inciting a war between the humans and the [[Singers\|singers]]. She was [[Jezrien\|Jezrien's]] bodyguard during the early years of their time on Roshar and perhaps when they lived on Ashyn as well. She and Ishar were among Jezrien's inner circle, even among the other Heralds.
-### Herald of the Almighty
-When humans and singers went to war, she and nine other people were made Heralds by [[Honor\|Honor]], forming the [[Oathpact\|Oathpact]]. Following every [[Desolation\|Desolation]], she would travel to [[Braize\|Braize]] and be tortured there until either she or one of the other Heralds broke, sending them back to Roshar and starting a new Desolation. This cycle went on for thousands of years, gradually wearing on her sanity, along with that of all the other Heralds.
-At [[Aharietiam\|Aharietiam]], the Last Desolation, Chanarach, like the rest, abandoned the [[Oathpact\|Oathpact]], leaving her [[Honorblade\|Honorblade]] at the location of the final battle and departing for parts unknown. What happened to her afterwards is unknown, though she has been seen alive.
+![[attachments/200px-Chana_by_Caio_Santos.jpg|]] 
+Vivió en [[Shinovar]] durante un tiempo, antes de que la humanidad comenzara a expandirse hacia el exterior, incitando una guerra entre los humanos y los [[Cantores\|cantores]].[17] Fue guardaespaldas de [[Jezrien]] durante los primeros años de su estancia en Roshar y quizá también cuando vivían en Ashyn.[20] Ella e Ishar formaban parte del círculo íntimo de Jezrien, incluso entre los otros Heraldos.[21]
 
-### Homemaker
-At some point, Chana married Lin Davar and took his last name. She had four children with him: [[Balat\|Balat]], [[Wikim\|Wikim]], [[Jushu\|Jushu]] and [[Shallan\|Shallan]], the oldest Davar son [[Helaran\|Helaran]] having been a bastard of Lin's with another woman. Despite this, it seems Chana raised Helaran as her own, as he called her mother and was upset at her passing.
-During this time, Chana had frequent visits from a man named Dreder. The servants gossiped that Chana was having a secret affair with him, but in reality he was a [[Skybreaker\|Skybreaker]] acolyte in the service of the Herald [[Nale\|Nale]].
+### Heraldo del Todopoderoso
 
-### The Night of King Gavilar's Assassination
-Nale contacted Chana and Dreder at the Davar estate while at the Kholinar Palace via a [[Seon\|seon]], requesting that she join him and [[Kalak\|Kalak]] to assist them with their work. When Chana didn't reply, Nale continued to chastise Chana about her desire for a family. He was aware that her daughter Shallan had bonded a spren, and threatened that if Chana herself didn't kill Shallan then he would have Dreder kill her instead.
-Chana was convinced that if she killed Shallan, Shallan would take her place in the Oathpact, ending her immortality and freeing her. Dreder recognized this as a delusion of Chana's and asked her to prove it by killing Shallan.
-Shallan, who had overheard the conversation, attempted to flee, but was found by her father. He brought her into his chamber where he was confronted by Chana and Dreder. Lin was subdued by Dreder, who handed a knife to Chana. Pinning Shallan down, Chana raised the knife up high but hesitated, and in that moment Shallan summoned [[Testament\|Testament]] and killed both her mother and Dreder. Chana was sent to Braize, where she was tortured until she broke around the year 1174.
+Cuando los humanos y los cantores entraron en guerra, ella y otras nueve personas fueron convertidas en los Heraldos por [[Honor]], formando el [[Juramento]]. Después de cada [[Desolación]], viajaba a [[Braize]] y era torturada allí hasta que ella o uno de los otros Heraldos se quebraba, lo que resultaba en su regreso a Roshar y daba así comienzo una nueva Desolación.[17] Este ciclo se prolongó durante miles de años, desgastando poco a poco su cordura, junto con la de todos los demás Heraldos.[17]
 
-### Shallan's Wedding
-Wanting to see her daughter again, Chana went to [[Urithiru\|Urithiru]] after hearing that the Radiants had returned and that Shallan had become one. She found her way to Shallan and [[Adolin\|Adolin's]] wedding, but did not confront Shallan.
+Durante el [[Aharietiam]],la Última Desolación, Chanarach, al igual que el resto, abandonó el [[Juramento]], dejando atrás su [[Hoja de Honor\|hoja de Honor]] en el lugar de la batalla final y partiendo hacia lugares desconocidos.[19] Se ignora qué pasó con ella después, aunque sigue viva.[22]
 
-### Spiritual Realm
-Some months prior to the [[Contest of champions\|contest of champions]], Chana had once more died and returned to Braize. Upon Shallan's trip into the [[Spiritual Realm\|Spiritual Realm]] three days away from the Contest, Shallan decided it was time to recover memories she had suppressed about her mother's true identity and what her death meant. By doing this, Chana felt Shallan calling to her from the Spiritual Realm, allowing part of herself to be pulled into a vision with Shallan. There, she admitted she was the one who broke, starting a new Desolation. She apologized to Shallan, who forgave her and told her the Desolation wasn't her fault. Chana thought she didn't deserve her daughter’s forgiveness, but Shallan forgave her anyway.
-Not long after mother and daughter reconciled, Chana was found by the [[Fused\|Fused]] due to part of her still being in the [[Cognitive Realm\|Cognitive Realm]]. She embraced Shallan and promised she would try not to break so easily this time, before disappearing from the vision in a puff of smoke.
-After the formation of the new Oathpact, Chana, like the other Heralds, ended up in a vision where her mind was preserved while her soul was tortured on Braize.
+### Ama de casa
 
-## Culture
- 
-In [[Vorinism\|Vorinism]], Chanarach is known under the symmetrical name **Chanaranach**, though the diminutive Chana is also used. **Chan-a-rach** is a far rarer spelling, only seen used in a song. She is associated with the number 3 (chach), the [[Ten Essences\|Essence]] ‘Spark’, and the divine attributes of ‘Brave’ and ‘Obedient’. Her body focus is the soul. Phrases such as "Chana knows..." and "Chana help (somebody)" are common, and typically related to threat or protectiveness. The name [[Chanada\|Chanada]] is likely derived from Chana. And the name [[Chanasha\|Chanasha]] definitely is.
-As with the other Heralds, there is a temple to her in every modern city. This tradition appears to go back to the [[Desolation\|Desolations]], as there was once a temple of Chanaranach in [[Stormseat\|Stormseat]].
-She is thought of as the Herald of the Common Man and is believed to be "fine and reputable".
+En algún momento, Chana se casó con Lin Davar y adoptó su apellido. Tuvo cuatro hijos con él: [[Balat]], [[Wikim]], [[Jushu]] y [[Shallan]], siendo el hijo mayor de los Davar, [[Helaran]], bastardo de Lin con otra mujer.[16] A pesar de esto, parece que Chana crió a Helaran como si fuera suyo, ya que él la llamaba madre y se enfadó por su fallecimiento.
 
-## Trivia
-Chanarach's portrait used in the chapter arches is called the Guard by the [[Dragonsteel Entertainment\|Dragonsteel Entertainment]] staff.
+Durante este tiempo, Chana recibió frecuentes visitas de un hombre llamado Dreder. Los criados cotilleaban que Chana tenía una aventura secreta con él, pero en realidad era un acólito de los [[Rompedores del Cielo]] al servicio del Heraldo [[Nale]].[23]
 
+### La noche del asesinato del rey Gavilar
 
-https://coppermind.net/wiki/Chanarach
+Nale contactó con Chana y Dreder en la finca de los Davar mientras se encontraban en el palacio de Kholinar a través de un [[Seon\|seon]], solicitando que se uniera a él y a [[Kalak]] para ayudarles en su trabajo. Cuando Chana no respondió, Nale continuó reprendiendo a Chana por su deseo de tener una familia. Sabía que su hija Shallan había vinculado un spren, y amenazó con que si Chana no mataba a Shallan, haría que Dreder la matara en su lugar.[16]
+
+Chana estaba convencida de que si mataba a Shallan, ésta ocuparía su lugar en el Juramento, acabando con su inmortalidad y liberándola. Dreder reconoció que se trataba de una ilusión de Chana y le pidió que lo demostrara matando a Shallan.[16]
+
+Shallan, que había oído la conversación, intentó huir, pero fue encontrada por su padre. La llevó a su habitación, donde se enfrentó a Chana y Dreder. Lin fue reducido por Dreder, que entregó un cuchillo a Chana. Inmovilizando a Shallan, Chana levantó el cuchillo pero dudó, y en ese momento Shallan invocó a [[Testimonio]] y mató a su madre y a Dreder.[16] Chana fue enviada a Braize, donde fue torturada hasta que se quebró alrededor del año 1174.[6]
+
+### Boda de Shallan
+
+Deseosa de volver a ver a su hija, Chana fue a [[Urithiru]] tras enterarse de que los Radiantes habían regresado y que Shallan se había convertido en uno de ellos. Llegó hasta la boda de Shallan y [[Adolin]], pero no se presentó ante Shallan.[24]
+
+### Reino Espiritual
+
+Unos meses antes del [[Duelo de campeones\|duelo de campeones]], Chana había muerto una vez más y había regresado a Braize. Tras el viaje de Shallan al [[Reino Espiritual]] a tres días del duelo, Shallan decidió que era hora de recuperar los recuerdos que había reprimido sobre la verdadera identidad de su madre y lo que significaba su muerte. Al hacerlo, Chana sintió que Shallan la llamaba desde el Reino Espiritual, permitiendo que parte de sí misma fuera arrastrada a una visión con Shallan. Allí, admitió que había sido ella quien se había roto, dando comienzo a una nueva Desolación. Se disculpó ante Shallan, que la perdonó y le dijo que la Desolación no era culpa suya. Chana pensó que no se merecía el perdón de su hija, pero Shallan la perdonó de todos modos.[6]
+
+Poco después de que madre e hija se reconciliaran, Chana fue encontrada por los [[Fusionado\|Fusionados]] debido a que parte de ella aún permanecía en el [[Reino Cognitivo]]. Abrazó a Shallan y le prometió que esta vez intentaría no romperse tan fácilmente, antes de desaparecer de la visión en una nube de humo.[6]
+
+Tras la formación del nuevo Juramento, Chana, al igual que los demás Heraldos, terminó en una visión en la que su mente era preservada mientras su alma era torturada en Braize.[25]
+
+## Cultura
+
+![[attachments/Chanarach.jpg|]] 
+En el [[Vorinismo\|vorinismo]], Chanarach se conoce con el nombre simétrico de **Chanaranach**, aunque también se utiliza el diminutivo Chana.[4][2] **Chan-a-rach** es una grafía mucho más rara, que sólo se ha visto utilizada en una canción.[2] Se la asocia con el número 3 (chach), con la [[Diez Esencias\|Esencia]] Chispa, y con los atributos divinos de Valiente y Obediente.[18]  Frases como «Chana sabe...» y «Chana ayuda (a alguien)» son comunes y suelen estar relacionadas con la amenaza o la protección.[2][3] El nombre [[Chanada]] probablemente deriva de Chana.[26] Y el nombre [[Chanasha]] definitivamente lo es.[1]
+
+Al igual que con los otros Heraldos, hay un templo dedicado a ella en cada ciudad moderna.[27][28] Esta tradición parece remontarse a las Desolaciones, ya que una vez hubo un templo de Chanaranach en [[Sedetormenta]].[4]
+
+Se la considera la Heraldo del Hombre Corriente, y se cree que es elegante y de intachable reputación.[1]
+
+## Curiosidades
+
+- El personal de [[Dragonsteel Entertainment]] llama al retrato de Chanarach utilizado en los arcos capitulares como: la Guardia.[29]

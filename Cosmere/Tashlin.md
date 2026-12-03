@@ -1,16 +1,15 @@
-|**Tashlin**|
+---
+url: "https://es.coppermind.net/wiki/Tashlin"
+---
+|**Tashlin **||
 |-|-|
-|**Died**|1168|
-|**Titles**|Companylord|
-|**Profession**|Officer in Amaram's army|
-|**Groups**|Amaram's army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|1168|
+|**Títulos **|Jefe de compañía|
+|**Oficio **|Oficial en Ejército de Amaram|
+|**Grupo **|Ejército de Amaram|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-[[Brightlord\|Brightlord]] **Tashlin** was a [[Lighteyes\|lighteyes]] on [[Roshar\|Roshar]].
-Tashlin was a companylord in [[Amaram\|Amaram's]] army, and Kaladin was in his company. Kaladin reported that the entire squad was killed, and a lighteyes responded that it was the third report that Tashlin had fallen.
+El [[Brillante señor\|brillante señor]] **Tashlin** era un [[Ojos claros\|ojos claros]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Tashlin
+Tashlin era jefe de compañía en el ejército de Amaram, y Kaladin estaba en su compañía.[1]Kaladin informó que todo el escuadrón había sido aniquilado, y un ojos claros respondió que era el tercer informe de que Tashlin había caído.

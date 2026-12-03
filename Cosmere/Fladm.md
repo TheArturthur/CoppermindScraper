@@ -1,20 +1,22 @@
-|**Fladm**|
+---
+url: "https://es.coppermind.net/wiki/Fladm"
+---
+|**Fladm **||
 |-|-|
-|**Died**|Nanishah 1174|
-|**Profession**|Security guard|
-|**Residence**|[[Thaylen City\|Thaylen City]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|Nanishah 1174[1][2]|
+|**Oficio **|Guardia de seguridad|
+|**Residencia **|[[Ciudad Thaylen]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Fladm** is a guard at the [[Thaylen Gemstone Reserve\|Thaylen Gemstone Reserve]] in [[Thaylen City\|Thaylen City]] on [[Roshar\|Roshar]].
+**Fladm** es un guardia en la [[Reserva Thayleña de Gemas]] en [[Ciudad Thaylen]], en [[Roshar]].[1]
 
-## History
-In early 1174, he was part of a guard rotation stationed at the door to the queen's personal sphere vault within the inner vault of the Gemstone Reserve. [[Rysn\|Rysn]] was familiar with Fladm since she often entered the vault to perform her accounting duties. He was on duty during the [[Battle of Thaylen Field\|Battle of Thaylen Field]] when Rysn and [[Vstim\|Vstim]] entered the queen's vault to work on an audit, accompanied by another vault guard named [[Tlik\|Tlik]] and a member of the Queen's Guard. Fladm waited near the entrance to the vault.
-The Queen's Guardsman revealed himself to be a [[Fused\|Fused]] in disguise; he murdered Tlik, took his crossbow, and stole the [[King's Drop\|King's Drop]] ruby. Fladm was the first guard to hear the commotion, and quickly arrived in the vault while raising the alarm. He shot the infiltrator in the back twice, but the Fused seemed to heal himself. The thief then shot Fladm with Tlik's crossbow, and Rysn encountered Fladm's corpse a short time later. Rysn took Fladm's crossbow and used it to avenge him and the other guards by shooting the Fused through the chin while [[Chiri-Chiri\|Chiri-Chiri]] prevented him from healing.
-Fladm's body was presumably lost in the rubble of the Reserve after [[Yushah\|Yushah]] destroyed it during her search for the King's Drop.
+## Historia
 
+A comienzos de 1174, formaba parte de una rotación de guardia apostada en la puerta de la estancia personal de la reina dentro de la cámara acorazada de la Reserva de Gemas. [[Rysn]] estaba familiarizada con Fladm ya que a menudo entraba en la cámara para realizar sus tareas de contabilidad. Estaba de servicio durante la  [[Batalla de la Explanada Thayleña]] cuando Rysn y [[Vstim]] entraron en la cámara de la reina para trabajar en una auditoría, acompañados por otro guardia de la bóveda llamado [[Tlik]] y un miembro de la Guardia de la Reina. Fladm esperaba cerca de la entrada a la bóveda.[1]
 
+El guardia de la reina se reveló como un [[Fusionado]] disfrazado; asesinó a Tlik, tomó su ballesta y robó el rubí [[Lágrima del Rey]]. Fladm fue el primer guardia en escuchar el alboroto y llegó rápidamente a la cámara acorazada mientras sonaba la alarma. Disparó dos veces al infiltrado por la espalda, pero el Fusionado parecía curarse a sí mismo. El ladrón luego disparó a Fladm con la ballesta de Tlik, y Rysn encontró el cadáver de Fladm poco después. Rysn tomó la ballesta de Fladm y la usó para vengarlo a él y a los otros guardias disparando al Fusionado a través de la barbilla, mientras que [[Chiri-Chiri]] evitaba que se curase.[1]
 
-https://coppermind.net/wiki/Fladm
+El cuerpo de Fladm se presume perdido entre los escombros de la cámara después de que [[Yushah]] la destruyese durante su búsqueda de la Lágrima del Rey.[3]

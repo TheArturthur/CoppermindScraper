@@ -1,14 +1,14 @@
-|**Mel**|
+---
+url: "https://es.coppermind.net/wiki/Mel"
+---
+|**Mel **||
 |-|-|
-|**Profession**|Barmaid|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|Cantinera|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Mel** is a young barmaid at [[Jez's Duty\|Jez's Duty]] in the [[Ten Rings\|Ten Rings]] section of [[Urithiru\|Urithiru]] on [[Roshar\|Roshar]].
-On the day of [[Jor\|Jor]] and [[Kryst\|Kryst's]] wedding party, Mel served [[Adolin\|Adolin]], [[Shallan\|Shallan]], and [[Kaladin\|Kaladin]] drinks. After refilling Veil's glass, she took Kaladin's order; perplexed that he would only order an [[/wiki/Roshar#Wines]], she offered him some yellow. Veil chased her away, but when she returned with Kaladin's order, she offered him yellow again. This time Adolin spoke up to decline the offer, and Mel beamed at him, ecstatic to have a [[Highprince\|highprince]] speak to her.
+**Mel** es una joven cantinera en [[El Deber de Jez]] en la sección de los [[Diez Anillos]] de [[Urithiru]], en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Mel
+El día de la fiesta de compromiso de [[Jor]] y [[Kryst]], Mel sirvió bebidas a [[Adolin]], [[Shallan]] y [[Kaladin]]. Rellenó de nuevo el vaso de Velo antes de preguntarle a Kaladin qué quería; tras quedarse perpleja por su petición de un [[Roshar\|naranja]], le ofreció un amarillo. Velo la ahuyentó, pero cuando Mel regresó con la bebida de Kaladin, volvió a ofrecerle el amarillo. Esa vez fue Adolin quien intervino para declinar la oferta, y Mel le respondió con una sonrisa radiante antes de marcharse animada por que un [[Alto príncipe\|alto príncipe]] le hubiera dirigido la palabra.[1]

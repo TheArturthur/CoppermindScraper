@@ -1,259 +1,279 @@
-|**Kelsier**|
+---
+url: "https://es.coppermind.net/wiki/Kelsier"
+aliases:
+  - "Superviviente"
+---
+|**Kelsier **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Mare\|Mare]]|
-|**Parents**|[[Kelsier's mother\|Mother]]|
-|**Siblings**|[[Marsh\|Marsh]]|
-|**Born**|c. 984 [[Final Empire\|FE]]|
-|**Died**|1022 [[Final Empire\|FE]]|
-|**Abilities**|[[Allomancy\|Mistborn]] , [[Sliver\|Sliver]], [[Cognitive Shadow\|Cognitive Shadow]], [[Shard\|Shard]] of [[Preservation\|Preservation]] , [[Hemalurgy\|Hemalurgist]]|
-|**Bonded With**|[[Kelsier's seon\|Kelsier's seon]]|
-|**Titles**|Survivor of [[Pits of Hathsin\|Hathsin]], Sovereign, [[Thaidakar\|Lord of Scars]], [[Thaidakar\|Thaidakar]], [[/wiki/Kelsier#Titles]]|
-|**Groups**|[[Kelsier's crew\|Kelsier's crew]], [[Preservers\|Preservers]], [[Ghostbloods\|Ghostbloods]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|![[attachments/200px-Cognitive_Shadow_Kelsier.jpg]]||
+|**Familia **||
+|**Cónyuge **|[[Mare]]|
+|**Padres **|[[Madre de Kelsier]]|
+|**Hermanos **|[[Marsh]]|
+|**Nacido en **|c. 984 [[Imperio Final\|IF]][1]|
+|**Fallecido **|1022 [[Imperio Final\|IF]][2]|
+|**Capacidades **|[[Alomancia\|Nacido de la bruma]] (antiguamente), [[Lasca]], [[Sombra cognitiva]], [[Esquirla]] [[Conservación]] (antiguamente), [[Hemalurgia\|Hemalurgo]]|
+|**Vinculado con **|[[Seon de Kelsier]]|
+|**Títulos **|Superviviente de [[Pozos de Hathsin\|Hathsin]], Soberano, [[Thaidakar\|Señor de las Cicatrices]],[3][4] [[Thaidakar]],[3][5] [[Kelsier\|otros]]|
+|**Grupo **|[[Banda de Kelsier]]🐱︎, [[Preservadores]]🐱︎, [[Los Sangre Espectral]]🐱︎|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-> [!info] There's always another secret!Kelsier really wasn't kidding when he said that. Be **very** wary of spoilers for the [[Cosmere\|cosmere]] here.
+> [!info] ¡Siempre hay otro secreto!
+Kelsier no bromeaba cuando lo dijo. Ten **mucho cuidado** con los spoilers relacionados con el [[Cosmere]] en esta sección.
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*There's always another secret.*”
-\-Kelsier's mantra
+>“*Siempre hay otro secreto. *”
+>\- Mantra de Kelsier
 
+**Kelsier** es un medio-[[Skaa\|skaa]] [[Alomancia\|nacido de la bruma]] de [[Scadrial]].[6] Es severo e intenso, pero siempre sonríe; como acto de rebeldía contra la opresión del lord Legislador. Odia la injusticia y lleva este odio al extremo, lo que originalmente resultó en que no pudiera ver el bien en ninguno de los nobles. Esto cambia cuando [[Vin]] se enamoró de [[Elend Venture]]. Tras esto, salvó la vida de este de un [[Inquisidor de acero\|inquisidor de acero]]. Su difunta esposa [[Mare]] coleccionaba objetos de interés anteriores a la Ascensión, y él guarda una de ellas, un dibujo de una [[Imagen de flor\|flor]],[7] para inspirar a su banda. Kelsier es el hermano menor de [[Marsh]], que se siente decepcionado por la aparente falta de dirección o propósito de Kelsier hasta que éste lidera la [[Revuelta skaa\|revuelta skaa]].
 
-**Kelsier** is a half-[[Skaa\|skaa]] [[Allomancy\|Mistborn]] from [[Scadrial\|Scadrial]]. He is stern and intense, but always smiling as an act of rebellion against the Lord Ruler's oppression. He hates injustice and takes this hatred to the extreme, which originally results in him being unable to see good in any of the nobility. This changes when [[Vin\|Vin]] falls in love with [[Elend Venture\|Elend Venture]]. After this, Kelsier saves Elend's life from a [[Steel Inquisitor\|Steel Inquisitor]]. His late wife [[Mare\|Mare]] collected pre-Ascension memorabilia, and he keeps one piece, a drawing of a [[Flower picture\|flower]], to inspire his crew. Kelsier is the younger brother of [[Marsh\|Marsh]], who is disappointed at Kelsier's apparent lack of direction or purpose until Kelsier leads the [[Skaa rebellion\|skaa rebellion]].
+## Apariencia y personalidad
 
-## Contents
+![[attachments/250px-Kelsier_by_Deandra_Scicluna.jpg|]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+>“*¡Te nombraron su dios y tú te tomaste a broma su fe! ¡Los corazones de los hombres **no son tus juguetes**! *”
+>\- Conservación a Kelsier[8]
 
-2. [[#Allomancy]] 
-2. [[#Sliver]] 
-2. [[#Preservation]] 
-2. [[#Hemalurgy]] 
-2. [[#Devotion]] 
+Kelsier es alto y con cara de halcón y tiene el pelo rubio claro y los ojos color avellana.[9][10] Tiene multitud de cicatrices que le cruzan ambos brazos tras su paso por los [[Pozos de Hathsin]].[11] Suele llevar un traje de noble (un chaleco de color con pantalones oscuros y una capa), y durante la noche lleva su [[Capa de brumas\|capa de brumas]].
 
+Casi siempre llega tarde a las reuniones, lo que atribuye a que siempre tiene un lugar mejor donde estar.[12] Sonríe en todo momento y proyecta una actitud entusiasta y positiva, lo que es especialmente inusual en el mundo suburbano de los skaa. Lo hace para luchar contra la opresión del lord Legislador sobre todos los skaa, queriendo tener una cosa que no le puedan quitar.[11] Odia a toda la nobleza y tiende a creer que todos ellos son culpables de la situación de los skaa, aunque casi al final de su vida esta actitud cambia debido a la insistencia de Vin en que [[Elend]] es diferente y que no hay que luchar contra todos los nobles, aunque sus opiniones no cambiaron del todo, y conservó algunos de sus prejuicios y su desconfianza. Tiene una presencia imponente y es un líder natural, tomando el mando con facilidad y convenciendo incluso a los abatidos skaa de Luthadel para que se unan a la rebelión con su encantadora personalidad. Si Kelsier da órdenes a una persona, es una muestra de afecto.[13] A Kelsier le gustan las alturas, como consecuencia de lo ocurrido en los Pozos de Hathsin. Tras su muerte, se aficionó aún más a ellas, y sentía que una parte de él aún guardaba rencor al suelo.[14]
 
-3 History. [[#History]] 
+Kelsier es un psicópata, [15] o al menos tiene algunas tendencias psicopáticas.[16] Muestra poca empatía o miedo, así como un gran ego,[15] y recurre con frecuencia a la violencia, a menudo letal, para resolver problemas,[17][18][19][20] incluso cuando está claro que no ayudará a la gente a la que supuestamente intenta ayudar.[21] Es arrogante y muy impulsivo, lo que, combinado con su poder, lo hace increíblemente peligroso.[22] Está dispuesto a llegar muy lejos para conseguir sus objetivos; por ejemplo, estaría dispuesto a utilizar la [[Hemalurgia\|hemalurgia]] a gran escala para crear poderosos alomantes si en última instancia fuera necesario para proteger Scadrial de otras fuerzas del Cosmere; aunque no es tan utilitario como [[Taravangian]].[23][24] Quizás como resultado de su egoísmo y arrogancia, varios de sus planes implican erigirse como una figura poderosa, misteriosa o incluso divina.[25][26][3][27] Es un gran agente del caos y se le da muy bien destrozar cosas y meterse con lo que otros quieren.[22] Hay una oscuridad en él que otros héroes, como [[Kaladin]], combatirían pero que Kelsier, en cambio, abraza. Esto le hace tan despiadado que, en una pelea con otras personas notables del [[Cosmere]], él sería el que tendría más probabilidades de ganar;[28][29] incluso [[Hoid]] lo considera increíblemente peligroso.[30] Si su vida hubiera ido de otra manera, podría haber sido un malvado declarado y, fuera del contexto del [[Imperio Final]], probablemente sería un villano.[15][22][28]
 
-3. [[#Early Life]] 
-3. [[#Recruiting his Crew]] 
-3. [[#The Skaa Rebellion]] 
-3. [[#Death]] 
-3. [[#Time in the Cognitive Realm]] 
-3. [[#Continued Worship Post-Catacendre]] 
-3. [[#Cosmere-wide Activity]] 
-3. [[#Kelsier and Wax]] 
-3. [[#Resistance against Trell]] 
+## Atributos y habilidades
 
+![[attachments/300px-Kelsier_by_Jessi_Ochse.jpg|]] 
+Kelsier tiene un [[Seon\|seon]] desconocido.[31]
 
-4 Titles. [[#Titles]] 
-5 Relationships. [[#Relationships]] 
+### Alomancia
 
-5. [[#Marsh]] 
-5. [[#Vin]] 
-5. [[#Gemmel]] 
-5. [[#Hoid]] 
-5. [[#Gavilar]] 
-5. [[#Ati]] 
-5. [[#Leras]] 
+Kelsier es un nacido de la bruma, por lo que puede quemar todos los metales alománticos, aunque es especialmente hábil con los metales físicos externos [[Hierro\|hierro]] y [[Acero\|acero]].[2] Es capaz de utilizarlos con un alto grado de precisión para controlar el impulso y la rotación de docenas de piezas de metal simultáneamente. Una vez los utilizó en su lucha contra un [[Inquisidor de acero\|inquisidor de acero]] con tal destreza que parecía que los metales estuvieran vivos, moviéndose y volando por el aire para cortar y distraer a su contricante. Le falta delicadeza en las habilidades mentales externas del [[Cinc\|cinc]] y el [[Latón\|latón]], ya que tiende a crear grandes cambios en los estados emocionales, a diferencia de las habilidades más sutiles de [[Brisa]], aunque puede afectar a una masa relativamente grande de personas.[32] Es bastante competente en el arrastre de peltre y tiene suficiente práctica para mantenerlo durante horas y seguir teniendo bastante claridad después.[33]
 
+Perdió sus habilidades alománticas al morir y para 348 [[Catacendro\|PC]] no las había recuperado.[23]
 
-6 Quotes. [[#Quotes]] 
-7 Trivia. [[#Trivia]] 
-8 Notes. [[#Notes]] 
+### Lasca
 
+Tras su muerte, Kelsier se convirtió en una [[Sombra cognitiva\|sombra cognitiva]] a través del [[Pozo de la Ascensión]], lo que le permitió resistir la atracción del [[Más Allá]]. Tras retener y más tarde liberar la Esquirla de [[Conservación]], Kelsier se convirtió en una [[Esquirla]].
 
-## Appearance and Personality
- 
-For more images, see [[Kelsier/Gallery\|/Gallery]].
->“*They called you their god, and you were casual with their faith! The hearts of men are **NOT YOUR TOYS.***”
-\-Preservation to Kelsier[8]
+### Conservación
 
+Kelsier sostuvo Conservación durante un corto periodo de tiempo, pero no pudo utilizarla apropiadamente porque en ese momento acababa de renacer como sombra cognitiva y  el desajuste entre su [[Esquirla\|Intención]] y la de Conservación.[8]
 
-Kelsier is tall and hawk-faced and has light-blonde hair and hazel eyes. He has a multitude of scars crossing both arms from his time in the [[Pits of Hathsin\|Pits of Hathsin]]. He usually wears a nobleman's suit (a colored vest with dark trousers and a coat), and during the night he wears his [[Mistcloak\|mistcloak]].
-He is almost always late to gatherings, which he attributes to always having somewhere better to be. He always smiles and projects an excited and positive attitude, which is particularly unusual in the skaa underground. He does this in order to fight the Lord Ruler's oppression of all the skaa, wanting to have one thing which cannot be taken away from him. He hates all of the nobility and tends to believe that all of them are to blame for the plight of the skaa, although near the end of his life this attitude changes due to Vin's insistence that [[Elend\|Elend]] is different and that not all the nobles should be fought, although his views did not fully change and he retained some of his prejudice and distrust. He has an imposing presence and is a natural leader, easily taking charge and swaying even the downtrodden skaa of Luthadel into joining the rebellion with his charming personality. If Kelsier orders a person around, it is a sign of affection. Kelsier likes heights, a result of what happened at the Pits of Hathsin. After his death, he grew even more fond of heights, and he felt that a part of him still held a grudge against the ground.
-Kelsier is a psychopath, or at least has some psychopathic tendencies. He shows little empathy or fear, as well as a high ego, and is frequently quick to resort to using violence—often lethal violence—to solve problems, even when doing so clearly won't actually help the people he is supposedly trying to help. He is arrogant and very driven, which, combined with his power, makes him incredibly dangerous. He is willing to go extremely far to achieve his goals—for example, he would be willing to use [[Hemalurgy\|Hemalurgy]] on a large scale to create powerful Allomancers if ultimately necessary to protect Scadrial from other forces in the cosmere—although he is not quite as utilitarian as [[Taravangian\|Taravangian]]. Perhaps as a result of his egotism and arrogance, several of his plans involve setting himself up as a powerful, mysterious, or even divine figure. He is a great agent of chaos and is very good at tearing things down and messing with what other people want. There is a darkness to him that other heroes, such as [[Kaladin\|Kaladin]], would fight, but that Kelsier instead embraces. This makes him so ruthless that, in a fight with other notable people from the [[Cosmere\|cosmere]], he would be the most likely to win; even [[Hoid\|Hoid]] considers him incredibly dangerous. Had his life gone differently, he could have been an outright evil person. Outside the context of the [[Final Empire\|Final Empire]], he would likely be—and arguably is—a villain.
+### Hemalurgia
 
-## Attributes and Abilities
- 
-### Allomancy
-Kelsier is a Mistborn, so he can burn every Allomantic metal, although he is particularly proficient with the external physical metals [[Iron\|iron]] and [[Steel\|steel]]. He is capable of using them with a high degree of precision to control the momentum and rotation of dozens of pieces of metal simultaneously. He once used them in his fight with a [[Steel Inquisitor\|Steel Inquisitor]] with such proficiency that the metals seemed like they were alive, twitching and flying through the air to cut and distract the Steel Inquisitor. He lacks finesse in the external mental abilities of [[Zinc\|zinc]] and [[Brass\|brass]]; he tends to create large changes in emotional states as opposed to the more subtle Soothing abilities of [[Breeze\|Breeze]], although he can affect a relatively large mass of people. He is quite proficient at pewter dragging and has enough practice to maintain it for hours and still maintain a fair amount of clarity afterwards.
-He lost his Allomantic abilities in death and had not recovered them as of 348 [[Catacendre\|PC]].
+Kelsier tiene un clavo hemalúrgico en la cuenca del ojo derecho,[31] que adquiere en algún momento después del [[Catacendro]].[34] Como resultado, tiene tanto la visión normal como la vista de acero que utilizaban los [[Inquisidores de acero\|inquisidores]], lo que le permite ver tanto a través de la luz normal como de las trazas metálicas.[35] Este clavo le une el alma a los huesos.[23]
 
-### Sliver
-After Kelsier died, he became a [[Cognitive Shadow\|Cognitive Shadow]] through the [[Well of Ascension\|Well of Ascension]], making him able to resist the pull of the [[Beyond\|Beyond]]. After holding and later releasing the Shard of [[Preservation\|Preservation]], Kelsier became a [[Sliver\|Sliver]].
+### Devoción
 
-### Preservation
-Kelsier held Preservation for a short time but could not properly use it because of his recent rebirth as a Cognitive Shadow and the mismatch between his and Preservation's [[/wiki/Shard#Intent]].
+Kelsier tiene un [[Seon\|seon]] desconocido que utiliza para comunicarse con sus [[Sangre Espectral]] en Scadrial[31] y [[Roshar]].[36]
 
-### Hemalurgy
-Kelsier has a Hemalurgic spike in his right eye socket, which he acquired at some point after the [[Catacendre\|Catacendre]]. As a result, he has both regular vision and the steelsight that [[Steel Inquisitor\|Inquisitors]] used, allowing him to see via both normal light and trace metals. This spike pins his soul to his bones.
+## Historia
 
-### Devotion
-Kelsier has an unknown [[Seon\|seon]] which he uses to communicate with his [[Ghostbloods\|Ghostbloods]] on Scadrial and [[Roshar\|Roshar]].
+![[attachments/300px-Kelsier_by_Caio_Santos.jpg|Con cicatrices por su paso por los <<Pozos de Hathsin\|Pozos de Hathsin>>]] 
 
-## History
-  Scarred from his time in the <<Pits of Hathsin\|Pits>>
-### Early Life
-Born to a [[Noble\|noble]] father and skaa mother, his mother kept both Kelsier and Marsh alive by pretending that she was noble to their father so that their children would be considered merely illegitimate noblemen instead of half-breeds; however, their father eventually found out and had Kelsier's mother killed. Because of this, the brothers have a deep hatred of noblemen. Kelsier then made his living as a thief, becoming famous throughout [[Luthadel\|Luthadel]]. 
-He teamed up with the escaped plantation skaa [[Dockson\|Dockson]] and the [[Tineye\|Tineye]] [[Mare\|Mare]], whom he married. They were extremely successful. Kelsier later said that he "had more money than he could spend"; however, after a failed attempt at stealing from the Lord Ruler in his secret room inside [[Kredik Shaw\|Kredik Shaw]], he was sent to the [[Atium\|atium]] mines in the [[Pits of Hathsin\|Pits of Hathsin]]. There, he spent his time believing that his wife Mare had betrayed him to the Lord Ruler until he witnessed his wife being beaten to death by guards after she gifted her atium geode to him. He then [[Snapping\|Snapped]], becoming a [[Allomancy\|Mistborn]]. Using Allomancy, he was able to escape the Pits. Kelsier was then trained by a Mistborn named [[Gemmel\|Gemmel]]. They traveled to the far north of the [[Western Dominance\|Western Dominance]] to a city called [[Mantiz\|Mantiz]], where Kelsier fought and killed the Mistborn [[Antillius Shezler\|Antillius Shezler]]. From the skaa in [[Keep Shezler\|Keep Shezler]] he heard rumors of the [[Malatium\|Eleventh Metal]]. Under [[Ruin\|Ruin's]] influence, Kelsier sought and eventually found the Eleventh Metal, as he believed it would help him to defeat the Lord Ruler.
+### Vida temprana
 
-### Recruiting his Crew
->“*Ah, but being an annoyance is something that I am very good at. In fact, I’m far more than just a mild annoyance. People tell me I can be downright frustrating! Might as well use that talent for the cause of good eh?*”
-\-Kelsier to Marsh[41]
+Nacido de un padre [[Noble\|noble]] y una madre skaa,[37] esta mantuvo a Kelsier y a Marsh con vida fingiendo que era noble ante su padre para que sus hijos fueran considerados simplemente nobles ilegítimos en lugar de mestizos; sin embargo, su padre acabó descubriéndolo  y mandó matar a la madre de Kelsier. Por esto, los hermanos sienten un profundo odio hacia los nobles. Kelsier se ganó entonces la vida como ladrón, haciéndose famoso en toda [[Luthadel]].
 
+Se asoció con el skaa de la plantación fugado [[Dockson]] y con la [[Ojo de estaño\|ojo de estaño]] [[Mare]], con quien se casó. Tuvieron mucho éxito. Kelsier dijo más tarde que "tenía más dinero del que podía gastar", sin embargo, tras un intento fallido de robar al lord Legislador en su habitación secreta dentro de [[Kredik Shaw]], fue enviado a las minas de [[Atium\|atium]] en los [[Pozos de Hathsin]].[38] Allí se pasó el tiempo creyendo que su esposa Mare le había traicionado frente al lord Legislador hasta que presenció cómo era golpeada hasta la muerte por los guardias después de que ella le regalara su geoda de atium. Entonces, [[Romper\|Rompió]], convirtiéndose en un [[Alomancia\|nacido de la bruma]].[7] Utilizando la alomancia pudo escapar de los Pozos. Kelsier fue entonces formado por otro nacido de la bruma llamado [[Gemmel]].[39] Viajaron al extremo norte del [[Dominio Occidental]] a una ciudad llamada [[Mantiz]] donde Kelsier luchó y mató al nacido de la bruma [[Antillius Shezler]]. Escuchó rumores de la skaa en la [[Fortaleza Shezler]] sobre el [[Malatium\|undécimo metal]]. Bajo la influencia de [[Ruina]],[40][41] Kelsier buscó y con el tiempo lo encontró, ya que creía que le ayudaría a derrotar al lord Legislador.[39]
 
-  At <<Tresting plantation\|Tresting plantation>>
-After discovering the [[Malatium\|Eleventh Metal]], Kelsier started to prepare his plan by hiring the [[Kandra\|kandra]] [[OreSeur\|OreSeur]]. He killed the nobleman [[Teven Renoux\|Teven Renoux]] and gave his bones to OreSeur to impersonate him. He met with [[Yeden\|Yeden]], the leader of the skaa rebellion, and convinced Yeden to hire him to bring down the Final Empire. On Kelsier's way back to Luthadel, he made a stop at the farm of Lord [[Themos Tresting\|Themos Tresting]] to talk with the farm skaa. When Lord Tresting attempted to rape a skaa girl, Kelsier saved her, killing Tresting and all his servants and soldiers in the process. He burned down the manor and purposely departed in a way that forced the skaa to join the rebellion. When he arrived in Luthadel, he first reunited with his old partner and best friend [[Dockson\|Dockson]].
-Dockson told Kelsier about a [[Vin\|young Allomancer girl]] [[Marsh\|Marsh]] had discovered whom he suspected was a Mistborn. Kelsier and Dockson went to see her firsthand. They watched Vin Soothe an [[Obligator\|obligator]] during [[Camon\|Camon's]] scheme, confirming that she was at least a [[Soother\|Soother]]. After Camon and Vin left, Kelsier realized that the [[Steel Ministry\|Ministry]] had already discovered that Camon was a thief and only played along to find the crew's hideout. A Steel Inquisitor had been present, discovering Vin's Allomancy. The Inquisitor and some soldiers followed Camon to find his hideout and wipe out his crew, but Kelsier lured the Inquisitor away by using his own Allomancy while Dockson took out the soldiers. They went to the hideout themselves just in time to save Vin from Camon. Kelsier knocked out Camon with Steelpushes and gave control over the [[Camon's crew\|crew]] to [[Milev\|Milev]]. He forced the rest of the crew to leave, only leaving Vin. Kelsier's suspicions that Vin was a Mistborn were confirmed when he saw that she was able to burn [[Zinc\|zinc]] as well. Kelsier offered to let her join his crew. Vin didn't trust him, but agreed in order to learn how to use Allomancy. Later, Kelsier invited a team of the best thieves in the city to a gathering in Camon's safe house. He introduced them and Vin to Yeden and explained his plan to destroy the [[Final Empire\|Final Empire]] and kill the [[Lord Ruler\|Lord Ruler]]. [[Breeze\|Breeze]], [[Ham\|Ham]], [[Clubs\|Clubs]], and Clubs' nephew [[Spook\|Spook]] joined his crew. While initially hostile, in the end Marsh joined as well, and together the crew developed a plan to defeat the Final Empire.
-The plan was to secretly build up an army of twenty thousand trained skaa soldiers in the [[Arguois caverns\|Arguois caverns]] while at the same time causing confusion and distrust in the nobility to cause a house war. Once their army was trained and the houses grew unstable enough, they would send a part of their army to attack the Pits of Hathsin, forcing the garrison of Luthadel to go and defend the Pits. With the garrison gone and the nobility weakened by the war, the rest of the army then could take over Luthadel. Yeden would gain control of the city, and the crew would receive the Lord Ruler's [[Atium\|atium]] stash as payment. Breeze would recruit men for the rebellion, Ham would train them in the Arguois caverns, Dockson would direct the operation's finances, Clubs would hide the group's Allomancy with copperclouds, OreSeur in the role of Lord Renoux would buy the necessary equipment, Marsh would infiltrate the Steel Ministry posing as an obligator, Kelsier would use his Mistborn power to make attacks on the nobility to create tension between the houses, and Vin would gather information in the noble court posing as Renoux's niece Valette. Kelsier also wanted to try to kill the Lord Ruler with the Eleventh Metal as a "voluntary bonus".
+### Reclutamiento de su banda
 
-  Kelsier overlooking <<Yeden\|Yeden's>> rebel army
-### The Skaa Rebellion
-To put the plan in motion, Kelsier first targeted [[Keep Venture\|Keep Venture]], as House Venture was currently the most powerful house in Luthadel and an attack on it would have the greatest impact. Kelsier killed eight [[Hazekiller\|Hazekillers]], stole a bag of [[Atium\|atium]], and made sure that it became known that a Mistborn had attacked a Great House, something forbidden by an unspoken agreement between the houses. He gifted Vin a [[Mistcloak\|mistcloak]] and started to teach her Allomancy. Vin expected that Kelsier would use his knowledge to control her, but to her surprise, he openly explained to her the eight basic metals. Kelsier let Vin jump over the city walls as an exercise for [[Steel\|steel]] and [[Iron\|iron]] and was surprised how voluntarily she did it, remembering his own training. Outside the city, they saw a [[Mistwraith\|Mistwraith]]. Back at the city gates Kelsier introduced Vin to [[Sazed\|Sazed]]. Realizing Vin didn't trust him, he told her that in his crew they trust each other. He offered to teach her about [[Gold\|gold]] and atium, gave her the money he took from Camon, and gave her an opportunity to leave, as he didn't want to force anybody into his crew. Vin decided to stay in order to see if he told the truth about trusting others.
-In the following months, Kelsier himself took on many roles to further the plan, acting as a beacon to the repressed skaa, assisting in recruitment, attacking many noblemen to increase the tensions between the Great Houses, collecting information by purchasing it from informants, and even posing as an informant himself in order to provide misinformation to noblemen. He continued training Vin and was surprised by her quick progress. Though they suffered many setbacks, Kelsier's leadership allowed the rebellion to attain an army of sufficient size to hold Luthadel.
+>“*Ah, pero en ser una molestia soy muy bueno. De hecho, soy más que una «pequeña» molestia: la gente me dice que puedo ser absolutamente enervante. Bien podría usar ese talento para una buena causa, ¿no? *”
+>\- Kelsier a Marsh[42]
 
-  Fighting Inquisitors
-### Death
->“*But you can't kill me, Lord Tyrant. I represent that one thing you've never been able to kill, no matter how hard you try. I am hope.*”
-\-Kelsier to the Lord Ruler, last words before death[2]
+![[attachments/588px-Final_Empire_Opening_Scene.jpg|En la <<Plantación Tresting\|Plantación Tresting>>]] 
+Tras descubrir el [[Malatium\|undécimo metal]] Kelsier comenzó a preparar su plan contratando al [[Kandra\|kandra]] [[OreSeur]]. Mató al noble lord [[Teven Renoux]] y le dio los huesos a OreSeur para que se hiciera pasar por él. Se reunió con [[Yeden]], el líder de la revuelta skaa, le convenció para que le contratara para acabar con el Imperio Final. De regreso a Luthadel, hizo una parada en la granja de lord [[Themos Tresting]] para hablar con los skaa labradores. Cuando lord Tresting intentó violar a una chica, Kelsier la salvó, matando a Tresting y a todos sus sirvientes y soldados en el proceso. Quemó la mansión y se marchó a propósito de forma que obligó a los skaa a unirse a la rebelión. Cuando llegó a Luthadel, se reunió primero con su antiguo compañero y mejor amigo [[Dockson]].[6]
 
+Dockson le habló a Kelsier de [[Vin\|una joven alomante]] que [[Marsh]] había descubierto y que sospechaba que era una nacida de la bruma. Kelsier y Dockson fueron a verla de primera mano; comprobaron que Vin aplacaba a un [[Obligador\|obligador]] durante el plan de [[Camon]], lo que confirmó que al menos era una [[Aplacador\|aplacadora]]. Después de que Camon y Vin se marcharan, Kelsier se dio cuenta de que el [[Ministerio del Acero\|ministerio]] ya había descubierto que Camon era un ladrón y que sólo le seguía el juego para encontrar el escondite de la banda. Un inquisidor de acero había estado presente, descubriendo la alomancia de Vin. El inquisidor y algunos soldados siguieron a Camon para encontrar su escondite y acabar con su banda, pero Kelsier atrajo al inquisidor utilizando su propia alomancia mientras Dockson eliminaba a los soldados. Ellos mismos fueron al escondite justo a tiempo para salvar a Vin de Camon. Kelsier le dejó fuera de combate con empujones de acero y cedió el control de la banda a [[Milev]]. Obligó al resto a marcharse, dejando sólo a Vin. Las sospechas de Kelsier de que Vin era una nacida de la bruma se confirmaron cuando vio que también era capaz de quemar [[Cinc\|cinc]]. Kelsier le ofreció que se uniera a su banda. Vin no confiaba en él, pero aceptó para aprender a utilizar la alomancia. Más tarde, Kelsier invitó a un equipo de los mejores ladrones de la ciudad a una reunión en el piso franco de Camon. Les presentó a ellos y a Vin a Yeden y les explicó su plan para destruir el [[Imperio Final]] y matar al [[Lord Legislador\|lord Legislador]]. [[Brisa]], [[Ham]], [[Clubs]] y el sobrino de Clubs, [[Fantasma]], se unieron a su banda. Aunque al principio se mostró hostil, al final se unió Marsh y, juntos, la banda desarrolló un plan para derrotar al Imperio Final.[43]
 
-When several skaa from the rebellion were about to be executed, Kelsier attempted to save them. He was confronted by a Steel Inquisitor, whom he eventually managed to defeat by beheading him with the Inquisitor's own obsidian axe. However, Kelsier was then confronted by the Lord Ruler, who backhanded him across the face and then stabbed him in the chest with a spear, killing him. Kelsier later revealed in his letter to Vin that he had intended to use the Eleventh Metal to destroy the Lord Ruler, but could not discover how to use it in his fight. After his death, [[OreSeur\|OreSeur]] took his bones and appeared before several groups of skaa, making them believe that Kelsier somehow survived. This resulted in the skaa considering him a god, leading to the founding of the [[Church of the Survivor\|Church of the Survivor]], which refers to Kelsier as "Lord of the Mists". Vin also became a major religious figure in the wake of his death, as the Survivorists consider her Kelsier's heir. [[TenSoon\|TenSoon]] learned the location of his bones from OreSeur, and used them to convince the people of Luthadel to hide in the caverns after King [[Ferson Penrod\|Penrod]] was corrupted by Ruin.
+El plan consistía en formar en secreto un ejército de veinte mil soldados skaa entrenados en las [[Cuevas de Arguois\|cuevas de Arguois]] y, al mismo tiempo, causar confusión y desconfianza en la nobleza para provocar una guerra entre las casas. Una vez que su ejército estuviera formado y las casas se volvieran lo suficientemente inestables, enviarían una parte de su ejército a atacar los Pozos de Hathsin, obligando a la guarnición de Luthadel a ir a defender la zona. Con ella fuera de la ciudad y la nobleza debilitada por la guerra, el resto del ejército podría entonces tomar Luthadel. Yeden obtendría el control de la ciudad y la banda recibiría el alijo de [[Atium\|atium]] del lord Legislador como pago. Brisa reclutaría hombres para la rebelión, Ham los formaría en las cuevas de Arguois, Dockson dirigiría las finanzas de la operación, Clubs ocultaría la alomancia del grupo con nubes de cobre, OreSeur en el papel de Lord Renoux compraría el equipo necesario, Marsh se infiltraría en el ministerio de Acero haciéndose pasar por un obligador, Kelsier utilizaría su poder de nacido de la bruma para realizar ataques a la nobleza para crear tensión entre las casas, y Vin reuniría información en la corte de la nobleza haciéndose pasar por la sobrina de Renoux, Valette. Kelsier también quería intentar matar al lord Legislador con el undécimo metal como " extra voluntario".[38]
 
-### Time in the Cognitive Realm
-Immediately after his death, Kelsier arrived in the [[Cognitive Realm\|Cognitive Realm]] and met [[Preservation\|Preservation]]. He then asked Preservation if Preservation was God, and after being told yes, promptly punched the Shard in the face. He began to feel the pull of the [[Beyond\|Beyond]], and in a panic he tried to convince Preservation to keep him from going there. Although the Shard at first refused, he eventually relented and linked Kelsier to the power at the [[Well of Ascension\|Well of Ascension]]. This allowed him to become a [[Cognitive Shadow\|Cognitive Shadow]] and resist the pull of the Beyond indefinitely, but it also trapped him there with [[Ruin\|Ruin]]. While he was in the Well, Hoid traveled through it. Kelsier sparked a fight with him, which he promptly lost; Hoid's [[Dawnshard\|Dawnshard]] did not prevent him from fighting Kelsier, as causing pain to the Cognitive Shadow did not count as actually harming him.
+![[attachments/576px-Yeden's_Army_by_Kelly_Mai.jpg|Kelsier viendo el ejército rebelde de <<Yeden\|Yeden>>]] 
 
-  Kelsier meeting <<Hoid\|Hoid>>
-After Vin released Ruin from the Well of Ascension, Kelsier was also able to leave its vicinity. He initially traveled around through the Cognitive version of Luthadel, seeking out his friends. He found Vin and Ham near the steps of Keep Venture, and learned to his grief that Dockson had died in the Battle of Luthadel. He walked past Luthadel towards the lake of the same name, near which he met [[Khrissalla\|Khriss]] and [[Nazrilof\|Nazh]]. They questioned him on Preservation's appearance after learning he had spoken directly with the Shard, and then continued their discussion onto other topics. Khriss mentioned the [[Ire\|Ire]], which set Kelsier onto his next quest of finding their base of operation.
-During his journey to find the Ire, he ran into Ruin and had a discussion about the Shard's Intent. After that, he left the area of the Cognitive Realm surrounding Scadrial and moved closer to finding the Ire. When he reached their base, he moved past their guards and passed the wall into their chambers. He overheard their plans for one of their number to Ascend to Preservation after the death of [[Leras\|Leras]], the current [[Vessel\|Vessel]] of Preservation, and found a notebook with sketches of an [[Ire's orb\|orb designed to artificially Connect its user to Preservation]]. Due to his friendship with Leras, Kelsier vowed to steal it, but realized that it would be too hard to do so with the security of the fortress. Instead, he waited about a week for a party to leave the fortress, and then pretended to be Ruin and stole the orb from [[Alonoe\|Alonoe]].
-When Kelsier returned to Scadrial, he found that Preservation's power was significantly weakened. He also ran into Vin and was shocked to see how far she had come in the time he was away. He stayed with her for a while after that, but ultimately had to leave.
+### La rebelión skaa
 
->“*From the Well of Ascension, of course. It's the same power, after all. Solid in the metal you fed to Elend. The liquid in the pool you burned. And vapor in the air, confined to night. Hiding you. Protecting you.**Giving you power!***”
-\-Kelsier to Vin, right before her Ascension[55][20]
+Para poner en marcha el plan, Kelsier apuntó primero a la [[Mansión Venture\|mansión Venture]], ya que la Casa Venture era actualmente la más poderosa de Luthadel y un ataque contra ella tendría el mayor impacto. Kelsier mató a ocho [[Mataneblino\|mataneblinos]], robó una bolsa de [[Atium\|atium]] y se aseguró de que se supiera que un nacido de la bruma había atacado a una Gran Casa, algo prohibido por un acuerdo tácito entre las casas.[17] Le regaló a Vin una [[Capa de brumas\|capa de brumas]] y comenzó a enseñarle alomancia. Vin esperaba que Kelsier utilizara sus conocimientos para controlarla, pero para su sorpresa, le explicó abiertamente los ocho metales básicos. Kelsier dejó que ella saltara por encima de las murallas de la ciudad como ejercicio con [[Acero\|acero]] y [[Hierro\|hierro]] y se sorprendió de lo voluntariamente que lo hizo, recordando su propio entrenamiento.[42] Fuera de la ciudad, vieron a un [[Espectro de la bruma\|espectro de la bruma]]. De vuelta a las puertas de la ciudad, Kelsier le presentó a [[Sazed]]. Al darse cuenta de que Vin no confiaba en él, le dijo que en su banda confiaban los unos en los otros. Le ofreció enseñarle sobre el [[Oro\|oro]] y el atium, le dio el dinero que le quitó a Camon y le dio la oportunidad de marcharse, ya que no quería obligar a nadie a entrar en su grupo. Vin decidió quedarse para ver si decía la verdad sobre la confianza en los demás.[37]
 
-When Leras died and Ruin began to [[Splinter\|Splinter]] the Shard of Preservation, Kelsier used the Ire's orb to Connect with Preservation and Ascend, allowing him to protect the power and hold it until Vin could take it. Despite Preservation not usually being able to speak into the minds of others, due to some combination of [[Spook\|Spook]] being near death, having a broken soul, and believing Kelsier was a god, he was able to talk to Spook. He used this opportunity to tell Spook to send a message to Vin, warning her that any spiked person could potentially be under Ruin's control. Secretly, however, he knew that Ruin would send Marsh to intercept the message, and was hoping that reading the message would give Marsh the information he needed to remove [[Vin's earring\|Vin's earring]], which was also a Hemalurgic spike that was keeping her from taking up Preservation's power. Upon waking, Spook inscribed this message into a sheet of metal and sent [[Goradel\|Goradel]] to bring it to Vin. As Kelsier had anticipated, Marsh found the man, killed him, and on Ruin's orders read it out loud to the Shard. Kelsier regretted Goradel's death, but knew it necessary. When Marsh caught Vin in [[Luthadel\|Luthadel]], Kelsier attacked Ruin with Preservation's power, weakening Ruin's control over Marsh just enough for Marsh to rip out Vin's earring. With the spike removed, Kelsier encouraged her to take up the power, relinquishing it so that she could do so. After she and Elend died, Kelsier spoke with them before they moved on to the Beyond.
+En los meses siguientes, el propio Kelsier asumió muchas funciones para impulsar el plan, actuando como un faro para los skaa reprimidos, ayudando en el reclutamiento,[32] atacando a muchos nobles para aumentar las tensiones entre las Grandes Casas,[17], recopilando información comprándola a informantes, e incluso haciéndose pasar él mismo por uno para proporcionar información errónea a los nobles.[44] Siguió formando a Vin y se sorprendió de su rápido progreso. Aunque sufrieron muchos contratiempos, el liderazgo de Kelsier permitió que la rebelión alcanzara un ejército de tamaño suficiente para retener Luthadel.
 
->“*He holds the powers of creation in twain, a god among gods. And he’s still a terrible liar.*”
-\-Kelsier, on Sazed
+![[attachments/300px-To_Kill_an_Inquisitor_by_Rafael_Sousa.jpg|Luchando contra inquisidores]] 
 
-After Sazed's Ascension and Spook's rise to political power, Kelsier began to speak with both about finding a way to bring himself back to the Physical Realm. Sazed lied that to do so was impossible, which Kelsier recognized. As a Cognitive Shadow tied to Scadrial, it is difficult for him to travel to other planets via Shadesmar. He does not yet know the secret to overcome this limitation. His bones survived the Ascension of [[Harmony\|Harmony]], and may have helped him regain physical form.
+### Muerte
 
-### Continued Worship Post-Catacendre
-  The SovereignMany years after the [[Catacendre\|Catacendre]], the cult which started after Kelsier's deception with [[OreSeur\|OreSeur]] directly following his death became a fully-formed religion. The [[Church of the Survivor\|Church of the Survivor]], or Survivorism, became one of the most organized of Scadrial's religions in this period, as well as a clear favorite among the social elite and downtrodden alike. 
-[[Steris\|Steris]] and [[Marasi\|Marasi]] are both members of this religion, though Marasi admits that it is more because she was raised in it. Its central tenet is simply to survive, by any means, until you cannot survive any longer. Priests in this religion wear robes with stitching up the arms to emulate Kelsier's scars from the [[Pits of Hathsin\|Pits of Hathsin]].
-The "Survivor's Statemark" is one of the symbols of the faith. When [[Bleeder\|Bleeder]] killed [[Father Bin\|Father Bin]] by nailing him to a wall, it is described as a parody of the Survivor's Statemark, implying that the Statemark depicts the way Kelsier died, impaled by a spear.
-Apart from Survivorism, the people of [[Southern Scadrial\|Southern Scadrial]] worship Kelsier as the **Sovereign**. Kelsier traveled there several years after the [[Catacendre\|Catacendre]], inhabiting a physical body with an iron or steel spike in the right eye, and found the [[Southern Scadrian\|Southern Scadrians]] slowly dying of an unexplained coldness. He helped the people there survive using his knowledge of the Metallic Arts, showing them how to make [[/wiki/Feruchemy#Unsealed Metalminds]] to store attributes like heat in a way that could be shared with anyone. As the Sovereign, Kelsier ruled the Southern Scadrians for a time and formed another religion that deified [[Metalborn\|Metalborn]]. Before leaving them, he created the [[Bands of Mourning\|Bands of Mourning]], a collection of unsealed metalminds forged together and containing all kinds of attributes in extremely large quantities. He hid the artifact away [[Sovereign's temple\|somewhere in the north]] and then disappeared. During this time, he also stored a number of memories inside a coppermind because he wanted to forget them.
+>“*Pero no puedes matarme, lord Tirano. Represento aquello que nunca has podido matar, no importa cuánto lo hayas intentado. Yo soy la esperanza. *”
+>\- Kelsier al lord Legislador, sus últimas palabras antes de su muerte[2]
 
-  Kelsier, as the Sovereign
-### Cosmere-wide Activity
-Kelsier is known as [[Thaidakar\|Thaidakar]] to the [[Ghostbloods\|Ghostbloods]], a secret society that operates on several planets including [[Roshar\|Roshar]]. Kelsier is the leader and presumed founder of the organization, which [[Mraize\|Mraize]] calls "the most powerful organization in all the cosmere." [[Hoid\|Hoid]] refers to him as "the Lord of Scars." Kelsier is [[Iyatil\|Iyatil's]] master. While he is incapable of leaving Scadrial in person, he uses an "avatar" to visit the Ghostbloods on Roshar. He appears to be using the Ghostbloods to find a way for him to leave Scadrial and is very interested in learning from the [[Heralds\|Heralds]], particularly [[Kalak\|Kalak]], as they are subject to a similar restriction. When assassinated by [[Szeth\|Szeth]], [[Gavilar\|Gavilar]] suspects Kelsier of ordering his death. He has also worked together with Khriss. The Ghostbloods believe Kelsier to still have his Allomantic abilities, and he appears to be playing into this lie. At some point after his death, Kelsier acquired a [[Kelsier's seon\|seon]] and began making use of them to communicate with other Ghostbloods and associates regardless of the distance between them.
+Cuando varios skaa de la rebelión estaban a punto de ser ejecutados, Kelsier intentó salvarlos. Se enfrentó a un inquisidor de acero, al que finalmente consiguió derrotar decapitándolo con su propia hacha de obsidiana. Sin embargo, Kelsier se enfrentó entonces al lord Legislador, que le dió un golpe en la cara y luego le apuñaló en el pecho con una lanza, matándolo.[2] Kelsier reveló más tarde en su carta a Vin que tenía la intención de utilizar el undécimo metal para destruir al lord Legislador, pero no pudo descubrir cómo utilizarlo en su lucha.[25] Tras su muerte, [[OreSeur]] tomó sus huesos y se presentó ante varios grupos de skaa, haciéndoles creer que Kelsier sobrevivió de alguna manera,[25] lo que hace que los skaa lo consideren un dios. Esto lleva a la fundación de la [[Iglesia del Superviviente]], que se refiere a Kelsier como "Señor de las Brumas". Vin también se convirtió en una importante figura religiosa tras su muerte, ya que los supervivientes la consideran la heredera de Kelsier. [[TenSoon]] se enteró de la ubicación de sus huesos gracias a OreSeur, y los utilizó para convencer al pueblo de Luthadel de que se escondiera en las cavernas después de que el rey [[Ferson Penrod\|Penrod]] fuera corrompido por Ruina.[45]
 
+### Tiempo en el Reino Cognitivo
 
-In the months after the formation of [[Retribution\|Retribution]] and the beginning of the [[Night of Sorrows\|Night of Sorrows]] on Roshar, Kelsier met with [[Shallan\|Shallan]] over [[Seon\|seon]]. Shallan informed him that she had killed [[Iyatil\|Iyatil]] and [[Mraize\|Mraize]], and opposed the Ghostbloods. Despite her opposition, Kelsier formed a reluctant truce with her, although he mentioned that other Ghostbloods might not be so understanding. During his meeting with Shallan, Kelsier expressed disinterest in continuing his endeavors on Roshar. He was growing preoccupied with [[Autonomy\|Autonomy's]] invasion of Scadrial, and his primary mission on Roshar--harvesting and exporting Stormlight--was no longer possible given that Retribution had consumed all Stormlight. Because Retribution's creation caused severe time dilation around Roshar, Kelsier's meeting with Shallan was experienced over a period of hours for him, while it only seemed like minutes to Shallan.
-### Kelsier and Wax
-[[Waxillium Ladrian\|Waxillium Ladrian]] was a direct descendant of a close associate of Kelsier, [[Edgard Ladrian\|Edgard Ladrian]]. As a [[Pathian\|Pathian]], Wax did not worship Kelsier, but his life has nonetheless been drastically affected by the Survivor.
-[[Marsh\|Marsh]] decided to give Wax a book explaining Hemalurgy because he believed Wax was doing Kelsier's work. This book proved vital in solving the case of [[Bleeder\|Bleeder]]. While conversing with Harmony regarding the case, Harmony said that Wax's casual way of talking to him reminded him of Kelsier. Harmony also made vague allusions to the [[Southern Scadrian\|Southern Scadrians]] that Kelsier once ruled as the Sovereign.
-Later on, a group of Southern Scadrians traveled north in search of the Sovereign's Bands of Mourning, but were captured by the [[Set\|Set]], who decided to seek the Bands as well. Wax and his friends became embroiled in this incident in opposition to the Set, and Wax was almost killed in an encounter with them. After [[Marasi\|Marasi]] solved the riddle of the Bands and wielded it to escape the Set, she gave it to Wax, who wielded it and became incredibly powerful. Wax then used the artifact to defeat the Set and save the Southern Scadrian prisoners, using up a lot of the Investiture stored in the Bands.
+Inmediatamente después de su muerte, Kelsier llegó al [[Reino Cognitivo]] y se encontró con [[Conservación]]. Entonces le preguntó si era Dios y, tras recibir una respuesta afirmativa, le dio un puñetazo en la cara a la Esquirla. Empezó a sentir la atracción del [[Más Allá]], y presa del pánico trató de convencer a Conservación de que le impidiera ir allí. Aunque la Esquirla se negó al principio, con el tiempo cedió y vinculó a Kelsier al poder del [[Pozo de la Ascensión]]. Esto le permitió convertirse en una [[Sombra cognitiva\|sombra cognitiva]] y resistir la atracción del Más Allá indefinidamente, pero también lo atrapó allí con [[Ruina]].[46] Mientras estaba en el Pozo, Hoid viajó a través del pozo. Kelsier provocó una pelea con él, que rápidamente perdió; la Esquirla del Amanecer de Hoid no le impidió luchar contra Kelsier, ya que causar dolor a la sombra cognitiva no contaba como daño real.[47][48]
 
- 
-Soon afterwards, Wax accessed a [[Coppermind\|coppermind]] contained in a coin-like Southern Scadrian medallion that Hoid had given him and saw a vision of what appeared to be Kelsier's memory of discovering the Southern Scadrians hundreds of years prior. The vision, seen from Kelsier's point of view, showed that his spiked right eye viewed the world through Allomantic lines, similar to [[Steel Inquisitors\|Steel Inquisitors]], while his left eye saw things normally.
+![[attachments/400px-Drifter.png|Kelsier conociendo a <<Hoid\|Hoid>>]] 
+Después de que Vin liberara a Ruina del Pozo de la Ascensión, Kelsier también pudo salir de sus proximidades. Viajó inicialmente por la versión cognitiva de Luthadel, buscando a sus amigos. Encontró a Vin y Ham cerca de las escaleras de la Fortaleza Venture y también se enteró de que Dockson murió en la batalla de Luthadel.[49] Caminó más allá de Luthadel hacia el lago del mismo nombre, cerca del cual encontró a [[Khriss]] y [[Nazh]].[50] Le preguntaron sobre la aparición de Conservación después de saber que ha hablado directamente con la Esquirla, y luego continuaron su discusión sobre otros temas. Khriss mencionó a los [[Ire]], lo que lleva a Kelsier a su siguiente misión, encontrar su base de operaciones.[51]
 
+Durante su viaje para encontrar a los Ire, se encontró con Ruina y tiene una discusión sobre su Intención.[52] Después de eso, abandonó la zona del Reino Cognitivo que rodea a Scadrial y se acercó a encontrar a los Ire. Al llegar a su base, pasó por delante de sus guardias y atravesó la muralla para entrar en sus cámaras.[53] Escuchó sus planes para que uno de ellos ascendiera a Conservación tras la muerte de [[Leras]], el actual [[Recipiente]], y encontró un cuaderno con bocetos de un [[Orbe de los Ire\| diseñado para conectar artificialmente a su portador con Conservación]]. Debido a su amistad con Leras, Kelsier juró robarlo, pero se dio cuenta de que sería demasiado difícil hacerlo con la seguridad de la fortaleza. En su lugar, esperó alrededor de una semana a que un grupo abandonara la fortaleza, y luego fingió ser Ruina y le robó el orbe a [[Alonoe]].[54]
 
-### Resistance against Trell
-At some point, Kelsier had the Ghostbloods on Scadrial work in order to resist the oncoming threat of [[Trell (Trellism)\|Trell]]. He worked out of a safehouse in [[Bilming\|Bilming]], alongside [[Wan ShaiLu\|Moonlight]], [[Prasanva\|TwinSoul]], [[Kaise\|Codenames]], and [[Dao\|Dao]]. He was twelve hours away, travelling north from Southern Scadrial, when he was informed that the Set, under [[Telsin\|Telsin]], was planning to send a bomb at Elendel as fast as possible, likely within the day. He spoke to the Ghostbloods in Bilming and tasked Moonlight, TwinSoul, and [[Marasi\|Marasi]] to take care of it. He also had Codenames send messages to the Ghostblood agents in the Elendel Basin, telling them to help [[Steris\|Steris]] in her evacuation of Elendel.
-After Elendel was saved, Kelsier talked with Harmony, asking him to lead Scadrial into a new technological and Metalborn age so they may be better prepared for future threats and Autonomy's return.
+Cuando Kelsier regresó a Scadrial, descubrió que el poder de Conservación estaba muy debilitado. También se encontró con Vin y se sorprendió al ver lo lejos que había llegado en el tiempo que estuvo fuera.[41] Se quedó con ella un tiempo, pero finalmente tuvo que marcharse.[55]
 
-## Titles
-Kelsier is known by many titles, the origins of which vary.
+>“*Del Pozo de la Ascensión, por supuesto, susurró una voz en su cabeza. Después de todo, es el mismo poder. Sólido en el metal que le diste a Elend. Líquido en la charca que quemaste. Y vapor en el aire confinado a la noche. Ocultándote. Protegiéndote. ¡Dándote poder!*”
+>\- Kelsier a Vin, justo antes de que Ascienda.[56][20]
 
-**Survivor of [[Pits of Hathsin\|Hathsin]]** - A title given to him by the skaa, as he was the first person ever to escape the Pits alive. Later used as a religious title.
-**Survivor of Mists, Survivor of Death, Survivor, Lord of the Mists** - Different titles used by members of the [[Church of the Survivor\|Church of the Survivor]] in reference to him.
-**[[Preservation\|Preservation]]**
-**He Who Lived** - A title used by Jak
-**Sovereign** - Used by the [[Southern Scadrian\|Southern Scadrians]] without knowledge as to his actual identity. Originally assumed by [[Waxillium\|Waxillium]] to be the Lord Ruler.
-**[[Thaidakar\|Lord of Scars]], [[Thaidakar\|Thaidakar]]** - Used by the [[Ghostbloods\|Ghostbloods]] and [[Hoid\|Hoid]].
+Cuando Leras murió y Ruina comenzó a [[Astilla\|astillar]] la Esquirla de Conservación, Kelsier utilizó el [[Orbe de Ire\|orbe de los Ire]] para conectarse con Conservación y Ascender, lo que le permitió proteger el poder y mantenerlo hasta que Vin pudiera tomarlo.[8] A pesar de que Conservación no suele ser capaz de hablar en las mentes de otros, debido a una combinación de que [[Fantasma]] estaba cerca de la muerte, tenía el alma rota y creía que Kelsier era un dios, pudo hablar con él.[57][58]  Aprovechó la ocasión para decirle que enviara un mensaje a Vin, advirtiéndole de que cualquier persona con un clavo podría estar bajo el control de Ruina.[58] Sin embargo, en secreto, sabía que Ruina enviaría a Marsh a interceptar el mensaje, y esperaba que la lectura del mensaje le diera a Marsh la información que necesitaba para quitarle el [[Pendiente de Vin\|pendiente a Vin]], que también era un clavo hemalúrgico que le impediría tomar el poder de Conservación.  Al despertar, Fantasma inscribió este mensaje en una hoja de metal y envió a [[Goradel]] para que se lo entregara a Vin. Como Kelsier había previsto, Marsh encontró al hombre, lo mató y, siguiendo las órdenes de Ruina, se lo leyó en voz alta a la Esquirla. Kelsier lamentó la muerte de Goradel, pero sabía que era necesaria. Cuando Marsh atrapó a Vin en [[Luthadel]], atacó a Ruina con el poder de Conservación, debilitando el control que tenía sobre Marsh lo suficiente como para que le arrancara el pendiente a Vin. Con el clavo retirado, Kelsier la animó a tomar el poder, renunciando a él para que ella pudiera hacerlo.[20] Después de que ella y Elend fueran asesinados, Kelsier habló con ellos antes de que se trasladaran al Más Allá.[59]
 
-## Relationships
-  With Marsh
+>“*Domina los dos poderes de la creación. Es un dios entre dioses. Y aun así, miente fatal.*”
+>\- Kelsier, sobre Sazed
+
+Tras la Ascensión de Sazed y el aumento del poder político de Fantasma, Kelsier comenzó a hablar con ambos sobre encontrar una forma de volver al Reino Físico.[34] Sazed mintió diciendo que hacerlo era imposible, de lo cual Kelsier se dio cuenta. Como Sombra Cognitiva ligada a Scadrial, le resulta difícil viajar a otros planetas a través de Shadesmar.[60] Todavía no conoce el secreto para superar esta limitación.[61] Sus huesos sobrevivieron a la Ascensión de [[Armonía]],[62] y pueden haberle ayudado a recuperar la forma física.[63]
+
+### Continuación del culto tras el Catacendro
+
+  El Soberano
+Muchos años después del [[Catacendro]], el culto que se inició tras el engaño de Kelsier con [[OreSeur]] justo después de su muerte llegó a ser una religión completamente formada. La [[Iglesia del Superviviente]], o supervivencialismo, se convirtió en la más organizada de las religiones de Scadrial en este periodo, además de ser la clara favorita entre la élite social y los oprimidos por igual.
+
+Tanto [[Steris]] como [[Marasi]] son miembros de esta religión, aunque Marasi admite que es más bien porque fue criada en ella. Su principio central es simplemente sobrevivir, por cualquier medio, hasta que no se pueda sobrevivir más. Los sacerdotes de esta religión llevan túnicas con costuras en los brazos para emular las cicatrices de Kelsier en los Pozos de Hathsin.
+
+La "efigie del Superviviente" es uno de los símbolos de la fe. Cuando [[Sangradora]] mató al [[Padre Bin]] clavándolo en una pared, se describe como una parodia de esta,[64] dando a entender que esto representa la forma en que murió Kelsier, empalado por una lanza.
+
+Aparte de los supervivencialistas, el pueblo de [[Scadrial del Sur]] venera a Kelsier como el «Soberano». Kelsier viajó allí varios años después del [[Catacendro]], habitando un cuerpo físico con un clavo de hierro o acero en el ojo derecho, y encontró a los [[Scadrianos del sur\|scadrianos del sur]] muriendo lentamente de un frío inexplicable. Ayudó a la gente de allí a sobrevivir utilizando sus conocimientos de las artes metálicas, mostrándoles cómo fabricar [[Feruquimia\|mentes de metal liberadas]] para almacenar atributos como el calor, de forma que pudieran compartirse con cualquiera. Como soberano, Kelsier gobernó a los scadrianos del sur durante un tiempo y formó otra religión que deificaba a los [[Nacido del metal\|nacidos del metal]].[26] Antes de abandonarlos, creó los [[Brazales de Duelo (in-world)\|Brazales de Duelo]], una colección de mentes metálicas liberadas forjadas juntas y que contienen todo tipo de atributos en cantidades extremadamente grandes. Ocultó el artefacto en algún lugar del norte y luego desapareció.[26] Durante este tiempo, también almacenó una serie de recuerdos dentro de un mentecobre porque quería olvidarlos.[65]
+
+![[attachments/212px-Kelsier_the_Sovereign_by_cola-san.jpg|Kelsier, como el Soberano]] 
+
+### Actividad en todo el Cosmere
+
+Kelsier es conocido como Thaidakar[3] por los [[Sangre Espectral]], una sociedad secreta que opera en varios planetas, incluido [[Roshar]]. Kelsier es el líder y presunto fundador de la organización, a la que [[Mraize]] llama "la organización más poderosa de todo el Cosmere".[3] [[Hoid]] se refiere a él como "el Señor de las Cicatrices".[3] Kelsier es el maestro de [[Iyatil]]. Aunque es incapaz de abandonar Scadrial en persona, utiliza un "avatar" para visitar a los Sangre Espectral en Roshar.[3] Parece estar utilizando a los Sangre Espectral para encontrar una forma de salir de Scadrial y está muy interesado en aprender de los [[Heraldo\|Heraldos]], en particular de [[Kalak]], ya que están sujetos a una restricción similar.[66][4][3] Cuando es asesinado por [[Szeth]], [[Gavilar]] sospecha que Kelsier ordenó su muerte.[67] También ha colaborado con Khriss.[68] Los Sangre Espectral creen que Kelsier aún posee sus habilidades alománticas,[69] y él parece estar jugando con esta mentira.[31] En algún momento después de su muerte, Kelsier adquirió un [[Seon de Kelsier\|seon]] y comenzó a utilizarlo para comunicarse con otros Sangre Espectral y asociados, independientemente de la distancia que los separara.[70][31][36]
+
+	
+En los meses posteriores a la formación de [[Represalia]] y el comienzo de la [[Noche de las Penas]] en Roshar, Kelsier se reunió con [[Shallan]] a travñes de [[Seon\|seon]]. Shallan le informó de que había matado a [[Iyatil]] y [[Mraize]], y se oponía a los Sangre Espectral. A pesar de su oposición, Kelsier formó una tregua a regañadientes con ella, aunque mencionó que otros Sangre Espectral podrían no ser tan comprensivos. Durante este encuentro con Shallan, Kelsier expresó su desinterés por continuar sus esfuerzos en Roshar. Estaba cada vez más preocupado por la invasión de Scadrial por parte de [[Autonomía]], y su misión principal en Roshar (recolectar y exportar luz tormentosa) ya no era posible, dado que Represalia había consumido toda la luz tormentosa. Debido a que la creación de Represalia provocó una grave dilatación temporal en Roshar, el encuentro de Kelsier con Shallan duró horas para él, mientras que a Shallan sólo le parecieron minutos.[36]
+
+### Kelsier y Wax
+
+[[Waxillium Ladrian]] era descendiente directo de un estrecho colaborador de Kelsier, [[Edgard Ladrian]].[71] Como [[El Camino\|caminante]], Wax no adoraba a Kelsier, pero su vida, no obstante, se ha visto drásticamente afectada por el Superviviente.
+
+[[Marsh]] decidió regalar a Wax un libro que explicaba la Hemalurgia porque creía que Wax estaba haciendo el trabajo de Kelsier.[72] Este libro resultó vital para resolver el caso de [[Sangradora]]. Mientras conversaba con Armonía sobre el tema, le dijo que la forma desenfadada de Wax de hablarle le recordaba a Kelsier.[73] Armonía también hizo vagas alusiones a los [[Scadriano del sur\|scadrianos del sur]] que Kelsier gobernó en su día como Soberano.
+
+Más tarde, un grupo de scadrianos del sur viajó al norte en busca de los Brazales de Duelo del Soberano, pero fueron capturados por [[El Grupo\|el Grupo]], que decidió buscar también los Brazales. Wax y sus amigos se vieron envueltos en este incidente en oposición al Grupo, y Wax estuvo a punto de morir en un encuentro con ellos.[74] Después de que [[Marasi]] resolviera el enigma de los Brazales y los usara para escapar del Grupo, se los dio a Wax, que los utilizó y se volvió increíblemente poderoso.[75] Wax usó entonces el artefacto para derrotar al Grupo y salvar a los prisioneros scadrianos del sur, utilizando gran parte de la investidura almacenada en los Brazales.[76]
+
+![[attachments/250px-Thaidakar_by_AntiQcho.jpg|]] 
+Poco después, Wax accedió a una [[Mentecobre\|mentecobre]] contenida en un medallón de los scadrianos del sur en forma de moneda que le había dado Hoid y vio una visión de lo que parecía ser un recuerdo de Kelsier del descubrimiento de los scadrianos del sur cientos de años antes. La visión, vista desde el punto de vista de Kelsier, mostraba que su ojo derecho clavado veía el mundo a través de líneas alománticas, de forma similar a los [[Inquisidores de acero\|inquisidores de acero]], mientras que su ojo izquierdo veía las cosas con normalidad.[35]
+
+### Resistencia contra Trell
+
+En algún momento, Kelsier hizo trabajar a los Sangre Espectral de Scadrial para resistir la amenaza inminente del [[Trell (trellismo)\|Trell]]. Trabajaba desde un piso franco en [[Bilming]], junto a [[Wan ShaiLu\|Luzdeluna]], [[Prasanva\|AlmaDoble]], [[Kaise\|Nombres-en-Código]] y [[Dao]].[77] Llevaba doce horas viajando hacia el norte desde el sur de Scadrial cuando le informaron de que el Grupo, bajo el mando de [[Telsin]], planeaba enviar una bomba a Elendel lo más rápido posible, probablemente ese mismo día. Habló con los Sangre Espectral de Bilming y encargó a Luzdeluna, AlmaDoble y [[Marasi]] que se ocuparan de ello. También hizo que Nombres-en-Código enviara mensajes a los agentes de Sangre Espectral en la cuenca de Elendel, diciéndoles que ayudaran a [[Steris]] en su evacuación de Elendel.[31]
+
+Tras salvar a Elendel, Kelsier habló con Armonía y le pidió que guiara a Scadrial hacia una nueva era tecnológica y nacidos del metal, para que estuvieran mejor preparados ante futuras amenazas y el regreso de Autonomía.[23]
+
+## Títulos
+
+Kelsier es conocido por muchos títulos, cuyos orígenes varían.
+
+- **Superviviente de [[Pozos de Hathsin\|Hathsin]]** - Título que le otorgaron los skaa, por ser la primera persona que escapó con vida de los Pozos. Más tarde se utilizó como título religioso.
+
+- **Superviviente de las brumas,[78] Superviviente de la muerte,[52] Superviviente, Señor de las brumas** - Diferentes títulos utilizados por los miembros de la [[Iglesia del Superviviente]] en referencia a él.
+
+- **[[Conservación]]**[8]
+
+- **El que vivió** - título utilizado por Jak[79]
+
+- **Soberano** - Utilizado por los [[Scadriano del sur\|scadrianos del sur]] sin conocer su identidad real. [[Waxillium]] asumió al principio que era el lord Legislador.
+
+- *[[Thaidakar\|Señor de las Cicatrices]],[3][4] [[Thaidakar]][3][5]* - Utilizado por los [[Sangre Espectral]] y [[Hoid]].
+
+## Relaciones
+
+![[attachments/200px-Marsh_Kelsier.jpg|With Marsh]] 
+
 ### Marsh
->“*No, Kelsier was not fond of Marsh. But strangely, he still loved him.*”
-\-Kelsier[79]
 
+>“*No, Kelsier no tenía cariño a Marsh. Pero lo raro era que, aun así, le quería. *”
+>\- Kelsier[80]
 
-[[Marsh\|Marsh]] is Kelsier’s older brother. The two of them have a strained relationship. Marsh resents Kelsier because Kelsier had success with the skaa rebellion soon after Marsh quit being its leader. Marsh doesn’t like a lot of Kelsier’s actions and the way he handles the rebellion. He strongly disapproves of the way Kelsier flippantly kills noblemen and those who serve them without a second thought. 
-Despite his disapproval of Kelsier’s actions, Marsh is still willing to infiltrate the [[Steel Ministry\|Steel Ministry]] as part of Kelsier’s plan. Despite their strained relationship, Kelsier is still grieved and angry when they find evidence of Marsh’s death.
-Marsh is aware of Kelsier’s current activities as a [[Cognitive Shadow\|Cognitive Shadow]].
+[[Marsh]] es el hermano mayor de Kelsier. Los dos tienen una relación tensa. Marsh está resentido con Kelsier porque éste tuvo éxito con la revuelta skaa poco después de que Marsh dejara de ser su líder. A Marsh no le gustan muchas de las acciones de Kelsier y la forma en que maneja la rebelión. Desaprueba fuertemente la forma en que Kelsier mata frívolamente a los nobles y a los que les sirven sin pensarlo dos veces. A pesar de su desaprobación de las acciones de Kelsier, Marsh está dispuesto a infiltrarse en el [[Ministerio de Acero\|ministerio de Acero]] como parte del plan de Kelsier. A pesar de su tensa relación, Kelsier sigue apenado y enfadado cuando encuentran pruebas de la muerte de Marsh.[81] Marsh está al tanto de las actividades actuales de Kelsier como [[Sombra Cognitiva]].[82]
 
 ### Vin
-  Kelsier and Vin
->“*I don't want to be responsible for something happening to you, Vin. Not again.*”
-\-Kelsier[7]
 
+>“*No quiero ser responsable de que te pase algo, Vin. No otra vez. *”
+>\- Kelsier[7]
 
->“*I'll tell Mare about you. She always wanted a daughter*”
-\-Kelsier[24]
-
-
-Kelsier is Vin’s mentor and teaches her to use her Allomantic abilities. Though [[Vin\|Vin]] initially is wary and suspicious of him, she eventually learns to trust him, and he becomes somewhat of a father figure to her. He tries to teach Vin to smile and occasionally look on the bright side of things. They go on several outings together, including fighting [[Inquisitors\|Inquisitors]]; this leads to Vin almost dying, however, and that leads Kelsier to change how he runs the crew. Though he is killed by the Lord Ruler, he watches over Vin as a Cognitive Shadow. He feels guilty for abandoning her but does his best to help her. He eventually plays an important role in freeing her from Ruin’s influence.
+Kelsier es el mentor de Vin y le enseña a utilizar sus habilidades alománticas. Aunque al principio [[Vin]] desconfía de él, con el tiempo aprende a hacerlo y se convierte en una especie de figura paterna para ella. Intenta enseñarle a sonreír y a mirar de vez en cuando el lado bueno de las cosas. Salen juntos en varias ocasiones, incluida la lucha contra los [[Inquisidor de acero\|inquisidores]]; lo que hace que Vin casi muera y lleve a que Kelsier cambie cómo dirige la banda. Aunque es asesinado por el lord Legislador, vigila a Vin como sombra cognitiva. Se siente culpable por haberla abandonado, pero hace todo lo posible por ayudarla. Con el tiempo, desempeña un papel importante para liberarla de la influencia de Ruina.
 
 ### Gemmel
-Gemmel is Kelsier's mentor in the Allomantic arts. They meet each other after Kelsier escapes from his captivity in Hathsin. Gemmel frequently puts Kelsier into life-or-death situations in order to push him to better learn how to use his powers.
-Seeing his powers, Gemmel wondered what he unleashed upon the world in teaching Kelsier allomancy.
+
+Gemmel es el mentor de Kelsier en las artes alománticas. Se conocieron después de que Kelsier escape de su cautiverio en Hathsin. Gemmel suele poner a Kelsier en situaciones de vida o muerte para empujarle a aprender mejor a utilizar sus poderes.[17][37][39]
+
+Al ver sus poderes, Gemmel se preguntó qué había desencadenado en el mundo al enseñar a Kelsier sobre la alomancia.[12]
 
 ### Hoid
->“* Deal with your own stupid planet, you idiot. Don't make me come over there and slap you around again.*”
-\- Hoid to Kelsier, via Shallan[3]
 
+>“*Ocúpate de tu estúpido planeta, imbécil. No me hagas volver por allí e hincharte a bofetadas otra vez. *”
+>\- Hoid a Kelsier a través de Shallan[3]
 
-Kelsier and Hoid have a very antagonistic relationship, stretching back to when they first met and got into a violent fight. Merely interacting with Hoid for a brief amount of time was enough to send Kelsier into a murderous rage.
-Hoid greatly disapproves of Kelsier's interference with Roshar through the Ghostbloods. He considers Kelsier to be very dangerous, although he thinks little of the Ghostbloods themselves. Hoid has also taken direct action against him, giving Wax an unsealed coppermind containing knowledge that Kelsier would rather keep hidden. At the time of their meeting, he saw Kelsier as a wild card that he didn't want to deal with.
+Kelsier y Hoid tienen una relación muy antagónica que se remonta a cuando se conocieron por primera vez y se enzarzaron en una violenta pelea.[47][83] El mero hecho de interactuar con Hoid durante un breve espacio de tiempo bastó para que Kelsier entrara en una furia asesina.[47]
+
+Hoid desaprueba enormemente la interferencia de Kelsier en Roshar a través de los Sangre Espectral.[3] Lo considera muy peligroso, aunque no tiene en gran estima a los propios Sangre Espectral.[30] También ha tomado medidas directas contra él, entregando a Wax una mentecobre liberada que contiene conocimientos que Kelsier preferiría mantener ocultos.[84][35] En el momento de su encuentro, veía a Kelsier como un comodín con el que no quería tratar.[47]
 
 ### Gavilar
-  Kelsier and his <<Kelsier's crew\|crew>>
-Kelsier and Gavilar worked against each other to an unknown extent through their respective proxy organizations, the Ghostbloods and the [[Sons of Honor\|Sons of Honor]]. Their relationship was such that Gavilar first suspected that Kelsier was the one to order his murder.
+
+![[attachments/300px-Kelsier_by_Gar_leyva.jpeg|Kelsier]] 
+Kelsier y Gavilar trabajaron uno contra el otro en un grado desconocido a través de sus respectivas organizaciones de poder, los Sangre Espectral y los Hijos de Honor. Su relación era tal que Gavilar sospechó primero que Kelsier fue quien ordenó su asesinato.[67]
 
 ### Ati
->“*You can say what you wish, but you don't own me. I am **not** yours.*”
-\-Kelsier[51]
 
+>“*Di lo que te dé la gana, pero no me posees. Yo no te pertenezco. *”
+>\- Kelsier[52]
 
-Kelsier is terrified by Ati and the power that he holds, seeing and feeling it through the Well of Ascension.
-Ati manipulated Kelsier for many years, grooming him in order to bring about his release. When Kelsier was in the Cognitive Realm after his release, he often would show up to him in order to mock him and his inability to do anything.
-After Ati's death, Kelsier took the opportunity to punch his Cognitive Shadow before he went off to the Beyond.
+Kelsier está aterrorizado por Ati y el poder que posee, viéndolo y sintiéndolo a través del Pozo de la Ascensión.[80]
+
+Ati manipuló a Kelsier durante muchos años, preparándolo para conseguir su liberación. Cuando Kelsier estaba en el Reino Cognitivo tras su liberación, a menudo se le presentaba para burlarse de él y de su incapacidad para hacer algo.
+
+Tras la muerte de Ati, Kelsier aprovechó la oportunidad para golpear a su sombra cognitiva antes de que partiera hacia el Más Allá.
 
 ### Leras
->“*They called you their god, and you were casual with their faith! The hearts of men are NOT YOUR TOYS.*”
-\-Leras to Kelsier[8]
 
+>“*¡Te nombraron su dios y tú te tomaste a broma su fe! ¡Los corazones de los hombres no son tus juguetes! *”
+>\- Leras a Kelsier[8]
 
-Kelsier at first hated Leras for claiming to be God, enough to instantly punch him. For a period, he did not fully respect or believe Leras's divinity, but over time he came to respect him more. He nicknamed him Fuzz, due to his unraveled appearance. 
-Leras is fascinated by Kelsier, as Kelsier was both the first to attack him after dying and the first to attempt to recruit the Shard to his schemes. He decides to go along with him out of curiosity. Despite being mostly cordial with Kelsier, he disapproves of how he manipulates people's faiths during his life, playing with their hearts and treating their faith casually. He also is frustrated with how much Kelsier goes against his Intent, bringing about massive societal change in how he brought about the death of the Lord Ruler, who was perfectly preserved, and played into Ruin's plans.
+Al principio, Kelsier odiaba a Leras por afirmar que era Dios, lo suficiente como para darle un puñetazo al instante.[46] Durante un tiempo, no respetó ni creyó del todo en la divinidad de Leras, pero con el tiempo llegó a respetarlo más.[21] Le puso el apodo de Borrón, debido a su aspecto deshilachado.
 
-## Quotes
-For a list of quotes from Kelsier, see [[Kelsier/Quotes\|/Quotes]].
-## Trivia
-Kelsier was released by  as a character skin in the game  on May 27, 2021. The playable character does not have Mistborn powers.
-Kelsier and [[Hoid\|Hoid]] do not get along.
-If given the chance, Kelsier would find it "really fun" to punch [[Honor\|Honor]] next.
-Kelsier would understand, but still disapprove of, the plans of [[Taravangian\|Taravangian's]] prior to the latter's Ascension.
-He is more of a coffee person than tea.
-Kelsier would beat Kaladin in a straight fight as he is prone to using dirty tactics. On the battlefield, Kaladin would be more likely to win.
-Before the release of *[[Rhythm of War\|Rhythm of War]]* revealed that Kelsier is the leader of the Ghostbloods, when asked which of the secret societies on Roshar Kelsier would join if he had to join one, Brandon said that he would join the [[Ghostbloods\|Ghostbloods]] and likely become their leader within a year.
-Kelsier is a cat person.
-Kelsier likes noodles.
-If Kelsier were to ever meet [[Kaladin\|Kaladin]], Kelsier would like him because Kaladin is an innately good person who tries to do good, and Kelsier appreciates it and wants to preserve that in the world. He would try to offer encouragement and console Kaladin about not being able to save everyone. Kaladin would not like him back, but Kelsier wouldn't mind.
-Despite what he has told the Ghostbloods, Kelsier does not have a real avatar. Uncanonically, Brandon imagines Kelsier as using a Seon in a trench coat as his 'avatar'. In the Prologue of Wind and Truth, we see the realization of this idea.
-Kelsier considers guns to be inelegant weapons.
-If he were a Radiant, there are three Orders Kelsier might belong to: [[Order of Edgedancers\|Edgedancer]], [[Dustbringer\|Dustbringer]], or [[Willshaper\|Willshaper]]. The reason he would fit well as an Edgedancer is mainly because of what he picked up from Mare regarding restoring the world to the time of flowers and greenery. Dustbringer also fits because of the theme of self mastery and pushing himself. Willshaper is high on the list as well.
-If he were a Returned, his name would likely be Lifeseeker, or something along those lines.
-Kelsier's  color alignment would probably be some combination of blue, black, and red.
+Leras está fascinado por Kelsier, ya que fue el primero en atacarlo después de morir y el primero en intentar reclutar a la Esquirla para sus planes. Decide seguirle la corriente por curiosidad.[46] A pesar de ser mayoritariamente cordial con Kelsier, desaprueba cómo manipula las creencias de las personas durante su vida, jugando con sus corazones y tratando su fe de forma indiferente.[8] También le frustra lo mucho que Kelsier va en contra de su Intención, provocando un cambio social masivo en la forma en que provocó la muerte del lord Legislador, que estaba perfectamente conservado, y participó en los planes de Ruina.[85]
 
+## Citas
 
-https://coppermind.net/wiki/Kelsier
+## Curiosidades
+
+- Kelsier fue lanzado por Epic Games como skin de personaje en el juego Fortnite el 27 de mayo de 2021. El personaje jugable no tiene poderes de nacido de la bruma.[86][87]
+
+- Kelsier y [[Hoid]] no se llevan bien.[83]
+
+- Si se le diera la oportunidad, a Kelsier le parecería "muy divertido" dar un puñetazo a [[Honor]] a continuación.[88]
+
+- Kelsier comprendería, pero aún así desaprueba, los planes de [[Taravangian]] antes de la Ascensión de este último.[89]
+
+- Le gusta más el café que el té.[90]
+
+- Kelsier vencería a Kaladin en una pelea directa, ya que es propenso a utilizar tácticas sucias. En el campo de batalla, Kaladin tendría más posibilidades de ganar.[91][92]
+
+- Antes de que el lanzamiento de *[[El ritmo de la guerra]]* revelara que Kelsier es el líder de los Sangre Espectral,[3] cuando se le preguntó a cuál de las sociedades secretas de Roshar se uniría Kelsier si tuviera que unirse a una, Brandon dijo que se uniría a los [[Sangre Espectral]] y que probablemente se convertiría en su líder en un año.[93]
+
+- Kelsier es una persona de gatos.[94]
+
+- A Kelsier le gustan los fideos.[95]
+
+- Si Kelsier conociera a [[Kaladin]], le caería bien porque es una persona innatamente buena que intenta hacer el bien, y Kelsier  aprecia esto y quiere preservarlo en el mundo. Intentaría dar ánimos y consolar a Kaladin por no poder salvar a todo el mundo. A Kal no le gustaría él, pero no le importaría.[96]
+
+- A pesar de lo que ha contado a los Sangre Espectral, Kelsier no tiene un avatar real. Sin embargo, Brandon imagina que Kelsier utiliza como "avatar" a un seon con gabardina.[27] En el prólogo de Viento y verdad, vemos la realización de esta idea.
+
+- Kelsier considera que las pistolas son armas poco elegantes.[97]
+
+- Si fuera un Radiante, hay tres Órdenes a las que Kelsier podría pertenecer: [[Danzantes del Filo]], [[Portadores del Polvo]] o [[Escultores de Voluntad]]. La razón por la que encajaría bien como Danzante del Filo es principalmente por lo que aprendió de Mare respecto a la restauración del mundo a la época de las flores y el verdor. Como Portador del Polvo también encaja por el tema del dominio de sí mismo y de esforzarse. Escultor de Voluntad también está en lo alto de la lista.[98]
+
+- Si fuera un Retornado, probablemente se llamaría Lifeseeker (Buscavidas en español), o algo parecido.[99]
+
+- Los colores Magic: El encuentro de Kelsier probablemente serían una combinación de azul, negro y rojo.[100][101][102]

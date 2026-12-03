@@ -1,24 +1,24 @@
-|**Velalant**|
+---
+url: "https://es.coppermind.net/wiki/Velalant"
+---
+|**Velalant **||
 |-|-|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Residencia **|[[Kholinar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“* She would have applauded Velalant's kindness, save for his soldiers’ blatant incompetence.*”
-\- Veil[1]
+>“* Velo habría aplaudido la generosidad de Velalant, de no ser por la flagrante incompetencia de sus hombres. *”
+>\- Velo[1]
 
+**Velalant** es un alto señor [[Ojos claros\|ojos claros]] de mediana importancia en [[Kholinar]] que controla la distribución de alimentos durante el [[Asedio a Kholinar\|asedio]]. Dirige una unidad de soldados, presumiblemente su guardia doméstica, que se reconocen por sus uniformes azul pálido.[1]
 
-**Velalant** is a middling [[Lighteyes\|lighteyes]] highlord in [[Kholinar\|Kholinar]] who controls food distribution during the [[Siege of Kholinar\|Siege]]. He commands a unit of soldiers, presumably his household guard, who can be recognized by their pale blue uniforms.
+## Personalidad
 
-## Personality
-Though it seems as though Velalant's striving to be fair in the way he's distributing the food, the grain station he operates is poorly maintained, with hours-long queues and no attempt to separate those who truly need its services from the servants of wealthy lighteyes. Moreover, he's not above corruption - an unknown portion of the grain is appropriated for his guards and other lighteyes, and [[Azure\|Azure]] worries that if she doesn't distribute the food through him, he and his fellow highlords will attack the [[Kholinar Wall Guard\|Kholinar Wall Guard]] to seize their stores. [[Shallan\|Shallan]] speculates that the distribution stations are deliberately set up to prioritize the rich over the poor so that Velalant would have the support of the other lighteyes, should the situation in the city change in his favor.
+Aunque parece que Velalant se esfuerza por ser justo en la forma en que distribuye los alimentos, la estación de grano que gestiona está mal mantenida, con colas de horas y horas y sin ningún intento de separar a los que realmente necesitan sus servicios de los sirvientes de los ojos claros ricos.[1] Además, no está exento de corrupción: se apropia de una parte indeterminada del grano para sus guardias y otros ojos claros, y [[Azure]] teme que si no distribuye los alimentos a través de él, él y sus compañeros altos señores atacarán a la [[Guardia de la Muralla de Kholinar]] para apoderarse de sus almacenes.[2] [[Shallan]] especula con la posibilidad de que los puestos de distribución se hayan establecido deliberadamente para dar prioridad a los ricos sobre los pobres, de modo que Velalant contase con el apoyo de los demás ojos claros, en caso de que la situación en la ciudad cambiase a su favor.[1]
 
-## History
-Until the Siege, Velalant was a relatively minor player on the city's political scene, but as all the higher-ranking highlords vanished into [[Kholinar Palace\|Kholinar Palace]], he found himself rising in prominence. After the riots, he used his guards to take over an abandoned bank called *[[Secure Keeps\|Secure Keeps]]*, and struck a deal with the Wall Guard to distribute the food they were [[Soulcasting\|Soulcasting]]. He additionally secured a market area around the distribution station, and kept peace in his small corner of the city.
-Velalant's ultimate fate is uncertain. As [[Elhokar\|Elhokar]] rallied numerous [[Alethi\|Alethi]] nobles to attack the palace, it's possible he was present there; and even if he wasn't, he was still in the city when the [[Voidbringer\|Voidbringers]] took it over. Either way, it's highly probable he did not survive the Siege.
+## Historia
 
+Hasta el asedio, Velalant era un actor relativamente secundario en la escena política de la ciudad, pero cuando todos los altos mandos de mayor rango se marcharon al [[Palacio de Kholinar\|palacio de Kholinar]], él mismo fue ganando protagonismo. Tras los disturbios, utilizó a sus guardias para hacerse con el control de un banco abandonado llamado *[[Ahorros seguros]]*, y llegó a un acuerdo con la Guardia de la Muralla para distribuir la comida que estaban [[Moldear almas\|moldeando]]. Además, aseguró una zona de mercado alrededor del puesto de distribución y mantuvo la paz en su pequeño rincón de la ciudad.[1][2]
 
-
-https://coppermind.net/wiki/Velalant
+El destino final de Velalant es incierto. Dado que [[Elhokar]] reunió a numerosos nobles [[Alezi\|alezi]] para atacar el palacio, es posible que estuviese allí; e incluso si no lo estaba, aún se encontraba en la ciudad cuando los [[Portadores del Vacío]] la tomaron.[3] En cualquier caso, es muy probable que no sobreviviese al asedio.

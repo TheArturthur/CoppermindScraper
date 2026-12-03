@@ -1,38 +1,31 @@
-
-
+---
+url: "https://es.coppermind.net/wiki/Padre_de_Charlie"
+aliases:
+  - "Duque"
+---
 El título de este artículo no es canon y ha sido creado por un fan ya que todavía no se ha establecido un término oficial.
-|**Padre de Charlie**|
-|-|-|
-|**Familia**|
-|**Hijos**|[[Charlie\|Charlie]]|
-|**Parientes**|[[Dirk\|Dirk]]|
-|**Oficio**|Duque|
-|**Residencia**|[[Punta de Diggen\|Punta de Diggen]]|
-|**Mundo natal**|[[Lumar\|Lumar]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
-|**Presentado en**|*[[Trenza del mar Esmeralda\|Trenza del mar Esmeralda]]*|
 
-El **padre de Charlie** es el **duque** de [[Punta de Diggen\|Punta de Diggen]]. Se preocupa poco por su hijo y, en especial, desaprueba su relación con [[Trenza\|Trenza]].
+|***Desconocido* **||
+|-|-|
+|**Familia **||
+|**Hijos **|[[Charlie]]|
+|**Parientes **|[[Dirk]]|
+|**Oficio **|Duque|
+|**Residencia **|[[Punta de Diggen]]|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Trenza del mar Esmeralda]]*|
+
+El **padre de Charlie** es el **duque** de [[Punta de Diggen]].[1] Se preocupa poco por su hijo y, en especial, desaprueba su relación con [[Trenza]].[2] Es una de las pocas personas a las que se permite salir de Punta de Diggen, y lo hace periódicamente para informar al [[Rey glauco\|rey]].[3]
 
 ## Apariencia y personalidad
-El duque es un hombre alto y envarado, que viste ropa de estilo militar que parece llevar clavada al cuerpo por la cantidad de medallas que lleva.
-Es una persona muy gruñona, a menudo se le puede encontrar refunfuñando en su mansión en la parte más alta de Punta de Diggen. Es descrito como alguien que se toma su trabajo de gritar muy en serio. La única vez que Trenza recuerda haberlo visto sonreír, estaba castigando al viejo [[Lotari\|Lotari]] por intentar escapar de la isla.
+
+El duque es un hombre alto y envarado, que viste ropa de estilo militar que parece llevar clavada al cuerpo por la cantidad de medallas que lleva.[2]
+
+Es una persona muy gruñona, a menudo se le puede encontrar refunfuñando en su mansión en la parte más alta de Punta de Diggen. Es descrito como alguien que se toma su trabajo de gritar muy en serio.[1] La única vez que Trenza recuerda haberlo visto sonreír, estaba castigando al viejo [[Lotari]] por intentar escapar de la isla.[2]
 
 ## Historia
-El duque cree que [[Charlie\|Charlie]] no es adecuado para ser su heredero porque no es físicamente fuerte, ni es un héroe de guerra. Parece incluso desaprobar la inteligencia de Charlie. Tras ver el estrecho vínculo entre Trenza y él, y como último intento de convertir a Charlie en un heredero digno, el duque se lo lleva de la isla para casarlo con una princesa. Charlie quiere a Trenza y no quiere casarse con otra persona, así que actúa de forma aburrida deliberadamente con las princesas para que no quieran casarse con él. En algún momento esto exaspera al duque, que manda a Charlie a casarse con [[La hechicera\|la hechicera]], asumiendo que era una muerte segura. Después rápidamente reemplaza a Charlie con su sobrino, [[Dirk\|Dirk]]. El duque está contento con el cambio, pues Dirk es fuerte, un héroe de guerra y no muy hablador.
-Cuando Trenza y Charlie acaban volviendo de la isla de la hechicera, la esposa del duque lo ha abandonado porque no aprueba que se deshiciera así de su hijo. Le indigna que ahora a la gente le esté permitido abandonar Punta de Diggen, pero no puede evitar que el decreto real tenga efecto.
 
-## Notas
+El duque creía que [[Charlie]] no era adecuado para ser su heredero porque no era físicamente fuerte, ni era un héroe de guerra. Parecía incluso desaprobar la inteligencia de Charlie. Tras ver el estrecho vínculo entre Trenza y él, y como último intento de convertir a Charlie en un heredero digno, el duque se lo llevó de la isla para casarlo con una princesa.[3] Charlie quería a Trenza y no quería casarse con otra persona, así que actuó de forma aburrida deliberadamente con las princesas para que no quisieran casarse con él. En algún momento esto exasperó al duque, que mandó a Charlie a casarse con [[La hechicera\|la hechicera]], asumiendo que era una muerte segura. Después reemplazó rápidamente a Charlie con su sobrino, [[Dirk]]. El duque estaba contento con el cambio, pues Dirk era fuerte, un héroe de guerra y no muy hablador.[4] Cuando el duque regresó a Punta de Diggen, anunció que se había producido un desafortunado accidente y que adoptaba a Dirk como su nuevo heredero. A continuación, organizó una fiesta en el salón de banquetes para celebrarlo.[4]
 
-> [!info] ¡Esta página está probablemente completa!Esta página contiene casi todo el conocimiento que tenemos sobre este tema en este momento.
-El contenido no ha sido revisado todavía.
-|**[[Trenza del mar Esmeralda\|Trenza del mar Esmeralda]] (**[[Lumar\|Lumar]]**)**|
-|-|-|
-|**Personajes**|[[Trenza\|Trenza]] · [[Charlie\|Charlie]] · [[Cuervo\|Cuervo]] · [[Salay\|Salay]] · [[Fort%C3%ADn\|Fortín]] · [[Ann\|Ann]] · [[Laggart\|Laggart]] · [[Dougs\|Dougs]] · [[Hoid\|Hoid]] · [[Ulaam\|Ulaam]] · [[Riina\|La hechicera]]|
-|**Lugares**|[[Mar Esmeralda\|Mar Esmeralda]] · [[Mar Carmes%C3%AD\|Mar Carmesí]] · [[Mar de Medianoche\|Mar de Medianoche]] · [[Punta de Diggen\|Punta de Diggen]] · [[Isla de la hechicera\|Isla de la hechicera]]|
-|**Magia**|[[%C3%89ter\|Éteres]] · [[Esporas de %C3%A9ter\|Esporas de éter]] · [[Comeesporas\|Comeesporas]] · [[Germinador\|Germinador]] · [[V%C3%ADnculo Luhel\|Vínculo Luhel]]|
-|**Barcos**|[[Canto del cuervo\|Canto del cuervo]] · [[Sue%C3%B1o de Oot\|Sueño de Oot]] · [[Dos tazas\|Dos tazas]] · [[Delator\|Delator]]|
-
-
-
-https://es.coppermind.net/wiki/Padre_de_Charlie
+Cuando Trenza y Charlie volvieron de la isla de la hechicera, la esposa del duque lo había abandonado porque no aprobaba que se deshiciera así de su hijo. Le indignó que ahora a la gente se le permitiera abandonar Punta de Diggen, pero no pudo evitar que el decreto real tuviera efecto.[5]

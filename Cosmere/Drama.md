@@ -1,15 +1,17 @@
-|**Drama**|
+---
+url: "https://es.coppermind.net/wiki/Drama"
+---
+|**Drama **||
 |-|-|
-|**Profession**|Pilot|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Piloto de la FDD|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Escuadrón]]*|
 
-**Drama** is a cadet in either [[Inkwell Flight\|Inkwell Flight]] or [[Firestorm Flight\|Firestorm Flight]] in the [[DDF\|DDF]]. She is likely from [[Bountiful Cavern\|Bountiful Caverns]]. It is unclear whether Drama is a callsign or this cadet's name.
-There are only four people in her Flight in the time period just before graduation. She is used to a large amount of conversation occurring over her communication line during flights and may herself be a chatty person. She has a good-natured relationship with the three members remaining in her Flight before graduation.
-Drama has dinner with with [[FM\|FM]], [[Spensa\|Spensa]], and the members of Inkwell and Firestorm Flight shortly after [[Arturo\|Arturo]] is pulled from [[Flight School\|Flight School]]. She claims to know [[Jorgen\|Jorgen]], however, believes he would not interact with the other members of his Flight unless giving orders or criticizing them. It is unclear whether she has developed this opinion based on generalization's of the Skyward flightleader or because of previous interactions with him.
-She is unable to pronounce Arturo's callsign and is familiar with his outgoing personality. She characterizes [[Spensa\|Spensa]] as being a quiet person and believes, to some extent, that FM is similar, as she assumes that with Arturo's departure, [[Skyward Flight\|Skyward Flight]] would not communicate much outside of necessary commands.
+**Drama** es una cadete en el [[Escuadrón Tintero]] o el [[Escuadrón Tormenta de Fuego]] en la FDD.[1] Es probable que sea de [[Caverna Pródiga]].[1] No está claro si Drama es un identificador o el nombre de este cadete.
 
+Sólo hay cuatro personas en su escuadrón en el período de tiempo justo antes de la graduación.[1] Ella está acostumbrada a una gran cantidad de conversación que se produce a través de su línea de comunicación durante los vuelos y puede ser ella misma una persona habladora.[1] Mantiene una relación cordial con los tres miembros que quedan en su escuadrón antes de la graduación.[1]
 
+Drama cena con [[FM]], [[Spensa]] y los miembros del Escuadrón Tintero y del Escuadrón Tormenta de Fuego poco después de que [[Arturo]] sea sacado de la [[Escuela de vuelo\|escuela de vuelo]].[1] Ella afirma conocer a [[Jorgen]], sin embargo, cree que él no interactuaría con los otros miembros de su escuadrón a menos que diera órdenes o los criticara.[1] No está claro si ha desarrollado esta opinión sobre la base de la generalización del jefe de escuadrón o debido a las interacciones anteriores con él.[1]
 
-https://coppermind.net/wiki/Drama
+Es incapaz de pronunciar el identificador de Arturo y está familiarizada con su personalidad extrovertida.[1] Considera que [[Spensa]] es una persona tranquila y cree, hasta cierto punto, que FM es similar, ya que supone que con la marcha de Arturo, el [[Escuadrón Cielo]] no se comunicaría mucho más allá de las órdenes necesarias.[1]

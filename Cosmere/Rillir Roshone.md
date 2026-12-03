@@ -1,55 +1,49 @@
-|**Rillir Roshone**|
+---
+url: "https://es.coppermind.net/wiki/Rillir_Roshone"
+aliases:
+  - "Rillir"
+---
+|**Rillir Roshone **||
 |-|-|
-|**Parents**|[[Toralin Roshone\|Toralin Roshone]]|
-|**Born**|c. 1151-1152|
-|**Died**|? 1168|
-|**Titles**|Cityheir of Hearthstone|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Padres **|[[Toralin Roshone]]|
+|**Nacido en **|entorno a 1151-1152[1]|
+|**Fallecido **|? 1168[2][3]|
+|**Títulos **|Heredero consistor de Piedralar|
+|**Residencia **|[[Piedralar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*I'm cityheir. My duty is to lead—to see that jobs get done and that people are occupied in productive work. And as such, I give important tasks to idling darkeyes to make them useful.*”
-\-Rillir to Kaladin[1]
+>“*Soy heredero consistor. Mi deber es liderar..., ver que se hagan los trabajos y que la gente esté ocupada haciendo labores porductivas. Y como tal, le doy a los ojos oscuros ociosos tareas para que sean útiles. *”
+>\- Rillir a Kaladin[1]
 
+**Rillir Roshone** es un [[Alezi\|alezi]] [[Ojos claros\|ojos claros]] en [[Roshar]] y el hijo del brillante señor [[Toralin Roshone]].[1] Llega a [[Piedralar]] tras el exilio de su padre de [[Kholinar]] debido a un escándalo político. Corteja a [[Laral Wistiow]] antes de morir.[1]
 
-**Rillir Roshone** is a [[Lighteyed\|lighteyed]] [[Alethi\|Alethi]] on [[Roshar\|Roshar]] and the son of Brightlord [[Toralin Roshone\|Toralin Roshone]]. He comes to [[Hearthstone\|Hearthstone]] after his father's exile from [[Kholinar\|Kholinar]] due to a political scandal. He courts [[Laral Wistiow\|Laral Wistiow]] prior to his death.
+## Apariencia y personalidad
 
-## Contents
+Rillir es joven y apuesto, con ojos azules.[2] Habla con un inmaculado acento de ciudad.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Relationships. [[#Relationships]] 
+Rillir es arrogante y condescendiente. Es particularmente intolerante con los [[Ojos oscuros\|ojos oscuros]], y cree que su propósito es servirlo a él; a menudo los ignora, haciendo como si no estuviesen presentes, a no ser que quiera algo de ellos. Le parece que vivir en Piedralar es "provinciano" y aburrido, y que su alojamiento es deprimente. Le gusta salir a realizar cazas peligrosas con su padre, y cree que estas están entre los pocos beneficios de vivir en un área rural.[1]
 
-3. [[#Laral]] 
+## Historia
 
+Presumiblemente, Rillir se crió en [[Kholinar]], donde su padre [[Toralin Roshone\|Toralin]] era propietario de varias platerías. Toralin era un ojos claros menor, pero contaba con conexiones familiares que le permitieron ganarse el favor de [[Elhokar Kholin]] y [[Torol Sadeas]] hasta que se vio envuelto en un escándalo que terminó con la muerte de los abuelos de [[Moash]], Ana y Da.[4] A finales del 1166, Toralin fue exiliado a [[Hearthstone]] y se le concedió autoridad sobre la mansión del pueblo y las tierras de los alrededores.[4] Rillir pronto se unió a su padre allí. Sadeas le dio a [[Laral]] una dote puesto que Roshone obtuvo las tierras que antes pertenecían a su padre, el brillante señor [[Wistiow]]; para el año 1168 Laral y Rillir tenían en una relación y se encaminaban hacia un matrimonio que consolidaría la alianza política entre sus familias.[1]
 
-4 Notes. [[#Notes]] 
+Cuando [[Lirin]] y [[Kaladin]] fueron a la mansión de Roshone para cenar con él y discutir sobre las [[Esferas\|esferas]] que les había dejado Wistiow, Kaladin vio a Laral con Rillir en otra sala, contándole que tenía pensado llevarse a su padre a cazar para animarlo. Aunque era tan solo dos años mayor que Kaladin, Rillir lo trató como a un sirviente y mencionó que su creencia como ojos claros era que estaba en su derecho de que le sirvieran y de dictar a los ojos oscuros cómo servirle. Humilló a Kaladin hasta que Laral desvió su atención.[1]
 
+>“*Lo salvaría si puediera, te lo prometo. Pero no puedo.*”
+>\- Lirin a Roshone[2]
 
-## Appearance and Personality
-Rillir is young and handsome, with blue eyes. He speaks with a smooth city accent.
-Rillir is arrogant and condescending. He is particularly bigoted towards [[Darkeyes\|darkeyes]], believing that its their purpose to serve him; he often overlooks them as if they aren’t there unless he wants them to do something for him. He finds living in Hearthstone to be "provincial" and boring, and the accommodations to be dreary. He likes going on dangerous hunts with his father, and believes they are among the few benefits of living in a rural area.
+Rillir sufrió graves heridas durante la caza de un [[Espinablanca\|espinablanca]]. Tenía el abdomen atravesado por el colmillo del espinablanca, la parte inferior de su pierna derecha estaba rota y gravemente aplastada, y el lado derecho de su cara estaba destrozado, con gran parte de la piel despellejada. Los llevaron a él y a su padre a Lirin y Kaladin para que los operaran. Lirin consideró que Rillir no se podría recuperar y tomó la decisión de dejarlo morir en la mesa del quirófano, a pesar de las exigencias de Toralin para que siguiera tratándolo a él primero. Kaladin empleó [[Aturdeagua\|aturdeagua]] para calmar a Rillir mientras fallecía.[2]
 
-## History
-Rillir was presumably raised in [[Kholinar\|Kholinar]], where his father [[Toralin Roshone\|Toralin]] owned several silversmith shops. Toralin was a minor lighteyes, but he had family connections that gained him the favor of [[Elhokar Kholin\|Elhokar Kholin]] and [[Torol Sadeas\|Torol Sadeas]] until he became embroiled in a scandal that resulted in the death of [[Moash\|Moash's]] grandparents, Ana and Da. In late 1166, Toralin was exiled to [[Hearthstone\|Hearthstone]] and given authority over the local mansion and surrounding lands. Rillir soon joined him there. Sadeas provided [[Laral\|Laral]] with a dowry since Roshone was given the land that was previously held by her father, Brightlord [[Wistiow\|Wistiow]]; by 1168 Laral and Rillir were in a relationship and heading towards a marriage that would solidify the political alliance between their families.
-When [[Lirin\|Lirin]] and [[Kaladin\|Kaladin]] went to Roshone's manor to dine with him and discuss the [[Spheres\|spheres]] left to them by Wistiow, Kaladin saw Laral with Rillir in another room, telling her about how he intended to take his father out on a hunt to brighten his spirits. Although he was only about two years older than Kaladin, Rillir treated him like a serving boy and mentioned his beliefs that as a lighteyes, it was his place in life to be served and dictate to darkeyes how to serve him. He humiliated Kaladin until Laral redirected his attention.
+Toralin apenas sobrevivió de sus lesiones, aunque se volvió huraño y perdió gran parte de su peso mientras lamentaba la muerte de su hijo.[5][3] Le guardó rencor a Lirin por la muerte de Rillir, y envió a [[Tien]] con el [[Meridas Amaram\|ejército de Amaram]] como venganza.[5][6] Toralin acabó casándose con Laral puesto que no podía permitirse ignorar dicha oportunidad política.[5]
 
->“*I would save him if I could, I promise you. But I cannot.*”
-\-Lirin to Roshone[2]
+## Relaciones
 
-Rillir suffered grevious wounds during a [[Whitespine\|whitespine]] hunt. His abdomen was speared through with a whitespine tusk, his lower right leg was crushed and badly mangled, and the right side of his face was mauled, with most of the skin scraped off. He and his father were brought to Lirin and Kaladin for surgery. Lirin judged Rillir to be beyond recovery and made the decision to let him die on the surgery table, despite Toralin's demands that he continue treatment. Kaladin used [[Dazewater\|dazewater]] to put Rillir at peace as he died.
-Toralin narrowly survived his injuries, although he became reclusive and lost a great deal of weight while mourning his son. He held a grudge against Lirin due to Rillir's death, and sent [[Tien\|Tien]] into [[Meridas Amaram\|Amaram's army]] in revenge. Toralin went on to marry Laral himself since he could not afford to overlook the political opportunity.
-
-## Relationships
 ### Laral
->“*You're as provincial as my father sometimes, dear.*”
-\-Rillir to Laral[1]
 
+>“*A veces eres tan provinciana como mi padre, querida. *”
+>\- Rillir a Laral[1]
 
-Rillir began courting Laral upon his arrival in Hearthstone; this was presumably encouraged by his father and Torol Sadeas due to the political connections it would give to Roshone. She and Rillir seemed to get along fairly well, although Kaladin noticed a change in Laral's personality and bearing during her relationship with Rillir. She adopted Rillir's haughty attitude towards darkeyes, although she still maintained a modicum of empathy towards Kaladin. Laral seemed to genuinely care for Rillir; when he was grievously wounded by a whitespine, Laral was in hysterics, screaming at Kaladin and Lirin to treat him.
-
-
-
-https://coppermind.net/wiki/Rillir_Roshone
+Rillir empezó a cortejar a Laral en cuanto llegó a Piedralar; algo a lo que, presumiblemente, le animaron su padre y Torol Sadeas debido a las conexiones políticas que ganaría Roshone. Parecían llevarse bastante bien entre ellos, a pesar de que Kaladin notó un cambio en la personalidad y los modales de Laral durante su relación con Rillir. Acabó adoptando la actitud altiva de Rillir con los ojos oscuros, aunque siguió conservando un mínimo de empatía hacia Kaladin.[1] Laral parecía preocuparse realmente por Rillir; cuando este resultó gravemente herido por un espinablanca, Laral estaba fuera de sí, gritándoles a Kaladin y a Lirin para que lo trataran.[2]

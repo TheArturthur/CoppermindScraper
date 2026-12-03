@@ -1,36 +1,35 @@
-|**Dul**|
+---
+url: "https://es.coppermind.net/wiki/Dul"
+---
+|**Dul **||
 |-|-|
-|**Spouse**|[[Mazish\|Mazish]]|
-|**Profession**|[[Stormsetter\|Stormsetter]]|
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Cónyuge **|[[Mazish]]|
+|**Oficio **|Cautormenta|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Dul** is a [[Singer\|singer]] on [[Roshar\|Roshar]]. A former [[Parshman\|parshman]], he is a member of [[Venli\|Venli's]] group of singers that wishes to be free of the [[Fused\|Fused]].
+**Dul** es un [[Cantor\|cantor]] en [[Roshar]].[1] Fue [[Parshmenio\|parshmenio]] anteriormente. Es un miembro del grupo de cantores de [[Venli]] que desea liberarse de los [[Fusionado\|Fusionados]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Dul es un cantor hombren alto. Su piel es roja con pequeños toques de negro. En [[Forma de mediación\|forma de mediación]], tiene una cara abierta y un caparazón suave.[2]
 
+Dul es pragmático, leal y confiable.[3] También tiene sentido del humor.[2] Recogió algunos gestos humanos y costumbres de su tiempo como parshmenio,[1][2] pero aún habla y entona los antiguos [[Ritmo\|ritmos]].[4] Desea fervientemente escapar del dominio de los [[Fusionado\|Fusionados]], tanto que puede llevarlo a las lágrimas.[2]
 
-## Appearance and Personality
-Dul is a tall malen singer. His skin is red with small hints of black. In [[Mediationform\|mediationform]], he has an open face and smooth carapace.
-Dul is pragmatic, loyal, and trustworthy. He also has a sense of humor. He picked up a few human mannerisms and customs from his time as a parshman, but he still speaks and hums to the old [[Rhythm\|rhythms]]. He fervently wants to escape the rule of the [[Fused\|Fused]], so much so that it can bring him to tears.
+## Atributos y habilidades
 
-## Attributes and Abilities
-Dul is a common singer and is capable of bonding various [[Spren\|spren]] within his [[Gemheart\|gemheart]] to wear different forms. He wears the rarely seen mediationform, and it is implied that he uses other forms as well.
+Dul es un cantor común y es capaz de vincular varios [[Spren\|spren]] dentro de su [[Gema corazón\|gema corazón]] para llevar diferentes formas. Viste la forma de meditación, raramente vista, y se sugiere que usa otras formas también.[2]
 
-  with <<Mazish\|Mazish>>
-## History
-During the [[War of Reckoning\|War of Reckoning]], Dul served as a parshman in [[Alethkar\|Alethkar]] along with his mate, [[Mazish\|Mazish]]. He almost never spoke to his master. He once asked if he and Mazish could be married in the human tradition, as they followed certain Alethi customs; his request was angrily denied. After the coming of the [[Everstorm\|Everstorm]], Dul and Mazish's minds were awakened and they joined (or were conscripted into) [[Odium\|Odium's]] forces. However, they soon became some of the first singers recruited by Venli to join her resistance movement. The couple were able to get married after they were freed.
-Dul became a friend of Venli's and one of the most trusted members of her inner circle. He was able to gain the position of [[Stormsetter\|stormsetter]] for [[Leshwi\|Leshwi's]] [[High Chamber\|High Chamber]] in [[Kholinar\|Kholinar]]. He assisted Venli with her subterfuge and maintained some level of oversight of new recruits; he advised them on how to act around the Fused. He was present when [[Shumin\|Shumin]] became Leshwi's assistant stormsetter, and subsequently attended a meeting with her in Venli's quarters. He lightly admonished Shumin for being inadequately prepared for Leshwi's tests.
-Dul and Mazish were presumably part of Venli's team that left Kholinar for [[Urithiru\|Urithiru]] before the singers invaded the tower. In Urithiru, Dul continued to work with Venli to try and figure out a way to escape the Fused. Although he seemed nearly demoralized at times, he continued doing whatever Venli needed him to do. She was able to put him in charge of watching the fallen [[Knights Radiant\|Knights Radiant]] after [[Raboniel\|Raboniel's]] partial corruption of the tower's defenses. He continued to check in with Venli, and also hoarded supplies in anticipation of fleeing the Fused.
-Dul was among the team of fifteen singers that Venli planned to covertly evacuate to Kholinar before fleeing to the [[Shattered Plains\|Shattered Plains]]. After Leshwi's rebellion and the liberation of the tower, Dul presumably went to the Shattered Plains via [[Oathgate\|Oathgate]] with the rest of Venli's objectors, seeking to join the other [[Listener\|listeners]].
+![[attachments/250px-Dul_and_Mazish_by_Dragontrill.jpg|con <<Mazish\|Mazish>>]] 
 
+## Historia
 
+Durante la [[Guerra de la Venganza]], Dul sirvió como parshmenio en [[Alezkar]] junto a su pareja, [[Mazish]]. Casi nunca hablaba con su amo. Una vez preguntó si él y Mazish podrían casarse según la tradición humana, ya que seguían ciertas costumbres alezi; su solicitud fue rechazada con enojo. Tras la llegada de la [[Tormenta eterna\|tormenta eterna]], las mentes de Dul y Mazish despertaron y se unieron (o fueron reclutados) por las fuerzas de [[Odium]]. Sin embargo, pronto se convirtieron en algunos de los primeros cantores reclutados por Venli para unirse a su movimiento de resistencia.[2] La pareja pudo casarse después de ser liberada.[1]
 
-https://coppermind.net/wiki/Dul
+Dul se convirtió en amigo de Venli y uno de los miembros en quien más confiaba de su círculo íntimo. Fue capaz de ganar el puesto de cautormenta en la [[Alta Cámara]] de [[Leshwi]] en [[Kholinar]].[1] Ayudó a Venli con su engaño y mantuvo cierto nivel de supervisión sobre los nuevos reclutas; les aconsejaba sobre cómo comportarse ante los Fusionados.[1][2] Estuvo presente cuando [[Shumin]] se convirtió en la asistente cautormenta de Leshwi, y posteriormente asistió a una reunión con ella en los aposentos de Venli. Amonestó levemente a Shumin por no estar adecuadamente preparada para las pruebas de Leshwi.[1]
+
+Dul y Mazish presumiblemente fueron parte del equipo de Venli que dejó Kholinar para ir a [[Urithiru]] antes de que los cantores invadiesen la torre.[5] En Urithiru, Dul continuó trabajando con Venli para intentar encontrar una forma de escapar de los Fusionados. Aunque parecía casi desmoralizado a veces, continuó haciendo lo que Venli necesitaba que hiciese.[2] Ella pudo ponerlo a cargo de vigilar a los [[Caballeros Radiantes]] caídos después de la corrupción parcial de las defensas de la torre por parte de [[Rabeniel]]. Continuó comunicándose con Venli y también acumuló suministros en previsión de huir de los Fusionados.[4][6]
+
+Dul estaba entre el equipo de quince cantores que Venli planeaba evacuar discretamente a Kholinar antes de huir hacia las [[Llanuras Quebradas]].[3] Después de la rebelión de Leshwi y la liberación de la torre, Dul presumiblemente fue a las Llanuras Quebradas a través de la [[Puerta Jurada]] con el resto de los disidentes de Venli, buscando unirse a los demás [[Oyente\|oyentes]].[7]

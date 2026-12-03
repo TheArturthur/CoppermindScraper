@@ -1,68 +1,75 @@
-|**Vedenar**|
+---
+url: "https://es.coppermind.net/wiki/Vedenar"
+---
+|**Vedenar **||
 |-|-|
-||
-||
-|**Nation**|[[Jah Keved\|Jah Keved]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Vedenar_locator.png]]||
+|![[attachments/200px-Vedenar_city_map.jpg]]||
+|**Nación **|[[Jah Keved]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“* Vedenar, one of the great cities of the world, was now little more than a heap of rubble and ash.*”
-\- Taravangian[1]
+>“* Vedenar, una de las grandes ciudades del mundo, había quedado reducida a un montón de cenizas y escombros. *”
+>\- Taravangian[1]
 
+**Vedenar** es la capital de la ciudad de [[Jah Keved]] en [[Roshar]].[2]
 
-**Vedenar** is the capital city of [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]].
+## Etimología
 
-## Contents
+No está claro cómo obtuvo la ciudad su nombre exactamente, pero durante las [[Épocas Heráldicas]] se llamaba *ciudad Veden*.[3] Es probable que este nombre simplemente evolucionara hacia una forma diferente: Vedenar.
 
-1 Etymology. [[#Etymology]] 
-2 Geography and Layout. [[#Geography and Layout]] 
+## Geografía y distribución
 
-2. [[#Notable Locations]] 
+Vedenar se encuentra en el extremo sur de [[Jah Keved]], en los acantilados que dan al [[Mar de Tarat\|mar de Tarat]]. El sonido de las olas rompiendo contra la piedra se puede escuchar en toda la ciudad.[4] Al oeste de Vedenar fluye un río sin nombre que nace de los [[Picos Comecuernos]], mientras que al norte se encuentran los vastos campos que alimentan a su población.[5][4]  El antiguo centro de Vedenar tiene la forma de un hexágono, con sus calles principales formando un patrón simétrico de rotación que probablemente fue creado por la cimática.[2][6] Es probable que la ciudad haya crecido más allá de eso desde las [[Épocas Heráldicas]].
 
+Vedenar es conocida por su ambiente exuberante y sus numerosos e increíbles jardines. La mayor parte de la ciudad está repleta de vegetación, con plantas raras amontonadas allí donde hay espacio para que crezcan. Los jardines más magníficos se encuentran en vastas terrazas en forma de plato que sobresalen de la ciudad.[4]
 
-3 History. [[#History]] 
-4 Politics and Economy. [[#Politics and Economy]] 
+Desgraciadamente, tras la guerra civil veden, muchas franjas de la ciudad han sido destruidas.[1] Muchos edificios y terrazas-jardín han quedado reducidos a montones de escombros por el equipo de asedio, mientras que otros se han quemado hasta quedar reducidos a cenizas.[4] La destrucción es desigual, ya que muchos veden viven en casas que se conservan bien aunque los edificios vecinos estén arrasados. Incluso meses después de la conclusión de la guerra, el olor a humo aún persiste en el aire.[7]
 
-4. [[#Capital]] 
-4. [[#Economy and trade]] 
+### Lugares destacados
 
+La Puerta Jurada
+La antigua [[Puerta Jurada]] de [[Valhav]] se encuentra en Vedenar. Antes de la [[Verdadera Desolación]], la tarima albergaba uno de los jardines de la ciudad, pero la vegetación ha sido eliminada una vez reactivada la Puerta Jurada. Hay dos caminos encima de la puerta, una larga rampa y un conjunto de escaleras.[4]
 
-5 Notes. [[#Notes]] 
+El palacio real
+El Palacio Real fue en su día la sede del poder real en [[Jah Keved]]. Fue totalmente destruido durante la guerra civil, hasta el punto de que ahora apenas es reconocible.[4]
 
+Los muelles
+Los grandes muelles de la costa de la ciudad, protegidos por una enorme cresta natural, habían servido en el pasado como principal vía de acceso al mar para los lugareños. Aunque la cresta sigue en pie, los propios muelles fueron quemados por una de las facciones durante la guerra civil. Por ahora, sólo se puede acceder a la ciudad desde el mar mediante pequeñas embarcaciones que reman hasta la orilla.[1]
 
-## Etymology
-It is unclear how the city got its name exactly, but during the [[Heraldic Epochs\|Heraldic Epochs]] it was called *Veden city*. It is likely that this name simply evolved into a different form: Vedenar.
+Los refugios para tormentas
+La ciudad cuenta con numerosos refugios para tormentas que protegen a su población durante las [[Alta tormenta\|altas tormentas]]. En la actualidad, los soldados veden que han sobrevivido a la guerra se encuentran allí.[4]
 
-## Geography and Layout
-Vedenar lies on the southern edge of [[Jah Keved\|Jah Keved]], on the cliffs facing the [[Tarat Sea\|Tarat Sea]]. The sound of the waves crashing against the stone can be heard across the entire city. To the west of Vedenar flows an unnamed river stemming from the [[Horneater Peaks\|Horneater Peaks]], while to the north lay the vast fields that feed its populace. Vedenar's ancient center is laid out in the shape of a hexagon, with its main thoroughfares forming a rotationally symmetrical pattern that was likely created through [[Cymatics\|cymatics]]. It's likely that the city has grown beyond that since the [[Heraldic Epochs\|Heraldic Epochs]].
-Vedenar is known for its lush atmosphere and many amazing gardens. Most of the city is overgrown with greenery, with rare plants jumbled together wherever there's any space for them to grow. The most magnificent gardens sit atop vast, plate-like terraces that jut out above the city.
-Unfortunately, following the Veden civil war, swathes of the city have been destroyed. Many buildings and terrace gardens have been reduced to heaps of rubble by siege equipment, while others have burned down to cinders. The destruction is uneven -- many Veden live in houses that remain well-preserved even as the neighboring buildings lay razed to the ground. Even months after the war's conclusion, the smell of smoke still lingers in the air.
+Devotario de la Sinceridad
+El [[Vorinismo\|Devotario de la Sinceridad]] [[Vorinismo\|vorin]] se encuentra en algún lugar de la ciudad; sin embargo, no se sabe con exactitud dónde está ubicado.[8]
 
-### Notable Locations
+## Historia
 
+Vedenar es una de las [[Ciudades del Alba]], los asentamientos más antiguos de todo [[Roshar]].[2] En las [[Épocas Heráldicas]], se encontraba en el [[Reino Plateado]] de [[Valhav]] y, al tener una [[Puerta Jurada]], era presumiblemente su capital.[9]
 
+A finales de la [[Era de la Soledad]], Vedenar era conocida en todo el mundo como una de las mayores ciudades del planeta.[4] Sin embargo, el [[Diagrama (grupo)\|Diagrama]] buscaba desestabilizar el país para dar a [[Taravangian]] una oportunidad de hacerse con él.[10] Por esta razón, enviaron a [[Szeth]] a Vedenar para asesinar al rey [[Hanavanar]], a su hijo y a los altos príncipes, sumiendo a Jah Keved en una guerra civil.[11][12]
 
+Las fuerzas lideradas por el alto príncipe [[Valam]] se apoderaron de Vedenar.[13] Los demás altos príncipes le siguieron pronto, y la ciudad cayó en un asedio de meses que más tarde se denominó la Batalla de Vedenar.[1] TEl asedio fue excesivamente brutal, debido a que los soldados veden fueron empujados por [[La Emoción\|la Emoción]] al combate más allá de lo razonable. Muchas fuerzas continuaron luchando incluso después de sufrir más del cincuenta por ciento de pérdidas.[4] En una batalla, uno de los ejércitos empujó a otro desde los acantilados de la ciudad hasta la cresta que protegía el puerto de las altas tormentas.[1]
 
+La guerra civil terminó, y Valam salió victorioso. Sin embargo, estaba muy enfermo, y fue entonces cuando llegó Taravangian, trayendo suministros médicos y alimentos. Como tenía derecho al trono a través de su madre, Valam traspasó la corona a Taravangian antes de sellar su propia muerte, ordenando a su hijo bastardo, [[Redin]], que lo matara.[1]
 
-## History
-Vedenar is one of the [[Dawncity\|Dawncities]], the oldest settlements in all of [[Roshar\|Roshar]]. Back during the [[Heraldic Epochs\|Heraldic Epochs]], it lay in the [[Silver Kingdoms\|Silver Kingdom]] of [[Valhav\|Valhav]], and, having an [[Oathgate\|Oathgate]], was presumably its capital.
-In the late [[Era of Solitude\|Era of Solitude]], Vedenar was well-known worldwide as one of the greatest cities on the planet. However, the [[Diagram (group)\|Diagram]] sought to destabilize the country so as to give [[Taravangian\|Taravangian]] an opening to take it over. For this reason, they sent [[Szeth\|Szeth]] to Vedenar to assassinate king [[Hanavanar\|Hanavanar]], his son and the highprinces, plunging Jah Keved into civil war.
-The forces led by highprince [[Valam\|Valam]] took over Vedenar. The other highprinces soon followed after him, and the city fell into a months-long siege later termed the Battle of Vedenar. The siege was excessively brutal, owing to the Veden soldiers being pushed forward by the [[Thrill\|Thrill]] into combat past all reason. Many forces continued fighting even after suffering over fifty percent losses. In one battle, one of the armies pushed another off the city's cliffs and onto the ridge that protected the port from the highstorms.
-The civil war eventually wound down, with Valam emerging victorious. However, he was extremely ill, and it was at this time that Taravangian arrived, bringing medical supplies and food. As he had a claim to the throne through his mother, Valam passed the crown onto Taravangian before sealing his own death, ordering his bastard son, [[Redin\|Redin]], to kill him.
-After being crowned, Taravangian set out to improve the living conditions in Vedenar. The bodies of the fallen were collected and burned down in the fields outside the walls. The soldiers were folded under Taravangian's command and moved into the stormshelters within the city. After [[Dalinar\|Dalinar]] reached out to the king, [[Malata\|Malata]] opened the local [[Oathgate\|Oathgate]], reconnecting Vedenar with [[Urithiru\|Urithiru]]. Some of the [[Alethi\|Alethi]] troops were stationed there to aid in defending and rebuilding the city.
-It was while visiting Vedenar that Dalinar was pronounced a heretic and excommunicated from the [[Vorin\|Vorin]] church. Later, after it was revealed that rather than Vedenar, the [[Voidbringer\|Voidbringers]] sought to attack [[Thaylen City\|Thaylen City]], some of the Alethi battalions there were withdrawn, but a number remained in case of a surprise attack. It is likely that after Jah Keved joined Odium, Vedenar also switched sides, and that Voidbringer forces rule the city, if only in some small ways.
+Tras ser coronado, Taravangian se propuso mejorar las condiciones de vida en Vedenar. Los cuerpos de los caídos fueron recogidos y quemados en los campos fuera de las murallas.[7] Los soldados fueron replegados bajo el mando de Taravangian y trasladados a los refugios de tormentas dentro de la ciudad.[4] Después de que [[Dalinar]] se pusiera en contacto con el rey, [[Malata]] abrió la [[Puerta Jurada]] local, volviendo a conectar Vedenar con [[Urithiru]].[14] Algunas de las tropas [[Alezi\|alezi]] fueron estacionadas allí para ayudar a defender y reconstruir la ciudad.[15]
 
-## Politics and Economy
-### Capital
-Vedenar is the capital of [[Jah Keved\|Jah Keved]]. This means that large parts of the Veden government, as well as the monarch and their family, reside here. As the political center of Jah Keved, most of the highprinces spend their time in Vedenar rather than in their own lands. Various lesser nobles, such as [[Lin Davar\|Lin Davar]], also visit it quite often. [[Redin\|Redin]] works from there as an investigator for highprince Valam.
-Whoever controls Vedenar, controls Jah Keved -- it is for this reason that during the civil war, all the Veden highprinces brought their armies here. The Battle of Vedenar was the most bloody conflict of the civil war largely becase every faction knew the city's value.
-Vedenar was also the capital city of the [[Silver Kingdom\|Silver Kingdom]] of [[Valhav\|Valhav]]. This means that it was one of only ten cities to have an Oathgate. Even during this time, Vedenar was one of Roshar's most important cities.
+Fue durante su visita a Vedenar cuando Dalinar fue declarado hereje y excomulgado de la iglesia [[Vorin\|vorin]].[4] Más tarde, después de que se revelara que más que Vedenar, los [[Portadores del Vacío]] pretendían atacar [[Ciudad Thaylen]], algunos de los batallones alezi que se encontraban allí fueron retirados, pero algunos permanecieron en caso de un ataque por sorpresa.[16] Es probable que después de que Jah Keved se uniera a Odium, Vedenar también cambiara de bando, y que las fuerzas del Portador del Vacío gobiernen la ciudad, aunque sólo sea en algunos pequeños aspectos.
 
-### Economy and trade
-Vedenar is also very important economically, It is an important sea port connecting the country with other states along the shore. The city is also important as a transport hub. When active, its Oathgate allows it access to ten other locations across Roshar, including [[Urithiru\|Urithiru]]. Its large size and good connections make it a perfect place to disappear in.
+## Política y economía
 
+#### Capital
 
+Vedenar es la capital de [[Jah Keved]]. Esto significa que gran parte del gobierno veden, así como el monarca y su familia, residen aquí.[11] Como centro político de Jah Keved, la mayoría de los altos príncipes pasan más tiempo en Vedenar que en sus propias tierras.[17] Varios nobles menores, como [[Lin Davar]], también la visitan con bastante frecuencia.[18] [[Redin]] trabaja desde allí como investigador del alto príncipe Valam.[19]
 
-https://coppermind.net/wiki/Vedenar
+Quien controla Vedenar, controla Jah Keved; por eso, durante la guerra civil, todos los altos príncipes veden trajeron aquí a sus ejércitos. La batalla de Vedenar fue el conflicto más sangriento de la guerra civil, en gran parte porque todas las facciones conocían el valor de la ciudad.[1]
+
+Vedenar era también la capital del [[Reino Plateado]] de [[Valhav]]. Esto significa que era una de las diez únicas ciudades que tenían una Puerta Jurada.[14] Incluso durante esta época, Vedenar era una de las ciudades más importantes de Roshar.[20]
+
+#### Economía y comercio
+
+Vedenar también es muy importante económicamente. Es un importante puerto marítimo que conecta el país con otros estados de la costa.[21] La ciudad también es importante como centro de transporte. Cuando está activa, su Puerta Jurada le permite acceder a otros diez lugares de Roshar, incluido [[Urithiru]].[14] Su gran tamaño y buenas conexiones la convierten en un lugar perfecto para desaparecer.[22]

@@ -1,10 +1,9 @@
-|**Berqq**|
+---
+url: "https://es.coppermind.net/wiki/Berqq"
+---
+|**Berqq **||
 |-|-|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Berqq** is a town on [[Roshar\|Roshar]] that is on the eastern edge of the part of the border of [[Azir\|Azir]] and [[Yulay\|Yulay]] that is not mountainous. It is east of [[Benru\|Benru]]. It is unclear if Berqq is under Azir's or Yulay's jurisdiction.
-
-
-
-https://coppermind.net/wiki/Berqq
+**Berqq** es una ciudad en [[Roshar]] que está en el límite oriental de parte de la frontera [[Azir]] y [[Yulay]] que no es montañosa. Está al este de [[Benru]]. No está claro si Berqq está bajo la jurisdicción de Azir o de Yulay.[1]

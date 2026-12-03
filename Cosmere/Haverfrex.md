@@ -1,13 +1,13 @@
-|**Haverfrex**|
+---
+url: "https://es.coppermind.net/wiki/Haverfrex"
+---
+|**Haverfrex **||
 |-|-|
-|**Dominance**|[[Central Dominance\|Central Dominance]]|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Dominio **|[[Dominio Central]]🐱︎|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Haverfrex** was a city and location of one of the [[Lord Ruler\|Lord Ruler's]] main canneries. It likely supplied one of the Lord Ruler's storage caches.
-It was held by [[Ashweather Cett\|Ashweather Cett]] during the [[Siege of Luthadel\|siege of Luthadel]], giving him the advantage of easy supply along [[Luth-Davn Canal\|Luth-Davn Canal]] which ran between the cities.
+**Haverfrex** era una ciudad y el emplazamiento de una de las principales fábricas de conserva del [[Lord Legislador\|lord Legislador]].[1] Probablemente abastecía una de sus cavernas de suministros.[2]
 
-
-
-https://coppermind.net/wiki/Haverfrex
+Estuvo bajo el control de [[Ashweather Cett]] durante el [[Asedio de Luthadel\|asedio de Luthadel]], lo que le confería la ventaja de poder conseguir provisiones fácilmente a lo largo del [[Canal de Luth-Davn\|canal de Luth-Davn]] que fluía entre ambas ciudades.[3]

@@ -1,13 +1,12 @@
-|**Varikev**|
+---
+url: "https://es.coppermind.net/wiki/Varikev"
+---
+|**Varikev **||
 |-|-|
-||
-|**Princedom**|[[Roion princedom\|Roion princedom]]|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Varikev_locator.png]]||
+|**Principado **|[[Principado Roion]]🐱︎|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Varikev** is a city in northern [[Alethkar\|Alethkar]] in [[Roion princedom\|Roion princedom]]. It lies along [[Hoel Bay\|Hoel Bay]].
-
-
-
-https://coppermind.net/wiki/Varikev
+**Varikev** es una ciudad del norte de [[Alezkar]] en el [[Principado Roion\|principado Roion]].[1] Se encuentra a orillas de la [[Bahía de Hoel]].

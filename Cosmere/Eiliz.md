@@ -1,16 +1,16 @@
-|**Eiliz**|
+---
+url: "https://es.coppermind.net/wiki/Eiliz"
+---
+|**Eiliz **||
 |-|-|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“* Eleven years of war, and nine out of ten people I once ruled are dead. Do we even have kingdoms to lead any longer?*”
-\- Nohadon to Dalinar[1]
+>“* Once años de guerra, y nueve de cada diez personas a quienes una vez goberné han muerto. ¿Tenemos ya reinos que dirigir? *”
+>\- Nohadon a Dalinar[1]
 
+**Eiliz** fue un reino en [[Roshar]] durante las [[Desolación\|Desolaciones]] de las [[Épocas Heráldicas]].[1]
 
-**Eiliz** was a kingdom on [[Roshar\|Roshar]] during the [[Desolation\|Desolations]] of the [[Heraldic Epochs\|Heraldic Epochs]].
-In one of Highprince [[Dalinar Kholin\|Dalinar Kholin's]] [[Dalinar's visions\|visions]], King [[Nohadon\|Nohadon]] spoke of Eiliz to Dalinar, who had taken the appearance of [[Karm\|Karm]]. Nohadon believed that Eiliz, like [[Tarma\|Tarma]], would likely not survive the aftermath of the Desolation as too many of its people had perished.
-Eiliz was not well known by the [[Era of Solitude\|Era of Solitude]]; Dalinar had never heard of the place.
+En una de las [[Visiones de Dalinar\|visiones]] del alto príncipe [[Dalinar Kholin]] [[Dalinar's visions\|visions]], el rey [[Nohadon]] habló sobre Eiliz a Dalinar, que había tomado la apariencia de [[Karm]]. Nohadon creía que Eiliz, como [[Tarma]], probablemente no sobreviviría a las secuelas de la Desolación ya que muchos de su pueblo habían perecido.[1]
 
-
-
-https://coppermind.net/wiki/Eiliz
+Eiliz no era muy conocido en la [[Era de la Soledad]]; Dalinar nunca había oído hablar del lugar.[1]

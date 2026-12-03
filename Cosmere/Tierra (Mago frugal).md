@@ -1,31 +1,33 @@
-|**Tierra (Mago frugal)**|
+---
+url: "https://es.coppermind.net/wiki/Tierra_(Mago_frugal)"
+---
+|**Tierra (Mago frugal) **||
 |-|-|
-|**Universo**||
+|**Universo **|[[Multiverso del Mago Frugal]]|
 
-> [!warning] ¡Esta página o sección contiene spoilers de *[[La gu%C3%ADa del mago frugal para sobrevivir en la Inglaterra del medievo\|La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!Esta información destripa elementos de la trama.  Ándese con ojo si no ha leido este libro.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[La gu%C3%ADa del mago frugal para sobrevivir en la Inglaterra del medievo\|La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+En *[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]* aparecen dos versiones de la Tierra. Una es una Tierra del futuro, el hogar original del protagonista: [[John West]]. La historia en sí se desarrolla en una Tierra medieval alternativa.
 
-Two versions of Earth appear in **. One is a future , the original home of the main character [[John West\|John West]]. The story itself takes place on an alternate medieval Earth.
-Peoples and lands of the medieval Earth include:
+Los pueblos y las tierras de la Tierra medieval incluyen:
 
+- [[Weswaranos]]
 
-[[Waelish\|Waelish]]
+- [[Waelish]]
 
+- [[Hordaleses]]
 
-[[Geats\|Geats]]
-[[Norweg\|Norweg]]
-[[Dansic\|Dansic]]
+- [[Eriuianos]]
 
+- [[Geats]]
 
+- [[Norweg]]
 
-## Notes
-Este artículo es muy corto. Por favor, ayuda a The Coppermind .
-|**[[La gu%C3%ADa del mago frugal para sobrevivir en la Inglaterra del medievo\|La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]**|
-|-|-|
-|**Personajes**|[[Runian\|Runian]] · [[Sefawynn\|Sefawynn]] · [[Ealstan\|Ealstan]] · [[Ulric Stromfin\|Ulric Stromfin]] · [[Quinn Jericho\|Quinn Jericho]] · [[Ryan Chu\|Ryan Chu]] · [[Logna\|Logna]]|
-|**Lugares**|[[Stenford\|Stenford]] · [[Wellbury\|Wellbury]] · [[Maelport\|Maelport]]|
+- [[Dansic]]
 
+- [[Hunas]]
 
+- Roma
 
-https://es.coppermind.net/wiki/Tierra_(Mago_frugal)
+- Persia

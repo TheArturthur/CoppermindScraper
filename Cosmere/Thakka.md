@@ -1,40 +1,32 @@
-|**Thakka**|
+---
+url: "https://es.coppermind.net/wiki/Thakka"
+---
+|**Thakka **||
 |-|-|
-|**Died**|[[Rathalas\|Rathalas]] 1141|
-|**Abilities**|Swordfighting|
-|**Titles**|Captain of [[Dalinar\|Dalinar's]] elites|
-|**Profession**|Soldier|
-|**Groups**|[[Dalinar's elites\|Dalinar's elites]], Kholin army|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|En [[Rathalas]], año 1141[1]|
+|**Capacidades **|Espadachín|
+|**Títulos **|Capitán de las élites de [[Dalinar]]|
+|**Oficio **|Soldado|
+|**Grupo **|[[Élites de Dalinar]]🐱︎, Ejército de Kholin|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Thakka** was the captain of [[Dalinar Kholin\|Dalinar Kholin's]] elite soldiers on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]]. He participated in many of the early battles of the Alethi Unification War before being killed in an assassination attempt against Dalinar at the Rift.
+**Thakka** era el capitán de los soldados de élite de [[Dalinar Kholin]] en [[Roshar]] durante la [[Era de la Soledad]].[2] Participó en muchas de las primeras batallas de la guerra de unificación alezi[2] antes de fallecer en un intento de asesinato contra Dalinar en la Grieta.[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+No se sabe nada acerca de la apariencia de Thakka.
 
-2. [[#Alethi Unification War]] 
-2. [[#Conquest of the Rift and Death]] 
+Thakka es extremadamente leal a Dalinar, visto que está dispuesto a ponerse en frente de su brillante señor para salvarle la vida.[2] Sin embargo, no muestra compasión en asuntos bélicos, ya que no le desagrada el saqueo o tomar como rehenes a las familias de soldados y disidentes para garantizar su lealtad. También aprecia a los guerreros hábiles, como Teleb y su talento con el arco.
 
+## Historia
 
-3 Notes. [[#Notes]] 
+### Guerra de unificación alezi
 
+En algún momento de su vida, Thakka se unió al ejército Kholin, donde demostró ser un guerrero consumado, llegando a convertirse en el capitán de las élites de Dalinar.[2] Acompañó a Dalinar durante la guerra de unificación alezi. Thakka y las élites acompañaron a Dalinar en una incursión a una de las capitales de otro alto príncipe. Después de que Dalinar y sus élites eliminaran la resistencia enemiga y mataran al alto señor [[Yezriar]], Dalinar le ordenó a Thakka que evitara que los soldados saquearan y que en cambio asaltaran los edificios y apresaran a las familias de los soldados para instarlos a que depusieran las armas. En ese momento, Dalinar recibió un flechazo de [[Teleb]] en un intento de asesinato. Thakka intentó escudar a Dalinar con su propio cuerpo, pero Dalinar le empujó, ya que quería ver quién había logrado dispararle. Ambos subieron a la cima cercana desde la que Teleb había estado disparando. Thakka habló con Teleb junto con Dalinar, y expresaron su sorpresa por que hubiera podido disparar desde más de trescientos metros. Cuando Dalinar le ordenó a Teleb que repitiera el disparo, Thakka desenvainó su espada, dispuesto a matar a Teleb en caso de que el hombre intentara herir a Dalinar otra vez. Thakka le dijo a Teleb que Dalinar había matado a Yezriar, y después de que Teleb aceptara unirse a las élites de Dalinar, Thakka encontró a la familia de Teleb para que pudieran asegurarse de que Teleb se mantendría leal.
 
-## Appearance and Personality
-Nothing is known of Thakka's appearance.
-Thakka himself is very loyal to Dalinar, willing to throw himself in front of his brightlord to save his life. He is unsympathetic matters of war though, expressing no distaste for looting or gathering up the families of soldiers and dissenters to ensure loyalty. He also has an appreciation for skilled warriors, such as Teleb's talent with the bow.
+### Conquista de la Grieta y muerte
 
-## History
-### Alethi Unification War
-At some point in his life, Thakka joined the Kholin army where he proved himself an accomplished warrior, rising to became the captain of Dalinar's elites. He accompanied Dalinar during the Alethi Unification War. Thakka and the elites accompanied Dalinar as he raided one the other highprince's capitals. After Dalinar and his elites broke the enemy resistance and killed Highlord [[Yezriar\|Yezriar]], Thakka was ordered by Dalinar to prevent the soldiers from looting and instead raid the buildings and round up the families of the soldiers to encourage them to lay down arms. In that moment, Dalinar was shot by [[Teleb\|Teleb]] in an assassination attempt. Thakka attempted to shield Dalinar with his body, but he was shoved aside by Dalinar, who wanted to see who had managed to shoot him. He rode with Dalinar up to the nearby ridge Teleb had been shooting from. Thakka spoke to Teleb with Dalinar, expressing surprise that he had fired from almost four hundred yards. When Dalinar ordered Teleb to reproduce his shot, Thakka drew his sword, prepared to kill Teleb if the man attempted to hurt Dalinar again. Thakka told Teleb that Dalinar had killed Yezriar, and after Teleb agreed to join Dalinar's elites Thakka found Teleb's family so that they could be certain that Teleb would remain loyal.
-
-### Conquest of the Rift and Death
-When the Kholin armies faced those of Highprince [[Tanalan\|Tanalan]] at [[Rathalas\|Rathalas]], Thakka was present for the battle. After Dalinar and the other Shardbearers broke through the city walls, Thakka and several of Dalinar's other elites accompanied Dalinar to a viewing platform that looked down upon the Rift. Unbeknownst to the them, the platform had been rigged by the Rifters to collapse. When they triggered the trap, Thakka fell into the Rift along with Dalinar and several other elites and was killed.
-
-
-
-https://coppermind.net/wiki/Thakka
+Cuando los ejércitos de los Kholin se enfrentaron a los del alto príncipe [[Tanalan]] en [[Rathalas]], Thakka estuvo presente durante la batalla.[1] Después de que Dalinar y los otros portadores de esquirlada atravesaran los muros de la ciudad, Thakka y varios miembros de las élites acompañaron a Dalinar a una plataforma de observación desde la que se podía contemplar la Grieta. Sin ellos saberlo, los grietanos habían manipulado la plataforma para que colapsara. Cuando activaron la trampa, Thakka se cayó a la Grieta junto con Dalinar y muchos otros miembros de las élites y falleció.

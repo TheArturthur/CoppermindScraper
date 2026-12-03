@@ -1,29 +1,20 @@
-|**Zawfix**|
+---
+url: "https://es.coppermind.net/wiki/Zawfix"
+---
+|**Zawfix **||
 |-|-|
-|**Nation**|[[Azir\|Azir]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Azir]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Zawfix** is a city in northeastern [[Azir\|Azir]] on [[Roshar\|Roshar]]. It lies at the foot of a mountain range between Azir and [[Yulay\|Yulay]].
+**Zawfix** es una ciudad en el noreste de [[Azir]], en [[Roshar]].[1] Se encuentra al pie de una cadena montañosa entre Azir y [[Yulay]].[2]
 
-## Contents
+## Historia
 
-1 History. [[#History]] 
-2 Culture. [[#Culture]] 
+Se dice que cuando el [[Hacedor de Soles]] invadió Azir en el siglo VII del calendario [[Vorin\|vorin]], asesinó al diez por ciento de la población, y que las [[Alta tormenta\|altas tormentas]] amontonaron huesos tan altos como edificios en Zawfix. [[Yanagawn]] se lo recordó a [[Dalinar Kholin]] cuando hablaron de la posibilidad de una [[Coalición de monarcas\|coalición]] en una de las visiones de [[Dalinar]].[3]
 
-2. [[#Architecture]] 
+## Cultura
 
+### Arquitectura
 
-3 Notes. [[#Notes]] 
-
-
-## History
-It was said that when the [[Sunmaker\|Sunmaker]] invaded Azir in the seventh century in the [[Vorin\|Vorin]] calendar, he murdered ten percent of the population, and that [[Highstorm\|highstorms]] piled bones as high as buildings in Zawfix. [[Yanagawn\|Yanagawn]] reminded [[Dalinar Kholin\|Dalinar Kholin]] of this when they spoke about the possibility of a [[Coalition of monarchs\|coalition]] in one of [[Dalinar's visions\|Dalinar's visions]].
-
-## Culture
-### Architecture
-Zawfix has shanties built inside of old mines to protect them from highstorms. When [[Lift\|Lift]] encounters shanties in [[Yeddaw\|Yeddaw]], she recalls seeing them in Zawfix.
-
-
-
-https://coppermind.net/wiki/Zawfix
+En Zawfix, se construyen chozas dentro de antiguas minas para protegerlas de las altas tormentas. Cuando [[Lift]] encuentra chozas en [[Yeddaw]], recuerda haberlas visto en Zawfix.[4]

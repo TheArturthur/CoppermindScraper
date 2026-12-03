@@ -1,14 +1,15 @@
-|**Akak**|
+---
+url: "https://es.coppermind.net/wiki/Akak"
+---
+|**Akak **||
 |-|-|
-|**Type**|Island|
-|**Region**|[[Reshi Isles\|Reshi Isles]] |
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Isla|
+|**Región **|[[Islas Reshi]] ([[Alezkar]])|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Akak** is one of the [[Reshi Isles\|Reshi Isles]], located just to the north of [[Alethkar\|Alethkar]].
-[[Dalinar Kholin\|Dalinar]], as general, fought and destroyed the Akak Reshi, some time around the year 1155, and claimed the island for Alethkar.
-The [[Zatalef\|zatalef]] is a  that lives at least in Akak, and perhaps in other Reshi Isles.
+**Akak** es una de las [[Islas Reshi]], localizadas justo al norte de [[Alezkar]].[1]
 
+[[Dalinar]], como general, luchó y destruyó a los Reshi de Akak,[2] en algún momento alrededor del año 1155, y reclamó la isla para Alezkar.[3]
 
-
-https://coppermind.net/wiki/Akak
+El [[Zatalef\|zatalef]] es un cefalópodo que vive al menos en Akak, y quizas en otras de las Islas Reshi.[4]

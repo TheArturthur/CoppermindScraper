@@ -1,49 +1,47 @@
-|**Colot**|
+---
+url: "https://es.coppermind.net/wiki/Colot"
+---
+|**Colot **||
 |-|-|
-|**Abilities**|[[/wiki/Knights Radiant#Squires]] for [[Order of Windrunners\|Order of Windrunners]] |
-|**Profession**|Army Captain, archer|
-|**Groups**|[[Bridge Four\|Bridge Four]], Kholin army, [[Cobalt Guard\|Cobalt Guard]], [[Unoathed\|Unoathed]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Caballeros Radiantes\|Escudero Radiante]] de la [[Order of Windrunners]] (anteriormente)|
+|**Oficio **|Capitán del ejército, arquero|
+|**Grupo **|[[Puente Cuatro]]🐱︎, Ejército de Kholin, [[Guardia de Cobalto]]🐱︎, [[Injuramentados]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Colot** is a Captain of the Fifth Battalion of the [[House Kholin\|Kholin]] army on [[Roshar\|Roshar]].
+**Colot** es un capitán del Quinto Batallón del ejército [[Casa Kholin\|Kholin]] en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+Colot es un [[Ojos claros\|ojos claros]] larguirucho, con mechones rojos en el pelo.[1][2]
 
-2. [[#Kholin army]] 
-2. [[#Radiant squire]] 
-2. [[#Battle of Azimir]] 
+[[Cikatriz]] se refiere a él como un «buen hombre».[3] Cree que su condición de ojos claros puede ser un obstáculo.[2]
 
+## Historia
 
-3 Notes. [[#Notes]] 
+### Ejército Kholin
 
+Colot era un arquero en el ejército Kholin en un batallón con varios arqueros; era el capitán, también comandando algunos exploradores, escribas y hombres de los puentes.[1]
 
-## Appearance and Personality
-Colot is [[Lighteyes\|lighteyed]] and lanky, with streaks of red in his hair.
-He is referred to as a "good man" by [[Skar\|Skar]]. He believes his status as a lighteyes can be a hindrance.
+Era buen amigo del capitán [[Tallan]] de la Octava Compañía, que actuó como fuerza de vigilancia del Quinto Batallón en la [[Batalla de Narak]]. Tras la batalla, presentó voluntario a su batallón para ayudar al [[Puente Cuatro]] a explorar [[Urithiru]]. Llegó a la escena con refuerzos justo antes de la muerte de [[Vedekar Perel]]; [[Dalinar]] le pidió ayudarle a asegurar el perímetro e informar a [[Elhokar]] y [[Sebarial]] de la muerte.[1]
 
-## History
-### Kholin army
-Colot was an archer in the Kholin army in a battalion with a number of archers; he was a captain, also commanding some scouts, scribes, and bridgemen.
-He was good friends with Captain [[Tallan\|Tallan]] of the Eighth Company, which acted as the Fifth Battalion's policing force during the [[Battle of Narak\|Battle of Narak]]. After the battle, he volunteered his battalion to help [[Bridge Four\|Bridge Four]] scout [[Urithiru\|Urithiru]]. He arrived on the scene with reinforcements just after the death of [[Vedekar Perel\|Vedekar Perel]]; [[Dalinar\|Dalinar]] asked him to help secure the perimeter and to notify [[Elhokar\|Elhokar]] and [[Sebarial\|Sebarial]] of the death.
+### Escudero Radiante
 
-### Radiant squire
-Colot was among a group of potential [[Knights Radiant\|Knights Radiant]] squires that [[General Khal\|General Khal]] sent to [[Kaladin\|Kaladin]]. Kaladin was hesitant to recruit lighteyes, but [[Skar\|Skar]] vouched for Colot and pointed out that [[Renarin\|Renarin]] was also lighteyed. Colot and the other lighteyed recruits submitted to orders during the tryout without complaint, causing Skar to reflect on Kaladin's and [[Teft\|Teft's]] prejudiced perception of lighteyes.
-[[Rlain\|Rlain]] later saw Colot and nine other new recruits to Bridge Four training with [[Peet\|Peet]] after gaining the ability to breathe in [[Stormlight\|Stormlight]]. Colot was the only lighteyed squire in the group, and remained one of only a few members of Bridge Four who were originally lighteyed.
-After becoming a squire, Colot's name was known to [[Shallan\|Shallan]]. While disguised as a messenger from the [[Shattered Plains\|Shattered Plains]], she invoked his name to seem more authentic during her attempt to deliver a letter from Elhokar to [[Aesudan\|Aesudan]].
-When the group of [[Honorspren\|honorspren]] that followed Sylphrena's example and left to search for a radiant to bond, before the delegation to [[Lasting Integrity\|Lasting Integrity]], they reject Colot.  He speculates his rejection was due to his status as a lighteyes when the honorspren wanted someone darkeyed to be more like Kaladin though he admits he doesn't know the reason.
+Colot estaba entre el grupo de potenciales escuderos de [[Caballeros Radiantes]] que el [[General Khal]] envió a [[Kaladin]]. Kaladin era reacio a recluta ojos claros, but pero [[Cikatriz]] rompió una lanza a favor de Colot y señaló que [[Renarin]] también era ojos claros. Colot y los otros ojos claros se sometieron a las órdenes durante las pruebas sin quejas, haciéndo que Cikatriz reflexionara sobre la percepción prejuiciosa de Kaladin y [[Teft]] sobre los ojos claros.[3]
 
-### Battle of Azimir
-After Adolin sees that Colot has decided not to remain a Windrunner squire, he takes him to the [[Battle of Azimir\|Battle of Azimir]]. Adolin cites Colot's military knowledge as a reason for handpicking him. Colot acts as Adolin's second in command during the battle, reporting to him directly.
-In the fight to take back Azimir, Colot became one of the original ten [[Unoathed\|Unoathed]], summoning Shardplate and a Shardblade from deadeyes brought by [[Maya\|Maya]] and taking back the Azimir throne room from the singer army, winning the country back as the sole country not covered by the [[Everstorm\|Everstorm]] during the [[True Desolation\|True Desolation]], besides Urithiru.
+[[Rlain]] más tarde vio a Colot y nueve otros nuevos reclutas del Puente Cuatro entrenar con [[Peet]] tras ganar la habilidad de absorber [[Luz tormentosa\|luz tormentosa]]. Colot era el único escudero ojos claros del grupo, y siguió siendo uno de los únicos miembros del Puente Cuatro que era originalmente ojos claros.[3]
 
+Tras convertirse en escudero, el nombre de Colot fue conocido por [[Shallan]]. Mientras se disfrazaba como mensajera en las [[Llanuras Quebradas]], usó su nombre para hacer más creíble su intento de entregar una carta de Elhokar a [[Aesudan]].[4]
 
+Cuando el nuevo grupo de [[Honorspren\|honorspren]] reclutados de [[Integridad Duradera]] regresó a la torre, rechazaron a Colot. Él argumenta que eso se debe a su condición de ojos claros, afirmando que los honorspren probablemente querían ojos oscuros como Kaladin. Piensa que es un fracaso por ello, afirmando que a nadie le importan los problemas de los ojos claros.[2]
 
-https://coppermind.net/wiki/Colot
+### Batalla de Azimir
+
+Después de que Adolin vea que Colot ha decidido no seguir siendo escudero de los Corredores del Viento, lo lleva a la [[Batalla de Azimir\|batalla de Azimir]]. Adolin cita los conocimientos militares de Colot como motivo para elegirlo. Colot actúa como segundo al mando de Adolin durante la batalla, informándole directamente.
+
+En la lucha por recuperar Azimir, Colot se convirtió en uno de los diez [[Injuramentados]] originales, invocando una armadura esquirlada y una hoja esquirlada de los ojomuertos traídos por [[Maya]] y recuperando la sala del trono de Azimir del ejército de los Fusionados, recuperando el país como el único país no cubierto por la [[Tormenta eterna\|tormenta eterna]] durante la [[Verdadera Desolación]], además de Urithiru.[5][6]

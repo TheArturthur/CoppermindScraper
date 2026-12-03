@@ -1,16 +1,15 @@
-|**Marks (Roshar)**|
+---
+url: "https://es.coppermind.net/wiki/Marks_(Roshar)"
+---
+|**Marks (Roshar) **||
 |-|-|
-|**Profession**|Soldier|
-|**Groups**|[[Cobalt Guard\|Cobalt Guard]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Soldado|
+|**Grupo **|[[Guardia de Cobalto]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-This page is about the Cobalt Guard member on Roshar. For the police officer possessed by [[Phi\|Phi]] in **[[Dreamer\|Dreamer]]**, see [[Marks (Dreamer)\|Marks (Dreamer)]].
-**Marks** is a lighteyed [[Alethi\|Alethi]] on [[Roshar\|Roshar]] and a member of the [[Cobalt Guard\|Cobalt Guard]].
-He, along with [[Tibon\|Tibon]], guarded [[Adolin\|Adolin]] during his date with [[Janala\|Janala]], and waited with [[Falksi\|Falksi]] outside the tent of the leatherworkers [[Yis\|Yis]] and [[Avaran\|Avaran]].
+**Marks** es un ojos claros [[Alezi\|alezi]] en [[Roshar]] y miembro de la [[Guardia de Cobalto]].[1]
 
-
-
-https://coppermind.net/wiki/Marks_(Roshar)
+Junto con [[Tibon]], vigiló a [[Adolin]] durante su cita con [[Janala]], y esperó con [[Falksi]] ante la tienda de los curtidores [[Yis]] y [[Avaran]].[1]

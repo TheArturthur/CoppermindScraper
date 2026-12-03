@@ -1,12 +1,12 @@
-|**Madion Ways**|
+---
+url: "https://es.coppermind.net/wiki/Madion_Ways"
+---
+|**Madion Ways **||
 |-|-|
-|**City**|[[Elendel\|Elendel]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Ciudad **|[[Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Madion Ways** is the richest area in the First Octant of [[Elendel\|Elendel]]. [[House Tekiel\|House Tekiel]] owned much of the land there.
-[[Wayne\|Wayne]] once imitated an accent from Madion Ways to escape from a guard, when he tried to get information on the [[Breaknaught\|Breaknaught]].
+**Madion Ways** es la zona más rica del Primer Octante de [[Elendel]]. La [[Casa Tekiel]] tiene en propiedad gran parte de sus terrenos.[1]
 
-
-
-https://coppermind.net/wiki/Madion_Ways
+[[Wayne]] imitó una vez el acento de Madion Ways para escapar de un guardia, cuando intentó conseguir información sobre el [[Inexpugnable]].[1]

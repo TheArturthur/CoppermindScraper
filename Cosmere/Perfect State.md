@@ -1,41 +1,47 @@
-|***Perfect State***|
+---
+url: "https://es.coppermind.net/wiki/Perfect_State"
+---
+|***Perfect State* **||
 |-|-|
-||
-|**Setting**|*Standalone*|
-|**Released**|March 31, 2015|
-|**Publisher**||
-|**Word Count**|17,348|
+|![[attachments/200px-Perfect_State_Cover_Art.jpg]]||
+|**Localización **|*Independiente*|
+|**Fecha original **|31 de marzo de 2015|
+|**Editorial **|Dragonsteel Entertainment|
+|**Número de Palabras **|17,348|
 
-***Perfect State*** is a non-[[Cosmere\|cosmere]] novella by [[Brandon Sanderson\|Brandon Sanderson]]. Its excerpt can be found on 
+***Perfect State***[NdT 1] es una novela corta no [[Cosmere]] escrita por [[Brandon Sanderson]].[1][2] Se puede leer un extracto de la misma en la página web de Brandon.
 
-## Contents
+## Sinopsis
 
-1 Synopsis. [[#Synopsis]] 
-2 Summary. [[#Summary]] 
-3 Main Characters. [[#Main Characters]] 
-4 Development. [[#Development]] 
-5 Cover Gallery. [[#Cover Gallery]] 
-6 Awards. [[#Awards]] 
-7 Notes. [[#Notes]] 
+El Dios-Emperador **Kairominas** es el señor de todo cuanto contemplan sus ojos. Ha derrotado a todos sus adversarios, unificado el mundo entero bajo su gobierno y dominado las artes arcanas. Pasa el tiempo combatiendo a su némesis, quien persiste en su intento de invadir el mundo de Kai. Salvo hoy. Hoy, Kai tiene que asistir a una cita.
 
+Pero hay fuerzas que han conspirado para solicitar que él se encuentre con su igual, una mujer procedente de otro mundo que ha logrado tanto como Kai. ¿Qué sucede cuando se obliga al hombre más importante en el mundo a cenar junto a la mujer más importante del mundo?
 
-## Synopsis
-God-Emperor Kairominas is lord of all he surveys. He has defeated all foes, has united the entire world beneath his rule, and has mastered the arcane arts. He spends his time sparring with his nemesis, who keeps trying to invade Kai's world.
-Except for today. Today, Kai has to go on a date.
-Forces have conspired to require him to meet with his equal—a woman from another world who has achieved just as much as he has. What happens when the most important man in the world is forced to have dinner with the most important woman in the world?
+## Resumen
 
-## Summary
-For a chapter by chapter summary, see [[Perfect State/Summary\|/Summary]].
-## Main Characters
+## Personajes principales
 
-## Development
-Brandon wrote the original draft of *Perfect State* in the summer of 2011. It went through his writing group during the late fall of 2012. Brandon then sat on it because there was something wrong with it but he could not tell what it was. In December 2014 he revisited the story, revising it and expanding it over the course of a week.
-*Perfect State* has been bundled together with *[[Shadows for Silence in the Forests of Hell\|Shadows for Silence in the Forests of Hell]]* in a hardcover edition for the 2015 Con Exclusive.
+[[Kairominas]]
+Es el gobernante «[[Liveborn]]» del «[[State]]» fantástico de [[Alornia]], habilidoso con la magia propia de su «State», conocida como «[[Lancing]]».
+[[Sophie (Perfect State)\|Sophie]]
+Es la gobernante «Liveborn» de un «State» desconocido, a la que se ha enviado para ser la cita de Kai. Posteriormente, descubrimos que Sophie es un robot enviado por Melhi.
+[[Melhi]]
+Una hacker y enemiga de Kai; Melhi se ofendió cuando Kai rechazó enfrentarse a ella. Tras ello, ha estado accediendo ilegalmente dentro de la seguridad de Kai y enviando robots a su «State». En un epílogo sin publicar se reveló que el nombre original de Melhi era Sophie.
+[[Shale]]
+Un caballero «[[Machineborn]]» y amigo cercano de Kai. Combatieron juntos en muchas batallas en el pasado.
+[[Besk]]
+Otro «Machineborn», Besk es el consejero de Kai, y ambos pueden hablar telepáticamente entre sí.
 
-## Cover Gallery
-For a cover gallery of Perfect State, see [[Perfect State/Covers\|/Covers]].
-## Awards
-Fantasy Stabby Award for Best Short Fiction of 2015.
+## Desarrollo
 
+Brandon escribió el manuscrito original de *Perfect State* durante el verano de 2011, y pasó por su grupo de escritura durante el final de otoño de 2012. Entonces Brandon lo guardó porque había algo «mal» en el escrito pero no era capaz de identificarlo.[3] En diciembre de 2014 volvió a retomar la historia, revisándola y expandiéndola en el transcurso de una semana.[4]
 
-https://coppermind.net/wiki/Perfect_State
+*Perfect State* ha sido posteriormente recopilada junto a *[[Sombras por Silencio en los bosques del infierno]]* en una edición de tapa dura esclusiva para la MiniCon de 2015.[5]
+
+## Galería de portadas
+
+## Premios
+
+- Obtuvo el **Fantasy Stabby Award** a la Mejor Ficción Corta en 2015.[6]
+
+## Notas del traductor

@@ -1,15 +1,17 @@
-|**Curnip**|
+---
+url: "https://es.coppermind.net/wiki/Curnip"
+---
+|**Curnip **||
 |-|-|
-|**Type**|[[Rockbud\|Rockbud]]|
-|**Used for**|Food|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|[[Rocabrote]]|
+|**Se usa para **|Comida|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Curnips** are a type of [[Rockbud\|rockbud]] native to [[Roshar\|Roshar]]. They are cultivated as a vegetable. It is unclear if they are related to [[Lurnip\|lurnips]], another edible plant on Roshar.
-While experiencing a [[Visions\|vision]] of the [[Heraldic Epochs\|Heraldic Epochs]], [[Dalinar\|Dalinar]] identifies some plants as curnips; this implies that they are still cultivated on Roshar during the [[Era of Solitude\|Era of Solitude]], possibly in Dalinar's home nation of [[Alethkar\|Alethkar]].
+Los **curnips** son un tipo de [[Rocabrote\|rocabrote]] nativo de [[Roshar]]. Se cultivan como vegetales.[1] No está claro si están relacionados con los [[Lurnip\|lurnips]], otra planta comestible en Roshar.
 
-## Trivia
-Some versions of *The Way of Kings* refer to this plant as a turnip, but this was later corrected; "curnip" is used in the leatherbound edition.
+Mientras experimenta la [[Visiones\|visión]] de las [[Épocas Heráldicas]], [[Dalinar]] identifica algunas plantas como curnips, lo que implica que se siguen cultivando en Roshar durante la [[Era de la Soledad]], posiblemente en la nación de la que procede Dalinar, [[Alezkar]].[1]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Curnip
+- Algunas versiones de *El camino de los reyes* hacen referencia a estas plantas como «turnip», pero se corrigió posteriormente, siendo «curnip» la palabra utilizada en la edición en piel.

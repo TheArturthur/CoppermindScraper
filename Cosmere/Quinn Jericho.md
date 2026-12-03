@@ -1,14 +1,16 @@
-|**Quinn Jericho**|
+---
+url: "https://es.coppermind.net/wiki/Quinn_Jericho"
+aliases:
+  - "Quinn"
+---
+|**Quinn Jericho **||
 |-|-|
-|**Spouse**|[[Tacy\|Tacy]]|
-|**Groups**|[[Fabian Augments\|Fabian Augments]] cartel|
-|**Homeworld**|[[Earth (Frugal Wizard)\|Earth (Frugal Wizard)]]|
-|**Introduced In**|*[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*|
+|**Cónyuge **|[[Tacy]]|
+|**Grupo **|[[Cártel Fabian]]|
+|**Mundo natal **|[[Tierra (Mago frugal)]]|
+|**Presentado en **|*[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Quinn Jericho** is [[Ulric Stromfin\|Ulric Stromfin's]] enforcer and right-hand man.He is a father with more than one child.
-
-
-
-https://coppermind.net/wiki/Quinn_Jericho
+**Quinn Jericho** es el matón y mano derecha de [[Ulric Stromfin]].[1] Es padre de más de un hijo.[2]

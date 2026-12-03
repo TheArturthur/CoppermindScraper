@@ -1,57 +1,56 @@
-|**Ka**|
+---
+url: "https://es.coppermind.net/wiki/Ka"
+---
+|**Ka **||
 |-|-|
-|**Spouse**|[[Peet\|Peet]]|
-|**Abilities**|[[Order of Windrunners\|Windrunner]], [[Shardbearer\|Shardbearer]]|
-|**Profession**|Barmaid, Scribe|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] , [[Bridge Four\|Bridge Four]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Cónyuge **|[[Peet]]|
+|**Capacidades **|[[Orden de los Corredores del Viento\|Corredor del Viento]], [[Portador de esquirlada]]🐱︎[1]|
+|**Oficio **|Camarera, escriba|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Corredores del Viento\|Corredor del Viento]]), [[Puente Cuatro]]🐱︎[2]|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Ka** is a scribe for a squad of [[Windrunners\|Windrunners]] on [[Roshar\|Roshar]]. She first encountered [[Bridge Four\|Bridge Four]] during the [[Era of Solitude\|Era of Solitude]] while working as a barmaid at the [[Ornery Chull\|Ornery Chull]], a tavern in the Kholin warcamp on the [[Shattered Plains\|Shattered Plains]]. She is married to [[Peet\|Peet]].
+**Ka** es un escriba de un escuadrón de [[Corredores del Viento]] en [[Roshar]].[3] Conoció a [[Puente Cuatro]] durante la [[Era de la Soledad]] mientras trabajaba como camarera en el [[Chull Gruñón]], una taberna del campamento de guerra de Kholin en las [[Llanuras Quebradas]].[4] Está casada con [[Peet]].[5]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Relationships. [[#Relationships]] 
+Ka es una bonita mujer [[Ojos oscuros\|ojos oscuros]].[4]
 
-4. [[#Peet]] 
-4. [[#Sister]] 
+Ka es de buen carácter, dispuesta a bromear con los hombres del [[Puente Cuatro]].[4] Parece disfrutar especialmente burlándose de [[Lunamor]], poniendo los ojos en blanco ante sus intentos de adularla. También les presta especial atención en la taberna, sirviéndoles bebidas en su mesa cuando los demás tienen que ir a la barra a pedir.
 
+## Atributos y habilidades
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+Tiene estudios, ya que sabe leer y escribir en [[Escritura femenina\|escritura femenina]]. También es capaz de utilizar una [[Vinculacañas\|vinculacañas]].[6]
 
+Ka es una Corredora del Viento, que ha jurado las [[Palabras Inmortales\|Tercer Ideal]] de los [[Caballeros Radiantes]]. Esto le permite absorber [[Luz tormentosa]] y utilizar las potencias de [[Potenciación\|Adhesión]] y [[Potenciación\|Gravitación]]. Ka suele manifestar su [[Hoja esquirlada\|hoja esquirlada]] como una pluma.[1][2]
 
-## Appearance and Personality
-Ka is a pretty [[Darkeyed\|darkeyed]] woman.
-Ka is good-natured, willing to tease and banter with the men of [[Bridge Four\|Bridge Four]]. She seems to particularly enjoy poking fun at [[Lunamor\|Lunamor]], rolling her eyes at his attempts to flatter her. She gives them special attention at the tavern as well, serving them drinks at their table when others have to go to the bar to order.
+## Historia
 
-## Attributes and Abilities
-She is educated, as she is able to read and write in [[Women's script\|women's script]]. She is also able to operate a [[Spanreed\|spanreed]].
-Ka is a Windrunner, having sworn to the [[/wiki/Immortal Words#The Third Ideal]] of the [[Knights Radiant\|Knights Radiant]]. This allows her to draw in [[Stormlight\|Stormlight]] and use the [[Surge\|Surges]] of [[/wiki/Surgebinding#Adhesion]] and [[/wiki/Surgebinding#Gravitation]]. Ka usually manifests her [[Shardblade\|Shardblade]] as a pen.
+Ka vivía en las Llanuras Quebradas durante la [[Guerra de la Venganza]]. Comenzó a trabajar en una taberna del campo de guerra de Kholin llamada [[Chull Gruñón]].[4]
 
-## History
-Ka lived on the Shattered Plains during the [[War of Reckoning\|War of Reckoning]]. She began working at a tavern in the Kholin warcamp called the [[Ornery Chull\|Ornery Chull]].
-Sometime after the [[Battle of the Tower\|Battle of the Tower]], Ka began a relationship with [[Peet\|Peet]], a member of [[Bridge Four\|Bridge Four]]. The evening that [[Kaladin\|Kaladin]] and [[Moash\|Moash]] met with [[Graves\|Graves]] and the other conspirators at the Ornery Chull, Ka brought them to a private table and served drinks to the two of them, as well as to Peet, [[Lopen\|Lopen]], and Lunamor.
-When Kaladin met Ka, he considered recruiting her as a scribe and clerk for Bridge Four. She was presumably receptive to this idea; a short time later, Kaladin planned to have Ka read the recently published transcriptions of [[Dalinar's visions\|Dalinar's visions]] to him.
-Ka and Peet had become engaged by the time Kaladin returned from his first trip back to [[Hearthstone\|Hearthstone]]. [[Sigzil\|Sigzil]] reminded Kaladin to ask about family housing after bringing up their betrothal, as Bridge Four had not yet been assigned any family accommodations in [[Urithiru\|Urithiru]]. After the [[Battle of Thaylen Field\|Battle of Thaylen Field]] and [[Adolin\|Adolin]] and [[Shallan\|Shallan's]] wedding, Shallan opened her wedding present from Kaladin and Bridge Four and discovered it to be a pair of boots; she thought Ka looked embarrassed by the gift.
-Ka remained a scribe for Peet's Windrunner squad in Urithiru. She accompanied the group who took the *[[Fourth Bridge\|Fourth Bridge]]* to Hearthstone and used a [[Spanreed\|spanreed]] for [[Navani\|Navani]] during the trip, acting as an intermediary between the *Fourth Bridge* and the group in Urithiru running the gemstone lattice that moved the flying ship.
+Algún tiempo después de la [[Batalla de la Torre\|batalla de la Torre]], Ka comenzó una relación con [[Peet]], miembro del [[Puente Cuatro]]. La noche en que [[Kaladin]] y [[Moash]] se reunieron con [[Graves]] y los demás conspiradores en el Chull Gruñón, Ka los llevó a una mesa privada y sirvió bebidas a los dos, así como a Peet, [[Lopen]] y Lunamor.[4]
 
-## Relationships
+Cuando Kaladin conoció a Ka, pensó en reclutarla como escriba y secretaria para el Puente Cuatro.[4] Se mostró presumiblemente receptiva a esta idea; poco después, Kaladin planeó que Ka le leyese las transcripciones recientemente publicadas de las [[Visiones de Dalinar\|visiones de Dalinar]].[6]
+
+Ka y Peet se habían prometido cuando Kaladin regresó de su primer viaje a [[Piedralar]]. [[Sigzil]] le recordó a Kaladin que preguntase por el alojamiento familiar tras sacar el tema de sus esponsales, ya que al Puente Cuatro aún no se le había asignado ningún alojamiento familiar en [[Urithiru]].[7] Tras la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]] y la boda de [[Adolin]] y [[Shallan]], esta abrió su regalo de boda de Kaladin y el Puente Cuatro y descubrió que eran un par de botas; pensó que Ka parecía avergonzada por el regalo.[8]
+
+Ka siguió siendo escriba del escuadrón de Corredores del Viento de Peet en Urithiru. Acompañó al grupo que llevó el *[[Cuarto Puente]]* a Piedralar y utilizó una [[Vinculacañas\|vinculacañas]] para [[Navani]] durante el viaje, actuando como intermediaria entre el *[[Cuarto Puente]]* y el grupo de Urithiru que dirigía el entramado de gemas que movía la nave voladora.[3]
+
+## Relaciones
+
 ### Peet
-Peet seemed to be smitten with Ka when he met her at the Ornery Chull. Peet often came to the tavern to see Ka, sometimes bringing his companions from Bridge Four. Peet's infatuation was rather obvious; he was excited to talk to Ka, and sometimes helped her clear tables while she was at work. Ka became friendly with Bridge Four, particularly with [[Lunamor\|Lunamor]], whom she teased about his fondness for strong [[Horneater\|Horneater]] lagers. Ka and Peet's relationship progressed quickly and they were engaged a short time later. She and Peet got married sometime before the [[Second Battle of Narak\|Second Battle of Narak]].
 
-### Sister
-Ka has a sister who also lives in Urithiru during the [[True Desolation\|True Desolation]].
+Peet pareció enamorarse de Ka cuando la conoció en el Chull Gruñón. Él venía a menudo a la taberna a verla, a veces trayendo a sus compañeros del Puente Cuatro. El enamoramiento de Peet era bastante evidente; le entusiasmaba hablar con Ka y a veces la ayudaba a recoger las mesas mientras ella trabajaba. Esta entabló amistad con el Puente Cuatro, en particular con [[Lunamor]], de quien se burlaba por su afición a las cervezas fuertes [[Comecuernos\|comecuernos]].[4] La relación entre Ka y Peet progresó rápidamente y poco después se comprometieron.[7] Ella y Peet se casaron en algún momento antes de la [[Segunda batalla de Narak\|segunda batalla de Narak]].[5]
 
-## Trivia
-Ka and [[Peet\|Peet]] are cameos for [[Karen Ahlstrom\|Karen Ahlstrom]] and [[Peter Ahlstrom\|Peter Ahlstrom]].
+### Hermana
 
+Ka tiene una hermana que también vive en Urithiru durante la [[Verdadera Desolación]].[9]
 
-https://coppermind.net/wiki/Ka
+## Curiosidades
+
+- Ka y [[Peet]] son cameos de [[Karen Ahlstrom]] y [[Peter Ahlstrom]].[10]

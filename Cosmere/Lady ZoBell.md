@@ -1,28 +1,22 @@
-|**Lady ZoBell**|
+---
+url: "https://es.coppermind.net/wiki/Lady_ZoBell"
+---
+|**Lady ZoBell **||
 |-|-|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Lady ZoBell** is a noble in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+**Lady ZoBell** es una noble de [[Elendel]] en [[Scadrial]].
 
-## Contents
+## Atributos y habilidades
 
-1 Attributes and Abilities. [[#Attributes and Abilities]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Presumiblemente es rica, ya que es dueña de la [[Torre ZoBell]], un rascacielos de veinte pisos en el cuarto octante de Elendel.[1][2] El ático de la torre, que engloba toda la última planta, contiene una elegante sala de fiestas.[3] También tiene conexiones importantes entre la élite de Elendel.[3]
 
+## Historia
 
-## Attributes and Abilities
-She is presumably wealthy, as she owns [[ZoBell Tower\|ZoBell Tower]], a twenty-story skyscraper in the Fourth Octant of Elendel. The penthouse of the tower, which spans the entire top floor, contains an elegant ballroom. She is also well-connected among the Elendel elite.
+En 342 [[Catacendro\|PC]], ella celebró una [[Fiesta de lady ZoBell\|fiesta con alfombra roja]] en su ático a la que asistieron muchos nobles de Elendel y otras ciudades de la [[Cuenca de Elendel\|cuenca]].[3] El gobernador [[Replar Innate]] había programado dar su fiesta de primavera y dar un discurso político en la fiesta.[4] La seguridad en la torre fue reforzada debido a un intento de asesinato reciente contra Innate, lo que llevó a que algunos invitados fueran rechazados.[3] Aunque [[Waxillium Ladrian]] y su grupo se encontraron con [[Sangradora]] en la fiesta,[3] no había nada que indicase que Lady ZoBell hubiese sido consciente de la presencia de Sangradora.
 
-## History
-In 342 [[Catacendre\|PC]], she hosted a [[Lady ZoBell's party\|red carpet party]] in her penthouse attended by many nobles from Elendel and other cities in the [[Elendel Basin\|Basin]]. Governor [[Replar Innate\|Replar Innate]] was scheduled to give his spring dinner and policy speech at the party. Security was increased at the tower due to a recent assassination attempt on Innate, leading to some guests being turned away. Although [[Waxillium Ladrian\|Waxillium Ladrian]] and his crew encountered [[Bleeder\|Bleeder]] at the party, there was no indication that Lady ZoBell had been aware of Bleeder's presence.
+## Curiosidades
 
-## Trivia
-She is named after [[Kaylynn ZoBell\|Kaylynn ZoBell]], from Brandon's writing group.
-
-
-https://coppermind.net/wiki/Lady_ZoBell
+- Ella lleva el nombre de [[Kaylynn ZoBell]], del grupo de escritura de Brandon.

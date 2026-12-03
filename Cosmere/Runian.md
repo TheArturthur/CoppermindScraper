@@ -1,59 +1,56 @@
-|**Runian**|
+---
+url: "https://es.coppermind.net/wiki/Runian"
+aliases:
+  - "John West"
+---
+|**Runian **||
 |-|-|
-||
-|**Aliases**|John West, Johnny, Runian Von-Internet of Cascadia, John of Seattle|
-|**Profession**|Boxer , door guard , [[Skop\|skop's]] husband|
-|**Groups**|[[Fabian Augments\|Fabian Augments]] cartel|
-|**Homeworld**|[[Earth (Frugal Wizard)\|Earth (Frugal Wizard)]]|
-|**Introduced In**|*[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*|
+|![[attachments/200px-Person_Stencil_by_Steve_Argyle.jpg]]||
+|**Apodos **|John West, Johnny, Runian Von-Internet de Cascadia,[1] John de Seattle[2]|
+|**Oficio **|Boxeador (anteriormente), gorila de garito (anteriormente), esposo de [[Skop\|skop]]|
+|**Grupo **|[[Cártel Fabian]] (anteriormente)|
+|**Mundo natal **|Tierra (Mago Frugal)|
+|**Presentado en **|*[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-For other characters named John, see [[John\|John]].
-**Runian**, also known as **John West**, is a former member of the [[Fabian Augments\|Fabian Augments]] cartel and [[Sefawynn\|Sefawynn's]] husband.
+**Runian**, también conocido como **John West**, es un exmiembro del [[Cártel Fabian]] y marido de [[Sefawynn]].[3]
 
-## Contents
+## Apariencia y Personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Abilities and Attributes. [[#Abilities and Attributes]] 
-3 History. [[#History]] 
+Runian es un hombre musculoso de estatura media, usa botas resistentes con cordones, una camisa larga que cubre con una túnica marrón y vaqueros azules. Tiene una capa llamativa para completar un atuendo que podría llevar un cosplayer.[4]
 
-3. [[#Early Life]] 
-3. [[#New Dimension]] 
+Le cuesta decidir qué le gusta, y para ayudarse, tiene la costumbre de hacer valoraciones con un sistema de puntuación con estrellas.[5]
 
+## Atributos y habilidades
 
-4 Relationships. [[#Relationships]] 
+Como muchas personas de su tiempo, Runian tiene [[Nanoides\|nanoides]] médicos que lo protegen de enfermedades y curan sus heridas[6]. Los nanoides también pueden detener el crecimiento del vello para que Runian no tenga que afeitarse,[7] proporcionar oxígeno en caso de ahogamiento,[8] regular la temperatura, modificar el gusto y reducir la necesidad de dormir. El consumo de materiales de carbono, como el carbón vegetal, puede reponer los nanoides. [9] Runian tiene una superposición visual que le muestra su estado.[10].
 
-4. [[#Sefawynn]] 
+También tiene aumentos de placas que evitan que la mayoría de las armas atraviesen su piel, excepto en el pecho y el cráneo donde las placas no están activas. Tiene aumentos adicionales para visión nocturna, zoom óptico, camuflaje dérmico y modificación de voz.[11]
 
+Tiene habilidades artísticas que son impresionantes según los estándares medievales,[12] y es bueno mintiendo.[13]
 
-5 Notes. [[#Notes]] 
+## Historia
 
+### Vida Temprana
 
-## Appearance and Personality
-Runian is a muscular man of average height, who wears sturdy boots with laces, a long shirt he covers with a brown tunic, and blue jeans. He has a vibrant cloak to finish off an outfit that a cosplayer might wear.
-He struggles to decide what he likes, and to help him decide, he has a habit of making star ratings.
+Durante su infancia, solía ir a pescar con una mujer a la que llamaba Abuela [[Dobson]], y aún recuerda esos momentos con cariño.[14]
 
-## Abilities and Attributes
-Like many people from his time, Runian has medical [[Nanites\|nanites]] that protect him from diseases and heal his wounds.. The nanites can also stop hair growth so that Runian does not have to shave, provide oxygen in case of drowning, regulate temperature, modify taste, and reduce the need for sleep. Consumption of carbon materials, such as charcoal, can replenish nanites. Runian has a visual overlay that shows him his status.
-He also has plating augments that prevent most weapons from piercing his skin, except on his chest and skull where the plates are not active. He has additional augments for night vision, optical zoom, skin camouflage, and voice modification
-He has artistic skills that are impressive by medieval standards, and he is good at lying.
+Entró en una escuela de arte, pero sentía que nunca podría competir contra los otros estudiantes, así que abandonó.[15] Tras dejarlo, intentó entrar en la policía con [[Ryan Chu]], formándose como artista forense, pero finalmente también lo expulsaron porque "no tenía la actitud correcta", según le dijeron sus instructores.[14]
 
-## History
-### Early Life
-In his childhood, he would often go fishing with a woman he called Grandmother [[Dobson\|Dobson]], he still looks fondly upon those memories.
-He joined art school, but he felt as if he could never compete with anyone else in the school, he dropped out. Following his dropping out, he tried to join the police with [[Ryan Chu\|Ryan Chu]], training as a forensic artist, but was eventually kicked out of that as well because "he didn't have the right attitude", as his teachers told him.
-Washed up and with nowhere to go, he joined Fabian Augments, but ultimately was just used as a door guard after his career as a boxer who played in rigged fights to earn his boss, [[Ulric\|Ulric]], money.  During his last fight, his chest and head augments were purposely turned off, and he threw the fight with [[Quinn\|Quinn]], but due to the lack of augments he was damaged far more than usual and had to quit.
-At some point, Jen left for what he thought was Europe, and disappeared. Several months later he called her family to see if she was alright, and had her grandmother inform him, wrongly, that she was dead. Believing that she passed away in an accident, he spiraled further into despair.
+Desalentado y sin rumbo, se unió al Cartel Fabian, pero al final solo lo usaron como gorila de puerta tras su carrera como boxeador, participando en combates amañados para ganar dinero para su jefe, [[Ulric]].[16][17][18]  Durante su última pelea, sus aumentos del pecho y la cabeza fueron desactivados a propósito, y perdió el combate intencionalmente contra [[Quinn]], pero debido a la falta de aumentos resultó mucho más herido de lo habitual y tuvo que retirarse.[17][2][18]
 
-### New Dimension
-Hating his life and wanting to escape, he stole into Ulric's office and choose a random dimension to go into, but without the proper preparation, he crashed into it and lost most of his memory. Here he was found by the natives of the dimension, and mistaken for an [[Aelv\|aelv]]; and in this misunderstanding, he was knocked out and taken captive.
-After saving the country from Ulric and the [[Hordamen\|Hordamen]], and after learning how he could prevent his presence from harming the entities around him, he decided to continue living in the dimension, and eventually married [[Sefawynn\|Sefawynn]].
+En algún momento, Jen se marchó a lo que él creía que era Europa, y desapareció. Varios meses después, llamó a su familia para saber si estaba bien, y su abuela le informó, erróneamente, que había muerto. Al creer que había fallecido en un accidente, se quedó aún mas hundido.[19]
 
-## Relationships
+### Nueva Dimensión
+
+Odiando su vida y deseando escapar, se coló en la oficina de Ulric y eligió una dimensión al azar a la que viajar, pero sin la preparación adecuada, se estrelló en ella y perdió la mayor parte de su memoria.[4] Allí fue encontrado por los nativos de la dimensión y confundido con un [[Aelv\|aelv]]; debido a este malentendido, lo dejaron inconsciente y tomaron cautivo.[10]
+
+Tras salvar al país de Ulric y los [[Hordaleses]], y después de aprender cómo podía evitar que su presencia dañara a las entidades a su alrededor, decidió seguir viviendo en esa dimensión y finalmente se casó con [[Sefawynn]]. [3]*[expandir]*
+
+## Relaciones
+
 ### Sefawynn
-John first met Sefawynn when he was captured just after his arrival to the dimension. Sefawyn is a [[Weswaran\|Weswaran]] [[Skop\|skop]] and decides that John is not an Aelv but is just a charlatan. After Sefawynn's brother is taken they leave with [[Ealstan\|Ealstan]] the [[Thegn\|thegn]] of [[Stenford\|Stenford]]. Throughout the journey John and Sefawynn grow closer together, eventually falling in love. In the end John decides to stay as his interference will protect Sefawynn from the wrath of [[Woden\|Woden]]. Eventually they get married.
 
-
-
-https://coppermind.net/wiki/Runian
+John conoció a Sefawynn cuando fue capturado justo después de llegar a la dimensión. Sefawynn es una [[Skop\|skop]] [[Weswarano]]  y determina que John no es un Aelv, sino simplemente un charlatán. Cuando el hermano de Sefawynn es capturado, parten con [[Ealstan]] el thegn de [[Stenford]].[20] A lo largo del viaje, John y Sefawynn se acercan cada vez más, enamorándose finalmente. Al final, John decide quedarse, ya que su interferencia protegerá a Sefawynn de la ira de [[Woden]]. Con el tiempo, acaban casándose.[3]

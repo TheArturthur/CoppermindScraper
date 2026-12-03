@@ -1,38 +1,39 @@
-|**Claude Aradel**|
+---
+url: "https://es.coppermind.net/wiki/Claude_Aradel"
+aliases:
+  - "Aradel"
+---
+|**Claude Aradel **||
 |-|-|
-|**Family**|
-|**Ancestors**|[[Goradel\|Goradel]]|
-|**Titles**|Governor Constable-General |
-|**Profession**|Governor of [[Elendel\|Elendel]] Law enforcement |
-|**Groups**|Elendel Constabulary|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Familia **||
+|**Ancestros **|[[Goradel]][1]|
+|**Oficio **|Gobernador de [[Elendel]](antiguamente)   Fuerzas de la ley (antiguamente)|
+|**Grupo **|Policía de Elendel|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Bands of Mourning\|The Bands of Mourning]]* and *[[The Lost Metal\|The Lost Metal]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Brazales de Duelo (libro)]]* y *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Claude Aradel** is the former Governor of [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]], preceded by [[Replar Innate\|Replar Innate]] and followed by [[Varlance\|Varlance]]. He previously served as a constable in Elendel, attaining the rank of constable-general.  
+**Claude Aradel** es el antiguo gobernador de [[Elendel]] en [[Scadrial]], precedido por [[Replar Innate]] y sucedido por [[Varlance]]. Anteriormente sirvió como comisario en Elendel, alcanzando el rango de comisario general.
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Es un hombre mayor, probablemente de unos sesenta años, aunque se desconoce su verdadera edad. Tiene la piel curtida y se afeita cuando le apetece.[2] Era un alguacil entusiasta. A menudo dejaba languidecer sus tareas administrativas mientras dirigía personalmente las investigaciones y las operaciones cotidianas.
 
+## Historia
 
-## Appearance and Personality
-He is an older man, probably in his late sixties, though his true age is unknown. He has leathery skin, and shaves when the mood strikes him. He was an enthusiastic constable. He often left his administrative duties to languish while he personally ran investigations and day-to-day operations.
+Aradel era un alguacil en Elendel. Llegó a alcanzar el rango de comisario general del Cuarto Octante, donde se retiró tras alcanzar el silencioso techo de cristal de los ascensos que podía recibir un no-noble. Tras la dimisión del comisario general [[Brettin]], Aradel salió de su retiro para aceptar el cargo. Contrató a [[Marasi Colms]] como alguacil. Ella le sirvió como ayudante y analista del crimen.
 
-## History
-Aradel was a constable in Elendel. He worked up to the rank of Constable-General of the Fourth Octant, where he retired after reaching the silent glass ceiling of promotions a non-noble could receive. After the resignation of Constable-General [[Brettin\|Brettin]], Aradel came out of retirement to accept the position. He hired [[Marasi Colms\|Marasi Colms]] as a constable. She served him as an assistant and crime analyst. 
-He headed the investigation into the massacre at [[Winsting Innate's auction\|Winsting Innate's auction]]. He brought [[Waxillium Ladrian\|Waxillium Ladrian]] into the investigation. The kandra [[Paalm\|Paalm]] was developed as a suspect. The actions of Paalm put Elendel into a state of near-revolution. To quell riots [[Replar Innate\|Replar Innate]] issued an executive order declaring a state of martial law and naming Aradel Lord High Constable. After the discovery that Innate had been replaced by Paalm, Marasi arranged to have [[MeLaan\|MeLaan]] replace Innate for the purpose of quelling the crowd. When MeLaan began to fail, Aradel placed the Innate imposter under arrest for corruption. He quelled the crowd by promising to arrest other corrupt nobles.
-After the downfall and death of Innate, Aradel became governor. He is the first non-noble leader since before the time of the [[Lord Ruler\|Lord Ruler]].
-Sometime in the year 346 [[Catacendre\|PC]], he stepped down as governor and was replaced by [[Varlance\|Varlance]].
+Dirigió la investigación de la masacre en la subasta de [[Winsting Innate]].[2] Incorporó a [[Waxillium Ladrian]] a la investigación y señaló a la kandra [[Paalm]] como sospechosa. Las acciones de esta pusieron a Elendel en un estado de casi revolución. Para sofocar los disturbios [[Replar Innate]] emitió una orden ejecutiva declarando el estado de ley marcial y nombrando a Aradel lord alto comisario.[3] Tras descubrir que Innate había sido sustituido por Paalm, Marasi dispuso que [[MeLaan]] sustituyera a Innate con el fin de sofocar a la población, y cuando su discurso empezó a fallar, Aradel puso al impostor de Innate bajo arresto por corrupción. Calmó a la multitud prometiendo arrestar a otros nobles corruptos.[4]
 
-## Trivia
-He is a descendant of [[Goradel\|Goradel]].
-His snoring is extremely loud.
+Tras la caída y muerte de Innate, Aradel se convirtió en gobernador. Es el primer líder no noble desde antes de la época del [[Lord Legislador\|lord Legislador]].[5]
 
+En algún momento del año 346 [[Catacendro\|PC]], dejó el cargo de gobernador y fue sustituido por [[Varlance]]. [6]
 
-https://coppermind.net/wiki/Claude_Aradel
+## Curiosidades
+
+- Es descendiente de [[Goradel]].[1]
+
+- Sus ronquidos son extremadamente fuertes.[7]

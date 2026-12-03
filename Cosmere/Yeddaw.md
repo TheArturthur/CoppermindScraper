@@ -1,55 +1,70 @@
-|**Yeddaw**|
+---
+url: "https://es.coppermind.net/wiki/Yeddaw"
+---
+|**Yeddaw **||
 |-|-|
-||
-|**Nation**|[[Tashikk\|Tashikk]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Yeddaw.png]]||
+|**Nación **|[[Tashikk]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“*No, **this** was impressive. A majestic city cut **out of the starvin' ground**.*”
-\-Lift, when thinking about Yeddaw[1]
+>“*No, **Yeddaw** sí que era impresionante. Una ciudad majestuosa **cortada en el famélico suelo**. *”
+>\- Lift, al pensar en Yeddaw[1]
 
+**Yeddaw** es una ciudad de [[Tashikk]], en [[Roshar]].
 
-**Yeddaw** is a city in [[Tashikk\|Tashikk]] on [[Roshar\|Roshar]].
+## Diseño
 
-## Contents
+La forma y el aspecto de Yeddaw son muy inusuales, ya que se compone de cientos de zanjas excavadas en el suelo por [[Hoja esquirlada\|hojas esquirladas]] alquiladas, las hojas esquirladas imperiales de [[Azir]]. Todos los habitantes viven dentro de las zanjas, pero la agricultura se realiza por encima de la ciudad, en los espacios entre las mismas. Estas zanjas tienen anchuras variables y forman una espiral hacia el centro de la ciudad, que cuenta con un gran edificio en forma de montículo que se eleva sobre la superficie del suelo, llamado [[Gran Indicium]].[2] Todas las trincheras están cortadas para que el agua drene fuera de la ciudad durante las [[Alta tormenta\|altas tormentas]], siendo el Gran Indicium el punto central más alto desde el que el resto de la ciudad se inclina hacia abajo.[1]
 
-1 Layout. [[#Layout]] 
-2 History. [[#History]] 
-3 Politics. [[#Politics]] 
-4 Culture. [[#Culture]] 
-5 Notable Residents. [[#Notable Residents]] 
-6 Notes. [[#Notes]] 
+La ciudad tiene muchos sectores diferentes, el más conocido actualmente es el barrio de los inmigrantes. Este barrio es una barriada de la ciudad donde viven los pobres, y se da a entender que la zona que lo rodea tiene valores inmobiliarios más bajos por proximidad. Muchas de las viviendas de este sector son de madera y se levantan sobre pilotes para evitar la escorrentía durante las tormentas.[3]
 
+Los habitantes de la ciudad son conocidos por comerciar con información como forma de moneda.[4]
 
-## Layout
-Yeddaw's shape and appearance is very unusual because it is composed of hundreds of trenches cut into the ground by hired [[Shardblade\|Shardblades]], the Imperial Shardblades of [[Azir\|Azir]]. All inhabitants live inside of the trenches, but farming is done above the city in the spaces between trenches. These trenches have varying widths and make a spiral towards the center of the city, which has a large moundlike building that rises over the surface of the ground, called the [[Grand Indicium\|Grand Indicium]]. All of the trenches are cut so that water drains out of the city during [[Highstorm\|highstorms]], with the Grand Indicium being the highest central point from which the rest of the city slopes downward.
-The city has many different sectors cut into it, the one most known currently is the immigrant quarter. The immigrant quarter is a slum-like area of the city where the poor live, and it is implied that the area surrounding it has lower property values by proximity. Many of the homes in this sector are wooden and raised on stilts to avoid the runoff during storms.
-The inhabitants of the city are known for trading in information as a form of currency.
+## Historia
 
-## History
-Yeddaw is a relatively new city, having been created only 100 years prior to the [[Everstorm\|Everstorm]].
-Around the time of the Everstorm, [[Lift\|Lift]] visits Yeddaw whilst following [[Nale\|Nale]].
+Yeddaw es una ciudad relativamente nueva, creada tan solo 100 años antes de la [[Tormenta eterna\|tormenta eterna]].[1]
 
-## Politics
-The city is locally controlled by a prince. While not much is known currently, the prince has enough authority to issue special operatives and empower the local [[Skybreakers\|Skybreakers]] to react to crimes however they see fit, as well as declare a state of emergency immediately followed by all inhabitants. He was also capable of turning out the [[Parshmen\|parshmen]] slaves into the coming [[Everstorm\|Everstorm]].
+En la época en la que aparece la tormenta eterna, [[Lift]] visita Yeddaw mientras persigue a [[Nale]].
 
-## Culture
-Yeddaw is known for pancakes that are eaten during the [[Weeping\|Weeping]]. The pancakes are called "Sun Day" cakes for unknown reasons, and they are eaten everywhere in the city, from shanties in alleyways to the Grand Indicium. There are said to be ten varieties of pancakes, although one of them is not physically made but is simply thought about in dedication to [[Tashi\|Tashi]].
-When [[Lift\|Lift]] visits Yeddaw, she tries to eat all of the varieties of pancakes in the city. She identifies them as follows:
+## Política
 
+La ciudad está controlada a nivel local por un príncipe. Aunque no se sabe mucho por el momento, el príncipe tiene autoridad suficiente para enviar agentes especiales y autorizar a los [[Rompedores del Cielo]] de la zona a actuar ante los crímenes como consideren oportuno,[5][6] así como declarar el estado de emergencia que seguirán inmediatamente todos los habitantes.[7][8] También fue capaz de convertir a los esclavos [[Parshmenios\|parshmenios]] en la inminente [[Tormenta eterna\|tormenta eterna]].[9]
 
+## Cultura
 
+Yeddaw es conocida por las tortitas que se comen durante el [[Llanto]]. Las tortitas se llaman «tortitas del día del sol» por razones desconocidas,[4] y se comen en todas partes de la ciudad, desde las chabolas de los callejones hasta el Gran Indicium.[10][7] Se dice que hay diez variedades de tortitas, aunque una de ellas no se elabora físicamente, sino que simplemente se piensa en ella como dedicatoria a [[Tashi]].[11]
 
-## Notable Residents
-For a full list see, see :Category:Residents of Yeddaw.
+Cuando [[Lift]] visita Yeddaw, intenta comerse todas las variedades de tortitas de la ciudad. Las identifica de la siguiente manera:
 
-[[Hauka\|Hauka]]
-[[Nissiqqan\|Nissiqqan]]
-[[Tiqqa\|Tiqqa]]
-[[Mik\|Mik]]
-[[Ghenna\|Ghenna]]
-[[Huisi\|Huisi]]
+- Tortita Tuk, una sabrosa tortita que se come para tener prosperidad en el año venidero[4]
 
+- una tortita salada con verduras picadas[6]
 
+- una tortita de sabor dulce[6]
 
-https://coppermind.net/wiki/Yeddaw
+- una tortita esponjosa servida con una salsa para mojar[6]
+
+- una tortita densa con pasta salada y pegajosa en el centro[7]
+
+- una tortita cubierta de pequeñas semillas crujientes[7]
+
+- una tortita con azúcar en el centro (la favorita de Lift)[7][12]
+
+- una tortita de sabor raro y relativamente sabroso[7]
+
+- una tortita de textura espesa y harinosa[11]
+
+## Residentes destacados
+
+- [[Hauka]]
+
+- [[Nissiqqan]]
+
+- [[Tiqqa]]
+
+- [[Mik]]
+
+- [[Ghenna]]
+
+- [[Huisi]]

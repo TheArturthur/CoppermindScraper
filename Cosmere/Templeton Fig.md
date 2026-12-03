@@ -1,34 +1,30 @@
-|**Templeton Fig**|
+---
+url: "https://es.coppermind.net/wiki/Templeton_Fig"
+---
+|**Templeton Fig **||
 |-|-|
-|**Profession**|Manager of [[Seran New District Cemetery\|Seran New District Cemetery]]|
-|**Religion**|[[Trell (Trellism)\|Trellism]]|
-|**Groups**|[[Set\|Set]]|
-|**Residence**|[[New Seran\|New Seran]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Oficio **|Gerente del [[Cementerio del distrito de Nueva Seran\|cementerio del distrito de Nueva Seran]]|
+|**Religión **|[[Trell (trellismo)\|Trellismo]]|
+|**Grupo **|[[El Grupo]]|
+|**Residencia **|[[Nueva Seran]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Brazales de Duelo (libro)\|Brazales de Duelo]]*|
 
-**Templeton Fig** is a resident of [[New Seran\|New Seran]] on [[Scadrial\|Scadrial]] who works for the [[Set\|Set]]. He is the manager of the [[Seran New District Cemetery\|Seran New District Cemetery]] and appears to be at least somewhat wealthy.
+**Templeton Fig** es un residente de [[Nueva Seran]] en [[Scadrial]] que trabaja para [[El Grupo\|el Grupo]]. Es el gerente del [[Cementerio del distrito de Nueva Seran\|cementerio del distrito de Nueva Seran]] y parece ser al menos algo adinerado.[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Relationships. [[#Relationships]] 
-4 Notes. [[#Notes]] 
+Templeton usa la expresión "¡Por el alma de Trell!", que parece indicar que él es adorador de [[Trell (trellismo)\|Trell]].[1]
 
+Tiene una colección de animales albinos disecados, que mantiene meticulosamente ordenada y arreglada. Él ha estado coleccionándolos durante algún tiempo, ocasionalmente los rellena él mismo, y está muy familiarizado con la diferencia entre un espécimen que ha sido blanqueado y un verdadero albino.[1]
 
-## Appearance and Personality
-Templeton uses the curse "Trell's soul!", which seems to indicate that he is a [[Trell (Trellism)\|Trell]] worshiper.
-He has a collection of stuffed albino animals, which he keeps fastidiously neat and arranged. He has been collecting them for some time, occasionally stuffs them himself, and is very familiar with the difference between a specimen that has been bleached and a true albino.
+## Historia
 
-## History
-Templeton was tasked by the Set with recovering [[ReLuur\|ReLuur's]] [[Blessing\|spike]] from the mass grave in which it had been buried. He retrieved it and sent it to [[Dulsing\|Dulsing]] via a courier, leaving a note in the graveyard's ledger instructing the gravekeepers to inform him immediately if anyone came asking about the mass grave.
-When [[Wayne\|Wayne]] and [[Marasi\|Marasi]] went to the cemetery to look for the spike, they were attacked by hired assassins after [[Dechamp\|Dechamp]] sent to Templeton. Having survived the attack but failed to find the spike, they found Templeton's note in a hidden ledger book in the gravekeeper's shack. They then went to Templeton's house, where Wayne impersonated [[Marsh\|Death]] and used Dechamp's corpse to scare him into revealing the location of the spike. Templeton was subsequently arrested by the New Seran constables based on the evidence of graverobbing found in the ledger.
+El Grupo encargó a Templeton recuperar el [[Bendición\|clavo]] de [[ReLuur]] de la fosa común en la que había sido enterrado. Lo recuperó y lo envió a [[Dulsing]] por medio de un mensajero, dejando una nota en el libro de cuentas del cementerio dando instrucciones a los enterradores para que le informasen inmediatamente si alguien venía preguntando por la fosa común.[1]
 
-## Relationships
-Templeton lives with a skinny and worn woman named [[Destra\|Destra]] who is nervous around him. It is implied that they are in a relationship together.
+Cuando [[Wayne]] y [[Marasi]] fueron al cementerio buscando el clavo, fueron atacados por asesinos a sueldo cuando [[Dechamp]] avisó a Templeton. Habiendo sobrevivido al ataque, pero sin encontrar el clavo, encontraron la nota de Templeton en un libro de contabilidad oculto en la cabaña del enterrador. Entonces fueron a la casa de Templeton, donde Wayne se hizo pasar por [[Marsh\|la Muerte]] y usó el cadáver de Dechamp para asustarlo y revelar la ubicación del clavo. Posteriormente fue detenido por los alguaciles de Nueva Seran sobre la base de las pruebas de profanación de tumbas encontradas en el libro de cuentas.[1]
 
+## Relaciones
 
-
-https://coppermind.net/wiki/Templeton_Fig
+Templeton vive con una mujer delgada y cansada llamada [[Destra]] que está nerviosa a su alrededor. Se da a entender que están en una relación juntos.[1]

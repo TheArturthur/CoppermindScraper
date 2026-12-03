@@ -1,37 +1,15 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**La Comunidad**|
+---
+url: "https://es.coppermind.net/wiki/La_Comunidad"
+---
+|**La Comunidad **||
 |-|-|
-|**Mundo**|[[Scadrial\|Scadrial]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido\|El metal perdido]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+**La Comunidad** es un proyecto diseñado por miembros del [[El Grupo\|Grupo]]. El proyecto pretendía ser una forma de crear un suministro de alomantes para los [[Hemalurgia\|experimentos]] del Grupo.[1] Aparte de las personas capturadas, una serie de agentes de tranquilidad y científicos del Grupo formaban parte de la Comunidad.[2][3]
 
-**La comunidad** es un plan a largo plazo que diseñó [[El Grupo\|el Grupo]] y dirigió [[Edwarn Ladrian\|Edwarn Ladrian]]. El proyecto continuó al mando de [[Gave Entrone\|Gave Entrone]] después de que Edward muriese. El objetivo principal del plan era secuestrar a varias personas de la [[Cuenca de Elendel\|Cuenca de Elendel]] y llevarlas a una ciudad subterranea llamada [[Peregrino\|Peregrino]]. Una vez allí, les harían creer que los Montes de Ceniza van a entrar en erupción de forma inminente, convirtiendo la superficie del planeta en una zona inhóspita. A estas personas se les dijo que les habían elegido para mantener la civilización humana, y que sus «salvadores» tuvieron que fingir secuestrarlos para no crear pánico colectivo. En total este proyecto duró 5 años hasta que lo desarticula la alguacil [[Marasi Colms\|Marasi Colms]].
-El plan inicial de Edwarn era usar Peregrino como un criadero de alomantes para los experimentos del Grupo. Sin embargo, después de su muerte, [[Telsin Ladrian\|Telsin Ladrian]] y Gave Entrone deciden también usar la ciudad como bunker para aquellos fieles al Grupo en el caso de que [[Autonom%C3%ADa\|Autonomía]] llevase a cabo su plan de invadir [[Scadrial\|Scadrial]].
+## Historia
 
-## Notas
+La Comunidad fue un proyecto ideado por el [[El Grupo\|Grupo]] en algún momento antes de 341 [[Catacendro\|PC]].[4] El proyecto fue dirigido inicialmente por [[Edwarn Ladrian]], que orquestó la captura de varios hombres y mujeres con una fuerte presencia [[Alomancia\|alomántica]] en su herencia.[2] Estos hombres y mujeres, de toda la Cuenca y los Áridos,[5] fueron capturados por varios criminales, bajo la excusa de secuestros o tomas de rehenes.[6] Durante los dos primeros años del proyecto, los capturados fueron trasladados entre varias cavernas. Durante los cinco años siguientes, permanecieron en una ciudad subterránea llamada [[Peregrino]], situada bajo [[Bilming]]. Se les dijo que el mundo se había acabado, con los Montes de Ceniza en erupción y los mutantes del metal arrasando. A los individuos secuestrados también se les dijo que habían sido elegidos para continuar con la civilización humana y que sus «salvadores» habían tenido que escenificar un secuestro para evitar el pánico masivo.[2][1] Además, se les dijo que había múltiples complejos de cavernas, como los que había bajo [[Elendel]]. El Grupo hizo todo lo posible por convencer a la gente, contratando actores para que interpretaran a supervivientes e incluso dejando entrar una vez a un «mutante del metal» en la ciudad.[2]
 
-Este artículo es muy corto. Por favor, ayuda a The Coppermind .
-|**[[Nacidos de la bruma Era 2\|Nacidos de la bruma Era 2]]**|
-|-|-|
-|**Personajes**|[[Waxillium Ladrian\|Waxillium Ladrian]] · [[Wayne\|Wayne]] · [[Marasi Colms\|Marasi Colms]] · [[Steris Harms\|Steris Harms]] · [[MeLaan\|MeLaan]] · [[Miles Dagouter\|Miles Dagouter]] · [[Ranette\|Ranette]] · [[Edwarn Ladrian\|Edwarn Ladrian]] · [[Paalm\|Sangradora]] · [[Claude Aradel\|Claude Aradel]] · [[Telsin Ladrian\|Telsin Ladrian]]|
-|**Lugares**|[[Elendel\|Elendel]] · [[Cuenca de Elendel\|Cuenca de Elendel]] · [[Los %C3%81ridos\|Los Áridos]] · [[Nueva Seran\|Nueva Seran]] · [[Bilming\|Bilming]] · [[Consorcio Malwish\|Consorcio Malwish]]|
-|**Cultura**|[[Iglesia del Superviviente\|Supervivencialismo]] · [[El Camino\|El Camino]] · [[Lasquismo\|Lasquismo]] · [[Trell (trellismo)\|Trellismo]]|
-|**Organizaciones**|[[El Grupo\|El Grupo]] · [[Desvanecedores\|Desvanecedores]] · [[Sangre Espectral\|Sangre Espectral]]|
-|**Periódicos**|[[El Diario de Elendel\|El Diario de Elendel]] · [[El Archivo Local\|El Archivo Local]] · [[El Nuevo Ascendiente\|El Nuevo Ascendiente]]|
-|**Otros**|[[Alto Imperial\|Alto Imperial]] · [[Acuerdo Alom%C3%A1ntico del 94\|El Acuerdo Alomántico del 94]]|
-
-|**[[Nacidos de la bruma (saga)\|Nacidos de la bruma]] ([[Scadrial\|Scadrial]])**|
-|-|-|
-|**Libros [[/wiki/Nacidos de la bruma#Era 1]]**|[[El Imperio Final (libro)\| El Imperio Final]] · [[El Pozo de la Ascensi%C3%B3n (libro)\| El Pozo de la Ascensión]] · [[El H%C3%A9roe de las Eras\|El Héroe de las Eras]] |
-|**Libros [[/wiki/Nacidos de la bruma#Era 2]]**|[[Aleaci%C3%B3n de ley\|Aleación de ley]] · [[Sombras de identidad\|Sombras de identidad]] · [[Brazales de Duelo (libro)\| Brazales de Duelo]] · [[El metal perdido\|El metal perdido]]  |
-|**[[Esquirla\|Esquirlas]]**|[[Conservaci%C3%B3n\|Conservación]] · [[Ruina\|Ruina]] · [[Armon%C3%ADa\|Armonía]]|
-|**Historia**|[[Scadrial cl%C3%A1sico\|Scadrial clásico]] · [[El Imperio Final (in-world)\| El Imperio Final]] · [[Catacendro\|Catacendro]] · [[Elendel\|Elendel]] · [[Scadriano del sur\|Scadriano del sur]]|
-|**Magia**|[[Artes met%C3%A1licas\|Artes metálicas]] ([[Alomancia\|Alomancia]], [[Feruquimia\|Feruquimia]], [[Hemalurgia\|Hemalurgia]]) · [[Nacido del metal\|Nacido del metal]] · [[/wiki/Alomancia#Nacido de la bruma]] · [[Brumoso\|Brumoso]] · [[Sabio\|Sabio]] · [[Ferrin\|Ferrin]] · [[Nacidoble\|Nacidoble]] · [[Composici%C3%B3n\|Composición]] · [[Atium\|Atium]] · [[Lerasium\|Lerasium]] · [[Armonium\|Armonium]] · [[Trellium\|Trellium]]|
-|**Multimedia**|[[Mistborn Adventure Game\|Mistborn Adventure Game‎‎]] · Mistborn: Birthright · [[Pel%C3%ADcula de Nacidos de la bruma\|Película de Nacidos de la bruma]] · Mistborn: House War|
-
-
-
-https://es.coppermind.net/wiki/La_Comunidad
+En algún momento, probablemente tras la muerte de Edwarn, Gave Entrone asumió el liderazgo del proyecto. Él, junto con Telsin Ladrian, también planeaba utilizar la ciudad de Peregrino, donde se desarrollaba el proyecto, como búnker en caso de que [[Autonomía]] invadiera. Durante 348 [[Catacendro\|PC]], [[Marasi Colms]] irrumpió en las instalaciones, donde convencería a varias personas de que lo que les habían contado sobre el mundo de arriba no era cierto. Tras enfrentarse a Gave, y derrotarlo con la ayuda de varias de las personas capturadas,[7] Marasi los condujo a la superficie, poniendo fin a la Comunidad.[8]

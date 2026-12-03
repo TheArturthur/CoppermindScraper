@@ -1,18 +1,17 @@
-|**Brigs Wennington**|
+---
+url: "https://es.coppermind.net/wiki/Brigs_Wennington"
+---
+|**Brigs Wennington **||
 |-|-|
-||
-|**Services**|Electrical lighting|
-|**City**|[[Elendel\|Elendel]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Brigs_Wennington_Lighting_advert.png]]||
+|**Servicios **|Luz eléctrica|
+|**Ciudad **|[[Elendel]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*Cultivated gentlemen in all octants agree; Only electric lights will do!*
-\-Do not be caught in the dark!
+>“*Los caballeros cultivados de todos los octantes están de acuerdo. ¡Solo la luz eléctrica vale! ¡Que no te pillen a oscuras! *”
+>\- Anuncio en el Diario de Elendel[1]
 
+**Brigs Wennington** es un negocio de luz eléctrica en [[Elendel]].[1]
 
-**Brigs Wennington** is a business in [[Elendel\|Elendel]] that sells electric lights.
-They are located at 4567 Cunning Place in the fifth Octant of Elendel. They advertise in *[[The Elendel Daily\|The Elendel Daily]]* telling potential customers to send them a runner with the number of rooms they want lit for an estimate.
-
-
-
-https://coppermind.net/wiki/Brigs_Wennington
+Se encuentra localizado en el 4567 de Cunning Place, en el Quinto Octante de Elendel. Se anuncian en el *[[Diario de Elendel]]*, avisando a sus potenciales compradores de que envíen una estimación de cuántas habitaciones quieren iluminar.[1]

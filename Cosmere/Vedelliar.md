@@ -1,12 +1,12 @@
-|**Vedelliar**|
+---
+url: "https://es.coppermind.net/wiki/Vedelliar"
+---
+|**Vedelliar **||
 |-|-|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Vedelliar** is a town in southeastern [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. It is near [[Rathalas\|Rathalas]], and contains a waystop.
-During the Battle at the Rift in 1163, [[Teleb\|Teleb's]] scouts claimed to have observed a caravan of traitors, including a [[Shardbearer\|Shardbearer]], fleeing Rathalas to the east towards Vedelliar and the [[Unclaimed Hills\|Unclaimed Hills]]. [[Tanalan\|Tanalan]] told [[Dalinar\|Dalinar]] that the traitor was [[Torol Sadeas\|Torol Sadeas]]. However, Teleb's scouts had been bribed into giving false information; the caravan was actually a trap laid by Tanalan to lure Dalinar away from the city into an ambush.
+**Vedelliar** es una ciudad en el sureste de [[Alezkar]] en [[Roshar]]. Está cerca de [[Rathalas]] y cuenta con una estación de paso.
 
-
-
-https://coppermind.net/wiki/Vedelliar
+Durante la batalla de la Grieta en 1163, Los exploradores de [[Teleb]] afirmaron haber observado una caravana de traidores, incluido un [[Portador de esquirlada\|portador de esquirlada]], huyendo de Rathalas hacia el este, en dirección a Vedelliar y las [[Colinas Irreclamadas]]. [[Tanalan]] le dijo a [[Dalinar]] que el traidor era [[Torol Sadeas]].[1] Sin embargo, los exploradores de Teleb habían sido sobornados para que dieran información falsa; la caravana era en realidad una trampa tendida por Tanalan para alejar a Dalinar de la ciudad y tenderle una emboscada.[2]

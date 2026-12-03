@@ -1,392 +1,146 @@
-|**Nazrilof**|
+---
+url: "https://es.coppermind.net/wiki/Nazrilof"
+aliases:
+  - "Nazh"
+---
+|**Nazrilof **||
 |-|-|
-||
-|**Abilities**|[[Worldhopper\|Worldhopper]], [[Cognitive Shadow\|Cognitive Shadow]]|
-|**Aliases**|Nazh, the Haunted Man|
-|**Species**|[[Shade\|Shade]]|
-|**Homeworld**|[[Threnody\|Threnody]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Nazh.jpg]]||
+|**Capacidades **|[[Saltamundos]]|
+|**Apodos **|Nazh, *el Hombre Encantado*[1][2][3]|
+|**Mundo natal **|[[Treno]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]*, *[[The Lost Metal\|The Lost Metal]]*, *[[Wind and Truth\|Wind and Truth]]*, and *[[Isles of the Emberdark\|Isles of the Emberdark]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*, *[[El metal perdido]]*, y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*Politeness. That's not how I work.*”
-\-Nazh[1]
+>“*Cortesía… Eso no va conmigo. *”
+>\- Nazh.[1]
 
+**Nazrilof**, quien responde por el apodo de **Nazh**,[4] es un misterioso [[Saltamundos\|saltamundos]] de [[Treno]][5] quien reúne documentos y esbozos de diferentes [[Cosmere\|planetas]] en favor de [[Khriss]].[6] También es el hombre del periódico *[[El Nuevo Ascendiente]]*  cuya pistola parece disparar [[Umbra\|umbras]].[1][2] Nazrilof es su apellido; su nombre de pila aún no ha sido revelado.[7]
 
-**Nazrilof**, who goes by the nickname **Nazh**, is a mysterious [[Worldhopper\|worldhopper]] and a [[Shade\|shade]] from [[Threnody\|Threnody]] who gathers documents and creates sketches from different [[/wiki/Cosmere#Planets]] in the [[Cosmere\|cosmere]] on behalf of [[Khriss\|Khriss]]. He is also the man from *[[The New Ascendancy\|The New Ascendancy]]* broadsheet whose gun appears to shoot [[Shade\|shades]]. Nazrilof is his surname; his given name is yet to be revealed.
+## Apariencia y personalidad
 
-## Contents
+![[attachments/300px-Khriss_and_Nazh_by_paintweaver.jpg|Con <<Khriss\|Khriss>>]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+>“*Prefiero con mucho las manchas de sangre a las de tinta, de modo que la próxima vez envíame a algún lugar donde sea más probable morir de heridas que de calambres en las manos. *”
+>\- Nazh a Khriss.[8]
 
-2. [[#Nazh.27s maps and notes]] 
+Nazh es un hombre larguirucho con un apretado y estrecho rostro, pelo rubio y ojos azules.[9][1] Suele vestirse para encajar con los lugareños ––[[Skaa\|skaa]] en [[Scadrial]], o en un [[Fervoroso\|fervoroso]] en [[Roshar]]––, incluso cuando no se encuentra entre la gente del planeta.[9][10] Cuando no está mezclado con los habitantes, habla con un leve acento, posiblemente de [[Treno]]. Es algo asustadizo y tiene un fuerte temperamento, pasando de estar calmado a molesto en un momento. Es también muy propenso a maldecir.[11][9]
 
+No le gusta ser sorprendido o superado por otros, y sospecha con facilidad de los extraños.[9] Dicho esto, también parece disfrutar de la emoción, prefiriendo vastamente luchar por su vida que estudiar tranquilo o la erudición. Con todo, puede ser increíblemente paciente, y tiene cerebro como para ser erudito, al menos por un tiempo, pero no le gustan las personas que hablan con acertijos y palabras adornadas, prefiriendo a quienes van al grano.[8][12]
 
-3 History. [[#History]] 
+Suele frustrarse con las tareas que se le encomiendan, pero siempre las lleva a cabo poniendo lo mejor de sus capacidades, incluso cuando parecen imposibles.[13] A pesar de sus frecuentes quejas, aparenta pasárselo bien en los mundos que visita, y le entristece la perspectiva de su destrucción. Puede ser condescendiente con otros, especialmente con aquellos no conscientes del [[Cosmere]] y se molesta cuando le estorban en sus misiones.[9][14][2] Con aquellos que son conscientes del Cosmere, puede ser sarcástico, sardónico y a veces burlón.[8] Sin embargo, no le falta empatía, y ayudará a otros si está dentro de su poder.[9] También parece estar encariñado particularmente con [[Khriss]], llamándola “mi amiga” en casi todas las anotaciones que le deja.[15]
 
-3. [[#Early Worldhopping]] 
-3. [[#Death of Preservation]] 
-3. [[#Roshar]] 
-3. [[#Time on Scadrial]] 
+Nazh probablemente disfrute de beber, y está familiarizado con varios tipos de alcohol.[16] Lleva cuenta estricta de lo que se le debe.[17][18] Su comida favorita es una especie de berenjena frita nativa de Treno.[19]
 
-3. [[#The Ghastly Gondola incident]] 
-3. [[#The Compass of Spirits]] 
+## Atributos y habilidades
 
+![[attachments/444px-Nazrilof_by_Ashley_Coad.png|Nazh en <<Treno\|Treno>>]] 
+Nazh es un artista cualificado, capaz de leer y dibujar [[Glifos\|glifos]] rosharianos  tan solo verlos en gente de a pie.[14] Es capaz de infiltrarse entre la población de varios planetas sin aparentes problemas, y puede encontrar salida incluso en las circunstancias más inconvenientes y situaciones peliagudas, aunque no siempre con su dignidad intacta.[20][17] Es un hábil ladrón, aun así, está familiarizado con cierta variedad de cárceles, suficiente como para considerar algunas de ellas cómodas. Tal vez esté relacionado con ello su estado físico ––es capaz de correr más que un [[Sabueso-hacha\|sabueso-hacha]]––.[17][21]
 
-3. [[#The Dynamic]] 
+Como muchos [[Saltamundos\|saltamundos]], Nazh tiene alguna manera de ralentizar o detener su envejecimiento. También aparenta tener otros poderes, siendo capaz de bucear hasta el fondo del océano para recuperar un puñado de dibujos.[18] Además, podría tener algún tipo de habilidad para; o bien curarse a sí mismo o resistir cantidades de daño sobrehumanas, ya que no le asusta saltar a unos treinta metros de altura.[1] Tiene ciertas destrezas que lo hacen ideal para la exploración y robos que realiza para Khriss, pero cuáles son o si alguna de ellas es sobrenatural, es desconocido.[22]
 
+Se le ha visto con dos armas. Durante el tiempo de la muerte de Conservación, poseía un cuchillo, suficientemente largo para ser casi llamado una espada; no está particularmente unido a él, y se lo da a Kelsier para ayudarle con su misión.[9][23] Trescientos años más tarde se vio como usaba una pistola aparentemente capaz de disparar [[Umbra\|umbras]] como proyectiles, haciendo que todo lo que toquen se marchite y caiga a pedazos.[1][2]
 
-4 Relationships. [[#Relationships]] 
+## Historia
 
-4. [[#Khriss]] 
-4. [[#Nicelle Sauvage]] 
+### Primeros saltos entre mundos
 
+Nazh es nativo de [[Treno]]. El respeto con el que habla sobre las [[Umbra\|umbras]] sugiere que podría haber vivido antes de que la [[Maldad]] llegara a [[Patria]], pero se desconoce cuando se marchó y qué le incitó para empezar a saltar mundos.[9] Su ciudad natal se llamaba Cianalis.[24]
 
-5 Development. [[#Development]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+En algún momento conoció a [[Khriss]], y le contó todo lo que sabía de su mundo natal, de las umbras y de la Maldad.[25] Los dos empezaron a viajar juntos, siguiendo los intereses de Khriss en otros planetas; no obstante, parece que solo Nazh atraviesa los otros mundos en el [[Reino Físico]], recolectando documentos y mapas para Khriss. Ella le deja a menudo por su cuenta, quedándose en lugares inciertos,  por lo visto sin importarle mucho donde le deje a él.[20]
 
+Una de esas situaciones ocurrió en [[Sel]], donde ella le abandonó en un lugar donde conseguir cualquier información era difícil. Aún así, fue capaz de encontrar un mapa de [[Sycla]] y enviárselo a Khriss con su propias anotaciones.[20]
 
-## Appearance and Personality
-  With <<Khriss\|Khriss>>
-For more images, see [[Nazrilof/Gallery\|/Gallery]].
->“*I prefer bloodstains to inkstains any day, so next time send me somewhere I'm more likely to die from wounds than from handcramps.*”
-\-Nazh to Khriss[8]
+### Muerte de Conservación
 
+![[attachments/200px-AU_Secret_History.jpeg|<<Kelsier\|Kelsier>> conociendo a Nazh y <<Khriss\|Khriss>>]] 
 
-Nazh is a lanky man with a narrow, pinched face, blonde hair and blue eyes. He tends to dress to fit in with the locals -- [[Skaa\|skaa]] on [[Scadrial\|Scadrial]], or an [[Ardent\|ardent]] on [[Roshar\|Roshar]], even when not among the planet's people. When not blending in, he speaks with a faint, possibly [[Threnodite\|Threnodite]] accent. He's rather skittish, and seems to have a hair-trigger temper, going from calm to annoyed in a moment. He is also very prone to swearing.
-He dislikes being surprised and one-upped by others, and is highly suspicious of strangers. This being said, he seems to enjoy excitement, vastly preferring fighting for his life to quiet study and scholarship. He can still be incredibly patient, and does have the mind to be scholarly, at least for a while, but he dislikes people who speak in riddles and flowery language, preferring that people get to the point.
-He's often frustrated with tasks he's given, but will always accomplish them to the best of his abilities, even if they appear impossible. Despite his frequent complaints, he seems to enjoy the worlds he visits, and finds the prospect of their destruction saddening. He can be condescending to others, especially people who aren't [[Cosmere\|cosmere]]-aware, and gets annoyed when they're in the way of his missions. To those who know more about the cosmere, he can be snarky, sardonic and occasionally teasing. However, he doesn't lack empathy, and will help others if it is within his power. He seems fond of [[Khriss\|Khriss]] in particular, calling her "my friend" in almost every annotation he leaves her.
-Nazh seems to enjoy drinking, and is familiar with various types of alcohol. He keeps track of what is owed to him fairly strictly. His favorite food is a fried eggplant-like plant native to Threnody.
+>“*Tú y los tuyos estáis en graves apuros, pero este sitio me gusta bastante. Con su condenada bruma y todo. *”
+>\- Nazh a Kelsier.[9]
 
-## Attributes and Abilities
-  Nazh on <<Threnody\|Threnody>>
-Nazh is a skilled artist, able to read and draw Rosharan [[Glyph\|glyphs]] from just seeing them on moving people. He's able to infiltrate the population of various planets without any apparent issues, and can find his way out of even the most inconvenient circumstances and sticky situations, though not always with his dignity intact. He's an accomplished thief, though he's also familiar with a variety of jails, enough to consider some pleasant. Perhaps related to that is his physical fitness -- he's able to outrun an [[Axehound\|axehound]].
-Like many [[Worldhopper\|worldhoppers]], Nazh has some way to slow down or halt his aging. He seems to have some other powers as well, being able to dive to the bottom of the ocean to recover a bunch of drawings. He might have some sort of ability to either heal himself or withstand superhuman amounts of damage, as he's not afraid of jumping down over a hundred feet. He has some skills that make him a natural fit for the scouting and thievery he does for Khriss, but what those are and whether any of them are magical or supernatural are unknown.
-He's seen with two weapons. Around the time of [[Preservation\|Preservation's]] death, he possesses a knife, long enough to almost be called a sword; he is not particularly attached to it, and gives it to Kelsier to aid him with his mission. Three hundred years later, he's seen using a gun that appears to be capable of firing [[Shade\|shades]] as projectiles, causing anything it hits to wither and crumble away.
+Nazh y Khriss llegaron a [[Scadrial]] para presenciar la muerte de [[Conservación]].[9] Nazh visitó el Reino Físico del planeta en algún momento cercano al [[Colapso]] y el [[Asedio de Luthadel]], recogiendo y anotando un mapa de la ciudad.[26][27] Mientras estaba en Scadrial, fingía ser un [[Skaa\|skaa]], y usaba las ropas incluso cuando se marchó del planeta. Fue capaz de volver al [[Subastral\|subastral]] de Scadrial antes de que [[Kelsier]] destruyese los [[Pozos de Hathsin]], hecho que interrumpió el viaje entre los dos Reinos.[9]
 
-### Nazh's maps and notes
+Un tiempo más tarde, siguiendo la sugerencia de [[Conservación]], [[Kelsier]], ahora una [[Sombra cognitiva\|sombra cognitiva]], localizó el campamento de Khriss y Nazh en el subastral [[Scadrial\|scadriano]]. Su sorpresa conmocionó a Nazh, quien se mantuvo nervioso y atento a él durante la reunión, ofendido con Kelsier tanto por sorprenderle como por robarle su cuchillo brevemente. Mientras Kelsier y Khriss hablaban, Nazh intentó ––y fracasó–– intimidar al anterior, y cuando Kelsier pidió aprender más sobre el Cosmere, Nazh se burló de él, insinuando que no estaba preparado para conocer la verdad.[9]
 
-Maps
-
-
-
-[[Oathgate\|Oathgates]]
-
-
-
-
-
-
-Status of occupied [[Alethkar\|Alethkar]] in 1175.
-
-
-
-
-
-
-[[Shattered Plains\|Shattered Plains]]
-
-
-
-
-
-
-Defensive plans for [[Narak\|Narak]]
-
-
-
-
-
-
-[[Frostlands\|Frostlands]]
-
-
-
-
-
-
-The war in [[Emul\|Emul]]
-
-
-
-
-
-
-[[Azimir\|Azimir]]
-
-
-
-
-
-
-[[Shin\|Shin]] [[Monastery of Truth\|Monastery of Truth]] map
-
-
-
-
-
-
-[[Sea of Souls\|Sea of Souls]]
-
-
-
-
-
-
-[[Sea of Lost Lights\|Sea of Lost Lights]]
-
-
-
-
-
-
-[[Luthadel\|Luthadel]]
-
-
-
-
-
-
-Annotated [[Elendel\|Elendel]] map
-
-
-
-
-
-
-Updated annotated Elendel Map
-
-
-
-
-
-
-[[New Seran\|New Seran]]
-
-
-
-
-
-
-[[Sycla\|Sycla]]
-
-
-
-
-
-Notes
-
-
-
-[[Shallan's sketchbook\|Shallan's sketchbook]] page
-
-
-
-
-
-
-[[Vorin\|Vorin]] male fashion folio
-
-
-
-
-
-
-[[Vorin\|Vorin]] female fashion folio
-
-
-
-
-
-
-[[Takama\|Takama]] fashion folio
-
-
-
-
-
-
- fashion folio
-
-
-
-
-
-
-[[Azish\|Azish]] male fashion folio
-
-
-
-
-
-
-[[Thaylen\|Thaylen]] female fashion folio
-
-
-
-
-
-
-[[Singer\|Singer]] fashion folio
-
-
-
-
-
-
-[[Regal\|Regal]] fashion folio
-
-
-
-
-
-
-[[Stormseat\|Stormseat]] mosaic
-
-
-
-
-
-
-Wine types
-
-
-
-
-
-
-[[Thunderclast\|Thunderclasts]]
-
-
-
-
-
-
-Scroll of [[Stance\|Stances]]
-
-
-
-
-
-
-[[Bridge Four\|Bridge Four]] [[Glyph\|glyphs]]
-
-
-
-
-
-
-[[Glyph\|Glyphs]], page 1
-
-
-
-
-
-
-Glyphs, page 2
-
-
-
-
-
-
-[[Navani\|Navani's]] [[Ketek\|ketek]]
-
-
-
-
-
-
-[[Jasnah\|Jasnah's]] [[Ketek\|ketek]]
-
-
-
-
-## History
-### Early Worldhopping
-Nazh is a native [[Threnodite\|Threnodite]]. The respect with which he speaks of [[Shade\|shades]] suggests he might've lived there prior to [[Evil\|Evil's]] coming to the [[Homeland\|Homeland]], but it is unknown when he left, and what prompted him to start worldhopping. His home town was named Cianalis.
-At some point, he met [[Khriss\|Khriss]], and told her as much as he knew about his homeworld, the shades, and Evil. The two began to travel together, following Khriss' interest in other planets; however, it seems that only Nazh actually traversed the other worlds in the [[Physical Realm\|Physical Realm]], collecting documents and maps for Khriss. She would often leave him on his own, herself staying at places unknown, seemingly without much care for where she dropped him off.
-One such situation occurred on [[Sel\|Sel]], where she abandoned him at a place where accessing any information was difficult. He still managed to find a map of [[Sycla\|Sycla]] and send it over to Khriss with his own annotations.
-
-### Death of Preservation
-  <<Kelsier\|Kelsier>> meeting Nazh and <<Khriss\|Khriss>>
->“*It's a bad state you and yours are in, but I rather like this place. Damnable mists and all.*”
-\-Nazh to Kelsier[9]
-
-
-Nazh and Khriss arrived on [[Scadrial\|Scadrial]] to witness [[Preservation\|Preservation's]] death. Nazh visited the planet's Physical Realm sometime around the [[Collapse\|Collapse]] and the [[Siege of Luthadel\|Siege of Luthadel]], collecting and annotating a map of the city. When on Scadrial, he pretended to be a [[Skaa\|skaa]], and retained the clothes even when he left the planet. He managed to return back to Scadrial's [[Subastral\|subastral]] before [[Kelsier\|Kelsier]] destroyed the [[Pits of Hathsin\|Pits of Hathsin]], which cut off the travel between the two Realms.
-Some time afterwards, at [[Preservation\|Preservation's]] suggestion, [[Kelsier\|Kelsier]], now a [[Cognitive Shadow\|Cognitive Shadow]], located Khriss and Nazh's camp in the Scadrian subastral. His surprise visit shocked Nazh, who remained fidgety and brash towards him throughout the meeting, resenting Kelsier both for surprising him and for briefly stealing his knife. As Kelsier and Khriss talked, Nazh tried -- and failed -- to intimidate the former, and when Kelsier asked to learn more about the greater cosmere, Nazh mocked him for it, suggesting he wasn't ready to learn the truth.
-[[Khriss\|Khriss]] eventually decided against helping Kelsier, and declared that the two of them would leave the planet before Preservation died. Nazh initially went with her, leaving Kelsier behind; however, he eventually returned. Expressing his support for Kelsier's cause, he gifted the man his knife and pointed him towards the [[Ire\|Ire]] base before departing once more. Kelsier would eventually use the knife to smash [[Ire's orb\|Ire's orb]] and ascend to Preservation. He lost it at some point between then and [[Ruin\|Ruin's]] death.
+Finalmente, [[Khriss]] decidió en contra de ayudar a Kelsier, y declaró que ambos dejarían el planeta antes de que Conservación muriese. Nazh fue primero con ella, dejando a Kelsier atrás; sin embargo volvió al cabo de un rato. Expresando su apoyo por la causa de Kelsier, le regaló su cuchillo y le señaló hacia la base de los [[Ire]] antes de partir una vez más.[9] Kelsier eventualmente usaría el cuchillo para hacer pedazos el [[Orbe de Ire\|orbe de Ire]] y Ascender a Conservación.[28] Lo perdió en algún momento antes de la muerte de [[Ruina]].[29]
 
 ### Roshar
->“*I had to spend hours watching the bridgemen to sketch their stupid forehead glyphs so you could have them, my friend.*”
-\-Nazh[14]
 
+>“*Tuve que observar durante horas a los hombres de los puentes para dibujar los estúpidos glifos de sus frentes, amiga mía. *”
+>\- Nazh.[14]
 
-Nazh travelled to Roshar prior to the year 1173. At some point, possibly before crossing over to the [[Physical Realm\|Physical Realm]], he traversed quite extensively the region of [[Shadesmar\|Shadesmar]] known as the [[Sea of Lost Lights\|Sea of Lost Lights]]. Among others, he stole a map of the area from a creature named [[Smolderbrand\|Smolderbrand]], got himself locked up in a jail in [[Ravizadth\|Ravizadth]] for fishing for a [[Spren\|spren]] to do a job for him, and travelled from [[Candlemore\|Candlemore]] to [[Celebrant\|Celebrant]] on a [[Mandra\|mandra]]. The latter was apparently the result of a bet he had with [[Khriss\|Khriss]], and netted him some silver pieces.
-He spent a longer while infiltrating the [[Calligraphers Guild\|Calligraphers Guild]], as Khriss wished to learn its secrets. Though he disliked the work, he eventually managed to find out the mystery, and discovered that the "deep, dark secret" of the guild was that the glyphs could be read phonetically. He ribbed Khriss about it, joking that she likely expected something more esoteric. He eventually stole a scroll explaining duelling stances from the Guild and fled, pursued by an [[Axehound\|axehound]]. Either before or after that happened, he found the time to experiment with Rosharan alcohols, getting so drunk on [[Horneater white\|Horneater white]], he ended up getting a tattoo of an embarrassing [[Glyph\|glyph]].
-He or Khriss seemed to have some interest in [[Shallan\|Shallan]] and her journey; he marked where she made landfall on the map of [[Frostlands\|Frostlands]], and dove to retrieve some of her old drawings from the bottom of the sea. He was also apparently interested in [[Kaladin\|Kaladin]] on Khriss' behalf. In 1173, he was in the [[Alethi\|Alethi]] warcamps on the [[Shattered Plains\|Shattered Plains]], where he observed the recently-freed [[Bridge Four\|Bridge Four]] to sketch the glyphs tattooed on their foreheads, as well as their uniform insignia and [[Kaladin\|Kaladin's]] slave brands. He also tried to enter a meeting of the [[Bridgemen\|bridgemen]], posing as an [[Ardent\|ardent]], but was escorted out.
-While in the camps, he snatched [[Shallan\|Shallan's]] symmetrical map of the Plains, though he refused to provide Khriss with a detailed one showing every plateau, as he'd have to create it himself. He also gained access to [[Navani's journal\|Navani's journal]] and reproduced the [[Ketek\|ketek]] on its cover. He might've been present at [[Shallan\|Shallan]] and [[Adolin\|Adolin's]] wedding, as he also learned the ketek that [[Jasnah\|Jasnah]] had composed for the occasion.
-Nazh also travelled throughout the [[Sea of Souls\|Sea of Souls]], visiting locations including [[Perpetual Sobriety\|Perpetual Sobriety]], [[Ageless Beauty\|Ageless Beauty]], and [[Abiding Light\|Abiding Light]]. He again seemed to take an interest in Shallan, and marked the path of her and [[Adolin\|Adolin's]] voyage from [[Nohadon's Stairways\|Nohadon's Stairways]] to [[Nameless\|Nameless]].
-Nazh was sent to embed himself among the [[Stonewards\|Stonewards]], and found ways to look at the nature of [[Intent\|Intent]] as it relates to [[Stoneshaping\|Stoneshaping]].
-Nazh obtained three maps related to the final ten days before the [[Night of Sorrows\|Night of Sorrows]]. He stole a map of the [[Shinovar\|Shin]] [[Monastery of Truth\|Monasteries]], and obtained a map of the Shattered Plains detailing the [[Coalition of monarchs\|Coalition of monarchs]] battle against [[Odium\|Odium's]] forces. He also stole a map of the city of [[Azimir\|Azimir]], detailing the path [[Terushal\|Terushal]] took during the battle of Azimir. He was caught with the map and made to sign paperwork and pay a fine before being allowed to steal it.
+Nazh viajó a Roshar antes del año 1173. En algún punto, posiblemente antes de cruzar al [[Reino Físico]], atravesó extensamente la región de [[Shadesmar]] conocida como [[Mar de las Luces Perdidas]]. Entre otros, robó un mapa del área a una criatura llamada [[Marcadiente]], hizo que le encerrasen en [[Ravizadth]] por pescar para un [[Spren\|spren]] para un trabajo pa él y viajó de [[Villacandela]] a [[Celebrant]] en un [[Mandra\|mandra]]. Lo último fue el resultado de una apuesta que tenía con [[Khriss]], quien le compensó con unas piezas de plata.[17][30]
 
-### Time on Scadrial
-#### The Ghastly Gondola incident
->“*I don't care if [this map]'s the Survivor's bathrobe! **Just give it to me!***”
-\-Nazh to Nicelle Sauvage[1]
+Se quedó un tiempo más mientras se infiltraba en el [[Gremio de Calígrafos]], ya que Khriss quería conocer sus secretos. Aunque le disgustaba el trabajo, finalmente fue capaz de averiguar el misterio, y descubrió que el “reservado, oscuro secreto” del gremio era que los glifos pueden ser leídos fonéticamente. Se mofó de Khris sobre ello, bromeando con que esperase algo más esotérico.[8] Eventualmente robó un papiro del gremio que explicaba las posiciones de duelo, mientras escapaba de un [[Sabueso-hacha\|sabueso-hacha]].[21] Bien antes o después de que eso pasara, encontró el tiempo para experimentar con los alcoholes rosharianos, emborrachándose con un [[Blanco comecuernos\|blanco comecuernos]],acabando con un tatuaje de un [[Glifo\|glifo]] embarazoso.[31]
 
+Él o Khriss parecieron tener algún interés en [[Shallan]] y su viaje; Nazh apuntó donde recaló en el mapa de las [[Tierras Heladas]], y buceó para recuperar algunos de sus antiguos dibujos del fondo del océano.[13][18] Por lo visto, también estaba interesado en [[Kaladin]] en favor de Khriss. En 1173, estaba en los campamentos de guerra [[Alezi\|alezi]] en las [[Llanuras Quebradas]], donde observó al recientemente liberado [[Puente Cuatro]] para delinear los glifos tatuados en sus frentes, así como la insignia del uniforme y las marcas de esclavo de [[Kaladin]].[14] También intentó entrar en una reunión de los [[Hombres de los puentes\|hombres de los puentes]], fingiendo ser [[Fervoroso\|fervoroso]],  pero fue escoltado fuera.[10]
 
-  fighting <<Nicki Savage\|Nicelle>> on the gondola
-Some three and a half hundred years after the [[Catacendre\|Catacendre]], and a few years after his trip to Roshar, Nazh returned to [[Scadrial\|Scadrial]], now equipped with a gun seemingly capable of firing [[Shade\|shades]] and using them as weapons. He obtained and annotated a map of [[Elendel\|Elendel]] made by the [[Canton of Cartography\|Canton of Cartography]], and passed it to Khriss. This time, both of them visited Scadrial's Physical Realm together for at least a short time, and put out an advertisement in *[[The New Ascendancy\|The New Ascendancy]]* newspaper asking that people hearing talking tools report it to "K and N".
-Khriss either remained in or travelled to [[New Seran\|New Seran]], eventually meeting [[Wax\|Wax]] at a ball and questioning him about his abilities. Nazh, meanwhile, attempted to retrieve a map of [[New Seran\|New Seran]] inherited by [[Nicelle Sauvage\|Nicelle Sauvage]]. [[Nicelle Sauvage\|Nicelle Sauvage]] later published her encounter with Nazh on a broadsheet, possibly with exaggeration for dramatic effects. For this particular job, he dressed up in a [[Mistcloak\|mistcloak]] for unknown reasons. Nazh managed to acquire the map, but Nicelle pursued him onto a gondola of a cable train riding above the city. In return, Nazh opened fire from his shade gun, trying to make it seem as though he wanted to kill her so that she'd leave him alone.
-Nicelle, however, managed to use her [[Leecher\|leecher]] abilities to disarm the gun, to Nazh's shock. He managed to reactivate it in a few moments, but Nicelle quickly kicked it out of the gondola altogether and went for the map. The two struggled for it, with Nazh yelling at Nicelle in frustration to let go and Nicelle insisting that one, the map was her inheritance, and two, Nazh could've been much more polite about trying to acquire it. Nazh eventually resolved the situation by slicing the map in half and jumping off the gondola. He himself retained the part showing the city, while Nicelle had the half with a hidden pocket. It's unknown which was of greater interest to Nazh, and whether he was even aware of the hidden pocket's existence.
+Mientras estuvo en los campamentos, arrebató el mapa simétrico de las Llanuras de [[Shallan]], aunque se negó a proporcionarle a Khriss uno detallado señalando cada planicie individualmente, ya que tendría que crearlo por sí mismo.[32] Además, consiguió acceso al [[Diario de Navani]] y reprodujo el [[Ketek\|ketek]] de su portada.[33] Podría haber estado presente en la boda de [[Shallan]] y [[Adolin]], ya que también se enteró del ketek que [[Jasnah]] compuso para la ocasión.[34]
 
-#### The Compass of Spirits
-Over the following six years Nicelle's and Nazh's paths crossed many time until eventually Nicki began to count him as one of her adventuring companions. During this time they each made a promise to the other that they would explore the cosmere together as their relationship took on a romantic tension.
-During one adventure they were on a quest to find an item Nicelle called 'The Compass of Spirits' which she claimed sent the bearer to the 'ghostly dimension', supposedly Shadesmar, Nicelle seemed convinced that the fate of Scadrial depended on their quest's success. Eventually the pair managed to collect the Compass of Spirits along with the key needed to open it up only for [[Vila Mecant\|Vila Mecant]] to steal the compass off them, panicked Nicelle told Nazh to run away with the key before Vila could take it as well whilst she went to retrieve the Compass. Nicelle ultimately proved successful in her task and reunited with Nazh, then Nazh moved as if to kiss her but instead pickpocketed the Compass and used it to escape to the ghostly dimension himself, apologizing whilst doing so. Nicelle was devastated with this development and considered her mission failed until the two [[Kandra\|kandra]] alongside her informed her that there existed another means to enter the ghostly dimension.
+Nazh también viajó por el [[Mar de las Almas]], visitando lugares como [[Sobriedad Perpetua]], [[Belleza Atemporal]] y [[Luz Perdurable]]. De nuevo pareció interesarse por Shallan, y marcó el camino del viaje de ella y [[Adolin]] desde las [[Escaleras de Nohadon]] hasta [[Innominado]].[35]
 
-### The Dynamic
-At some point, Nazh died and became a [[Shade\|Shade]], and started traveling with [[Starling\|Starling]] and the crew of the [[Dynamic\|Dynamic]]. He worked as the ship security officer. He backed Starling when she led a mutiny against Captain [[Crow\|Crow]], and help distract the captain while the others saved an [[Iriali\|Iriali]] family from a [[Evil\|type 1-6 Threnodite entity]].
-The crew later followed a map given to them from the Iriali family to an [[Dakwara's island\|island]] in the [[/wiki/Cognitive Realm#Emberdark]], where they were taken prisoner by [[Malwish Empire\|Malwish]] Scadrians. The Malwish threatened to execute [[Leonore\|Leonore]], and Nazh tried to defend her, but was imprisoned in a shade prison. The Malwish let Leonore go, as the entire point of the threat was to trick and capture Nazh.
-After Starling used the [[Intensifier\|Intensifier]] to create a power cut, [[Ed\|Ed]] and [[Aditil\|Aditil]] freed Nazh from the shade prison. He then destroyed the control panels to the Malwish's [[MW-232\|spacecrafts]], allowing the Dynamic to safely flee. He also assisted Starling in saving [[Chrysalis\|Chrysalis]].
-[[Dusk\|Dusk]] led the crew of the Dynamic to [[Patji's Eye\|Patji's Eye]], the perpendicularity on [[First of the Sun\|First of the Sun]]. They spent six months of shore leave there, and left the planet after the inaugural voyage of the [[Navigator\|Navigators]]. Nazh and the others promised Starling that they would find a way to free her from her manacles and return her draconic powers to her. The crew decided to travel to the [[Grand Apparatus\|Grand Apparatus]] in order to achieve this.
+Nazh fue enviado a integrarse en la [[Orden de los Custodios de la Piedra]] y encontró formas de ver la naturaleza de la [[Intención]] en relación con la [[Escultura de piedra]][36][37]
 
-## Relationships
-  Nazh carrying <<Khriss\|Khriss's>> things
+### Tiempo en Scadrial
+
+>“*Como si es el albornoz del Superviviente. **¡Dámelo!** *”
+>\- Nazh a Nicelle Sauvage.[1]
+
+![[attachments/300px-Ghastly_Gondola.jpg|Luchando contra <<Nicki Savage\|Nicelle>> en el funicular]] 
+Unos tres siglos y medio tras el [[Catacendro]], y unos pocos años después de su viaje a Roshar, Nazh volvió a [[Scadrial]], ahora equipado con una pistola aparentemente capaz de disparar [[Umbra\|umbras]] y usarlas como munición.[1][2] Obtuvo y anotó un mapa de [[Elendel]] hecho por el [[Cantón de la Cartografía]], y se lo pasó a Khriss.[15] Esta vez, ambos visitaron el Reino Físico de Scadrial juntos, por al menos un corto período de tiempo, y pusieron un anuncio en el periódico *[[El Nuevo Ascendiente]]* pidiendo a la gente que escuchase hablar a sus herramientas metálicas que lo reportasen a "K y N".[1]
+
+Khriss o bien se mantuvo allí o viajó a [[Nueva Seran]], conociendo a [[Wax]] en un baile, y preguntándole sobre sus habilidades.[38] Nazh, mientras tanto, intentó recuperar un mapa de Nueva Seran heredado por [[Nicelle Sauvage]]. Para este trabajo en particular, se puso una [[Capa de brumas\|capa de brumas]] por razones desconocidas. Consiguió adquirir el mapa, pero Nicelle le persiguió sobre un funicular de un tren por cable viajando sobre la ciudad. En respuesta, Nazh abrió fuego con su pistola de umbras, intentando que pareciese querer matarla, para que le dejase en paz.[1][2]
+
+Nicelle, no obstante, consiguió usar sus habilidades de [[Sanguijuela\|sanguijuela]] para desarmar la pistola, para sorpresa de Nazh. Aún así fue capaz de reactivarla en unos segundos, pero Nicelle la echó de una patada del funicular y fue a por el mapa. Ambos forcejearon por él, con un frustrado Nazh gritando a Nicelle que le dejase en paz y Nicelle, insistiendo que: uno, el mapa era su herencia y dos, Nazh podría haber sido mucho más educado intentando adquirirlo. Nazh pudo por último resolver la situación cortando el mapa en dos y saltando del funicular. Él mantuvo la parte que enseña la ciudad, mientras que Nicelle se quedó con la mitad del bolsillo secreto.[1] Se desconoce cuál era de mayor interés para Nazh, o si siquiera era consciente de la existencia del bolsillo.
+
+#### La Brújula de los Espíritus
+
+Durante los seis años siguientes, los caminos de Nicelle y Nazh se cruzaron muchas veces hasta que, con el tiempo, Nicki empezó a contarlo como uno de sus compañeros de aventuras. Durante este tiempo, cada uno hizo al otro la promesa de que explorarían juntos el Cosmere, a medida que su relación adquiría una tensión romántica.[3]
+
+Durante una aventura, buscaban un objeto que Nicelle llamaba "la Brújula de los Espíritus" y que, según ella, enviaba al portador a la "dimensión fantasma", supuestamente Shadesmar. Nicelle parecía convencida de que el destino de Scadrial dependía del éxito de su búsqueda. Con el tiempo, la pareja consiguió reunir la Brújula de los Espíritus y la llave necesaria para abrirla, pero [[Vila Mecant]] les robó la brújula. Nicelle, presa del pánico, le dijo a Nazh que huyera con la llave antes de que Vila pudiera llevársela, mientras ella iba a recuperar la brújula. Al final, Nicelle consiguió su propósito y se reunió con Nazh, quien hizo ademán de besarla, pero en lugar de eso robó la brújula y la utilizó para escapar él mismo a la dimensión fantasma, disculpándose mientras lo hacía. Nicelle se sintió desolada por este suceso y consideró que su misión había fracasado, hasta que los dos [[Kandra\|kandra]] que la acompañaban le informaron de que existía otra forma de entrar en la dimensión fantasma.[3]
+
+## Relaciones
+
+![[attachments/335px-Khriss_and_Nazh_by_Elisgardor.jpg|Nazh cargando con las cosas de <<Khriss\|Khriss>>]] 
+
 ### Khriss
-Nazh works for [[Khriss\|Khriss]]; their exact relation is unclear, but he doesn't protest when called her manservant. The two have shared interests, but above all, he's fiercely loyal to her for unknown reasons. He travels to the various corners of the [[Cosmere\|cosmere]] and visits different places to acquire information -- mostly maps -- for her. He can be caustic and occasionally make fun of her, but he clearly likes her a lot, and always refers to her per "my friend". She, in turn, seems to have a bad habit of abandoning him in inconvenient places, which he doesn't seem to mind too much beyond how it affects his work.
-Though Nazh follows Khriss' commands, he is not blindly obedient; the two get into arguments fairly often. When he disagrees with something she does, he will do his own thing, such as giving his knife and information to [[Kelsier\|Kelsier]] after Khriss refused to assist the [[Cognitive Shadow\|Cognitive Shadow]]. He's also not above demanding that she compensate him for his losses, or pay him what he's owed from the bets between the two of them, and can sometimes make mild fun of her and her pursuit of secrets.
+
+Nazh trabaja para [[Khriss]]; su relación exacta no está clara, pero él no se molesta cuando le llaman su criado.[9] Los dos tienen intereses compartidos, pero sobre todo, él le es intensamente leal por razones que se desconocen.[39] Nazh viaja a varios rincones del [[Cosmere]] y visita distintos lugares para adquirir información ––mayoritariamente mapas–– para ella. Puede ser cáustico y ocasionalmente burlarse de Khriss, pero claramente la aprecia mucho, y siempre se refiere a ella como “mi amiga”.[15] Khriss, en cambio, parece tener el mal hábito de abandonarle en lugares inconvenientes, cosa que no aparenta preocuparle más allá de cómo afecta a su trabajo.[20]
+
+Aunque Nazh sigue las órdenes de Khriss, no la obedece ciegamente; los dos discuten bastante a menudo.[40] Cuándo él no está de acuerdo con algo que ella hace, actuará por su cuenta, como cuando le dio su cuchillo e información a [[Kelsier]] después de que Khriss rechazase ayudar a la [[Sombra cognitiva\|sombra cognitiva]].[9] Tampoco está en posición de exigir que le compense por sus pérdidas, o que le pague lo que le debe de las apuestas entre ellos dos, y puede hacer pequeñas burlas de ella y su búsqueda de secretos.[17][18][8]
 
 ### Nicelle Sauvage
->“*"You are entirely disagreeable!""Then you're starting to figure me out."*”
-\-Conversation between Nazh and Nicelle[1]
 
+>“*"¡Eres un ser miserable!" "Veo que empiezas a conocerme." *”
+>\- Conversación entre Nazh y Nicelle.[1]
 
-Nazh and [[Nicelle Sauvage\|Nicelle Sauvage]], known better under the pen name Nicki Savage, meet when the former tries to steal a map of [[New Seran\|New Seran]] that Nicelle has inherited. The map contains a hidden pocket with information from Nicelle's father, which is why she pursues Nazh and the two end up fighting over it (though, Nazh seems to be under the impression that this is just a regular, if very good map). Though angry with him for his theft and mystified by his odd weapon, Nicelle seems to find Nazh very attractive; she calls the timbre of his voice very enjoyable, and has apparently memorized his exact appearance.
+Nazh y [[Nicelle Sauvage]], mejor conocida por el seudónimo Nicki Savage, se conocieron cuando el anterior nombrado intentó robar un mapa de [[Nueva Seran]] que Nicelle había heredado. El mapa contenía un bolsillo oculto con información sobre el padre de Nicelle, que es la razón por la que lo persigue, acabando ambos peleando por él (Nazh parece pensar que es un normal, aunque muy buen mapa). Aún estando enfadada por el robo y desconcertada por su extraña arma, Nicelle encuentra a Nazh muy atractivo; menciona el timbre de su voz como agradable, y aparentemente ha memorizado su apariencia exacta.[1]
 
->“*You silly man. You'll never get rid of me that easily, it's you and me exploring the cosmere together forever. Just like we promised.*”
-\-Nicki talking to Nazh.[3]
+>“*No digas bobadas. No te librarñas de mi tan fácilmente. Tú y yo exploraremos juntos el Cosmere por siempre. Es lo que prometimos.*”
+>\- Nicki hablando con Nazh.[3]
 
-Nicelle later dramatizes the story for publishing it in *[[The New Ascendancy\|The New Ascendancy]]*, a [[New Seran\|New Seran]] broadsheet. Over the following six years Nicki and Nazh's paths crossed many times until Nicki began to consider him a companion in her group and they made a promise to each other that they would explore the cosmere together. Over time their dynamic took on a romantic tension. Ultimately however Nazh was forced to betray Nicki and steal the 'Compass of Spirits' for himself by tricking her into thinking they were about to kiss.
+Nicelle más tarde dramatiza la historia para publicarla en *[[El Nuevo Ascendiente]]*, un periódico de [[Nueva Seran]].[1] Durante los seis años siguientes, los caminos de Nicki y Nazh se cruzaron muchas veces, hasta que Nicki empezó a considerarlo un compañero de su grupo y se hicieron la promesa de que explorarían juntos el Cosmere. Con el tiempo, su dinámica adquirió una tensión romántica. Sin embargo, al final Nazh se vio obligado a traicionar a Nicki y robarle la "Brújula de los Espíritus" engañándola para que pensara que estaban a punto de besarse.[3]
 
-## Development
->“*Maybe [Khriss] has somebody who goes and gets the maps and labels them for her with pertinent information. (...) That allowed us to develop a character around that. Brandon said, “Why don’t we have Nazh do this?” to which I agreed, and Brandon said, “Isaac, welcome to the Cosmere.”*”
-\-Isaac Stewart[51]
+## Desarrollo
 
+>“*Quizás [Khriss] tiene a alguien que consigue los mapas y los etiqueta con información pertinente. (...) Eso nos permitió desarrollar un personaje alrededor de la idea. Brandon dijo, “¿Por qué no hacemos que sea Nazh?” con lo que estuve de acuerdo, y Brandon dijo, “Isaac, bienvenido al Cosmere.” *”
+>\- Isaac Stewart.[41]
 
-Brandon credits [[Isaac Stewart\|Isaac Stewart]] as source and inspiration for Nazh. He came about accidentally during the writing of *[[The Rithmatist\|The Rithmatist]]*. When discussing the book, Isaac kept mispronouncing [[Nalizar\|Nalizar]] as "Nazrilof". Brandon joked that the two were separate characters, with the latter being an alter-ego for Isaac himself, which became an inside joke in the writing group for a while. When the time came to create a map of [[Elendel\|Elendel]] for *[[The Alloy of Law\|The Alloy of Law]]*, however, Brandon and Isaac returned to the idea seriously, and decided to make Nazh Khriss' map-collecting sidekick.
-There are some plans to create more stories featuring Nazh, including a telling his backstory; so far, the only known detail is that his home town is called Cianalis, or some variation on the spelling thereof. When Khriss and Nazh met, and when Nazh left Threnody, has so far been left ambiguous so that Brandon has more liberty with plotting out the potential Threnody sequel tentatively titled *[[The Night Brigade\|The Night Brigade]]*. On the other hand, the how of [[Khriss\|Khriss]] and Nazh meeting will be partially revealed in the sequel to *[[White Sand\|White Sand]]*, if it's ever created. Isaac has also expressed the desire to write a novella focusing on [[Nicelle Sauvage\|Nicelle Sauvage]], featuring Nazh as a major character.
+Nazh fue creado por [[Isaac Stewart]]; por tanto le pertenecen los derechos del personaje.[42] Tuvo la idea accidentalmente durante la escritura de *[[El rithmatista]]*. Mientras discutían sobre el libro, Isaac seguía pronunciando mal [[Nalizar]] como  "Nazrilof". Brandon bromeaba diciendo que eran dos personajes separados, siendo el último un álter ego del mismo Isaac, lo que se convirtió en una broma interna en el grupo de escritura por un tiempo. Cuando llegó el momento de crear un mapa de [[Elendel]] para *[[Aleación de ley]]*, Brandon e Isaac volvieron con la idea seriamente, y decidieron hacer a Nazh el compañero colector de mapas de Khriss.[41]
 
-## Trivia
-Nazh is not the person writing the [[Ars Arcanum\|Ars Arcana]] (it is in fact [[Khriss\|Khriss]]), or the tattooist who gave the [[Bridgemen\|bridgemen]] of [[Bridge Four\|Bridge Four]] their tattoos.
-Brandon has compared Nazh to a "grumpy ". Isaac, meanwhile, says he's "basically a young ", and looks like him as well.
-Nazh's accent is meant to sound Scottish.
-Nazh is Isaac's second favorite character in the [[Cosmere\|cosmere]], after [[Dalinar\|Dalinar]].
-He likes fried  since they remind him of a similar vegetable from Threnody.
+Hay planes para crear más historias protagonizadas por Nazh, incluyendo una que cuente su historia personal; hasta ahora, el único detalle conocido es que su ciudad natal se llama Cianalis, o alguna variación de la ortografía de la misma. El momento en que Khriss y Nazh se conocieron, y el momento en que Nazh abandonó Treno, se ha dejado hasta ahora ambiguo para que Brandon tenga más libertad a la hora de trazar la potencial secuela en Treno, cuyo título provisional sería *[[The Night Brigade]]*.[43] Por otro lado, el cómo de la reunión de [[Khriss]] y Nazh se revelará parcialmente en la secuela de *[[Arena Blanca]]*, si es que se llega a crear. Isaac también ha expresado su deseo de escribir una novela centrada en [[Nicelle Sauvage]], con Nazh como personaje principal.[44][45]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Nazrilof
+- Nazh no es la persona que escribe el [[Ars Arcanum]][46] (es en realidad [[Khriss]]),  o el tatuador que les da a los [[Hombres de los puentes\|hombres]] del [[Puente Cuatro]] sus tatuajes.[47]
+
+- Brandon ha comparado a Nazh con un “James Bond gruñón".[22] Isaac, en cambio, dice que es “básicamente un joven Peter Capaldi"[11] e incluso se parece a él.[24]
+
+- El acento de Nazh está pensado como si sonase escocés.[24]
+
+- Nazh es el segundo personaje favorito de Isaac en el [[Cosmere]], después de [[Dalinar]].[48]
+
+- Le gustan las berenjenas, ya que le recuerdan a un vegetal parecido de Treno.[24]

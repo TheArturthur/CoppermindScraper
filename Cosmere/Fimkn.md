@@ -1,14 +1,14 @@
-|**Fimkn**|
+---
+url: "https://es.coppermind.net/wiki/Fimkn"
+---
+|**Fimkn **||
 |-|-|
-|**Profession**|Sailor, medic|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\| Dawnshard]]*|
+|**Oficio **|Marinero, médico|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Esquirla del Amanecer (novella)\|Esquirla del Amanecer]]*|
 
-**Fimkn** is a [[Thaylen\|Thaylen]] sailor and medic on the *[[Wandersail (1174 ship)\|Wandersail]]*.
-He was a member of the [[Expedition to Akinah\|expedition to Akinah]] and became friends with [[Lopen\|Lopen]] during the journey. After Lopen rescued [[Turlm\|Turlm]], who had fallen overboard, Fimkn came over to check on Turlm and then sent him belowdecks as another sailor had already come up to replace him. During the fight against the [[Sleepless\|Sleepless]] on [[Akinah\|Akinah]], Fimkn worked to bind the wounds of one of the men that was wounded.
+**Fimkn** es un marinero [[Thayleño\|thayleño]] y médico a bordo del *[[Vela Errante (barco año 1174)\|Vela Errante]]*.[1]
 
-
-
-https://coppermind.net/wiki/Fimkn
+Fue miembro de la [[Expedición a Akinah]] y se hizo amigo de [[Lopen]] durante el viaje. Cuando Lopen rescató a [[Turlm]], que había caído por la borda, Fimkn se acercó para ver cómo se encontraba Turlm y luego lo envió bajo cubierta, ya que otro marinero ya había subido para reemplazarlo.[1] Durante la lucha contra los [[Insomne\|Insomnes]] en [[Akinah]], Fimkn vendó las heridas de uno de los hombres que fue herido.[2]

@@ -1,17 +1,19 @@
-|**Vennis Hasting**|
+---
+url: "https://es.coppermind.net/wiki/Vennis_Hasting"
+---
+|**Vennis Hasting **||
 |-|-|
-|**Family**|[[House Hasting\|House Hasting]]|
-|**Profession**|Senator|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Familia **|[[Casa Hasting]]|
+|**Oficio **|Senador|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Vennis Hasting** is a powerful senator for [[House Hasting\|House Hasting]] in the [[Elendel\|Elendel]] Senate on [[Scadrial\|Scadrial]].
-House Hasting and [[House Erikell\|House Erikell]] were typically opposed to [[Waxillium Ladrian\|Waxillium Ladrian's]] political positions. In 348 [[Catacendre\|PC]], Wax and [[Steris\|Steris]] uncovered a scandal in which Vennis was bribing other senators for their votes. They used multiple handwriting analysts to confirm that incriminating letters were written in Vennis's own handwriting, which had distinctive loops. Despite the scandal, Vennis retained his powerful position.
-Shortly thereafter, [[Maraga\|Maraga]] showed Wax a letter from Vennis dated almost a year earlier that described a powerful bomb and implicated several other senators in a plot to dominate the [[Elendel Basin\|Elendel Basin]]. Although this information seemed to confirm some of Wax's suspicions about the [[Set\|Set]], the letter puzzled him since the Set could simply take power politically if they had so many senators on their side. Wax later found some letters from Vennis to [[Gave Entrone\|Gave Entrone]] when he and [[Wayne\|Wayne]] broke into the [[Silver House\|Silver House]], but they had nothing incriminating in them.
-After additional investigation, Wax—partly relying on his previous experience with Vennis's handwriting—realized that [[Telsin\|Telsin]] and the Set had forged the letter about the bomb. Gave had retained the innocuous letters from Vennis to help with the forgery. Telsin's plan was to blow up Elendel and then falsely claim that the Elendel senators had developed the bomb themselves before accidentally detonating it. This would have left a power vacuum and deflected the blame from the Set, allowing them to take over the Basin.
+**Vennis Hasting** es un poderoso senador de la [[Casa Hasting]] en el Senado de [[Elendel]] de [[Scadrial]].[1]
 
+La Casa Hasting y la [[Casa Erikell]] solían oponerse a las posturas políticas de [[Waxillium Ladrian]].[2] En 348 [[Catacendro\|PC]], Wax y [[Steris]] destaparon un escándalo en el que Vennis sobornaba a otros senadores para obtener sus votos. Utilizaron varios analistas caligráficos para confirmar que las cartas incriminatorias estaban escritas con la letra del propio Vennis, que tenía unos bucles distintivos.[3] A pesar del escándalo, Vennis conservó su poderosa posición.
 
+Poco después, [[Maraga]] mostró a Wax una carta de Vennis fechada casi un año antes que describía una poderosa bomba e implicaba a varios senadores más en un complot para dominar la [[Cuenca de Elendel\|cuenca de Elendel]]. Aunque esta información parecía confirmar algunas de las sospechas de Wax sobre [[El Grupo\|el Grupo]], la carta le desconcertó, ya que el Grupo podía simplemente tomar el poder político si tenía a tantos senadores de su lado.[3] Más tarde, Wax encontró unas cartas de Vennis a [[Gave Entrone]] cuando él y [[Wayne]] irrumpieron en la [[Casa Plateada]], pero no contenían nada incriminatorio.[4]
 
-https://coppermind.net/wiki/Vennis_Hasting
+Tras una investigación adicional, Wax 
+(basándose en parte en su experiencia previa con la letra de Vennis) se dio cuenta de que [[Telsin]] y el Grupo habían falsificado la carta sobre la bomba. Gave había conservado las cartas inocuas de Vennis para ayudar en la falsificación. El plan de Telsin consistía en volar Elendel y luego afirmar falsamente que los senadores de Elendel habían desarrollado ellos mismos la bomba antes de detonarla accidentalmente. Esto habría dejado un vacío de poder y desviado la culpa del Grupo, permitiéndoles hacerse con el control de la Cuenca.[3]

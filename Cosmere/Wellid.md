@@ -1,36 +1,30 @@
-|**Wellid**|
+---
+url: "https://es.coppermind.net/wiki/Wellid"
+---
+|**Wellid **||
 |-|-|
-|**Ancestors**|[[Wellen\|Wellen]]|
-|**Groups**|[[Set\|Set]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Ancestros **|[[Wellen]][1]|
+|**Grupo **|[[El Grupo]]🐱︎|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
->“*Delivering a payload. To Elendel. It's a weapon, right? We drop it off, then we get out of there?*”
-\-Wellid describing their mission to Gabria[2]
+>“*Transportar una carga. A Elendel. Es un arma, ¿verdad? Tenemos que dejarla y marcharnos de allí. *”
+>\- Wellid describiendo su misión a Gabria[2]
 
+**Wellid** es un miembro del [[El Grupo\|Grupo]] en [[Scadrial]].[2]
 
-**Wellid** is a member of the [[Set\|Set]] on [[Scadrial\|Scadrial]].
+## Apariencia y personalidad
 
-## Contents
+La mente de Wellid divaga y no está particularmente comprometido con la misión general del Grupo. A Wellid no le gusta navegar; la altura de la cubierta del barco sobre la superficie del océano y el choque de las olas le causan incomodidad. Su decisión de formar parte de la tripulación del [[Peltrenauta]] A16 se basa en la idea de que un buque de guerra sería el lugar más seguro para él durante el conflicto entre [[Bilming]] y [[Elendel]], ya que no sabe que se trata de una misión suicida. Por lo tanto, no es tan fanático como sus compañeros de tripulación.[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+## Historia
 
+>“*Maldición. Me refería a que buscara un bote salvavidas o algo.*”
+>\- Wayne después de que Wellid saltase por la borda[2]
 
-## Appearance and Personality
-Wellid's mind wanders, and he is not particularly invested in the Set's overall mission. He does not like sailing; the height of the ship's deck above the ocean surface and the crashing of the waves discomfort him. His decision to be part of the [[Pewternaut\|Pewternaut]] A16's crew is predicated on the idea that a warship would be the safest place for him during the conflict between [[Bilming\|Bilming]] and [[Elendel\|Elendel]], as he does not know that it is meant to be a suicide mission. As such, he is not the zealot that his fellow crew members are.
+En 348 [[Catacendro\|PC]], Wellid se ofreció como voluntario para formar parte de la tripulación que navegó el Peltrenauta A16 desde Bilming hasta Elendel. Después de una reunión informativa, le dieron una linterna y le dijeron que vigilase la cubierta. Wellid se sentía perturbado por las brumas y los extraños sonidos que escuchaba; al encender su linterna para mirar hacia abajo en las aguas, atrajo la atención de Gabria y ella lo reprendió. Poco después, [[Wax]] y [[Wayne]] subieron a la cubierta delante de él. Wax le apuntó con [[Vindicación]] y lo interrogaron sobre la ubicación de la bomba. Wayne le dijo que bajase del barco, así que Wellid inmediatamente se tiró por la borda. Llevaba un chaleco salvavidas, pero se desconoce si sobrevivió.[2]
 
-## History
->“*Damn. I meant for him to find a lifeboat or somethin'.*”
-\-Wayne after Wellid jumps overboard[2]
+## Curiosidades
 
-In 348 [[Catacendre\|PC]], Wellid volunteered to be part of the crew that sailed the Pewternaut A16 from Bilming to Elendel. After a briefing, he was given a lantern and told to keep watch on the deck. Wellid was disturbed by the mists and strange sounds that he heard; opening his lantern in order to look down at the waters, he attracted [[Gabria\|Gabria's]] attention and was rebuked by her. Shortly afterwards, [[Wax\|Wax]] and [[Wayne\|Wayne]] climbed onto the deck in front of him. Wax pointed [[Vindication\|Vindication]] at him and interrogated him about the bomb's location. Wayne told him to get off the boat, so Wellid immediately threw himself overboard. He was wearing a life jacket, but it is unknown whether he survived.
-
-## Trivia
-As a descendant of [[Wellen\|Wellen]], Wellid is another cameo for [[Dan Wells\|Dan Wells]].
-
-
-https://coppermind.net/wiki/Wellid
+- Como descendiente de [[Wellen]], Wellid es otro cameo de [[Dan Wells]].[1]

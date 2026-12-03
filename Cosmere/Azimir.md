@@ -1,50 +1,46 @@
-|**Azimir**|
+---
+url: "https://es.coppermind.net/wiki/Azimir"
+---
+|**Azimir **||
 |-|-|
-|**Nation**|[[Azir\|Azir]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Azir]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Azimir** is the capital city of [[Azir\|Azir]], and the seat of the [[Prime Aqasix\|Prime Aqasix]], the leader of the Azish Empire.
+**Azimir** es la capital de [[Azir]] y la sede del [[Aqasix Supremo]], el líder del imperio azishiano.[1]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 Citizens. [[#Citizens]] 
-3 Structure. [[#Structure]] 
+![[attachments/200px-Plan_of_the_City_of_Azimir.jpg|Plano de la ciudad de Azimir]] 
+Azimir está situado en la parte sur del país, cerca del borde con [[Tashikk]] y [[Emul]]. La zona está bien protegida de las altas tormentas.[2] Es una de las ciudades más grandes de [[Roshar]], con una población más grande que la de [[Kholinar]] y una densidad de población mucho mayor.[3][4]
 
-3. [[#Architecture]] 
-3. [[#Landmarks]] 
+## Ciudadanos
 
+Azimir alberga a una gran diversidad de personas. Sus calles cosmopolitas rebosan de gente de todo el imperio y más allá, incluidos comerciantes [[Thayleño\|thayleños]], diplomáticos [[Alezi\|alezi]] y turistas [[Iriali\|iriali]]. Los alguaciles de la ciudad, vestidos con uniformes negros, son conocidos por sepultar a los infractores bajo montones de trámites legales. Además, la población residente de Azimir incluye la mayor concentración de funcionarios, abogados y burócratas de todo Roshar.[5]
 
-4 History. [[#History]] 
-5 Notes. [[#Notes]] 
+## Estructura
 
+### Arquitectura
 
-## Geography
-  Plan of the City of Azimir
-Azimir is located in the southern part of the country, near the border with [[Tashikk\|Tashikk]] and [[Emul\|Emul]]. Its location is well-protected from highstorms. It is one of the larger cities on [[Roshar\|Roshar]], with population exceeding that of [[Kholinar\|Kholinar]], and far greater population density.
+Azimir es considerada la ciudad más grandiosa del Imperio azishiano, y sus habitantes creen que el diseño de su capital está inspirado divinamente. Los bulevares de la ciudad forman una intrincada cuadrícula urbana, con líneas ordenadas y simetría rígida que ejemplifican los ideales de la cultura azishiana. Tanto los edificios públicos como las residencias privadas se asientan sobre cimientos que datan de la época de los [[Cantores del alba\|cantores del alba]]. Azimir es considerada una de las metrópolis más seguras del mundo. Uno de los valiosos moldeadores de almas de Azir está ubicado en esta ciudad, y su legado es visible por toda ella, con muchos elementos, incluyendo los tejados, hechos de bronce.[5]
 
-## Citizens
-Azimir is home to a great deal of different people. Its cosmopolitan streets bustle with people from across the empire and beyond, including [[Thaylen\|Thaylen]] merchants, [[Alethi\|Alethi]] diplomats, and [[Iriali\|Iriali]] tourists. The city’s black-uniformed constables are notorious for burying perpetrators in mountains of legal paperwork. Additionally, Azimir’s resident population includes Roshar’s largest concentration of civil servants, barristers, and bureaucrats.
+### Lugares emblemáticos
 
-## Structure
-### Architecture
-Azimir is considered to be the grandest city in the Azish Empire, and its people believe their capital’s layout is divinely inspired. The city’s boulevards form an intricate urban grid, with orderly lines and rigid symmetry that exemplify the ideals of Azish culture. Public buildings and private residences alike stand on foundations that date back to the time of the [[Dawnsingers\|Dawnsingers]]. Azimir is regarded as one of the safest metropolises in the world. One of Azir’s precious soulcasters is stationed in this city, and its legacy can be seen throughout the city, with many things, including rooftops, being made of bronze.
+**El Palacio de Bronce**
 
-### Landmarks
+El [[Palacio de Bronce]] es la sede del gobierno [[Azishiano\|azishiano]] y residencia del [[Aqasix Supremo]]. Su nombre se debe a que está hecho mayoritariamente de este metal por [[Moldear almas\|moldeado de almas]]. Esto incluye torres, muros, árboles y demás elementos decoratorios.[2]
 
-The [[Bronze Palace\|Bronze Palace]] is the seat of the [[Azir\|Azish]] government, and the home of the [[Prime Aqasix\|Prime Aqasix]]. Its name comes from it being mostly made out of bronze through [[Soulcasting\|Soulcasting]]. This includes not only its walls and spires, but also trees and decorations.
+**El Gran Mercado**
 
+Es el distrito comercial interior de la ciudad, formado por un edificio muy grande cubierto por una cúpula de bronce. Está situado encima de la plataforma de la [[Puerta Jurada]]. Cuando los azishianos se dan cuenta de eso, lo vacían y lo transforman en un fuerte para protegerse de una posible invasión [[Alezkar\|alezi]], ya que piensan que solo se pueden transportar el interior de la cámara de control.[6]
 
-The city's indoor shopping district, an enormous building covered by a bronze dome. It is located on top of the city's [[Oathgate\|Oathgate]] platform. Upon learning of this fact, the Azish emptied it out and transformed it into a fort to protect against possible [[Alethkar\|Alethi]] invastion, thinking that only the contents of the control chamber could be teleported.
+## Historia
 
-## History
-Azimir is one of the oldest cities on the planet. That it has its own [[Oathgate\|Oathgate]] implies that it might've been the capital of [[Makabakam\|Makabakam]], the [[Silver Kingdoms\| Silver Kingdom]] within whose lands it would've laid during the Heraldic Epochs.
-In 1173, the city saw a string of assassinations as [[Szeth\|Szeth]], under orders from [[Taravangian\|Taravangian]], assassinated [[Prime Aqasix\|Prime Aqasix]] after Prime Aqasix as they were being elected, leading to a succession crisis as prospective candidates grew too fearful to apply. At the same time, the city was visited by the herald [[Nale\|Nale]], who was hunting [[Lift\|Lift]] for her [[Surgebinding\|Surgebinding]]. The meeting between them in the [[Bronze Palace\|Bronze Palace]] led to Lift revealing her abilities and [[Gawx\|Gawx]] being elected the new Prime after she healed him.
-Following the [[Everstorm\|Everstorm]], the former [[Parshmen\|Parshmen]] left the city, and attempted to sue the government for their back pay. While the negotiations took place, the Azish intended to destroy the city's [[Oathgate\|Oathgate]]. However, those plans were abandoned after [[Dalinar Kholin\|Dalinar Kholin]] convinced the Azish government to join his alliance and the Oathgate was unlocked by Lift for easy access to [[Urithiru\|Urithiru]], while the negotiations with the [[Singer\|Singers]] broke down with the arrival of the [[Fused\|Fused]].
+Azimir es una de las ciudades más antiguas del planeta. El hecho de que tenga una [[Puerta Jurada]] implica que podría haber sido la capital de [[Makabakam]], el [[Reinos Plateados\|Reino Plateado]] en el que se habría formado durante las Épocas Heráldicas.[7][8]
 
+En 1173 hay una serie de asesinatos en la ciudad ya que [[Szeth]], bajo las órdenes de [[Taravangian]], mata a los [[Aqasix Supremo\|Aqasix Supremos]] tan rápido como salen elegidos. Esto da lugar a una crisis de sucesión ya que los posibles candidatos tienen demasiado miedo como pare presentarse. También en esos días el heraldo [[Nale]] visita la ciudad, ya que está buscando a [[Lift]] por su [[Potenciación\|potenciación]]. El encuentro entre ambos en el [[Palacio de Bronce]] lleva a Lift a revelar sus habilidades y a la elección de [[Gawx]] como Supremo después de que Lift le cure.[2]
 
-
-https://coppermind.net/wiki/Azimir
+Siguiendo a la [[Tormenta eterna\|tormenta eterna]], los antes [[Parshmenios\|parshmenios]] dejan la ciudad y presentan una queja al gobierno.[6] Los azishianos planeaban destruir la [[Puerta Jurada]] durante las negociaciones, sin embargo, deciden no hacerlo después de que [[Dalinar Kholin]] convenciera al gobierno para unirse a su alianza. Más tarde, Lift desbloquea la Puerta Jurada para facilitar el acceso a [[Urithiru]], al tiempo que fracasan las negociaciones con los [[Cantor\|cantores]] con la llegada de los [[Fusionado\|fusionados]].[6]

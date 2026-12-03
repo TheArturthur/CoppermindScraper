@@ -1,39 +1,39 @@
-|**Yake**|
+---
+url: "https://es.coppermind.net/wiki/Yake"
+---
+|**Yake **||
 |-|-|
-|**Abilities**|[[Order of Windrunners\|Windrunner]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] , [[Bridge Four\|Bridge Four]], Sadeas army , Kholin army|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Capacidades **|[[Orden de los Corredores del Viento\|Corredor del Viento]][1]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Corredores del Viento\|Corredor del Viento]]), [[Puente Cuatro]]🐱︎, Ejército de Sadeas (formerly), Ejército de Kholin|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Yake** is a member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]].
+**Yake** es un miembro del [[Puente Cuatro]] en [[Roshar]].
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Powers and Abilities. [[#Powers and Abilities]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Yake es descrito como corpulento con brazos gruesos,[2][3] y presuntamente es un [[Ojos oscuros\|ojos oscuros]].[2]
 
+Se puede confiar en él, y sigue órdenes con eficacia.[2] No parece supersticioso, ya que descarta el [[Susurro de Muerte]] de [[Maps]] como "delirios de un moribundo".[3] Al principio parece introvertido,[4] pero más tarde al sentirse más cómodo, a menudo tomaba el pelo a sus compañeros del puente.[2]
 
-## Appearance and Personality
-Yake is described as stout with thick arms, and is presumably [[Darkeyes\|darkeyed]].
-Yake is reliable, and is quick to follow orders. He does not seem superstitious, as he dismisses [[Maps\|Maps's]] [[Death Rattle\|Death Rattle]] as "just dying delirium". He initially seems introverted, but later opens up and often teases his fellow bridgemen.
+## Poderes y habilidades
 
-## Powers and Abilities
-Yake is trained in the use of the spear, and received some special training regarding [[Shardblade\|Shardblades]].
-He became a [[Knights Radiant\|Radiant]] [[Windrunner\|Windrunner]] [[Squire\|squire]] to Kaladin, gaining the ability to breathe in [[Stormlight\|Stormlight]] and heal wounds, along with limited [[Surgebinding\|Surgebinding]] abilities when Kaladin was nearby. Yake presumably swears at least the [[Immortal Words\|Second Ideal]] of the Windrunners at some point; by 1175 all of the original Bridge Four members have reached that level or higher, except [[Rlain\|Rlain]] and [[Dabbid\|Dabbid]].
+Yake está entrenado en el uso de la lanza,[5] y recibió entrenamiento especial para [[Hoja esquirlada\|hojas esquirladas]].[2]
 
-## History
-Yake was already in the [[Torol Sadeas\|Sadeas]] [[Bridge crew\|bridge crews]] when [[Kaladin\|Kaladin]] arrived to the [[Shattered Plains\|Shattered Plains]] in 1173. The reason he was a bridgeman is unknown. He participated in the first bridge run actively led by Kaladin, and was among the last to arrive for duty, along with [[Dunny\|Dunny]] and [[Malop\|Malop]]. After [[Gaz\|Gaz]] put Bridge Four on chasm duty, Yake took notice of the growing camaraderie among the group but was reluctant to join their conversations. Weeks later, he was hit in the arm by an enemy arrow during a bridge run, leaving Bridge Four with only twenty-eight capable members.
-When [[Kaladin\|Kaladin]] was training Bridge Four how to fight with the spear, Yake and [[Hobber\|Hobber]] struggled with their thrusts; Kaladin asked [[Moash\|Moash]] to work with them.
-Yake, Moash, and [[Teft\|Teft]] were selected by Kaladin to train with [[Zahel\|Zahel]] and [[Ivis\|Ivis]], learning how to deal with [[Shardblade\|Shardblades]] and use [[Stances\|stances]]. Zahel chided Yake for picking up one of his colored stones. Yake briefly wielded a Blade, and was awestruck by it. He also practiced dodging blows from a Blade. He found Ivis attractive even though she was [[Lighteyes\|lighteyed]], unlike Kaladin.
-After becoming one of Kaladin's [[Squire\|squires]], he greeted [[Rlain\|Rlain]] during a training session and suggested that he should educate the new recruits in how to hold a spear. He and [[Eth\|Eth]] asked Rlain about the [[Fused\|Fused]] attacking caravans, making the common error of lumping the [[Listeners\|listeners]] in with other [[Singers\|singers]].
+Se convirtió en un [[Corredor del Viento]] [[Caballeros Radiantes\|Radiante]] [[Escudero\|escudero]] de Kaladin, consiguiendo así las habilidades de respirar [[Luz tormentosa\|luz tormentosa]] y curarse heridas, así como limitada [[Potenciación\|potenciación]] cuando Kaladin estaba cerca.[6] Presuntamente, Yake jura al menos el [[Palabras Inmortales\|Segundo Ideal]] de los Corredores del Viento en algún momento; ya que en 1175 todos los miembros originales del Puente Cuatro han alcanzado ese nivel o más alto, excepto [[Rlain]] y [[Dabbid]].[1]
 
-## Trivia
-Yake is a cameo for an unknown friend or family member of Brandon's.
+## Historia
 
+Yake ya estaba en las [[Cuadrilla del puente\|cuadrillas de los puentes]] de [[Torol Sadeas\|Sadeas]] cuando [[Kaladin]] llegó a las [[Llanuras Quebradas]] en 1173. La razón por la cual era un hombre del puente es desconocida. Participó en la primera carrera del puente dirigida activamente por Kaladin, y estubo entre los últimos de llegar al aviso junto con [[Dunny]] y [[Malop]].[7] Depués de que [[Gaz]] pusiera al Puente Cuatro en el servicio de los abismos, Yake notó como mejoraba la camadadería entre el grupo pero él era reacio a unirse a sus conversaciones.[4] Semanas después, fué herido en el brazo por una flecha del enemigo durante una carrera del puente, dejando al Puente Cuatro con solo veintiocho miembros capaces.[8]
 
-https://coppermind.net/wiki/Yake
+Cuando [[Kaladin]] estaba entrenando al Puente Cuatro a luchar con la lanza, Yake y [[Hobber]] tenían problemas con sus arremetidas; Kaladin le pidió a [[Moash]] que les ayudara.[5]
+
+Yake, Moash y [[Teft]] fueron seleccionados por Kaladin para entrenar con [[Zahel]] y [[Ivis]] a aprender como luchar contra una [[Hoja esquirlada\|hoja esquirlada]] usando las [[Posturas Básicas]]. Zahel riñó a Yake por coger una de sus piedras coloreadas. Yake blandió una hoja brevemente, y se quedó fascinado con ello. También practicó esquivar golpes de una hoja. Encontró a Ivis atractiva aunque fuera una [[Ojos claros\|ojos claros]], a diferencia de Kaladin.[2]
+
+Después de converstirse en uno de los [[Escudero\|escuderos]] de Kaladin, saludó a [[Rlain]] durante una sesión de entrenamiento y le sugirió que enseñara a los nuevos reclutas a como sujetar una lanza. Él y [[Eth]] preguntaron a Rlain sobre los [[Fusionado\|Fusionados]] atacando las caravanas, cometiendo el error común de suponer que los [[Oyentes\|oyentes]] son como los otros [[Cantores\|cantores]].[6]
+
+## Curiosidades
+
+- Yake es un cameo de un amigo o familiar desconocido de Brandon.[9]

@@ -1,13 +1,14 @@
-|**Fu Namir**|
+---
+url: "https://es.coppermind.net/wiki/Fu_Namir"
+---
+|**Fu Namir **||
 |-|-|
-|**Region**|[[Purelake\|The Purelake]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Purelake]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Fu Namir** is a city on the border of [[Yulay\|Yulay]] and [[Tu Bayla\|Tu Bayla]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-It is located on the southern coast of the [[Purelake\|Purelake]].
-In 1173, several members of the [[Seventeenth Shard\|Seventeenth Shard]] hired [[Ishikk\|Ishikk]] to search for [[Hoid\|Hoid]] in Fu Namir.
+**Fu Namir** es una ciudad en la frontera de [[Yulay]] y [[Tu Bayla]] en [[Roshar]] durante la [[Era de la Soledad]].[1]
 
+Se ubica en la costa sur de [[Lagopuro]].[1]
 
-
-https://coppermind.net/wiki/Fu_Namir
+En 1173, varios miembros de la [[Decimoséptima Esquirla]] contrataron a [[Ishikk]] para buscar a [[Hoid]] en Fu Namir.[2]

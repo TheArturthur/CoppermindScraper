@@ -1,10 +1,8 @@
-|**Farnight**|
+---
+url: "https://es.coppermind.net/wiki/Farnight"
+---
+|**Farnight **||
 |-|-|
-|**Nation**|[[High Empire\|High Empire]]|
+|**Nación **|[[High Empire]]🐱︎|
 
-**Farnight** is a planet in the  that is part of the [[High Empire\|High Empire]]. It is not as powerful as the planet [[Seapress\|Seapress]], but it is far more technologically advanced.
-
-
-
-
-https://coppermind.net/wiki/Farnight
+**Farnight** is a planet in the Reaches that is part of the [[High Empire]]. It is not as powerful as the planet [[Seapress]], but it is far more technologically advanced.[1]

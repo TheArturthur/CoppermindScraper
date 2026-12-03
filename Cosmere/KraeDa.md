@@ -1,14 +1,14 @@
-|**KraeDa**|
+---
+url: "https://es.coppermind.net/wiki/KraeDa"
+---
+|**KraeDa **||
 |-|-|
-||
-|**Type**|Mountain|
-|**Region**|[[Kerla\|Kerla]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Mapa-lado-diurno.png]]||
+|**Tipo **|Montaña|
+|**Región **|[[Kerla]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Mount KraeDa** is a mountain in the center of [[Dayside\|Dayside]] on [[Taldain\|Taldain]]. It lies in the middle of the [[Kerla\|Kerla]], a desert region north of [[Lossand\|Lossand]].
-The [[Diem\|Diem]] holds contests and ceremonies in a secluded location near the base of KraeDa. The duration of the [[Mastrell's Path\|Mastrell's Path]] is determined by the length of time that it takes for the moon to cross behind the mountain (approximately one hour in Dayside timekeeping).
+**KraeDa** es una montaña situada en el centro del [[Lado Diurno]] en [[Taldain]]. Se encuentra en medio del [[Kerla]], una región desértica al norte de [[Lossand]].[1]
 
-
-
-https://coppermind.net/wiki/KraeDa
+El [[Diem]] celebra competiciones y ceremonias en un lugar apartado cerca de la base de KraeDa.[2] La duración de la [[Senda del Mastrell]] viene determinada por el tiempo que tarda la luna en cruzar por detrás de la montaña (aproximadamente una hora en el horario del Lado Diurno).[3]

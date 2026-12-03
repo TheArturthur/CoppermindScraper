@@ -1,14 +1,14 @@
-|**Jarloux**|
+---
+url: "https://es.coppermind.net/wiki/Jarloux"
+---
+|**Jarloux **||
 |-|-|
-|**Died**|[[Siege of Luthadel\|Siege of Luthadel]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Fallecido **|[[Asedio de Luthadel]][1]|
+|**Residencia **|[[Luthadel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Jarloux** is a guard at [[Keep Hasting\|Keep Hasting]] during the [[Siege of Luthadel\|Siege of Luthadel]] on [[Scadrial\|Scadrial]].
-He is on "mist duty" with [[Wellen\|Wellen]] on the outer wall of the keep when [[Vin\|Vin]] and [[Zane\|Zane]] attack, seeking [[Ashweather Cett\|Ashweather Cett]]. They [[Allomancy\|Allomantically]] [[Steel\|Steelpush]] hundreds of coins at the guards; one of them pierces Jarloux's skull as he is raising the alarm, killing him instantly.
+**Jarloux** es un guardia de la [[Casa Hasting\|fortaleza Hasting]] durante el [[Asedio de Luthadel\|asedio de Luthadel]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Jarloux
+Estaba cumpliendo su turno de "deber de la bruma" con [[Wellen]] en el perímetro de la fortaleza cuando [[Vin]] y [[Zane]] atacaron, buscando a [[Ashweather Cett]]. [[Acero\|Empujaron]] [[Alomancia\|alománticamente]] cientos de monedas a los guardias; una de estas perforó el cráneo de Jarloux cuando este iba a dar la alarma, matándolo instantáneamente.[1]

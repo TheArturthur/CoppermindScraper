@@ -1,38 +1,33 @@
-|**Ulvlk**|
+---
+url: "https://es.coppermind.net/wiki/Ulvlk"
+---
+|**Ulvlk **||
 |-|-|
-|**Profession**|[[Artifabrian\|Artifabrian]]|
-|**Groups**|[[Vriztl Guild\|Vriztl Guild]]|
-|**Residence**|[[Thaylen City\|Thaylen City]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|[[Artifabriano]]|
+|**Grupo **|[[Gremio Vriztl]]🐱︎|
+|**Residencia **|[[Ciudad Thaylen]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*We use sound. If you can make the gemstone vibrate at a certain frequency, it will draw in Stormlight regardless of the size of gems placed next to it.*”
-\-Ulvlk's revelation to Navani[1]
+>“*Usamos el sonido. Si haces que la gema vibre a una cierta frecuencia, absorbe luz tormentosa sin importar el tamaño de las gemas que sitúes junto a ella. *”
+>\- La revelación de Ulvlk a Navani[1]
 
+**Ulvlk** es una [[Artifabrian\|artifabriana]] [[Thayleño\|thayleña]] en [[Roshar]], y miembro del [[Gremio Vriztl\|gremio Vriztl]].[1]
 
-**Ulvlk** is a [[Thaylen\|Thaylen]] [[Artifabrian\|artifabrian]] on [[Roshar\|Roshar]] and a member of the [[Vriztl Guild\|Vriztl Guild]].
+## Apariencia y Personalidad
 
-## Contents
+Ulvlk es una mujer joven [[Thayleño\|thayleña]]. Es leal a su gremio, pero también se preocupa por el bien mayor.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+## Atributos y Habilidades
 
+Como miembro del [[Gremio Vriztl\|gremio Vriztl]], Ulvlk es conocedora de las propiedades conocidas de la [[Luz tormentosa\|luz tormentosa]] y los [[Fabrial\|fabriales]], incluidos algunos "secretos del oficio" que solo se comparten a los miembros del gremio.[1] Sirve en la corte de la reina [[Fen]] en [[Ciudad Thaylen]].[2]
 
-## Appearance and Personality
-Ulvlk is a young [[Thaylen\|Thaylen]] woman. She is loyal to her guild, but she is also concerned about the greater good.
+## Historia
 
-## Attributes and Abilities
-As a member of the [[Vriztl Guild\|Vriztl Guild]], Ulvlk is knowledgeable regarding the known properties of [[Stormlight\|Stormlight]] and [[Fabrial\|fabrials]], including certain "trade secrets" that are shared only among guild members. She serves in Queen [[Fen Rnamdi\|Fen Rnamdi's]] court in [[Thaylen City\|Thaylen City]].
+En el 1175, Ulvkl y su colega [[Vrandl]] visitaron [[Urithiru]] para escuchar las lecciones sobre [[Fabrial\|fabriales]] de [[Navani]]. Durante su visita, [[Rabeniel]] invadió la torre y comenzó una batalla entre [[Cantor\|cantores]] y humanos. Navani contactó con el [[Hermano]] y empezó a recibir información sobre los posibles planes de Rabeniel.[3] Como experta en fabriales, Navani era consciente de que las dos eruditas thayleñas podían tener información confidencial crucial para la defensa de la torre, así que los mantuvo cerca.[2]
 
-## History
-In 1175, Ulvlk and her colleague [[Vrandl\|Vrandl]] visited [[Urithiru\|Urithiru]] to listen to [[Navani\|Navani's]] lectures on [[Fabrial\|fabrials]]. During their visit, [[Raboniel\|Raboniel]] invaded the tower and fighting between the [[Singer\|singers]] and humans commenced. Navani made contact with the [[Sibling\|Sibling]] and began receiving information about Raboniel's likely plans. As an expert on fabrials, Navani was aware that the two Thaylen scholars might have confidential information that would be crucial to defending the tower, and she kept them close by.
-Acting on the Sibling's instructions, Navani sought a method to quickly transfer Stormlight between [[Polestone\|gemstones]]. Vrandl became suspicious since Navani needed very specific information that only she and Ulvlk could provide, and believed that Navani was trying to trick them into revealing their "trade secrets". Navani rebuked the Thaylens for withholding information that could potentially save humanity. Although she initially resisted, Ulvlk decided to reveal the Vriztl secret of using a [[/wiki/Lights#The Tones]] created by tuning forks to transfer Light between gems. Ulvlk was nervous about giving Navani this information; Vrandl maintained her position that Navani's motivation was a ruse, and told Ulvlk that she would be expelled by the guild for revealing their secret, although Navani reassured Ulvlk that she only wanted to stop the invaders. Navani presumably soon convinced Vrandl that she was genuine, as the [[Coalition of monarchs\|coalition]] scholars were provided with two tuning forks by the Thaylens.
-Ulvlk's decision to reveal the Thaylen method of Stormlight transfer allowed the Sibling to temporarily protect their [[/wiki/Sibling#Crystal Pillar]] from [[Raboniel\|Raboniel]]. It was also a turning point in Navani's scholarly knowledge of Lights and [[Rhythm\|Rhythms]]. Navani and [[Rushu\|Rushu]] had been unable to deduce the relatively simple tuning fork method that had been passed down in the [[Vriztl Guild\|Vriztl Guild]] for centuries. Learning of the [[Thaylen\|Thaylen]] method (which actually used the pure tone of [[Honor\|Honor]]) was foundational to Navani's later breakthroughs while she was held captive by Raboniel, including [[Warlight\|Warlight]] and [[Anti-Voidlight\|Anti-Voidlight]].
+Siguiendo las instrucciones del Hermano, Navani buscó un método para transferir rápidamente luz tormentosa entre [[Gema\|gemas]]. Vrandl empezó a desconfiar, ya que Navani necesitaba una información muy específica que solo Ulvlk y ella podían aportar, y creía que Navani estaba engañándolas para que revelaran sus "secretos del oficio". Navani reprendió a las thayleñas por retener información que podría potencialmente salvar a la humanidad. Aunque al principio se resistió, Ulvlk decidió revelar el secreto de Vriztl, usando una [[Luces\|frecuencia de sonido específica]] creada por un diapasón para transmitir la luz entre gemas. Ulvlk estaba nerviosa por darle la información, ya que Vrandl seguía creyendo que la motivación de Navani era una treta, y le dijo a Ulvlk que sería expulsada del gremio por revelar su secreto, aunque Navani le aseguró que solo quería parar a los invasores. Navani presumiblemente convenció a Vrandl de que su motivación era genuina, ya que los thayleños proveyeron de diapasones a los eruditos de la [[Coalición de monarcas\|coalición]].[1]
 
-
-
-https://coppermind.net/wiki/Ulvlk
+La decisión de Ulvlk de revelar el método thayleño de transferencia de luz tormentosa permitió proteger temporalmente la [[Hermano\|columna de cristal]] de [[Rabeniel]]. También fue un punto de inflexión para el estudio de navani sobre las luces y los [[Ritmo\|ritmos]]. Navani y [[Rushu]] habían sido incapaces de deducir el método relativamente simple del diapasón que había sido transmitido durante siglos en el [[Gremio Vriztl\|gremio Vriztl]].[1] Aprender sobre el método [[Thayleño\|thayleño]] (que de hecho usaba el tono puro de [[Honor]]) fue fundacional para los siguientes descubrimientos de Navani mientras Rabeniel la mantenía cautiva, incluyendo los de la [[Luz de guerra\|luz de guerra]] y la [[Antiluz del vacío\|antiluz del vacío]].[4][5]

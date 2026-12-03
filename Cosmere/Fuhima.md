@@ -1,11 +1,10 @@
-|**Fuhima**|
+---
+url: "https://es.coppermind.net/wiki/Fuhima"
+---
+|**Fuhima **||
 |-|-|
-|**Nation**|[[Nagadan\|Nagadan]]|
-|**World**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Nagadan]]🐱︎|
+|**Mundo **|[[Komashi]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Fuhima** is a city in [[Nagadan\|Nagadan]] on [[Komashi\|Komashi]]. When [[Nikaro\|Nikaro]] saved a child in [[Kilahito\|Kilahito]] from a nearly-stable [[Nightmare\|nightmare]], the boy's father shared that his parents lived in Fuhima. As the city was distant enough from Kilahito that a nightmare could not track someone that far, Nikaro encouraged the family to go there to escape the nightmare.
-
-
-
-https://coppermind.net/wiki/Fuhima
+**Fuhima** es una ciudad de [[Nagadan]] en [[Komashi]]. Cuando [[Nikaro]] salvó a un niño en [[Kilahito]] de una [[Pesadilla\|pesadilla]] casi estable, el padre del niño comentó que sus padres vivían en Fuhima. Como la ciudad estaba lo suficientemente lejos de Kilahito como para que una pesadilla no pudiese rastrear a alguien tan lejos, Nikaro animó a la familia a ir allí para escapar de ella.[1]

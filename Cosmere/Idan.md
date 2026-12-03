@@ -1,18 +1,17 @@
-|**Idan**|
+---
+url: "https://es.coppermind.net/wiki/Idan"
+---
+|**Idan **||
 |-|-|
-|**Relatives**|[[Waren\|Waren]] (cousin)|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Parientes **|[[Waren]] (primo)|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
->“*Hrathen pursed his lips with dissatisfaction: The boy noble had been too easily swayed. As was often the case, the most outspoken man was the least discerning.*”
-\-Hrathen's opinion of Idan[1]
+>“*Hrathen frunció los labios con insatisfacción: el joven noble se había dejado convencer demasiado fácilmente. Como sucedía a menudo, el hombre más lenguaraz era el que menos discernía. *”
+>\- La opinión de Hrathen sobre Idan[1]
 
+**Idan** es un noble de la corte de [[Arelon]] en [[Sel]].[1]
 
-**Idan** is a noble in the [[Arelene\|Arelene]] court on [[Sel\|Sel]].
-He is among a group of relatively unimportant young lords (along with his cousin [[Waren\|Waren]] and [[Ramear\|Ramear]]) whom [[Hrathen\|Hrathen]] and [[Dilaf\|Dilaf]] approach with a proposal to convert to [[Shu-Dereth\|Shu-Dereth]]. Hrathen plans to start his conversion of Arelon with lesser nobles, and believes that more important nobles will join them as he destabilizes the government.
-Idan is initially confused as to how converting will benefit him and the other nobles, and wonders who Hrathen perceives as the enemies of the Derethi. Hrathen appeals to the nobles' underlying insecurity and thirst for power by pointing out that many Arelene still cling to the idea that the [[Elantrian\|Elantrians]] will one day return, which undermines the power of the throne. Idan is easily swayed to his cause, but Hrathen does not place any value on his change of heart since he was too easy to convince.
+Forma parte de un grupo de jóvenes nobles relativamente poco importantes (junto con su primo [[Waren]] y [[Ramear]]) a los que [[Hrathen]] y [[Dilaf]] se acercan con la propuesta de convertirlos al [[Shu-Dereth]]. Hrathen planea comenzar su conversión de Arelon con nobles menores, y cree que los más importantes se les unirán a medida que desestabilice el gobierno.[1]
 
-
-
-https://coppermind.net/wiki/Idan
+En un principio, Idan se muestra confuso en cuanto a cómo la conversión le beneficiará a él y a los demás nobles, y se pregunta a quiénes percibe Hrathen como enemigos de los derethi. Hrathen apela a la inseguridad subyacente de los nobles y a su sed de poder señalando que muchos arelenos aún se aferran a la idea de que los [[Elantrino\|elantrinos]] volverán algún día, lo que socava el poder del trono. Idan se deja convencer fácilmente para su causa, pero Hrathen no da ningún valor a su cambio de opinión, ya que era demasiado fácil de convencer.[1]

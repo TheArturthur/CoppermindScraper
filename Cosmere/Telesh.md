@@ -1,21 +1,24 @@
-|**Telesh**|
+---
+url: "https://es.coppermind.net/wiki/Telesh"
+---
+|**Telesh **||
 |-|-|
-|**Profession**|Maid|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Sirvienta|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-**Telesh** is a maid in service to [[Meridas Amaram\|Meridas Amaram]] in the [[Sadeas princedom\|Sadeas]] warcamp on the [[Shattered Plains\|Shattered Plains]].
+**Telesh** es una criada al servicio de [[Meridas Amaram]] en el campamento de guerra de [[Principado Sadeas\|Sadeas]] en las [[Llanuras Quebradas]].[1]
 
-## Appearance and Personality
-She is young and [[Darkeyed\|darkeyed]]. She is around five foot six inches tall, with a slender build and hair that comes down to the middle of her back. She has a chipper personality, often giggling and prancing about, and she has a high-pitched voice with no accent. She does not take her job very seriously, sometimes sneaking out during the day, but she escapes punishment as she has Amaram's favor. She goes out on the town nightly and dates multiple men concurrently.
+## Apariencia y personalidad
 
-## History
-Shallan needed a way to infiltrate Amaram's manor, and decided to impersonate Telesh due to her similar physical appearance and her tendency to leave the manor regularly. Shallan had furtively sketched Telesh, and after she left one night Shallan used [[/wiki/Surgebinding#Illumination]] to take on her appearance before entering the manor. A cook mockingly asked "Telesh" if she was home early because her date's gift wasn't nice enough, or if she had been spotted by the other man she was dating. The cook then sent her to do some cleaning work with [[Stine\|Stine]].
-"Telesh" then encountered Amaram himself, who was surprised by seeing her being back in the manor. Amaram knew that Telesh was dating two men, and told her that she needed to settle down. He spoke highly of her father, and wanted to look out for her; Shallan was quite surprised that someone of Amaram's stature was so familiar with a lowly maid. Shallan wanted to access Amaram's quarters, and distracted him by telling him that [[Hav\|Hav]] had a message for him, investigating his room after he left.
-Shallan then took on Amaram's appearance and covered her tracks by intimidating the cook into staying quiet about having seen Telesh. She then changed appearance again into a messenger boy and distracted Hav and Amaram from a conversation about how "Telesh" could have known of the earlier message.
+Es joven y [[Ojos oscuros\|ojos oscuros]]. Mide alrededor de un metro setenta, es delgada y tiene el pelo hasta la mitad de la espalda. Tiene una personalidad alegre, suele reírse y hacer piruetas, y su voz es aguda y sin acento. No se toma su trabajo muy en serio, a veces se escabulle durante el día, pero se libra del castigo porque cuenta con el favor de Amaram. Sale por la ciudad todas las noches y tiene citas con varios hombres a la vez.[1]
 
+## Historia
 
+Shallan necesitaba una forma de infiltrarse en la mansión de Amaram, y decidió hacerse pasar por Telesh debido a su aspecto físico similar y a su tendencia a abandonar la mansión con regularidad. Shallan había esbozado disimuladamente a Telesh y, cuando se marchó una noche, utilizó [[Potenciación\|tejido de luz]] para adoptar su apariencia antes de entrar en la mansión. Un cocinero preguntó burlonamente a «Telesh» si había llegado pronto a casa porque el regalo de su cita no era lo bastante bonito, o si la había visto el otro hombre con el que salía. El cocinero la envió entonces a hacer tareas de limpieza con [[Stine]].[1]
 
-https://coppermind.net/wiki/Telesh
+«Telesh» se encontró entonces con el propio Amaram, que se sorprendió al verla de vuelta en la mansión. Amaram sabía que Telesh salía con dos hombres y le dijo que tenía que sentar la cabeza. Hablaba muy bien de su padre y quería cuidar de ella; a Shallan le sorprendió bastante que alguien de la talla de Amaram estuviese tan familiarizado con una humilde criada. Shallan quería acceder a los aposentos de Amaram, y lo distrajo diciéndole que [[Hav]] tenía un mensaje para él, investigando su habitación después de que se marchase.[1]
+
+Shallan adoptó entonces la apariencia de Amaram y cubrió sus huellas intimidando al cocinero para que guardase silencio sobre haber visto a Telesh. Entonces volvió a cambiar de aspecto para convertirse en un mensajero y distrajo a Hav y Amaram de una conversación sobre cómo «Telesh» podía haber sabido del mensaje anterior.[1]

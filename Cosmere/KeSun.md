@@ -1,20 +1,25 @@
-|**KeSun**|
+---
+url: "https://es.coppermind.net/wiki/KeSun"
+---
+|**KeSun **||
 |-|-|
-|**Species**|[[Kandra\|Kandra]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Especie **|[[Kandra]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**KeSun** is a [[Kandra\|kandra]] from Scadrial and an ally of [[Nicelle Sauvage\|Nicelle Sauvage]]. She is implied to be close to another Kandra, [[Tabaar\|Tabaar]], and often talk to him with compassion she reserves only for him.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Attributes and Abilities
-As a Kandra, KeSun is able to shape their flesh at will, creating different bodies. She also seem to have experience with [[True Body\|True Bodies]]. Additionally, She is said to be able to ‘merge’ with other Kandra, such as Tabaar. This process takes about ten minutes, and it’s said to be somewhat nasty, with both KeSun and Tabaar preferring to do it unseen. She has some experience impersonating birds, and can even change her form to become a great [[Ornisaur\|Ornisaur]], although this requires them to merge.
+**KeSun** es una [[Kandra\|kandra]] de Scadrial y un aliado de [[Nicki Savage]]. Tiene experiencia en hacerse pasar por pájaros. Se da a entender que ella es cercana a [[Tabaar]].[1]
 
-## History
-At some point during the third century PC, KeSun and Tabaar encountered a woman named [[Nicelle Sauvage\|Nicelle Sauvage]]. They took to travelling together, and, by 348 PC, they were longtime companions. They visited the [[Ornisaur Quarry\|Ornisaur Quarry]] together, where the Kandra found an aluminum skeleton of an [[Ornisaur\|Ornisaur]]. Afterwards, Nicki took them to find the [[Compass of Spirits\|Compass of Spirits]].
-After finding and retrieving it, one of Nicelle's rivals, [[Vila Mecant\|Vila Mecant]], stole the compass. She didn’t manage to take the key with her however, and Nicelle moved to hand the key to the device to Nazh so that he could keep it away from Vila while Nicelle persuaded her two companions to merge together into an Ornisaur, using the bones that they had found. With this done, they gave chase to Vila and Nicelle fought her off, managing to retrieve the compass in the process. After Nicelle fell off the great bird, KeSun and Tabaar managed to save her, and put her down on the ground safely.
-Afterwards, she spoke to Nazh who held her and then moved in for a kiss before stealing the compass from Nicelle. He apologized before disappearing to the ghostly dimension. Realizing the betrayal, Nicelle was hurt and panicked, realizing that there was no way for them to locate Nazh, concluding their quest was lost. KeSun and Tabaar, however, stopped Nicelle and told her that there was another way to enter the ghostly dimension that they had never told her about.
+## Atributos y habilidades
 
+Como kandra, KeSun puede moldear su carne a voluntad, creando diferentes cuerpos. También parece tener experiencia con [[Cuerpo Verdadero\|cuerpos verdaderos]]. Además, se dice que puede «fusionarse» con otros kandra, como Tabaar. Este proceso dura unos diez minutos y se comenta que es algo desagradable, por lo que tanto KeSun como Tabaar prefieren hacerlo sin ser vistos. Tiene cierta experiencia en imitar aves e incluso puede transformarse en un gran [[Ornisaurio\|ornisaurio]], aunque para esto deben fusionarse.[1]
 
+## Historia
 
-https://coppermind.net/wiki/KeSun
+En algún momento durante el tercer siglo PC, KeSun y Tabaar conocieron a una mujer llamada [[Nicelle Sauvage]]. Empezaron a viajar juntos y, para el año 348 PC, ya habían sido compañeros desde hacía mucho. Visitaron juntos la [[Cantera de los ornisaurios\|cantera de los ornisaurios]], donde los kandra encontraron un esqueleto de aluminio de un [[Ornisaurio\|ornisaurio]]. Después, Nicelle los llevó a buscar la [[Brújula de los Espíritus]].[1]
+
+Tras encontrar y recuperar la brújula, una de las rivales de Nicelle, [[Vila Mecant]], robó el instrumento. Sin embargo, no logró llevarse la llave, por lo que Nicelle se dispuso a entregarla a Nazh para que la mantuviese lejos de Vila, mientras persuadía a sus dos compañeros para que se fusionasen en un ornisaurio, usando los huesos que habían encontrado. Con esto hecho, persiguieron a Vila, y Nicelle se enfrentó con ella, logrando recuperar la brújula durante el enfrentamiento. Después de que Nicelle cayese del gran pájaro, KeSun y Tabaar lograron salvarla y la pusieron en el suelo a salvo.[1]
+
+Después, Nicelle habló con Nazh, quien la sostuvo y luego se acercó para besarla antes de robarle la brújula. Se disculpó antes de desaparecer hacia la dimensión fantasmal. Al darse cuenta de la traición, Nicelle se sintió herida y entró en pánico, consciente de que no había forma de localizar a Nazh, concluyendo que su misión estaba perdida. Sin embargo, KeSun y Tabaar detuvieron a Nicelle y le dijeron que había otra forma de entrar en la dimensión fantasmal que nunca le habían contado.[1]

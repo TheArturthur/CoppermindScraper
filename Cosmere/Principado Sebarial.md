@@ -1,60 +1,38 @@
-|**Principado Sebarial**|
+---
+url: "https://es.coppermind.net/wiki/Principado_Sebarial"
+---
+|**Principado Sebarial **||
 |-|-|
-|**Gobernador**|Highprince [[Sebarial\|Sebarial]]|
-|**Nación**|[[Alezkar\|Alezkar]]🐱︎|
-|**Mundo**|[[Roshar\|Roshar]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Sebarial_locator.png]]||
+|**Gobernador **|Alto príncipe [[Sebarial]]|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Sebarial princedom** is one of ten  princedoms in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. The house colors are deep gold & black. The [[Highprince\|highprince]] is [[Turinad Sebarial\|Turinad Sebarial]] and his banner consists of the [[Glyphs\|glyphs]] *sebes* and *laial* in the shape of a [[Skyeel\|skyeel]].
+El **principado Sebarial** es uno de los diez principados [[Alezi\|alezi]] en [[Alezkar]], [[Roshar]]. Los colores de la casa son el dorado oscuro y el negro.[1] El [[Alto príncipe\|alto príncipe]] es [[Turinad Sebarial]] y su estandarte está compuesto por los [[Glifos\|glifos]] *sebes* y *laial* con la forma de una [[Anguila aérea\|anguila aérea]].[2]
 
-## Sumario
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 History. [[#History]] 
-3 Warcamp. [[#Warcamp]] 
+El principado Sebarial se ubica en el sur de Alezkar, limita al norte con [[Principado Thanadal\|Thanadal]], al oeste con [[Principado Hatham\|Hatham]] y [[Principado Bethab\|Bethab]], al este con el [[Mar de las Lanzas\|mar de las Lanzas]] y las [[Tierras de la Corona Orientales]] y al sur con las [[Tierras Heladas]].[3][4] La ciudad de [[Rashir]] se ubica cerca de la frontera occidental, junto a Bethab. El [[Río Curva de la Muerte\|río Curva de la Muerte]] fluye a través del principado y sus afluentes parecen definir partes de la frontera oriental.[4]
 
-3. [[#Manor]] 
+## Historia
 
+El principado se fundó por uno de los diez hijos de [[Sadees]] el Hacedor de Soles, quien dividió Alezkar tras su muerte.[5]
 
-4 Move to Urithiru. [[#Move to Urithiru]] 
-5 Notes. [[#Notes]] 
+## Campamento de guerra
 
+Al igual que el resto de principados, Sebarial construyó un gran campamento de guerra en las [[Las Llanuras Quebradas\|Llanuras Quebradas]] durante la [[Guerra de la Venganza\|guerra de la Venganza]]. El alto príncipe Sebarial se especializa en el comercio en vez de la guerra, y su campamento de guerra es notablemente más avanzado que el resto de campamentos. Dispone de agua corriente, tiendas, tabernas, vivienda bien diseñada, granjas, doce fábricas encargadas de manufacturar diversos productos y suministros y un puesto de información dotado de escribas y [[Vinculacañas\|vinculacañas]], incluyendo al menos una conectada a [[Tashikk]].[2][6] Las puertas del campamento permanecen abiertas toda la noche.[7] [[Kaladin]] opinaba que el campamento de Sebarial se parecía más a una ciudad que el resto de campamentos.[8]
 
-## Geography
-Sebarial princedom is located in the south of Alethkar, bordered to the north by , to the west by [[Hatham princedom\|Hatham]] and [[Bethab princedom\|Bethab]], to the east by the [[Sea of Spears\|Sea of Spears]] and the [[Eastern Crownlands\|Eastern Crownlands]], and to the south by the [[Frostlands\|Frostlands]]. The city of [[Rashir\|Rashir]] is located near the western border with Bethab. The [[Deathbend River\|Deathbend River]] flows through the princedom and its tributaries appear to define parts of the eastern border.
+[[Pequeña Herdaz]] se ubica en el campamento, y varios herdazianos residen ahí a pesar de no pertenecer al principado Sebarial.[9] [[Lopen]] y otros herdazianos disfrazan a [[Elhokar]] y se lo llevan a Pequeña Herdaz para que se recupere tras un intento de asesinato por parte de [[Moash]].[9]
 
-## History
-The princedom was founded by one of the ten sons of [[Sadees\|Sadees]] the Sunmaker, who split up Alethkar after his death.
+### Mansión
 
-## Warcamp
-Like the other princedoms, Sebarial contructs a large warcamp at the [[Shattered Plains\|Shattered Plains]] during the [[War of Reckoning\|War of Reckoning]]. Highprince Sebarial focuses on commerce rather than battle, and his warcamp is notably more advanced than the other camps. It has running water, shops, taverns, well-engineered housing, farms, twelve factories making various goods and supplies, and an information station with scribes and [[Spanreed\|spanreeds]], including at least one connected to [[Tashikk\|Tashikk]]. The camp's gates are open all night. [[Kaladin\|Kaladin]] thought Sebarial's camp looked more like a city than the other camps.
-[[Little Herdaz\|Little Herdaz]] is inside the warcamp, and a number of Herdazians live there even if they are not from Sebarial princedom. [[Lopen\|Lopen]] and other Herdazians disguise [[Elhokar\|Elhokar]] and bring him into Little Herdaz to recover after an assassination attempt by [[Moash\|Moash]].
+Sebarial y su amante [[Herdaz\|herdaziana]] [[Palona]] viven en una mansión en el campamento. Aunque no es tan grande como las mansiones de las ciudades alezi, es mucho más compleja que otras construcciones de los campamentos de guerra. El exterior de la vivienda cuenta con columnas clásicas y está situada detrás de edificios más altos para evitar daños causados por el viento. En los jardines hay [[Cortezapizarra\|cortezapizarra]] ornamental, árboles y un camino de losas.[2] El interior está compuesto principalmente de piedra blanca y mármol, cristal, ventanas y estatuas repujadas de oro. Un gran número de criadas y criados trabajan en la mansión.[2]
 
-### Manor
-Sebarial and his [[Herdaz\|Herdazian]] mistress [[Palona\|Palona]] live in a manor in the camp. Although not as large as manors in Alethi cities, it is far more elaborate than other buildings in the warcamps. The house's exterior has classical columns and is situated behind taller buildings to avoid wind damage. The gardens have ornamental [[Shalebark\|shalebark]], trees, and a flagstone driveway. The interior is mostly white stone with marble, crystal, glass windows, and gold-trimmed statues. There are numerous maids and footmen.
-When [[Shallan\|Shallan]] arrives at the [[Shattered Plains\|Shattered Plains]], she invites herself into Highprince [[Sebarial\|Sebarial]]'s entourage. She moves into the manor and is surprised by the level of affluence displayed by Sebarial. Her guest quarters are white stone, with a sitting room and rich furnishings.
+Cuando [[Shallan]] llega a las [[Las Llanuras Quebradas\|Llanuras Quebradas]], se autoinvita al séquito del alto príncipe [[Sebarial]].[10] Se muda a la mansión y se sorprende por el alarde de opulencia de Sebarial. Su cuarto de invitada está construido de piedra blanca, y dispone de un salón y mobiliario lujoso.[2]
 
-## Move to Urithiru
-Sebarial is one of the few highprinces that sends his armies to join [[Dalinar\|Dalinar]]'s assault on the [[Parshendi\|Parshendi]] that results in the [[Battle of Narak\|Battle of Narak]]. This gains him a measure of respect with Dalinar, who names Sebarial the Highprince of Commerce in [[Urithiru\|Urithiru]]. Sebarial is given a section of Urithiru and relocates most of the people in his warcamp to the city. Some operations remain at the warcamp due to the need for agriculture and lumber, although Sebarial thinks this is not sustainable and expresses concern about [[Thanadal\|Thanadal]] taking over the camps.
-Most of Sebarial's soldiers end up joining the [[House Kholin\|Kholin]] army. Shallan decides to live in Sebarial's section of Urithiru, and notes that it stays busier than the rest of the city, much like his warcamp.
+## Mudanza a Urithiru
 
-## Notes
+Sebarial es uno de los pocos altos príncipes que envía sus ejércitos para que se unan al ataque de [[Dalinar]] contra los [[Parshendi\|parshendi]], que termina convirtiéndose en la [[Batalla de Narak\|batalla de Narak]].[11] Esto le granjea cierto respeto con Dalinar, quien nombra a Sebarial Alto Príncipe de Comercio en [[Urithiru]].[12] Sebarial obtiene una sección de Urithiru y traslada a la mayor parte de gente de su campamento a la ciudad.[13] Varias operaciones se mantienen en el campamento de guerra debido a la necesidad de productos agrícolas y madera, aunque Sebarial opina que no es una situación sostenible y expresa preocupación sobre el hecho de que [[Thanadal]] se esté apropiando de los campamentos.[14]
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
-
-
-
-https://es.coppermind.net/wiki/Principado_Sebarial
+La mayoría de soldados de Sebarial terminan uniéndose al ejército de [[Casa Kholin\|Kholin]].[15] Shallan decide vivir en la sección de Urithiru que pertenece a Sebarial, y menciona que es más ajetreada que el resto de la ciudad, al igual que lo era su campamento de guerra.[16][13]

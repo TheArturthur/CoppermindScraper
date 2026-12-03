@@ -1,14 +1,13 @@
-|**Beal**|
+---
+url: "https://es.coppermind.net/wiki/Beal"
+---
+|**Beal **||
 |-|-|
-|**Profession**|Guardsman|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Guardia|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Beal** is one of [[House Davar\|House Davar's]] guards before [[Lin Davar\|Lin Davar's]] later association with the [[Ghostbloods\|Ghostbloods]].
-By the year 1172, Beal was no longer one of House Davar's guards. [[Balat Davar\|Balat Davar]] noticed his absence, and compared the old guards, Beal and [[Ten\|Ten]], with [[Levrin\|Levrin]] and [[Rin\|Rin]], the newer ones. Balat considered Beal a soldier one could joke with, and almost a friend, unlike the new guards.
+**Beal** es uno de los guardias de la [[Casa Davar\|casa Davar]] antes de la asociación de [[Lin Davar]] con los [[Sangre Espectral]].[1]
 
-
-
-https://coppermind.net/wiki/Beal
+Para el año 1172, Beal ya no era uno de los guardias de casa Davar. [[Balat Davar]] notó su ausencia, y comparó los antiguos guardias, Baal y [[Ten]], con los nuevos, [[Levrin]] y [[Rin]]. Balat considera a Beal un soldado con el que se puede bromear, y casi un amigo, a diferencia de los nuevos guardias.

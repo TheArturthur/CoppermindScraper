@@ -1,11 +1,17 @@
-*This  page lists articles associated with the same title.  If an internal link led you here, please change the link to point directly to the intended article.*
-The name **Khal** may refer to multiple people:
+---
+url: "https://es.coppermind.net/wiki/Khal"
+---
+*Esta página de desambiguación enumera artículos que tienen títulos similares. 
+ Si un enlace interno te ha traído hasta aquí, por favor, modifica el enlace para que lleve a la página deseada.*
 
-[[General Khal\|General Khal]] - The highest ranking officer in [[Dalinar Kholin\|Dalinar Kholin's]] army
-[[Teshav Khal\|Teshav Khal]] - A keen Alethi politician
-Captain [[Halam Khal\|Halam Khal]] - shardbearer 
-[[Aratin Khal\|Aratin Khal]] - second son 
-Captainlord [[Meleran Khal\|Meleran Khal]] - youngest son 
+El nombre **Khal** puede hacer referencia a varias personas:
 
+- [[General Khal]] - el oficial de más alto rango en el ejército de [[Dalinar Kholin]]
 
-https://coppermind.net/wiki/Khal
+- [[Teshav Khal]] - un político alezi [1]
+
+- Capitán [[Halam Khal]] - portador de esquirlada [2]
+
+- [[Aratin Khal]] -  el segundo hijo [2]
+
+- Capitan [[Meleran Khal]] - el hijo más joven [3]

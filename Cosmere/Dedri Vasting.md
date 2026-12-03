@@ -1,14 +1,14 @@
-|**Dedri Vasting**|
+---
+url: "https://es.coppermind.net/wiki/Dedri_Vasting"
+---
+|**Dedri Vasting **||
 |-|-|
-|**Groups**|[[Luthadel Assembly\|Luthadel Assembly]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hero of Ages\|The Hero of Ages]]*|
+|**Grupo **|[[Asamblea de Luthadel]]🐱︎|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Héroe de las Eras]]*|
 
-**Dedri Vasting** is a [[Noble\|nobleman]] on [[Scadrial\|Scadrial]] during the [[Final Empire\|Final Empire]].
-He is one of the members of the [[Luthadel Assembly\|Luthadel Assembly]] after the [[Collapse\|Collapse]]. He is present for the [[Battle of Hathsin\|Battle of Hathsin]] and was one of the only surviving members of [[Luthadel\|Luthadel's]] government at that time.
+**Dedri Vasting** es un [[Noble\|noble]] en [[Scadrial]] durante el [[Imperio Final]].[1]
 
-
-
-https://coppermind.net/wiki/Dedri_Vasting
+Es uno de los miembros de la [[Asamblea de Luthadel]] tras el [[Colapso]]. Está presente en la [[Batalla de Hathsin]] y fue uno de los únicos miembros supervivientes del gobierno de [[Luthadel]] en ese momento.

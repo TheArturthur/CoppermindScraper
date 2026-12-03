@@ -1,135 +1,138 @@
-|**Tashikk**|
+---
+url: "https://es.coppermind.net/wiki/Tashikk"
+aliases:
+  - "De Tashikk"
+  - "Tashi"
+  - "Tashikki"
+---
+|**Tashikk **||
 |-|-|
-||
-|**Ethnicity**|Tashikki |
-|**Ruled by**|Prince of Tashikk|
-|**Region**|[[Makabak\|Makabak]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Tashikk_locator.png]]||
+|**Etnia **|Tashikki ([[Makabak\|Makabaki]])|
+|**Gobernado por **|Príncipe de Tashikk|
+|**Región **|[[Makabak]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Tashikk** is a princedom on [[Roshar\|Roshar]] that was a major ally to [[Azir\|Azir]], until they seceded from the empire during the [[True Desolation\|True Desolation]]. The people of Tashikk are called the Tashikki.
+**Tashikk** es un principado de [[Roshar]] que era un importante aliado de [[Azir]],[1] hasta que se separaron del imperio durante la [[Verdadera Desolación]].{{book ref|sa5|76} Los habitantes de Tashikk se llaman tashikkis.[2]
 
-## Contents
+## Etimología
 
-1 Etymology. [[#Etymology]] 
-2 Geography. [[#Geography]] 
-3 History. [[#History]] 
+*Tashikk* deriva de la prominente divinidad tashikki Tashi, el nombre local del Heraldo [[Ishar]].[3]
 
-3. [[#The Heraldic Epochs .28c.-5825 - c.-3333.29]] 
-3. [[#Era of Solitude .28c.-3333 - 1173.29]] 
-3. [[#The True Desolation]] 
+## Geografía
 
+Tashikk se encuentra en el suroeste de Roshar, en la parte más meridional de la región geográfica de [[Makabak]]. Se encuentra en la orilla norte del [[Mar de Aimia\|mar de Aimia]] oriental y limita al oeste con [[Liafor]], al norte con [[Yezier]] y [[Azir]] y al sureste con [[Emul]], esta última por un río.[4]
 
-4 Politics. [[#Politics]] 
+Tashikk parece bastante llana, con amplios campos cubiertos de hierba. La fauna y flora locales incluyen [[Ciervohacha\|ciervohachas]], una especie de crustáceos herbívoros parecidos a los ciervos que viven en manadas; [[Caemuerto\|caemuertos]], árboles altos y enjutos llamados así por su capacidad para tumbarse en el suelo cuando llega una [[Alta tormenta\|alta tormenta]]; y una especie de musgo que crece entre el suelo y las rocas sueltas, pegando ambas para protegerse.[5] Los [[Cremlino\|cremlinos]] son particularmente inusuales en Tashikk en comparación con los que se encuentran más al norte y al este.[6]
 
-4. [[#Leadership]] 
-4. [[#Ties to Azir]] 
-4. [[#Military]] 
-4. [[#Information trading]] 
-4. [[#Foreign Policy and International Relationships]] 
+Tashikk solo tiene una ciudad importante conocida, [[Yeddaw]], probablemente su capital.[4] Al sur de Yeddaw también se encuentra la ciudad de [[Ifaba]].[7]
 
-4. [[#Alm]] 
-4. [[#Desh]] 
-4. [[#Alethkar]] 
-4. [[#Azir]] 
+## Historia
 
+### Las Épocas Heráldicas (c.-5825 - c.-3333)
 
-4. [[#Demographics]] 
+![[attachments/450px-Silver_Kingdoms.jpg|Mapa de los Reinos Plateados]] 
 
-4. [[#Ethnicities]] 
+Durante las [[Épocas Heráldicas]], Tashikk formaba parte del [[Reinos Plateados\|Reino Plateado]] de [[Makabakam]].[8] Como uno de los Reinos Plateados, fue colonizado por emigrantes ashynitas que llegaron a Roshar, a Shinovar, hacia el año -5825 del calendario vorin,[9][10] antes de expandirse hacia el exterior y conquistar el resto de Roshar.
 
+Debido a las Desolaciones, volvieron constantemente a niveles tecnológicos primitivos, a menudo hasta el punto de utilizar herramientas de piedra. Aunque avanzaban cada vez con la ayuda de los Heraldos cuando regresaban, a menudo ayudándoles a entrar en la Edad del Bronce, frecuentemente recibían esta asistencia de [[Kalak]] y sus [[Escultores de Voluntad]].[11][12][13][14]
 
+No se sabe cuándo se separaron de Makabakam.
 
+### Era de la Soledad (c.-3333 - 1173)
 
-5 Culture. [[#Culture]] 
+En algún momento de la Era de la Soledad se unieron al Imperio Azish como estado miembro.[15]
 
-5. [[#People]] 
-5. [[#Religion]] 
+Aproximadamente en 1074, Yeddaw fue tallada con hojas esquirladas imperiales azishianas, y con el tiempo se convirtió en una ciudad prominente en Tashikk.[2]
 
+Poco antes de que comenzase la [[Verdadera Desolación]], a finales de 1173 el [[Heraldo]] [[Nale]] viajaba por Tashikk con [[Szeth]] y otros [[Rompedores del Cielo]], siguiendo y matando a nuevos [[Potenciador\|potenciadores]] en un intento equivocado de evitar una nueva Desolación.
 
-6 Notable citizens. [[#Notable citizens]] 
-7 Notes. [[#Notes]] 
+### La Verdadera Desolación
 
+Los intentos de Nale por detener la Desolación terminaron con la llegada de la [[Tormenta eterna\|tormenta eterna]] a Yeddaw en Jeses 1174, lo que llevó a Nale a abandonar el país, dejando atrás a Szeth. Más tarde volvería y se lo llevaría al [[Lagopuro]].[16]
 
-## Etymology
-*Tashikk* is derived from the prominent Tashikki diety Tashi, the local name for the Herald [[Ishar\|Ishar]].
+[[Dalinar]] utilizó las estaciones de retransmisión tashikkis para advertir al mundo sobre la tormenta eterna.[17] Más tarde se puso en contacto con el príncipe de Tashikk para que se uniese a su coalición, pero éste se negó a comprometerse, a la espera de la decisión de Azir.[1] Cuando los azish decidieron aliarse con [[Urithiru]], los tashikk también lo hicieron, y enviaron al embajador tashikki en [[Azimir]] a la ciudad-torre como su representante.[18]
 
-## Geography
-Tashikk is located in southwestern Roshar, in the southernmost part of the geographical region of [[Makabak\|Makabak]]. It lies on the northern shore of the eastern [[Aimian Sea\|Aimian Sea]] and borders [[Liafor\|Liafor]] to the West, [[Yezier\|Yezier]] and [[Azir\|Azir]] to the North, and [[Emul\|Emul]] to South-East, the latter on a river.
-Tashikk appears to be rather flat, with wide, grass-covered fields. Local fauna and flora includes [[Axehind\|axehinds]], a species of deer-like, herbivorous crustaceans that live in herds; [[Drop-dead\|drop-deads]], tall, spindly trees so called for their ability to lie flat on the ground when a [[Highstorm\|highstorm]] comes; and a species of moss that grows between ground and loose rocks, sticking the two together to protect itself. [[Cremling\|Cremlings]] are noted as particularly unusual in Tashikk compared to the ones found further North and East.
-Tashikk has only one known major city, [[Yeddaw\|Yeddaw]], likely its capital. South of Yeddaw is also the town of [[Ifaba\|Ifaba]].
+[[Taravangian]] utilizó más tarde a Tashikk para difundir la información sobre el [[Eila Stele]] y romper la alianza.[19][20] Aunque Azir abandonó la coalición, se desconoce si Tashikk también lo hizo, ya que otros estados miembros, como [[Yezier]] y [[Emul]], permanecieron en ella.[15] Más tarde, Taskikk, junto con Emul, se separó de Azir para unirse a las fuerzas de Odium.[21]
 
-## History
-### The Heraldic Epochs (c.-5825 - c.-3333)
-  Map of the Silver Kingdoms
-For more information, see [[Makabakam\|Makabakam]].
-During the [[Heraldic Epochs\|Heraldic Epochs]], Tashikk was part of the [[Silver Kingdoms\|Silver Kingdom]] of [[Makabakam\|Makabakam]]. As one of the Silver Kingdoms, it was settled by Ashynite emigrants who arrived on Roshar in Shinovar circa -5825 on the Vorin calendar, before eventually expanding outward and conquering the rest of Roshar. 
-Due to the Desolations, they were constantly returned back to primitive technological levels, often to the point to making use of stone tools. Though they advanced each time with the help of the Heralds whenever they returned, often helping them to enter into the bronze age, often receiving this assistance from [[Kalak\|Kalak]] and his [[Willshapers\|Willshapers]].
-It's uncertain when they split off from Makabakam.
+## Política
 
-### Era of Solitude (c.-3333 - 1173)
-At some point during the Era of Solitude they joined the Azish Empire as a member state.
-Circa 1074, Yeddaw was created with Azish Imperial Shardblades, and eventually became a prominent city in Tashikk.
-Shortly before the [[True Desolation\|True Desolation]] began, in late 1173 the [[Herald\|Herald]] [[Nale\|Nale]] was travelling across Tashikk with [[Szeth\|Szeth]] and several other [[Skybreakers\|Skybreakers]], tracking down and killing new [[Surgebinder\|Surgebinders]] in a misguided attempt to prevent a new Desolation.
+### Liderazgo
 
-### The True Desolation
-Nale's attempts to stop the Desolation ended with the arrival of the [[Everstorm\|Everstorm]] in Yeddaw in Jeses 1174, which led to Nale depart the country, leaving Szeth behind. He would later come back and take him to the [[Purelake\|Purelake]].
-[[Dalinar\|Dalinar]] used the Tashikki relay stations to warn the world about the Everstorm. He later contacted the prince of Tashikk to get him to join his coalition, but the prince refused to commit, waiting for the decision of Azir. When the Azish decided to ally with [[Urithiru\|Urithiru]], Tashikk did as well, and they sent the Tashikki ambassador in [[Azimir\|Azimir]] to the tower-city as their representative.
-[[Taravangian\|Taravangian]] later used Tashikk to spread the information about the [[Eila Stele\|Eila Stele]] and break up the alliance. While Azir did leave the coalition in the aftermath, whether Tashikk did as well is unknown, as several other member states, such as [[Yezier\|Yezier]] and [[Emul\|Emul]], remained. Later, Taskikk, along with Emul, seceded from Azir to join with Odium's forces.
+Tashikk está dirigida por un príncipe, que tiene autoridad sobre la nación.[1] Actualmente se desconoce el nombre de este príncipe, aunque se sabe que se somete al [[Aqasix Supremo]], líder de Azir y del Imperio Azish, al que pertenece Tashikk.[1] A pesar de tener un príncipe, aquí prospera la burocracia al estilo azishiano.[22]
 
-## Politics
-### Leadership
-Tashikk is led by a prince, who has authority over the nation. The name of this prince is currently unknown, though he is known to defer to the [[Prime Aqasix\|Prime Aqasix]], leader of Azir and the Azish Empire, of which Tashikk is a member of. Despite having a prince, Azish-style bureaucracy thrives here.
+### Vínculos con Azir
 
-### Ties to Azir
-Though ruled by an prince, Tashikk is part of the Azish Empire, a union of states led by the king of Azir, the [[Prime Aqasix\|Prime Aqasix]]. Historically, it's considered to be the state closest to the Azish throne, alongside [[Yezier\|Yezier]]. Among others, this gives Tashikk access to the [[/wiki/Azir#Fabrials and Shards]], which they can rent out from Azir for their own purposes. The Tashikki maintain an ambassador in [[Azimir\|Azimir]] for diplomatic purposes, with the current one being the prince's brother.
+Aunque gobernada por un príncipe, Tashikk forma parte del Imperio Azish, una unión de estados dirigida por el rey de Azir, el [[Aqasix Supremo]].[1] Históricamente, se considera el estado más cercano al trono azish, junto a [[Yezier]].[15] Entre otras cosas, esto da a Tashikk acceso a las [[Azir\|hojas esquirladas imperiales]], que pueden alquilar a Azir para sus propios fines.[2] Los tashikkis mantienen un embajador en [[Azimir]] con fines diplomáticos, siendo el actual el hermano del príncipe.[23]
 
-### Military
-The Tashikki fleet possesses numerous ships, including troop carriers and scouts. In times of peace, their duty is to patrol the grand waterway, though which body of water this refers to is unclear. Additionally, the fleet is closely tied to Azir. The ships are partially staffed by battalions of Azish troops, and in times of war, the Prime can use them for their own purposes.
-The Azish military presence in Tashikk is not limited to its ships. The credentials of achievement, issued to soldiers by Azish viziers, are valid in the country, and many Azish soldiers find employment there both as guards and in combat duty.
+### Ejército
 
-### Information trading
-Even beyond the Azish Empire, Tashikk is Roshar's greatest [[Spanreed\|spanreed]] hub, and the reeds connected to it are used even as far East as [[Alethkar\|Alethkar]]. More than simply a relay station, Tashikk provides spanreed services to the entire world, distributing them and providing connections. They are also well-known for their ability to acquire information from all across Roshar, and sharing it for a high price. Rumours and gossip traveling the world often start in Tashikk. The calculations and predictions made by the world-class Highstorm scholars in Yezier are delivered to agents in Tashikk via spanreed, where the forecasts are sold and widely distributed.
+La flota tashikki posee numerosos barcos, incluidos los de transporte de tropas y los exploradores.[20] En tiempos de paz, su deber es patrullar la gran vía fluvial, aunque no está claro a qué masa de agua se refiere. Además, la flota está estrechamente vinculada a Azir. Las naves están parcialmente tripuladas por batallones de tropas azishianos y, en tiempos de guerra, el Supremo puede utilizarlas para sus propios fines.[19]
 
-### Foreign Policy and International Relationships
-There is a large amount of immigration into Tashikk from around Roshar. They are known to deal with immigration in a systemized, governmental manner, with a position known as the "deputy scribe of immigration." This is not an individual, but multiple people whose duty alternates daily. [[Nissiqqan\|Nissiqqan]] is one such scribe.
-Instead of sending their leader for discussions on forming a coalition with other nations, they send an ambassador as his representative.
+La presencia militar azishiana en Tashikk no se limita a sus buques. Las credenciales de los logros, expedidas a los soldados por los visires azishianos, son válidas en el país, y muchos soldados azishianos encuentran empleo allí tanto como guardias como en tareas de combate.[24]
+
+### Comercio de información
+
+Incluso más allá del Imperio Azish, Tashikk es el mayor centro de [[Vinculacañas\|vinculacañas]] de Roshar, y las cañas conectadas a él se utilizan incluso tan al este como [[Alezkar]].[25][26] Más que una simple estación de retransmisión, Tashikk ofrece servicios de vinculacañas a todo el mundo, distribuyéndolas y proporcionando conexiones.[27] También son conocidos por su habilidad para adquirir información de todo Roshar y compartirla por un alto precio.[18] Los rumores y cotilleos que recorren el mundo suelen empezar en Tashikk.[19][15] Los cálculos y predicciones realizados por los eruditos de talla mundial en altas tormentas de Yezier se envían a los agentes de Tashikk a través de vinculacañas, donde se venden y distribuyen ampliamente.[22]
+
+### Política exterior y relaciones internacionales
+
+Hay una gran cantidad de inmigración en Tashikk desde los alrededores de Roshar.[6] Son conocidos por ocuparse de la inmigración de forma sistematizada y gubernamental, con un cargo conocido como «vicescriba de inmigración».[24] No se trata de un individuo, sino de varias personas cuyas funciones se alternan a diario.[24] [[Nissiqqan]] es uno de ellos.[24]
+
+En lugar de enviar a su líder para debatir la formación de una coalición con otras naciones, envían a un embajador como su representante.[18]
 
 #### Alm
-They have a good relationship with [[Alm\|Alm]], and the people of Alm are allowed to enter the nation without much trouble. They are both member states of the Azish Empire, and thus both defer to Azir and the [[Prime Aqasix\|Prime Aqasix]]. 
+
+Mantienen una buena relación con [[Alm]], y a los habitantes de Alm se les permite entrar en la nación sin muchos problemas.[6] Ambos son estados miembros del imperio azishiano, por lo que ambos se someten a Azir y al [[Aqasix Supremo]].
 
 #### Desh
-Much like with Alm, they have a good relationship with [[Desh\|Desh]], and the Deshi people are allowed to enter Tashikk without much trouble. They are both member states of the Azish Empire, and thus both defer to Azir and the [[Prime Aqasix\|Prime Aqasix]].
 
-#### Alethkar
-They are a member of the Coalition of Monarchs with Alethkar. They also grant their spanreed services to Alethkar, which makes effective use of these services.
+Al igual que con Alm, mantienen una buena relación con [[Desh]], y a los deshi se les permite entrar en Tashikk sin muchos problemas.[6] They are both member states of the Azish Empire, and thus both defer to Azir and the [[Prime Aqasix]].
+
+#### Alezkar
+
+Forman parte de la Coalición de Monarcas con Alezkar.[18] También conceden sus servicios de vinculacañas a Alezkar, que hace un uso eficaz de estos.[27][25][26]
 
 #### Azir
-They are under the control of the Azish Empire, and are thus subservient to Azir. The Tashikki maintain an ambassador in [[Azimir\|Azimir]] for diplomatic purposes. They are considered to be particularly close to the Azish throne, compared to other member states of the Azish Empire.
 
-### Demographics
-#### Ethnicities
-Tashikk, despite its relative isolationism, has a relatively high amount of ethnic diversity. Tashikki people make up the majority of the population, but there is also a population of [[Alm\|Alm]] people, [[Desh\|Desh]] people, [[Azir\|Azish]], [[Tukar\|Tukari]], [[Emul\|Emuli]], and [[Reshi Isles\|Reshi]] people.
+Están bajo el control del imperio azishiano y, por tanto, supeditados a Azir.*[Falta cita]* Los Tashikki mantienen un embajador en [[Azimir]] con fines diplomáticos.[23] Se los considera especialmente cercanos al trono de Azir, en comparación con otros estados miembros del imperio.[15]
 
-## Culture
-### People
-The people of Tashikk are ethnically Makabaki, with dark brown skin. They are known to be polite and reserved, even compared to their northern neighbors. Much like the Azish, the Tashikki are highly formal, and their society is highly bureaucratized. Alongside [[Sphere\|spheres]], information is considered a valid currency among them.
-Both men and women typically wear [[Shiqua\|shiquas]], complex, one-sheet wraps covering their entire body, including the face. The exceptions to that include guards, who need clothing that's easier to move in, and diplomats, who will sometimes use more common, international styles when abroad, presumably to fit in.
-Despite their information network, they are considered a rather isolationist people.
+### Demografía
 
-### Religion
-The Tashikki shiqua is religiously-motivated -- it is worn to protect the wearer from the eyes of **Nun Raylisi**, an evil entity that represents [[Odium\|Odium]] in their religion.
-Opposing Nun Raylisi is the god **Tashi** (the local name for [[Ishar\|Ishar]]), also known as God of Gods and Binder of the World. He is assisted by the Nine, a group of entities who "bound the world" together with him (presumably the other [[Herald\|Heralds]]). It is believed that Tashi protects the Tashikki in their home nation, and so they usually forego the face covering there, but keep it on when abroad.
-In [[Yeddaw\|Yeddaw]], the last of the ten types of pancakes made during the [[Weeping\|Weeping]] is dedicated to him, though unlike the others, it is metaphorical, thought about rather than physically made.
+#### Grupos étnicos
 
-## Notable citizens
-[[Stump\|Stump]] - a [[Knight Radiant\|Knight Radiant]] from the [[Order of Truthwatchers\|Order of Truthwatchers]]
-[[Hauka\|Hauka]] - an Azish guard working in [[Yeddaw\|Yeddaw]]
-Prince of Tashikk - ruler of the country
-Prince's brother - ambassador to [[Azimir\|Azimir]] and, later, [[Urithiru\|Urithiru]]
-An unnamed [[Skybreaker\|Skybreaker]] squire
+Tashikk, a pesar de su relativo aislamiento, tiene una diversidad étnica relativamente alta. Los tashikkis constituyen la mayoría de la población, pero también hay población de [[Alm]], [[Desh]], [[Azir\|azishiana]], [[Tukar\|tukari]], [[Emul\|emuli]] y [[Islas Reshi\|reshi]].[6]
 
+## Cultura
 
-https://coppermind.net/wiki/Tashikk
+### Gentes
+
+Los habitantes de Tashikk son de etnia makabaki, de piel morena oscura. Tienen fama de ser educados y reservados, incluso en comparación con sus vecinos del norte.[2] Al igual que los azish, los tashikki son muy formales y su sociedad está muy burocratizada. Junto a las [[Esfera\|esferas]], la información se considera una moneda válida entre ellos.[24]
+
+Tanto los hombres como las mujeres suelen llevar [[Shiqua\|shiquas]], ropajes complejos de una sola pieza que cubren todo el cuerpo, incluida la cara.[6][28] Las excepciones son los guardias, que necesitan ropa con la que puedan moverse con facilidad, y los diplomáticos, que a veces utilizan estilos más comunes e internacionales cuando están en el extranjero, probablemente para encajar.[2][18]
+
+A pesar de su red de información, se los considera un pueblo bastante aislacionista.[29]
+
+### Religión
+
+La shiqua tashikki tiene una motivación religiosa: se lleva para proteger al portador de los ojos de la **Nun Raylisi**, una entidad maligna que representa a [[Odium]] en su religión.[30][24]
+
+Frente a Nun Raylisi está el dios **Tashi** (el nombre local de [[Ishar]]),[3] también conocido como Dios de Dioses y Encuadernador del Mundo.[31] Cuenta con la ayuda de los Nueve, un grupo de entidades que «unieron al mundo» con él.[28] (presumiblemente los otros [[Heraldo\|Heraldos]]). Se cree que Tashi protege a los tashikki en su país de origen, por lo que suelen renunciar a cubrirse la cara allí, pero se la dejan puesta en el extranjero.[24]
+
+En [[Yeddaw]], el último de los diez tipos de tortitas hechas durante el [[Llanto]] está dedicado a él, aunque a diferencia de los otros, es metafórico, pensado en lugar de ser hecho físicamente.[32]
+
+## Ciudadanos notables
+
+- [[Tocón]] - una [[Caballero Radiante\|Caballera Radiante]] de la [[Orden de los Vigilantes de la Verdad]]
+
+- [[Hauka]] - una guardia azishiana que trabaja en [[Yeddaw]]
+
+- Príncipe de Tashikk - gobernante del país[1]
+
+- Hermano del príncipe - embajador en [[Azimir]] y, más tarde, en [[Urithiru]][18]
+
+- Un escudero [[Rompedor del Cielo]] sin nombre conocido[33]

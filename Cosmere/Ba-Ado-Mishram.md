@@ -1,211 +1,206 @@
-|**Ba-Ado-Mishram**|
+---
+url: "https://es.coppermind.net/wiki/Ba-Ado-Mishram"
+---
+|**Ba-Ado-Mishram **||
 |-|-|
-||
-|**Abilities**|[[Splinter\|Splinter]] of [[Odium\|Odium]]|
-|**Titles**|Granter of Forms|
-|**Groups**|[[Unmade\|Unmade]]|
-|**Species**|[[Spren\|Spren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Página_de_Mítica_-_Ba-Ado-Mishram.png]]||
+|**Capacidades **|[[Astilla]] de [[Odium]]|
+|**Títulos **|Otorgadora de Formas|
+|**Grupo **|[[Deshechos]]🐱︎|
+|**Especie **|[[Spren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*I find Ba-Ado-Mishram to be the most interesting of the Unmade. She is said to have been keen of mind, a highprincess among the enemy forces, their **commander** during some of the Desolations. I do not know how this relates to the ancient god of the enemy, named Odium.*”
-\-From Hessi's Mythica, page 203[1]
+>“*Considero a Ba-Ado-Mishram la más interesante de los Deshechos. Se dice que tenía una mente aguzada, que era una alta princesa entre las fuerzas enemigas, incluso su comandante en varias de las Desolaciones. No sé qué relación puede guardar esto con el antiguo dios del enemigo, llamado Odium. *”
+>\- De Mítica de Hessi, página 224.[1]
 
+**Ba-Ado-Mishram,** en ocasiones llamada solo **Mishram**[2] u **Otorgadora de Formas**,[3] es una de los [[Deshecho\|Deshechos]],[1] un terrible y anciano [[Spren\|spren]] de [[Odium]] .[4] Es una Deshecho inteligente[1] y es astuta y conspiradora.[5] Fue una de las principales instigadoras de la [[Falsa Desolación]], lo que condujo a su encarcelamiento en el [[Reino Espiritual]] por parte de [[Honor]] y los [[Caballeros Radiantes]],[6][7][8] lo que convirtió a la gran mayoría de los [[Cantor\|cantores]] en forma esclava[9][8] y afectó a todos los spren de [[Roshar]],[10][2][11] e incluso el propio planeta.[8][11][12] Con el tiempo fue liberada y el mundo se restauró el Palahanah 1175, a comienzos de la [[Verdadera Desolación]].[12]
 
-**Ba-Ado-Mishram,** sometimes called just **Mishram**, or the **Granter of Forms**, is one of the [[Unmade\|Unmade]], an ancient and terrible [[Spren\|spren]] of [[Odium\|Odium]]. She is a sapient Unmade and is crafty and conniving. She was a primary instigator of the [[False Desolation\|False Desolation]], leading to her imprisonment in the [[Spiritual Realm\|Spiritual Realm]] by [[Honor\|Honor]] and the [[Knights Radiant\|Knights Radiant]], which put the vast majority of [[Singer\|singers]] into slaveform, and affected all spren on [[Roshar\|Roshar]], and even the planet itself. She was eventually freed and the world restored on Palahanah 1175, on the onset of the [[True Desolation\|True Desolation]].
+## Apariencia y personalidad
 
-## Contents
+### Personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+La personalidad de Ba-Ado-Mishram varía mucho entre antes y después de su encarcelamiento, ya que se vio afectada por la traición de la humanidad y Honor,[8] y por su largo período de aislamiento en el Reino Espiritual.
 
-1. [[#Personality]] 
+#### Antes del encarcelamiento
 
-1. [[#Pre-Imprisonment]] 
-1. [[#Post-Imprisonment]] 
+Antes de su encarcelamiento, veía a los humanos con más cariño y creía que la paz entre ellos y los cantores era una posibilidad, y deseaba la unidad y el fin de la guerra y el derramamiento de sangre.[13][8] A pesar de ello, se negaba a curar a los humanos cuando los encontraba heridos en las batallas, pero aun así cantaba de forma voluntaria para ellos para intentar que su transición fuera más pacífica.[13]
 
+A pesar de esta simpatía y deseo de paz, creía que la humanidad solo dejaría de matar a los cantores si fueran completamente conquistados y controlados. Esto provenía de su creencia de que la humanidad nunca querría la paz con los cantores.[13][11]
 
-1. [[#Appearance]] 
+Ella creía que los cantores merecían un dios mucho mejor que Rayse,[13] y es probablemente lo que la llevó a intentar suplantarlo.[14][15] Creía que Odium nunca permitiría que las guerras y el sufrimiento terminaran, porque le sirven.[13]
 
+Cuando los cantores, que más tarde serían conocidos como los oyentes, la abandonaron a ella y la guerra, aceptó su decisión y los dejó ir.[11]
 
-2 Mythology and Lore. [[#Mythology and Lore]] 
-3 Attributes and Abilities. [[#Attributes and Abilities]] 
+Sja-anat afirma que es astuta y manipuladora.[5]
 
-3. [[#Healer]] 
-3. [[#Granter of Forms]] 
-3. [[#Realmatics]] 
-3. [[#Vessel Candidate]] 
+#### Después del encarcelamiento
 
+Tras su traición y encarcelamiento en el Reino Espiritual, no le quedó más que un odio profundo y violento hacia la humanidad que no hizo más que crecer con el tiempo, ya que ve a todos los humanos como inherentemente malvados debido a su traición.[12] Este odio la lleva a ser muy agresiva con los humanos y a proferirles amenazas violentas.[13] También perdió la fe en la posibilidad de la paz entre humanos y cantores, y no podía entender por qué los humanos y los cantores tendrían una relación positiva.[12]
 
-4 History. [[#History]] 
+A pesar de su odio, confió en un grupo de humanos para que la encontraran y la liberaran de su prisión, por lo que los condujo hasta ella. Aunque se justificó a sí misma diciendo que lo hizo con el propósito de matarlos.[16]
 
-4. [[#Early History]] 
-4. [[#The False Desolation]] 
-4. [[#Effects of the Binding]] 
+### Apariencia
 
-4. [[#Death of Tanavast and the Recreance]] 
+Ba-Ado-Mishram aparece de forma variable como una gran cantora mujeren, nueve veces el tamaño medio de su especie;[11] o a veces algo más baja que la media.[8] Independientemente del tamaño que manifieste, su piel está coloreada por líneas alternas de blanco, rojo y negro.[8] También, a veces, aparece como una nube negra con extremidades que se forman a partir de ella y que la transportan por el suelo.[13]
 
+## Mitología y saber popular
 
-4. [[#Lead-up to the True Desolation]] 
+![[attachments/200px-Ba-Ado-Mishram_by_Anya.jpg|]] 
 
-4. [[#Search for Ba-Ado-Mishram]] 
+>“*Existe muy poca información acerca de Ba-Ado-Mishram procedente de tiempos más modernos. Debo suponer que ella, al contrario que muchos de los demás, regresó a Condenación o fue destruida en el Aharietiam. *”
+>\- De Mítica de Hessi, página 226.[17]
 
+En tiempos más modernos, [[Hessi]] creía que Ba-Ado-Mishram era una alta princesa de los [[Portadores del Vacío]], y que fue su comandante en algunas [[Desolación\|Desolaciones]].[1] No hay ningún registro de Ba-Ado-Mishram en la actualidad, por lo que Hessi sospechaba que había vuelto a Condenación o había sido destruida en el [[Aharietiam]].[17] En *Mítica*, de Hessi, también se afirma que es una figura esquiva y que se desconoce la verdadera razón de su ausencia en la actualidad.[18]
 
-4. [[#True Desolation]] 
+Sin embargo, la razón por la que Ba-Ado-Mishram se encontraba ausente era porque había sido encarcelada durante la [[Falsa Desolación]], sobre el momento de la [[Traición]].[6] También es posible que la razón por la que existen esas leyendas de ella siendo su comandante puede ser por su rol en la Falsa Desolación, en lugar de ser realmente una comandante durante las verdaderas Desolaciones con los [[Fusionado\|Fusionados]].
 
+## Atributos y habilidades
 
-5 Relationships. [[#Relationships]] 
+### Sanadora
 
-5. [[#Ulim]] 
-5. [[#Kalak]] 
-5. [[#Rayse]] 
-5. [[#Others]] 
+Antes de absorber el Pozo del Control y convertirse en la Otorgadora de Formas, Ba-Ado-Mishram recorría el campo de batalla y curaba a los cantores heridos.[13]
 
+### Otorgadora de formas
 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+Ba-Ado-Mishram tiene algunas de las capacidades individuales más poderosas fuera de las [[Esquirla\|Esquirlas]]. Es capaz de Conectarse con los cantores a una escala masiva, Conectándose con todos a lo largo de Roshar (con la excepción de los [[Oyente\|oyentes]]),[6] lo que sugiere que su poder, como el de [[Moelach]] o [[Nergaoul]] no es de corto alcance a su alrededor, si no que demuestra tener un alcance continental.
 
+>“*Cantor, esto no os servirá de nada. He tomado el papel de Dios. Me he quedado con su estanque, su perpendicularidad, y estoy vinculada a todos los cantores que llevan una forma. A todos los spren, a todas las fibras de Roshar.*”
+>\- Ba-Ado-Mishram[11]
 
-## Appearance and Personality
- 
-### Personality
-Ba-Ado-Mishram's personality varies greatly from before and after her imprisonment, as she was affected by the betrayal of humanity and Honor, and from her long period of isolation in the Spiritual Realm.
+Tras absorber el Pozo del Control, Ba-Ado-Mishram fue capaz de suministrar a los cantores con [[Luz del vacío\|luz del vacío]] y formas de poder, convirtiendo a los cantores en [[Regio\|Regios]].[6][19][7][11] Esto muestra que tiene acceso a una gran cantidad de [[Investidura]] en una escala desconocida para el resto de Deshechos. Esta habilidad fue comparada con el [[Odium]] de las anteriores Desolaciones, lo que probablemente significa que Ba-Ado-Mishram no podía abastecer a los Regios con una cantidad infinita de luz del vacío, al igual que los Fusionados tampoco tenían acceso ilimitado a esta luz durante las Desolaciones.[20] Se desconoce si su Conexión le permite hablar con los cantores como Odium hace o controlar el conflicto directamente.
 
-#### Pre-Imprisonment
-Prior to her imprisonment, she viewed humans with more fondness and believed that peace between them and singers was a possibility, and she wished for unity and an end to the war and bloodshed. Despite this, she refused to heal humans when she found them injured in battles, but still willingly sang for them to try and make their transition more peaceful.
-Despite this sympathy and wish for peace, she believed that humanity would only stop killing the singers if they were completely conquered and controlled. This came from her belief that humanity would never want peace with the singers. 
-She believed that the Singers deserved a far better god than Rayse, this is likely what led her to try and supplant him. She believed that Odium would never allow the wars and suffering to end, for they serve him.
-When the Singers who would come to be known as the [[Listener\|Listeners]] abandoned her and the war, she accepted their choice and let them go.
-She is stated to be crafty and conniving by [[Sja-anat\|Sja-anat]].
+>“*No había previsto lo que iba a ocurrirles a los cantores con su captura. Los tonos la habían elegido a ella. El planeta estaba alineado con ella. Arrebatársela tuvo un efecto devastador. ¿Cómo había escapado aquello a mi presciencia?*”
+>\- Honor[21]
 
-#### Post-Imprisonment
-After her betrayal and imprisonment in the Spiritual Realm, she was left with nothing but a deep and violent hatred for humanity that only grew with time, as she sees all humans as inherently evil due to their betrayal of her. This hatred leads her to being very aggressive towards humans, and to make violent threats towards them. She also lost her belief in the possibility of peace between humans and singers, and couldn't understand why humans and singers would have any positive relationship.
-Despite her hatred, she relied on a group of humans to find her and free her from her prison, thus she led them to her. Though she rationalized this to herself by saying she did it for the purposes of killing them.
+Los Caballeros Radiantes no sabían de la Conexión de Ba-Ado-Mishram con los cantores y no sabían como ella los dirigía.[6] Esto no había sucedido antes de la Falsa Desolación.[7] Más adelante se descubrió que pudo Conectarse con Roshar, sus gentes y los spren de la manera en que lo hizo debido a que se valió del [[Pozo de Control]].[8][11] Afirmó estar ligada a cada fibra de Roshar, y el propio Honor habló de cómo los tonos del planeta la eligieron y el propio planeta se alineó con ella, después de que ella absorbiera el poder del Pozo de Control.[11][21] El poder también la protegió del toque de Odium.[22] La forma en que se Conectó completamente con el planeta muestra varias similitudes con el proceso de una Esquirla que Inviste un mundo.
 
-### Appearance
-Ba-Ado-Mishram variably appears as either a large femalen singer, nine times average size for her species; or at times somewhat shorter than average. Regardless of the size she manifests at, her skin is coloured by alternating lines of white, red, and black. She also, at times, appears as a black cloud with limbs forming out of it which carry it across the ground.
+Sus otras habilidades no están claras, aparte de sus Conexiones y sus habilidades curativas. Si de hecho fuera una alta princesa de los Portadores del Vacío, o una comandante del enemigo durante las Desolaciones reales,[1] probablemente necesitaría ser poderosa o temible para que los [[Fusionado\|Fusionados]] la siguieran. Sin embargo, se dice que los Radiantes temían más a [[Sja-anat]] que al resto de Deshechos,[23] no a Ba-Ado-Mishram, por lo que es posible que ella no fuera la mayor amenaza para los Radiantes.
 
-## Mythology and Lore
- 
->“*There is very little information about Ba-Ado-Mishram in more modern times. I can only assume she, unlike many of them, returned to Damnation or was destroyed during Aharietiam.*”
-\-From Hessi's Mythica, page 226[17]
+Estuvo encarcelada desde la Traición hasta la [[Noche de las Penas]] el Palahanah 1175,[8][12] y no se desvanecería en su gema como lo haría un [[Heraldo]].[24] No está claro cuánto tiempo experimentó cuando quedó atrapada en el Reino Espiritual.
 
+### Realmática
 
-In modern times, [[Hessi\|Hessi]] believed Ba-Ado-Mishram to be a highprincess of the [[Voidbringer\|Voidbringers]], and was their commander in some [[Desolation\|Desolations]]. There was no record of Ba-Ado-Mishram in the present day, and so Hessi suspected that she returned to Damnation or was destroyed in [[Aharietiam\|Aharietiam]]. Hessi's *Mythica* also states that she is an elusive figure, and that the true reason for her absence in the modern day is unknown.
-However, the reason why Ba-Ado-Mishram is absent in the modern era is because she was imprisoned during the [[False Desolation\|False Desolation]], around the time of the [[Recreance\|Recreance]]. It is also possible that the reason why there are legends of her being the commander of the enemy is because of her role in the False Desolation as well, rather than actually being a commander during actual Desolations with the [[Fused\|Fused]].
+En los días previos a la Verdadera Desolación, empezó a ser capaz de manifestar su rostro y su voz en el Reino Cognitivo y controlar visiones dentro del Reino Espiritual.[25][26]
 
-## Attributes and Abilities
-### Healer
-Prior to absorbing the Well of Control and becoming the Granter of Forms, Ba-Ado-Mishram travelled the battlefield and healed injured Singers.
+Cuando no está aprisionada en el heliodoro, es capaz de atraer entidades del Reino Espiritual al Reino Cognitivo.[12] Se encuentra más cómoda en el Reino Cognitivo que en el Físico.[27]
 
-### Granter of Forms
-Ba-Ado-Mishram has some of the most powerful capabilities of individuals outside of [[Shard\|Shards]]. She was able to Connect with singers on a massive scale, Connecting with all of them (except the [[Listener\|listeners]]) across the entirety of Roshar, which suggests that it was not a short-ranged, local process near Ba-Ado-Mishram--like [[Moelach\|Moelach]] or [[Nergaoul\|Nergaoul's]] effects--but a continent-wide display of power.
+### Candidata a Recipiente
 
->“*Singer, this will not serve you. I stepped into God’s role. I took his pool, his perpendicularity, and am tied to every singer who holds a form. To every spren, to every fiber of Roshar.*”
-\-Ba-Ado-Mishram[11]
+Es una posible candidata a Recipiente de la Esquirla Odium, ya que la propia Esquirla la ve como un buen Recipiente, mejor que Rayse o Taravangian.[14][15] Esto, y su resonancia con Roshar y sus tonos, son probablemente lo que la llevó a ser considerada una de las únicas rivales del Recipiente de Odium.[3][15]
 
-Following her absorption of the Well of Control, Ba-Ado-Mishram was able to supply the singers with [[Voidlight\|Voidlight]] and forms of power, making singers into [[Regal\|Regals]]. This shows she has access to a huge quantity of [[Investiture\|Investiture]] on a scale other Unmade lack. This ability was compared to [[Odium\|Odium]] in previous Desolations, which likely means that Ba-Ado-Mishram could not supply infinite Voidlight to the Regals, as the Fused in Desolations did not have access to infinite Voidlight either. It is unknown whether her Connection let Ba-Ado-Mishram speak to singers directly as Odium does, or command the conflict directly.
+## Historia
 
+### Historia temprana
 
->“*I had not anticipated what would happen to the singers on her capture. The tones had chosen her; the planet was aligned with her. Ripping her away had a devastating effect. How had this escaped my foreknowledge?*”
-\-Honor[21]
+Como todos los Deshechos, se desconoce el verdadero origen de Ba-Ado-Mishram, pero lo más probable es que existiera de alguna forma antes de convertirse en Deshecho, aunque se desconoce lo que era antes.[5][28][29][30] Se convirtió en uno de ellos en algún momento después de la creación de los [[Heraldo\|Heraldos]] como parte de una carrera armamentística entre Odium y Honor, pero llegó a existir antes de la formación de los [[Caballeros Radiantes]].[31]
 
-The Knights Radiant did not know Ba-Ado-Mishram could Connect with the singers, and did not know how she managed to do it. She had not done this prior to the False Desolation. It was later discovered that she managed to Connect to Roshar and its people and spren the way she did due to her making use of the [[Well of Control\|Well of Control]]. She claimed to be tied to every fibre of Roshar, and Honor himself spoke of how the tones of the planet chose her, and the planet itself aligned with her, after she absorbed the power of the Well of Control. The power also protected her from Odium's touch. The manner in which she fully Connected to the planet displays various similarities to the process of a Shard Investing a world. 
-Her other abilities are unclear aside from her Connections and her healing abilities. If she was in fact a highprincess of the Voidbringers, or a commander of the enemy during actual Desolations, she would likely need to be powerful or fearsome for [[Fused\|Fused]] to follow her. However, it is said that the Radiants feared [[Sja-anat\|Sja-anat]] most of all Unmade, not Ba-Ado-Mishram, so it is possible she was not the biggest threat to the Radiants.
-She was imprisoned from the Recreance to the [[Night of Sorrows\|Night of Sorrows]] on Palahanah 1175, and she would not fade in her gemstone like a [[Herald\|Herald]] would. It is unclear how much time she experienced when trapped in the Spiritual Realm. 
+Su papel durante las Desolaciones no está claro, pero se decía que era una alta princesa del enemigo y una comandante en algunas Desolaciones.[1] Entre Desolaciones, ella se quedó en Roshar.[32][33]
 
-### Realmatics
-In the days leading up to the True Desolation, she began to be capable of manifesting her face and voice in the Cognitive Realm and controlling visions within the Spiritual Realm.
-When not imprisoned in the heliodor, she is capable of pulling entities in the Spiritual Realm into the Cognitive Realm. She finds herself more comfortable in the Cognitive Realm, compared to the Physical Realm.
+Cuatro mil quinientos cincuenta años antes de la [[Noche de las Penas]], Ba-Ado-Mishram se acercó a Honor y le preguntó si quería la paz, y si estaría de acuerdo en hacer las paces con ella si Odium no podía impedirlo. Él respondió afirmativamente a sus preguntas, haciendo un juramento con ella, y ella se marchó posteriormente.[31] Honor acabaría volviéndose contra ella, haciendo un juramento con Odium para ayudarle a protegerse de ella. Esta traición se manifestaría varios milenios después.*[Falta cita]*
 
-### Vessel Candidate
-She is a possible candidate as the Vessel of the Shard of Odium, as the Shard itself sees her as a good Vessel, better than either Rayse or Taravangian. This, and her resonance with Roshar and its tones, are likely what led to her being considered one of the only rivals to Odium's Vessel.
+Tras la Última Desolación, Ba-Ado-Mishram continúa viviendo en Roshar. Poco se sabe de su influencia durante los eventos de la [[Era de la Soledad]].
 
-## History
-### Early History
-Like all Unmade, Ba-Ado-Mishram's true origin is unknown, but she most likely existed in some form before becoming an Unmade, however what she was before this is unknown. She was made into one of the Unmade at some point after the creation of the [[Herald\|Heralds]] as part of an arms race between Odium and Honor, but came to exist before the formation of the [[Knights Radiant\|Knights Radiant]].
-Her role during the Desolations is unclear, but she was said to be a highprincess of the enemy, and a commander in some Desolations. Between Desolations, she was left behind on Roshar.
-Four thousand five hundred and fifty years before the [[Night of Sorrows\|Night of Sorrows]], Ba-Ado-Mishram approached Honor and asked if he wanted peace, and if he would agree to make peace with her if Odium was unable to stop him from doing so. He answered her questions affirmatively, creating an oath with her, and she subsequently left. Honor would ultimately turn on her, making an oath with Odium to help protect him from her. This betrayal would come to manifest multiple millennia later.
-After the Last Desolation, Ba-Ado-Mishram continued to exist on Roshar. Little is known as to her influence on events during this period of the [[Era of Solitude\|Era of Solitude]].
+### La Falsa Desolación
 
-### The False Desolation
->“*Ba-Ado-Mishram has somehow Connected with the parsh people, as [[Odium\|Odium]] once did. She provides [[Voidlight\|Voidlight]] and facilitates forms of power. Our strike team is going to imprison her.*”
-\-Drawer 30-20, fourth emerald[6]
+>“*Ba-Ado-Mishram ha Conectado de algún modo con el pueblo parsh, como hizo en su momento [[Odium]]. Les proporciona [[Luz del vacío\|luz del vacío]] e incita sus formas de poder. Nuestro equipo de asalto va a apresarla.*”
+>\- Del cajón 30-20, cuarta esmeralda.[6]
 
-About two thousand five hundred years after Aharietiam, Ba-Ado-Mishram [[Connection\|Connected]] with the vast majority of [[Singer\|singers]] on Roshar, using the [[Well of Control\|Well of Control]], which she absorbed fully. The only singers free from this Connection were the [[Listeners\|listeners]]. Roshar, in response, aligned with her and the tones choose her. Her Connection to the planet and its tones filtered down to the Spren, connecting her to all spren as well. She granted the singers forms of powers--making them into [[Regals\|Regals]]--and provided them with [[Voidlight\|Voidlight]].
-Her actions initiated a new war, which was considered a different kind of Desolation, for it was one without the Fused. Scholars would later term it the [[False Desolation\|False Desolation]]. Though many scholars and ardents reject that this event even occurred, as it contradicted their beliefs that the Heralds pushed all Voidbringers off Roshar during Aharietiam.
-The [[Knights Radiant\|Knights Radiant]] of the era felt that the singers fought with zeal, and did not know how Ba-Ado-Mishram could Connect with the singers. The fighting was particularly intense during this period. At some point, the singers pressed towards [[Feverstone Keep\|Feverstone Keep]], though the Radiants did not understand why the area interested the singers--or perhaps Ba-Ado-Mishram--so much. Some speculated that it had been part of a plan to capture the city of [[Rall Elorim\|Rall Elorim]].
-Her immunity to Odium's touch as a result of her power, and her plans to replace Odium, eventually led Odium to make a deal with Honor.
-The Radiants sought an edge in combat with the singers, and made a coalition of scholar Radiants with the goal of denying the singers their Voidlight.
-They were told by Honor that an Unmade could be captured like regular spren, but it would require a special prison--likely a [[Perfect gemstone\|perfect gemstone]]--and [[Melishi\|Melishi]], the [[Bondsmith\|Bondsmith]] of that generation. [[Naze-daughter-Kuzodo\|Naze-daughter-Kuzodo]] warned of potential side effects of sealing her away when she was Connected to the singers as she was, but it appears these warnings were ignored. So, the Radiants, assisted by [[Honor\|Honor]], formed a strike team to imprison Ba-Ado-Mishram. Melishi was confident in the plan, but other Radiants were uncertain on the effects this would have on the singers. Despite any objections, they hoped that their actions would lead to the end of the war with the singers.
-They attracted Ba-Ado-Mishram to them by talks of peace and unity, backed by Honor, who promised her he would make peace with her if she was leader fifty years before the Last Desolation.
-The [[Herald\|Heralds]] [[Nale\|Nale]] and [[Kalak\|Kalak]], along with [[Honor\|Honor]], [[Garith\|Garith]], and [[Shmone\|Shmone]] were present at Ba-Ado-Mishram's binding. Ultimately, the strike team was successful and Ba-Ado-Mishram was captured.
+Aproximadamente dos mil quinientos años después del Aharietiam,[34][35] Ba-Ado-Mishram [[Conexión\|Conectó]] con la vasta mayoría de [[Cantor\|cantores]] de Roshar, valiéndose del [[Pozo de Control]], que ella absorbió por completo.[11] Los únicos cantores libres de esta Conexión eran los [[Oyente\|oyentes]].*[Falta cita]* Roshar, en respuesta, se alineó con ella y los tonos la eligieron. Su Conexión con el planeta y sus tonos se filtraron hasta los spren, conectándola también con todos ellos.[11][21] Ella otorgó a los cantores formas de poderes, convirtiéndolos en [[Regio\|Regios]], y les proporcionó [[Luz del vacío\|luz del vacío]].[6]
 
-### Effects of the Binding
->“*Thousands of years ago, something happened that changed the singers. It hurt me too. [...] That terrible act touched the souls of all who belong to Roshar. Spren too.*”
-\-The Sibling to Navani[10]
+Sus acciones iniciaron una nueva guerra, que se consideró un tipo diferente de Desolación, ya que fue una sin Fusionados. Los eruditos la denominarían más tarde la [[Falsa Desolación]].[35] Aunque muchos eruditos y fervorosos rechazan que este evento haya ocurrido, ya que contradice sus creencias de que los Heraldos expulsaron a todos los Portadores del Vacío de Roshar durante el Aharietiam.*[Falta cita]*
 
+Los [[Caballeros Radiantes]] de la época sentían que los cantores de la época luchaban con fervor,[36] y no sabían cómo Ba-Ado-Mishram podía Conectarse con los cantores.[6] La lucha fue particularmente intensa en este periodo.[37] En algún punto, los cantores presionaron hacia la [[Fortaleza de la Fiebre de Piedra]], aunque los Radiantes no entendían porque esa área les interesaba tanto a los cantores (o a Ba-Ado-Mishram). Algunas especulaciones decían que era parte de un plan para capturar la ciudad de [[Rall Elorim]].[38]
 
-As Naze-daughter-Kuzodo predicted, Ba-Ado-Mishram's binding had massive effects on Roshar. It ripped out both [[Connection\|Connection]] and [[Identity\|Identity]] from the singers, which prevented them from being able to act independently. This Spiritual damage persisted even through the singers' offspring. The few singers that were not part of the False Desolation--the [[Listeners\|listeners]]--termed these singers as slaveforms; singers with no form. Humans used these singers as slaves for two thousand years, until the [[Everstorm\|Everstorm]] arrived and healed them. The singers were furious at humanity for this act of enslavement, and this became a rallying cry for them to fight against humanity in the [[True Desolation\|True Desolation]].
+Su inmunidad al toque de Odium como resultado de su poder, y sus planes para reemplazar a Odium, con el tiempo llevaron a Odium a hacer un trato con Honor.[22]*[expandir]*
 
->“*Trouble is, spren can get stuck in gemstones, and the humans figured this out. End result: Ba-Ado-Mishram got a really cramped prison, and everyone’s souls got seriously messed up.*”
-\-Ulim explaining to Venli[7]
+Los Radiantes buscaron una ventaja en la batalla contra los cantores, y formaron una coalición de Radiantes eruditos con el objetivo de impedir el acceso a la luz del vacío a los cantores.[39]
 
-Fighting in the False Desolation occurred near Feverstone Keep, and since that is the site of many [[Windrunner\|Windrunners]] and [[Stoneward\|Stonewards]] abandoning their oaths,
-Mishram's binding damaged more than the singers, and according to the [[Sibling\|Sibling]], touched the souls of "all who belong to Roshar," including the spren. [[Deadeye\|Deadeyes]] did not exist prior to the Recreance, so the Unmade's binding could be why the Radiants and spren in the Recreance caused the spren to unexpectedly transform into deadeyes. Furthermore, the very tones and rhythms of Roshar stopped for a period of three seconds in response to her being forcefully disconnected after what she did. It was described as something ripping within the world itself. A discordant note would continue to vibrate the soul of Roshar in "the most terrible of ways," though it would only be noticed upon its cessation when she was later released. This sealing away of Ba-Ado-Mishram, in general, left a deep and lasting wound on Roshar, and its inhabitants.
-The damage to the Sibling disabled [[Urithiru\|Urithiru]]. The Sibling lost their ability to produce [[Towerlight\|Towerlight]] en masse, and the tower city stopped working. They could only create small quantities of Towerlight to power a few of the tower's basic [[Fabrial\|fabrials]]. The Sibling lost their power because they could no longer hear the two tones of Roshar, [[Honor\|Honor]] and [[Cultivation\|Cultivation's]] tones. [[Navani Kholin\|Navani Kholin]] thought this could be because [[Odium\|Odium's]] tone became a tone of Roshar as well.
-Ba-Ado-Mishram's binding made the Fused realize that spren could be trapped in gemstones, and a Fused named [[She Who Dreams\|She Who Dreams]] came up with the idea that a Herald's soul could be trapped this way. This led to the creation of [[Vyre's knife\|knives]] with [[Raysium\|raysium]], one of which bound [[Jezrien\|Jezrien's]] soul, killing him.
+Honor les dijo que un Deshecho podía ser capturado como un spren normal, pero que para ello requerirían una prisión especial, probablemente una [[Gema perfecta\|gema perfecta]], y a [[Melishi]],[40][8] el [[Forjador de Vínculos]] de esa generación.[41][42] [[Naze-hija-Kuzodo]] advirtió de los posibles efectos secundarios de encerrarla cuando estaba Conectada a los cantores como lo estaba, pero parece que estas advertencias fueron ignoradas.[43] Así, los Radiantes, asistidos por [[Honor]],[8]*[Falta cita]* formaron un equipo de ataque para encarcelar a Ba-Ado-Mishram. Melishi confiaba en el plan, pero otros radiantes no estaban seguros de los efectos que tendría en los cantores. A pesar de las objeciones, esperaban que sus acciones llevaran al fin de la guerra con los cantores.[44]
 
-#### Death of Tanavast and the Recreance
-Less directly, Honor's betrayal of Ba-Ado-Mishram, and the damage it caused to Singers, the Spren, and Roshar, led the Shard to abandon him as Vessel. Tanavast was subsequently killed by Odium, though a portion of his soul and his memories remained, going to the [[Stormfather\|Stormfather]].
-However, before Honor completely left Tanavast, he travelled to Urithiru and showed the Knights Radiant there the destruction they were capable of, and how they could destroy the world. This, along with the effects the binding had on the Singers, spren, and Roshar itself, precipitated the [[Recreance\|Recreance]], where the majority of Knights Radiant would abandon their oaths and break their Nahel bonds. The Recreance itself led to the creation of a large amount of [[Deadeye\|deadeyes]], due to the intersection of the broken oaths and the effects of the binding of Ba-Ado-Mishram.
+Atrajeron a Ba-Ado-Mishram hacia ellos con conversaciones de paz y unidad, respaldadas por Honor, quien le prometió que haría las paces con ella si era líder cincuenta años antes de la Última Desolación.[31][8]
 
-### Lead-up to the True Desolation
->“*Why do you want the gemstone that holds Ba-Ado-Mishram, Mraize? What are you intending to do with it? What power do the Ghostbloods seek with a thing that can bind the minds of an entire people?*”
-\-Shallan confronting Mraize[52]
+Los [[Heraldo\|Heraldos]] [[Nale]] y [[Kalak]], junto con [[Honor]], [[Garith]], y [[Shmone]] estuvieron presentes en el encarcelamiento de Ba-Ado-Mishram, aunque su rol en este evento es desconocido.[45][46] Finalmente, el equipo de ataque tuvo éxito y Ba-Ado-Mishram fue capturada.[10][47][2]
 
+### Efectos del vínculo
 
-In 1175, during the [[True Desolation\|True Desolation]], the location of Ba-Ado-Mishram's gemstone prison remained unknown, but [[Thaidakar\|Thaidakar]] and the [[Ghostbloods\|Ghostbloods]] sought it. [[Ialai Sadeas\|Ialai Sadeas's]] journal which [[Shallan\|Shallan]] acquired at Ialai's death described the Ghostbloods being "obsessed" with Ba-Ado-Mishram. Shallan suspected [[Mraize\|Mraize]] thought that Ba-Ado-Mishram would be in [[Urithiru\|Urithiru]], but Shallan realized this must have been wrong, because if that was true, [[Re-Shephir\|Re-Shephir]] would have freed Mishram. Shallan wondered that since Mraize wished to move [[Stormlight\|Stormlight]] off Roshar that perhaps Ba-Ado-Mishram could be used for this purpose.
-Kalak believed this was why the Ghostbloods hunted him. Shallan confronted Mraize using her [[Seon\|seon]] [[Ala\|Ala]], and demanded to know what the Ghostbloods' plan was with a spren which could bind minds of an entire people. Mraize didn't respond, and Shallan declared that she would find Ba-Ado-Mishram's gemstone before they would.
-In Kalak's journal, which he wrote as he hid in [[Lasting Integrity\|Lasting Integrity]], he urged Ba-Ado-Mishram to be found and freed.
+>“*Hace miles de años sucedió algo que cambió a los cantores. También me hizo daño a mí. [...] Aquel acto terrible tocó las almas de todos quienes pertenecían a Roshar. También de los spren. *”
+>\- El Hermano a Navani.[10]
 
-#### Search for Ba-Ado-Mishram
-On Palahesan 1175, [[Shallan Davar\|Shallan Davar]], [[Renarin Kholin\|Renarin Kholin]], and [[Rlain\|Rlain]] traveled into the Spiritual Realm, followed by [[Mraize\|Mraize]] and [[Iyatil\|Iyatil]], with the latter two entering with the purpose of finding Ba-Ado-Mishram.
-While she hated humans, she ultimately tried to lead Shallan and Renarin to her, alongside Rlain, as she was desperate to escape from her prison.
+Como Naze-hija-Kuzodo predijo,[43] el vínculo de Ba-Ado-Mishram tuvo efectos masivos sobre Roshar. Rompió la [[Conexión]] y la [[Identidad]] de los cantores, lo que les impidió poder actuar de forma independiente.[9] Este daño espiritual persistió incluso a través de su descendencia. Los pocos cantores que no tomaron parte en la Falsa Desolación, los [[Oyente\|oyentes]] denominaron a estos como formas esclavas, cantores sin forma. Los humanos usaron a estos cantores como esclavos durante dos mil años, hasta que la [[Tormenta eterna\|tormenta eterna]] llegó y los curó.[9] Los cantores estaban furiosos con la humanidad por su acto de esclavitud, lo que se convirtió en un grito de guerra para la lucha contra la humanidad en la [[Verdadera Desolación]].
 
-### True Desolation
->“*[[Dalinar\|Dalinar]] felt the moment Renarin and Rlain released Ba-Ado-Mishram. A long-lasting discordant note, vibrating the soul of Roshar in the most terrible of ways, was finally extinguished.*”
-\-Dalinar Kholin on Ba-Ado-Mishram's release[12]
+>“*El problema es que los spren pueden quedarse atrapados en gemas y los humanos se dieron cuenta de eso. ¿El resultado? Que Ba-Ado-Mishram acabó en una cárcel apretada de verdad y las almas de todo el mundo se quedaron hechas un lío de los gordos.*”
+>\- Ulim explicándole a Venli.[7]
 
-Eventually, Ba-Ado-Mishram was freed by [[Renarin\|Renarin]] and [[Rlain\|Rlain]] on Palahanah 1175. This ended a everlasting discordant note that had vibrated the soul of Roshar since she was imprisoned, and righted the wrongs done to the planet. Spren began to heal from being deadeye following her release.
+La lucha durante la Falsa Desolación ocurrió cerca de la Fortaleza de la Fiebre de Piedra,[38] y dado que este es el sitio en el que muchos [[Corredores del Viento]] y [[Custodios de la Piedra]] abandonaron sus juramentos.[48][35]
 
-## Relationships
+El vinculamiento de Mishram hizo más daño que los cantores, y según el [[Hermano]], tocó las almas de “todos quienes pertenecían a Roshar”, incluidos los spren.[10] Los [[Ojomuerto\|ojomuertos]] no existían hasta la Traición, así que el vínculo del Deshecho pudo ser el motivo por el que Radiantes y spren en la Traición causaron que los spren se transformaran inesperadamente en ojomuertos. Además, los mismos tonos y ritmos de Roshar se detuvieron durante un período de tres segundos en respuesta a la pérdida de Conexión a la fuerza después de lo que hizo. Se describió como algo desgarrador dentro del propio mundo.[8] Una nota discordante seguiría haciendo vibrar el alma de Roshar de la «manera más terrible», aunque solo se notaría cuando cesara, cuando fuera liberada más tarde.[12] Este aislamiento de Ba-Ado-Mishram, en general, dejó una herida profunda y duradera en Roshar,[2] y sus habitantes.[10]
+
+El daño hecho al Hermano incapacitó [[Urithiru]]. El Hermano perdió su capacidad de producir [[Luz de torre\|luz de torre]] en masa, y la torre dejó de funcionar.[10] Solo podía crear pequeñas cantidades de luz de torre para dar poder a unos pocos [[Fabrial\|fabriales]] básicos de la torre. El Hermano perdió su poder porque no podía escuchar los dos tonos de Roshar, el tono de [[Honor]] y [[Cultivación]]. [[Navani Kholin]] piensa que esto puede ser porque el tono de [[Odium]] también se convirtió en un tono de Roshar.[49]
+
+El encarcelamiento de Ba-Ado-Mishram hizo que los Fusionados se dieran cuenta de que los spren se podían atrapar en gemas, por lo que la Fusionada denominada [[Aquella Que Sueña]] surgió con la idea de que el alma de los Heraldos podría ser atrapada de la misma forma.[47] Esto llevó a la creación de [[Cuchillo de Vyre\|cuchillos]] de [[Raysio\|raysio]], uno de los cuales vinculó el alma de [[Jezrien]], matándolo.[50]
+
+#### La muerte de Tanavast y la Traición
+
+De manera menos directa, la traición de Honor a Ba-Ado-Mishram y el daño que causó a los cantores, los spren y Roshar, llevó a la Esquirla a abandonarlo como Recipiente. Posteriormente, Odium mató a Tanavast, aunque parte de su alma y sus recuerdos permanecieron, trasladándose al [[Padre Tormenta]].[8][21][51]
+
+Sin embargo, antes de que Honor abandonara por completo a Tanavast, este viajó a Urithiru y mostró a los Caballeros Radiantes la destrucción de la que eran capaces y cómo podían destruir el mundo. Esto, junto con los efectos que el vínculo tuvo sobre los cantores, los spren y el propio Roshar, precipitó la [[Traición]], donde la mayoría de los Caballeros Radiantes abandonarían sus juramentos y romperían sus vínculos Nahel.[21]*[Falta cita]* La propia Traición condujo a la creación de una gran cantidad de [[Ojomuerto\|ojomuertos]], debido a la intersección de los juramentos rotos y los efectos del vínculo con Ba-Ado-Mishram.*[Falta cita]*
+
+### El preludio de la Verdadera Desolación
+
+>“*¿Para qué quieres la gema que retiene a Ba-Ado-Mishram, Mraize? ¿Qué pretendes hacer con ella? ¿Qué poder perseguís los Sangre Espectral con un ente que puede atar las mentes de un pueblo entero? *”
+>\- Shallan confrontando a Mraize.[52]
+
+En 1175, durante la [[Verdadera Desolación]], la localización de la gema prisión de Ba-Ado-Mishram continuaba siendo desconocida, pero [[Thaidakar]] y los [[Sangre Espectral]] la estaban buscando.[3] El diario de [[Ialai Sadeas]], que [[Shallan]] adquiere en la muerte de esta, describe que los Sangre Espectral estaban “obsesionados” con Ba-Ado-Mishram. Shallan sospecha que [[Mraize]] cree que Ba-Ado-Mishram podría estar en [[Urithiru]], pero se da cuenta de que esto podría ser erróneo, porque de ser cierto, [[Re-Shephir]] la habría liberado. Shallan se pregunta si, ya que Mraize desea transportar [[Luz tormentosa\|luz tormentosa]] fuera de Roshar, Ba-Ado-Mishram podría ser usada para este propósito.[45]
+
+Kalak cree que por esto lo cazan los Sangre Espectral. Shallan se enfrenta a Mraize usando su [[Seon\|seon]] [[Ala]], exigiendo saber cuál era la relación del plan de los Sangre Espectral con un spren que une las mentes de todo un pueblo. Mraize no respondió, pero Shallan declaró que iba a encontrar la gema de Ba-Ado-Mishram antes que ellos.[52]
+
+En el diario de Kalak, que este escribió mientras se escondía en [[Integridad Duradera]], instó a encontrar y liberar a Ba-Ado-Mishram.[2]
+
+#### Búsqueda de Ba-Ado-Mishram
+
+El Palahesan 1175, [[Shallan Davar]], [[Renarin Kholin]] y [[Rlain]] viajaron al Reino Espiritual, seguidos por [[Mraize]] e [[Iyatil]], con estos dos últimos entrando con el propósito de encontrar a Ba-Ado-Mishram.*[Falta cita]**[expandir]*
+
+Aunque odiaba a los humanos, finalmente intentó llevar a Shallan y Renarin hasta ella, junto con Rlain, ya que estaba desesperada por escapar de su prisión.[16]*[expandir]*
+
+### Verdadera Desolación
+
+>“*[[Dalinar]] sintió el momento exacto en el que Renarin y Rlain liberaron a Ba-Ado-Mishram. Una nota discordante y duradera, que había hecho vibrar el alma de Roshar de la manera más terrible, por fin se había extinguido. *”
+>\- Dalinar Kholin sobre la liberación de Ba-Ado-Mishram[12]
+
+Con el tiempo, Ba-Ado-Mishram fue liberada por [[Renarin]] y [[Rlain]] el Palahanah 1175. Esto puso fin a una nota discordante eterna que había hecho vibrar el alma de Roshar desde que fue encarcelada, y corrigió los errores cometidos contra el planeta.[12] Los spren empezaron a curarse de ser ojomuertos tras su liberación.[53]
+
+## Relaciones
+
 ### Ulim
->“*Eventually the Unmade decided to start a war without us. That turned out to be exceedingly stupid. In the past, Odium granted forms of power, but Ba-Ado-Mishram thought she could do it. Ended up handing out forms of power as easily as Fused give each other titles, Connected herself to the entire singer species. Became a little god. Too little.*”
-\-Ulim to Venli[7]
 
+>“*Después de un tiempo, los Deshechos decidieron empezar una guerra sin nosotros. Resultó ser una estupidez suprema. En el pasado era Odium quien concedía las formas de poder, pero Ba-Ado-Mishram pensó que podría hacerlo ella. Acabó entregando formas de poder con la misma facilidad con que los Fusionados se dan títulos entre ellos, Conectándose a sí misma con toda la especie cantora. Se convirtió en una pequeña diosa. Demasiado pequeña. *”
+>\- Ulim a Venli.[7]
 
-Ulim thinks that Ba-Ado-Mishram's actions in the False Desolation were extremely stupid. He belittles her actions, calling her a "little god" and that she was just an oversized spren which they relied on.
+Ulim piensa que las acciones de Ba-Ado-Mishram en la Falsa Desolación fueron extremadamente estúpidas. Menosprecia sus acciones, llamándola “pequeña diosa”, y que solo era una spren venida a más en quien los cantores confiaban.[7]
 
 ### Kalak
->“*As one who has suffered for so many centuries . . . as one whom it broke . . . please find Mishram and release her. Not just for her own good. For the good of all spren.*
-\-For I believe that in confining her, we have caused a greater wound to Roshar than any ever realized.
 
+>“*Como alguien que ha sufrido durante tantos siglos… como alguien a quien eso quebró… por favor, encontrad a Mishram y liberadla. No solo por su propio bien. Por el bien de todos los spren. *
+>\- Pues creo que al encerrarla hemos provocado una herida a Roshar más grave de lo que nadie ha comprendido nunca.
 
-The Herald Kalak is the only known individual to refer to Ba-Ado-Mishram as simply "Mishram." This is the only instance of an Unmade's name being shortened to just one part of their hyphenated name. It's unclear why this is, or if Kalak had familiarity with Ba-Ado-Mishram in the past. In Kalak's journal, he appears to have some caring for Ba-Ado-Mishram's own well-being, and urges someone to find and free her, both for her sake and Roshar's.
+El Heraldo Kalak es el único individuo conocido en referirse a Ba-Ado-Mishram simplemente como “Mishram”. Esta es la única muestra del nombre de uno de los Deshechos siendo acortado a una de las partes de su nombre con guiones.[2] No está claro el porqué de esto, o si Kalak tenía confianza con Ba-Ado-Mishram en el pasado. En el diario de Kalak, parece estar preocupado por su bienestar, e insta a alguien a encontrarla y liberarla tanto por su bien como por el de Roshar.
 
 ### Rayse
-[[Rayse\|Rayse's]] relation with Ba-Ado-Mishram is complex, with her serving him, but believing that he is bad for mankind and holding a desire to overthrow him as the Vessel of Odium. This desire eventually led her to attempt to directly betray him.
-The Shard itself likes Ba-Ado-Mishram, and sees her as a more optimal Vessel than either Rayse or Taravangian.
 
-### Others
-Another Unmade, [[Sja-anat\|Sja-anat]], did not believe herself to be the most clever of the Unmade. She compares herself to Ba-Ado-Mishram, and refers to Ba-Ado-Mishram as crafty and conniving. This could indicate that Sja-anat believes Ba-Ado-Mishram is actually the most clever of all the Unmade.
-It is unclear what Ba-Ado-Mishram's relationship was with the [[Fused\|Fused]]. Though Hessi thinks Ba-Ado-Mishram was a commander during the Desolations, it's unknown if the Unmade ordered Fused around directly.
+La relación de [[Rayse]] con Ba-Ado-Mishram es compleja, ya que ella le sirve, pero cree que es malo para la humanidad y tiene el deseo de derrocarlo como Recipiente de Odium.*[Falta cita]* Este deseo la llevó con el tiempo a intentar traicionarlo directamente.*[Falta cita]*
 
-## Trivia
-She is unique among the Unmade for having two hyphens in her name, whereas others only have one or zero.
+La propia Esquirla quiere a Ba-Ado-Mishram y la ve como una Recipiente más adecuada que Rayse o Taravangian.*[Falta cita]*
 
+### Otros
 
-https://coppermind.net/wiki/Ba-Ado-Mishram
+Otra Deshecho, [[Sja-anat]], no creía ser el Deshecho más inteligente. Se compara a sí misma con Ba-Ado-Mishram, y se refiere a ella como alguien astuta y confabuladora. Esto parece indicar que Sja-Anat cree que Ba-Ado-Mishram es la Deshecho más inteligente.[5]
+
+No está clara qué relación tenía con los [[Fusionado\|Fusionados]]. Aunque Hessi piensa que Ba-Ado-Mishram fue su comandante durante las Desolaciones,[1] no se sabe si los Deshechos daban órdenes a los Fusionados directamente.
+
+## Curiosidades
+
+- Es única entre los Deshechos por tener dos guiones en su nombre, mientras que los otros tienen uno o ninguno.

@@ -1,18 +1,17 @@
-|**Blue**|
+---
+url: "https://es.coppermind.net/wiki/Blue"
+---
+|**Blue **||
 |-|-|
-|**Profession**|Guard|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Oficio **|Portero|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
->“*Hello, Blue. How watery's the beer today?*”
-\-Wayne[1]
+>“*Hola, Blue. ¿Estará muy aguada la cerveza esta noche? *”
+>\- Wayne[1]
 
+**Blue** es un portero de una taberna de [[Elendel]] en [[Scadrial]]. No está claro si este es su nombre real o un apodo que [[Wayne]] usa para él.[1]
 
-**Blue** is a guard at a pub in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]]. It is unclear whether Blue is his actual name or a nickname that [[Wayne\|Wayne]] uses for him.
-He wears a cap and overalls as his guard uniform and carries a stick for clubbing rowdy customers. While on duty, Blue is a straightforward man; he has had previous experiences with Wayne, and seems to be at least somewhat willing to tolerate his antics.
-
-
-
-https://coppermind.net/wiki/Blue
+Va uniformado con una gorra y un guardapolvo y lleva un bastón para golpear a los clientes ruidosos. Mientras está de servicio, Blue es un hombre directo; ha tenido experiencias previas con Wayne y parece, al menos, un poco inclinado a permitir sus payasadas.[1]

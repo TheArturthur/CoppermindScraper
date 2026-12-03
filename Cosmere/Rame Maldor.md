@@ -1,16 +1,15 @@
-|**Rame Maldor**|
+---
+url: "https://es.coppermind.net/wiki/Rame_Maldor"
+---
+|**Rame Maldor **||
 |-|-|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
->“*The Higgens effect is old news! I’m much more interested in the way that a static electric field produces similar results. Why, you should see the work we are near to completing!*”
-\-Wayne, disguised as Hanlanaze trying to confuse Maldor[1]
+>“*¡El efecto de Higgens ya es agua pasada! Me interesa mucho más el modo en que los campos de electricidad estática producen un resultado parecido. ¡Deberías ver el estudio que estamos a punto de completar, asombroso! *”
+>\- Wayne, disfrazado de Hanlanaze intentando confundir a Maldor[1]
 
+**Rame Maldor** es un erudito y asistente a la [[Fiesta de lady ZoBell\|fiesta de lady ZoBell]] en [[Elendel]] en [[Scadrial]].[1] Es un hombre alto y viste con mucha tela a cuadros.[1]
 
-**Rame Maldor** is a scholar and patron of [[Lady ZoBell's party\|Lady ZoBell's party]] in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]]. He's a tall man and wears too much plaid.
-He introduced himself to Professor [[Hanlanaze\|Hanlanaze]] at the party, not realizing that it was actually [[Wayne\|Wayne]]. He had studied and written about the "Higgens effect", and Wayne confounded him by suggesting that it meant nothing compared to electrical fields. Rame had previously corresponded with Hanlanaze and planned to study electrical fields himself. He was put off when Wayne, as Hanlanaze, suggested that Rame was behind in the scientific race and that Hanlanaze had purposely withheld his study of electrical fields to get ahead.
-
-
-
-https://coppermind.net/wiki/Rame_Maldor
+Se presentó al profesor [[Hanlanaze]] en la fiesta, sin darse cuenta de que realmente era [[Wayne]]. Había estudiado y escrito sobre el "efecto Higgens", y Wayne lo confundió sugiriendo que eso no significaba nada en comparación con los campos eléctricos. Rame había mantenido correspondencia previamente con Hanlanaze y planeaba estudiar los campos eléctricos él mismo. Él se desanimó cuando Wayne, haciéndose pasar por Hanlanaze, sugirió que Rame estaba atrasado en la carrera científica y que Hanlanaze había retenido intencionalmente su estudio de los campos eléctricos para adelantarse.[1]

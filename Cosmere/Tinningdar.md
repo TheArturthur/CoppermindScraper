@@ -1,39 +1,34 @@
-|**Tinningdar**|
+---
+url: "https://es.coppermind.net/wiki/Tinningdar"
+---
+|**Tinningdar **||
 |-|-|
-||
-|**Related to**|[[Terris\|Terris]]|
-|**Type**|Garment|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Damosi.png]]||
+|**Relacionado con **|[[De Terris]]🐱︎|
+|**Tipo **|Prenda|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
-The **tinningdar** is the name for traditional [[Terris\|Terris]] robes worn on [[Scadrial\|Scadrial]].
+El **tinningdar**[1] es el nombre de las tradicionales túnicas de [[Terris]] vestidas en [[Scadrial]].[2]
 
-## Contents
+## Descripción
 
-1 Description. [[#Description]] 
-2 History. [[#History]] 
+La característica más distintiva del tinningdar es un patrón en V con superposición de colores en la pechera.[2][3] El patrón está bordado.[2] Se usan comúnmente con un cinturón y a menudo tienen mangas anchas,[4] que pueden ayudar a acomodar [[Mente de metal\|mentes de metal]] como brazaletes.[5] Los mayordomos pueden poseer múltiples conjuntos de tinningdar, incluyendo versiones más ornamentadas que usan para eventos formales.[4]
 
-2. [[#Final Empire]] 
-2. [[#Post-Catacendre]] 
+## Historia
 
+![[attachments/200px-Sazed_(by_Treefin).jpeg|<<Sazed\|Sazed>> vistiendo un tinningdar]] 
 
-3 Notes. [[#Notes]] 
+### Imperio Final
 
+En el [[Imperio Final]], los mayordomos de Terris tradicionalmente usan un tinningdar con los tres colores de la casa noble en la que el mayordomo sirve.[2] A veces se les conoce como "túnicas de mayordomo";[6] [[Jastes]] identifica a [[Sazed]] como mayordomo por sus túnicas.[7] Otros artículos de vestimenta terrisana, como las túnicas usadas por [[Tindwyl]], son coloridas e identificables como de Terris, pero no se menciona el distintivo patrón en forma de V de los tinningdar.[7]
 
-## Description
-The tinningdar's most distinctive feature is a colorful overlapping V pattern down the front. The pattern is embroidered. They are commonly worn with a belt and often have wide sleeves, which can help accommodate [[Metalmind\|metalmind]] bracers. Stewards may own multiple sets of tinningdar, including more ornate versions that they wear to formal events.
+Sazed usa regularmente el tinningdar, incluso cuando realiza tareas de baja categoría, como cavar una tumba[8] o remover la sopa.[9] Él ve las túnicas como parte de la historia de Terris, a pesar de que también representan el estilo de vida impuesto a los mismos por el [[Lord Legislador\|lord Legislador]]; se pregunta si los futuros terrisanos seguirán usando el tinningdar.[10]
 
-## History
-  <<Sazed\|Sazed>> in a tinningdar
-### Final Empire
-In the [[Final Empire\|Final Empire]], Terris stewards traditionally wear a tinningdar in the three colors of the noble house that the steward serves. They are sometimes referred to as "steward's robes"; [[Jastes\|Jastes]] identifies [[Sazed\|Sazed]] as a steward by his robes. Other items of Terris clothing, such as the robes worn by [[Tindwyl\|Tindwyl]], are colorful and identifiably Terris, but are not mentioned as having the distinctive V pattern of the tinningdar.
-Sazed regularly wears the tinningdar, even when performing menial tasks, such as digging a grave or stirring soup. He sees the robes as part of Terris history despite the fact that they also represent the lifestyle forced upon the Terris by the [[Lord Ruler\|Lord Ruler]]; he wonders if future Terrismen will continue to wear the tinningdar.
-Sazed and other former stewards continue to wear the tinningdar after the fall of the [[Final Empire\|Final Empire]], although the colors no longer represent nobility.
+Sazed y otros exmayordomos siguen llevando el tinningdar después de la caída del [[Imperio Final]],[11] aunque los colores ya no representan a la nobleza.[6]
 
-### Post-Catacendre
-The tinningdar is still worn by the Terris 300 years after the [[Catacendre\|Catacendre]]. Teenage Terris students, including a young [[Waxillium Ladrian\|Waxillium Ladrian]], wear them in [[The Village\|the Village]]. Wax does not find the robes comfortable.
-Wax "dies" and meets [[Harmony\|Harmony]]—presumably in the [[Cognitive Realm\|Cognitive Realm]]—and perceives his clothing as the tinningdar, with layers of time instead of color.
+### Tras el Catacendro
 
+Los terrisanos usan el tinningdar todavía 300 años después del [[Catacendro]].[1] Los estudiantes adolescentes terrisanos, incluyendo un jóven [[Waxillium Ladrian]], los visten en [[La Aldea\|la Aldea]].[1][5] Wax piensa que las túnicas no son cómodas.[5]
 
-
-https://coppermind.net/wiki/Tinningdar
+Wax "muere" y se encuentra con [[Armonía]]—presuntamente en el [[Reino Cognitivo]]—y percibe su ropa como el tinningdar, con capas de tiempo en lugar de color.[12]

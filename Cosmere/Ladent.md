@@ -1,15 +1,17 @@
-|**Ladent**|
+---
+url: "https://es.coppermind.net/wiki/Ladent"
+---
+|**Ladent **||
 |-|-|
-|**Profession**|[[Ardent\|Ardent]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|[[Fervoroso]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Ladent** is an ardent in [[Dalinar\|Dalinar's]] camp.
-He is bald but wears a beard. He wore thick robes with long sleeves.
-Dalinar orders him to dispatch a messenger from the bridge building yards to tell [[Havrom\|Havrom]] of their imminent inspection.
-He also refused to marry Dalinar and Navani.
+**Ladent** es un fervoroso del campamento de [[Dalinar]].
 
+Es calvo pero lleva barba. Viste túnicas gruesas con mangas largas.[1]
 
+Dalinar le ordenó enviar a un mensajero desde los patios de construcción de puentes para informarle a [[Havrom]] de su inminente inspección.[1]
 
-https://coppermind.net/wiki/Ladent
+Ladent rechazó casar a Dalinar y Navani.[2]

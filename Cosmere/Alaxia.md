@@ -1,15 +1,16 @@
-|**Alaxia**|
+---
+url: "https://es.coppermind.net/wiki/Alaxia"
+---
+|**Alaxia **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Natir\|Natir]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Familia **||
+|**Cónyuge **|[[Natir]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Alaxia** is the stern-looking wife of [[Natir\|Natir]] on Roshar.
-Natir is the steward of Citylord [[Roshone\|Roshone]] in [[Hearthstone\|Hearthstone]]. Roshone comes from [[Dalilak\|Dalilak]], so Alaxia probably does as well.
-Alaxia is the one who reads names off of Roshone's list of people who will be conscripted into [[Amaram\|Amaram's]] army, including [[Tien\|Tien]].
+**Alaxia** es la esposa de [[Natir]], de aspecto recio, en Roshar.[1]
 
+Natir es el mayordomo del consistor [[Roshone]] en [[Piedralar]]. Roshone es de [[Dalilak]], así que Alaxia probablemente también lo sea.[2]
 
-
-https://coppermind.net/wiki/Alaxia
+Alaxia es la que lee los nombres de la lista de Roshone de las personas que serán reclutadas en el ejército de [[Amaram]], incluyendo a [[Tien]].[1]

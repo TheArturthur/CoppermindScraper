@@ -1,35 +1,32 @@
-|**Jaador**|
+---
+url: "https://es.coppermind.net/wiki/Jaador"
+---
+|**Jaador **||
 |-|-|
-|**Ethnicity**|[[JinDo\|JinDo]]|
-|**Region**|[[Opelon\|Opelon]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Etnia **|[[JinDo]]|
+|**Región **|[[Opelon]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Jaador** is a nation on the continent of [[Opelon\|Opelon]] (Sycla) on [[Sel\|Sel]]. It is a land-locked nation that borders [[JinDo\|JinDo]] to the west, [[Fjorden\|Fjorden]] to the north, [[Hraggen\|Hraggen]] and [[Hrovell\|Hrovell]] to the east, and a large desert to the south. A notable city named [[Kjaard\|Kjaard]] lies on a river near the border with Fjorden. Although Jaador's residents are ethnically [[JinDo\|JinDo]], the nation has been annexed by the [[Fjordell Empire\|Fjordell Empire]] and the official religion is therefore [[Shu-Dereth\|Shu-Dereth]].
+**Jaador** es una nación del continente de [[Opelon]] (Sycla) en [[Sel]]. Es una nación sin salida al mar que limita con [[JinDo]] al oeste, [[Fjorden]] al norte, [[Hraggen]] y [[Hrovell]] al este, y un gran desierto al sur.[1] Una ciudad destacada llamada [[Kjaard]] se encuentra en un río cerca de la frontera con Fjorden.[1] Aunque los residentes de Jaador son étnicamente [[JinDo]],[2] la nación ha sido anexionada por el [[Imperio Fjordell]] y la religión oficial es por tanto el [[Shu-Dereth]].[3]
 
-## Contents
+## Cultura
 
-1 Culture. [[#Culture]] 
-2 History. [[#History]] 
-3 Investiture. [[#Investiture]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Dado que los habitantes de Jaador son de la etnia JinDo, presumiblemente comparten la piel morena oscura y los rasgos finos de los habitantes de JinDo.[2] Su gente es conocida por su comida, y los chefs jaadorianos están considerados como algunos de los mejores del mundo.[4] Jaador también exporta dulces[5] y vino de color azul.[6]
 
+Jaador es la cuna de una elegante espada ligera llamada [[Jedaver\|jedaver]], conocida como syre o kmeer en otras naciones.[7] La jedaver resultó poco práctica para el combate,[5] y fue utilizada a menudo por la nobleza para los duelos.[7] Más tarde se modificó en [[Duladel]] para usarla como arma de esgrima,[7] y se considera que los jaadorianos son los segundos después de los dulas en habilidad para la esgrima.[8]
 
-## Culture
-Since Jaador's residents are ethnically JinDo, they presumably share the dark brown skin and fine features of JinDo residents. Jaadorians are known for their food, and Jaadorian chefs are considered some of the best in the world. Jaador also exports candy and wine of a blue color.
-Jaador is the birthplace of a graceful light sword called a [[Jedaver\|jedaver]], known as a syre or kmeer in other nations. The jedaver proved impractical for combat, and was often used by the nobility for dueling. It was later modified in [[Duladel\|Duladel]] for use as a fencing weapon, and Jaadorians are considered to be second only to Dulas in fencing skill.
+## Historia
 
-## History
-JinDo is noted as being subsumed by the Fjordell Empire around one hundred years before the events of *[[Elantris (book)\|Elantris]]*, but it is not known when Jaador fell. Fjorden appears to have heavy fortifications along its border with Jaador. The Fjorden [[Gyorn\|gyorn]] [[Hrathen\|Hrathen]] claims that Jaadorian citizens would be among those that would form a massive Fjordell army at [[Wyrn (title)\|Wyrn]] [[Wulfden the Fourth\|Wulfden the Fourth's]] command, although he knows that this is unlikely due to the power of the Derethi [[/wiki/Shu-Dereth#Monasteries]].
+JinDo es integrada en el Imperio Fjordell unos cien años antes de los acontecimientos de *[[Elantris (libro)\|Elantris]]'*,[2] pero no se sabe cuándo cayó Jaador. Fjorden parece tener fuertes fortificaciones a lo largo de su frontera con Jaador.[1] El [[Gyorn\|gyorn]] de Fjorden [[Hrathen]] afirma que los ciudadanos jaadorianos estarían entre los que formarían un ejército fjordell masivo a las órdenes del [[Wyrn (título)\|Wyrn]] [[Wulfden IV]], aunque sabe que es poco probable debido al poder de los [[Shu-Dereth\|monasterios derethi]].[3]
 
-## Investiture
-> [!info] This page or section deals with theories or speculation.Please read carefully and note that this is not necessarily canonical.
+## Investidura
 
-[[Sel\|Sel]] has a "multitude" of magic systems that are powered by [[Investiture\|Investiture]] from the [[Dor\|Dor]]. These magic systems (such as [[AonDor\|AonDor]] and [[Forgery\|Forgery]]) are dependent on physical location, along with heritage and birth location. Although Jaador's origins are unknown, the fact that its residents are ethnically JinDo and the proximity of the two nations may hint that some Jaadorians would be able to use the power of [[ChayShan\|ChayShan]].
+> [!info] Esta página o sección usa información basada en teorías y especulaciones
+Se recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
 
-## Trivia
-Early editions of *Elantris* included maps that showed Jaador in a slightly different orientation on the continent; these maps were superseded by revised versions in the tenth anniversary edition.
+[[Sel]] tiene una "multitud" de sistemas mágicos que son alimentados por la [[Investidura]] del [[Dor]].[9] Estos sistemas mágicos (como el [[AonDor]] y la  [[Falsificación\|falsificación]]) dependen de la ubicación física,[9] junto con la herencia y el lugar de nacimiento.[10][11] Aunque los orígenes de Jaador son desconocidos, el hecho de que sus residentes sean étnicamente JinDo y la proximidad de estas dos naciones pueden insinuar que algunos jaadorianos serían capaces de utilizar el [[ChayShan]].
 
+## Curiosidades
 
-https://coppermind.net/wiki/Jaador
+- Las primeras ediciones de *Elantris* incluían mapas que mostraban a Jaador con una orientación ligeramente diferente en el continente;[12][13] estos mapas fueron sustituidos por versiones revisadas en la edición del décimo aniversario.

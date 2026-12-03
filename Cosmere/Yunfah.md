@@ -1,34 +1,31 @@
-|**Yunfah**|
+---
+url: "https://es.coppermind.net/wiki/Yunfah"
+---
+|**Yunfah **||
 |-|-|
-|**Abilities**|[[Nahel bond\|Nahel bond]], [[Windrunner\|Windrunner]] magic, [[Splinter\|Splinter]] of [[Honor\|Honor]]|
-|**Bonded With**|[[Vratim\|Vratim]] |
-|**Species**|[[Honorspren\|Honorspren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Vínculo Nahel]], magia de [[Corredor del Viento]], [[Astilla]] de [[Honor]]|
+|**Vinculado con **|[[Vratim]] (anteriormente)|
+|**Especie **|[[Honorspren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Yunfah** is an [[Honorspren\|honorspren]] on [[Roshar\|Roshar]]. He was bonded to [[Windrunner\|Windrunner]] [[Vratim\|Vratim]] before their death.
+**Yunfah** es un [[Honorspren\|honorspren]] en [[Roshar]]. Estaba vinculado al [[Corredor del Viento]] [[Vratim]] antes de su muerte.[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+En el [[Reino Físico]], Yunfah puede cambiar de forma y tamaño como cualquier otro honorspren. Para [[Kaladin]], aparece como un diminuto anciano de larga barba que vuela sobre una pequeña nube.[1]
 
+A Yunfah no parece afectarle mucho la muerte de su Radiante vinculado. Como a otros honorspren, a Yunfah también le gusta la jerarquía y considera a Kaladin su superior. Detesta la idea de unirse a un [[Cantor\|cantor]], aunque luche contra [[Odium]]. Según Syl, Yunfah ama el Reino Físico y no quiere volver a [[Shadesmar]].[1]
 
-## Appearance and Personality
-In the [[Physical Realm\|Physical Realm]], Yunfah can change his shape and size like any other honorspren. To [[Kaladin\|Kaladin]], he appears as tiny old man with a long beard flying on a small cloud.
-Yunfah doesn't seem to be affected much by the death of his bonded Radiant. Like other honorspren, Yunfah too likes hierarchy and considers Kaladin his superior. He detests the idea of bonding with a [[Singer\|singer]], even one fighting against [[Odium\|Odium]]. According to Syl, Yunfah loves the Physical Realm and doesn't want to return to [[Shadesmar\|Shadesmar]].
+## Atributos y habilidades
 
-## Attributes and Abilities
-Being an honorspren, Yunfah can form a [[Nahel bond\|Nahel bond]] with a willing human. This bond gives the bonded human access to the [[Surges\|Surges]] of  the [[Order of Windrunners\|Order of Windrunners]], namely [[Adhesion\|Adhesion]] and [[Gravitation\|Gravitation]].
+Como honorspren, Yunfah puede formar un [[Vínculo Nahel\|vínculo Nahel]] con un humano que lo desee. Este vínculo permite al humano acceder a las [[Potencias]] de la [[Orden de los Corredores del Viento]], en concreto [[Adhesión]] y [[Gravitación]].
 
-## History
-During the [[True Desolation\|True Desolation]], Yunfah was among the honorspren who left Shadesmar, against the will of senior honorspren, to bond humans.
-He later bonded Vratim, making them a Windrunner. Vratim later died during a battle.
-A few months later Kaladin ordered Yunfah to try bonding with [[Rlain\|Rlain]] within ten days, to which Yunfah reluctantly agreed. Later, Rlain rejected the bond viewing it as 'forced'.
+## Historia
 
+Durante la [[Verdadera Desolación]], Yunfah formó parte de los honorspren que abandonaron Shadesmar, en contra de la voluntad de los honorspren veteranos, para vincularse a los humanos.[1]
 
+Más tarde se vinculó con Vratim, convirtiéndolo en Corredor del Viento. Vratim murió más tarde durante una batalla.[1]
 
-https://coppermind.net/wiki/Yunfah
+Unos meses después, Kaladin ordenó a Yunfah que intentase establecer un vínculo con [[Rlain]] en un plazo de diez días, a lo que Yunfah accedió a regañadientes.[1] Más tarde, Rlain rechazó el vínculo por considerarlo «forzado».[2]

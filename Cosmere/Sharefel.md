@@ -1,40 +1,37 @@
-|**Sharefel**|
+---
+url: "https://es.coppermind.net/wiki/Sharefel"
+---
+|**Sharefel **||
 |-|-|
-|**Family**|[[First-Rhythm\|First-Rhythm]]|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Species**|[[Singer\|Singer]]|
-|**Nationality**|[[Listener\|Listener]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Familia **|[[Primer Ritmo]]|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Especie **|[[Cantor]]|
+|**Nacionalidad **|[[Oyente]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*I will not lift the Blade against other listeners.*”
-\-Sharefel[1]
+>“*I will not lift the Blade against other listeners. *”
+>\- Sharefel[1]
 
+**Sharefel** es un [[Oyente\|oyente]] de [[Roshar]] y líder de la familia [[Primer Ritmo]].[1]
 
-**Sharefel** is a [[Listener\|listener]] on [[Roshar\|Roshar]] and a leader of the [[First-Rhythm\|First-Rhythm]] family.
+## Aparencia y personalidad
 
-## Contents
+Sharefel es un [[Cantor\|hombren]], y el patrón de su piel es mayoritariamente negro. No se sabe el color de su [[Armadura esquirlada\|armadura esquirlada]], pero es descrita como "reluciente". Habla con voz suave, a menudo al [[Ritmo]] de lo Perdido, e infunde mucho respeto entre su familia.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+Se dice que la familia Primer Ritmo proviene de un legado noble,[2] y Sharefel sirve como el cabeza de familia. Incluso cuando [[Eshonai]] sintió la fuerza de la [[Forma de guerra\|forma de guerra]] por primera vez, se acercó a él con reverencia.[1]
 
-## Appearance and Personality
-Sharefel is an older [[/wiki/Singer#Sexes and reproduction]], and his skin pattern is predominantly black. The color of his [[Shardplate\|Shardplate]] is unknown, but it is described as "glistening". He speaks with a soft voice, often to the [[Rhythm\|Rhythm]] of the Lost, and commands a great deal of respect among his family.
+Se convirtió en portador de esquirlada completo a una edad avanzada, pero se adhiere a la tradición oyente de solo usar esquirlas para cazar [[Grancaparazón\|grancaparazones]].[1]
 
-## Attributes and Abilities
-The First-Rhythm family is said to have noble heritage, and Sharefel serves as the head of the family. Even when [[Eshonai\|Eshonai]] first feels the strength of [[Warform\|warform]], she approaches him with reverence.
-He becomes a full Shardbearer at an advanced age, but he adheres to the listener tradition of only using the Shards to hunt [[Greatshell\|greatshells]].
+## Historia
 
-## History
-Sharefel's early history is unknown. He notes that he sang the "old songs" of the listeners (such as the [[Song of Listing\|Song of Listing]]) for a long time, hoping to rediscover how to take on warform.
-Circa 1166, the First-Rhythm family conquered one of the eight proper listener cities of the [[Shattered Plains\|Shattered Plains]], and the defeated family relinquished the city's [[Shardplate\|Shardplate]] and [[Shardblade\|Shardblade]] to Sharefel's possession. Sharefel took up residence in a hut near the front of the city. The hut was close to the drums, and was one of the family's strongest and best-maintained structures.
-On the day that [[Eshonai\|Eshonai]] and several others first successfully adopted warform, Sharefel was quickly informed about the breakthrough. Venli insisted that Eshonai and the other warforms personally speak with him as soon as possible, as one of the other listener families had come to try to win the city. Sharefel was pleased by their accomplishment and asked how they had done it; he was surprised to learn that the key to the form was [[Painspren\|painspren]], since they fled during [[Highstorm\|highstorms]]. Eshonai informed him that they trapped the painspren using a human method, and Sharefel said he would soon take on the form himself. However, he believed it was time for a new Shardbearer, and asked which of the new warforms would take his Shards. [[Melu\|Melu]] was the most eager to take them, but as [[Thude\|Thude]] held her back, Eshonai realized that a fight might break out over the choice. She instead asked Sharefel to wear the Plate when they went to speak to the invading family as part of their intimidation tactics. He agreed, although he insisted that he would not attack them.
-His fate during the [[War of Reckoning\|War of Reckoning]] is unknown. Eshonai came to own a full set of Shards, but it is not clear if they came from Sharefel.
+No se conoce la historia de cuando Sharefel era joven. Él remarca que cantava las "antiguas canciones" de los oyentes (por ejemplo la [[Canción de las clasificaciones]]) durante mucho tiempo, con la esperanza de redescubrir como tomar la forma de guerra.[1]
 
+Hacia 1166, la familia Primer Ritmo conquistó una de las ocho ciudades de los oyentes en las [[Llanuras Quebradas]], y la familia derrotada cedió la [[Armadura esquirlada\|armadura]] y [[Espada esquirlada\|espada esquirlada]] a Sharefel. Este tomó residencia en una choza cerca de la ciudad. La choza estaba cerca de los tambores, y era una de las estructuras más resistentes y más bien mantenidas por la familia.[1]
 
+En el dia que [[Eshonai]] consigue asumir forma de guerra junto con otros por primera vez, se informó rápidamente a Sharefel del acontecimiento. Venli insistió que Eshonai y los otros en forma de guerra hablaran con él lo más pronto posible, ya que una de las otras familias de oyentes había venido a ganar la ciudad. Sharefel estubo satisfecho con el logro y les preguntó como lo habían conseguido; se sorprendió al saber que la clave de asumir la forma eran los [[Dolorspren\|dolorspren]], ya que estos huyen durante [[Alta tormenta\|altas tormentas]]. Eshonai le informó que atraparon a los dolorspren usando el método humano, y Sharefel dijo que pronto tomaría la forma él mismo. Sin embargo, creía que había llegado la hora de tener un nuevo portador de esquirlada, y preguntó quién de los nuevos forma de guerra tomaría sus esquirlas. [[Melu]] era el que más ganas tenía de tomarlas, pero mientras [[Thude]] la retenía, Eshonai se dió cuenta de que la decisión podía terminar en una pelea. Ella le pidió a Sharefel que vistiera la armadura él mismo cuando fueran a hablar con la familia invasora como parte de su táctica de intimidación. Él accedió, pero insistió en que no les atacaría.[1]
 
-https://coppermind.net/wiki/Sharefel
+Se desconoce su destino durante la [[Guerra de la Venganza]]. Eshonai terminó obteniendo un set completo de esquirlas, pero no está claro si procedieron de Sharefel.

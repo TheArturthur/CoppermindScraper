@@ -1,19 +1,19 @@
-|**Stefan Sauvage**|
+---
+url: "https://es.coppermind.net/wiki/Stefan_Sauvage"
+---
+|**Stefan Sauvage **||
 |-|-|
-|**Children**|[[Nicelle Sauvage\|Nicelle Sauvage]]|
-|**Died**|c. 342 [[Catacendre\|PC]]|
-|**Titles**|His Lordship|
-|**Residence**|[[New Seran\|New Seran]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Hijos **|[[Nicelle Sauvage]]|
+|**Fallecido **|c. 342 [[Catacendro\|PC]][1]|
+|**Títulos **|Lord|
+|**Residencia **|[[Nueva Seran]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Stefan Sauvage** is a [[Scadrian\|Scadrian]] nobleman and the father of [[Nicelle Sauvage\|Nicelle Sauvage]].
+**Stefan Sauvage** es un noble de [[Scadrial]] y padre de [[Nicelle Sauvage]].[2][1]
 
-## History
-In 336 [[Catacendre\|PC]], Lord Sauvage commissioned a large tapestry map of [[New Seran\|New Seran]]. He included a secret pocket in the map that contained a letter to his daughter Nicelle (also known as Nicki Savage). The letter supposedly included information that Stefan had learned about lost [[Metallic Arts\|metal]] beings created by the [[Lord Ruler\|Lord Ruler]] that he called [[Kalki\|kalkis]]. By 342 [[Catacendre\|PC]], he had presumably died, as Nicelle referred to the map as her inheritance.
-[[Nazh\|Nazh]] stole the map from Nicelle, but after a brief struggle that tore the map in two, she was able to get back the piece that had the hidden pocket. Nazh escaped with the "better" part of the map. Nicelle was known to embellish her stories, but Nazh did in fact annotate a ripped map of New Seran. The details of Stefan's letter remain unknown, and it is not clear if Nazh was aware of it.
+## Historia
 
+En 336 [[Catacendro\|PC]], lord Sauvage encargó un mapa de tapiz de [[Nueva Seran]].[2] Incluyó un bolsillo secreto en el mapa que contenía una carta a su hija Nicelle (también conocida como Nicki Salvaje). La carta supuestamente incluía información que Stefan había aprendido sobre seres de [[Artes metálicas\|metal]] perdidos, creados por el [[Lord Legislador\|lord Legislador]], a los que llamaba [[Kalkis\|kalkis]]. Ya en 342 [[Catacendro\|PC]], habría muerto probablemente, ya que Nicelle se refirió al mapa como su herencia.[1]
 
-
-https://coppermind.net/wiki/Stefan_Sauvage
+[[Nazh]] robó el mapa a Nicelle, pero después de una breve lucha que rasgó el mapa en dos, ella logró recuperar la pieza que tenía el bolsillo oculto. Nazh escapó con la "mejor" parte del mapa.[1] Nicelle era conocida por adornar sus historias,[3] pero Nazh de hecho hizo anotaciones en un mapa rasgado de Nueva Seran.[2] Los detalles de la carta de Stefan siguen siendo desconocidos y no está claro si Nazh era consciente de ella.

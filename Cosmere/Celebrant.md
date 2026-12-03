@@ -1,82 +1,79 @@
-|**Celebrant**|
+---
+url: "https://es.coppermind.net/wiki/Celebrant"
+---
+|**Celebrant **||
 |-|-|
-||
-||
-|**Region**|[[Sea of Lost Lights\|Sea of Lost Lights]]|
-|**World**|[[Shadesmar\|Shadesmar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Celebrant_locator_ES.png]]||
+|![[attachments/200px-Celebrant.png]]||
+|**Región **|[[Mar de las Luces Perdidas]]🐱︎|
+|**Mundo **|[[Shadesmar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“*Celebrant is a prominent city. In it, we could find passage wherever we wish to go. *”
-\-Pattern remarking on Celebrant[1]
+>“*Celebrant es una ciudad importante. En ella, encontraríamos pasaje a dondequiera que deseemos ir.  *”
+>\- Patrón comentando sobre Celebrant[1]
 
+**Celebrant** es una ciudad en el [[Mar de las Luces Perdidas]] en el subastral del [[Reino Cognitivo]] de [[Roshar]].[2] Es un destacado núcleo urbano e importante puerto mercantil que solía ser una ciudad libre hasta que los vacíospren tomaron parcialmente el control en 1173.[3]
 
-**Celebrant** is a city in the [[Sea of Lost Lights\|Sea of Lost Lights]] in [[Roshar\|Roshar's]] subastral of the [[Cognitive Realm\|Cognitive Realm]]. Celebrant is a prominent population center and major trading port that used to be a free city until Voidspren took partial control of it in 1173.
+## Geografía
 
-## Contents
+Celebrant se encuentra en el lado oeste de la isla, que es la contraparte del [[Mar de las Lanzas]] en el [[Reino Físico]].[4][1] Furiaspren deambulan por la región alrededor de la ciudad.[5]
 
-1 Geography. [[#Geography]] 
-2 Landmarks. [[#Landmarks]] 
+## Puntos de interés
 
-2. [[#Docks]] 
-2. [[#Market]] 
+>“*En Celebrant, los cambistas tienen gemas perfectas que pueden mantener la luz a perpetuidad [… ] Utilizan unos aparatos para transferirla de las gemas más pequeñas a las suyas, perfectas, y a cambio conceden crédito que puede gastarse en la ciudad.*”
+>\- Ico describiéndole Celebrant a Kaladin[6]
 
+Celebrant está organizada de un modo similar al de una ciudad humana, aunque no tan densamente poblada, con un mercado y puertos.[3] Estos muelles son más largos que la propia ciudad.[7] Hay torres en el centro de la ciudad que se utilizan para medir el tiempo mediante una serie de fuegos que arden en unos agujeros verticales. Cada uno de los edificios está construido con distintos materiales, como pueden ser ladrillos de diferentes colores o distintos tipos de piedra. Estos materiales puede que se manifiesten a partir de objetos físicos.[3]
 
-3 History. [[#History]] 
-4 Culture. [[#Culture]] 
-5 Economy. [[#Economy]] 
-6 Politics. [[#Politics]] 
-7 Trivia. [[#Trivia]] 
-8 Notes. [[#Notes]] 
+La ciudad cuenta con un almacén de arena que puede ser utilizada para apagar fuegos de ser necesario.[3]  Debido a la carencia de agua en Shadesmar, este probablemente sea el motivo principal para su almacenamiento.
 
+### Muelles
 
-## Geography
-Celebrant is located on the western side of the island counterpart to the [[Sea of Spears\|Sea of Spears]] in the [[Physical Realm\|Physical Realm]]. Angerspren roam the region outside the city.
+Los muelles son más largos que la propia ciudad, para acomodarse a su estatus de núcleo comercial. Los barcos están hechos para atracar junto a pilares de piedra, donde soportes bajo el mar de esferas sujetan los cascos después de que se retiren los [[Mandra\|mandras]]. Filas de alargados almacenes jalonan la costa junto a los muelles, tapando las vistas de la ciudad.[5]
 
-## Landmarks
->“*At Celebrant, the moneychangers have perfect gemstones that can hold the light indefinitely... They use devices to transfer it from smaller gemstones to their perfect ones. Then they give you credit to spend in the city.*”
-\-Ico describing Celebrant to Kaladin[6]
+La administración del puerto, alojada en un edificio pintado de azul, es dirigida por un cultivacispren que lleva a cabo inspecciones además de un registro de los barcos atracados y sus planes de viaje. Aunque mantienen un registro de qué barcos transportan pasajeros no registran qué barcos son amistosos hacia los humanos y si les ofrecerían transporte. Los humanos que busquen un pasaje deben hablar por su cuenta con las tripulaciones para asegurarse de si tienen el alojamiento adecuado.[5] Las inspecciones a los barcos se realizan todos los días durante la primera hora de la mañana y normalmente solo tardan trece minutos.[3]
 
-Celebrant is organized in a similar fashion to that of a human city, though not as densely populated, with a market and docks. These docks are longer then the city itself. There are towers in the center of the city used to tell the time by a set of fires that burn in vertical holes. The buildings are each constructed of a variety of materials, like differently colored bricks or different types of stone. These materials may be manifested from physical objects.
-The city keeps a store of sand that can be used to put out fires when required.  Due to Shadesmar's lack of water, this may be the main purpose of such a store.
+En el cambista adyacente se puede cambiar [[Luz tormentosa\|luz tormentosa]] por papel moneda.[5]
 
-### Docks
-The docks are longer than the city itself, to accommodate for its status as a trading hub. Ships are made to berth along stone piers, where braces beneath the sea of spheres support the vessels after their [[Mandras\|mandras]] have been taken away. Rows of long warehouses mark the shore along the docks, obscuring a view of the city.
-The dock register, housed in a blue-painted building, is run by a cultivationspren who manages inspections as well as keeping record of docked ships and their travel arrangements. Although they keep track of which ships take passengers, they do not record which ships are friendly to humans and will offer them travel. Humans looking for sea passage must speak to ships individually to enquire whether they have suitable accomodations. Ship inspections are performed at first hour everyday and normally only take thirteen minutes.
-Adjacent moneychanger, [[Stormlight\|Stormlight]] can be traded for notes of exchange.
+### Mercado
 
-### Market
->“*Even in comparison to the improvised market of Urithiru, this seemed… ephemeral to Kaladin. But there were no stormwinds to worry about here, so it probably made sense.*”
-\-Kaladin's observations on the Celebrant markets[3]
+>“*Incluso comparándolo con el mercado improvisado de Urithiru, a Kaladin aquello le dio impresión de… Efímero. Pero allí no había vientos de tormenta de los que preocuparse por lo que supuso que tenía sentido. *”
+>\- Observaciones de Kaladin sobre los mercados de Celebrant[3]
 
+El mercado está formado principalmente por puestos abiertos con sus bienes apilados sobre mesas. Hay puestos que venden ropa, materiales de construcción, armas, comida y arte. Los precios, basados en gran medida en cuánto tiempo puede permanecer el objeto en Shadesmar, varían enormemente con los precios de esos mismos objetos en el Reino Físico. La comida se vende normalmente en latas. Una tienda de arte vende obras de arte de sitios tan lejanos como [[Nalthis]].[3] Otra tienda tiene una increíblemente cara cadena de plata que proviene de [[Treno]].[3][8] Regatear es una práctica aceptada en el mercado de Celebrant.[3]
 
-The market is comprised mostly of open stalls with goods piled on tables. There are stalls that sell clothing, building materials, weapons, food, and art. The prices, based largely on the item's permanence in Shadesmar, differ greatly from those of items in the Physical Realm. Most food is typically sold in cans. One art store offers artwork for sale from places as far off as [[Nalthis\|Nalthis]]. Another store has an incredibly expensive silver chain that comes from [[Threnody\|Threnody]]. Haggling appears to be acceptable within the Celebrant marketplace.
+## Historia
 
-## History
-Celebrant used to be a free city state, though it was taken over by [[Voidspren\|voidspren]] during the [[True Desolation\|True Desolation]]. However, they didn't have firm control over the city, being present mostly through a few [[Fused\|Fused]] officials.
-In Nan 1174 [[Kaladin\|Kaladin]], [[Shallan\|Shallan]], [[Adolin\|Adolin]], [[Sylphrena\|Sylphrena]], [[Pattern\|Pattern]], and [[Azure\|Azure]] passed through Celebrant after getting stuck in Shadesmar following the [[Siege of Kholinar\|Siege of Kholinar]]. The group arrived on a ship captained by [[Ico\|Ico]]. They purchased clothing, weapons, and food in the market. Shallan sought passage on ships heading toward [[Cultivation's Perpendicularity\|Cultivation's Perpendicularity]] or [[Thaylen City\|Thaylen City]], potentially finding them passage on a boat run by Kasiden peakspren. Unfortunately, the peakspren sailed away at the signs of danger and Shallan and company were ultimately forced to leave swiftly aboard *[[Honor's Path\|Honor's Path]]*, pursued by Fused.
+Celebrant solía ser una ciudad-estado libre pero fue tomada por los [[Vacíospren\|vacíospren]] durante la [[Verdadera Desolación]]. De todos modos estos no tenían un control muy firme sobre la ciudad, estando tan solo presentes unos pocos oficiales [[Fusionado\|fusionados]].[3]
 
-## Culture
->“*They seem to wear whatever. That’s an Alethi officer’s coat over an Azish scribe’s vest. Tashikki wrap worn with trousers, and there’s almost a full Thaylen tlmko, but they’re missing the boots.*”
-\-Adolin commenting on the fashion of the spren[3]
+En Nan 1174 [[Kaladin]], [[Shallan]], [[Adolin]], [[Sylphrena]], [[Patrón]], y [[Celeste]] pasaron por Celebrant después de quedarse atrapados en Shadesmar tras el [[Asedio a Kholinar\|asedio a Kholinar]]. El grupo llegó en un barco capitaneado por [[Ico]]. Compraron ropa, armas y comida en el mercado. Shallan solicitó viajar en los barcos con dirección a la [[Perpendicularidad de Cultivación]] o [[Ciudad Thaylen]], potencialmente encontrando pasaje en un barco capitaneado por el altospren Kasiden[9] Desgraciadamente, el barco de altospren se alejó ante las señales de peligro y Shallan y compañía se vieron finalmente obligados a partir rápidamente a bordo de *[[Sendero de Honor]]*, al ser perseguidos por Fusionados.
 
-Celebrant is a melting pot of [[Spren\|spren]], with many different kinds of true spren living within the city, including [[Cultivationspren\|cultivationspren]], [[Ashspren\|ashspren]], [[Peakspren\|peakspren]], [[Reacher\|Reachers]], [[Inkspren\|inkspren]], and [[Cryptic\|Cryptics]]. There are also spren made out of smoke (who may be [[Mistspren\|mistspren]]). Spren children can be found in the city, but are rare. Humans and honorspren are very rare and tend to draw attention. Some spren that can be found in Celebrant are overly hostile towards humans.
-Fashion among the spren is eclectic--drawing from human styles across all of Roshar.
-Wanted posters of Syl are displayed in the city.
+## Cultura
 
-## Economy
-Like all of Shadesmar, Celebrant uses Stormlight for currency. Due to Stormlight fading quickly while in the Cognitive Realm, Celebrant employs moneylenders who will exchange notes for renewed spheres. The Stormlight is then transferred to perfect gemstones where it will remain indefinitely without fading.
+>“*Parece que se ponen la primera ropa que encuentran. Eso es una casaca de oficial alezi sobre un gabán de escriba azishiano. Ahí, una túnica thiskki con pantalones, y eso otro es un tlmko thayleño casi completo, pero sin las botas.*”
+>\- Adolin comentando la moda de los spren[3]
 
-## Politics
->“*How could you neglect to point out that Voidspren ruled the city?*”
-\-Shallan berating the dock registrar.[3]
+Celebrant es un punto de encuentro para los [[Spren\|spren]], con muchos tipos distintos de auténticos spren viviendo en la ciudad, incluyendo [[Cultivacispren\|cultivacispren]], [[Cenizaspren\|cenizaspren]], [[Cumbrespren\|cumbrespren]], [[Alcanzador\|alcanzadores]], [[Tintaspren\|tintaspren]] y [[Críptico\|crípticos]]. También hay unos spren hechos de humo (que quizás sean [[Brumaspren\|brumaspren]]). Se pueden ver niños spren en la ciudad, pero son algo excepcional.[3] Humanos y honorspren son también extraños y suelen atraer la atención. Algunos de los spren que se encuentran en Celebrant son bastante hostiles hacia los humanos.[3]
 
+La moda de los spren es variada. Está inspirada en los estilo humanos de todo Roshar.[3]
 
-Celebrant was a free city until voidspren took partial control of it in the initial months of the True Desolation. Some city officials are voidspren, while the rest pledge compliance. Two Fused, including [[Kyril\|Kyril]], visit the city on occasion to perform inspections.
-Though the spren have generally accepted this, some quietly oppose [[Odium\|Odium's]] rule.
+En la ciudad hay carteles de «Se busca» de Syl.[3]
 
-## Trivia
-*[[Oathbringer\|Oathbringer]]* chapter 102 is titled "Celebrant."
-In the *Oathbringer* beta, Kaladin met the [[Ire\|Ire]] in Celebrant where he became convinced he needed to reach [[Dalinar\|Dalinar]]. This scene was moved in the final version to occur in [[Riino's lighthouse\|Riino's lighthouse]], to strengthen Kaladin's motivations and to make the later story more enjoyable.
+## Economía
 
+Como en el resto de Shadesmar, Celebrant utiliza luz tormentosa como divisa. Debido a lo rápido que se desvanece en el Reino Cognitivo, Celebrant dispone de cambistas que cambiarán papel moneda por esferas renovadas. La luz tormentosa se transfiere después a gemas perfectas donde se almacenará de forma indefinida sin desvanecerse.[6]
 
-https://coppermind.net/wiki/Celebrant
+## Política
+
+>“*¿Cómo has podido desatender tu obligación de señalar que la ciudad está gobernada por vacíospren? *”
+>\- Shallan regañando al registrador del muelle.[3]
+
+Celebrant era una ciudad libre hasta que los vacíospren tomaron parcialmente su control durante los primeros meses de la Verdadera Desolación. Algunos oficiales de la ciudad son vacíospren, mientras que otros les obedecen. Dos Fusionados, incluyendo a [[Kyril]], visitan la ciudad ocasionalmente para realizar inspecciones.[3]
+
+Pese a que la mayoría de los spren han aceptado este hecho, algunos se oponen al mando de [[Odium]] con discrección.[3]
+
+## Cursiosidades
+
+- El capítulo 102 de *[[Juramentada]]* está titulado “Celebrant”.[3]
+
+- En la beta de *Juramentada*, Kaladin se encontraba con los [[Ire]] en Celebrant donde se convencía de que tenía que llegar hasta [[Dalinar]]. Esta escena se cambió en la versión final al encuentro en el [[Faro de Riino]], para así fortalecer las motivaciones de Kaladin[10]  y hacer la parte posterior de la historia más disfrutable.[11]

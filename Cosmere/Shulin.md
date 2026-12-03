@@ -1,14 +1,14 @@
-|**Shulin**|
+---
+url: "https://es.coppermind.net/wiki/Shulin"
+---
+|**Shulin **||
 |-|-|
-||
-|**Princedom**|[[Kholin princedom\|Kholin princedom]]|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Shulin_locator.png]]||
+|**Principado **|[[Principado Kholin]]🐱︎|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Shulin** is a city in the [[Kholin princedom\|Kholin princedom]] of [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. It is near the border to the [[Unclaimed Hills\|Unclaimed Hills]].
-It is possible that the royal cartographer, [[Isasik Shulin\|Isasik Shulin]], is from here.
+**Shulin** es una ciudad en el [[Principado Kholin\|principado Kholin]] de [[Alezkar]] en Roshar.[1] Está cerca de la frontera con las [[Colinas Irreclamadas]].
 
-
-
-https://coppermind.net/wiki/Shulin
+Es posible que el cartógrafo real, [[Isasik Shulin]], sea de aquí.

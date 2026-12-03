@@ -1,17 +1,15 @@
-|**Evenstrom Tekiel**|
+---
+url: "https://es.coppermind.net/wiki/Evenstrom_Tekiel"
+---
+|**Evenstrom Tekiel **||
 |-|-|
-|**Family**|[[House Tekiel\|House Tekiel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Familia **|[[Casa Tekiel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*Lord Evenstrom is excitable, sometimes. I know how it goes; this isn't the first time he’s sent me to help someone who didn’t need it.*”
-\-Wayne to a House Tekiel guard[1]
+>“*Lord Evenstrom se pone nervioso, a veces. Sé cómo es: esta no es la primera vez que me envía a ayudar a alguien que no lo necesita. *”
+>\- Wayne al guardia de la Casa Tekiel[1]
 
+Lord **Evenstrom Tekiel** puede ser un miembro de la [[Casa Tekiel]] en [[Scadrial]].[1]
 
-Lord **Evenstrom Tekiel** may be a member of [[House Tekiel\|House Tekiel]] on [[Scadrial\|Scadrial]].
-When helping [[Waxillium Ladrian\|Waxillium Ladrian]] sneak into the [[Breaknaught\|Breaknaught]], [[Wayne\|Wayne]] disguised himself as a Tekiel guard and claimed that Evenstrom Tekiel had sent him to help. It is unclear whether Evenstrom Tekiel is a real person or a name Wayne made up.
-
-
-
-https://coppermind.net/wiki/Evenstrom_Tekiel
+Cuando ayudó a [[Waxillium Ladrian]] a colarse en el [[Inexpugnable]], [[Wayne]] se disfrazó de guardia Tekiel y afirmó que Evenstrom Tekiel le había enviado a ayudar.[1] No está claro si Evenstrom Tekiel es una persona real o un nombre inventado por Wayne.

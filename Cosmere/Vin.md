@@ -1,302 +1,312 @@
-|**Vin**|
+---
+url: "https://es.coppermind.net/wiki/Vin"
+aliases:
+  - "Guerrera Ascendente"
+  - "Valette"
+  - "Valette Renoux"
+  - "Vin Venture"
+---
+|**Vin **||
 |-|-|
-||
-|**[[House Tekiel\|House Tekiel]]**|
-|**Spouse**|[[Elend Venture\|Elend Venture]]|
-|**Parents**|[[Tevidian Tekiel\|Tevidian Tekiel]], [[Vin's mother\|mother]]|
-|**Siblings**|[[Reen\|Reen]], [[Vin's sister\|sister]]|
-|**Relatives**|[[Salmen Tekiel\|Salmen Tekiel]], [[Kale Tekiel\|Kale Tekiel]]|
-|**Born**|1005 [[Final Empire\|FE]]|
-|**Died**|1025 [[Final Empire\|FE]]|
-|**Abilities**|[[Allomancy\|Mistborn]], [[Hemalurgy\|Hemalurgist]], [[Sliver\|Sliver]], [[Shard\|Shard]] of [[Preservation\|Preservation]]|
-|**Titles**|Heir to the Survivor, Empress of the [[New Empire\|New Empire]], Ascendant Warrior, Hero of Ages, Lady Mistborn, Mother, [[Preservation\|Preservation]]|
-|**Aliases**|Valette Renoux|
-|**Groups**|[[Camon's crew\|Camon's crew]] , [[Kelsier's crew\|Kelsier's crew]], Venture army, [[Preservers\|Preservers]]|
-|**Birthplace**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|![[attachments/200px-The_Ascendant_Warrior.jpg]]||
+|**[[Casa Tekiel]] **||
+|**Cónyuge **|[[Elend Venture]][1]|
+|**Padres **|[[Tevidian Tekiel]], [[Madre de Vin\|madre]]|
+|**Hermanos **|[[Reen]], [[Hermana de Vin\|hermana]]|
+|**Parientes **|[[Salmen Tekiel]], [[Kale Tekiel]]|
+|**Nacido en **|1005 [[Imperio Final\|IF]][2]|
+|**Fallecido **|1025 [[Imperio Final\|IF]][3]|
+|**Capacidades **|[[Alomancia\|Nacido de la bruma]], [[Lasca]], [[Esquirla]] [[Preservation]], [[Hemalurgia\|Hemalurgo]]|
+|**Títulos **|Heredera del Superviviente, Emperatriz del [[Nuevo Imperio]], Guerrera Ascendente, Héroe de las Eras, Lady Nacida de la Bruma, Madre, [[Conservación]]|
+|**Apodos **|Valette Renoux|
+|**Grupo **|[[Banda de Camon]] (inicialmente), [[Banda de Kelsier]]🐱︎, Ejército de Venture, [[Preservadores]]🐱︎|
+|**Lugar de nacimiento **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-Valette redirects here. For the post-[[Catacendre\|Catacendre]] noblewoman, see [[Valette Entrone\|Valette Entrone]].
->“*That was an illusion, a dream. I am that child who grew up in the shadows.*”
-\-Vin.[4]
+>“*Eso era una ilusión, un sueño. Soy la niña que creció en las sombras. *”
+>\- Vin.[4]
 
+**Vin Venture** es una [[Alomancia\|nacida de la bruma]]  medio [[Skaa\|skaa]] del [[Imperio Final]] en [[Scadrial]]. Más tarde se la llega a conocer como **Heredera del Superviviente**, la **Guerrera Ascendente** y **Lady Nacida de la Bruma**,[5][6] así como con el alias de **Valette Renoux**. Nació de la [[Madre de Vin\|amante skaa]] de [[Tevidian Tekiel]] en el año 1005 [[Imperio Final\|IF]] en [[Luthadel]], y fue criada por su medio hermano [[Reen]] después de que este descubriera que su [[Hermana de Vin\|otra hermana]] había sido asesinada por su madre. Los dos vivían en las calles y trabajaban en la clandestinidad, hasta que finalmente llegaron a trabajar en la [[Banda de Camon\|banda]] de [[Camon]].
 
-**Vin Venture** is a half-[[Skaa\|skaa]] [[Allomancy\|Mistborn]] from the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]]. She later becomes known as **Heir to the Survivor**, the **Ascendant Warrior** and the **Lady Mistborn**, as well as taking on the alias **Valette Renoux**. She was born to [[Tevidian Tekiel\|Tevidian Tekiel's]] [[Vin's mother\|skaa mistress]] in year 1005 [[Final Empire\|FE]] in [[Luthadel\|Luthadel]], and was raised by her half brother [[Reen\|Reen]] after he discovered that their [[Vin's sister\|sister]] had been murdered by their mother. The two lived on the streets and worked in the underground, until eventually coming to work in [[Camon\|Camon's]] [[Camon's crew\|crew]].
-Vin trains in and works with [[Kelsier\|Kelsier's]] [[Kelsier's crew\|crew]] after he prevents Camon from beating her to death, and infiltrates the nobility under the guise of Valette Renoux, eventually helping to save the survivors of the [[Skaa rebellion\|skaa rebellion's]] army and killing [[Shan Elariel\|Shan Elariel]] before fighting the [[Lord Ruler\|Lord Ruler]] and killing him. After the Collapse, she marries [[Elend Venture\|Elend Venture]] and sets herself and Elend up as the **empress** and emperor of the [[New Empire\|New Empire]], respectively, during the [[Siege of Luthadel\|Siege of Luthadel]], wherein she kills [[Zane\|Zane]] and [[Straff Venture\|Straff Venture]], saves the city from rampaging [[Koloss\|koloss]] and forces [[Ashweather Cett\|Lord Cett]] to swear his allegiance to them. In the aftermath of the siege, she inadvertently frees [[Ruin\|Ruin]] from its prison at the [[Well of Ascension\|Well of Ascension]].
-Following Ruin's release, Vin helps to secure her and Elend's empire; locating the Lord Ruler's storage caverns, participating in the [[Siege of Fadrex City\|Siege of Fadrex City]], and takes up the [[Shard\|Shard]] [[Preservation\|Preservation]] shortly prior to the [[Battle of Hathsin\|Battle of Hathsin]], wherein she gives her life to kill Ruin. In the years following the [[Final Ascension\|Final Ascension]], she becomes a mythical figure to the descendants of the survivors, known as the Ascendant Warrior. In the [[Words of Founding\|Words of Founding]], it is said that she became the guardian of the mists and now watches over people in the night.
+Vin se entrena y trabaja con la [[Banda de Kelsier]], después de que él evite que Camon la golpee hasta la muerte, y se infiltra en la nobleza bajo el disfraz de Valette Renoux, eventualmente ayudando a salvar a los supervivientes del ejército de la [[Rebelión skaa\|rebelión skaa]] y matar a [[Shan Elariel]] antes de luchar contra el [[Lord Legislador\|lord Legislador]] y matarlo también. Después del Colapso, se casa con [[Elend Venture]] y se establece a sí misma y a Elend como la 'emperatriz' y el emperador del [[Nuevo Imperio]], respectivamente, durante el [[Asedio de Luthadel]], en el que mata a [[Zane]] y a [[Straff Venture]], salva a la ciudad de los arrasadores [[Koloss\|koloss]] y obliga a [[Ashweather Cett\|lord Cett]] a jurarles lealtad. A raíz del asedio, involuntariamente libera a [[Ruina]] de su prisión en el [[Pozo de la Ascensión]].
 
-## Contents
+Tras la liberación de Ruina, Vin ayuda a asegurar el nuevo Imperio; localiza las cavernas de suministros del lord Legislador, participa en el [[Asedio de Ciudad Fadrex\|asedio de Ciudad Fadrex]], y toma la [[Esquirla]] [[Conservación]] poco antes de la [[Batalla de Hathsin\|batalla de Hathsin]], donde da su vida para matar a Ruina. En los años posteriores a la [[Ascensión Final]], se convierte en una figura mítica para los descendientes de los sobrevivientes, conocidse dice que se convirtió en la guardiana de las brumas y ahora vigila a las personas en la noche.[7]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+## Apariencia y personalidad
 
-2. [[#Allomancy]] 
-2. [[#Weapons and Combat]] 
-2. [[#Disguises]] 
-2. [[#Ascension]] 
-2. [[#Weaknesses]] 
+![[attachments/240px-Vin_Jemma_M_Young.jpg|]] 
 
+Debido a una vida pasada en las calles y en el bajo mundo skaa, Vin es relativamente pequeña y se considera escuálida.[2] Tiene el cabello negro, el cual mantuvo corto hasta que se unió a la rebelión skaa.
 
-3 History. [[#History]] 
+Ella desconfía de forma natural de los demás debido a las circunstancias de su educación y es lenta para confiar en las personas por temor a ser traicionada. Inicialmente, tiende a intentar parecer irrelevante u ocultarse cuando se siente incómoda o ansiosa, y prefiere la soledad a la compañía de los demás, debido a la creencia que se le ha inculcado de que nadie puede traicionarla si está sola.[2]
 
-3. [[#Early Life]] 
+A menudo está alerta y vigilante, tiende a posarse en las cosas o sentarse en lugares donde puede vigilar mejor su entorno. Vin también se siente incómoda con la atención de los demás, y prefiere pasar desapercibida y oculta. Esto la pone en una posición incómoda con la [[Iglesia del Superviviente]], ya que muestra una evidente incomodidad al ser venerada como la Dama Heredera.[8] Por esta razón, también se siente incómoda con [[Demoux]]. Prefiere usar ropa sencilla y práctica, e inicialmente encuentra los vestidos nobles incómodos y poco prácticos, lo que se refleja más tarde al convertirse en emperatriz del Nuevo Imperio, negándose a usar atuendos reales en favor de ropa más práctica para la batalla.[9][10]
 
-3. [[#Childhood]] 
+Para cuando sucede el asedio de la ciudad de Fadrex, Vin se ha vuelto confiada y perspicaz. Tiene el control total, y todo esto en conjunto la hace parecer más poderosa de lo que era antes de conocer a Kelsier.[11]
 
+Vin está muy [[Conexión\|Conectada]] con Conservación,  ya que odia el cambio y teme que la gente la deje.[12]
 
-3. [[#The Skaa Rebellion]] 
+## Atributos y habilidades
 
-3. [[#Camon.27s Crew]] 
-3. [[#Kelsier.27s Crew]] 
-3. [[#The House War]] 
-3. [[#The Skaa Riots .26 the Death of the Lord Ruler]] 
+![[attachments/300px-Mistborn_by_Manuel_Castanon.jpg|]] 
 
+### Alomancia
 
-3. [[#The Siege of Luthadel]] 
+Al ser una nacida de la bruma, Vin tiene la capacidad de usar y quemar todos los metales alománticos. Se [[Romper\|Rompió]] durante su difícil proceso de nacimiento, lo cual es una de las razones por las que tiene una gran afinidad con la alomancia.[13] Vin mostró capacidad en el uso de sus habilidades e incluso Kelsier mencionó que su talento superaba al suyo. Sin embargo, debido a las limitaciones del Imperio Final, Vin no tenía experiencia en quemar [[Nicrosil\|nicrosil]], [[Cromo\|cromo]], [[Cadmio\|cadmio]], o [[Bendaleo\|bendaleo]]. Además, la curiosidad y el ingenio naturales de Vin permitieron demostraciones extremas de su poder. Un gran ejemplo de ello es el descubrimiento de Duralumin. Sabiendo que cada metal alomántico puro tenía una aleación suplementaria, Vin contrató a metalúrgicos para desarrollar múltiples variaciones de aleación para las pruebas.
 
-3. [[#Zane .26 the Attack on Keep Hasting]] 
-3. [[#The Battle of Luthadel]] 
-3. [[#The Well of Ascension]] 
-3. [[#Aftermath of the Koloss Assault]] 
+También demostró diversas destrezas en su uso alomántico. Esto se debe principalmente a la predilección de Vin por los metales orientados al combate y a que ella es una [[Alomancia\|nacida de la bruma]] plena. Si no podía ver de inmediato cómo un metal en particular podría ayudar en una pelea, Vin a menudo los consideraría menos útiles. Sin embargo, durante el transcurso del tiempo, desarrolló una comprensión profunda de la teoría alomántica. Fue considerada la nacida de la bruma más poderosa de su tiempo, incluso con [[Elend Venture]] consumiendo lerasium directamente y, por lo tanto, sin sufrir una dilución de poder por transferencia genética.
 
+**[[Hierro]] y [[Acero]]-** Vin era extremadamente competente en el uso de estos metales. Ser capaz de combinar los aspectos de empujar acero y tirar del hierro le permitió una movilidad y un potencial ofensivo mucho mayores en comparación con el lanzamiento o la atracción de monedas. La alomancia naturalmente más poderosa de Vin, mejoró aún más sus metales físicos externos, ya que pudo igualar a Kelsier en fuerza cuando empujaba contra una moneda a pesar de que Kelsier pesaba casi el doble de su peso. El control de Vin sobre el acero y el hierro le permitió usar herraduras como medio de movimiento continuo.
 
-3. [[#The New Empire]] 
+**[[Peltre]]-** Vin usaba peltre casi constante e inconscientemente. Habiendo quemado inconscientemente la pequeña cantidad que absorbió al beber agua cuando era niña para curar sus heridas diarias, su cuerpo se ha acostumbrado a hacerlo. Esto es necesario para ayudar a recuperarse de las muchas lesiones que sufre, incluso después de caer inconsciente. Habiendo sido entrenada por Hammond para quemar peltre para ayudar con golpes y maniobras individuales, Vin se convirtió en una hábil combatiente cuerpo a cuerpo. Ha usado peltre para levantar y usar una espada Koloss de igual forma que ha podido completar arrastres de peltre.
 
-3. [[#The Siege of Fadrex]] 
-3. [[#The Battle of Hathsin .26 The Final Ascension]] 
+**[[Estaño]]-** Vin suele quemar una pequeña cantidad de estaño en todo momento. Los sentidos intensificados le dan una ventaja sobre aquellos que intentarían un ataque furtivo. Vin también quema estaño cuando es necesario para asistir con la vista o el oído, a menudo cuando está espiando.
 
+**[[Latón]] y [[Cinc]]-** Vin se dio cuenta de su poder de influencia emocional incluso antes de que Kelsier la encontrara. Ella los apodó "suerte" y acumuló su reserva de metal (obtenida de los minerales en el agua) para usarla en situaciones peligrosas. Sin embargo, no usa el poder a menudo en su vida posterior, en gran parte debido a su falta de delicadeza al usarlos. A diferencia de Brisa, que es casi imposible de detectar, Vin es a menudo descubierta. Sin embargo, los ha usado para demostrar su poder, como cuando asustó a Straff Venture al despojarlo de todas sus emociones con un empuje de latón impulsado por duraluminio. Combinada con duraluminio, la alomancia emocional también le permite a Vin controlar a los koloss.
 
-3. [[#Post-Catacendre Myths and Culture]] 
+![[attachments/430px-Atium_Shadow_by_Danrossidraws.jpg|Quemando <<Atium\|atium>>]] 
+**[[Cobre]] y [[Bronce]]-** Vin quema ambos metales constantemente. Cobre para ocultar su propia alomancia y bronce para detectar a otros que usan alomancia cerca de ella. Originalmente, Vin pensó que podría ser más fuerte en el uso de bronce que otros alomantes, ya que podía penetrar nubes de cobre. También puede perforar su propia nube de cobre, escuchando pulsos alománticos del exterior.[14] Sin embargo, esto se debió a su pendiente que era en realidad un [[Hemalurgia\|clavo hemalúrgico]].
 
+**[[Duraluminio]]-** Después de haber descubierto el duraluminio ella misma, Vin lo mantuvo en secreto. Esto se debe a que las habilidades de mejora del duraluminio son extremadamente poderosas. Los empujes de acero mejorados con duraluminio le han permitido a Vin saltar distancias extremas, así como lanzar varios caballos al aire usando sus herraduras.
 
-4 Relationships. [[#Relationships]] 
+**[[Oro]]-** Ver su yo pasado y las versiones alternativas de lo que Vin podría haber sido la perturbó hasta el punto de que nunca quiso volver a intentarlo.
 
-4. [[#Elend]] 
-4. [[#Reen]] 
-4. [[#Kelsier]] 
-4. [[#Zane]] 
-4. [[#Sazed]] 
+**[[Atium]]-** Debido al poder y la rareza del atium, Vin lo mantuvo en una forma de reverencia, tanto apreciando como temiendo su uso. Vin también entendió los fallos del atium, lo que le permitió derrotar a dos nacidos de la bruma potenciados por ese metal.
 
+**[[Malatium]]-** Durante la pelea final entre el [[Lord Legislador\|lord Legislador]] y Vin, usó el metal para descubrir el secreto oculto tras el pasado del lord Legislador. Luego usó este secreto para aturdirlo y asesinarlo.
 
-5 Quotes. [[#Quotes]] 
-6 Trivia. [[#Trivia]] 
-7 See Also. [[#See Also]] 
+**[[Electro]]-** Considerado el "atium de los pobres", Vin usa electro para luchar contra los Inquisidores de acero cuando parecía que el suministro de atium se había agotado.
 
-7. [[#Subpages]] 
-7. [[#Related Articles]] 
+### Armas y combate
 
+![[attachments/380px-Vin_in_the_mists_by_Steve_argyle.jpg|]] 
+En términos de combate cuerpo a cuerpo y habilidades con armas, Vin era muy talentosa. Habiendo recibido entrenamiento en combate tanto de Kelsier (un [[Alomancia\|nacido de la bruma]] completo) como de Hammond (un violento consumado), Vin ha desarrollado un conjunto único de habilidades. Utilizando principalmente dagas de obsidiana para evitar la influencia alomántica de sus oponentes, Vin utiliza varios empujones de acero y tirones de hierro para maniobrar rápidamente por el campo de batalla. Al hacerlo, a menudo sorprenderá a sus oponentes golpeando desde ángulos imprevistos. Vin a veces utiliza trucos que le permitan posicionarse también para ataques sorpresa. Un ejemplo de esto es empujar su bolsa de monedas para que parezca que se está moviendo en esa dirección, solo para golpear desde otra posición alternativa. Además del uso de dagas, Vin ha sido entrenada en el uso de bastones, e incluso manejó una gran espada koloss con un efecto devastador, aunque en el caso de la espada, Vin usó la fuerza otorgada por el peltre y no la habilidad pura.
 
-8 Notes. [[#Notes]] 
+### Disfraces
 
+Vin también ha demostrado ser hábil para disfrazarse como se ve cuando se insertó en la vida de la corte bajo la apariencia de Valette Renoux. Usó este alias para ayudar a Kelsier a espiar a la nobleza, así como para difundir mentiras entre ellos.*[expandir]*
 
-## Appearance and Personality
- 
-For more images, see [[Vin/Gallery\|/Gallery]].
-Due to a life spent on the streets and in the skaa underground, Vin is relatively small and thinks of herself as scrawny. She has black hair which she kept cut short until she joins the skaa rebellion.
-She is naturally suspicious of others due to the circumstances of her upbringing, and slow to trust people out of fear of being betrayed. She initially tends to attempt to make herself seem irrelevant or hide when she is uncomfortable or anxious, and prefers solitude to the company of others, because of the belief instilled in her that no one can betray her if she is alone.
-Often she is alert and watchful, having a tendency to perch on things, or sitting in places where she can best monitor her surroundings. Vin is also uncomfortable with having the attention of others, preferring to go hidden and unnoticed. This puts her in an awkward position with the [[Church of the Survivor\|Church of the Survivor]], as she displays obvious discomfort as being revered as the Lady Heir. For this reason, she is also uncomfortable around [[Demoux\|Demoux]]. She prefers to wear simple, practical clothing, and initially finds noble dresses uncomfortable and impractical, which is reflected later after becoming empress of the New Empire when she refuses to wear royal garb in favour of clothing more practical for battle.
-By the time of the siege of Fadrex city, Vin has grown confident and perceptive. She is fully in control, and all of this in tandem makes her seem more powerful than she was before meeting Kelsier.
-Vin is very [[Connection\|Connected]] to Preservation, since she hates change and fears people leaving her.
+### Ascensión
 
-## Attributes and Abilities
- 
-### Allomancy
-Being a Mistborn, Vin has the ability to access and burn all of the Allomantic metals. She [[Snapping\|Snapped]] during her difficult birth process, which is one reason why she has great affinity with Allomancy. Vin showed proficiency in using her abilities with even Kelsier mentioning her talent surpassing his own. However due to the limitations of the Final Empire, Vin had no experience burning [[Nicrosil\|nicrosil]], [[Chromium\|chromium]], [[Cadmium\|cadmium]], or [[Bendalloy\|bendalloy]]. In addition Vin’s natural curiosity and ingenuity allowed for extreme demonstrations of her power. A great example of Vin’s ingenuity is the discovery of Duralumin. Knowing that every pure allomantic metal had a supplementary alloy, Vin contracted metallurgists to develop multiple alloy variations for testing.
-Vin demonstrated varying proficiencies in her allomantic usage. This is primarily caused by Vin’s predilection toward combat oriented metals, and her being a full [[Allomancy\|Mistborn]]. If she could not immediately see how a particular metal could aid in a fight, Vin would often consider them less useful. However for the time period, Vin developed a deep understanding of allomantic theory. She was considered the most powerful Mistborn of her time by Kelsier until [[Elend Venture\|Elend Venture]] burned lerasium. The [[Sazed\|Hero of Ages]] believed this could have been caused by her drawing in small quantities of Mist as a child.
-**[[Iron\|Iron]] and [[Steel\|Steel]]-** Vin was extremely proficient in the use of both steel and iron. Being able to combine both the aspects of Steelpushes and Ironpulls allowed for far greater mobility and offensive potential when compared to the average Coinshot or Lurcher. Vin’s naturally more powerful allomancy further enhanced her external physical metals, as she was able to match Kelsier in strength when Pushing against a coin, despite Kelsier being nearly twice her weight. Vin’s control over steel and iron allowed her to use horseshoes as a means of continued motion. 
-**[[Pewter\|Pewter]]-** Vin used pewter almost constantly and subconsciously. Having subconsciously burned the small amount she absorbed in drinking water as a child to heal her daily wounds her body has grown accustomed to doing so. This is needed to assist in recovering from the many injuries she sustains, even after falling unconscious. Having been trained by Hammond to flare pewter to assist with individual strikes and maneuvers, Vin became a skilled hand to hand combatant. Vin has used pewter to lift and use a Koloss sword. Vin has been able to complete pewter drags.
-**[[Tin\|Tin]]-** Vin often burns a small amount Tin at all times. The heightened senses give her an advantage over those that would try a sneak attack. Vin also flares tin when needed to assist in sight or hearing, often when she is spying.
-**[[Brass\|Brass]] and [[Zinc\|Zinc]]-** Vin came to realize her power of emotion influencing even before Kelsier found her. She nicknamed them "luck" and stockpiled her metal reserve (gained from minerals in water) to be used in dangerous situations. However, she doesn't use the power often in her later life, largely due to her lack of finesse in using them. Unlike Breeze who is almost impossible to detect, Vin is often discovered. She has used them however to demonstrate her power, such as when she scared Straff Venture by stripping away all his emotions using a Duralumin powered brass Push.  Combined with duralumin, emotional allomancy also allow Vin to control Koloss.
+Cuando tomó la esquirla de Conservación, Vin fue imbuida de una gran cantidad de poder. Se demostró que podía aumentar los poderes de los alomantes como se vio cuando fortaleció las habilidades alománticas de Elend.
 
-  Burning <<Atium\|atium>>
-**[[Copper\|Copper]] and [[Bronze\|Bronze]]-** Vin burns both metals constantly. Copper to hide her own allomancy, and bronze to detect others using allomancy near her. Originally Vin thought that she may be stronger at using bronze than other allomancers as she was able to pierce copperclouds. She can also pierce her own coppercloud, hearing allomantic pulses from outside. This was however due to her earring which was in fact a [[Hemalurgic\|Hemalurgic]] spike. 
-**[[Duralumin\|Duralumin]]-** Having discovered duralumin herself, Vin kept it a secret. This is because of duralumin’s enhancing abilities being extremely powerful. Duralumin enhanced Steelpushes have allowed Vin to leap extreme distances, as well as throw several horses into the air by their horseshoes.
-**[[Gold\|Gold]]-** Seeing her past self and alternate versions of what Vin could have been unnerved her to the point that she never wanted to attempt it again.
-**[[Atium\|Atium]]-** Due to the power and rarity of atium Vin held it in a form of reverence, both appreciating and fearing its use. Vin also understood atium’s flaws, allowing her to defeat two atium powered Mistborn.
-**[[Malatium\|Malatium]]-** During the final fight between the [[Lord Ruler\|Lord Ruler]] and Vin, she used the metal to discover the hidden secret behind the Lord Ruler's past. She then used this secret to stun him and kill him.
-**[[Electrum\|Electrum]]-** The “poor man’s atium” Vin uses electrum to fight Steel Inquisitors when it appeared the supply of atium had depleted.
+### Debilidades
 
+A pesar de las increíbles demostraciones de alomancia y destreza cuerpo a cuerpo de Vin, sigue siendo extremadamente pequeña en estatura. Al privarle de metales alománticos, queda débil y se vuelve casi indefensa. Cuando se vio obligada a quemar aluminio, no pudo lograr ninguna resistencia razonable contra sus captores. Además, debido a su tamaño, es muy vulnerable en un combate de empujar acero, y cuando intentó empujar contra Kelsier, este le advirtió de que podría ser catastrófico si lo hacía.[15]
 
-### Weapons and Combat
- 
-In terms of melee combat and weapon skills, Vin was very talented. Having undergone training in combat from both Kelsier (a full [[Allomancy\|Mistborn]]), and Hammond (an accomplished Thug), Vin has developed a unique set of skills. Primarily using obsidian daggers to prevent Allomantic influence by her opponents, Vin uses various Steelpushes and Ironpulls to quickly maneuver around the battlefield. Doing so she will often surprise her opponents by striking from unforeseen angles. Vin will often utilize tricks to allow her to position herself for surprise attacks as well. An example of this is Pushing her coin pouch away to make it seem as if she was moving in that direction, only to strike from an alternate one. In addition to the use of daggers Vin has been trained in the use of staffs, and even handled a koloss great sword to devastating affect, though in the case of the sword Vin wielded through the strength granted by pewter and not pure skill.
+Además, los amigos de Vin pueden usarse en su contra. Su deseo de protegerlos empuja a Vin a situaciones en las que está en desventaja. Esto es más evidente cuando se trata de Elend. Temiendo intentos de asesinato, Vin usó peltre y estaño para permitirse permanecer despierta durante largos períodos de tiempo. Esto podría haber rozado el arrastre de peltre, si no la hubieran convencido de que descansara de vez en cuando. La fatiga hizo que ella se sintiera naturalmente debilitada.
 
-### Disguises
-Vin has also shown herself to be skilled in disguising herself as seen when she inserted herself into the court lifestyle under the guise of Valette Renoux. She used this alias to help Kelsier spy on the nobility, as well as plant lies among them.
+## Historia
 
-### Ascension
-Later when she took the shard of Preservation, Vin was imbued with a large amount of power. She was shown to be able to augment the powers of Allomancers as seen when she strengthened Elend's Allomantic abilities.
+![[attachments/240px-Vin_by_GisAlmeida.jpg|Como ladrona]] 
 
-### Weaknesses
-Despite Vin's amazing displays of allomancy and melee prowess, she is still extremely small in stature. When deprived of allomantic metals, Vin is left weak and nearly defenseless. When forced to burn aluminum, she was unable to achieve any reasonable resistance against her captors. Additionally, due to her small size, she is very vulnerable in a steelpushing match, and when she tried pushing against Kelsier, he warned her that it could be catastrophic if she did.
-Additionally Vin's friends can be used against her. Her desire to protect them pushes Vin into situations where she is disadvantaged. This is more evident when Elend is concerned. Fearing assassination attempts Vin used pewter and tin to allow her to remain awake for extreme lengths. This could have bordered on pewter dragging had she not been convinced to rest occasionally. The fatigue caused her to naturally be in a weakened state.
+### Vida temprana
 
-## History
-  As a thief
-### Early Life
-#### Childhood
-Vin was born of Tevidian Tekiel, Lord Prelan of the [[Steel Ministry\|Steel Ministry]] to a skaa prostitute. Vin had an unnamed younger sister as well as an older half brother on their mother's side, Reen. Vin and her sister inherited Allomantic powers from their father, the latter being born a [[Bronze\|Seeker]].
-Her mother was insane and was driven by Ruin to kill Vin's infant sister with a bronze pin, creating a [[Hemalurgic\|Hemalurgic]] spike which the mother then used to pierce the young child Vin's ear. Because of the earring's Hemalurgy, this gave Ruin access to speak into Vin's mind and influence her. Ruin was able to use Vin as an unwitting pawn and get himself released from the Well of Ascension. Because the Hemalurgy allowed Vin to take on the Allomantic power of her murdered sister, her Allomantic Seeking ability became twice as strong as a typical Mistborn or Seeker, enabling her to pierce Allomantic [[Coppercloud\|copperclouds]] and locate the hidden Well of Ascension. 
-Her half-brother Reen saved Vin from their mother and after the death of her mother and sister, she lived on the road with 
-him. At times, she had lived like a beggar, sleeping in exposed alleys. Reen's lessons and attempts to strengthen her -- like taking her on burglaries to teach her to steal and teaching her to survive the skaa underground -- were abusive.  He beat her for things such as being too friendly with other crewmembers or making a foolish comment and drawing unwanted negative attention.  This abuse had a profound effect on Vin's ability to trust, but was successful in instilling the lessons he believed she needed to learn to survive and work the thieving crews in [[Luthadel\|Luthadel]]. At some point Vin realized her ability to soothe people. Unaware that she was an Allomancer she thought of it as her "Luck" using it in her thievery. She also subconsciously burned tiny amounts of [[Tin\|tin]] and [[Pewter\|pewter]] that helped her survive on the streets. A couple months after they joined Camon's crew, Reen disappeared, leaving Vin to think he had abandoned her. Later Vin discovers that Reen never betrayed her. Despite being captured and tortured by Inquisitors, Reen never gave her up, swearing that she had died even while he was being tortured.
+#### Niñez
 
-### The Skaa Rebellion
-#### Camon's Crew
-  Studying <<Allomancy\|Allomancy>> with <<Kelsier\|Kelsier>>
-For six months after Reen left, Vin continued to work in Camon's crew. Camon, who knew she was an Allomancer, saw her as a powerful tool but at the same time was scared that she would turn against him. Camon abused Vin, hitting or even whipping her for little to no reason. He also didn't pay her so that she could not run away. Vin unwittingly soothed Camon's victims, making them more gullible to Camon's scams. After some time, Camon joined with [[Theron\|Theron]], another Crew leader, for a scam against the Canton of Finance. Though the scam seemed to have gone unnoticed, unbeknownst to them, Vin's Allomancy alerted the obligators to her abilities, and a Steel Inquisitor was put on Vin's trail. [[Kelsier\|Kelsier]] noticed this as he was following Vin and Camon, and stepped in to distract the Inquisitor, making them lose Vin's trail for the time being. During her time working in the crew, Vin grew to somewhat trust [[Ulef\|Ulef]], another member of the crew. Though she did not think of him as a friend, believing that friendship was a gateway to betrayal, he was the closest thing to a friend she had at the time. As Vin got a foreboding feeling and prepared to leave the crew's lair, she told Ulef that she was leaving, and asked him to join her. However, Ulef betrayed her to Camon, who was drunk and believed that Vin planned to sell him out to the Steel Ministry. Camon flew into a drunken rage, intending to beat Vin to death, before Kelsier entered the lair and intervened, saving Vin's life. Kelsier had [[Milev\|Milev]] replace Camon, and had the latter put out on the streets.
+Vin es hija de Tevidian Tekiel, sumo prelado del [[Ministerio de Acero]][16][17] y de una prostituta skaa.[16] Vin tenía una hermana menor no identificada, así como un medio hermano mayor por parte de su madre, Reen.[16] Vin y su hermana heredaron poderes alománticos de su padre, siendo él mismo un [[Bronce\|buscador]].[18]
 
-#### Kelsier's Crew
-Vin joined Kelsier's crew and began her Mistborn training with him.
-In her first practical lesson with Kelsier, they ventured outside the city walls and were picked up in a carriage by [[Sazed\|Sazed]], who took them to [[Fellise\|Fellise]], where Vin was tutored by him as it was decided that she will infiltrate the noble court on their behalf. She contributed to the plan by supplying a method to infiltrate the Steel Ministry from her old crew: Theron's fake canal convoys.
-During the meeting, Ham interrupted, reporting that the Ministry found Camon's lair, where Milev and his crew had continued to operate. The crew moved to investigate the lair, wherein Vin's old crew mates had been butchered by an Inquisitor. Finding the former crew leader hung from a hook in the streets, the crew realized that the Inquisitors must still be on Vin's trail after Camon's last scam.
+Su madre estaba desequilibrada y Ruina la empujó a matar a la hermana pequeña de Vin con un pendiente de bronce, creando un clavo [[Hemalúrgico\|hemalúrgico]] que luego la madre usó para perforar la oreja de la pequeña Vin. Debido a la hemalurgia del pendiente, esto le dio a Ruina acceso para hablar en la mente de Vin e influenciarla. Ruina pudo usar a Vin como un peón involuntario y así liberarse del Pozo de la Ascensión. Debido a que la hemalurgia le permitió a Vin asumir el poder alomántico de su hermana asesinada, su habilidad de búsqueda alomántica se volvió dos veces más fuerte que una típica nacida de la bruma o buscadora, lo que le permitió perforar [[Nube de cobre\|nubes de cobre]] alománticas y localizar el oculto Pozo de la Ascensión. [19]
 
-  With <<Elend\|Elend>> as Valette
-#### The House War
-Vin spied on the noble houses by disguising herself as a noblewoman: **Valette Renoux**, an identity created as a cover, who is the fourth cousin of Lord [[Renoux\|Renoux]], daughter of [[House Renoux\|Lord Hadren and Lady Fellette Renoux]]. Kelsier revealed that he chose House Renoux and the Valette cover in part because of their status as weapons merchants, making them valuable to various houses. Vin attended her first ball at [[Keep Venture\|Keep Venture]] to establish her identity within Luthadel, and she attracted the attentions of several young men, declining their offers to dance on account of her inexperience. She recognized [[Tevidian Tekiel\|her father]] and met Elend Venture, the heir to [[House Venture\|House Venture]], although she only learned who Elend really was after the fact when speaking with Sazed.
-Vin followed Kelsier one night, discovering the [[Spikeway\|spikeway]] between Luthadel and Fellise in the process. After he discovered and confronted her, he introduced her to [[Atium\|atium]] for the first time, and they attempted to raid the Lord Ruler's palace, [[Kredik Shaw\|Kredik Shaw]]. During the raid, the pair were forced to flee when they were attacked by the Steel Inquisitors guarding the palace, and Vin was left behind. She recovered [[Alendi\|Alendi's]] [[Alendi's journal\|logbook]] before she was gravely wounded in her attempt to escape. Sazed, however, managed to save her from the Inquisitors and brought her back to [[Clubs\|Clubs']] hideout. Vin spent the subsequent two weeks unconscious as she recovered from a massive wound in her side, and it took three more months to recover fully from her ordeal at Kredik Shaw.
-Gradually, Vin grew more comfortable when adopting the Valette persona, but she was given a sobering reminder of the realities of the Final Empire when she witnessed a soldier murder a skaa kitchen boy for begging from a nobleman.
-Vin tried to get training from Ham with pewter by watching him spar, but the two found out that the [[Luthadel Garrison\|Luthadel Garrison]] was being called away to quell the skaa rebellion's army led by Yeden in a sudden attack against the Holstep Garrison as a test of their strength. After informing the rest of the crew, Vin joined Kelsier on a desperate mission to save the skaa army's survivors. They found the army being massacred in an ambush from the Valtroux Garrison, and Vin stopped Kelsier from trying to stop it himself, reminding him that even though they were Mistborn, they're not invincible. Instead, they returned to the caves, finding the two thousand men, lead by Demoux, who stayed behind out of loyalty to Kelsier. Vin and Kelsier led the remnants of the army back to Luthadel.
+Su medio hermano Reen salvó a Vin de su madre y, después de la muerte de esta y de su hermana, vivieron juntos en las calles. En ocasiones, vivió como una mendiga, durmiendo en callejones expuestos.[20] Las lecciones de Reen y los intentos de fortalecerla, como llevarla a los robos para enseñarle a robar[21] y enseñarle a sobrevivir a la clandestinidad skaa, fueron abusivos. La golpeaba por cosas como ser demasiado amigable con otros miembros de la banda o hacer un comentario tonto y llamar la atención de una forma negativa y no deseada[22]. Este abuso tuvo un efecto profundo en la habilidad de Vin para confiar, pero logró inculcar las lecciones que él creía que ella necesitaba aprender para sobrevivir y trabajar con las cuadrillas de ladrones en [[Luthadel]].[2][16] En algún momento Vin se dio cuenta de su habilidad para calmar a la gente, sin darse cuenta de que era una alomante pensó en ello como en su "Suerte" usandola para el robo. También inconscientemente quemó ciertas cantidades de [[Estaño\|estaño]] y [[Peltre\|peltre]] que la ayudaron a sobrevivir en las calles. Un par de meses tras unirse a la banda de Camon, Reen desapareció, dejando a Vin creyendo que la había abandonado. Vin luego descubre que Reen nunca la traicionó. A pesar de ser capturado por los Inquisidores y torturado, Reen nunca la delató, jurando que ella había muerto incluso mientras estaba siendo torturado.[23]
 
-  Fighting <<Shan Elariel\|Shan Elariel>>
-Two weeks later, after Vin had recovered from the consequences of pewter-dragging, the executions in the later named Square of the Survivor began. She discovered her father's identity as the Steel Ministry's Lord Prelan during the executions after pointing him out to Kelsier. The executions provided Kelsier the opportunity to renew the crew's determination, by showing them what it is that they're truly fighting for.
-After the executions in the fountain square, the crew committed even more to provoking an all out house war in earnest, making it the top priority now that the bulk of their army was lost. Vin began to spread misinformation among the nobility, while remaining the crew's primary spy among them. Vin and Kelsier went to meet Marsh in [[The Twists\|the Twists]], and while waiting, she experienced burning gold for the first time, seeing the two versions of herself, the trusting version who lost her street instincts, and the hateful and lonely version. The meeting with Marsh yielded the truth about the Ministry Allomancers, that they were being used in the Soothing stations positioned throughout the skaa sections of Luthadel.
-In the course of spying on the nobility and spreading her information, Vin learned from Elend that House Venture worked the [[Pits of Hathsin\|Pits of Hathsin]] and mined the Lord Ruler's atium. As the house war reached the point of no return, the noble parties and balls came to a close as alliances were formalized. Elend rejected Vin, but she saved his life shortly after when she uncovered [[Shan Elariel\|Shan Elariel's]] plot to kill him. She fought Shan and her fellow assassins, and killed the male Mistborn accompanying Shan. When confronting Shan directly, Vin realized that her atium was about to run out, and extinguished it prematurely, leading Shan to think that she was vulnerable. Vin burned atium at the last second, taking Shan by surprise and killing her.
-Vin and Kelsier discovered what they assume to be Marsh's remains during their next meeting with him, and Kelsier decided to retaliate by destroying the Pits of Hathsin and ending the atium production there for the next three hundred years. The Lord Ruler ordered more executions in response to the attack, and Vin watched as Kelsier interrupts them, rescuing the House Renoux prisoners and killing [[Bendal\|Bendal]], before he faced the Lord Ruler and was killed by a spear through the chest. Vin subsequently felt betrayed by his death after all of his assurances, and Ruin returned in Reen's voice to reaffirm her sense of betrayal.
+### La rebelión skaa
 
-  Fighting the Lord Ruler
-#### The Skaa Riots & the Death of the Lord Ruler
-Vin was imprisoned in Kredik Shaw after Kelsier's death at the hands of the Lord Ruler, and was forced to burn [[Aluminum\|aluminum]] to destroy her metals. She was taken to be questioned by the Lord Ruler, and had her earring ripped out while battling him, allowing the [[Mist\|mists]] to Invest their power in her, restoring all her Allomantic abilities. Vin killed him by [[Iron\|Pulling]] out his [[Metalmind\|metalminds]] and fatally stabbing him with a spear.
-[[TenSoon\|TenSoon]] would later argue during his judgement that as the one to kill the Lord Ruler, Vin had effectively taken his place and inherited his title, and should thus be considered the Mother of the kandra to replace their Father.
+#### Banda de Camon
 
-### The Siege of Luthadel
-After the fall of the [[Final Empire\|Final Empire]], she helped Elend establish his ideas for fair and free governance. Whilst the [[Siege of Luthadel\|Siege of Luthadel]] progressed, she practiced her Allomancy, courted [[Zane Venture\|Zane Venture]], discovered [[Duralumin\|duralumin]], befriended the [[Kandra\|kandra]] TenSoon, and successfully intimidated the two besiegers: [[Straff Venture\|Straff Venture]] and [[Ashweather Cett\|Ashweather Cett]]. 
+![[attachments/300px-Vin_and_Kelsier_by_ephermeres.jpg|Estudiando <<Alomancia\|Alomancia>> con <<Kelsier\|Kelsier>>]] 
+Los seis meses posteriores a la marcha de Reen, Vin continuó trabajando para la banda de Camon. Camon, que sabía que era alomante, la veía como una herramienta poderosa a la vez que temía que se volviera contra él. Camon abusaba de Vin, golpeándola o incluso azotándola con poca o ninguna razón. Tampoco le pagaba para que no pudiera huir. Vin, involuntariamente, aplacaba a las víctimas de Camon, haciéndolas más vulnerables a las estafas de este. Tras un tiempo, Camon se unió a [[Theron]], otro líder de banda, para tratar de realizar una estafa contra el Cantón de las Finanzas. Aunque la estafa parecía haber pasado desapercibida, sin que ellos lo supieran, la alomancia de Vin alertó a los obligadores sobre sus habilidades, y un Inquisidor de Acero fue puesto tras la pista de Vin. [[Kelsier]] se dio cuenta de esto mientras seguía a Vin y a Camon, e intervino para distraer al Inquisidor, haciéndoles perder el rastro de Vin por el momento. Durante su tiempo trabajando en la banda, Vin llegó a confiar un poco en [[Ulef]], otro miembro del grupo. Aunque ella no pensaba en él como un amigo, creyendo que la amistad era una puerta de entrada a la traición, él era lo más cercano a un amigo que tenía en ese momento.[2] Cuando Vin tuvo un presentimiento y se preparó para dejar la guarida de la banda, le dijo a Ulef que se iba y le pidió que se uniera a ella. Sin embargo, Ulef la traicionó con Camon, quien en ese momento estaba borracho y creía que Vin planeaba venderlo al Ministerio del Acero. Camon, enfurecido y ebrio, intentó golpear a Vin hasta matarla, pero Kelsier entró en la guarida e intervino, salvando la vida de Vin. Kelsier hizo que [[Milev]] reemplazara a Camon, y sacó a este último a las calles.[2][24][16]
 
-#### Zane & the Attack on Keep Hasting
-Upon hearing that Elend went into [[Jastes Lekal\|Jastes Lekal's]] koloss army, Vin experienced a round of uncertainty and self-doubt, uncertain of even her ability to protect one person. Zane took advantage of her doubt, and convinced her that Elend wouldn't let her protect him, and that she should attack Cett. 
-Alongside Zane, Vin launched a brutal assault on [[Keep Hasting\|Keep Hasting]], the keep which Lord Cett had appropriated as his own residence when he entered Luthadel. In minutes, the two Mistborn wiped out three hundred of the one thousand men garrisoned there and made their way to Lord Cett and his son, [[Gneorndin Cett\|Gneorndin Cett]] to threaten them. Though Vin had suspected ever since she first saw him that Cett was an Allomancer feigning his physical disability, it quickly became evident that neither he nor his son were Allomancers, or that they posed any threat on their own, leading Vin to spare their lives. When Zane moved to kill them, she convinced him not to. Following the attack, Cett pulled out of the city and withdrew from the siege entirely.
-After the attack, Vin hid in an abandoned thieves' hideout, frightened by her own actions until TenSoon and Elend found her and talk to her. She revealed that Kelsier sometimes frightened her with his rationale for killing nobles. During her conversation with Elend, she decided that she had to go north to the [[Terris Dominance\|Terris Dominance]] and look for the Well of Ascension.
-Zane attempted to convince Vin to leave with him, but she refused and he becomes upset, attacking her. In the ensuing fight, TenSoon's identity was exposed to her. Zane additionally revealed multiple of his manipulations throughout the siege; placing an Allomancer among Cett's staff, forcing Vin to fight off Allomancer assassins in front of Elend to intimidate him, and attempting to make Vin explore her potential as a killer. Zane seemingly had the advantage, as he was burning atium and blocking her every attack, and in her desperation, Vin attempted to draw on the mists to no avail, because her Hemalurgic earring was not removed during the fight. However, TenSoon tipped her off to the Flaw, hinting at it and allowing her to take control of him with a duralumin-enhanced Soothing. Vin used this to her advantage, attacking Zane with TenSoon's body and retrieving the bead of atium, although the latter turned out to be a fake, a lead ball with a thin coat of atium. Cornered, with no means of escape, Vin was forced to fight Zane, and used his own foresight granted by atium to predict what he will do and allowing her to react, causing her atium shadow to split. Vin stabbed him in the neck, killing him. 
-Vin went to find Elend in her wounded condition, and while Sazed tended to her wounds, she married Elend. Sazed took the opportunity to convince the couple to flee the city in search of the Well of Ascension, in an attempt to save them, along with Spook.
+#### Banda de Kelsier
 
-#### The Battle of Luthadel
-Convinced of the need to find the Well of Ascension, Vin and Elend left Luthadel, and headed towards the [[Terris Dominance\|Terris Dominance]] in hope of finding the [[Well of Ascension\|Well of Ascension]]. Some time after their departure, the [[Koloss\|koloss]] army attacked [[Luthadel\|Luthadel]]. Vin realized that the Well was located under Kredik Shaw, and returned to find the [[Battle of Luthadel\|Battle of Luthadel]] under way. She utilized a [[Duralumin\|duralumin]]-enhanced [[Steel\|steel]] jump to kill [[Straff Venture\|Straff Venture]] via bisection with a  [[Koloss blades\|koloss blade]], and stopped the koloss assault on the city by controlling them through emotional Allomancy.
+Vin se unió a la banda de Kelsier y comenzó su entrenamiento como nacida de la bruma con él.
 
-#### The Well of Ascension
->“*It wasn’t a full Ascension, but a mortal did give up the power once. It proved to be the wrong choice, but it was the most selfless thing I believe I’ve ever witnessed.*”
-\-Hoid[43]
+En su primera lección práctica con Kelsier, se aventuraron fuera de las murallas de la ciudad y [[Sazed]] los recogió en un carruaje que los lleva a [[Fellise]], donde Vin es instruida por él, ya que se decide que ella se infiltrará de parte de la banda en la corte noble.[25][26]  Ella contribuyó al plan proporcionando un método de su antigua banda para infiltrarse en el Ministerio del Acero: el falso convoy por el canal de Theron.
 
+Durante la reunión, Ham interrumpió, informando que el Ministerio encontró la guarida de Camon, donde Milev y su equipo habían continuado operando. La banda se movió para investigar la guarida, donde los antiguos compañeros de banda de Vin habían sido masacrados por un inquisidor. Cuando encontraron al exlíder de la banda colgado de un gancho en las calles, se dieron cuenta de que los inquisidores aún debían estar tras la pista de Vin después de la última estafa de Camon.[27]
 
-Vin found the Well of Ascension beneath Kredik Shaw in the aftermath of the battle. Once they entered the Well's chamber, the [[Preservation\|mist spirit]] attacked Elend -- its hand forced by Kelsier -- fatally stabbing him in the hope that Vin would use the power to save him. Despite Preservation's best attempts to prepare Vin to take up the power, and Kelsier's attempt force her to use it, Vin entered the Well and, encouraged by Ruin's tricks, gave up the power in the belief that it was the best choice, thus inadvertently releasing [[Ruin\|Ruin]] from his prison. Preservation showed Vin the final bead of [[Lerasium\|lerasium]] in the chamber in order to allow her to save Elend by feeding him the bead and transforming him into a Mistborn.
+![[attachments/371px-Vin_and_Elend_by_Elisgardor.jpg|Con <<Elend\|Elend>> como Valette]] 
 
-#### Aftermath of the Koloss Assault
-The crew held a funeral service for the fallen at Keep Venture. While Demoux spoke at the service, Vin sat on the steps, watched over by Ham. Kelsier attempted to comfort her in the wake of the disastrous release of Ruin, but due to the separation between the realms, she was unable to hear him.
+#### La guerra de casas
 
-### The New Empire
-Vin and Elend set about expanding their empire, and brought large numbers of koloss under their control by killing Ruin's Inquisitors. They searched for the [[Atium cache\|atium cache]] and the storage caverns, discovering more about the history of the world. They also read about the metal [[Electrum\|electrum]], which helped to protect them from atium attacks.
+Vin espió a las casas nobles disfrazándose de una mujer noble: **Valette Renoux**, una identidad creada como tapadera, como una prima de cuarto grado de Lord [[Renoux]], hija de [[Casa Renoux\|lord Hadren y lady Fellette Renoux]]. Kelsier reveló que eligió la Casa Renoux y la figura de Valette en parte debido a su condición de comerciantes de armas, lo que los hacía valiosos para varias casas y atrajo a los nobles importantes para la rebelión.[9] Vin asistió a su primer baile en la [[Mansión Venture\|mansión Venture]] para establecer su identidad dentro de Luthadel, y atrajo la atención de varios jóvenes, rechazando sus ofertas para bailar debido a su inexperiencia.[9] Ella reconoció a su padre y conoció a Elend Venture, el heredero de la [[Casa Venture]], aunque solo se enteró de quién es Elend en realidad cuando habló con Sazed.[9]
 
-  Dancing with <<Elend\|Elend>>
-#### The Siege of Fadrex
-They [[Siege of Fadrex City\|besieged]] [[Fadrex City\|Fadrex City]] in hope of locating the atium and the last of the Lord Ruler's plates. During the siege, Vin's attempts to gather information about through Ashweather Cett's contacts led her to [[Slowswift\|Slowswift]]. She spoke with Slowswift, and though he was reluctant to sell information about Aradan Yomen's weaknesses, she quickly deduced how to convince him to sell her the information: by appealing to his fear of change and convincing him that the change coming upon the world was inevitable, and that Yomen could not protect Fadrex from it.
-Upon approaching the next informant, [[Hoid\|Hoid]], for confirmation of Slowswift's information, she hesitated before contacting him. Because of Kelsier's desperate attempts from the cognitive realm to keep Vin away from him, she got a bad feeling about the situation and left. She trusted her instincts and kept away from Hoid entirely.
-Vin briefly scouted the Canton of Resource from outside, then proceeded to the third and final of Cett's informants, but Preservation empowered Kelsier with something similar to Allomancy, so that he could better follow Vin through Fadrex City while she was spying. Her bronze burning picked up on Kelsier trailing her in the cognitive realm, and she believed she was being followed by an enemy Mistborn and attempted to lose him. Ruin interfered upon noticing Kelsier, however, stopping him from pursuing her and sending a puppet of his own making after Vin, imitating the pulses that Kelsier was giving off in order to trick her. Ruin's puppet stopped giving chase the moment Vin turned to face it, and she concluded that it must have been the mist spirit.
-Vin was captured and imprisoned by Yomen. While imprisoned, Vin was visited by an apparition of Reen, who was later revealed  to be [[Ruin\|Ruin]]. After learning about Ruin, she fought [[Marsh\|Marsh]], and escaped back to [[Luthadel\|Luthadel]] where she fought the other Inquisitors and destroyed the palace in a [[Mist\|mist]]-powered Push, finally able to use the mists after Marsh regained enough control over his body to defy Ruin and remove her earring, which was a Hemalurgic spike.
+Vin siguió a Kelsier una noche, descubriendo el camino de clavos entre Luthadel y Fellise en el proceso. Después de que él la descubriera y se enfrentara a ella, le presenta el [[Atium\|atium]] por primera vez, e intentaron asaltar el palacio del lord Legislador, [[Kredik Shaw]].[21] Durante la redada, ambos se vieron obligados a huir cuando fueron atacados por los inquisidores de acero que protegían el palacio, y Vin se quedó atrás. Recuperó el [[Diario de Alendi\|diario]] de [[Alendi]] antes de ser gravemente herida en su intento de escapar.[28] Sazed, sin embargo, logró salvarla de los inquisidores y la llevó de regreso al escondite de [[Clubs]].[29] Vin pasó las siguientes dos semanas inconsciente mientras se recuperaba de una herida gigantesca en el costado, y tardó tres meses más en recuperarse por completo de su terrible experiencia en Kredik Shaw.[29][22][30]
 
-#### The Battle of Hathsin & The Final Ascension
- 
-After using the Mists in a battle against the Inquisitors, Vin Ascended to become the [[Vessel\|Vessel]] of Preservation. She attempted to right the world in a similar way to [[Rashek\|Rashek]], and failed in many of the same ways as him, both due to the unforseen consequences of her actions as well as Ruin's interference. She observed the final fight between Elend and Marsh, fueling Elend's Allomancy with Preservation's power. Marsh beheaded Elend, killing him, and removing the last thing binding Vin to the world. She attacked Ruin directly, killing both [[Ati\|Ati]] and herself, leaving both Shards to be taken up by [[Sazed\|Sazed]].
-In his [[Sazed's note\|letter]] to [[Spook\|Spook]], Sazed revealed that he had spoken with Vin and she was happy where she was. Sazed also tried to bring her back to life, but found that merely healing a body does not return the soul.
+Gradualmente, Vin se sintió más cómoda al adoptar la personalidad de Valette, pero recibió un recordatorio que la vuelve a la realidad del Imperio Final cuando fue testigo de cómo un soldado asesinó a un mozo de cocina skaa por pedir limosna a un noble.[31]
 
-### Post-Catacendre Myths and Culture
-In the world remade by [[Harmony\|Harmony]], Vin becomes mythologized as the **Ascendant Warrior**, and was rarely referred to by her real name. The myths told of her slaying the Lord Ruler, carrying the world upon her arms, being able to kill with a glare alone, able to discover secrets no others knew, and capable of defeating entire armies of enraged koloss on her own. It was believed that she merged with the mists, becoming their guardian and watching over those in the night. The "Lady Mistborn's knives" were considered relics from mythology, alongside other objects such as the Lord Ruler's metalminds. Additionally, she was a historical model for modern women in the [[Elendel Basin\|Elendel Basin]], her example creating more egalitarian views about women in the Basin's society. Her legacy in this regard was also written into law. However, the way in which she was mythologized leaves a staggering reputation for other women in the Basin to live up to.
-Large statues of her and Elend stood atop their tomb and museum in the [[Field of Rebirth\|Field of Rebirth]] and dominated the area. In [[New Seran\|New Seran]], an old, sunken statue of Vin, eight feet tall and made of black marble, resided in a graveyard among the graves of the impoverished. [[Ranette\|Ranette]] created a gun which she named [[Vindication\|Vindication]], after Vin. Vin was depicted ripping out the Lord Ruler's insides in several illustrated religious texts. In some artwork of her, such as the murals in [[Kelesina Shores\|Kelesina Shores']] mansion in New Seran, she was depicted rising above a flock of ravens, symbolic of Steel Inquisitors.
-Coinshots started calling the nightscape above the mists the *Ascendant's Fields*.
+Vin intentó entrenarse con Ham en el uso de peltre al verlo practicar, pero los dos descubrieron que la [[Guarnición de Luthadel\|guarnición de Luthadel]] estaba siendo llamada para sofocar al ejército de la rebelión skaa liderada por Yeden en un ataque repentino contra la guarnición de Holstep como una prueba de su fuerza. Después de informar al resto de la banda, Vin se unió a Kelsier en una misión desesperada para salvar a los sobrevivientes del ejército skaa. Encontraron que el ejército estaba siendo masacrado en una emboscada de la guarnición de Valtroux, y Vin evitó que Kelsier intentara detenerla, recordándole que, aunque eran nacidos de la bruma, no eran invencibles. En su lugar, regresaron a las cuevas y encontraron a los dos mil hombres liderados por Demoux, quien se quedó atrás por lealtad a Kelsier. Vin y Kelsier condujeron a los restos del ejército de regreso a Luthadel.[32]
 
-## Relationships
-  With Elend
+![[attachments/250px-Vin_vs_Shan_Elariel_by_Rafael_Sousa.jpg|Combatiendo con <<Shan Elariel\|Shan Elariel>>]] 
+Dos semanas más tarde, después de que Vin se recuperó de las consecuencias del arrastre de peltre, comenzaron las ejecuciones en la más tarde conocida como Plaza del Superviviente. Ella descubrió la identidad de su padre como el sumo prelado del Ministerio del Acero durante las ejecuciones, después de que este señalara a Kelsier. Las ejecuciones brindaron a Kelsier la oportunidad de renovar la determinación de la banda, mostrándoles por qué estaban luchando realment[17]
+
+Después de las ejecuciones en la Plaza de la Fuente, la banda se comprometió aún más a provocar una guerra total entre las casas, convirtiéndola en la máxima prioridad, ya que la mayor parte de su ejército estaba perdida. Vin comenzó a difundir información errónea entre la nobleza, sin dejar de ser la principal espía de la banda entre ellos. Vin y Kelsier fueron a encontrarse con Marsh en [[Los Quiebros\|los Quiebros]] y, mientras esperaban, Vin experimentó la quema de oro por primera vez, viendo las dos versiones de sí misma: la versión confiada que había perdido sus instintos callejeros y la versión odiosa y solitaria. La reunión con Marsh reveló la verdad sobre los alomantes del Ministerio, quienes estaban en las comisarías aplacadoras ubicadas en las secciones skaa de Luthadel.[33]
+
+Mientras espiaba a la nobleza y difundía información, Vin se enteró por Elend de que la Casa Venture trabajaba en los [[Pozos de Hathsin]] y extraía el atium para el Lord Legislador. A medida que la guerra de casas alcanzaba un punto sin retorno, las fiestas nobles y los bailes llegaron a su fin, y se formalizaron las alianzas. Elend rechazó a Vin, pero ella le salvó la vida poco después al descubrir el plan de [[Shan Elariel]] para matarlo. Vin luchó contra Shan y sus compañeros asesinos, matando a un nacido de la bruma varón que acompañaba a Shan. Al enfrentarse directamente a Shan, Vin se dio cuenta de que su atium estaba a punto de agotarse y lo apagó prematuramente, lo que llevó a Shan a pensar que era vulnerable. Vin quemó atium en el último segundo, sorprendiendo a Shan y matándola.[34]
+
+Vin y Kelsier descubrieron lo que suponían eran los restos de Marsh durante su siguiente encuentro con él, y Kelsier decidió tomar represalias destruyendo los Pozos de Hathsin, poniendo fin a la producción de atium en ese lugar durante los próximos trescientos años.[35][36] En respuesta al ataque, el lord Legislador ordenó más ejecuciones, y Vin observó cómo Kelsier las interrumpió, rescatando a los prisioneros de la Casa Renoux y matando a [[Bendal]]. Luego, Kelsier se enfrentó al lord Legislador, quien lo mató atravesándolo con una lanza en el pecho. Vin se sintió traicionada por su muerte, pues todas las advertencias de Ruina volvieron con la voz de Reen, reforzando su sensación de traición.[37]
+
+![[attachments/250px-Help_from_the_Mists_by_Carlos_C_Diaz.jpg|Combatiendo con el lord Legislador]] 
+
+#### El levantamiento skaa y la muerte del lord Legislador
+
+Vin fue encarcelada en Kredik Shaw después de la muerte de Kelsier a manos del lord Legislador, y se vio obligada a quemar [[Aluminio\|aluminio]] para destruir sus metales. La llevaron para ser interrogada por el lord Legislador, y ella se arrancó su pendiente mientras luchaba contra él, lo que permitió que las [[Brumas\|brumas]] Invistan su poder en ella, restaurando todas sus habilidades alománticas. Vin lo mató [[Hierro\|tirando]] de sus [[Mente de metal\|mentes de metal]] hasta arrancarlas y apuñalándolo fatalmente con una lanza.*[expandir]*
+
+[[TenSoon]] argumentó durante su juicio que, como la persona que mató al lord Legislador, Vin efectivamente había tomado su lugar y heredado su título, y por lo tanto debería ser considerada la Madre de los kandra para reemplazar a su Padre.[38]
+
+### El asedio de Luthadel
+
+Después de la caída del [[Imperio Final]], Vin ayudó a Elend a establecer sus ideas para un gobierno libre y justo. Mientras avanzaba el [[Asedio de Luthadel\|asedio de Luthadel]], selló, practicó su alomancia, cortejó a [[Zane Venture]], descubrió el [[Duraluminio\|duraluminio]], se hizo amiga del [[Kandra\|kandra]] TenSoon e intimidó con éxito a los dos sitiadores: [[Straff Venture]] y [[Ashweather Cett]].
+
+#### Zane y el ataque a la fortaleza Hasting
+
+Al escuchar que Elend ingresó en el ejército de koloss de [[Jastes Lekal]], Vin experimentó una ronda de incertidumbre y dudas sobre sí misma, insegura incluso de su capacidad para proteger a una persona. Zane se aprovechó de su duda y la convenció de que Elend no dejaría que ella lo protegiera y que debería atacar a Cett. [39]
+
+Junto a Zane, Vin lanzó un asalto brutal al [[Torreón Hasting]], que Lord Cett se apropió como su propia residencia una vez que entró en Luthadel. En minutos, los dos nacidos de la bruma eliminaron a trescientos de los mil hombres de la guarnición que estaban allí y se dirigieron hacia Lord Cett y su hijo, [[Gneorndin Cett]], para amenazarlos. Aunque Vin había sospechado desde que lo vio por primera vez que Cett era un alomante que fingía su discapacidad física, rápidamente se hizo evidente que ni él ni su hijo eran alomantes, o que representaran una amenaza por sí mismos, lo que llevó a Vin a perdonarles la vida. Cuando Zane se movió para matarlos, ella lo convenció de que no lo hiciera. Después del ataque, Cett se retiró de la ciudad y abandonó completamente el asedio. [39][40]
+
+Después del ataque, Vin se refugió en un escondite de ladrones abandonado, asustada por sus propias acciones hasta que TenSoon y Elend la encontraron y hablaron con ella. Ella reveló que Kelsier a veces la asustaba con sus razones para matar nobles. Durante su conversación con Elend, decidió que tenía que ir al norte, al [[Dominio de Terris]], y buscar el Pozo de la Ascensión. [40]
+
+Zane intentó convencer a Vin de que se fuera con él, pero ella se negó, lo que lo molestó y lo llevó a atacarla. En la pelea que siguió, la identidad de TenSoon quedó expuesta para ella. Zane también reveló varias de sus manipulaciones durante el asedio; colocó un alomante entre el personal de Cett, lo que obligó a Vin a luchar contra los asesinos alomantes frente a Elend para intimidarlo, y trató de hacer que Vin explorara su potencial como asesina. Zane parecía tener la ventaja, ya que estaba quemando atium y bloqueando todos los ataques. En su desesperación, Vin intentó atraer la bruma en vano, ya que su pendiente hemalúrgica no se quitaba durante la pelea. Sin embargo, TenSoon le avisó sobre el defecto, insinuándolo y permitiéndole tomar el control de él con un aplacante mejorado con duraluminio. Vin usó esto a su favor, atacando a Zane con el cuerpo de TenSoon y recuperando la cuenta de atium, aunque esta última resultó ser una falsificación, una bolita de plomo con una fina capa de atium. Acorralada y sin forma de escapar, Vin se vio obligada a luchar contra Zane, y utilizó su propia previsión otorgada por atium para predecir lo que él haría, permitiendo su reacción, lo que hizo que su sombra de atium se dividiera. Vin lo apuñaló en el cuello y lo mató. [41]
+
+Vin herida fue a buscar a Elend, y mientras Sazed la curaba, ella se casó con Elend. Sazed aprovechó la oportunidad para convencer a la pareja de que huyeran de la ciudad en busca del Pozo de la Ascensión, en un intento por salvarlos, junto con Fantasma.[1]
+
+#### La batalla de Luthadel
+
+Convencidos de la necesidad de encontrar el Pozo de la Ascensión, Vin y Elend abandonaron Luthadel y se dirigieron hacia el [[Dominio de Terris]] con la esperanza de encontrar el [[Pozo de la Ascensión]]. Algún tiempo después de su partida, el ejército [[Koloss\|koloss]] atacó [[Luthadel]]. Vin se dio cuenta de que el Pozo se encontraba debajo de Kredik Shaw y regresó para encontrar que la [[Batalla de Luthadel\|batalla de Luthadel]] había comenzado. Utilizó un salto de [[Acero\|acero]] mejorado con [[Duraluminio\|duraluminio]] para matar a [[Straff Venture]], partiéndolo en dos con una [[Espadas koloss\|espada koloss]], y detuvo el asalto koloss a la ciudad al controlarlos a través de la alomancia emocional.
+
+#### El Pozo de la Ascensión
+
+>“*No era una Ascensión plena, pero una mortal sí que renunció al poder una vez. Resultó ser la opción errónea, pero creo que nunca he presenciado un acto más altruista que ese. *”
+>\- Hoid[42]
+
+Vin encontró el Pozo de la Ascensión debajo de Kredik Shaw después de la batalla. Una vez que ingresaron a la cámara del Pozo, el [[Conservación\|espíritu de la bruma]] atacó a Elend (forzando su mano por Kelsier), apuñalándolo fatalmente con la esperanza de que Vin usara el poder para salvarlo. A pesar de los mejores intentos de Conservación para preparar a Vin para tomar el poder, y el intento de Kelsier de obligarla a usarlo, Vin entró al Pozo y, alentada por los trucos de Ruina, renunció al poder en la creencia de que era la mejor opción, liberando inadvertidamente a [[Ruina]] de su prisión, como él había estado manipulando para que lo hiciera. Conservación le mostró a Vin la última perla de [[Lerasium\|lerasium]] en la cámara para permitirle salvar a Elend al darle la perla para que se la tragara, transformándolo así en un nacido de la bruma.[43][44][45]
+
+#### Tras el asalto de los koloss
+
+La banda celebró en la Fortaleza Venture un funeral por los caídos. Mientras Demoux hablaba en el servicio, Vin se sentó en los escalones, vigilada por Ham. Kelsier intentó consolarla tras la desastrosa liberación de Ruina, pero debido a la separación entre los reinos, no pudo escucharla.[46]
+
+### El Nuevo Imperio
+
+Vin y Elend se dispusieron a expandir su imperio y controlaron a un gran número de koloss matando a los inquisidores de Ruina. Buscaron el depósito de atium y las cavernas de suministros, descubriendo más sobre la historia del mundo. También leyeron sobre el metal [[Electro\|electro]], el cual ayudaba a protegerlos de los ataques de atium.
+
+![[attachments/300px-Vin_and_Elend_by_Egilde_Art.jpg|Bailando con <<Elend\|Elend>>]] 
+
+#### El asedio de Fadrex
+
+[[Asedio de Ciudad Fadrex\|Asediaron]] [[Ciudad Fadrex]], con la esperanza de localizar el atium y las últimas placas del lord Legislador. Durante el asedio, los intentos de Vin de recopilar información a través de los contactos de Ashweather Cett la llevaron a un informador llamado [[Lentoveloz]]. Ella habló con Lentoveloz y, aunque él fue reacio a vender información sobre las debilidades de Aradan Yomen, rápidamente dedujo cómo convencerlo de que le vendiera la información: apelando a su miedo al cambio y convenciéndolo de que el cambio que se avecina en el mundo era inevitable y que Yomen no podía proteger a Fadrex de ello.[20]
+
+Al acercarse al siguiente informante, [[Hoid]], para confirmar la información de Lentoveloz, ella dudó antes de contactarlo, debido a los intentos desesperados de Kelsier desde el reino cognitivo para mantener a Vin alejada de Hoid y así evitar que llegara a ella. Gracias a quemar bronce, tuvo un mal presentimiento sobre la situación y se fue. Vin confió en sus instintos y se mantuvo completamente alejada de Hoid.[20][11]
+
+Vin exploró brevemente el Cantón de Recursos desde el exterior, luego procedió con el tercero y último de los informantes de Cett, pero Conservación le dio poder a Kelsier con algo similar a la alomancia, para que pudiera seguir mejor a Vin a través de la ciudad de Fadrex mientras ella estaba espiando. Su quema de bronce le permitió detectar a Kelsier que la seguía en el reino cognitivo, y ella creyó que estaba siendo seguida por un enemigo nacido de la bruma e intentó perderlo. Ruina intervino al notar a Kelsier; sin embargo, impidió que la persiguiera y envió una criatura de su propia creación tras Vin, imitando los pulsos que Kelsier estaba emitiendo para engañarla. La criatura de Ruina dejó de perseguirla en el momento en que Vin se volvió para enfrentarla y concluyó que debía haber sido el espíritu de la niebla.[20][11]
+
+Vin fue capturada y encarcelada por Yomen. Mientras estuvo encarcelada, Vin fue visitada por una aparición de Reen, quien luego se reveló como [[Ruina]]. Después de enterarse de esto, ella luchó contra [[Marsh]] y escapó de regreso a [[Luthadel]], donde combatió contra los otros Inquisidores y destruyó el palacio en un empujón impulsado por la [[Bruma\|bruma]]. Finalmente, fue capaz de utilizar la bruma después de que Marsh recuperara suficiente control sobre su cuerpo para desafiar a Ruina, eliminando el pendiente de Vin que resultó ser un clavo hemalúrgico.
+
+#### La batalla de Hathsin y la Ascensión Final
+
+![[attachments/250px-Elend_and_Vin_by_Korina_Hunjak.jpg|]] 
+Cuando Vin absorbió las brumas en la lucha contra los Inquisidores, su cuerpo finalmente fue vaporizado por el poder y ella tomó la [[Esquirla]] de Conservación e intentó enmendar el mundo de maneras similares a las del inexperto [[Rashek]]. Falló en muchas de las mismas formas en que lo hizo Rashek, inicialmente, por las consecuencias imprevistas de cada acción, así como por la interferencia de Ruina.[47][48] Vin observó la pelea final entre Elend y Marsh, alimentando la Alomancia de Elend con el poder de Conservación. Marsh decapitó a Elend, matándolo y eliminando lo último que unía a Vin con el mundo. Esta atacó a Ruina directamente, matando tanto a [[Ati]] como a ella misma, dejando que [[Sazed]] recogiera ambas Esquirlas.[3][49]
+
+En su [[Nota de Sazed\|carta]] a [[Fantasma]], Sazed reveló que él había hablado con Vin y que ella estaba feliz donde estaba. Sazed también trató de devolverla a la vida, pero explicó que la mera curación de un cuerpo no devolvía el alma.[49][50]
+
+### Mitos y cultura post-Catacendro
+
+En el mundo rehecho por [[Armonía]], Vin se mitificó como la **Guerrera Ascendente**, rara vez se la mencionó por su nombre. Los mitos hablaban de ella asesinando al lord Legislador; cargando el mundo en sus brazos, siendo capaz de matar con una sola mirada y de descubrir secretos que nadie conocía, además de ser capaz de derrotar sola a ejércitos enteros de koloss enfurecidos.[51][7][52] Se creía que ella se fusionó con las brumas, convirtiéndose en su guardiana y vigilando en la noche.[7] Los "cuchillos de Lady Nacida de la Bruma" se consideraban reliquias de la mitología, junto con otros objetos como las mentes de metal del lord Legislador.[6] Además, fue un modelo histórico para las mujeres modernas en la [[Cuenca de Elendel]], su ejemplo creó puntos de vista más igualitarios sobre las mujeres en la sociedad de la Cuenca. Su legado en este sentido también se convirtió en ley.[53][54] Sin embargo, la forma en que se la mitificó dejó una reputación asombrosa para que otras mujeres de la Cuenca pudieran estar a la altura.[52]
+
+Grandes estatuas de Vin y Elend se encontraron en lo alto de su tumba, junto a un museo en el [[Campo del Renacimiento]], dominando el área.[55] En [[Nueva Seran]], una vieja estatua hundida de Vin, de dos metros y medio de altura y hecha de mármol negro, residía en un cementerio entre las tumbas de los pobres.[52] [[Ranette]] creó un arma a la que llamó [[Vindicación]], por Vin.[56] Vin se representó arrancando las entrañas del lord Legislador en varios textos religiosos ilustrados.[5] En algunas obras de arte de ella, como los murales de la mansión de Kelesina Shores en Nueva Seran, se la representaba elevándose sobre una bandada de cuervos, símbolo de los Inquisidores de Acero.[57]
+
+Los lanzamonedas empezaron a llamar *Campos de la Ascendente* al paisaje nocturno sobre las brumas.[58]
+
+## Relaciones
+
+![[attachments/250px-Vin_and_Elend_by_Ari_Ibarra.jpg|Con Elend]] 
+
 ### Elend
->“*I want him to hold me. I want him to talk to me, even if I don’t understand what he’s saying. Anything to keep him there, with me. I want to be better because of him.*”
-\-Vin[60]
 
+>“*Quiero que me abrace. Quiero que me hable, aunque no comprenda lo que dice. Cualquier cosa para que permanezca allí, a mi lado. Quiero ser mejor por su causa. *”
+>\- Vin.[59]
 
-Vin first meets [[Elend\|Elend]] at a ball at [[Keep Venture\|Keep Venture]], largely by accident. Elend seems to like her, and Vin returns the feelings. [[Dockson\|Dockson]] and the others warns her, telling her that Elend is just pretending to like her in order to annoy his father. Vin, however, is firm in her belief that Elend is different from the other nobles. As the house war escalates, Elend starts avoiding Vin, not wanting her to become a target for assassins. Vin realizes how much she truly cares for Elend that night, and saves Elend from an assassination attempt lead by [[Shan Elariel\|Shan Elariel]], his fiancée. At the execution in Luthadel square, Elend attempts to rescue Vin because he thinks she is in one of the cages. When she is captured by the [[Lord Ruler\|Lord Ruler]], Elend courageously leads a team of guards into [[Kredik Shaw\|Kredik Shaw]] to rescue her. Soon after he finds out her identity as a skaa and a Mistborn.
+Vin conoce a [[Elend]] en un baile celebrado en la [[Mansión Venture]], mayormente por acidente. A Elend parece gustarle, y Vin corresponde los sentimientos. [[Dockson]] y los demás la advierten, contándole que Elend solo está fingiengo que le gusta para fastidiar a su padre. Vin, sin embargo, cree firmemente que Elend es diferente a los otros hombres.[9][21] Cuando la guerra de casas aumenta, Elend empieza a evitar a Vin,  pues no quería que se convirtiese en un objetivo para los asesinos. Vin se percata de cuanto realmente se preocupa por Elend esa noche, y salva a Elend del intento de asesinato liderado por [[Shan Elariel]], su prometida.[34] En la ejecución de la plaza de Luthadel, Elend intenta rescatar a Vin porque piensa que está en una de las jaulas.[37] Cuando ella es capturada por el [[Lord Legislador\|lord Legislador]], Elend valientemente lidera un equipo de guardias adentro de [[Kredik Shaw]] para rescatarla. Poco después descubre su identidad como skaa y nacida de la Bruma.[23]
 
->“*I know what I want, now. I love Elend. I don’t know what kind of time we’ll have together, but I want some, at least.*”
-\-Vin[1]
+>“*Sé lo que quiero. Amor a Elend. No sé cuánto tiempo nos queda juntos, pero quiero algo, al menos.*”
+>\- Vin.[1]
 
-They began living together, and Vin acts as Elend's bodyguard, keeping him safe from assassins. Elend proposes to her a few months after the [[Collapse\|Collapse]], but Vin denies him. They have some tension for a few months, though they don't talk about it to each other. Vin feels that he is too good for her, and that he deserves someone better than her. Vin believes that Elend is scared of her and the way she kills so many assassins. In turn, Elend feels that he is too boring and unimportant for one such as her. They both talk to Sazed separately, asking for advice. Sazed encourages each of them to continue with the relationship, telling them how they are good for each other.
-After fighting and killing [[Zane\|Zane]], Vin runs to Elend and has Sazed marry them in a quick marriage ceremony. After Elend later becomes a Mistborn, he and Vin fight together on multiple occasions. They work together to try and conquer [[Fadrex City\|Fadrex City]]. When Vin ascends to [[Preservation\|Preservation]], she watches, helpless as Elend fights [[Marsh\|Marsh]] at the Battle of [[Hathsin\|Hathsin]]. When Marsh kills Elend, it takes away the only thing Vin has left to live for, enabling her to sacrifice herself to kill [[Ruin\|Ruin]].
+Empiezan a vivir juntos, y Vin actúa como guardaespaldas de Elend, manteniéndolo a salvo de los asesinos.[60] Elend se declara a ella en algún momento, pero Vin lo rechaza. Tienen cierta tensión durante unos meses, aunque no hablan sobre ello con el otro. Vin siente que él es demasiado bueno para ella y que merece alguien mejor. Vin cree que Elend tiene miedo de ella y de cómo mata a los asesinos.[61] Por su parte, Elend cree que es demasiado aburrido e irrelevante para alguien como ella. Ambos hablan con Sazed por separado, pidiendo consejo. Sazed los anima a ambos a seguir con la relación, diciéndoles lo buenos que son para el otro.[59]
+
+Tras combatir y matar a [[Zane]], Vin va corriendo con Elend y pide que Sazed los case en una rápida ceremonia de boda.[1] Después de que más tarde Elend se convirtiera en nacido de la bruma, él y Vin pelean juntos en múltiples ocasiones.[62] Trabajan juntos para tratar de conquistar [[Ciudad Fadrex]].[63] Cuando Vin Asciende a [[Conservación]], observa impotente cómo Elend pelea con [[Marsh]] en la batalla de [[Hathsin]]. Cuando Marsh mata a Elend, acaba con el único motivo que tenía Vin para vivir, permitiéndole sacrificarse para matar a [[Ruina]].[3]
 
 ### Reen
->“*He beat me over and over and over. He swore at me, he yelled at me. He told me he’d betray me. Everyday I thought about how much I hated him. And I loved him. I still do.*”
-\-Vin[23]
 
+>“*Me pegaba una y otra vez. Me insultaba, me gritaba. Me dijo que me traicionaría. Todos los días pienso en cuánto lo odiaba. Y lo quería. Lo sigo haciendo. *”
+>\- Vin.[23]
 
-[[Reen\|Reen]] is Vin's half-brother. When [[Vin's mother\|their mother]] tries to kill Vin, it is Reen who rescues her. Reen raises Vin on the streets, and she accompanies him, learning how to be a thief. Reen is abusive towards her, often beating her and yelling at her. He drills into her the instinct to trust nobody, saying that anyone would betray her, including him. Eventually he does leave her, abandoning her to survive on the streets by herself. Even though he betrays her, Vin later realizes that she still loves him.
-At some point Reen gets captured by the [[Inquisitor\|Inquisitors]], and is interrogated about the whereabouts of Vin. Despite the torture, he protects Vin, insisting that she died of starvation years ago.
+[[Reen]] es el medio hermano de Vin. Cuando su [[Madre de Vin\|madre]] trata de matar a Vin, es Reen quien la rescata. Reen cría a Vin en las calles, y ella lo acompaña, aprendiendo cómo ser una ladrona. Reen la maltrata, a menudo pegándole y gritándole. Le graba el instinto de no confiar en nadie, diciendo que cualquiera la traicionaría, incluido él. Llegado el momento la deja, abandonándola a vivir en las calles por su cuenta.[24] Aunque la traiciona, Vin luego se da cuenta de que lo sigue queriendo.[23]
+En algún momento Reen es capturado por los [[Inquisidor\|inquisidores]] e interrogado sobre el paradero de Vin. A pesar de la tortura, protege a Vin, insistiendo en que murió de hambre años atrás.[23]
 
-  With <<Kelsier\|Kelsier>> and the other members of his <<Kelsier's crew\|crew>>
+![[attachments/300px-Kelsier's_Crew_by_Katie_Payne.jpg|Con <<Kelsier\|Kelsier>> y los otros miembros de su <<Banda de Kelsier\|banda>>]] 
+
 ### Kelsier
->“*It was a fun job wasn’t it? When you remember me, please remember that. Remember to smile.*”
-\-Kelsier’s note to Vin and the rest of the crew[66]
 
+>“*Ha sido un trabajo divertido, ¿no? Cuando me recordéis, por favor, acordaos de esto. Acordaos de sonreír. *”
+>\- Nota de Kelsier para Vin y el resto de la banda.[64]
 
-Kelsier is Vin’s mentor, and teaches her to use her Allomantic abilities. Though she initially is wary and suspicious of Kelsier, she eventually learns to trust him, and he becomes somewhat of a father figure to her. He tries to teach Vin to smile and occasionally look on the bright side of things. They go on several outings together, including fighting Inquisitors. Though Kelsier is killed by the [[Rashek\| Lord Ruler]], he continues to watch over Vin as a [[Cognitive Shadow\|Cognitive Shadow]]. He feels guilty for abandoning her, but does his best to help her. He eventually plays an important role in freeing her from Ruin’s influence.
+Kelsier es el mentor de Vin, y le enseña a usar sus habilidades alománticas.[25] Aunque al inicio duda y sospecha de Kelsier, acaba aprendiendo a confiar en él, y este se vuelve algo similar a una figura paterna para ella. Intenta enseñar a Vin a sonreír y de vez en cuando mirar el lado bueno de las cosas. Hacen varias salidas juntos, incluyendo pelear con Inquisidores.[28] Aún cuando Kelsier es asesinado por el [[Rashek\| lord Legislador]], sigue vigilando a Vin como [[Sombra cognitiva\|sombra cognitiva]]. Se siente culpable por abandonarla, pero hace lo mejor que puede para ayudarla. Incluso toma un papel importante para liberarla de la influencia de Ruina.[65]
 
 ### Zane
->“*Just… someone more like myself. The kind of man I should be with.*”
-\-Vin, talking to Sazed about Zane.[60]
 
+>“*Alguien… que se parece más a mí. El tipo de hombre con el que debería estar. *”
+>\- Vin, hablando con Sazed sobre Zane.[59]
 
-From the first time she sees him, Vin is intrigued by the mysterious Mistborn who watches her from the tops of buildings, and who always manages to slip away from her when she gives chase. Soon, Vin meets Zane and they get to know each other well. They duel in the mists nearly every night, never seriously trying to kill each other. Zane tells Vin of her immense skill and power, and tells her that [[Elend\|Elend]] is just using her as a tool. He gets her to attack [[Ashweather Cett\|Cett]]’s keep with him, and they slaughter hundreds of soldiers.
-Vin’s relationship with Zane causes her emotional turmoil, as she tries to decide between Zane and Elend. In the end, it’s a conversation with [[Sazed\|Sazed]] that helps her make up her mind. One night, Zane comes to her and asks her to run away with him. Vin refuses, choosing Elend over Zane. Zane attacks her, this time intending to kill her. Though Zane burns [[Atium\|atium]], Vin still manages to kill him during the course of their fight.
+Desde el primer momento en que lo ve,  a Vin le intriga el misterioso nacido de la bruma que la observa desde los tejados de los edificios y que siempre se escabulle de ella al ser perseguido.[60] Pronto, Vin conoce a Zane y llegan a conocerse mucho. Se enfrentan en las brumas cada noche, sin intentar nunca seriamente matar al otro. Zane le habla a Vin sobre la inmensa habilidad y poder que tiene ella, así como que [[Elend]] solo la está usando como herramienta. Él consigue que ataque la fortaleza de [[Ashweather Cett\|Cett]] con él, y matan a cientos de soldados.[39]
+
+La relación de Vin con Zane le causa una confusión emocional, pues debe decidir entre Zane y Elend. Al final, es una conversación con [[Sazed\|Sazedlo]] que la ayuda a aclararse. Una noche, Zane la busca para pedirle huir juntos. Vin lo rechaza, escogiendo a Elend sobre Zane. Zane la ataca, esta vez intentando matarla. Aunque Zane quema [[Atium\|atium]], Vin consigue de todas formas matarlo en la pelea.[41]
 
 ### Sazed
->“*Oh, child. When will you stop worrying and simply let yourself be loved?*”
-\-Sazed[60]
 
+>“*Oh, niña. ¿Cuándo dejarás de preocuparte y te dejarás amar sin más? *”
+>\- Sazed.[59]
 
-In Vin’s chaotic and confusing life, [[Sazed\|Sazed]] remains a constant and steady person for her to confide in. He has saved her life on more than one occasion, and Vin trusts him completely. Throughout Vin’s time in [[Kelsier\|Kelsier]]’s crew, Sazed often suggests different religions to her from his [[Coppermind\|copperminds]]. She goes to him for both advice on important current events, as well as relationship advice. He remains calm at all times, which often has a calming affect on Vin in turn. At Vin’s request, he performs Vin and Elend’s marriage ceremony.
+En la vida caótica y confusa de Vin, [[Sazed]] se mantiene como una persona constante y preparada para confiar en él. Él ha salvado su vida en más de una ocasión, y Vin confía en él completamente. Durante el tiempo de Vin en la banda de [[Kelsier]], Sazed le sugiere distintas religiones de sus [[Mentecobre\|mentecobres]].[66] Ella acude a él por consejo y por los eventos importantes del momento, así como para consejos sobre relaciones.[59] Él se mantiene calmado siempre, lo que a menudo tiene un efecto calmante en Vin. A petición de Vin, oficia la ceremonia de boda de Vin y Elend.[1]
 
-## Quotes
-For more quotes, see [[Vin/Quotes\|/Quotes]].
->“*Anonymity. Hiding, even when you’re with others. Being quiet, unobtrusive. Forcing yourself to stay apart—emotionally, at least. It’s a way of life. A protection.*”
-\-Vin to TenSoon[69]
+## Citas
 
+>“*Anonimato. Ocultarte, incluso cuando estás con otros. Permanecer callado sin molestas a nadie. Obligarte, al menos. Es una forma de vida. Una protección. *”
+>\- Vin a TenSoon.[67]
 
->“*You brought armies to attack my city. You threatened my people. I won’t slaughter your soldiers, make them pay for what you did, but I will kill you, Cett.*”
-\-Vin to Lord Cett[70]
+>“*Trajiste ejércitos para atacar mi ciudad. Amenazaste a mi pueblo. No mataré a tus soldados, ni les haré pagar por lo que hiciste, pero a ti te mataré, Cett . *”
+>\- Vin a lord Cett.[68]
 
+>“*No sabría decir si eres un necio, (...) o si simplemente existes de un modo que te incapacita para considerar algunas cosas. (...) Dijiste que el único motivo para crear algo era poder destruirlo.(...) Creamos cosas para verlas crecer, Ruina. (...) Para sentir placer al ver que lo que amamos se vuelve más de lo que era antes. *”
+>\- Vin a Ruin durante la batalla de Hathsin.[3]
 
->“*I can't decide if you're a fool, (...) or if you simply exist in a way that makes you incapable of considering some things. (...) You said that the only reason to create something is to destroy it. (...) We create things to watch them grow, Ruin. (...) To take pleasure in seeing that which we love become more than it was before.*”
-\-Vin to Ruin during the Battle of Hathsin.[3]
+>“*Era fuerte y vulnerable a la vez. Fue mi última maestra y la más grande. Era capaz de entregar todo su ser en cada cosa que hacía. Cuando luchaba era la hoja. Cuando amaba era el beso. En ese aspecto era mucho más… humana que cualquiera que haya conocido. *”
+>\- TenSoon hablando de Vin a Waxillium Ladrian.[69]
 
+>“*Muy bien, ¿Qué era esa cosa rosa que acabo de encontrarme en el pasillo? *”
+>\- Primera reacción de Vin al ver a Alrrianne Cett.[70]
 
->“*She was strong and vulnerable all at once. She was my last master, and my greatest. She had a way of pouring everything of herself into what she did. When she fought, she was the blade. When she loved, she was the kiss. In that regard, she was far more . . . human than any I have known.*”
-\-TenSoon speaking of Vin to Waxillium Ladrian.[71]
+## Curiosidades
 
+- Vin era originalmente un hombre en un capítulo de *Nacidos de la Bruma* antes de que Brandon cambiara de idea.[71]
 
->“*All right, what was that pink thing I just passed in the hallway?*”
-\-Vin's first reaction upon seeing Allrianne Cett[72]
+## Ver También
 
+### Subpáginas
 
-## Trivia
-Vin was originally male in a single chapter of Mistborn before Brandon changed his mind.
-Vin's  color alignment would probably be red/green.
-## See Also
-### Subpages
-[[Vin/Gallery\|Gallery]]
-[[Vin/Quotes\|Quotes]]
+- Citas
 
-### Related Articles
+- Galería
 
-[[Vin's earring\|Vin's earring]]
-[[Elend Venture\|Elend Venture]]
-[[Kelsier\|Kelsier]]
-[[Preservation\|Preservation]]
-[[Church of the Survivor\|Church of the Survivor]]
+### Artículos relacionados
 
+- [[Pendiente de Vin]]
 
+- [[Elend Venture]]
 
-https://coppermind.net/wiki/Vin
+- [[Kelsier]]
+
+- [[Conservación]]
+
+- [[Iglesia del Superviviente]]

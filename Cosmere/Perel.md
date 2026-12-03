@@ -1,20 +1,24 @@
-|**Perel**|
+---
+url: "https://es.coppermind.net/wiki/Perel"
+---
+|**Perel **||
 |-|-|
-|**Profession**|Soldier|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
-For the Sebarial officer in Urithiru, see [[Vedekar Perel\|Vedekar Perel]].
-**Perel** is a field commander on [[Roshar\|Roshar]].
+|**Oficio **|Soldado|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-## History
-Perel was present at the [[Battle of Narak\|Battle of Narak]] under the command of [[Adolin Kholin\|Adolin Kholin]]. He was seen wearing a large stormcoat due to the heavy rain.
-He commanded a battalion that included heavy infantry and spearmen. Adolin asked him to prepare a charge against the [[Listener\|listeners]] near some bright lighting [[Fabrial\|fabrials]] placed by [[Navani\|Navani]]. However, the listeners focused their attention on Adolin and rendered him unable to break through their front, thwarting the Alethi strategy. Perel called a partial retreat and reported to Adolin that the two armies were in a stalemate. He was confused as to why some of the enemy forces continued to sing behind the lines rather than joining the fight. Adolin wanted to stop the singing, but Perel warned him against attempting a solo assault. Adolin decided to have Perel take some soldiers and create a distraction while he launched a sneak attack on the singers by traveling through the hollow rock formations.
+**Perel** es un comandante de campo en [[Roshar]].[1]
 
-## Trivia
-Perel uses the idiom "treading water" to describe the stalemate during the battle. Adolin has no idea what he is talking about, and Perel calls it a "swimming term".
-Perel shares a name and some characteristics with [[Vedekar Perel\|Vedekar Perel]], an officer in the [[Sebarial\|Sebarial]] army who was found murdered in [[Urithiru\|Urithiru]] and was likely present at the Battle of Narak. At one point, [[General Khal\|General Khal]] and [[Dalinar\|Dalinar]] specifically mentioned the possibility of using Sebarial troops to support Adolin. However, Adolin claims that he did not know Vedekar Perel and [[May Aladar\|May Aladar's]] investigation indicates that he was known as a quiet administrator, not a soldier.
+## Historia
 
+Perel estuvo presente en la [[Batalla de Narak\|batalla de Narak]] bajo el mando de [[Adolin Kholin]]. Se le vio con una gran capa de tormenta debido a la intensa lluvia.[2]
 
-https://coppermind.net/wiki/Perel
+Comandaba un batallón que incluía infantería pesada y lanceros.[1] Adolin le pidió que preparase una acusación contra los [[Oyente\|oyentes]][1] cerca de unos [[Fabrial\|fabriales]] de luz brillante colocados por [[Navani]].[2] Sin embargo, los oyentes centraron su atención en Adolin y le impidieron atravesar su frente, frustrando la estrategia alezi.[1] Perel convocó una retirada parcial e informó a Adolin de que los dos ejércitos estaban en tablas. Estaba confuso sobre por qué algunas de las fuerzas enemigas seguían cantando detrás de las líneas en lugar de unirse a la lucha.[2] Adolin quiso detener el canto, pero Perel le advirtió que no intentase un asalto en solitario. Adolin decidió que Perel se llevara algunos soldados y así crear una distracción[2] mientras lanzaba un ataque furtivo contra los cantores viajando a través de las formaciones rocosas huecas.[2]
+
+## Curiosidades
+
+- Perel utiliza la expresión «a flote en el agua» para describir el estancamiento de la batalla. Adolin no tiene ni idea de lo que está hablando y Perel dice que es un «término marinero».[2]
+
+- Perel comparte nombre y algunas características con [[Vedekar Perel]], un oficial del ejército de [[Sebarial]] que apareció asesinado en [[Urithiru]] y que probablemente estuvo presente en la batalla de Narak.[3] En un momento dado, el [[General Khal]] y [[Dalinar]] mencionaron específicamente la posibilidad de utilizar tropas de Sebarial para apoyar a Adolin.[1] Sin embargo, Adolin afirma que no conocía a Vedekar Perel[3] y la investigación de [[May Aladar]] indica que era conocido como un administrador tranquilo, no como un soldado.[4][5]

@@ -1,21 +1,24 @@
-|**Dashe**|
+---
+url: "https://es.coppermind.net/wiki/Dashe"
+---
+|**Dashe **||
 |-|-|
-|**Family**|
-|**Children**|[[Matisse\|Matisse]]|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Bonded With**|[[Ati (seon)\|Ati]]|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Familia **||
+|**Hijos **|[[Matisse]]|
+|**Capacidades **|[[Elantrino]]|
+|**Vinculado con **|[[Ati (seon)\|Ati]][1]|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]], [[La esperanza de Elantris]]*|
 
-**Dashe** is an [[Elantrian\|Elantrian]] from [[Sel\|Sel]].
-He is [[Karata\|Karata's]] second-in-command, helping to keep the [[Roost\|Roost]] safe. After [[Raoden\|Raoden's]] arrival he forms a team to raid [[Aanden\|Aanden]] against the behest of both Karata and Raoden.
-He brings Raoden the news that [[Hrathen\|Hrathen]] has been 'healed' after being through the [[Shaod\|Shaod]]. He also is present when [[Sarene\|Sarene]] is struck by the Shaod.
-He helps [[Matisse\|Matisse]] keep the children of [[/wiki/Elantris (city)#New Elantris]] safe during the [[Invasion of Arelon\|invasion of Arelon]].
-He is awarded with two [[Seon\|seons]], one of whom, [[Aeo\|Aeo]], he Passes to [[Matisse\|Matisse]].
+**Dashe** es un [[Elantrino\|elantrino]] de [[Sel]].
 
+Es el segundo al mando de [[Karata]], ayudando a mantener a salvo el [[Nido]]. Tras la llegada de [[Raoden]], forma un equipo para asaltar a [[Aanden]] contra la voluntad de Karata y Raoden.[2]
 
+Lleva a Raoden la noticia de que [[Hrathen]] se ha "curado" tras haber pasado la [[Shaod]].[3] También está presente cuando [[Sarene]] es alcanzada por la Shaod.[4]
 
-https://coppermind.net/wiki/Dashe
+Ayuda a [[Matisse]] a mantener a salvo a los niños de [[Elantris (ciudad)\|Nueva Elantris]] durante la [[Invasión de Arelon\|invasión de Arelon]].[1]
+
+Se le conceden dos [[Seon\|seones]], uno de los cuales, [[Aeo]], se lo Pasa a [[Matisse]].[1]

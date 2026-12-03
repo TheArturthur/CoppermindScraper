@@ -1,48 +1,42 @@
-|**Elthebar**|
+---
+url: "https://es.coppermind.net/wiki/Elthebar"
+---
+|**Elthebar **||
 |-|-|
-|**Profession**|[[Stormwarden\|Stormwarden]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|[[Predicetormentas]]|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Elthebar** is a [[Stormwarden\|stormwarden]] on [[Roshar\|Roshar]].
+**Elthebar** es un [[Predicetormentas\|predicetormentas]] en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+>“*Caramba, que no lo sepas es una clara indicación de que eres una escriba. Tienes una letra preciosa, brillante, pero deberías respetar más la ciencia. *”
+>\- Elthebar, a Teshav[2]
 
-3. [[#The War of Reckoning]] 
-3. [[#The True Desolation]] 
+Es alto y con una barba larga y puntiaguda.[3][4] Lleva túnicas esotéricas comunes entre los predicetormentas.[3] Es presumido, y guarda cierto prejuicio a las eruditas. [[Shallan]] lo considera una persona desagradable que oculta su verdadera naturaleza a [[Dalinar]].[2]
 
+## Atributos y habilidades
 
-4 Notes. [[#Notes]] 
+La principal habilidad de Elthebar es predecir las [[Alta tormenta\|altas tormentas]], en gran parte basándose en datos sobre altas tormentas anteriores.[5] También predice el cambio de estaciones. Usa mucho [[Glifo\|glifos]] en su trabajo.[1]
 
+También utiliza pseudociencia. Su equipo incluye astrología como parte de sus métodos de predicción,[6] y él cuestiona el trabajo de las eruditas de [[Navani]] por su creencia en la «digitología»" (juzgar a los hombres por la anchura de sus dedos).[2]
 
-## Appearance and Personality
->“*Why, the fact that you don't know this is a clear indication that you are a scribe. Your writing is pretty, Brightness. But you must give more heed to science.*”
-\-Elthebar, to Teshav[2]
+## Historia
 
+### La guerra de la Venganza
 
-He is tall and has a long, pointed beard. He wears the esoteric robes common among stormwardens. He is pompous, and holds some prejudice against female scholars. [[Shallan\|Shallan]] considers him to be a mean person who hides his true nature from [[Dalinar\|Dalinar]].
+Durante la [[Guerra de la Venganza\|guerra de la Venganza]], Elthebar era un predicetormentas de alto rango para la [[Casa Kholin]] en su campamento de guerra de las [[Llanuras Quebradas]]. Dalinar cuestionó el consejo de los predicetormentas, pues no le gustaba el hecho de que la predicción de [[Alta tormenta\|altas tormentas]] fuera una ciencia inexacta; Dalinar también sentía que la voluntad del [[Todopoderoso]] no podía ser predicha.[7][1] Dalinar tampoco estaba cómodo con el hecho de que los predicetormentas usaran muchos [[Glifo\|glifos]], basándose en la doctrina Vorin de que los hombres deberían abstenerse de leer.[1] Aunque las predicciones de Elthebar a menudo estaban llenas de advertencias, Dalinar acabó aceptando el hecho de que los predicetormentas acertaban más veces de las que se equivocaban, y no podía ignorar las ventajas estratégicas de predecir las altas tormentas.[1]
 
-## Attributes and Abilities
-Elthebar's primary skill is predicting [[Highstorm\|highstorms]], largely based on data regarding previous highstorms. He also forecasts the changing of seasons. He uses [[Glyph\|glyphs]] extensively in his work.
-He also utilizes pseudoscience. His team includes astrology as part of their forecasting methods, and he questions the work of [[Navani\|Navani's]] scholars because of his belief in "digitology" (judging men by the width of their fingers).
+En Kak 1173, Dalinar y [[Renarin]] se vieron obligados a refugiarse en un barracón cuando una alta tormenta que Elthebar no había predicho los sorprendió cuando cabalgaban para reunirse con el rey [[Elhokar Kholin]] en el [[Pináculo]].[7]
 
-## History
-### The War of Reckoning
-During the [[War of Reckoning\|War of Reckoning]], Elthebar was a high ranking stormwarden for [[House Kholin\|House Kholin]] in their warcamp on the [[Shattered Plains\|Shattered Plains]]. Dalinar questioned the advice of stormwardens, as he did not like the fact that forecasting [[Highstorm\|highstorms]] was an inexact science; Dalinar also felt that the will of the [[Almighty\|Almighty]] could not be predicted. Dalinar was also uncomfortable with the fact that stormwardens used many [[Glyph\|glyphs]], based on Vorin doctrine that men should eschew reading. Although Elthebar's predictions were often filled with caveats, Dalinar eventually accepted the fact that stormwardens were right more often than they were wrong, and he could not ignore the strategic advantages of predicting highstorms.
-In Kak 1173, Dalinar and [[Renarin\|Renarin]] were forced to take shelter in a barrack when a highstorm that Elthebar had not forecasted hit while they were riding from a meeting with King [[Elhokar Kholin\|Elhokar Kholin]] at the [[Pinnacle\|Pinnacle]].
+### La Verdadera Desolación
 
-### The True Desolation
-Elthebar relocated to [[Urithiru\|Urithiru]] along with most of the Alethi after the [[Battle of Narak\|Battle of Narak]]. In the tower, he was considered head of the stormwardens. He and his team continued their forecasting work, including a prediction of the storm in which [[Dalinar\|Dalinar]] took [[Venli\|Venli]] into the visions with [[Nohadon\|Nohadon]]. As the [[Coalition of monarchs\|coalition of monarchs]] improved their infrastructure in the tower, Navani implemented more scientifically rigorous atmospheric studies, led by [[Benneh\|Benneh]]. Elthebar and Benneh did not collaborate.
-Elthebar was present during the first meeting of the scholars in Urithiru alongside [[Jasnah\|Jasnah]], Navani, [[Shallan\|Shallan]], [[Renarin\|Renarin]], and many others. He interrupted a report by [[Kalami\|Kalami]] and insulted [[Teshav\|Teshav's]] intelligence for questioning him, earning Shallan's ire. He was also one of the people who strategized with Navani immediately after [[Raboniel\|Raboniel's]] incursion into the tower, although Navani did not particularly want him to be there.
-Elthebar was present at the battlefront in [[Emul\|Emul]] and informed Dalinar of the time of an upcoming highstorm.
+Elthebar se reubicó en [[Urithiru]] junto con la mayoría de los alezi tras la [[Batalla de Narak\|batalla de Narak]]. En la torre, era considerado el líder de los predicetormentas.[2] Él y su equipo continuaronsu trabajo de predicción, incluyendo una predicción de una alta tormenta en la que [[Dalinar]] llevó a [[Venli]] a las visiones con [[Nohadon]].[8] Mientras la [[Coalición de monarcas\|coalición de monarcas]] mejoraba su infraestructura en la torre, Navani implementó estudios atmosféricos más rigurosos, liderados por [[Benneh]]. Elthebar y Benneh no colaboraron.[6]
 
+Elthebar estaba presente durante la primera reunión de eruditos de Urithiru junto con [[Jasnah]], Navani, [[Shallan]], [[Renarin]], y muchos otros.[2] Interrumpió el informe de [[Kalami]] e insultó la inteligencia de [[Teshav\|Teshavpor]] cuestionarlo, ganándose la ira de Shallan.[2] También fue una de las personas que realizó estrategias con Navani inmediatamente después de la incursión de [[Rabeniel\|Rabenielen]] la torre, aunque Navani no quería particularmente que él estuviera allí.[3]
 
-
-https://coppermind.net/wiki/Elthebar
+Elthebar estaba presente en el frente de batalla en [[Emul]] e informó a Dalinar del tiempo que quedaba para la próxima alta tormenta.[9][fn 1]

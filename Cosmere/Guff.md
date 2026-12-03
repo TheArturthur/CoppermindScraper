@@ -1,15 +1,17 @@
-|**Guff**|
+---
+url: "https://es.coppermind.net/wiki/Guff"
+---
+|**Guff **||
 |-|-|
-|**Profession**|Wheelwright|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Carretero|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Guff** is a bad-mouthed  and caravaneer on [[Roshar\|Roshar]].
-Guff is an older man who is half a reed tall and has some sort of injury that affects his walking and movement. It is likely that he has an accent that is associated with the caravaneers.
-He was an old friend of [[Moash\|Moash's]] from before the younger man traveled to the [[Shattered Plains\|Shattered Plains]]. Moash found Guff again in [[Revolar\|Revolar]] after the city had been conquered by the [[Singers\|singers]]. Guff had taken up employment as a guard for the local [[Brightlord\|Brightlord]], [[Paladar\|Paladar]]. He was tasked with keeping people out of the Brightlord's tents and also alerting Paladar to any soldiers who were captured. He was surprised to see Moash, as he had assumed the other man to be dead.
-Finding out that Moash had at some point been a soldier, Guff took him to see Paladar, however, Moash's silence when asked questions by the Brightlord led to Guff being beaten and replaced.
+Guff es un carretero y caravanero malhablado de [[Roshar]].[1]
 
+Guff es un hombre mayor que mide media caña y tiene algún tipo de lesión que afecta a su forma de andar y moverse. Es probable que tenga el acento asociado a los caravaneros.[1]
 
+Era un viejo amigo de [[Moash]] desde antes de que el joven viajara a las [[Llanuras Quebradas]]. Moash se volvió a encontrar a Guff en [[Revolar]] después de que la ciudad hubiese sido conquistada por los [[Cantores\|cantores]]. Guff había aceptado un empleo como guardia del [[Brillante señor\|brillante señor]] local, [[Paladar]]. Se le encomendó la tarea de mantener a la gente alejada de las tiendas del brillante señor y también de alertar a Paladar de cualquier soldado que fuese capturado. Se sorprendió al ver a Moash, ya que lo había dado por muerto.[1]
 
-https://coppermind.net/wiki/Guff
+Al enterarse de que Moash había sido soldado en algún momento, Guff lo llevó a ver a Paladar, sin embargo, el silencio de Moash ante las preguntas del brillante señor hizo que Guff fuese golpeado y sustituido.[1]

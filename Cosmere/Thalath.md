@@ -1,86 +1,70 @@
-|**Thalath**|
+---
+url: "https://es.coppermind.net/wiki/Thalath"
+---
+|**Thalath **||
 |-|-|
-||
-|**Era**|[[Heraldic Epochs\|Heraldic Epochs]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-SK_Thalath_locator.png]]||
+|**Era **|[[Épocas Heráldicas]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Thalath** was one of the [[Silver Kingdoms\|Silver Kingdoms]] on [[Roshar\|Roshar]]. In the [[Era of Solitude\|Era of Solitude]], its land is now split between [[Thaylenah\|Thaylenah]], [[Alethkar\|Alethkar]] and the [[Frostlands\|Frostlands]]. The city of [[Kharbranth\|Kharbranth]] lays within Thalath's borders.
+**Thalath** era uno de los [[Reinos Plateados]] de [[Roshar]].[1] Durante la [[Era de la Soledad]], su territorio está dividido en [[Thaylenah]], [[Alezkar]] y las [[Tierras Heladas]]. La ciudad de [[Kharbranth]] se encuentra dentro de las fronteras de Thalath.[2]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
+### Territorios y accidentes geográficos
 
-1. [[#Territories and Features]] 
+#### Territorios y fronteras
 
-1. [[#Territories and borders]] 
-1. [[#Geographic Features]] 
+Thalath se sitúa en el sudeste de [[Roshar]]. Por el norte limita con [[Alezela]], mientras que por el este limita con [[Natanatan]]. También limita con las [[Profundidades Meridionales]] por el sur y posee una isla cerca de [[Valhav]] y [[Makabakam]]. También limita con el [[Mar de Tarat\|mar de Tarat]] y controla los [[Estrechos de Ceño Largo\|estrechos de Ceño Largo]]. La capital, Ciudad Thaylen, se ubica en una gran isla al sur de la nación.[1]
 
+#### Accidentes geográficos
 
+La mayor parte de Thalath se sitúa cerca del mar, principalmente el mar de Tarat, los estrechos de Ceño Largo y las Profundidades Meridionales. Gran parte de Thalath está conformada por islas, aunque la mayoría del territorio es parte del continente. Prácticamente ningún gran río discurre a través de Thalath. El reino solo tiene una cadena montañosa destacable, situada en la región interior de la isla de Thaylenah.[2][1]
 
+## Cultura
 
-2 Culture. [[#Culture]] 
+#### Etnias y pueblos
 
-2. [[#Ethnicity and People]] 
-2. [[#Writing and language]] 
+Dado que los thayleños modernos descienden de los antiguos, es probable que ambos sean similares étnicamente. La gente de Thalath es de piel morena y tienen pliegues epicánticos.[3][4] Por lo general su estatura era baja, aunque algunos podrían haber llegado a ser igual de altos que los [[Alezi\|alezi]] modernos.[5] Las cejas largas y blancas son su rasgo más reconocible y característico.[6] No parece haber un límite máximo que marque cuánto pueden llegar a crecer, más allá de la pura practicidad.[7] Los hombres de Thalath tienen, además, barbas blancas, sin importar la edad o el color del pelo.[6] El pueblo de Thalath también es experto en navegación y batallas navales, y controla la flota más grande de Roshar.[8]
 
+#### Escritura y lengua
 
-3 History. [[#History]] 
+Sería razonable suponer que las gentes de Thalath hablaban un idioma antecesor distante del thayleño actual. Este idioma pertenece a la familia de lenguas [[Vorin\|vorin]], entre las que también se encuentran los idiomas de los alezi, los herdazianos, los natanos y los veden, aunque el thayleño no es demasiado parecido a estas lenguas.[9] El pueblo de Thalath escribió utilizando el [[Canto del alba\|canto del alba]]. Al cabo de un tiempo, adaptaron el sistema de escritura original del canto del alba para que se ajustase a su propia lengua y desarrollaron su propio sistema. Este proceso empezó con una simple sustitución fonética, mediante la cual utilizaban el canto del alba para transcribir su propio idioma.[10]
 
-3. [[#Creation of Roshar]] 
-3. [[#Pre-Human Arrival]] 
-3. [[#The Establishment of Thalath]] 
+## Historia
 
-3. [[#Further Desolations]] 
-3. [[#The Last Desolation .28c.-3332.29]] 
-3. [[#After Aharietiam]] 
+### Creación de Roshar
 
+La tierra que llegaría a ser conocida como Thalath fue creada por [[Adonalsium]] en algún momento desconocido previo a la [[Fragmentación]], junto con el resto de Roshar y el supercontinente roshariano más de diez mil años antes del año 1174 según el calendario vorin.[11][12][13][14] No está claro cuánto ha cambiado la geografía de Thalath en comparación con el territorio existente en el momento de su creación.
 
+### Anterior a la llegada de los humanos
 
+Antes de que la humanidad llegase a Roshar desde Ashyn, la tierra que llegaría a ser conocida como Thalath estaba habitada por [[Cantor\|cantores]].[15]
 
-4 Notes. [[#Notes]] 
+Alrededor del año -5825 según el calendario vorin,[16][17] la humanidad llegó a Roshar tras huir de Ashyn y se le concedió la tierra que se convertiría en [[Shin Kak Nish]]. Antes de que pasase una generación,[18] encabezaron una invasión, masacraron a algunos grupos de cantores y los expulsaron de sus tierras,  las cuales reclamaron como propias, entre ellas la tierra que llegaría a ser conocida como Thalath.[15] Con el tiempo, los humanos olvidaron esta historia hasta el hallazgo del *[[Eila Stele]]*.[15]
 
+### La fundación de Thalath
 
-## Geography
-### Territories and Features
-#### Territories and borders
-Thalath lies in the south-eastern part of [[Roshar\|Roshar]]. To the north, it borders [[Alethela\|Alethela]] while to the east, it borders [[Natanatan\|Natanatan]]. It also borders the [[Southern Depths\|Southern Depths]] to the south and contains an island close to [[Valhav\|Valhav]] and [[Makabakam\|Makabakam]]. It also borders the [[Tarat Sea\|Tarat Sea]] and contains [[Longbrow's Straits\|Longbrow's Straits]]. The capital, Thaylen city, is located on a large island in the south of the nation.
+  Mapa de los Reinos Plateados
+Thalath se fundó durante la época de los [[Reinos Plateados]]. A causa de las Desolaciones, los habitantes de Thalath regresaban continuamente a niveles tempranos de desarrollo tecnológico, y a menudo llegaban al extremo de tener que emplear herramientas de piedra. A pesar de esto, tras cada Desolación iban avanzando con la ayuda de los Heraldos en el momento de su retorno, y solían recibir dicha ayuda de parte de [[Kalak]] y sus [[Escultores de Voluntad]].[19][20][21][22] Algunos manuscritos antiguos y textos que se remontan a esta época hacen mención de enfermedades que se propagaban con rapidez en el este y que mataron a decenas de miles de personas. Es probable que al menos algunas de estas enfermedades se propagasen a Thalath.[23]
 
-#### Geographic Features
-Most of Thalath lies near the sea, mainly the Tarat sea, the Longbrow's straits and the Southern Depths. Much of Thalath consists of Islands, although the majority is part of the mainland. Thalath has almost no large rivers running through it. The kingdom has a single mountain ranges of note, that being the inner region of the Thaylenah island.
+Durante los inicios de la historia de la nación, se creó [[Ciudad Thaylen]] y se convirtió en su capital. Con el tiempo, Ciudad Thaylen se convirtió en la ubicación de la Puerta Jurada de Thalath.[24]
 
-## Culture
-#### Ethnicity and People
-As modern Thaylens descend from them, it is likely that they are ethnically similar. The people of Thalath are tanned and have . They would typically have been short, although some could have grown as tall as the modern [[Alethi\|Alethi]]. Their most recognizable, distinguishing feature would be their long white eyebrows. There seems to be no upper limit on how long these can grow, other than sheer practicality. The men from Thalath additionally have white beards, regardless of their age or the color of their hair. The people of Thalath are also experts in sailing and naval warfare, and they control Roshar’s largest fleet.
+#### Más Desolaciones
 
-#### Writing and language
-It can reasonably be assumed that the people of Thalath spoke a distant ancestor of modern day Thaylen. This language belongs to the [[Vorin\|Vorin]] language family, which also contains the languages of the Alethi, the Herdazian, the Natan, and the Veden peoples, although Thaylen is not terribly similar to these languages. The people of Thalath wrote in the [[Dawnchant\|Dawnchant]]. After a while, they adapted the original Dawnchant script to fit their own language and developed their own script. This process began with simple phonetic substitution, in which they used the Dawnchant to transcribe their own language.
+La Sexta Época duró al menos treinta y un años, probablemente bastante más, antes de que llegara la Desolación.[25]
 
-## History
-### Creation of Roshar
-The land that would become known as Thalath was created at an unknown point before the [[Shattering\|Shattering]] by [[Adonalsium\|Adonalsium]], along with the rest of Roshar and the Rosharan supercontinent over ten-thousand years prior to Vorin year 1174. It is unclear how much the geography of Thalath has changed compared to the land at creation.
+Una de las muchas Desolaciones que azotó a la nación, junto con el resto de Roshar, se produjo en el año 337 de la Octava Época. El inicio de esta Desolación fue la liberación de [[Esencia de Medianoche]] en un pequeño asentamiento de [[Natanatan]].[26] Se desconoce cuánto duró esta Desolación.
 
-### Pre-Human Arrival
-Before humanity arrived on Roshar from Ashyn, the land that would come to be known as Thalath was inhabited by [[Singers\|Singers]].
-Circa -5825 in the Vorin calendar, humanity arrived on Roshar after fleeing Ashyn and were granted the land that would become [[Shin Kak Nish\|Shin Kak Nish]]. After less than a generation, they headed an invasion, slaughtering some of the Singers and expelling them from their land, claiming it as their own, this included the land that would come to be known as Thalath. This history was lost to man until the discovery of the [[Eila Stele\|Eila Stele]].
+Más tarde sobrevino otra Desolación, que terminó alrededor del año -3333, durante una época desconocida. A raíz de esto, la sociedad quedó herida y débil, por lo que se vieron forzados a entrar en un periodo de recuperación.[20]
 
-### The Establishment of Thalath
-  Map of the Silver Kingdoms
-Thalath was founded in the [[Silver Kingdoms\|Silver Kingdoms]] Epoch. Due to the Desolations, the people of Thalath were constantly returned back to early technological levels, often to the point of having to make use of stone tools. Though they advanced each time with the help of the Heralds whenever they returned, often receiving this assistance from [[Kalak\|Kalak]] and his [[Willshapers\|Willshapers]]. Old manuscripts and texts dating back to these times mention quick-spreading diseases in the east that killed tens of thousands, and it is likely that at least some of these diseases spread to Thalath.
-Very early in the nation's history [[Thaylen City\|Thaylen City]] was created and made into its capital. Thaylen city was eventually made into the home of the Thalath Oathgate.
+#### La Última Desolación (c.-3332)
 
-#### Further Desolations
-The Sixth Epoch lasted at least thirty-one years, and likely significantly longer, before its Desolation arrived.
-One of the many Desolations that struck the nation, along with the rest of Roshar, arrived in the year 337 of the Eighth Epoch. This Desolation was heralded by the release of [[Midnight Essence\|Midnight Essence]] in a small settlement in [[Natanatan\|Natanatan]]. The length of this Desolation is unknown.
-Another Desolation occurred later and ended circa -3333, during an unknown Epoch. This left society wounded and weak, forcing them into a period of recovery.
+La Última Desolación fue una Desolación a gran escala que tuvo lugar alrededor del año -3332, aproximadamente 4500 años antes de la [[Verdadera Desolación]]. Esta Desolación fue particularmente devastadora debido a que sucedió tan solo un año después de la anterior, por lo que la sociedad aún estaba debilitada y seguía recuperándose. Cansados de las Desolaciones y de la tortura a la que estaban sometidos en Braize, los nueve Heraldos que aún permanecían en Roshar se negaron a volver a Braize, dejando a Taln como el único Heraldo en el planeta durante milenios.[27][28]
 
-#### The Last Desolation (c.-3332)
-The Last Desolation was a large scale Desolation which occurred circa -3332, around 4500 years before the [[True Desolation\|True Desolation]]. This Desolation was particularly devasting due to the fact that it happened only a year after the previous Desolation, and thus society was weakened and still recovering. Tired of the Desolations and their torture on Braize, the nine Heralds still on Roshar refused to return to Braize, leaving Taln as the sole Herald on the planet for millennia.
-After the Last Desolation, Desolations ceased to ravage the nation. Due to this, society was able to advance much further than ever before, giving them the strength to potentially resist any potential Desolation without complete societal collapse. The era heralded by the Last Desolation came to be known as the Era of Solitude.
+Tras la Última Desolación, las Desolaciones dejaron de arrasar la nación. Gracias a esto, la sociedad fue capaz de avanzar mucho más que nunca, lo que les dio la fuerza suficiente para resistir cualquier potencial Desolación sin sufrir un colapso completo.[29] La era que siguió a la Última Desolación pasó a ser conocida como la Era de la Soledad.[30]
 
-#### After Aharietiam
-At some unknown point in history, after Aharietiam, Thalath collapsed. 4500 years after the Last Desolation, much of the land that had been ruled by Thalath is abandoned and unclaimed by anyone. Thalath’s legacy persists in [[Thaylenah\|Thaylenah]] however, a state that has kept much of Thalath culture and ideals.
+#### Tras Aharietiam
 
-
-
-https://coppermind.net/wiki/Thalath
+En algún momento desconocido de la historia, tras Aharietiam, Thalath sufrió un colapso. 4500 años después de la Última Desolación, gran parte del territorio que gobernaba Thalath fue abandonado y nadie lo reclamaba. A pesar de todo, el legado de Thalath perdura en [[Thaylenah]], un estado que ha mantenido gran parte de la cultura y los ideales de Thalath.[2]

@@ -1,23 +1,23 @@
-|**Paxen**|
+---
+url: "https://es.coppermind.net/wiki/Paxen"
+---
+|**Paxen **||
 |-|-|
-|**Residence**|[[T'Telir\|T'Telir]]|
-|**Ethnicity**|[[Idrian\|Idrian]]|
-|**Homeworld**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Warbreaker\|Warbreaker]]*|
+|**Residencia **|[[T'Telir]]|
+|**Etnia **|[[De Idris\|de Idris]]|
+|**Mundo natal **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El aliento de los dioses]]*|
 
->“*Who cares about hope? I want commitments. Will titles be handed out? Who gets the trade contracts?*”
-\-Paxen[1]
+>“*¿A quién le importa la esperanza? Quiero compromisos. ¿Qué títulos se repartirán? ¿Quién conseguirá los acuerdos comerciales si Idris vence? *”
+>\- Paxen[1]
 
+**Paxen** es un jefe de ladrones [[Idris\|idriano]] de [[Hallandren]] en [[Nalthis]].[1]
 
-**Paxen** is an [[Idris\|Idrian]] slumlord in [[Hallandren\|Hallandren]] on [[Nalthis\|Nalthis]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-He is nicknamed the "Gentleman Idrian" and earns a living by running brothels. Despite the [[Austrism\|religious beliefs]] of his homeland of [[Idris\|Idris]], he is comfortable in his fancy, bright clothing and carries a fine cane. He has achieved at least the first [[Heightening\|Heightening]], which is also taboo. Based on his conversation with [[Vivenna\|Vivenna]], he is more concerned about earning money than about supporting the cause of his monarch. While he is not above taking risks for monetary gain, he is also a pragmatist and demands "commitments" from Vivenna before lending his assistance with her plan.
+Le apodan el "caballero idriano" y se gana la vida regentando burdeles. A pesar de las [[Austrismo\|creencias religiosas]] de su tierra natal, [[Idris]], se siente cómodo con sus elegantes y brillantes ropas y lleva un fino bastón. Ha alcanzado al menos la Primera [[Elevación]], que también es tabú. Según su conversación con [[Vivenna]], le preocupa más ganar dinero que apoyar la causa de su monarca. Aunque no le importa arriesgarse para ganar dinero, también es pragmático y exige "compromisos" a Vivenna antes de prestarle su ayuda con su plan.[1]
 
-## Relationships
-One of [[Denth\|Denth's]] contacts, and former supporter of [[Vahr\|Vahr's]] rebellion, Paxen seems to be very well connected in the Idrian slums. He, along with [[Rira (character)\|Rira]] and [[Ashu\|Ashu]], agrees to meet with Denth and Vivenna to discuss causing unrest in the city. Vivenna hopes that her efforts to stir up trouble will inspire her fellow Idrians in the city and undermine [[Hallandren\|Hallandren's]] attempts to go to war with her homeland.
+## Relaciones
 
-
-
-https://coppermind.net/wiki/Paxen
+Uno de los contactos de [[Denth]], y antiguo partidario de la rebelión de [[Vahr]], Paxen parece estar muy bien relacionado en los barrios bajos idrianos. Él, junto con [[Rira (personaje)\|Rira]] y [[Ashu]], acepta reunirse con Denth y Vivenna para discutir la posibilidad de causar disturbios en la ciudad. Vivenna espera que sus esfuerzos por causar problemas inspiren a sus compañeros idrianos de la ciudad y socaven los intentos de [[Hallandren]] de entrar en guerra con su tierra natal.[1]

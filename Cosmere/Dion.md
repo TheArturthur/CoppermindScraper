@@ -1,32 +1,25 @@
-|**Dion**|
+---
+url: "https://es.coppermind.net/wiki/Dion"
+---
+|**Dion **||
 |-|-|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Capacidades **|[[Elantrino]]|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-For the character in *Legion: Skin Deep*, see [[Dion Maheras\|Dion Maheras]].
-**Dion** is a resident of [[/wiki/Elantris (city)#New Elantris]] in [[Arelon\|Arelon]] on [[Sel\|Sel]].
+**Dion** es un habitante de [[Elantris (ciudad)\|Nueva Elantris]] en [[Arelon]] en [[Sel]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Como elantrino de la época de la incompleta [[Shaod]], Dion tenía la piel con manchas y calvicie.[2] Sin embargo, era un hombre joven, y aún se las arreglaba para parecer relativamente corpulento.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-As an Elantrian during the period of the incomplete [[Shaod\|Shaod]], Dion suffered from blotchy skin and balding hair. However, he was a young man, and still managed to appear relatively stout.
+Dion es descendiente [[Aónico\|aónico]] y su nombre se basa en el [[Aon\|aon Dio]]. Sabe usar la lanza.[1] No se sabe si sobrevivió para ver la restauración de Elantris, pero habría obtenido todos los poderes de un elantrino.
 
-## Attributes and Abilities
-Dion is of [[Aonic\|Aonic]] descent and his name is based on [[/wiki/Aon#Dio]]. He has some knowledge of how to use a spear. It is not known if he survived to see the restoration of Elantris, but he would have gained the full powers of an Elantrian.
+## Historia
 
-## History
-At some point, likely after the [[Reod\|Reod]] due to his young age, Dion was taken by the incomplete [[Shaod\|Shaod]]. This caused negative effects to his body and he became one of the "incomplete" Elantrians living in the crumbling city. He was a member of Raoden's guard in New Elantris under Captain [[Saolin\|Saolin]], and he served as an armed sentry on the borders of the New Elantris settlement.
-
-
-
-https://coppermind.net/wiki/Dion
+En algún momento, probablemente después del [[Reod]] debido a su corta edad, Dion fue tomado por la [[Shaod]] incompleta. Esto causó efectos negativos en su cuerpo y se convirtió en uno de los elantrinos "incompletos" que viven en la ciudad en ruinas. Fue miembro de la guardia de Raoden en Nueva Elantris bajo el mando del capitán [[Saolin]], y sirvió como centinela armado en las fronteras del asentamiento de Nueva Elantris.[1]

@@ -1,47 +1,39 @@
-|**Klade**|
+---
+url: "https://es.coppermind.net/wiki/Klade"
+---
+|**Klade **||
 |-|-|
-|**Died**|Ishi 1167|
-|**Groups**|[[Council of Five\|Council of Five]]|
-|**Species**|[[Singer\|Singer]]|
-|**Residence**|[[Narak\|Narak]]|
-|**Nationality**|[[Listener\|Listener]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Fallecido **|Ishi 1167[1]|
+|**Grupo **|[[Consejo de los Cinco]]🐱︎|
+|**Especie **|[[Cantor]]|
+|**Residencia **|[[Narak]]|
+|**Nacionalidad **|[[Oyente]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*Where is their music?*”
-\-Klade, on parshmen[2]
+>“*¿Dónde está su música? *”
+>\- Klade, sobre los parshmenios[2]
 
+**Klade** es un [[Oyente\|oyente]] y antiguo miembro del [[Consejo de los Cinco]] de la [[Oyente\|familia del Primer Ritmo]] en [[Narak]] en [[Roshar]].[2]
 
-**Klade** is a [[Listener\|listener]] and former member of the [[/wiki/Listener#Culture]]’s [[Council of Five\|Council of Five]] on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Contents
+Klade lleva la típica ropa de oyente, que incluye una túnica de tela, un fajín, una camisa sin mangas y un chaleco.[1] Al igual que sus compañeros de los Cinco, suele llevar [[Forma de trabajo\|forma de trabajo]].[3] Se desconoce su edad, pero se le considera un anciano, y su personalidad es generalmente reservada.[4] Muestra curiosidad por la sociedad humana en varias ocasiones.[5][6]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+## Historia
 
-2. [[#Assassination of Gavilar]] 
+No está claro cuándo exactamente se convirtió en miembro del Consejo de los Cinco, pero parecía estar en una posición de liderazgo cuando los oyentes se encontraron por primera vez con los humanos en 1166. Fue uno de los oyentes que viajó con [[Gavilar Kholin]] y su equipo después de que [[Eshonai]] se encontrara con una expedición [[Alezi\|alezi]] en las [[Llanuras Quebradas]]. Klade y Eshonai fueron de los primeros oyentes que interactuaron con los humanos y aprendieron su idioma, y sirvieron de guías para Gavilar. Eshonai ocultó intencionadamente información sobre su sociedad, y le molestó que Klade revelara datos como la existencia de diez ciudades a lo largo de la frontera de las Llanuras.[6] Al poco tiempo, Klade dominaba el idioma alezi, y parecía estar bastante familiarizado con Gavilar; se hacían preguntas mutuas sobre sus respectivas culturas. A Klade le confundían los parshmenios alezi, ya que no había conocido antes la [[Forma esclava\|forma esclava]].[2]
 
+>“*No es una forma de poder. Estamos en nuestro derecho de reclamarla.*”
+>\- Klade sobre la forma de guerra[4]
 
-3 Notes. [[#Notes]] 
+Meses después de la partida de los humanos, Klade y el resto de los Cinco tuvieron una reunión con [[Venli]] en la que ésta demostró su capacidad para atrapar [[Spren\|spren]] en [[Piedrabase\|piedrabases]]. Klade adoptó una visión pragmática de la investigación de Venli, reconociendo que la capacidad de cambiar a la forma carnal o a la forma de guerra podría ser bastante útil. Asesoró a [[Gangnah]], el líder de los Cinco, sobre lo que esto significaría para su sociedad y su relación con los humanos.[4] Finalmente, los oyentes empezaron a relacionarse regularmente con los humanos, permitiéndoles cazar [[Gema corazón\|gemas corazón]], visitando sus ciudades y, finalmente, acordando la firma de un tratado;[7][8] Klade se dio a conocer a otros alezi como [[Jasnah]].[1]
 
+### Asesinato de Gavilar
 
-## Appearance and Personality
-Klade wears typical listener clothing, including a cloth wrap, sash, sleeveless shirt, and vest. Like his colleagues in the Five, he usually wears [[Workform\|workform]]. His age is unknown, but he is considered an elder, and his personality is generally reserved. He displays curiosity about human society on several occasions.
+A finales de 1167, los oyentes decidieron emprender un largo viaje hacia la capital alezi, Kholinar. Antes de partir, Klade nombró a alguien para que ocupara su lugar en los Cinco en caso de no regresar.[9] Una vez en Kholinar, Klade decidió ver si era posible comprar un esclavo en [[Kholinar]]. Al llegar, afirmó que una voz que hablaba con los [[Ritmo\|Ritmos]] le llevó hasta [[Szeth]].[5] La voz era presumiblemente [[Ulim]], que había sido dirigido por [[Nale]] para encontrar a Szeth con el objetivo de eliminar a Gavilar.[8] Klade y Venli presionaron a Szeth hasta que confesó sus habilidades, y Klade le proporcionó a Szeth la tradicional túnica blanca que le valdría el apodo de «Asesino de Blanco».[5][10]
 
-## History
-It is unclear when exactly Klade became a member of the Council of Five, but he seemed to be in a leadership position when the listeners first encountered the humans in 1166. He was one of the listeners that traveled with [[Gavilar Kholin\|Gavilar Kholin]] and his team after [[Eshonai\|Eshonai]] encountered an [[Alethi\|Alethi]] expedition into the [[Shattered Plains\|Shattered Plains]]. Klade and Eshonai were among the first listeners to interact with the humans and learn their language, and they served as guides for Gavilar. Eshonai intentionally withheld information about their society, and was annoyed that Klade revealed tidbits such as the existence of ten cities along the border of the Plains. Before long, Klade had a good grasp of the Alethi language, and he seemed to be quite familiar with Gavilar; they would ask each other questions about their respective cultures. Klade was confused by the Alethi parshmen, as he had not previously encountered [[/wiki/Singer#Slaveform]].
+En la noche de la fiesta para celebrar el tratado entre los alezi y los oyentes, Eshonai tuvo una discusión con Gavilar en la que le reveló sus planes para traer de vuelta a los antiguos [[Fusionado\|dioses de los oyentes]]. También le dio una esfera de [[Luz del vacío\|luz del vacío]].[5] Eshonai llevó inmediatamente esta información a Klade y a los Cinco; tras un breve debate, decidieron que su reciente adquisición del asesino era una señal de lo que debían hacer.[5] Aunque sabían que eso llevaría a la guerra, los Cinco (y Eshonai) votaron que Szeth matara a Gavilar.[1][3] Los miembros del consejo estaban visiblemente nerviosos tras el comienzo del banquete.[1]
 
->“*It is not a form of power. It is within our rights to claim it.*”
-\-Klade, on warform[4]
-
-Months after the humans departed, Klade and the rest of the Five had a meeting with [[Venli\|Venli]] where she demonstrated her ability to trap [[Spren\|spren]] in [[Polestone\|polestones]]. Klade took a pragmatic view of Venli's research, acknowledging that the ability to switch into mateform or warform could be quite useful. He advised [[Gangnah\|Gangnah]], the leader of the Five, on what this would mean for their society and their relationship with the humans. The listeners ultimately began to interact regularly with the humans, allowing them to hunt for [[Gemheart\|gemhearts]], visiting their cities, and eventually agreeing to sign a treaty; Klade became known to other Alethi such as [[Jasnah\|Jasnah]].
-
-### Assassination of Gavilar
-In late 1167, the listeners decided to make a big trip to the Alethi capital, Kholinar. Before going on this journey, Klade appointed someone to take his place at the Five if he didn’t return. Once at Kholinar, Klade decided to see if it would be possible to buy a slave in [[Kholinar\|Kholinar]]. Upon arriving, he claimed that a voice that spoke to the [[Rhythm\|rhythms]] led him to [[Szeth\|Szeth]]. The voice was presumably [[Ulim\|Ulim]], who had been directed by [[Nale\|Nale]] to find Szeth with the goal of eliminating Gavilar. Klade and Venli pressured Szeth until he confessed his abilities, and Klade provided Szeth with traditional flowing white robes that would earn him the nickname "Assassin in White".
-On the night of the feast to celebrate the treaty between the Alethi and the listeners, Eshonai had a discussion with Gavilar in which he revealed his plans to bring back the ancient [[Fused\|listener gods]]. He also gave her a sphere of [[Voidlight\|Voidlight]]. Eshonai immediately took this information to Klade and the Five; after a brief debate, they decided that their recent acquisition of an assassin was a sign of what to do. Although they knew it would lead to war, the Five (and Eshonai) voted to have Szeth kill Gavilar. The councilmembers were visibly nervous after the feast began.
-Klade, Gangnah, and [[Varnali\|Varnali]] remained in [[Kholinar palace\|Kholinar palace]] in the wake of Szeth's [[Assassination of Gavilar\|assassination of Gavilar]]. They informed Jasnah that they were behind Gavilar's death, but would offer no explanation other than the fact that they had to stop Gavilar from doing something dangerous. Their surrender allowed other listeners to evacuate the area; they took Szeth's [[Oathstone\|Oathstone]] and discarded it. After further fruitless interrogation, Klade and his colleagues were hanged for their crime.
-
-
-
-https://coppermind.net/wiki/Klade
+Klade, Gangnah y [[Varnali]] permanecieron en el [[Palacio de Kholinar\|palacio de Kholinar]] tras el [[Asesinato de Gavilar\|asesinato de Gavilar]] por parte de Szeth. Informaron a Jasnah de que estaban implicados en la muerte de su padre, pero no ofrecieron más explicación que el hecho de que tenían que impedir que Gavilar hiciera algo peligroso.[1] Su rendición permitió a otros oyentes evacuar la zona; tomaron la [[Piedra Jurada]] de Szeth y se deshicieron de ella.[11] Tras un nuevo e infructuoso interrogatorio, Klade y sus compañeros fueron ahorcados por su crimen.[1]

@@ -1,35 +1,52 @@
-|**Mistborn Adventure Game**|
+---
+url: "https://es.coppermind.net/wiki/Mistborn_Adventure_Game"
+---
+|**Mistborn Adventure Game **||
 |-|-|
-||
-|**Setting**|[[Cosmere\|Cosmere]], [[Scadrial\|Scadrial]]|
-|**Released**|August 1, 2012|
-|**Publisher**||
+|![[attachments/200px-Mistborn_Adventure_Game.jpg]]||
+|**Escenario **|[[Cosmere]], [[Scadrial]]|
+|**Lanzamiento **|1 de agosto, 2012|
+|**Editor **|Crafty Games|
 
-**The Mistborn Adventure Game** is a pen-and-paper RPG set on [[Scadrial\|Scadrial]]. It was created by [[Crafty Games\|Crafty Games]]. They have also released a number of supplementary rule books. The PDFs, supplements, and TTRPG support for the game ended in 2025 to put focus on the upcoming [[/wiki/Brotherwise Games#Cosmere Related Games and Product Lines]], making it no longer possible to get new physical copies.
-While Brandon was directly involved in the creation of the core rulebook, he and his team had minimal involvement during the writing of its follow-on supplements. (See Canonicity:Mistborn Adventure Game )
+**The Mistborn Adventure Game** es un juego de rol de lápiz y papel ambientado en [[Scadrial]].[1] Fue creado por [[Crafty Games]]. También han publicado varios libros de reglas complementarios. Los PDF, suplementos y el soporte de TTRPG para el juego terminaron en 2025 para centrarse en el próximo Cosmere RPG, por lo que ya no es posible obtener nuevas copias físicas.
 
-## Contents
+Aunque Brandon participó directamente en la creación del libro de reglas básico, él y su equipo tuvieron una participación mínima en la redacción de los suplementos posteriores. (Ver Sobre el canon:Mistborn Adventure Game)
 
-1 Gameplay Focus. [[#Gameplay Focus]] 
-2 Rule Books. [[#Rule Books]] 
+## Enfoque del juego
 
-2. [[#Unreleased Material]] 
+En comparación con muchos otros juegos de rol como Dungeons and Dragons, el *Mistborn Adventure Game* tiene un enfoque ligero en las reglas y fuerte en la narración y el desarrollo de los personajes de los jugadores, utilizando un enfoque semi-teatral.  Los objetos en el juego son llamados "props", y existen reglas de combate separadas para tratar con enemigos que tienen nombre y enemigos sin nombre, llamados "extras" (y son mucho más fáciles de derrotar).  Un mecanismo de juego importante es la regla de que los personajes de los jugadores ganarán experiencia y fuerza más rápidamente si sufren graves reveses (y sobreviven), incluso pueden ser incapacitados temporal o incluso permanentemente por la experiencia.  Esto anima tanto a los jugadores a poner a prueba los límites de sus personajes como a contar historias más ricas a medida que los personajes crecen y se desarrollan a través de sus aventuras.
 
+Como era de esperar, todos los tipos de scadrianos tienen roles importantes en la creación de personajes y en la jugabilidad.
 
-3 Supplementary Fiction. [[#Supplementary Fiction]] 
-4 Notes. [[#Notes]] 
+## Libros de reglas
 
+[[Mistborn Adventure Game (rule book)\|Mistborn Adventure Game]]
+El libro de reglas básicas. Incluye el relato corto "[[El undécimo metal]]" y proporciona una estructura para aplicar la alomancia, feruquimia, hemalurgia y *"Mimicry"*[NdT 1] (mimetismo), que es como el juego llama a las habilidades raciales de los kandra.
+Terris: Wrought of Copper
+Un suplemento sobre el pueblo [[Terris]] y el [[Dominio de Terris]] durante el Imperio Final. Presenta Rasgos únicos de los terris y las primeras reglas para las *Networks* (Redes). También incluye la campaña *"Justice, like Ash"*.
+[[Alloy of Law (rule book)\|Alloy of Law]]
+Un suplemento que actualiza el mundo y las reglas a la era descrita en [[Mistborn Era 2]].  Introduce las primeras reglas para los nacidobles y la Composición. Incluye la historia corta *[[Alomante Jak y los Pozos de Eltania]]*.
+Skaa: Tin & Ash
+Un suplemento sobre los [[Skaa\|skaa]] durante el Imperio Final. Introduce rasgos únicos de skaa y agrega varias nuevas *Networks* (Redes). También incluye la campaña *"Beasts of Burden"*.
+Alloy of Law: Masks of the Past
+Un suplemento para abordar las adiciones al mundo en *[[Sombras de identidad]]* y *[[Brazales de Duelo]]*.
+Noble: The Golden Mandate
+Un suplemento sobre los [[Noble\|nobles]] durante el Imperio Final. Incluye reglas para personajes nobles e información adicional sobre las casas Mayores y Menores.[2][3] Incluye la aventura de campaña *Ladrones en la Novena Casa*.[NdT 2]
 
-## Gameplay Focus
-Compared to many other role playing games such as Dungeons and Dragons, the Mistborn Adventure Game has a light focus on rules and a strong focus on storytelling and player character development, using a semi-theatrical approach.  Items are called "Props," and there are separate combat rules for dealing with enemies that have names and enemies without names, termed "Extras" (and are much easier to plow through).  One striking gameplay mechanic is the rule that player characters will gain experience and strength more quickly if they suffer serious setbacks (and survive), even if they may also be temporarily or even permanently crippled by the experience.  This both encourages pushing the limits of a character and aids richer storytelling as characters grow and develop through their adventures.  
-As would be expected, all flavors of Scadrian play prominent roles in character creation and gameplay.
+### Material no publicado
 
-## Rule Books
+Suplemento kandra sin nombrar
+Un posible suplemento sobre los [[Kandra\|kandra]].[2]
+Libro de campaña sin nombrar de la Era 2
+Una aventura de campaña ambientada en la Era 2 que trata los efectos ecológicos negativos de la industrialización como un "gran villano".[2]
 
-### Unreleased Material
+## Ficción complementaria
 
-## Supplementary Fiction
+*[[El undécimo metal]]*
+Una historia corta sobre el entrenamiento de [[Kelsier]] con [[Gemmel]]
+*[[A House of Ashes]]*
+Un conjunto de historias cortas basadas justo antes de la [[Ascensión Final]], no escritas por Brandon.
+*[[Alomante Jak y los Pozos de Eltania]]*
+Una historia de aventuras ambientadas tipo oeste en [[Los Áridos\|los Áridos]]
 
-
-
-https://coppermind.net/wiki/Mistborn_Adventure_Game
+## Notas del traductor

@@ -1,18 +1,20 @@
-|**Alds**|
+---
+url: "https://es.coppermind.net/wiki/Alds"
+---
+|**Alds **||
 |-|-|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Residencia **|[[Piedralar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Alds** is a resident of [[Hearthstone\|Hearthstone]] on [[Roshar\|Roshar]].
+**Alds** es un residente de [[Piedralar]] en [[Roshar]].[1]
 
-## History
-Alds, along with [[Milp\|Milp]] and several other townsmen, accompanied Citylord [[Roshone\|Roshone]] and his son [[Rillir\|Rillir]] on a [[Whitespine\|whitespine]] hunt around the year 1168. The party was ambushed by several whitespines and Alds was badly wounded. Alds and Milp, who had also been injured, were left behind by the hunting party on the orders of Roshone so that they could hurry to bring the mortally injured Rillir to [[Lirin\|Lirin]] for treatment. Afterwards, more men from the townsmen returned to try to save Alds and Milp. It is unknown whether Alds survived, as the whitespines were still in the area and his wounds were severe. Lirin told his son [[Kaladin\|Kaladin]] to get some rest in case he needed help treating Alds and Milp later.
+## Historia
 
-## Trivia
-[[/wiki/The Way of Kings/Summary#Chapter 41]] is entitled, "Of Alds and Milp".
+Alds, junto con [[Milp]] y otros habitantes, acompañó al consistor [[Roshone]] y a su hijo [[Rillir]] en una cacería de [[Espinablanca\|espinablanca]] alrededor del año 1168.[1] El grupo fue emboscado por varias espinablancas y Alds resultó gravemente herido. Alds y Milp, que también habían sido heridos, fueron dejados atrás por la partida de caza por orden de Roshone para que pudieran apresurarse en llevar a Rillir, herido de muerte, a [[Lirin]] para su tratamiento. Después, más hombres del pueblo regresaron para intentar salvar a Alds y Milp. Se desconoce si Alds sobrevivió, ya que la espinablanca seguía en la zona y sus heridas eran graves. Lirin le dijo a su hijo [[Kaladin]] que descansara por si necesitaba ayuda para tratar a Alds y Milp más adelante.
 
+## Curiosidades
 
-https://coppermind.net/wiki/Alds
+- El capítulo 41 del Camino de los Reyes se titula, "De Alds y Milp".[1]

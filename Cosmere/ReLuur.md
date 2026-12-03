@@ -1,19 +1,19 @@
-|**ReLuur**|
+---
+url: "https://es.coppermind.net/wiki/ReLuur"
+---
+|**ReLuur **||
 |-|-|
-||
-|**Born**|Third Generation|
-|**Abilities**||
-|**Species**|[[Kandra\|Kandra]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Bands of Mourning\|Bands of Mourning]]*|
+|**Nacido en **|Tercera Generación|
+|**Especie **|[[Kandra]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**ReLuur** is a third generation [[Kandra\|kandra]]. He is one of the few members of his generation surviving after the [[Catacendre\|Catacendre]], and is regarded as a respected elder by his fellow kandra.
-He is an explorer and pursues knowledge of the [[Bands of Mourning\|Bands of Mourning]]. Along the way, he took many evanotypes of murals and images that depicted the Bands of Mourning, suggesting that they did in fact exist. However, when he returned to the Kandra [[Homeland\|Homeland]], he was missing one of his two [[Hemalurgy\|Hemalurgic spikes]], and as a result was not entirely sane. [[TenSoon\|TenSoon]] attempted to give ReLuur one of his spikes, but as it was another kandra's spike, he rejected it and spat it out.
-Later, he recounted seeing a "beast of the void with no eyes". It is described as being red-skinned with horns and spikes, it's eyes black. It is likely that ReLuur encountered a Malwish person, or someone in a Malwish-style mask.
-He found the [[Set\|Set]] and [[Telsin Ladrian\|Telsin Ladrian]].
-ReLuur's spike is [[Pewter\|pewter]], a metal which is not normally used as a [[Blessing\|Blessing]].
+**ReLuur** es un [[Kandra\|kandra]] de la Tercera Generación. Hay muy pocos kandras de esta generación, y muchos lo admiran.[1]
 
+Es un explorador y busca información sobre los [[Brazales de Duelo]]. Por el camino, hace muchos evanotipos de murales e imágenes que describían los Brazales de Duelo, sugiriendo que de hecho existían. Sin embargo, cuando regresó a la [[Tierra Natal kandra]], le faltaba uno de sus dos [[Hemalurgia\|clavos Hemalúrgicos]], y por ello no estaba completamente cuerdo. [[TenSoon]] intentó darle a ReLuur uno de sus clavos, pero como era de otro kandra, lo rechazó y lo escupió.
 
+Más tarde, relató haber visto una «bestia del vacío sin ojos». Se describe como de piel roja con cuernos y clavos, y ojos negros. Es probable que ReLuur se encontrara con una persona malwish, o con alguien con una máscara del mismo estilo.
 
-https://coppermind.net/wiki/ReLuur
+Encontró al [[El Grupo\|Grupo]] y a [[Telsin Ladrian]].[1]
+
+El clavo de ReLuur es de peltre, un metal que no se usa normalmente para una [[Bendición\|bendición]].[2]

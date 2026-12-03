@@ -1,17 +1,16 @@
-|**Chakath**|
+---
+url: "https://es.coppermind.net/wiki/Chakath"
+---
+|**Chakath **||
 |-|-|
-|**Dominance**|[[Western Dominance\|Western Dominance]]|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Dominio **|[[Dominio Occidental]]🐱︎|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“* I am the Lady Valette Renoux, fourth cousin to Lord Teven Renoux, who owns this mansion. My parents--Lord Hadren and Lady Fellette Renoux--live in Chakath, a city in the Western Dominance. Major export, wool.*”
-\- Vin about her false identity as Valette.[1]
+>“*Soy lady Valette Renoux, prima cuarta de lord Teven Renoux, dueño de esta mansión. Mis padres, lord Hadren y lady Fellete Renoux, viven en Chakath, una ciudad del Dominio Occidental. Su principal exportación, la lana. *”
+>\- Vin sobre su falsa identidad como Valette.[1]
 
+**Chakath** es una ciudad del [[Dominio Occidental]] del [[Imperio Final]] en [[Scadrial]].[1] Su principal exportación es la lana.
 
-**Chakath** is a city in the [[Western Dominance\|Western Dominance]] of the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]]. Its major export is wool. 
-In [[Vin\|Vin's]] assumed identity of Valette Renoux, she claims to be from Chakath. Valette's family work in trading dyes. One such dye, [[Blushdip red\|blushdip red]], is made from snails that were common in Chakath.
-
-
-
-https://coppermind.net/wiki/Chakath
+En la identidad que asume Vin, Valette Renoux, afirma ser de Chakath. La familia de Valette trabaja en el comercio de tintes. Uno de esos tintes, el [[Rojo cárdeno\|rojo cárdeno]], se fabrica con caracoles que eran comunes en Chakath.

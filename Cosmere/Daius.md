@@ -1,17 +1,17 @@
-|**Daius**|
+---
+url: "https://es.coppermind.net/wiki/Daius"
+---
+|**Daius **||
 |-|-|
-|**Profession**|Attorney|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Oficio **|Fiscal|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Daius** is an attorney in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+**Daius** es un fiscal en [[Elendel]] en [[Scadrial]].[1]
 
-## History
-Lady [[Marasi Colms\|Marasi Colms]] worked as an intern for Daius. He was the senior prosecutor of [[Miles Dagouter\|Miles Dagouter's]] trial. Daius was successful in getting Miles put to death for his crimes. He advised against Marasi attending the execution, though she decided to go anyway. Daius himself never attended executions.
-Marasi's time at her internship with Daius made her realize that she would rather work as a constable. Marasi did not like the sense of competition and the chaos of the prosecutor's office.
+## Historia
 
+Lady [[Marasi Colms]] trabajó como ayudanre para Daius. Fue el fiscal principal del juicio de [[Miles Dagouter]].[1] Daius consiguió que Miles fuera condenado a muerte por sus crímenes. Aconsejó que Marasi no asistiera a la ejecución, aunque ella decidió ir de todos modos. El propio Daius nunca asistía a las ejecuciones.
 
-
-https://coppermind.net/wiki/Daius
+El tiempo que Marasi pasó en sus prácticas con Daius le hizo darse cuenta de que prefería trabajar como fiscal.[2] A Marasi no le gustaba la sensación de competitividad y el caos de la fiscalía.

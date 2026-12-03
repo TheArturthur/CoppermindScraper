@@ -1,11 +1,11 @@
-|**Xavier**|
+---
+url: "https://es.coppermind.net/wiki/Xavier"
+---
+|**Xavier **||
 |-|-|
-|**Groups**|[[Aspect\|Aspect]]|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
+|**Grupos **|[[Aspecto\|Aspectos]]|
+|**Mundo natal **|[[Tierra (Legión)]]|
 
-**Xavier** is one of [[Stephen Leeds\|Stephen Leeds']] [[Aspect\|aspects]].
-According to Steven, he is a fairly progressive , making Steven himself about 2% Satanist. He only ever asked Steven to sacrifice imaginary chickens.
+**Xavier** is one of [[Stephen Leeds]]' aspects.[1]
 
-
-
-https://coppermind.net/wiki/Xavier
+According to Steven, he is a fairly progressive Satanist, making Steven himself about 2% Satanist. He only ever asked Steven to sacrifice imaginary chickens.

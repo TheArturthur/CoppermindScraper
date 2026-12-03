@@ -1,17 +1,17 @@
-|**Raoshem**|
+---
+url: "https://es.coppermind.net/wiki/Raoshem"
+---
+|**Raoshem **||
 |-|-|
-|**Family**|
-|**Descendants**|[[Elashe\|Elashe]]|
-|**Titles**|King of [[Elantris (city)\|Elantris]]|
-|**Aliases**|Rhashm|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Familia **||
+|**Descendientes **|[[Elashe]]|
+|**Títulos **|Rey de [[Elantris (ciudad)\|Elantris]]|
+|**Apodos **|Rhashm|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-King **Raoshem** was the first king of [[Elantris (city)\|Elantris]].
-When the [[Aonic\|Aonic]] peoples migrated to [[Arelon\|Arelon]] they found Elantris empty and abandoned. Initially it was viewed with superstition, people believed it was haunted. King **Rhashm**, who renamed himself Raoshem, strove to overcome the fears of his people and settled Elantris as the center of his kingdom. Several decades later people started being taken by the [[Shaod\|Shaod]], becoming [[Elantrian\|Elantrians]].
+**Raoshem** fue el primer rey de [[Elantris (ciudad)\|Elantris]].[1]
 
-
-
-https://coppermind.net/wiki/Raoshem
+Cuando los pueblos [[Aónico\|aónicos]] migraron a 
+[[Arelon]] encontraron Elantris vacía y abandonada. Al principio la contemplaron con superstición, pues la gente pensaba que estaba encantada. El rey **Rhashm**, quien se renombró a sí mismo **Raoshem**, se esforzó para que su gente superase sus miedos y estableció Elantris como el centro de su reino. Algunas décadas después, la [[Shaod]] empezó a tomar a la gente y a transformarla en [[Elantrino\|elantrinos]].[1]

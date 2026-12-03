@@ -1,13 +1,12 @@
-|**Placini**|
+---
+url: "https://es.coppermind.net/wiki/Placini"
+---
+|**Placini **||
 |-|-|
-|**Profession**|Author|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Autore|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Placini** is an author on [[Roshar\|Roshar]].
-[[Jasnah Kholin\|Jasnah Kholin]] asks [[Shallan Davar\|Shallan Davar]] if she has read Placini's works, as they are important for the study of the logical arts.
+**Placini** es une autore en [[Roshar]].[1][2]
 
-
-
-https://coppermind.net/wiki/Placini
+[[Jasnah Kholin]] pregunta a [[Shallan Davar]] si ha leído las obras de Placini, ya que son importantes para el estudio de las artes lógicas.[1]

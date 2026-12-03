@@ -1,24 +1,28 @@
-|**Getrue**|
+---
+url: "https://es.coppermind.net/wiki/Getrue"
+---
+|**Getrue **||
 |-|-|
-|**Profession**|Merchant|
-|**Groups**|[[Luthadel Assembly\|Luthadel Assembly]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Oficio **|Mercader|
+|**Grupo **|[[Asamblea de Luthadel]]🐱︎|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Getrue** is a [[Skaa\|skaa]] merchant and a member of the [[Luthadel Assembly\|Luthadel Assembly]] after the [[Collapse\|Collapse]] on [[Scadrial\|Scadrial]].
+**Getrue** es un mercader [[Skaa\|skaa]] y miembro de la [[Asamblea de Luthadel]] tras el [[Colapso]] en [[Scadrial]].[1]
 
-## Appearance and Personality
-Getrue has gained a lot of weight since the Collapse. Like all merchants in the Assembly, Getrue wears a very fine suit, seemingly even more refined than those worn by [[Noble\|nobles]]. He can be a pushover in the presence of stronger personalities.
+## Apariencia y personalidad
 
-## History
-Getrue has known [[Philen Frandeu\|Philen Frandeu]] since the days of the [[Final Empire\|Final Empire]], when Philen was known as "Lin"; Getrue is still prone to accidentally using that name.
-After the Collapse, [[Elend Venture\|Elend Venture]] abolished restrictions on skaa merchants. This allowed a number of skaa merchants and craftsmen, including Getrue, to suddenly become far more wealthy than had been possible during the Final Empire.
-Getrue and Philen were chosen to serve in the Luthadel Assembly as two of the eight merchant representatives. Getrue seemed to like some of [[Elend Venture\|Elend Venture's]] ideas, but he was heavily influenced by Philen's aggressive politics. The eight merchants typically voted in a bloc led by Philen, who opposed Elend and his idealistic policies. Philen believed that the merchants should no longer be considered skaa; he was highly motivated to gain a noble title and convinced the other merchants that this should be a key factor in their support of a ruler.
-Getrue joined the rest of the Assembly in deposing Elend, although he later seemed to have some second thoughts about it. He was expected to vote with Philen to crown [[Ashweather Cett\|Ashweather Cett]] as the new king, but the merchants ultimately voted for [[Ferson Penrod\|Ferson Penrod]] after he promised them more wealth and titles than Cett could offer, backed by [[Straff Venture\|Straff Venture]].
+Getrue ganó mucho peso después del Colapso.[1] Como todos los mercaderes de la Asamblea, Getrue lleva un traje muy elegante, que parece incluso más refinado que los de los [[Noble\|nobles]].[1] Puede ser alguien pusilánime en presencia de personas con carácter más fuerte.[1]
 
+## Historia
 
+Getrue conocía a [[Philen Frandeu]] desde los días del [[Imperio Final]], cuando llamaban "Lin" a Philen; Getrue sigue utilizando ese apodo accidentalmente.[1]
 
-https://coppermind.net/wiki/Getrue
+Tras el Colapso, [[Elend Venture]] abolió las restricciones de los mercaderes skaa.[2] Esto permitió que una parte de mercaderes y artesanos skaa, incluido Getrue, se volvieran repentinamente mucho más ricos de lo que habría sido posible durante el Imperio Final.[3]
+
+Getrue y Philen fueron elegidos para servir en la Asamblea de Luthadel como dos de los ocho representantes de los mercaderes. A Getrue parecían gustarle algunas de las ideas de [[Elend Venture]], pero la política agresiva de Philen lo influenciaba considerablemente.[1] Los ocho mercaderes votaban normalmente de forma unánime de acuerdo con lo que Philen dijera, por lo que se oponían a Elend y sus políticas idealistas.[1] Philen pensaba que los mercaderes no deberían ser considerados como skaa a esas alturas;[1] estaba fuertemente motivado para conseguir un título nobiliario y convenció a los otros mercaderes de que ese era el factor decisivo de su apoyo a un gobernante.[4][5]
+
+Getrue se unió al resto de la Asamblea en la decisión de destituir a Elend,[6] aunque más tarde parecía que tenía algunos remordimientos por ello.[1] Se suponía que tenía que votar con Philen para coronar a [[Ashweather Cett]] como nuevo rey,[7] pero los mercaderes terminaron votando a [[Ferson Penrod]],[7] después de que este, apoyado por [[Straff Venture]], les prometiera mayores riquezas y títulos de los que Cett podía ofrecer.[7][8]

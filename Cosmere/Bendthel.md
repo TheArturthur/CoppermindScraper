@@ -1,13 +1,12 @@
-|**Bendthel**|
+---
+url: "https://es.coppermind.net/wiki/Bendthel"
+---
+|**Bendthel **||
 |-|-|
-|**Profession**|Scholar|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Erudito|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Bendthel** is a [[Rosharan\|Rosharan]] scholar who studied the [[Dawnchant\|Dawnchant]] and collected works created in the language.
-The transcriptions from Bendthel's collected Dawnchant fill at least three codices. [[Ellista\|Ellista]] works from these codices while working on translations at the [[Jokasha Monastery\|Jokasha Monastery]]. Ardent [[Urv\|Urv]] comes to retrieve the copy from Ellista and ask her progress on deciphering the works. He thinks her reasoning might be applicable to the [[Covad Fragment\|Covad Fragment]] he is studying.
+**Bendthel** es un erudito [[Roshariano\|roshariano]] que estudió el [[Canto del alba]] y recopiló trabajos escritos en esa lengua..
 
-
-
-https://coppermind.net/wiki/Bendthel
+Las transcripciones de la colección de Bendthel de Canto del alba conforman, al menos, tres códices. [[Ellista]] hace uso de ellos mientras trabaja en las traducciones en el [[Monasterio de Jokasha]]. El fervoroso [[Urv]] va a recoger la copia de Ellista y le pregunta por su progreso descifrando la obra. Piensa que el razonamiento de la fervorosa podría ser aplicable al [[Fragmento de Covad]] que está estudiando él.[1]

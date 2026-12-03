@@ -1,14 +1,13 @@
-|**Rariv**|
+---
+url: "https://es.coppermind.net/wiki/Rariv"
+---
+|**Rariv **||
 |-|-|
-|**Profession**|Servant|
-|**Nationality**|[[Hallandren\|Hallandren]]|
-|**Homeworld**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Warbreaker\|Warbreaker]]*|
+|**Oficio **|Sirviente|
+|**Nacionalidad **|[[De Hallandren\|de Hallandren]]|
+|**Mundo natal **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
 
-**Rariv** is a servant at [[Mercystar\|Mercystar's]] palace in [[Hallandren\|Hallandren]] on [[Nalthis\|Nalthis]] circa 327.
-When [[Vasher\|Vasher]] infiltrates the palace, he encounters a group of four servants in the hallway. Vasher disables [[Taff\|Taff]] with an [[Awakening\|Awakened]] rope and throws [[Nightblood\|Nightblood]] (in his sheath) at the group. [[Lolan\|Lolan]] picks up the sword while Rariv and another servant run for help. Taff ends up dead; Rariv, Lolan, and the third surviving servant recount their version of the events to [[Lightsong\|Lightsong]] when he decides to investigate.
+**Rariv** es un sirviente en el palacio de [[Mercestrella]] en [[Hallandren]] en [[Nalthis]] hacia el año 327.[1]
 
-
-
-https://coppermind.net/wiki/Rariv
+Cuando [[Vasher]] se infiltra en el palacio, se encuentra con un grupo de cuatro sirvientes en el pasillo. Vasher incapacita a [[Taff]] con una cuerda [[Despertar\|despertada]] y lanza a [[Sangre Nocturna]] (en su funda) contra el grupo. [[Lolan]] recoge la espada mientras Rariv y otro sirviente corren en busca de ayuda.[1] Taff acaba muerto; Rariv, Lolan y el tercer sirviente superviviente cuentan su versión de los hechos a [[Sondeluz]] cuando éste decide investigar.[1]

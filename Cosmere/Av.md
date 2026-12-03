@@ -1,34 +1,31 @@
-|**Av**|
+---
+url: "https://es.coppermind.net/wiki/Av"
+---
+|**Av **||
 |-|-|
-|**Relatives**|[[Baxil\|Baxil]]|
-|**Profession**|Thief|
-|**Nationality**|[[Emuli\|Emuli]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Parientes **|[[Baxil]]|
+|**Oficio **|Ladrón|
+|**Nacionalidad **|[[De Emul\|de Emul]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Av** is an [[Emul\|Emuli]] thief on [[Roshar\|Roshar]] who is hired by [[Shalash\|Shalash]].
+**Av** es un ladrón [[Emul\|emuli]] en [[Roshar]] que es contratado por [[Shalash]].[1][2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Tiene el pelo y la piel oscuros característicos de los [[Makabaki\|makabaki]]. Es más alto que su primo [[Baxil]].[1]
 
+Av es un hombre confiado al que le molesta levemente su asustadizo y tímido primo. Lleva una gran espada en una vaina colgada al hombro. Es algo maleducado y mantiene una actitud despreocupada en situaciones estresantes.[1]
 
-## Appearance and Personality
-He has the characteristic dark skin and hair of the [[Makabaki\|Makabaki]] people. He is taller than his cousin [[Baxil\|Baxil]].
-Av is a confident man who gets mildly annoyed by his jumpy, timid cousin. He carries a large sword in a sheath slung over his shoulder. He is somewhat surly, and maintains a nonchalant attitude in stressful situations.
+## Aributos y habilidades
 
-## Attributes and Abilities
-Av is presumably a relatively skilled thief, since Shalash was willing to hire him. Their small team is able to avoid detection even in heavily guarded buildings. He likely has some experience with swordfighting.
+Av es presumiblemente un ladrón relativamente habilidoso, puesto que Shalash estaba dispuesta a contratarlo. Su pequeño equipo es capaz de evitar que lo detecten incluso en edificios vigilados. Probablemente tenga algo de experiencia en el combate con espada.[1]
 
-## History
-Av and Baxil were hired by [[Shalash\|Shalash]] to assist her in infiltrating homes and palaces with the goal of destroying artwork, particularly artwork that depicted her. They were not aware of her true identity and simply referred to her as "mistress"; they noticed that she did not seem to fit in with typical Rosharan ethnicities, and Av assumed that she was of mixed heritage. Baxil was infatuated with her, but Av simply saw her as a well-paying, if dangerous, employer.
-During the break-ins, Shalash prohibited Baxil and Av from stealing anything. Av primarily served as a lookout and a guard while Baxil assisted Shalash as she performed acts of vandalism. Av and Baxil helped Shalash break into the palace of [[Ashno\|Ashno of Sages]], who was said to be one of the richest and holiest men in Emul. The pair may have also been present during Shalash's destruction of artwork in other places, such as the [[Bronze Palace\|Bronze Palace]] in [[Azimir\|Azimir]] and [[Gavilar\|King Gavilar's]] palace in Kholinar.
-Av was knowledgeable regarding the boons and curses of the [[Nightwatcher\|Nightwatcher]]. His parents and several brothers had all visited the [[Valley\|Valley]]. Av told Baxil that the Nightwatcher did not try to trick you or twist your words, despite rumors to that effect. She simply used the [[Old Magic\|Old Magic]] to give you the boon that she felt you deserved, accompanied by a curse that could not be predicted. His family had generally regretted their visits, except his father. His father's boon had been valuable cloth that allowed the family to survive a [[Lurnip\|lurnip]] famine; his curse was viewing the world upside-down, but he was able to get used to it. Based on his family's experiences, Av did not plan to visit the Valley himself.
+## Historia
 
+Av y Baxil fueron contratados por [[Shalash]][2] para ayudarla a infiltrarse en casas y palacios con el objetivo de destruir arte, particularmente arte en el que se la representaba. No eran conscientes de su verdadera identidad y simplemente se referían a ella como «señora»; se dieron cuenta de que no parecía encajar en las típicas etnias rosharianas, y Av asumió que era mestiza. Baxil estaba embriagado por ella, pero Av simplemente la veía como una buena, si bien peligrosa, empleadora.[1]
 
+Durante las infiltraciones, Shalash prohibió a Baxil y Av robar nada. Av principalmente servía como vigía y guardia mientras Baxil ayudaba a Shalash a realizar sus actos vandálicos. Av y Baxil ayudaron a Shalash a colarse en el palacio de [[Ashno\|Ashno de Sages]], del que se decía que era uno de los hombres más ricos y píos de Emul.[1] La pareja quizá estuviera también en la destrucción de arte de Shalash en otros lugares, como el [[Palacio de Bronce]] en [[Azimir]][3] y el palacio del [[Gavilar\|rey Gavilar]] en Kholinar.[4]
 
-https://coppermind.net/wiki/Av
+Av era conocedor de los dones y maldiciones de la [[Vigilante Nocturna]]. Sus padres y varios de sus hermanos habían visitado el [[Valle]]. Av le contó a Baxil que la Vigilante Nocturna no trata de engañarte o retorcer tus palabras, a pesar de los rumores sobre ello. Ella simplemente usa la [[Antigua Magia]] para darte una bendición que sienta que mereces, acompañado de una maldición que no puede predecirse. Su familia generalmente se arrepintieron de sus visitas, excepto su padre. La bendición de su padre fueron telas valiosas que permitieron a la familia sobrevivir a la hambruna de [[Lurnip\|lurnip]]; su maldición fue ver el mundo del revés, pero fue capaz de acostumbrarse. Basándose en las experiencias de su familia, Av no planeaba ver el Valle el mismo.[1]

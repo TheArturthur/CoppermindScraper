@@ -1,13 +1,14 @@
-|**Ausdenec**|
+---
+url: "https://es.coppermind.net/wiki/Ausdenec"
+aliases:
+  - "Miedo y Ferocidad"
+---
+|**Ausdenec **||
 |-|-|
-|**Profession**|Author|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Oficio **|Autor|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Ausdenec** is a novelist on [[Scadrial\|Scadrial]] who wrote ***Fear & Ferociousness***.
-[[Calour Publications\|Calour Publications]] advertised in *[[The House Record\|The House Record]]* looking to buy novels which were similar to Ausdenec and [[Dechane\|Dechane's]] works.
+**Ausdenec** es un novelista de [[Scadrial]] que escribió ***Miedo y Ferocidad***.[1]
 
-
-
-https://coppermind.net/wiki/Ausdenec
+[[Ediciones Calour]] se anunciaba en *[[El Archivo Local]]* buscando comprar novelas que fueran similares a las obras de Ausdenec y [[Dechane]].[1]

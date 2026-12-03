@@ -1,16 +1,17 @@
-|**Erlac**|
+---
+url: "https://es.coppermind.net/wiki/Erlac"
+---
+|**Erlac **||
 |-|-|
-|**Dominance**|[[Eastern Dominance\|Eastern Dominance]]|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Dominio **|[[Dominio Occidental]]🐱︎|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Erlac** is a city in the [[Eastern Dominance\|Eastern Dominance]] in the [[Final Empire\|Final Empire]]. Erlac is located southeast of the [[Black Lake\|Black Lake]] and the [[Ashmount\|Ashmount]] Faleast, and northwest of [[Urbene\|Urbene]].
-It at least existed in the year 1021 [[Final Empire\|FE]], shortly prior to the [[Collapse\|Collapse]].
+**Erlac** es una ciudad del [[Dominio Occidental]] en el [[Imperio Final]].[1] Erlac se encuentra al sureste del [[Lago Negro]] y del [[Monte de Ceniza]] Faleast, y al noroeste de [[Urbene]].[1]
 
-## Trivia
-On the original version of the Final Empire map in the 10th Anniversary Mistborn release, [[Suisna\|Suisna]] was located at Erlac's current location. Erlac is named after , who noted a mistake to Isaac Stewart that Suisna had to be located in the Central Dominance, not the Eastern Dominance. Isaac changed this in a reprint of the map, and now the city in the Eastern Dominance is named Erlac in Eric's honor.
+Al menos existía en el año 1021 [[Imperio Final\|IF]], poco antes del [[Colapso]].[1][2]
 
+## Curiosidades
 
-
-https://coppermind.net/wiki/Erlac
+En la versión original del mapa del Imperio Final en la edición 10º Aniversario de Nacidos de la bruma, [[Suisna]] estaba situada en la ubicación actual de Erlac.[2] Erlac lleva el nombre de Eric Lake, que señaló el error a Isaac Stewart de que Suisna debía estar situada en el Dominio Central, no en el Occidental.[3] Isaac cambió esto en una reimpresión del mapa, y ahora la ciudad del Dominio Occidental se llama Erlac en honor a Eric.[1]

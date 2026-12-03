@@ -1,16 +1,15 @@
-|**Puños de Fuego**|
+---
+url: "https://es.coppermind.net/wiki/Puños_de_Fuego"
+---
+|**Puños de Fuego **||
 |-|-|
-|**Died**|Killed by the [[Reckoners\|Reckoners]]|
-|**Abilities**|[[Epic\|Epic]]|
-|**Residence**||
-|**Homeworld**|[[Earth (Reckoners)\|Earth (Reckoners)]]|
-|**Introduced In**|*[[The Reckoners\|The Reckoners]]*|
+|**Fallecido **|Killed by the [[Reckoners]]|
+|**Capacidades **|[[Épico]]|
+|**Residencia **|Hermosillo|
+|**Mundo natal **|[[Tierra (Reckoners)]]|
 
-For a different Epic used in a squad against Larcener, see [[Fuego\|Fuego]].
-**Puños de Fuego** (Spanish for **Fists of Fire**) is an [[Epic\|Epic]] based in Hermosillo, Mexico.
-He has super strength and can lift practically anything, even things that ought to break apart as he does so. He has enhanced endurance and thick elephant-like skin, but is not a [[High Epic\|High Epic]]. He is killed in a hit by the [[Reckoners\|Reckoners]]; though he avoids [[Sam (Reckoner)\|Sam]], somehow figures out where their operations station is, and breaks it open by throwing a tank through the wall, he is killed by [[Valentine\|Val]], who gets in the tank and shoots him with its main gun. Sam later finds his arm seven streets away.
-This encounter seems to have gained some notoriety among Reckoners, as [[David\|David]] immediately asks Val if she was in the job in Hermosillo after learning she had been stationed in Mexico.
+**Puños de Fuego** (Spanish for **Fists of Fire**) is an Epic based in Hermosillo, Mexico.[1]
 
+He has super strength and can lift practically anything, even things that ought to break apart as he does so. He has enhanced endurance and thick elephant-like skin, but is not a High Epic. He is killed in a hit by the [[Reckoners]]; though he avoids [[Sam (Reckoner)\|Sam]], somehow figures out where their operations station is, and breaks it open by throwing a tank through the wall, he is killed by [[Valentine\|Val]], who gets in the tank and shoots him with its main gun. Sam later finds his arm seven streets away.[1]
 
-
-https://coppermind.net/wiki/Pu%C3%B1os_de_Fuego
+This encounter seems to have gained some notoriety among Reckoners, as [[David]] immediately asks Val if she was in the job in Hermosillo after learning she had been stationed in Mexico.[1]

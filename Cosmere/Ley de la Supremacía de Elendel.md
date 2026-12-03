@@ -1,40 +1,31 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Ley de la Supremacía de Elendel**|
+---
+url: "https://es.coppermind.net/wiki/Ley_de_la_Supremacía_de_Elendel"
+---
+|**Ley de la Supremacía de Elendel **||
 |-|-|
-|**Tipo**|Ley|
-|**Era**|Post-Catacendro|
-|**Mundo de origen**|[[Scadrial\|Scadrial]]|
-|**Universo de origen**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Ley|
+|**Era **|Post-Catacendro|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido\|El metal perdido]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+La **Ley de la Supremacía de Elendel** fue una ley promulgada por el senado de [[Elendel]] en el año 348 [[Catacendro\|PC]] que convertía al gobernador de Elendel en la autoridad suprema sobre todas las demás ciudades de la [[Cuenca de Elendel]] y [[Los Áridos]].[1]
 
-La **Ley de la Supremacía de Elendel** fue una ley aprobada por el Senado de [[Elendel\|Elendel]] en el año 348 [[Catacendro\|PC]], que colocaba al gobierno de Elendel como la autoridad suprema sobre todas las otras ciudades de la Cuenca y de los Áridos, bajo la idea de que ayudaría a conseguir una mayor unidad de la Cuenca tras el descubrimiento de los [[Scadriano del sur\|scadrianos del sur]] y la tensión en la nueva relación con ellos. Se opusieron a ella las ciudades exteriores y [[Waxillium Ladrian\|Waxillium Ladrian]], que creían en la representación antes que la supremacía. 
-En vista de la formación del [[Consorcio Malwish\|Consorcio Malwish]], Wax temió que muchos políticos vieran la Ley de la Supremacía de Elendel como una medida necesaria, creyendo en la necesidad de tener un líder de la Cuenca fuerte y experimentado antes de que la guerra con el Consorcio Malwish llegara, algo que muchos veían como inevitable.
-La ley fue supuestamente abolida cuando se creó una nueva asamblea nacional para todas las ciudades de la [[Cuenca de Elendel\|Cuenca de Elendel]] alrededor del año 350 [[Catacendro\|PC]].
+## Historia
 
-## Notas
+### Antecedentes
 
-Este artículo es muy corto. Por favor, ayuda a The Coppermind .
-|**[[Nacidos de la bruma Era 2\|Nacidos de la bruma Era 2]]**|
-|-|-|
-|**Personajes**|[[Waxillium Ladrian\|Waxillium Ladrian]] · [[Wayne\|Wayne]] · [[Marasi Colms\|Marasi Colms]] · [[Steris Harms\|Steris Harms]] · [[MeLaan\|MeLaan]] · [[Miles Dagouter\|Miles Dagouter]] · [[Ranette\|Ranette]] · [[Edwarn Ladrian\|Edwarn Ladrian]] · [[Paalm\|Sangradora]] · [[Claude Aradel\|Claude Aradel]] · [[Telsin Ladrian\|Telsin Ladrian]]|
-|**Lugares**|[[Elendel\|Elendel]] · [[Cuenca de Elendel\|Cuenca de Elendel]] · [[Los %C3%81ridos\|Los Áridos]] · [[Nueva Seran\|Nueva Seran]] · [[Bilming\|Bilming]] · [[Consorcio Malwish\|Consorcio Malwish]]|
-|**Cultura**|[[Iglesia del Superviviente\|Supervivencialismo]] · [[El Camino\|El Camino]] · [[Lasquismo\|Lasquismo]] · [[Trell (trellismo)\|Trellismo]]|
-|**Organizaciones**|[[El Grupo\|El Grupo]] · [[Desvanecedores\|Desvanecedores]] · [[Sangre Espectral\|Sangre Espectral]]|
-|**Periódicos**|[[El Diario de Elendel\|El Diario de Elendel]] · [[El Archivo Local\|El Archivo Local]] · [[El Nuevo Ascendiente\|El Nuevo Ascendiente]]|
-|**Otros**|[[Alto Imperial\|Alto Imperial]] · [[Acuerdo Alom%C3%A1ntico del 94\|El Acuerdo Alomántico del 94]]|
+Los defensores de la propuesta legislativa esperaban que la designación de un único líder para la Cuenca redundase en una mayor cohesión regional y un posicionamiento más firme en las relaciones con los [[Scadrianos del sur\|scadrianos del sur]]. Con todo, las ciudades exteriores manifestaron su desacuerdo, argumentando que la privación del derecho al voto en las elecciones para gobernador de Elendel vulneraba sus derechos políticos.[1]
 
-|**[[Nacidos de la bruma (saga)\|Nacidos de la bruma]] ([[Scadrial\|Scadrial]])**|
-|-|-|
-|**Libros [[/wiki/Nacidos de la bruma#Era 1]]**|[[El Imperio Final (libro)\| El Imperio Final]] · [[El Pozo de la Ascensi%C3%B3n (libro)\| El Pozo de la Ascensión]] · [[El H%C3%A9roe de las Eras\|El Héroe de las Eras]] |
-|**Libros [[/wiki/Nacidos de la bruma#Era 2]]**|[[Aleaci%C3%B3n de ley\|Aleación de ley]] · [[Sombras de identidad\|Sombras de identidad]] · [[Brazales de Duelo (libro)\| Brazales de Duelo]] · [[El metal perdido\|El metal perdido]]  |
-|**[[Esquirla\|Esquirlas]]**|[[Conservaci%C3%B3n\|Conservación]] · [[Ruina\|Ruina]] · [[Armon%C3%ADa\|Armonía]]|
-|**Historia**|[[Scadrial cl%C3%A1sico\|Scadrial clásico]] · [[El Imperio Final (in-world)\| El Imperio Final]] · [[Catacendro\|Catacendro]] · [[Elendel\|Elendel]] · [[Scadriano del sur\|Scadriano del sur]]|
-|**Magia**|[[Artes met%C3%A1licas\|Artes metálicas]] ([[Alomancia\|Alomancia]], [[Feruquimia\|Feruquimia]], [[Hemalurgia\|Hemalurgia]]) · [[Nacido del metal\|Nacido del metal]] · [[/wiki/Alomancia#Nacido de la bruma]] · [[Brumoso\|Brumoso]] · [[Sabio\|Sabio]] · [[Ferrin\|Ferrin]] · [[Nacidoble\|Nacidoble]] · [[Composici%C3%B3n\|Composición]] · [[Atium\|Atium]] · [[Lerasium\|Lerasium]] · [[Armonium\|Armonium]] · [[Trellium\|Trellium]]|
-|**Multimedia**|[[Mistborn Adventure Game\|Mistborn Adventure Game‎‎]] · Mistborn: Birthright · [[Pel%C3%ADcula de Nacidos de la bruma\|Película de Nacidos de la bruma]] · Mistborn: House War|
+### Procedimientos legislativos
 
+El Senado debatió el proyecto de ley durante varios días antes de proceder a su votación. Los alcaldes de las ciudades exteriores, quienes cuentan con asientos reservados para observar los procedimientos del senado, boicotearon en su totalidad el debate. El almirante [[Jonnes]], embajador [[Malwish\|malwish]], asistió al debate y se le asignó uno de los asientos reservados para los alcaldes.[1] La vicegobernadora [[Adawathwyn]] abrió el debate y argumentó a favor del proyecto de ley, alegando que los scadrianos del sur pronto entrarían en guerra con la Cuenca y que ésta necesitaría estar unida tras un líder fuerte cuando eso ocurriera. El Senado entró en receso poco después del discurso de la vicegobernadora y el almirante Jonnes no regresó cuando se reanudó la sesión del día.[2]
 
+[[Waxillium Ladrian]], un opositor al proyecto de ley, negoció ser el último senador en hablar sobre el proyecto, con la esperanza de que hablar justo antes de la votación le daría la mejor oportunidad de persuadir a los senadores que aún no se habían decidido. En su discurso, advirtió de que la aprobación de la ley probablemente provocaría una guerra civil en la Cuenca y presentó cartas de sesenta políticos de las ciudades exteriores que esperaban encontrar un compromiso para evitar dicho conflicto. En lugar de elevar al gobernador de Elendel, Wax propuso crear una asamblea nacional que incluyese representación de las ciudades exteriores y que esa asamblea eligiese al dirigente supremo de la Cuenca.[1]
 
-https://es.coppermind.net/wiki/Ley_de_la_Supremac%C3%ADa_de_Elendel
+Cuando el senador de los estibadores, [[Dupon Melstrom]], interrumpió a Wax para argumentar que las ciudades exteriores debían ser tratadas como subordinadas a Elendel, Wax leyó una carta que demostraba que las Casas [[Casa Hasting\|Hasting]] y [[Casa Erikell\|Erikell]] habían pagado a Melstrom para que apoyase el proyecto de ley. Wax propuso entonces que se celebrasen vistas de investigación sobre el asunto y que se pospusiese la votación del proyecto hasta que finalizasen las vistas. En su lugar, el gobernador [[Varlance]] propuso celebrar las audiencias después de la votación, pero exigiendo a Melstrom, así como a los senadores Hastings y Erikell, que no participasen en la votación, a lo que el Senado accedió. Tras una última súplica de Wax para que se rechazase el proyecto, el Senado procedió a la votación y aprobó el proyecto por 122 votos a favor y 118 en contra, con el voto a favor de varios senadores a los que Wax había esperado persuadir.[1]
+
+### Tras la aprobación
+
+Poco después de la aprobación del proyecto de ley, Elendel recibió la noticia de que los scadrianos del sur se habían unido en el [[Consorcio Malwish]], lo que [[Steris Harms]] temía que hiciese que más senadores considerasen necesario el proyecto de ley.[3]
+
+Se presume que la ley fue derogada como parte de la creación de una nueva asamblea nacional para todas las ciudades de la [[Cuenca de Elendel]] en algún momento alrededor de 350 [[Catacendro\|PC]].[4]

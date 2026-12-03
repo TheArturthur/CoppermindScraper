@@ -1,13 +1,12 @@
-|**Winter**|
+---
+url: "https://es.coppermind.net/wiki/Winter"
+---
+|**Winter **||
 |-|-|
-|**Profession**|[[National Assembly Leader\|NAL]]|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Evershore\|Evershore]]*|
+|**Oficio **|[[Líder de la Asamblea Nacional\|LAN]]|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-**Winter** is a [[National Assembly Leader\|National Assembly Leader]].
-After multiple members of the National Assembly are blown up by the [[Superiority\|Superiority]], Winter attempts to contact [[Jorgen Weight\|Jorgen Weight]] via radio. However, Jorgen commands [[Ashwin\|Ashwin]] to blow her off by using Section 57 of the [[Defiant Defense Force\|DDF]] Communications Policy, which gives the DDF three days to respond to her.
+**Winter** es una de los [[Líderes de la Asamblea Nacional]].[1]
 
-
-
-https://coppermind.net/wiki/Winter
+Después de que varios miembros de la Asamblea Nacional sean eliminados por la [[Supremacía]], Winter intenta ponerse en contacto con [[Jorgen Weight]] por radio. Sin embargo, Jorgen ordena a [[Ashwin]] que la ignore utilizando la Sección 57 de la  Política de Comunicaciones de la [[Fuerza de Defensa Desafiante\|FDD]], que da a la FDD tres días para responderle.[1]

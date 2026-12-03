@@ -1,15 +1,16 @@
-|**Talak**|
+---
+url: "https://es.coppermind.net/wiki/Talak"
+---
+|**Talak **||
 |-|-|
-|**Profession**|Servant|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Sirviente|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-**Talak** was a [[Veden\|Veden]] man, who served [[Liss\|Liss]], the Weeper, an assassin on [[Roshar\|Roshar]].
-Talak had a brutish look to him, and although he was a Veden, he had a speckle of red on his beard, hinting at [[Unkalaki\|Unkalaki]] heritage.
-Talak replaced [[Szeth\|Szeth]] as Liss's servant; Liss had found Szeth creepy. Talak guarded the door when [[Jasnah Kholin\|Jasnah Kholin]] met with Liss about the surveillance and the potential assassination of Queen [[Aesudan Kholin\|Aesudan Kholin]], Jasnah's sister-in-law.
+**Talak** era un hombre [[Veden]], que sirvió a [[Liss]], Doliente, una asesina de [[Roshar]].[1]
 
+Talak tenía un aspecto tosco y, aunque era un veden, tenía una mancha roja en la barba, lo que indicaba su herencia [[Unkalaki\|unkalaki]].[1]
 
-
-https://coppermind.net/wiki/Talak
+Talak sustituyó a [[Szeth]] como sirviente de Liss; Liss había encontrado a Szeth espeluznante.[1] Talak custodiaba la puerta cuando [[Jasnah Kholin]] se reunió con Liss para hablar de la vigilancia y el posible asesinato de la reina [[Aesudan Kholin]], cuñada de Jasnah.

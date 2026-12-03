@@ -1,16 +1,15 @@
-|**Reral Makoram**|
+---
+url: "https://es.coppermind.net/wiki/Reral_Makoram"
+---
+|**Reral Makoram **||
 |-|-|
-|**Profession**|Soldier, likely officer|
-|**Groups**|Sadeas army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Soldado, probablemente oficial|
+|**Grupo **|Ejército de Sadeas|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Reral Makoram** is a [[Lighteyed\|lighteyed]] member of the sixth battalion in Sadeas's army on the [[Shattered Plains\|Shattered Plains]], likely its commanding officer.
+**Reral Makoram** es un [[Ojos claros\|ojos claros]] miembro del sexto batallón del ejército de Sadeas en las [[Llanuras Quebradas]], probablemente su oficial al mando.[1]
 
-## History
-[[Adolin Kholin\|Adolin Kholin]] was to meet with Reral, but was sidetracked when he protected a prostitute from being beaten by one of Sadeas's officers. Adolin abandoned his meeting with Reral in order to escort the prostitute home. Instead, he gave [[Kaladin\|Kaladin]] an [[Spheres\|emerald chip]] to tell Reral that he could no longer make the meeting and will reschedule for another time. Kaladin never delivered the message because he felt that Adolin was talking down to him.
+## Historia
 
-
-
-https://coppermind.net/wiki/Reral_Makoram
+[[Adolin Kholin]] iba a reunirse con Reral, pero se despistó cuando protegió a una prostituta de ser golpeada por uno de los oficiales de Sadeas.[1] Adolin renunció a su encuentro con Reral para acompañar a la prostituta a casa. En cambio, le dio a [[Kaladin]] un [[Esferas\|chip de esmeralda]] para que le dijese a Reral que ya no podía asistir a la reunión y que la reprogramaría para otro momento. Kaladin nunca entregó el mensaje porque sentía que Adolin le hablaba con desprecio.

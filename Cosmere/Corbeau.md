@@ -1,30 +1,26 @@
-|**Corbeau**|
+---
+url: "https://es.coppermind.net/wiki/Corbeau"
+---
+|**Corbeau **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Corbeau** is a rural settlement in the eastern [[Elendel Basin\|Elendel Basin]] on [[Scadrial\|Scadrial]].
+**Corbeau** es un asentamiento rural al este de la [[Cuenca de Elendel]] en [[Scadrial]].[1][2][fn 1]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 Landmarks. [[#Landmarks]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Está situada en el límite oriental de la Cuenca. Se encuentra al norte del [[Río Puerta de Hierro\|río Puerta de Hierro]] en un pequeño afluente.[1]
 
+## Puntos de referencia
 
-## Geography
-It is located at the eastern edge of the Basin. It lies north of the [[Irongate River\|Irongate River]] on a small tributary.
+El rasgo más destacable de Corbeau es una presa cercana que crea un embalse cerca del pie de la [[Cordillera de Faleast]]. El embalse provee el agua que riega una de las regiones con mayor producción de grano de la Cuenca.[2]
 
-## Landmarks
-The most notable feature of Corbeau is a nearby dam that creates a large reservoir near the foot of the [[Faleast Range\|Faleast Range]]. The reservoir provides water that irrigates one of the Basin's largest grain-producing regions.
+## Historia
 
-## History
-In 342 [[Catacendre\|PC]], the dam in Corbeau was destroyed by a saboteur. This caused dozens of deaths and extensive flooding in the region, such that commodities markets predicted a spike in future grain costs due to the harvest being cut in half. The panic over the impending shortage of grain caused all food to suddenly increase in price, despite the fact that there were reserves that could be released. This added to the turmoil in Elendel, which was already reeling from a labor strike and the murder of [[Winsting Innate\|Winsting Innate]].
-Governor [[Replar Innate\|Replar Innate's]] promise to send aid to the region, supported by the [[Argien-Ohr Financial Circle\|Argien-Ohr Financial Circle]] and Lord [[Chapmot Heviers\|Chapmot Heviers]], was not well-received by the people that were suffering in Elendel.
-Working on a hunch, [[Marasi Colms\|Marasi Colms]] investigated the dam breaking incident. She and [[MeLaan\|MeLaan]] concluded that a local farmer named [[Johnst\|Johnst]] who had been tried and executed for sabotaging the dam was actually [[Bleeder\|Bleeder]].
+En 342 [[Catacendro\|PC]], la presa de Corbeau fue destruida por un saboteador.[3] Esto causó docenas de muertes[3] y una extensa inundación de la región, hasta el punto de que los mercados de materias primas predijeron un repunte del futuro precio del grano debido a que la cosecha se reduciría a la mitad.[2] El pánico por la inminente escasez de trigo provocó que toda la comida subiera repentinamente de precio, a pesar del hecho de que existían reservas que podían usarse.[4] Esto sumó al tumulto de Elendel, que ya se agitaba por una huelga laboral y el asesinato de [[Winsting Innate]].[5]
 
+La promesa del gobernador [[Replar Innate]] de enviar ayuda a la región, apoyada por el [[Círculo Financiero Argien-Ohr]] y lord [[Chapmot Heviers]],[2] no fue bien recibida por la gente que sufría en Elendel.[4]
 
-
-https://coppermind.net/wiki/Corbeau
+Siguiendo una corazonada, [[Marasi Colms]] investigó el incidente de la rotura de la presa.[5] Ella y [[MeLaan]] concluyeron que un granjero local llamado [[Johnst]], que había sido juzgado y ejecutado por sabotear la presa, era en realidad [[Sangradora]].[3]

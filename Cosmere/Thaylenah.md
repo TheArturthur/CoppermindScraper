@@ -1,172 +1,197 @@
-|**Thaylenah**|
+---
+url: "https://es.coppermind.net/wiki/Thaylenah"
+aliases:
+  - "Alta Guardia (Roshar)"
+  - "De Thaylenah"
+  - "Thayleño"
+---
+|**Thaylenah **||
 |-|-|
-||
-|**Ethnicity**|Thaylen|
-|**Capital**|[[Thaylen City\|Thaylen City]]|
-|**Ruled by**|[[Fen Rnamdi\|Fen Rnamdi]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Thaylenah_locator.png]]||
+|**Etnia **|Thayleño|
+|**Capital **|[[Ciudad Thaylen]]|
+|**Gobernado por **|[[Fen Rnamdi]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*We are going to need to administrate trade through the Oathgates. I wonder, who has excellent expertise in shipping, caravans, and trade in general…?*”
-\-Navani on Thaylenah[1]
+>“*We are going to need to administrate trade through the Oathgates. I wonder, who has excellent expertise in shipping, caravans, and trade in general…? *”
+>\- Navani sobre Thaylenah[1]
 
+**Thaylenah** es un reino en una isla al sur de [[Roshar]], con la capital en [[Ciudad Thaylen]]. La gente de Thaylenah se llaman thayleños/as y su lenguaje es el thayleño.[2]
 
-**Thaylenah** is an island kingdom in the South of [[Roshar\|Roshar]], with its capital in [[Thaylen City\|Thaylen City]]. The people and language of Thaylenah are called the Thaylen.
+## Geografía
 
-## Contents
+  Thaylenah en el mapa del mundo
+Thaylena se compone de un trio de islas, así como unas cuantos islotes, en el sureste de Roshar, en el océano conocido como [[Profundidades Meridionales]]. Todo junto cubren más o menos 414,000 km2, situando Thaylenah en la mitad de los estados de Roshar en cuanto a area.[3]
 
-1 Geography. [[#Geography]] 
+La más grande de las tres islas es varias veces mayor que las otras dos, y parece ser el centro de población del país. Es mayoritáriamente montañosa, con una alta cordillera alzándose en medio.[4] Las montañas llegan a la costa, con acantilados imponentes formando la costa del norte. El clima es frío, aunque los locales lo encuentran agradablemente fresco.[5]
 
-1. [[#Settlements]] 
+Al norte, Thaylenah está separado de las [[Tierras Heladas]] por los [[Estrechos de Ceño Largo]]. El país más cercano es la ciudad-estado de [[Kharbranth]] al norte y las [[Criptas Huecas]] al este.[4] En Thaylenah mismo, solo hay dos grandes ciudades que se conozcan -- la capital, [[Ciudad Thaylen\|Thaylen]], en un gran [[Lait\|lait]] en la costa noreste, y [[Ciudad Klna\|Klna]], un centro de construcción naval más al este.[6] La ciudad portuaria de [[Amydlatn]] puede que también pertenezca a Thaylenah, pero no está claro.[5]
 
+En [[Shadesmar]], la mayor isla de Thaylenah se manifiesta como un enorme lago conocido localmente como [[Mar de Thaylen]], al sur del [[Mar de las Luces Perdidas]]. Las orillas del Mar de Thaylen estan inocupadas, con el asentamiento de [[Spren\|spren]] más cercano siendo [[Salumon]] al pie de las montañas más al este.[7]
 
-2 History. [[#History]] 
-3 Politics. [[#Politics]] 
+### Asentamientos
 
-3. [[#Government]] 
-3. [[#Military and Fabrials]] 
-3. [[#Banking]] 
+- [[Ciudad Thaylen]]
 
+- [[Klna]]
 
-4 Culture. [[#Culture]] 
+- [[Amydlatn]]
 
-4. [[#People]] 
-4. [[#Clothes and accessories]] 
-4. [[#Language]] 
+## Historia
 
-4. [[#Terms]] 
-4. [[#Writing]] 
+Durante las [[Épocas Heráldicas]], las islas que ahora componen Thaylenah eran parte del Reino de [[Thalath]].[8] La capital actual, Ciudad Thaylen, era probablemente también la capital de Thalath, ya que posee la [[Puerta Jurada]] del estado.[9] No está claro cuando el país se separó; sin embargo, Taylenah misma tiene alrededor de cuatro mil años de edad, de acuerdo con la tradición local.[10]
 
+En la [[Era de la Soledad]], Thaylenah se convirtió en un titán del comercio, con sus barcos y caravanas llevando productos alrededor del mundo.[11] El país era mayoritariamente pacífico, sin conflictos o guerras en las úlimas generaciones.[12] En las últimas décadas, [[Fen Rnamdi]] fue elegida como reina.[10]
 
-4. [[#Religion]] 
-4. [[#Trade]] 
-4. [[#Food]] 
-4. [[#Science]] 
+Esta era de prósperidad terminó con la llegada de la [[Verdadera Desolación]]. La [[Tormenta eterna\|tormenta eterna]] provocó daños descomunales a la economía del país ya que Ciudad Thaylen fue asolada, primero por la tormenta misma, y luego por los [[Parshmenio\|parshmenios]] locales robando los barcos y machándose.[10] Sin otra opción, los thayleños se aliaron con [[Urithiru]], permaneciendo incluso cuando la alianza con los otros paises se rompió.[13]
 
+Más recientemente, el país fue la ubicación de uno de los mayores combates de la [[Verdadera Desolación]], la [[Batalla de la Explanada Thayleña]].[14]
 
-5 Notable Thaylen. [[#Notable Thaylen]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+Thaylenah fue aparentemente un objetivo de [[Odium]] en los días previos a la [[Noche de las Penas]], con el envío de una gran armada a Thaylenah.[15] Sin embargo, como descubrió [[Jasnah]], se trataba de una treta para que la coalición desviara fuerzas.[16] Tras descubrirse esto, el propio Odium apareció[17] y debatió con Jasnah y la reina Fen[18][19][20], lo que provocó la derrota de Jasnah y que la reina Fen cediera Thaylenah a Odium sin necesidad de invasión.[21]
 
+## Política
 
-## Geography
-  Thaylenah on the world map
-Thaylenah encompasses a trio of islands, as well as a small number of islets, in the South-East of Roshar, on the ocean known as the [[Southern Depths\|Southern Depths]]. Together, they cover roughly 414,000 km, putting Thaylenah in the middle of all Rosharan states, area-wise.
-The largest of the three islands is several times bigger than the other two, and appears to be the country's population center. It's mostly mountainous, with a tall range rising in the middle. The mountains reach all the way to the shore, with towering cliffs making up the northern coast. The climate is cold and frigid, although the locals find it pleasantly chill.
-To the north, Thaylenah is separated from the [[Frostlands\|Frostlands]] by the [[Longbrow's Straits\|Longbrow's Straits]]. The nearest countries to it are the city-states of [[Kharbranth\|Kharbranth]] to the north and [[Shallow Crypts\|Shallow Crypts]] to the east. Within Thaylenah itself, there are only two known major cities -- the capital, [[Thaylen City\|Thaylen]], in a large [[Lait\|lait]] on the northwestern coast, and [[Klna City\|Klna]], a shipbuilding center further east. The port city of [[Amydlatn\|Amydlatn]] may belong to Thaylenah, although this is uncertain.
-In [[Shadesmar\|Shadesmar]], Thaylenah's largest island manifests as a vast lake known locally as the [[Thaylen Sea\|Thaylen Sea]], south of the [[Sea of Lost Lights\|Sea of Lost Lights]]. The shores of Thaylen Sea are unoccupied, with the nearest [[Spren\|spren]] settlement being [[Salumon\|Salumon]] in the foothills of the mountains to the east.
+>“*Queen Fen is not an absolute authority. (...) The councils of merchants and naval officers pick the new monarch, after all. *”
+>\- Dalinar[22]
 
-### Settlements
-[[Thaylen City\|Thaylen City]]
-[[Klna\|Klna]]
-[[Amydlatn\|Amydlatn]]
-## History
-During the [[Heraldic Epochs\|Heraldic Epochs]], the islands that now compose Thaylenah were part of the Kingdom of [[Thalath\|Thalath]]. The current capital, Thaylen City, was likely also the capital of Thalath, as it possesses that state's [[Oathgate\|Oathgate]]. It's unclear when the country broke apart; however, Thaylenah itself is about four thousand years old, according to the local tradition.
-In the [[Era of Solitude\|Era of Solitude]], Thaylenah became a titan of commerce, with their ships and caravans trading goods around the world. The country was largely peaceful, with no conflict or war within the past generation. In the last few decades, [[Fen Rnamdi\|Fen Rnamdi]] was elected Queen.
-This age of prosperity ended with the coming of the [[True Desolation\|True Desolation]]. The [[Everstorm\|Everstorm]] dealt massive damage to the country's economy as Thaylen City was devastated, first by the storm itself, and then by the local [[Parshmen\|Parshmen]] stealing the ships and leaving. Having no other choice, the Thaylen allied with [[Urithiru\|Urithiru]], remaining even after the alliance with other countries broke up.
-Most recently, the country was the site of one of the [[True Desolation\|True Desolation's]] first major engagements, the [[Battle of Thaylen Field\|Battle of Thaylen Field]].
-Thaylenah was seemingly a target for [[Odium\|Odium]] in the leadup to the [[Night of Sorrows\|Night of Sorrows]], with a hefty navy seemingly having been sent to Thaylenah City. However, as discovered by [[Jasnah\|Jasnah]], it was a ruse to get the Coalition to divert forces. After this was discovered, Odium himself appeared and debated Jasnah and [[Queen Fen\|Queen Fen]], resulting in Jasnah's loss and Queen Fen signing Thaylenah to Odium without the need for an invasion.
+### Gobierno
 
-## Politics
->“*Queen Fen is not an absolute authority. (...) The councils of merchants and naval officers pick the new monarch, after all.*”
-\-Dalinar[22]
+Thaylenah es una moraquía electiva. Después de la muerte de un rey o reina, una asamblea de mercaderes y oficiales navales de alto rango eligen el nuevo monarca, siendo el actual la reina [[Fen Rnamdi]].[22] Se supone que el monarca representa los gremios de Thaylenah.[23]
 
+Mientras que el reino sigue la división [[Vorin\|vorin]] entre [[Ojos claros\|ojos claros]] y [[Ojos oscuros\|ojos oscuros]], no parece que haya una casta noble formalizada análoga a los [[Altos príncipes\|altos príncipes]] y altos señores [[Alezkar\|alezi]] o [[Jah Keved\|veden]]. En vez de [[Nahn\|nahns]] y [[Dahn\|dahns]], los thaylen usan su propio sistema de rangos.[24] A pesar de eso, el monarca thayleño se atribuye el primer dahn.[25]
 
-### Government
-Thaylenah is an elective monarchy. Following the death of a king or queen, an assembly of merchant councils and high-ranking naval officers elects the new ruler, with the current one being queen [[Fen Rnamdi\|Fen Rnamdi]]. The selected monarch has authority over the decisions and direction of the nation, but they’re generally thought of as the representative of the merchant guilds, rather than as an absolute ruler.
-While the kingdom follows the [[Vorin\|Vorin]] division between [[Lighteyes\|lighteyes]] and [[Darkeyes\|darkeyes]], there doesn't appear to exist a formalized noble caste analogous to [[Alethi\|Alethi]] or [[Veden\|Veden]] [[Highprince\|highprinces]] and highlords. Rather than [[Nahn\|nahns]] and [[Dahn\|dahns]], the Thaylen utilize their own system of ranks. The Thaylen monarch, however, still claims the first dahn. Whioe Thaylenah is smaller than its northern neighbors, the nation’s impact on Roshar is much larger.
+### Milicia y fabriales
 
-### Military and Fabrials
-Thaylenah appears to have little in the way of a land army, but they do have a long-standing naval tradition famous the world over. Thaylen officers are trained in naval tactics and strategy to a far greater extent than their counterparts elsewhere, and their country boasts a large fleet. Unfortunately, many of their ships have been stolen by former [[Parshmen\|Parshmen]] following the first [[Everstorm\|Everstorm]], crippling their capabilities in this regard.
-The kingdom holds five [[Shardblade\|Shardblades]] and three suits of [[Shardplate\|Plate]], each owned by a different house. The ones who hold the kingdom's Shards are referred to as **highguards**. Prior to the [[Battle of Thaylen Field\|Battle of Thaylen Field]], known highguards are [[Hrdalm\|Hrdalm]], who wields the Shardplate [[Cvaderln\|Cvaderln]], and [[Tshadr\|Tshadr]] and [[Estnatil\|Estnatil]], who wield an unnamed Plate and Blade respectively. Following the Battle, Estnatil's Blade is now in hands of [[Kdralk\|Kdralk]], the Queen's son.
-One of Roshar's ten [[Oathgate\|Oathgates]] is located in Thaylen City, adding to its importance. In the present, it's one of only four Oathgates controlled by the [[Urithiru\|Urithiru]] alliance, alongside [[Stormseat\|Stormseat]], [[Vedenar\|Vedenar]] and [[Azimir\|Azimir]].
+Thaylenah no parece tener un extenso ejército de tierra, pero tienen una larga tradición naval famosa en todo el mundo.[26] Oficiales thayleños son entrenados mucho más extensivamente en tácticas navales y estrategia que sus coleas en otras partes del continente, y su país alardea de su enorme flota.[27] Desafortunadamente, muchos de sus barcos han sido roados por antiguos [[Parshmenio\|parshmenios]] después de la primera [[Tormenta eterna\|tormenta eterna]], empobreciendo sus capacidades en este aspecto.[28]
 
-### Banking
-The Thaylen have a system of underwriting trades based around the [[Thaylen Gemstone Reserve\|Thaylen Gemstone Reserve]] in the capital. Each sphere stored there has an owner and an identifying number. People trade the gemstones among themselves using the number; however, rather than taking the spheres in and out of the vaults, they leave them inside. The system functions properly so long as people trust the Reserve that the money is there, allowing merchants to trade large sums without the usual dangers associated with it. This, along with the existence of [[Spanreed\|spanreeds]] to trade over, allows Thaylen banks to have wide networks all over the continent, with branches in major cities like [[Kholinar\|Kholinar]].
-A notable gem in the Thaylen Reserve is the [[King's Drop\|King's Drop]], a [[Perfect gemstone\|perfect gemstone]] eventually used to trap [[Nergaoul\|Nergaoul]].
+El reino posee cinco [[Hoja esquirlada\|hojas esquirladas]] y tres juegos de [[Armadura esquirlada\|armadura]], cada uno en posesión de una casa distinta.[29] Los que posses las esquirlas del reino se les llama **Alta guardia**. Antes de la [[Batalla de la Explanada Thayleña]], los Altos Guardias conocidos son [[Hrdalm]], quien usa la armadura esquirlada [[Cvaderln]], y [[Tshadr]] y [[Estnatil]], quienes usan respectivamente armadura y hoja sin nombres. Después de la batalla, la hoja de Estnatil está ahora en manos de [[Kdralk]], el hijo de la reina.[12]
 
-## Culture
-  A Thaylen woman, with the characteristic long eyebrows and a glove instead of a full <<Safehand\|safehand>> sleeve.
-### People
->“*They're mostly tradesmen and merchants. Every one I’ve met has tried to swindle me, but that’s hardly the same thing as invading.*”
-\-Lirin[34]
+Una de las diez [[Puertas Juradas]] de Roshar está en Ciudad Thaylen, incrementando su importancia.[30] En el presente, es una de las únicas cuatro Puertas Juradas controladas por la alianza en [[Urithiru]], junto con las de [[Sedetormenta]], [[Vedenar]] y [[Azimir]].[31]
 
+### Banca
 
-The Thaylen people are tanned, though not as dark as the [[Reshi\|Reshi]], and, like most Rosharans, have . They are typically short, although some can grow as tall as the [[Alethi\|Alethi]]. Their most recognizable, distinguishing feature are their long white eyebrows, which they sometimes tuck behind their ears. There seems to be no upper limit on how long they can grow, other than sheer practicality. The Thaylen men additionally have white beards, regardless of their age or the color of their hair.
-The eyebrows are often styled in various ways, such as spikes, bangs or ringlets. During, and likely shortly before, the True Desolation it became popular with the affluent youth to style one’s eyebrows like Stormlight wafting off the face. To keep them in the desired shape, they are either waxed or starched. Some people shave them altogether, although this is rare. The eyebrows seem to be of great cultural importance to the Thaylens. Even one of their suits of [[Shardplate\|Shardplate]], [[Cvaderln\|Cvaderln]], is decorated with them. The eyebrows of a child of a Thaylen and non-Thaylen wouldn't be this long, although they would have streaks of white in them.
-Thaylens can be found not only in their native country but also elsewhere in the world. While many of them are travelling merchants, some Thaylen settle in other countries, such as [[Reshi Isles\|Reshi Isles]] or [[Alethkar\|Alethkar]], permanently. Some Rosharan peoples nickname Thaylen sailors ‘skyeels’. Thaylen businesses, like tailors and banks, can also be found across the continent. The people have a reputation for swindling, but they are not considered particularly warlike. Curiosity is a defining attribute of the Thaylen people. Thaylen locks are known to be of high quality.
+Los thayleños tienen un sistema de comercio respaldado alrededor de la [[Reserva Thayleña de Gemas]] en la capital. Cada esfera guardada allí tiene un propietario y un número de identificación. La gente intercambia las gemas entre ellos usando el número; sin embargo, en vez de meter y sacar esferas de las cámaras acorazadas, las dejan dentro todo el tiempo. El sistema funciona siempre y cuando la gente confie en que la Reserva mantiene el dinero allí, permitiendo a los mercaderes intercambiar grandes sumas sin los peligros normalmente asociados con tal transacción.[6] Para el comercio, este sistema junto con la existencia de [[Vinculacañas\|vinculacañas]], permite a los bancos thayleños tener extensas redes por todo el continente, con ramificaciones en ciudades importantes como [[Kholinar]].[32][33]
 
-  <<Rysn\|Rysn>> and <<Yalb\|Yalb>> in traditional Thaylen dress
-### Clothes and accessories
-The people of Thaylenah seem particularly resistant to the low temperatures of their homeland, often going shirtless in even the coldest weather. While they do have heavy winter clothes, they only use it high in the mountains, where the temperatures are the lowest.
-Patterned silk vests, shirts, and skirts with removable hems are fashionable for Thaylen women to wear. Another popular style includes leggings under a skirt, with thick boots. One specifically Thaylen article of clothing is a [[Tlmko\|tlmko]], although what it looks like is unknown. An older fashion -- though still apparently present in some form -- includes knee-length trousers tucked into socks along with jackets with rolled-up sleeves for men, and knee-length aprons with shirts underneath for women. Parasols to protect oneself from the sun have also been popular for some time, though they have yet to cross over to the mainland. Some Thaylens wear jewelry on their long eyebrows.
-Thaylen architecture is flowery and decorative, unlike the more utilitarian [[Alethi\|Alethi]] structures. They also have a traditional weapon called the [[Gtet\|gtet]], notable for its wedge-shaped blade and a grip that forces the user to hold it like a fist. Thaylen sailors use sabers instead.
+Una gema destacable de la Reserva Thayleña es la [[Lágrima del Rey]], una [[Gema perfecta\|gema perfecta]] que eventualmente fue usada para capturar a [[Nergaoul]].[12]
 
-### Language
->“*Shaylor mkabat nour.*”
-\-"The winds have brought us safely", a Thaylen expression of gratitude[2]
+## Cultura
 
+![[attachments/250px-Moda-thaylena.png|Una mujer thayleña, con las características cejas largas y un guante en vez de una manga completa para la <<Mano segura\|mano segura>>.]] 
 
-The Thaylen language belongs to the Vorin family, alongside Alethi and Veden, although it is only distantly related to others from that group. Thaylen words can be recognized by clusters of consonants (*babsk*, Cvaderln, Kdralk).
-[[Kaise\|Kaise]] finds the language fascinating.
-Known full phrases in Thaylen include the thank you quoted above and *Mkai bade fortenthis*, an exclamation with unknown meaning. Thaylens have a distinctive accent; they give emphasis to unusual syllables and run words together. They seem to have a habit of ending sentences with "you see."
+### Población
 
-#### Terms
-*[[Babsk\|babsk]]* - master or teacher
-*[[Rebsk\|rebsk]]* - shipmaster
-*bah* - possibly meaning "apprentice of"
-*gthlebn* - seemingly related to asking of someone speaks a language, possible "(do you) speak"
-*tyvnk* - sullen. Also the name of [[Rysn\|Rysn's]] pot of Shin [[Tyvnk\|grass]].
-#### Writing
-For more information, see [[Thaylen script\|Thaylen script]].
-Thaylen's writing system is an  -- it contains no vowels. In contrast to most other Vorin countries, Thaylen men seem to be permitted to learn how to read or write the script, although it is not a skill shown off publicly. The letters are known to interlock with each other. The Thaylen people also draw closed eyes on their stormshutters, believing it to be a form of protection against the highstorm.
+>“*They're mostly tradesmen and merchants. Every one I’ve met has tried to swindle me, but that’s hardly the same thing as invading. *”
+>\- Lirin[34]
 
-### Religion
->“*Great Honor in you, Prince Adolin. Great Passion in me at this aid.*”
-\-Hrdalm[12]
+Los thayleños son gente de piel morena, aunque no tan oscura como los [[Reshi\|reshi]], y, al igual que muchos rosharianos, tienen bridas mongólicas.[35][36] Normalmente son de estatura baja, aunque algunos pueden llegar a ser tan altos como los [[Alezi\|alezi]].[37] Su más distintiva característica son sus largas cejas blancas, el final de las cuales a veces sujentan detrás de sus orejas.[38] No parece que haya un límite a la longitud que pueden llegar a tener, a parte de la practicidad.[39] Los hombres thayleños además tienen barbas blancas, independientemente de su edad o del color de su pelo.[38]
 
+Normalmente, las cejas las llevan arregladas de varias maneras, por ejemplo en punta, flecos o rizos.[5][24][40] Para mantenerlas en la forma deseada, las enceran o almidonan.[41][22] Algunas personas las afeitan completamente, aunque no es habitual.[42] Las cejas parecen ser muy importantes para la cultura de los thayleños. Incluso uno de sus sets de [[Armadura esquirlada\|armadura esquirlada]], [[Cvaderln]], está decorada con ellas.[12] Las cejas de un niño hijo de un thayleño y un no-thayleño no serían igual de largas, pero tendrían mechas blancas en ellas.[43]
 
-The dominant cultural tradition in Thaylenah is [[Alethi\|Alethi]] [[Vorinism\|Vorinism]], albeit mixed heavily with local culture and native beliefs. Despite discouragement from the [[Ardentia\|ardentia]], it's common for the Thaylen to believe in the [[Passions\|Passions]], a philosophy suggesting that wanting something strongly will draw it to you. Even beyond that, the Thaylen stray from the Vorin doctrine. Men are permitted to learn to read and write, and women eschew the traditional full-sleeve [[Safehand\|safehand]], instead covering their left hands with long gloves. Some younger women don't wear the safehand altogether, although this is frowned upon by the more traditional segment of the Thaylen society.
-Although this makes them half-pagan in the eyes of other Vorin countries, the Thaylen are nonetheless considered one of the five Vorin Kingdoms, and their religious authorities are taken into account when the ardentia as a whole debates. However, there has always been some friction between the Thaylens and the church authorities, with the Thaylen monarchs often having to go the extra mile to reassure the ardents of their piety. In the present, this has led to some voices in Thaylenah to call for breaking ties with Vorinism altogether. The Thaylen people also don’t have an extensive noble caste like those in the other Vorin kingdoms; social mobility is driven more by success in commerce.
-Local lore connects [[Oathgate\|Oathgates]] to the Passions, calling them "portals of worlds" and claiming that only the most Passionate will be able to reopen them. The legend seems to suggest that only women would be capable of such a feat, possibly because of the Vorin division between masculine and feminine arts.
+Los thayleños no solo viven en su país natal sinó que también pueden encontrarse en otras partes del mundo. Mientras que muchos de ellos son mercaderes itinerantes, algunos thayleños están asentados permanentemente en otros paises, como las [[Islas Reshi]] o [[Alezkar]].[35][40] Las empresas thayleñas, como sastres y bancos, pueden ser encontradas alrededor del continente.[33] Tienen la reputación de estafar a los compradores, pero no se los considera particularmente agresivos.[34] Las cerraduras thaylen son conocidad por ser de muy buena calidad.[44]
 
-### Trade
-  A Thaylen ship in port
->“*I think any Thaylen would jump at the chance to come pull strings at a meeting of monarchs, if only to see if she can find a way to get trade deals out of them.*”
-\-Teshav[10]
+![[attachments/300px-Rysn_Yalb_botanicaxu.jpg|<<Rysn\|Rysn>> y <<Yalb\|Yalb>> vestidos con ropa tradicional thayleña]] 
 
+### Ropa y accesorios
 
-Thaylenah is well known for its merchants. Thaylen traders can be found across the entire continent, as far West as [[Shinovar\|Shinovar]] and as far North as the [[Reshi Isles\|Reshi Isles]]. On land, they typically travel in caravans of wagons, while on sea, they have their own ships. The goods they carry range from [[Soulcast\|Soulcast]] metals to slaves.
-Merchants in Thaylenah are ranked, from apprentice to master merchant. The position is equally open to both men and women, and even to non-Thaylens. One can become a merchant by being taken in as an apprentice by a master, whereupon the latter becomes their legal parent, or *[[Babsk\|babsk]]*. Traditional clothing, consisting of a flat-topped conical hat and starched robes, identifies master merchant from their servants and guards. In the present day, the merchants will often wear caps and vests instead. Thaylen merchants often use a flag with two crossing windspren on it.
-Ship captains -- who are often merchants themselves -- can be additionally identified by an item known as the **captain's cord**. The cord is a twenty-feet-long white rope, which the captain wraps in their own colors and strings on the ship's rigging to mark their ownership. Traders without ships can rent barges to ferry them a short distance to and from Thaylenah, connecting them to the mainland.
-Trade forms the backbone of Thaylen economy, leading to merchant councils holding significant power over the reigning monarch, including participating in the election alongside the navy officers. The position of a master merchant can serve as a path to a high rank in the Thaylen government. Thaylenah also participates in the slave trade, including the trade of enslaved singers; thousands of singers were shipped across the entire world from Thaylenah. Many singers also worked in the shipyards, assigned the grueling task of shaping Thaylen lumber into seaworthy vessels.
+La gente de Thaylenah parece particularmente resistente a las bajas temperaturas de su país natal, y a menudo van sin camisa incluso durante las épocas más frías.[5] Mientras que sí poseen ropa de invierno, solo la usan en lo alto de las montañas, donde las temperaturas son especialmente bajas.[35]
 
-### Food
-Little is known about Thaylen food, although it follows the [[Vorin\|Vorin]] tradition of gender separation, with spicy dishes for men and sweet dishes for women. One product of Thaylen cuisine known beyond its borders is the bread, notable for being puffy like cake and dark, with a characteristic long and rounded shape, and is made with grain from [[Shinovar\|Shinovar]] as well as yeast. Thaylen also have their own type of beer, made from [[Lavis\|lavis]].
+Chalecos de seda estampados, camisas, y faldas con el bajo que se pueda remover estan muy de moda entre las mujeres thayleñas.[36] Otro estilo popular incluye llevar leggings debajo de las faldas, con botas gruesas.[27] Una prenda de ropa específicamente thayleña es el [[Tlmko\|tlmko]], aunque no se sabe que aspecto tiene.[45] Otras modas más antiguas -- aunque aún estan presentes de varias formas -- incluyen pantalones hasta la rodilla metidos en los calcetines junto con chaquetas con mangas enrolladas hasta los codos para los hombres, y delantales hasta las rodillas con faldas debajo para las mujeres.[46][47] Parasoles para protegerse del sol también han sido opulares por un tiempo, aunque está moda aún no ha llegado al continente.[35] Algunos thayleños llevan joyas en sus largas cejas.[48]
 
-### Science
-Thaylenah is a scientifically advanced nation. Many highly-skilled artifabrians are Thaylen, forming guilds such as the [[Vriztl Guild\|Vriztl Guild]] that hold closely-guarded secrets. Thaylenah also produces high-quality scientific instruments such as  from the [[Royal Institute of Barometric Studies\|Royal Institute of Barometric Studies]], and telescope lenses.
+La arquitectura thayleña es floral y decorativa, a diferencia del estilo más funcional de las estructuras [[Alezi\|alezi]].[49] También tienen una arma tradicional llamada [[Gtet\|gtet]], notale por su hoja en forma de gajo y la empuñadura que fuerza al usuario a cogerla como si fuera un puño.[35] En vez de estas armas, los marineros thayleños usan sables.[27]
 
-## Notable Thaylen
-For a list of all Thaylen characters, see :Category: Thaylen.
+### Lenguaje
 
-Queen [[Fen Rnamdi\|Fen Rnamdi]]
-[[Rysn\|Rysn]]
-[[Vstim\|Vstim]]
-[[Kdralk\|Kdralk]]
-[[Hrdalm\|Hrdalm]]
-[[Tozbek\|Tozbek]]
-[[Yalb\|Yalb]]
-[[Tvlakv\|Tvlakv]]
-[[Mraize\|Mraize]]
-[[Mrall\|Mrall]]
-[[Yokska\|Yokska]]
+>“*Shaylor mkabat nour. *”
+>\- "The winds have brought us safely", expresión thayleña de agradecimiento[2]
 
-## Trivia
-The Thaylen linguistics, and the names in particular, are somewhat inspired by . Brandon calls their difficult pronunciation a practical joke on the people creating the audiobooks.
-Compared to real-world nations, Thaylenah is slightly smaller than Sweden.
+El idioma thayleño pertenece a la familia vorin, junto con el alezi y el veden, aunque tiene una relación lejana con ellos.[50] Las palabras thayleñas pueden reconocerse por sus agrupaciones de consonantes seguidas (*babsk*, Cvaderln, Kdralk).
 
+[[Kaise]] encuentra el lenguaje fascinante.[51]
 
-https://coppermind.net/wiki/Thaylenah
+Frases enteras que se conocen en thayleño incluyen el gracias citado arriba y *Mkai bade fortenthis*, una exclamación de la cual no se conoce el significado.[2] Los thayleños tienen un accento distintivo; enfatizan sílabas inusuales y juntan las palabras. Parece que tienen el hábito de terminar las frases con "cómo ves".[38][2]
+
+#### Términos
+
+- *[[Babsk\|babsk]]* - maestro o profesor
+
+- *[[Rebsk\|rebsk]]* - cápitan de barco
+
+- *bah* - probablemente significa "aprendiz de"[52]
+
+- *gthlebn* - parece que está relacionado con preguntar a alguien si habla una lengua, probablemente "hablas ... ?"[53]
+
+- *tyvnk* - silencioso. También es el nombre de la maceta de [[Tyvnk\|hierba]] shin de [[Rysn]].[35]
+
+#### Escritura
+
+El sistema de escritura thayleño es un alifato, no contiene vocales. A diferencia del resto de países vorin, los hombres thayleños tienen permitido aprender a leer o escribir en su escritura, aunque no es una habilidad que se muestre públicamente.[24]
+
+Las letras se entrelazan unas a otras.[51]
+
+### Religión
+
+>“*Great Honor in you, Prince Adolin. Great Passion in me at this aid. *”
+>\- Hrdalm[12]
+
+La tradición cultural dominante en Thaylenah es el [[Vorinismo\|vorinismo]] [[Alezi\|alezi]], aunque hay mucha mezcla con la cultura y creencias locales. A pesar de que el [[Fervor]] intenta disuadirlos, es común que los thayleños crean en las [[Pasiones]], una filosofía que sugiere que querer algo intensamente lo atraerá hacia ti.[54] Los thayleños también se desvían de la doctrina vorin de otras maneras. Los hombres tienen permitido aprender a leer, las mujeres evitan la tradicional [[Mano segura\|mano segura]], cubriendo su mano izquierda con largos guantes en su lugar.[24][36] Algunas mujeres jóvenes no llevan ningún tipo de mano segura, aunque está mal visto por la parte más tradicional de la sociedad thayleña.[11]
+
+Aunque eso los hace semi-paganos a los ojos del resto de païses vorin, los thayleños siguen siendo considerados uno de los cinco reinos vorin, y sus autoridades religiosas son incluidas cuando el fervor tiene debates globales.[10][41] Sin embargo, siempre ha habido un poco de fricción entre los thayleños y las autoridades religiosas, hasta el punto que a menudo los monarcas tienen que molestarse en asegurar a los fervorosos de su devoción.[22] En el presente, eso ha llevado a algunas voces en Thaylenah a pedir una separación completa del vorinismo.[27]
+
+Las historias locales conectan las [[Puerta Jurada\|Puertas Juradas]] con las Pasiones, llamandolas "portales entre mundos" y proclamando que solo los más apasionados serán capaces de reabrirlos. La leyenda parece sugerir que solo mujeres serían capaces de tal proeza, probablemente debido a la división vorin entre las artes masculinas y femeninas.[10]
+
+### Comercio
+
+![[attachments/250px-Wandersail_(1174_ship).jpg|Un navío thayleño en puerto]] 
+
+>“*I think any Thaylen would jump at the chance to come pull strings at a meeting of monarchs, if only to see if she can find a way to get trade deals out of them. *”
+>\- Teshav[10]
+
+Thaylenah es conocida por sus mercaderes. Los comerciantes thayleños pueden ser encontrados alreadedor de todo el continente, hasta en el lejano oeste en [[Shinovar]] y al norte en las [[Islas Reshi]].[11][35] En la vía terrestre, normalmente viajan en caravanas de vagones, mientras que en la marítima, tienen sus propios navíos. Los bienes que llevan tienen un gran rango, desde metales [[Moldear almas\|moldeados]] hasta esclavos.[11][38][6]
+
+Mercaderes en Thaylelnah están clasificados, desde aprendiz hasta maestro mercader. La posición está abierta a ambos, hombres y mujeres, e incluso para estrangeros.[35] Uno puede convertirse en mercader al ser escojido como aprendiz por un maestro, en consecuencia convirtiendose en el padre o madre legal, o "[[Babsk\|babsk]]". La ropa tradicional, conistente en un sombrero cónico con la punta plana y ropa almidonada, identifica un maestro mercader de sus sirvientes y guardias.[11] En el presente, los mercaderes pueden vestir con gorras y chalecos como alternativa.[55]
+
+Lso capitanes de barcos -- quién a menudo son los mismos mercaderes -- pueden también ser identificados por un objeto conocido como la **cuerda del capitán**. Este objeto es una cuerda blanca de unos seis metros, que el capitán enrolla con sus propios colores y cuerdas en el cordaje del barco para marcar su propiedad.[6] Comerciantes sin barco pueden alquilar barcazas para trasladar los bienes cortas distancias hacia o desde Thaylenah, conectándolos con el resto del continente.[56]
+
+El comercio es el pilar de la economia thayleña y en consecuencia, los consejos de mercaderes tienen un poder significativo sobre la monarquía, incluyendo el privilegio de participar en las elecciones junto con los oficiales de la armada.[25][22] La posición de maestro mercader puede servir de escalón hacia un rango alto en el gobierno thayleño.[6]
+
+### Comida
+
+No se conoce mucho sobre comida thayleña, aunque sigue las tradiciones [[Vorin\|vorin]] de la separación por género, con platos picantes para los hombres y dulces para las mujeres. Un producto típico de la cocina thayleña conocido en el exterior es el pan, caracterizado por ser mullido como una  tarta y oscuro, con una forma larga y redondeada, que se produce con grano importado de [[Shinovar]] y levadura.[57][58][59][60] Los thayleños también tienen su propio tipo de cerveza, hecha de [[Lavis\|lavis]].[61]
+
+### Ciencia
+
+Thaylenah es una nación científicamente avanzada. Muchas expertas artifabrianas son thayleñas, formando gremios como el [[Gremio Vriztl]] que guardan celosamente sus secretos. Thaylenah también produce instrumentos científicos de gran calidad, como por ejemplo  tubos de vacío del Instituto Real de Estudios Barométricos,[62] o lentes para telescopios.[63]
+
+## Thayleños notables
+
+- Reina [[Fen Rnamdi]]
+
+- [[Rysn]]
+
+- [[Vstim]]
+
+- [[Kdralk]]
+
+- [[Hrdalm]]
+
+- [[Tozbek]]
+
+- [[Yalb]]
+
+- [[Tvlakv]]
+
+- [[Mraize]]
+
+- [[Mrall]]
+
+- [[Yokska]]
+
+## Curiosidades
+
+- La linguística del thayleño, especialmente los nombres, están parcialmente inspirados por el galés. Brandon dice que su difícil pronunciación es una broma para la gente creando los audiolibros.[64]
+
+- Comparado con paises del mundo real, Thaylenah es un poco más pequeño que Suecia.

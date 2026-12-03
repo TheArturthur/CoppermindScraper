@@ -1,15 +1,15 @@
-|**Abry**|
+---
+url: "https://es.coppermind.net/wiki/Abry"
+---
+|**Abry **||
 |-|-|
-|**Groups**|Amaram's army|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Grupo **|Ejército de Amaram|
+|**Residencia **|[[Piedralar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Abry** was a boy in [[Hearthstone\|Hearthstone]].
-He volunteered for [[Amaram\|Amaram's]] army with [[Jost\|Jost]].
+**Abry** era un niño en [[Piedralar]].[1]
 
-
-
-https://coppermind.net/wiki/Abry
+Se ofreció como voluntario al ejercito de [[Amaram]] con [[Jost]].

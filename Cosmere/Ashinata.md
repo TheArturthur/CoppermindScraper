@@ -1,12 +1,12 @@
-|**Ashinata**|
+---
+url: "https://es.coppermind.net/wiki/Ashinata"
+---
+|**Ashinata **||
 |-|-|
-|**Homeworld**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Yumi and the Nightmare Painter\|Yumi and the Nightmare Painter]]*|
+|**Mundo natal **|[[Komashi]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Yumi y el pintor de pesadillas]]*|
 
-**Sir Ashinata** is a fictional character featured in the [[Hion\|hion]] viewer program *[[Seasons of Regret\|Seasons of Regret]]*, which is a historical drama. He carries a hion blade, and is typically displayed using blue hion lines. As ronin, Ashinata is a wandering warrior forbidden to be with the woman he loves, Lady [[Hinobi\|Hinobi]].
-After his first kiss with Lady Hinobi, Ashinata announces that he has to leave forever, due to a threat set in motion by his dead, evil brother. He returns to Hinobi in a surprise finale episode.
+**Sir Ashinata** es un personaje ficticio que aparece en el programa *[[Estaciones de lamento]]* un drama histórico, para visores de [[Hion\|hion]]. Lleva una espada de hion y suele mostrarse con líneas de hion azules. Como ronin, Ashinata es un guerrero errante al que se le prohíbe estar con la mujer que ama, Lady [[Hinobi]].[1]
 
-
-
-https://coppermind.net/wiki/Ashinata
+Tras su primer beso con Lady Hinobi, Ashinata anuncia que tiene que marcharse para siempre, debido a una amenaza puesta en marcha por su malvado hermano muerto. Regresa con Hinobi en un episodio final sorpresa.[2]

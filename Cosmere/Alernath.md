@@ -1,14 +1,14 @@
-|**Alernath**|
+---
+url: "https://es.coppermind.net/wiki/Alernath"
+---
+|**Alernath **||
 |-|-|
-|**Titles**|Lord|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Títulos **|Lord|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
-Lord **Alernath** is a member of the nobility in [[Elendel\|Elendel]] and an associate of Lord [[Jackstom Harms\|Jackstom Harms]].
-Harms had a drink with Alernath during the [[Yomen-Ostlin wedding dinner\|Yomen-Ostlin wedding dinner]].
+Lord **Alernath** es un miembro de la nobleza en [[Elendel]] y un asociado del Lord [[Jackstom Harms]].[1]
 
-
-
-https://coppermind.net/wiki/Alernath
+Harms toma unos tragos con Alernath durante el [[Banquete nupcial Yomen-Ostlin\|banquete nupcial Yomen-Ostlin]].[1]

@@ -1,21 +1,23 @@
-|**Unoqua**|
+---
+url: "https://es.coppermind.net/wiki/Unoqua"
+---
+|**Unoqua **||
 |-|-|
-|**Titles**|Scion|
-|**Residence**|[[Azimir\|Azimir]]|
-|**Nationality**|[[Azish\|Azish]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Títulos **|Vástago|
+|**Residencia **|[[Azimir]]|
+|**Nacionalidad **|[[De Azir\|de Azir]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Scion Unoqua** is the religious leader of [[Yanagawn\|Yanagawn's]] court in [[Azir\|Azir]] on [[Roshar\|Roshar]].
+El **vástago Unoqua** es el líder religioso de la corte de [[Yanagawn]] en [[Azir]], [[Roshar]].[1]
 
-## Appearance and Personality
-He is old and has a full paunch. He has a deep reverence for [[Yaezir\|Yaezir]] and the religious customs of Azir.
+## Apariencia y personalidad
 
-## History
-Unoqua was one of the highest-ranking scions in Azir, possibly the highest. He was referred to as Azir's "religious leader" and was part of Yanagawn's inner circle of advisors, alongside senior [[Vizier\|viziers]] such as [[Noura\|Noura]], [[Axikk\|Axikk]], and [[Dalksi\|Dalksi]]. Although he was not mentioned by name, it is likely that Unoqua was the older scion who turned [[Nale\|Nale]] away after [[Gawx\|Gawx]] was elevated to [[Prime Aqasix\|Prime Aqasix]] and pardoned [[Lift\|Lift]]. Lift later referred to an important scion in the [[Bronze Palace\|Bronze Palace]] that she nicknamed "Daddy Sag-butt"; this also presumably referred to Unoqua.
-Unoqua was aboard the ship evacuating Yanagawn from [[Thaylen City\|Thaylen City]] before the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. Along with Noura and Dalksi, he attempted to counsel Yanagawn against turning back to Thaylen City based on [[Lift\|Lift's]] opinion. He held steadfastly to the notion that Yanagawn had been chosen as Prime by Yaezir and led by divine right, despite Yanagawn's dissent. Unoqua expressed fear and skepticism of the powers of the [[Knights Radiant\|Knights Radiant]] and was concerned about the warnings of the [[Eila Stele\|Eila Stele]].
+Es viejo y tiene una buena barriga.[1] Muestra una gran veneración por [[Yaezir]] y las costumbres religiosas de Azir.[1]
 
+## Historia
 
+Unoqua era uno de los vástagos de más alto rango de Azir, posiblemente el que más rango ostentaba. Se le conocía como el «líder religioso» de Azir y formaba parte del círculo interno de consejeros de Yanagawn, junto con los [[Visir\|visires]] veteranos, como lo son [[Noura]], [[Axikk]] y [[Dalksi]].[1] Aunque no se le menciona expresamente, es probable que Unoqua fuera el vástago mayor que expulsó a [[Nale]] después de que [[Gawx]] fuera ascendido a [[Aqasix Supremo]] y el que perdonó a [[Lift]].[2] Más tarde, Lift mencionó a un vástago importante del [[Palacio de Bronce]], al que llamaba «Papi Culocaído»;[3] presumiblemente esto también hacía referencia a Unoqua.
 
-https://coppermind.net/wiki/Unoqua
+Unoqua estaba a bordo del barco encargado de evacuar a Yanagawn de [[Ciudad Thaylen]] antes de la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]]. Junto con Noura y Dalksi, intentó disuadir a Yanagawn de regresar a Ciudad Thaylen por seguir la opinión de [[Lift]]. Se mantenía firme en la idea de que Yaezir había elegido a Yanagawn como Supremo y que gobernaba por derecho divino, a pesar de que Yanagawn discrepaba. Unoqua expresó miedo y escepticismo por los poderes de los [[Caballeros Radiantes]] y estaba preocupado por las advertencias del *[[Eila Stele]]*.[1]

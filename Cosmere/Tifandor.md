@@ -1,13 +1,12 @@
-|**Tifandor**|
+---
+url: "https://es.coppermind.net/wiki/Tifandor"
+---
+|**Tifandor **||
 |-|-|
-|**Profession**|Biographer|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Biógrafo|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Tifandor** is the author of a biography on King [[Gavilar\|Gavilar]] on [[Roshar\|Roshar]].
-[[Shallan\|Shallan]] asked to search for Tifandor's biography in the [[Palanaeum\|Palanaeum]] as a cover to leave [[Jasnah\|Jasnah]] for long enough to do some research on the [[Voidbringer\|Voidbringers]]. After being intercepted by [[Kabsal\|Kabsal]], she retrieved the book from one of the lower levels before returning to Jasnah.
+**Tifandor** es el autor de una biografía sobre el rey [[Gavilar]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Tifandor
+[[Shallan]] pidió buscar la biografía de Tifandor en el [[Palaneo]] como tapadera para abandonar a [[Jasnah]] el tiempo suficiente para investigar sobre los [[Portadores del Vacío]]. Tras ser interceptada por [[Kabsal]], recogió el libro de uno de los niveles inferiores antes de regresar con Jasnah.[1]

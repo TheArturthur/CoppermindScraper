@@ -1,16 +1,14 @@
-|**Usasha**|
+---
+url: "https://es.coppermind.net/wiki/Usasha"
+---
+|**Usasha **||
 |-|-|
-|**Died**|at the [[Battle of Kilahito\|battle of Kilahito]]|
-|**Profession**|Painter|
-|**Groups**|[[Nightmare Division\|Nightmare Division]]|
-|**Residence**|[[Kilahito\|Kilahito]]|
-|**Nationality**|[[Nagadan\|Nagadan]]|
-|**Homeworld**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Yumi and the Nightmare Painter\|Yumi and the Nightmare Painter]]*|
+|**Fallecido **|en la [[Batalla de Kilahito\|batalla de Kilahito]][1]|
+|**Oficio **|Pintor|
+|**Grupo **|[[División de pesadillas]]🐱︎|
+|**Residencia **|[[Kilahito]]|
+|**Nacionalidad **|[[De Nagadan\|de Nagadan]]|
+|**Mundo natal **|[[Komashi]]|
+|**Universo **|[[Cosmere]]|
 
-**Usasha** is a [[Nightmare\|nightmare]] [[Painter\|painter]] who participates in the [[Battle of Kilahito\|battle of Kilahito]], of which she is the sole casualty. Preferring to remain anonymous, [[Nikaro\|Nikaro]] has his friends credit Usasha as the one who mobilized the painters to defend [[Kilahito\|Kilahito]] so that the city would give her the honors.
-
-
-
-https://coppermind.net/wiki/Usasha
+**Usasha** es una [[Pintor\|pintora]] de [[Pesadilla\|pesadillas]] que participa en la [[Batalla de Kilahito\|batalla de Kilahito]], de la que es la única víctima. Prefiriendo permanecer en el anonimato, [[Nikaro]] hace que sus amigos atribuyan a Usasha el mérito de haber movilizado a los pintores para defender a [[Kilahito]] para que la ciudad le concediese los honores.[1]

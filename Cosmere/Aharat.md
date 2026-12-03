@@ -1,14 +1,14 @@
-|**Aharat**|
+---
+url: "https://es.coppermind.net/wiki/Aharat"
+---
+|**Aharat **||
 |-|-|
-|**Abilities**|[[Fused\|Fused]]|
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Fusionado]]|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Aharat** is a [[Singer\|singer]] that lives on [[Roshar\|Roshar]] and is one of the [[Fused\|Fused]].
-Millenia ago, Aharat was made into one of the Fused by [[Odium\|Odium]]. Like all Fused, he was granted access to the one of the nine [[Surge\|Surges]] (excluding [[Adhesion\|Adhesion]]) and [[Voidlight\|Voidlight]], as well as the ability to be reborn in the bodies of other non-Fused singers, killing them. He fought in the [[Desolation\|Desolations]] against humankind, returning to [[Braize\|Braize]] with the other Fused and [[Heralds\|Heralds]] at the end of each Desolation. As of the [[True Desolation\|True Desolation]], he was reincarnated during an [[Everstorm\|Everstorm]] in the body of [[Melu\|Melu]], one of the [[Listener\|listeners]].
+**Aharat** es un cantor que vive en [[Roshar]] y es uno de los [[Fusionado\|Fusionados]].[1]
 
-
-
-https://coppermind.net/wiki/Aharat
+Como todos los Fusionados, se le concedió acceso a las [[Potencias\|potencias]] y a la [[Luz del vacío\|luz del vacío]], así como la capacidad de renacer en los cuerpos de otros cantores. Luchó en las [[Desolación\|Desolaciones]] contra la humanidad, retornando a [[Braize]] con los otros Fusionados al final de cada Desolación. A partir de la [[Verdadera Desolación]], se reencarnó durante una tormenta eterna en el cuerpo de [[Melu]], uno de los [[Oyentes\|oyentes]].[2]

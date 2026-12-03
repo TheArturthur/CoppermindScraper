@@ -1,14 +1,13 @@
-|**Shum**|
+---
+url: "https://es.coppermind.net/wiki/Shum"
+---
+|**Shum **||
 |-|-|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-This article is about a character from [[Scadrial\|Scadrial]]. For a [[Roshar\|Rosharan]] plant, see [[Shum (plant)\|Shum (plant)]].
-**Shum** is a young [[Skaa\|skaa]] from the [[Tresting plantation\|Tresting plantation]] on [[Scadrial\|Scadrial]].
-He helps [[Mennis\|Mennis]] around the morning after [[Kelsier\|Kelsier's]] visit to the plantation, where Kelsier burns the manor house and kills all the nobles and staff there. 
+**Shum** es un joven [[Skaa\|skaa]] de la [[Plantación Tresting\|plantación Tresting]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Shum
+Ayuda a [[Mennis]] alrededor de la mañana después de la visita de [[Kelsier]] a la plantación, donde Kelsier quema la mansión y mata a todos los nobles y el personal que se encontraban allí.

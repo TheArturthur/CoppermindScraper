@@ -1,12 +1,11 @@
-|**Quili**|
+---
+url: "https://es.coppermind.net/wiki/Quili"
+---
+|**Quili **||
 |-|-|
-|**Type**|Islands|
-|**Region**|[[Reshi Isles\|The Reshi Isles]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Islas|
+|**Región **|[[Islas Reshi\|Las islas Reshi]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Quili** is one of the [[Reshi Isles\|Reshi Isles]], west of [[Abri\|Abri]], but east of the kingdom of [[Rira (country)\|Rira]].
-
-
-
-https://coppermind.net/wiki/Quili
+**Quili** es una de las [[Islas Reshi]], al oeste de [[Abri]], pero al este del reino de [[Rira (país)\|Rira]].[1]

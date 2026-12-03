@@ -1,14 +1,13 @@
-|**Chapmot Heviers**|
+---
+url: "https://es.coppermind.net/wiki/Chapmot_Heviers"
+---
+|**Chapmot Heviers **||
 |-|-|
-|**Profession**|Banker|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Oficio **|Banquero|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Lord **Chapmot Heviers** is a member of the [[Argien-Ohr Financial Circle\|Argien-Ohr Financial Circle]] on [[Scadrial\|Scadrial]] who has strong ties to [[Corbeau\|Corbeau]].
-After [[Paalm\|Paalm]] broke a nearby dam, causing the flooding of [[Corbeau\|Corbeau]], Lord Heviers and the other members of the Circle convened an emergency meeting to discuss sending aid to the ravaged region. Later, in a statement to the *[[The House Record\|The House Record]]*, he stated that Elendel had enough supplies in reserve to last four months, after which grain would start going to the highest bidder. He predicted that bakers would start producing whiskey instead of bread as there was a larger profit to be made that way.
+Lord **Chapmot Heviers** es un miembro del [[Círculo Financiero Argien-Ohr]] en [[Scadrial]] que tiene fuertes vínculos con [[Corbeau]].[1]
 
-
-
-https://coppermind.net/wiki/Chapmot_Heviers
+Después de que [[Paalm]] rompiera una presa cercana, provocando la inundación de [[Corbeau]], lord Heviers y los demás miembros del Círculo convocaron una reunión de emergencia para discutir el envío de ayuda a la región asolada. Más tarde, en una declaración a *[[El Archivo Local]]*, declaró que Elendel tenía suficientes suministros en reserva para cuatro meses, después de los cuales el grano empezaría a ir al mejor postor. Predijo que los panaderos empezarían a producir whisky en lugar de pan, ya que así se obtendrían mayores beneficios.[1]

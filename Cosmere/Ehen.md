@@ -1,12 +1,10 @@
-|**Ehen**|
+---
+url: "https://es.coppermind.net/wiki/Ehen"
+---
+|**Ehen **||
 |-|-|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Ehen** is a well-known [[Aonic\|Aonic]] poet on [[Sel\|Sel]]. Their name is derived from [[/wiki/Aon#Ehe]], which literally means "fire", but is also associated with danger. Poets and artists such as Ehen sometimes take a new name based on Ehe upon reaching maturity as an artist, to signify the inherent danger of artistry and to distance themselves from their older works.
-
-
-
-https://coppermind.net/wiki/Ehen
+**Ehen** es un conocido poeta [[Aónico\|aónico]] de [[Sel]]. Su nombre deriva del [[Aon\|aon Ehe]], que literalmente significa "fuego", pero también se asocia con el peligro. Los poetas y artistas como Ehen a veces adoptan un nuevo nombre basado en este aon al alcanzar la madurez como artista, para significar el peligro inherente al arte y distanciarse de sus obras más antiguas.[1]

@@ -1,15 +1,14 @@
-|**Fiksin**|
+---
+url: "https://es.coppermind.net/wiki/Fiksin"
+---
+|**Fiksin **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*Fiksin was a boot-licker, not a scholar.*”
-\-Ellista on Fiksin.[1]
+>“*Fiksin era un lameculos, no un erudito.*”
+>\- Ellista sobre Fiksin.[1]
 
-**Fiksin** is a scholar of [[Dawnchant\|Dawnchant]] on [[Roshar\|Roshar]].
-[[Urv\|Urv]] said Fiksin concluded that all Dawnchant books came from a central location, so [[Ellista\|Ellista's]] effort in recording where each text was found was not worthwhile. However, Ellista discarded that notion and insulted Fiksin, claiming Fiksin was not a true scholar. Then, she provided evidence that the Dawnchant writing system was used all across Roshar.
+**Fiksin** es un erudito del [[Canto del alba\|canto del alba]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Fiksin
+[[Urv]] le dijo a Fiksin que todas las obras del canto del alba provenían de una única ubicación, por lo que el esfuerzo de [[Ellista]] por registrar dónde se encontró cada texto no tenía valor. Sin embargo, Ellista descartó esa idea e insultó a Fiksin, afirmando que Fiksin no era un verdadero erudito. Luego, ella proporcionó evidencia de que el sistema de escritura del canto del alba se utilizó en todo Roshar.[1]

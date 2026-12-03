@@ -1,18 +1,21 @@
-|**Syre**|
+---
+url: "https://es.coppermind.net/wiki/Syre"
+aliases:
+  - "Jedaver"
+---
+|**Syre **||
 |-|-|
-|**Type**|Sword|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Espada|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
->“*The Teo men prefer more physical contests, such as jousting or broadsword sparring. For a woman, however, the syre is perfect. The light blade allows us to make full use of our dexterity and allows us to capitalize on our superior intelligence.*”
-\-Sarene on the use of syres[1]
+>“*Los hombres teoisos prefieren competiciones más físicas, como las justas o los enfrentamientos con espadas anchas. Para una mujer, sin embargo, el syre es perfecto. La hoja ligera nos permite hacer pleno uso de nuestra destreza y, capitalizar nuestra inteligencia superior. *”
+>\- Sarene sobre el uso de syres[1]
 
+El  **syre** es una espada ligera creada en [[Jaador]] en [[Sel]].[1] Allí fue originalmente conocida como **jedaver**,[2] pero ahora es más comúnmente conocida por su nombre en [[Fjordell\|fjordell]], syre.[1][3]
 
-The **syre** is a light sword created in [[Jaador\|Jaador]] on [[Sel\|Sel]]. In Jaador, it was originally known as a **jedaver**, but is now more commonly known by its [[Fjordell\|Fjordell]] name, syre.
-In [[Jaador\|Jaador]], the syre was originally a weapon for scouts, but fell into disuse before being reintroduced as a fencing weapon for the nobility. From there, the use of syres spread to [[Duladel\|Duladel]], where they are sometimes known as **kmeer**. Duladel, however, was generally neutral, and the republican class turned fencing with the syre into a sport rather than using it for potentially lethal duels. Modern day Dulas consider the ability to fence with a syre a requirement for being viewed as a soldier, regardless of how many battles a person has won. From Duladel, syres skipped over [[Arelon\|Arelon]], as the [[Elantrian\|Elantrians]] disapproved of anything resembling violence, but made their way to [[Teod\|Teod]], where fencing with them became a sport for women instead of men.
-When [[Sarene\|Sarene]] moved to Arelon, she brought several of her syres with her, and eventually began teaching the noblewomen to fence, thus introducing the sport to Arelon.
-[[Raoden\|Raoden]], posing as a [[Duladel\|Dula]] named Kaloo, said that though Dulas can duel well, a syre isn't much good against a trained soldier.
+En [[Jaador]], el syre era originalmente un arma para exploradores, pero cayó en desuso antes de ser reintroducido como arma de esgrima para la nobleza.[1] A partir de ahí, el uso de syres se extendió a [[Duladel]], donde a veces se conocen como **kmeer**.[4] Duladel, sin embargo, era generalmente neutral, y la clase republicana convirtió el esgrima con el syre en un deporte en lugar de utilizarlo para duelos potencialmente letales. En la actualidad, los dulas consideran que saber esgrimir una syre es un requisito para ser considerado un soldado, independientemente del número de batallas que haya ganado. De Duladel, los syres pasaron a [[Arelon]], ya que los [[Elantrino\|elantrinos]] desaprobaban todo lo que se pareciera a la violencia, pero llegaron a [[Teod]], donde la esgrima con ellos se convirtió en un deporte para mujeres en lugar de hombres.[1]
 
+Cuando [[Sarene]] se trasladó a Arelon, trajo consigo varios de sus syres, y con el tiempo empezó a enseñar a las nobles a practicar la esgrima, introduciendo así este deporte en Arelon.[1]
 
-
-https://coppermind.net/wiki/Syre
+[[Raoden]], haciéndose pasar por un [[Duladel\|dula]] llamado Kaloo, dijo que aunque los habitantes de Duladel puede batirse en duelo bien, un syre no sirve de mucho contra un soldado entrenado.[5]

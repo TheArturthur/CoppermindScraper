@@ -1,14 +1,13 @@
-|**Tallan**|
+---
+url: "https://es.coppermind.net/wiki/Tallan"
+---
+|**Tallan **||
 |-|-|
-|**Died**|1173, [[Battle of Narak\|Battle of Narak]]|
-|**Groups**|Kholin army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|1173, [[Batalla de Narak]][1]|
+|**Grupo **|Ejército de Kholin|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Tallan** is a captain in the [[House Kholin\|Kholin]] army on the [[Shattered Plains\|Shattered Plains]] of [[Roshar\|Roshar]].
-He led the Eighth Company in the Fifth Battalion, which was its police force. He was good friends with [[Colot\|Colot]], but died in the [[Battle of Narak\|Battle of Narak]].
+**Tallan** es un capitán del ejército [[Casa Kholin\|Kholin]] en las [[Llanuras Quebradas]] de [[Roshar]].
 
-
-
-https://coppermind.net/wiki/Tallan
+Dirigía la Octava Compañía del Quinto Batallón, que era su cuerpo de guardia.[1] Era buen amigo de [[Colot]], pero murió en la [[Batalla de Narak\|batalla de Narak]].[1]

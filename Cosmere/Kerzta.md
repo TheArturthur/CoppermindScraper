@@ -1,41 +1,43 @@
-|**Kerzta**|
+---
+url: "https://es.coppermind.net/wiki/Kerzta"
+aliases:
+  - "De Kerzta"
+  - "Kerztiano"
+  - "Kli"
+---
+|**Kerzta **||
 |-|-|
-||
-|**Capital**|[[Ker Kedasha\|Ker Kedasha]]|
-|**Region**|[[Dayside\|Dayside]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Mapa-lado-diurno.png]]||
+|**Capital **|[[Ker Kedasha]]|
+|**Región **|[[Lado Diurno]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Kerzta** is an influential nation on the Dayside of [[Taldain\|Taldain]].
+**Kerzta** es una nación influyente del Lado Diurno de [[Taldain]].
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 History. [[#History]] 
-3 Politics. [[#Politics]] 
-4 Culture. [[#Culture]] 
-5 Notes. [[#Notes]] 
+Kerzta se encuentra en la región suroeste del Lado Diurno. Limita al este con [[Lossand]] y el [[Kerla]], y la frontera norte no está bien definida. La capital de Kerzta es [[Ker Kedasha]].[1]
 
+A pesar de que en Kerzta no hay ríos ni masas de agua dulce, la nación no está situada en un desierto debido a la prevalencia de [[Parra dorim\|parrras dorim]].[2]
 
-## Geography
-Kerzta is located in the southwest region of Dayside. It is bordered to the east by [[Lossand\|Lossand]] and the [[Kerla\|Kerla]], and the northern border is not well defined. The capital of Kerzta is [[Ker Kedasha\|Ker Kedasha]].
-Despite no rivers or bodies of fresh water in Kerzta, the nation is not located in a desert due to the prevalence of [[Dorim vine\|dorim vines]].
+## Historia
 
-## History
-The kingship of Kerzta has been historically controlled by the high priest. As a result, Kerzta was often at war with Lossand in the past for religious and political reasons. Over time, the nobility began to be dominated by more merchants than priests, which led to the crowning of a high merchant as king 200 years ago. This brought a time of relative peace for the sake of economic gain.
+La realeza de Kerzta ha estado controlada históricamente por el sumo sacerdote. Como consecuencia, Kerzta estuvo a menudo en guerra con Lossand en el pasado por motivos religiosos y políticos. Con el tiempo, la nobleza empezó a estar dominada por más mercaderes que sacerdotes, lo que condujo a la coronación de un alto mercader como rey hace 200 años.[2] Esto trajo una época de relativa paz en aras del beneficio económico.
 
->“*The A'kar has much popularity'n. He says he destroyed the Ry'Kenshan, that the Sand Lord is very pleased with him. And the time of Choosing comes very soon...*”
-\-a Kerztian merchant to Kenton[2]
+>“*El nuevo a’Kar tiene mucha popularidad. Afirma que al Señor de la Arena le complace que haya destruido a toda tu gente.  Y el Momento de Elegir se aproxima…*”
+>\- Un mercader kerztiano a Kenton[2]
 
-## Politics
-Kerzta is ruled by a king who is elected every fifty years by the nobility in an event known as the Choosing. The current king of Kerzta is the high merchant, from the merchant DaiKeen.
-The nobility of Kerzta are known as the **Klin**. The Kli title is hereditary, passing from father to son.
-The current A'kar's popularity has increased dramatically in recent times, leading many to believe he will be elected king in the upcoming Choosing. He claims to have earned the [[Sand Lord\|Sand Lord's]] favor by seeing the [[Sand mastery\|sand masters]] destroyed.
+## Políticas
 
-## Culture
-Kerztian social structure is shaped by the [[DaiKeen\|DaiKeenin]], which determine ones profession and class. 
-Most people in Kerzta follow [[Ker'reen\|Ker'reen]], which calls for worship of the Sand Lord and vehemently denounces sand mastery.
+Kerzta está gobernada por un rey que es elegido cada cincuenta años por la nobleza en un acontecimiento conocido como la Elección. El actual rey de Kerzta es el alto comerciante, el mercader DaiKeen.[2]
 
+La nobleza de Kerzta se conoce como los **klin'**. El título es hereditario y pasa de padres a hijos.[2]
 
+La popularidad del actual A'Kar ha aumentado drásticamente en los últimos tiempos, lo que lleva a muchos a creer que será elegido rey en la próxima Elección. Afirma haberse ganado el favor del [[Señor de la Arena]] al ver destruidos a los [[Maestría de la arena\|maestros de la arena]].[2]
 
-https://coppermind.net/wiki/Kerzta
+## Cultura
+
+La estructura social kerztiana está conformada por los [[DaiKeen]], que determinan la profesión y la clase de cada uno.
+
+La mayoría de los habitantes de Kerzta siguen la [[Religión ker'reen\|religión ker'reen]], que llama a adorar al Señor de la Arena y denuncia con vehemencia la maestría de la arena.[2]

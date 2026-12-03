@@ -1,35 +1,35 @@
-|**Melishi**|
+---
+url: "https://es.coppermind.net/wiki/Melishi"
+---
+|**Melishi **||
 |-|-|
-|**Abilities**|[[Order of Bondsmiths\|Bondsmith]]|
-|**Bonded With**|The [[Sibling\|Sibling]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] |
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Capacidades **|[[Orden de los Forjadores de Vínculos\|Forjador de Vínculos]]|
+|**Vinculado con **|El [[Hermano]][1]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Forjadores de Vínculos\|Forjadora de Vínculos]])|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Melishi** is a historical [[Knight Radiant\|Knight Radiant]] of the [[Order of Bondsmiths\|Order of Bondsmiths]] on [[Roshar\|Roshar]].
+**Melishi** es un [[Caballero Radiante]] de la [[Orden de los Forjadores de Vínculos]] en [[Roshar]].[2]
 
-## Attributes and Abilities
-For more information, see [[/wiki/Order of Bondsmiths#Abilities]].
-Melishi was bonded to the [[Sibling\|Sibling]], which allowed him to use the [[Surge\|Surges]] of [[Tension\|Tension]] and [[Adhesion\|Adhesion]]. The Sibling was exceptionally selective regarding their bonded human, and mentions taking years to find a human that fit them exactly.
-Melishi can presumably utilize the Surges similarly to others of his Order. For example, the [[Stormfather\|Stormfather]] says that Melishi was able to see the [[Connection\|Connections]] between people as Dalinar does. He also seems to be an expert regarding [[Fabrial\|fabrials]], based on the nature of Urithiru and the protections he put in place for the Sibling.
+## Atributos y habilidades
 
-## History
->“*[Melishi] could make no specific account of his process; it was related to the very nature of the Heralds and their divine duties, an attribute the Bondsmiths alone could address.*”
-\-Words of Radiance, chapter 30, page 18[2]
+Melishi estaba vinculado con el [[Hermano]],[1] lo que le permitía usar las [[Potencia\|Potencias]] de [[Tensión]] y [[Adhesión]].[3] El Hermano fue excepcionalmente selectivo al escoger un humano al que vincularse, y menciona que pasaron muchos años antes de que consiguiera encontrar a uno que encajara bien.[4]
 
+Melishi seguramente puede usar las Potencias igual que otros de su orden. Por ejemplo, el [[Padre Tormenta]] dice que Melishi podía ver las [[Conexión\|Conexiones]] entre personas igual que Dalinar.[5] También parece experto en [[Fabrial\|fabriales]] debido a la naturaleza de Urithiru y a las protecciones que creó para el Hermano.[1]
 
-Melishi is thought to have lived several thousand years ago, and was likely the only Bondsmith of his generation. Like the other Radiants, he fought against the [[Voidbringer\|Voidbringers]] during the [[False Desolation\|False Desolation]]; the book *[[Words of Radiance (in-world)\|Words of Radiance]]* stated that he was determined to destroy them using abilities unique to the Bondsmith order. His plan was related to the nature of the [[Herald\|Heralds]] and he was not able to fully explain it to the other orders of Radiants.
-The [[Urithiru gem archive\|Urithiru gem archive]] held some additional details about Melishi's plan. Melishi and other scholar Radiants of the time believed that the [[Unmade\|Unmade]] [[Ba-Ado-Mishram\|Ba-Ado-Mishram]] had [[Connection\|Connected]] to the [[Parsh\|parsh]] and was supplying them with [[Voidlight\|Voidlight]], facilitating their [[/wiki/Regal#Forms of Power]]. The Radiants intended to capture Ba-Ado-Mishram using Melishi's abilities and a [[Perfect gemstone\|perfect gemstone]], denying them Voidlight and thus bringing the war to an end. However, [[Naze-daughter-Kuzodo\|Naze-daughter-Kuzodo]] was concerned about the unintended side effects of Melishi's actions. The specific outcome of Melishi's plan is not known, but the events surrounding this conflict are believed to be the basis of the legendary [[False Desolation\|False Desolation]]. [[Sylphrena\|Sylphrena]] comments to [[Kaladin\|Kaladin]] that when the parsh were "conquered", their Connection and [[Identity\|Identity]] were damaged, creating what was known as "[[Slaveform\|slaveform]]" for several millennia.
+## Historia
 
->“*I hate humans. Humans twist what is said and always make themselves out to be right. How long until you demand that I bond a human, give up my freedom, and risk my life? I'm sure you’ll have wonderful explanations as to why I should absolutely do that.*”
-\-The Sibling, to Navani[15]
+>“*[Melishi] could make no specific account of his process; it was related to the very nature of the Heralds and their divine duties, an attribute the Bondsmiths alone could address. *”
+>\- Palabras radiantes, capítulo 30, página 18[2]
 
+Se cree que Melishi vivió hace varios miles de años y seguramente fue el único Forjador de Vínculos de su generación.[6] Al igual que los otros Radiantes, luchó contra los [[Portadores del Vacío]] durante la [[Falsa Desolación]]; el libro *[[Palabras radiantes (in-world)\|Palabras radiantes]]* decía que estaba determinado a destruirlos usando habilidades únicas de la Orden de los Forjadores de Vínculos.[2] Su plan estaba relacionado con la naturaleza de los [[Heraldo\|Heraldos]] y no podía explicarlo del todo a las otras órdenes de Radiantes.[2]
 
-Melishi is also the creator of the barrier surrounding the [[Sibling\|Sibling's]] pillar at the heart of [[Urithiru\|Urithiru]], which is powered by four gemstone nodes throughout the tower. The Stormfather refers to the Sibling being hurt by humanity in the past and the Sibling expresses significant bitterness towards Melishi, blaming him for their loss of freedom and risking their life. The Sibling also had an aversion to fabrials since they involved imprisoning spren. However, at least some of Melishi's actions proved necessary to protect the Sibling and Urithiru from invasion. The Sibling somehow knew to end their bond with Melishi voluntarily before the [[Recreance\|Recreance]] so they would not become a [[Deadeye\|deadeye]], and they swore to never bond another human, only reluctantly bonding [[Navani\|Navani]] out of necessity.
+El [[Archivo de gemas de Urithiru\|archivo de gemas de Urithiru]] tenía algunos detalles adicionales sobre el plan de Melishi. Melishi y otros Radiantes eruditos de la época creían que la [[Deshecho]] [[Ba-Ado-Mishram]] se había [[Conexión\|Conectado]] con los [[Parsh\|parsh]][7] y les estaba dando [[Luz del vacío\|luz del vacío]], lo que les facilitó sus [[Regio\|formas de poder]].[8] Los Radiantes querían capturar a Ba-Ado-Mishram usando las habilidades de Melishi y una [[Gema perfecta\|gema perfecta]],[9][10] lo que, al evitar que usaran luz tormentosa, terminaría la guerra.[11][12] Sin embargo, [[Naze-hija-Kuzodo]] estaba preocupada por los efectos secundarios involuntarios de las acciones de Melishi.[8] Se desconocen las consecuencias específicas del plan de Melishi, pero se cree que los acontecimientos que rodean este conflicto son la base de la legendaria [[Falsa Desolación]].[13] [[Sylphrena]] le comenta a [[Kaladin]] que cuando los parsh fueron «conquistados», su Conexión e [[Identidad]] quedaron dañadas, lo que creó la «[[Forma esclava\|forma esclava]]» durante varios milenios.[14]
 
+>“*I hate humans. Humans twist what is said and always make themselves out to be right. How long until you demand that I bond a human, give up my freedom, and risk my life? I'm sure you’ll have wonderful explanations as to why I should absolutely do that. *”
+>\- El Hermano a Navani[15]
 
-
-https://coppermind.net/wiki/Melishi
+Melishi también es el creador de la barrera que rodea el pilar del [[Hermano]] en el corazón de [[Urithiru]], que funciona gracias a cuatro nodos en forma de gemas repartidas por la torre. El Padre Tormenta menciona que el Hermano fue herido por la humanidad en el pasado[16] y el Hermano expresa bastante rencor hacia Melishi, puesto que arriesgó su vida y lo culpa de su pérdida de libertad.[1][15] El Hermano también siente aversión hacia los fabriales porque funcionan con spren presos.[17] Sin embargo, por lo menos algunas de las acciones de Melishi acabaron siendo necesarias para proteger al Hermano y Urithiru de una invasión.[1] De algún modo, el Hermano sabía una manera de cortar su vínculo con Melishi voluntariamente antes de la [[Traición]] para evitar convertirse en [[Ojomuerto\|ojomuerto]],[18] y juró que nunca se vincularía con otro humano. Solo se vinculó con [[Navani]] a regañadientes por necesidad.[17]

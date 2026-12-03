@@ -1,58 +1,51 @@
-|**Triax**|
+---
+url: "https://es.coppermind.net/wiki/Triax"
+---
+|**Triax **||
 |-|-|
-||
-|**Occupied by**|[[Voidbringer\|Voidbringers]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Triax_locator.png]]||
+|**Ocupado por **|[[Portadores del Vacío]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Triax** is a small nation in southern [[Roshar\|Roshar]]. It borders [[Jah Keved\|Jah Keved]] to the east, and [[Tu Fallia\|Tu Fallia]] to the west, with its northern border abutting a mountain range, and its southern border abutting the [[Tarat Sea\|Tarat Sea]].
+**Triax** es una pequeña nación en el sur de [[Roshar]]. Limita con [[Jah Keved]] por el este y con [[Tu Fallia]] por el oeste. La frontera septentrional colinda con una cadena montañosa, mientras que la frontera meridional colinda con el [[Mar de Tarat\|mar de Tarat]].[1]
 
-## Contents
+## Geografía y ecología
 
-1 Geography and Ecology. [[#Geography and Ecology]] 
-2 Culture. [[#Culture]] 
+El país se ubica en la zona sur del centro de Roshar, entre una cadena montañosa que no tiene nombre y el [[Mar de Tarat\|mar de Tarat]]. Limita con [[Tu Fallia]] por el oeste y con [[Jah Keved]] por el este. Un único río divide al país en dos. A pesar de su amplia costa en el [[Mar de Tarat\|mar de Tarat]], no tiene puertos o asentamientos con gran relevancia mundial.[1] Tiene un área de aproximadamente 336 000 km2.[2]
 
-2. [[#Mining and Metals]] 
-2. [[#Architecture]] 
+El área que rodea a Triax y [[Tu Fallia]] es extraordinariamente frondosa en comparación con las naciones más orientales, como [[Alezkar]]. Dichos territorios están repletos de plantas de todo tipo, como hierbas y enredaderas. También hay una gran cantidad de animales; una de las especies tiene largos tentáculos y una piel correosa en vez de quitina.[3]
 
+La ubicación de Triax cerca del centro de Roshar es lo que le otorga su significativa importancia estratégica. Las montañas que hay al norte y la costa al sur forman un cuello de botella en Triax para cualquier fuerza militar que trate de cruzar el sur del continente. Esto dificulta considerablemente movilizar tropas por la zona y proporciona a su vez una ventaja estratégica para fuerzas defensivas.[4] Sin embargo, esta ventaja puede verse afectada por el control de la [[Puerta Jurada]] cercana, en [[Vedenar]].[5]
 
-3 History. [[#History]] 
+## Cultura
 
-3. [[#Heraldic Epochs]] 
-3. [[#Era of Solitude]] 
-3. [[#The True Desolation]] 
+#### Minería y metalurgia
 
+Según parece, la gente de Triax no se dedica extensamente a la minería, y se puede apreciar que muchos lugareños portan herramientas que no están hechas de metal.[3]
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+#### Arquitectura
 
+El pueblo de Triax vive en pequeñas aldeas, que a menudo se ubican en claros forestales. Las casas están construidas sobre soportes, aunque el riesgo de inundación es bastante pequeño.[3] Parece que la mayoría de edificios de esta área están cubiertos por el mismo tipo de enredaderas que cubren el resto del entorno.[3]
 
-## Geography and Ecology
-The country lies in the southern part of central Roshar, between an unnamed mountain range and the [[Tarat Sea\|Tarat Sea]]. It borders [[Tu Fallia\|Tu Fallia]] to the west and [[Jah Keved\|Jah Keved]] to the east. A single river splits the country in two. Despite a long coastline on [[Tarat Sea\|Tarat Sea]], it has no ports or settlements of global importance. It has an area of around 336,000 km.
-The area around Triax and [[Tu Fallia\|Tu Fallia]] is incredibly lush compared to more eastern nations, such as [[Alethkar\|Alethkar]], these lands are full of plants with many varieties, such as grasses and vines. There are also many animals, one such species of animal has long tentacles and leathery skin instead of chitin.
-Triax's position near the center of Roshar lends it significant strategic importance. For any military force seeking to cross the southern continent, the mountains to the north and the coast to the south form a bottleneck through Triax. This makes moving troops through through the area highly difficult, and provides a defending force with a strategic advantage. However, this advantage may be affected by control of the nearby [[Vedenar\|Vedenar]] [[Oathgate\|Oathgate]].
+## Historia
 
-## Culture
-#### Mining and Metals
-It seems that the people of Triax don’t mine extensively, many of the villagers carry tools that aren’t made from metal.
+### Épocas Heráldicas
 
-#### Architecture
-The people of Triax live in small villages, which are often located in forest clearings. Their houses are built on stilts, although the risk of flooding is quite small. It seems that most of the buildings in this area are overgrown with the same type of vine that covers the rest of the landscape.
+Durante la era de los [[Reinos Plateados]], la región se dividió en dos, dando lugar a [[Makabakam]] y [[Valhav]].[6]
 
-## History
-### Heraldic Epochs
-During the [[Silver Kingdoms\|Silver Kingdoms]] era, the region was split in half between [[Makabakam\|Makabakam]] and [[Valhav\|Valhav]].
-Due to the Desolations, they were constantly returned back to early technological levels, often to the point to making use of stone tools. Though they advanced each time with the help of the Heralds whenever they returned, often helping them to enter into the bronze age, often receiving this assistance from [[Kalak\|Kalak]] and his [[Willshapers\|Willshapers]].
+A causa de las Desolaciones, regresaban continuamente a niveles tempranos de desarrollo tecnológico, y a menudo llegaban al extremo de tener que emplear herramientas de piedra. A pesar de esto, tras cada Desolación iban avanzando con la ayuda de los Heraldos en el momento de su retorno, los cuales solían ayudarles a entrar en la edad de bronce; dicha ayuda solían recibirla de parte de [[Kalak]] y sus [[Escultores de Voluntad]].[7][8][9]
 
-### Era of Solitude
-At some point during the [[Era of Solitude\|Era of Solitude]], the area that would later become Triax was invaded by the Veden king [[NanHar\|NanHar]], although he died during the war and was succeeded by his brother, [[NanKhet\|NanKhet]]. NanKhet died only three months later, giving way to the [[Siln\|Siln]] dynasty; it is unknown if the Veden conquest of Triax was successful, and whether or not it came to be ruled by the Siln dynasty.
-Despite Triax's strategic importance, it seemingly became a relatively obscure country over time. There were no known cities of note, although some trade did occur in the area. [[Vstim\|Vstim]] purchased wormy grain in Triax at a large discount knowing that he could sell it for a profit in other lands. [[Dalinar Kholin\|Dalinar Kholin]] did not have first-hand experience with Triax and other nearby countries, indicating that the area was probably not affected by the many skirmishes between Jah Keved and [[Alethkar\|Alethkar]] during his lifetime.
+### Era de la Soledad
 
-### The True Desolation
-During the [[True Desolation\|True Desolation]], the [[Voidbringer\|Voidbringers]] gathered in [[Marat\|Marat]] and then quickly struck at the strip of land bordering the Tarat Sea, including Triax. Contact with the country, including its [[Spanreed\|spanreeds]], was lost mere weeks after the arrival of the [[Everstorm\|Everstorm]], implying that it was one of the first states that fell to the enemy. Following the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Triax remained under control of [[Odium\|Odium's]] forces. However, after a decisive victory by Queen [[Fen\|Fen]], Dalinar and his coalition maintained naval superiority in the south of the continent, allowing them to use [[Thaylen\|Thaylen]] ships to provide supplies to their troops in [[Emul\|Emul]] without needing to travel through Triax.
+En algún momento durante la [[Era de la Soledad]], el área que se convertiría en Triax fue invadida por el rey veden [[NanHar]], aunque murió durante la guerra y le sucedió su hermano, [[NanKhet]]. NanKhet murió tan solo tres meses después, cediendo el paso a la dinastía [[Siln]];[10] se desconoce si la conquista veden de Triax tuvo éxito y si la nación terminó siendo gobernada por la dinastía Siln.
 
-## Trivia
-At around 336,000 km, it is a little smaller than the total area of Finland. 
+A pesar de la importancia estratégica de Triax, aparentemente terminó siendo un país relativamente irrelevante con el paso del tiempo.*[Falta cita]* No albergaba ciudades conocidas que fueran destacables,*[Falta cita]* aunque sí que tenían lugar algunas actividades comerciales. [[Vstim]] compró grano con gusanos en Triax con un gran descuento, consciente de que podría venderlo y extraer beneficios en otra parte.[11] [[Dalinar Kholin]] no tenía experiencia de primera mano en relación con Triax y otros países cercanos, lo cual indica que probablemente la zona no se viera afectada por las múltiples escaramuzas entre Jah Keved y [[Alezkar]] durante su vida.[3]
 
+### La Verdadera Desolación
 
-https://coppermind.net/wiki/Triax
+Durante la [[Verdadera Desolación]], los [[Portadores del Vacío]] se congregaron en [[Marat]] y en poco tiempo atacaron la franja de tierra que limita con el mar de Tarat, incluyendo Triax. Tan solo unas semanas después de la llegada de la [[Tormenta eterna\|tormenta eterna]] se perdió el contacto con el país, incluyendo sus [[Vinculacañas\|vinculacañas]], lo que implica que fue uno de los primeros estados que cayó en manos del enemigo.[12] Tras la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], Triax permaneció bajo el control de las fuerzas de [[Odium]].[13] Sin embargo, tras una victoria decisiva gracias a la reina [[Fen]], Dalinar y su coalición mantuvieron la superioridad naval en el sur del continente, lo que les permitió emplear barcos [[Thaylenah\|thayleños]] para proveer de suministros a sus tropas en [[Emul]] sin tener que atravesar Triax.[5]
+
+## Curiosidades
+
+- Con aproximadamente 336 000 km2 de superficie, Triax es ligeramente más pequeña que el área total de Finlandia. [2]

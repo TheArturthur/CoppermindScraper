@@ -1,12 +1,12 @@
-|**Kathari**|
+---
+url: "https://es.coppermind.net/wiki/Kathari"
+---
+|**Kathari **||
 |-|-|
-|**Origin**|[[Hraggen\|Hraggen]]|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Origen **|[[Hraggen]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-A **kathari** is a large pink fruit grown in [[Hraggen\|Hraggen]] on [[Sel\|Sel]].
-When the [[New Elantris\|New Elantrians]] got new clothing that was dyed strange colors, [[Galladon\|Galladon]] did not want [[Raoden\|Raoden]] to make fun of him looking like a kathari fruit.
+Un **kathari** es una fruta grande de color rosa que se cultiva en [[Hraggen]] en [[Sel]].[1][2]
 
-
-
-https://coppermind.net/wiki/Kathari
+Cuando los los ciudadanos de [[Nueva Elantris]] consiguieron ropa nueva teñida de colores extraños, [[Galladon]] no quería que [[Raoden]] se burlara de él por parecer una fruta kathari.[1]

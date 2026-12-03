@@ -1,20 +1,24 @@
-|**Torena**|
+---
+url: "https://es.coppermind.net/wiki/Torena"
+---
+|**Torena **||
 |-|-|
-||
-|**Parents**|[[Ahan\|Ahan]], [[Seaden\|Seaden]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Familia **||
+|**Padres **|[[Ahan]], [[Seaden]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Torena** is a noble in the Arelene court on [[Sel\|Sel]].
-She is daughter of Earl [[Ahan\|Ahan]] and Lady [[Seaden\|Seaden]]. She is usually a quiet member of the court gatherings, but helps start the fencing lessons, being the first volunteer. She starts courting [[Shuden\|Shuden]] prior to the [[Invasion of Arelon\|invasion of Arelon]]. She participated in Sarene's [[Widow's Trial\|Widow's Trial]], and is the first of the women to participate. She and [[Kaise\|Kaise]] act as Sarene's train-bearers during her marriage to [[Roial\|Roial]]. She dances and rides with Shuden.
-She disappeared after her father betrayed the group, and only reappeared before the battle. She attends the funeral with her father.
+**Torena** es una noble de la corte de Arelon en [[Sel]].[1]
 
-## Appearance and Personality
-She's a quiet member of the court ladies, and Sarene considers her to be intelligent. She has a surprisingly slim figure given her parents' weight. Her hair is red-gold.
+Es hija del conde [[Ahan]] y de lady [[Seaden]].[1] Suele ser un miembro callado de las reuniones de la corte, pero ayuda a iniciar las clases de esgrima, siendo la primera voluntaria.[2] Comienza a cortejar a [[Shuden]] antes de la [[Invasión de Arelon\|invasión de Arelon]].[3][4][5] Participó en la [[Prueba de Viudedad]] de Sarene, y es la primera de las mujeres en participar.[6][3] Ella y [[Kaise]] actúan sosteniendo la cola del vestido de Sarene durante su matrimonio con [[Roial]].[7] Baila y cabalga con Shuden.[4][8]
 
-## Trivia
-Torena was originally meant to be revealed as [[Eventeo\|Eventeo]]’s spy in [[Arelon\|Arelon]] but this was eventually cut as it distracted from the book's climax. It is unclear if she was still Eventeo's spy in the final draft.
+Desapareció después de que su padre traicionara al grupo, y sólo reapareció antes de la batalla.[9][10] Asiste al funeral con su padre.[11]
 
+## Apariencia y personalidad
 
-https://coppermind.net/wiki/Torena
+Es un miembro tranquilo de las damas de la corte, y Sarene la considera inteligente. Tiene una figura sorprendentemente delgada dado el peso de sus padres.[1] Su cabello es rojo dorado.
+
+## Curiosidades
+
+- En un principio, Torena iba a ser revelada como espía de [[Eventeo]] en [[Arelon]], pero con el tiempo se eliminó porque distraía del clímax del libro.[12] No está claro si seguía siendo la espía de [[Eventeo]] en el borrador final.

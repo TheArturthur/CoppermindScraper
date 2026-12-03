@@ -1,15 +1,13 @@
-|**Hallant**|
+---
+url: "https://es.coppermind.net/wiki/Hallant"
+---
+|**Hallant **||
 |-|-|
-|**Era**|[[Classical Scadrial\|Classical Scadrial]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Era **|Scadrial clásico|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
-The **Hallant** were a people of [[Classical Scadrial\|Classical Scadrial]]. According to [[Sazed\|Sazed]], they were very focused on things like weights, measures, and permissions.
+Los **hallant** eran un pueblo del [[Scadrial clásico]]. Según [[Sazed]], estaban muy centrados en cosas como pesos, medidas y permisos.
 
->“* The imperial religion, with its obligators, actually appears to have arisen from the bureaucratic mercantile system of the Hallant, a people who were very focused on weights, measures, and permissions.*”
-\- Sazed's ruminations[1]
-
-
-
-
-https://coppermind.net/wiki/Hallant
+>“* La religión imperial, con sus obligadores, parece haber surgido del sistema burocrático mercantil de los hallant, un pueblo muy concentrado en pesos, medidas y permisos. *”
+>\- Pensamientos de Sazed [1]

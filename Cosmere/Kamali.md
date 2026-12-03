@@ -1,17 +1,16 @@
-|**Kamali**|
+---
+url: "https://es.coppermind.net/wiki/Kamali"
+---
+|**Kamali **||
 |-|-|
-|**Family**|
-|**Parents**|[[Talakimallo\|Talakimallo]], [[Angola Dartmoor\|Angola Dartmoor]]|
-|**Titles**|Princess of [[Mokia\|Mokia]]|
-|**Nationality**|[[Mokian\|Mokian]]|
-|**Homeworld**|[[Earth (Alcatraz)\|Earth (Alcatraz)]]|
-|**Introduced In**|*[[Alcatraz Versus the Evil Librarians (series)\|Alcatraz Versus the Evil Librarians]]*|
+|**Familia **||
+|**Padres **|[[Talakimallo]], [[Angola Dartmoor]]|
+|**Títulos **|Princess of [[Mokia]]|
+|**Nacionalidad **|De Mokia|
+|**Mundo natal **|[[Tierra (Alcatraz)]]|
 
-Princess **Kamali** is the heir to the throne of Mokia. The [[Knights of Crystallia\|Knights of Crystallia]] evacuate her shortly after the siege of [[Tuki Tuki\|Tuki Tuki]] begins. [[Alcatraz Smedry\|Alcatraz]] returns the rule of Mokia to her the day after the siege is broken and the [[Librarian\|librarians]] are defeated. 
+Princess **Kamali** is the heir to the throne of Mokia. The Knights of Crystallia evacuate her shortly after the siege of [[Tuki Tuki]] begins.[1] [[Alcatraz Smedry\|Alcatraz]] returns the rule of Mokia to her the day after the siege is broken and the librarians are defeated. [2]
 
 ## Relationships
-Princess Kamali is the daughter of King [[Talakimallo\|Talakimallo]] and [[Angola Dartmoor\|Angola Dartmoor]]. This also makes her [[Bastille\|Bastille]] and [[Rikers Dartmoor\|Rikers']] niece and [[Draulin\|Draulin]] and [[Brig Dartmoor\|Brig Dartmoor's]] granddaughter.
 
-
-
-https://coppermind.net/wiki/Kamali
+Princess Kamali is the daughter of King [[Talakimallo]] and [[Angola Dartmoor]]. This also makes her [[Bastille]] and [[Rikers Dartmoor\|Rikers']] niece and [[Draulin]] and [[Brig Dartmoor]]'s granddaughter.

@@ -1,13 +1,13 @@
-|**Tizmar**|
+---
+url: "https://es.coppermind.net/wiki/Tizmar"
+---
+|**Tizmar **||
 |-|-|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Starsight\|Starsight]]*|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Estelar]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Starsight\|Starsight]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Estelar]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Tizmar** is an official in the [[Superiority\|Superiority's]] [[Department of Protective Services\|Department of Protective Services]]. He is uncomfortable being around [[Brade\|Brade]], a licensed human who works with [[Winzik\|Winzik]].
-
-
-
-https://coppermind.net/wiki/Tizmar
+**Tizmar** es un funcionario del [[Departamento de Servicios de Protección]] de la [[Supremacía]]. Se siente incómodo estando cerca de [[Brade]], una humana con licencia que trabaja con [[Winzik]].[1]

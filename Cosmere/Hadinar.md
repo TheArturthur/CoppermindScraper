@@ -1,34 +1,29 @@
-|**Hadinar**|
+---
+url: "https://es.coppermind.net/wiki/Hadinar"
+---
+|**Hadinar **||
 |-|-|
-|**Profession**|Battalionlord|
-|**Groups**|[[Kholinar Wall Guard\|Kholinar Wall Guard]]|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Señor de batallón|
+|**Grupo **|[[Guardia de la Muralla de Kholinar]]🐱︎|
+|**Residencia **|[[Kholinar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Hadinar** is a battalionlord in the [[Kholinar Wall Guard\|Kholinar Wall Guard]] on [[Roshar\|Roshar]] and a trusted associate of Highmarshal [[Azure\|Azure]].
+**Hadinar** es un señor de batallón  en la [[Guardia de la Muralla de Kholinar]] en [[Roshar]] y un oficial de confianza de la alta mariscal [[Celeste]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Es un hombre «rollizo, de gruesos mofletes».[1] Al igual que el resto de la Guardia de la Muralla, es un [[Ojos claros\|ojos claros]],[2] posiblemente de cuarto [[Dahn\|dahn]] debido a su rango.
 
+## Atributos y habilidades
 
-## Appearance and Personality
-He is a "stocky, bejowled fellow." Like the rest of the Wall Guard, he is [[Lighteyes\|lighteyed]], presumably of the fourth [[Dahn\|dahn]] due to his rank. 
+Se desconoce cómo llegó Hadinar a servir en la Guardia de la Muralla, pero parece ser un experto sobre Kholinar. Comandó uno de los cuatro batallones de la Guardia de la Muralla bajo las órdenes de Celeste.[2] Es uno de sus oficiales más importantes, posiblemente en el que más confía. Conoce muchos de los secretos de la alta mariscal, incluyendo su género y el método que utilizaba para evitar que su [[Moldear almas\|moldeador de almas]] fuera detectado por los [[Chilladores\|chilladores]].[1]
 
-## Attributes and Abilities
-It is not known how Hadinar came to serve in the Wall Guard, but he appears to be very knowledgeable regarding Kholinar. He commanded one of the four battalions of the Wall Guard under Azure. He is one of her primary officers, and appears to be the one that she trusts the most. He is aware of several secrets held by Azure, including her gender and the method that she was using to prevent detection of a [[/wiki/Soulcasting#Fabrials]] by the [[Screamers\|screamers]].
+## Historia
 
-## History
-Hadinar was Azure's only officer present at a meeting with [[Kaladin\|Kaladin]] when he revealed his mission under [[Elhokar\|Elhokar]] and the existence of the [[Oathgate\|Oathgates]]. He briefly spoke to [[Beard\|Beard]] about the secret passageways in the Kholinar walls and [[Windblades\|windblades]].
+Hadinar era el único oficial de Celeste presente en la reunión con [[Kaladin]] cuando este reveló su misión bajo el mando de [[Elhokar]] y la existencia de las [[Puerta Jurada\|Puertas Juradas]]. Habló brevemente con [[Barba]] acerca de pasadizos secretos en las murallas de Kholinar y de las [[Hojas del viento\|hojas del viento]].[1]
 
-## Trivia
-Because Hadinar seems to be a confidant of Azure, fans have speculated that he is also a [[Worldhopper\|worldhopper]]; Brandon has only responded with [[RAFO\|RAFO]] when asked about him.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Hadinar
+- Dado que Hadinar parece ser un confidente de Celeste, se ha especulado sobre la posibilidad de que sea también un [[Saltamundos\|saltamundos]]; Brandon sólo ha respondido con [[RAFO]] cuando se le ha preguntado al respecto.[3]

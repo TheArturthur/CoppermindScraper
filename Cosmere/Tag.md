@@ -1,37 +1,33 @@
-|**Tag**|
+---
+url: "https://es.coppermind.net/wiki/Tag"
+---
+|**Tag **||
 |-|-|
-||
-|**Profession**|Mercenary|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Tag_by_Graeme_Brandham.jpg]]||
+|**Oficio **|Mercenario|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*She is trouble. I still think we should just leave her and go.*”
-\-Tag talking about Shallan[1]
+>“*Es un problema. Sigo pensando que deberíamos dejarla y marcharnos. *”
+>\- Tag hablando de Shallan[1]
 
+**Tag** es un mercenario de [[Roshar]]. Trabaja en la banda de esclavos de [[Tvlakv]] junto con [[Bluth]].[2]
 
-**Tag** is a mercenary from [[Roshar\|Roshar]]. He works in [[Tvlakv\|Tvlakv's]] slaving crew along with [[Bluth\|Bluth]].
+## Apariencia y personalidad
 
-## Contents
+Poco se sabe de la apariencia de Tag. Lo más probable es que sea [[Ojos oscuros\|ojos oscuros]] (ya que sirve a las órdenes de [[Tvlakv]] que también lo es), y tiene los dedos gruesos.[1][3]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Tag es un hombre tranquilo, con toda una vida de experiencia, capaz de mantener la cabeza fría incluso en las circunstancias más irritantes o peligrosas.[2][3] Es cauto, prefiere evitar los conflictos cuando son innecesarios y desconfía de cualquier extraño.[4][1] Sin embargo, obedece a sus superiores sin rechistar, incluso maltratando verbal o físicamente a los esclavos para imponer su autoridad[4]; aunque no teme expresar sus opiniones y preocupaciones.[2][5] A cambio, Tvlakv valora lo que tiene que decir.[2]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Little is known about Tag's appearance. He's most likely [[Darkeyed\|darkeyed]] (as he serves under darkeyed [[Tvlakv\|Tvlakv]]), and he has thick fingers.
-Tag is a calm man with a clear lifetime of experience, and can keep a cool head even in most irritating or dangerous circumstances. He's cautious, preferring to avoid conflict when it's unnecessary, and is suspicious of any strangers. He does, however, obey his superiors without question—even verbally or physically abusing slaves to assert his authority—though he isn't afraid of voicing his opinions and concerns. In return, Tvlakv values what he has to say.
+Tag es un mercenario experimentado. Utiliza una lanza, y puede luchar con ella lo suficientemente bien como para defenderse a sí mismo y a otros de los bandidos; es probable que también lleve un garrote.[4][6] Sabe conducir un carro tirado por [[Chull\|chull]] y dar órdenes a los [[Parshmenio\|parshmenios]].[7][1] Es bueno evaluando a la gente, y puede decir de un vistazo quién va a ser problemático.[2][1]
 
-## Attributes and Abilities
-Tag is an experienced mercenary. He uses a spear, and can fight with it well enough to defend himself and others from bandits; he likely carries a cudgel as well. He knows how to drive a [[Chull\|chull]] wagon and how to command [[Parshmen\|parshmen]]. He's good at assessing people, and can tell at a glance who's going to be troublesome.
+## Historia
 
-## History
-It's unclear where Tag was from, but he was not familiar with the [[Unclaimed Hills\|Unclaimed Hills]] during his time as a mercenary. He went there in 1173 along with [[Bluth\|Bluth]] and [[Tvlakv\|Tvlakv]] as part of a caravan that was carrying slaves—including [[Kaladin\|Kaladin]]—to the [[Shattered Plains\|Shattered Plains]]. Although Tag would sometimes abuse Tvlakv's slaves, he was wary of [[Kaladin\|Kaladin]]; following an altercation over a destroyed map, Tag kept his distance.
-Some time later, Tvlakv's caravan met up with [[Shallan Davar\|Shallan Davar]], who had washed ashore after the sinking of the *[[Wind's Pleasure\|Wind's Pleasure]]*. Tvlakv allowed her to travel with them to the warcamps. During that time, Tag drove one of the wagons -- either a slave wagon or the one with the [[Parshmen\|parshmen]], depending on the day. At one point, Tvlakv took Tag aside to disuss Shallan. Tag was suspicious of her, and advised his boss to divest himself of her as quickly as possible. While Tvlakv did not heed his advice, Tag didn't hold this against him.
-When Tvlakv's group found themselves between another caravan and a gang of bandits, Tag initially advised moving aside and letting the latter go after the former, but didn't protest when Shallan rejected the plan. When the bandits attacked, he and Tvlakv went to protect the other caravan. Tag survived the fight, and presumably remained with Tvlakv after they parted ways with Shallan and headed south.
+No está claro de dónde era Tag, pero no conocía las [[Colinas Irreclamadas]] durante su época de mercenario. Fue allí en 1173 junto a [[Bluth]] y [[Tvlakv]] como parte de una caravana que transportaba esclavos (entre los que estaba [[Kaladin]]) a las [[Llanuras Quebradas]].[2] Aunque Tag a veces abusaba de los esclavos de Tvlakv, desconfiaba de [[Kaladin]]; tras un altercado por un mapa destruido, Tag mantuvo las distancias.[2][8]
 
+Algún tiempo después, la caravana de Tvlakv se encontró con [[Shallan Davar]], que había llegado a la costa tras el hundimiento del *[[Placer del Viento]]*. Tvlakv le permitió viajar con ellos a los campos de guerra. Durante ese tiempo, Tag conducía uno de los carros, ya fuera el de los esclavos o el de los [[Parshmenio\|parshmenios]], dependiendo del día.[7][3] En un momento dado, Tvlakv se llevó a Tag aparte para hablar de Shallan. Tag sospechaba de ella y aconsejó a su jefe que se deshiciera de ella lo antes posible. Aunque Tvlakv no siguió su consejo, Tag no se lo echó en cara.[1]
 
-
-https://coppermind.net/wiki/Tag
+Cuando el grupo de Tvlakv se encontró entre otra caravana y una banda de bandidos, Tag aconsejó inicialmente apartarse y dejar que estos últimos persiguieran a los primeros, aunque no protestó cuando Shallan rechazó el plan.[3] Cuando los bandidos atacaron, él y Tvlakv fueron a proteger a la otra caravana.[6] Tag sobrevivió a la pelea,[5] y probablemente permaneció con Tvlakv después de separarse de Shallan y dirigirse al sur.

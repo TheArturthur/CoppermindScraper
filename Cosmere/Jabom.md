@@ -1,11 +1,10 @@
-|**Jabom**|
+---
+url: "https://es.coppermind.net/wiki/Jabom"
+---
+|**Jabom **||
 |-|-|
-|**Nation**|[[Marat\|Marat]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Marat]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Jabom** is a town in southern [[Marat\|Marat]] on [[Roshar\|Roshar]], located along the coast of the [[Southern Depths\|Southern Depths]]. It is east of [[Rossen Dar\|Rossen Dar]], but west of [[Ja Dran\|Ja Dran]].
-
-
-
-https://coppermind.net/wiki/Jabom
+**Jabom** es una localidad del sur de [[Marat]] en [[Roshar]], situada a lo largo de la costa de las [[Profundidades Meridionales]]. Está al este de [[Rossen Dar]], pero al oeste de [[Ja Dran]].[1]

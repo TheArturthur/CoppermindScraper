@@ -1,16 +1,15 @@
-|**Dwookim**|
+---
+url: "https://es.coppermind.net/wiki/Dwookim"
+---
+|**Dwookim **||
 |-|-|
-|**Died**||
-|**Abilities**|[[Yoki-hijo\|Yoki-hijo]], [[Cognitive Shadow\|Cognitive Shadow]]|
-|**Profession**|Yoki-hijo|
-|**Nationality**|[[Torish\|Torish]]|
-|**Homeworld**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Yumi and the Nightmare Painter\|Yumi and the Nightmare Painter]]*|
+|**Fallecido **|[1]|
+|**Capacidades **|[[Yoki-haijo]]🐱︎, [[Sombra cognitiva]]|
+|**Oficio **|Yoki-haijo|
+|**Nacionalidad **|[[De Torio\|de Torio]]|
+|**Mundo natal **|[[Komashi]]|
+|**Universo **|[[Cosmere]]|
 
-**Dwookim** is a [[Torish\|Torish]] [[Yoki-hijo\|yoki-hijo]] who is very active in the [[Reform movement\|reform movement]] prior to her retirement.
-As a reformed yoki-hijo, she often eats, bathes, and makes other decisions for herself. Later in her career, Dwookim works only about half the days of any given week, taking the other days off for rest or other personal reasons. When working, she summons an average of roughly ten [[Hijo\|hijo]] in a session. She eventually retires, presumably at or by the age of seventy. [[Hwanji\|Hwanji]] works as one of Dwookim's attendants for several years.
+**Dwookim** es una [[Yoki-haijo\|yoki-haijo]] de [[Torio]] muy activa en el [[Movimiento reformista\|movimiento reformista]] antes de su jubilación.[2]
 
-
-
-https://coppermind.net/wiki/Dwookim
+Como yoki-haijo reformada, a menudo come, se baña y toma otras decisiones por sí misma. En los últimos años de su vida profesional, Dwookim solo trabaja la mitad de los días de la semana y se toma los demás días libres para descansar o por motivos personales. Cuando trabaja, convoca a una media de unos diez [[Haijo\|haijo]] en una sesión. Finalmente se jubila, presumiblemente a los setenta años. [[Hwanji]] trabaja como asistente de Dwookim durante varios años.[2]

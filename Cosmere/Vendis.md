@@ -1,14 +1,14 @@
-|**Vendis**|
+---
+url: "https://es.coppermind.net/wiki/Vendis"
+---
+|**Vendis **||
 |-|-|
-|**World**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Nalthis]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“*This is not a good time. Our troops still haven’t recovered from those Vendis raids last fall, and with the fires in the granary this winter...*”
-\-Yarda, explaining Idris's war readiness.[1]
+>“*No es un buen momento. Nuestras tropas aún no se han recuperado de esas incursiones vendis del otoño pasado, y con los incendios de los graneros de este invierno... *”
+>\- Yarda, explicando la preparación para la guerra de Idris.[1]
 
-**Vendis** is a place or culture on [[Nalthis\|Nalthis]] circa 327. General [[Yarda\|Yarda]] mentions to King [[Dedelin\|Dedelin]] of [[Idris\|Idris]] that the Vendis raids inflicted damage on the Idrian army, and the Idrians still had not recovered.
-Judging from the similarity of its name to Idris, Vendis could be a place in the mountains near Idris, and often raided the Idrians. However, it could also be a group of people, rather than a place or country.
+**Vendis** es un lugar o cultura en [[Nalthis]] hacia el año 327. El general [[Yarda]] menciona al rey [[Dedelin]] de [[Idris]] que las incursiones vendis infligieron daños al ejército idriano, y que los idrianos aún no se habían recuperado.[1]
 
-
-
-https://coppermind.net/wiki/Vendis
+A juzgar por la similitud de su nombre con Idris, Vendis podría ser un lugar en las montañas cercanas a Idris, y a menudo asaltado por los idrianos. Sin embargo, también podría tratarse de un grupo de personas, más que de un lugar o país.

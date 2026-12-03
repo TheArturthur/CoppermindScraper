@@ -1,18 +1,16 @@
-|**Talatin**|
+---
+url: "https://es.coppermind.net/wiki/Talatin"
+---
+|**Talatin **||
 |-|-|
-|**Abilities**|[[Order of Stonewards\|Stoneward]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] |
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Capacidades **|[[Orden de los Custodios de la Piedra\|Custodio de la Piedra]]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Custodios de la Piedra\|Custodio de la Piedra]])|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*They changed, even as we fought them. Like shadows they were, that can transform as the flame dances. Never underestimate them because of what you first see.*”
-\-A quote from Talatin that was included in The Poem of the Seventh Morning and quoted in Guvlow's Incarnate[1]
+>“*Cambiaron, incluso mientras los combatíamos. Eran como sombras que pueden transformarse mientras baila la llama. Nunca los subestimes por lo que ves primero. *”
+>\- Una cita de Talatin que aparecía en El poema de la séptima mañana y se citaba en Encarnado, de Guvlow[1]
 
+**Talatin** fue un [[Caballero Radiante]] y miembro de la [[Orden de los Custodios de la Piedra]] en [[Roshar]].[1][2] Se desconoce en qué época vivió exactamente, pero se sabe que fue antes del [[Día de la Traición]] y la disolución de la mayoría de órdenes Radiantes.
 
-**Talatin** was a [[Knight Radiant\|Knight Radiant]] and member of the [[Order of Stonewards\|Order of Stonewards]] on [[Roshar\|Roshar]]. It is not known when exactly they lived, but it was prior to the [[Day of Recreance\|Day of Recreance]] and the dissolution of most of the Radiant Orders.
-[[Jasnah Kholin\|Jasnah Kholin]] finds a quote that is attributed to Talatin during her research of ancient Rosharan texts and adds it to [[Jasnah's notebook\|her notebook]]. The quote mentions fighting Voidbringers and warns against their ability to transform.
-
-
-
-https://coppermind.net/wiki/Talatin
+[[Jasnah Kholin]] encuentra una cita atribuida a Talatin mientras investiga textos antiguos rosharianos y la añade a [[Cuaderno de Jasnah\|su cuaderno]].[2] La cita menciona el combate contra los Portadores del Vacío y advierte de su habilidad para transformarse.[1]

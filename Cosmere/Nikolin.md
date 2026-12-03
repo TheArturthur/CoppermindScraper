@@ -1,19 +1,19 @@
-|**Nikolin**|
+---
+url: "https://es.coppermind.net/wiki/Nikolin"
+---
+|**Nikolin **||
 |-|-|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
->“*Of course I'm certain. Would I bother coming here if I weren’t serious? Honestly. You people should allow my steward to make these arrangements. That’s what stewards are for, after all.*”
-\-Nikolin to Edwarn Ladrian.[1]
+>“*Pues claro que lo estoy. ¿Me molestaría en venir hasta aquí de lo contrario? En serio, deberían dejar que se encargara mi mayordomo de estas gestiones. Para eso están los mayordomos, al fin y al cabo. *”
+>\- Nikolin a Edwarn Ladrian.[1]
 
+**Nikolin** es un acaudalado cliente del [[Primer Banco Central]] en [[Scadrial]]. Tiene una historia crediticia muy buena y nunca ha dejado de hacer un pago.[1]
 
-**Nikolin** is a wealthy patron of the [[First Central Bank\|First Central Bank]] on [[Scadrial\|Scadrial]]. He has a very good credit history and has never missed a payment.
+## Historia
 
-## History
-In around 311 [[Catacendre\|PC]], when [[Waxillium Ladrian\|Waxillium Ladrian]] was twelve years old, his uncle [[Edwarn\|Edwarn]] brought him to the First Central Bank to teach him about banking. Edwarn and Wax observed two men seeking loans, a tall, clean man named Nikolin and a dusty poor man named [[Jendel\|Jendel]]. Nikolin had come seeking a loan to finance the purchase of a new boat, while Jendel was seeking a loan so he could lift himself and his family out of the slums and into the middle class. Nikolin was annoyed that he had to come to the bank in person, rather than sending a steward.
-Edwarn told Wax that most banks would only lend money to Nikolin. However, he had instituted a policy wherein the First Central Bank would loan money to riskier debtors, but with unfavorable loan terms such as extremely high interest rates and potential . Edwarn had also marketed aggressively to people that would not normally qualify for a loan. Edwarn and his colleagues had effectively invented  in Elendel.
+Alrededor del año 311 [[Catacendro\|PC]], cuando [[Waxillium Ladrian]] tenía doce años de edad, su tío [[Edwarn]] lo llevó al Primer Banco Central para enseñarle acerca de la banca. Edwarn y Wax observaron a dos hombres que buscaban préstamos, un hombre alto y limpio llamado Nikolin y un hombre pobre y polvoriento llamado [[Jendel]]. Nikolin había venido buscando un préstamo para financiar la compra de un nuevo barco, mientras que Jendel buscaba un préstamo para poder sacarse a él y a su familia de los suburbios y llevarlos a la clase media. Nikolin was annoyed that he had to come to the bank in person, rather than sending a steward.[1]
 
-
-
-https://coppermind.net/wiki/Nikolin
+Edwarn le dijo a Wax que la mayoría de los bancos solo prestarían dinero a Nikolin. Sin embargo, él había instituido una política en la que el Primer Banco Central prestaría dinero a deudores con más riesgo pero con términos de préstamo desfavorables, como tasas de interés extremadamente altas y la posibilidad de embargo de salarios. Edwarn también había hecho una campaña de publicidad agresiva dirigida a personas que normalmente no calificarían para un préstamo. Edwarn y sus colegas habían efectivamente inventado los préstamos subprime en Elendel.[1]

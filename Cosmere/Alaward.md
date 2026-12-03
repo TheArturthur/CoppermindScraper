@@ -1,23 +1,26 @@
-|**Alaward**|
+---
+url: "https://es.coppermind.net/wiki/Alaward"
+---
+|**Alaward **||
 |-|-|
-|**Profession**|Soldier|
-|**Groups**|[[Kholinar Wall Guard\|Kholinar Wall Guard]]|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Soldado|
+|**Grupo **|[[Guardia de la Muralla de Kholinar]]🐱︎|
+|**Residencia **|[[Kholinar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Alaward** is a member of the [[Kholinar Wall Guard\|Kholinar Wall Guard]], and is a part of [[Noro\|Noro's]] squad, Platoon Seven, Squad Two.
+**Alaward** es un miembro de la [[Guardia de la Muralla de Kholinar]] y forma parte del séptimo pelotón, segunda escuadra, de [[Noro]].[1][2]
 
-## Appearance and Personality
-[[Kaladin\|Kaladin]] describes Alaward as a heavyset man. Although his eyes are light, Alaward is of the tenth [[Dahn\|dahn]], the lowest rank of [[Lighteyes\|lighteyes]]. He views 'middlers'—lighteyes who are of at least the eighth dahn but not quite highlords—as useless. During a patrol he insults [[Adolin\|Adolin]], who is disguised as a middler, saying that middlers are "useless for anything but giving bad orders and eating twice as much food as an honest man."
+## Apariencia y personalidad
 
-## History
-Alaward came to know Kaladin as a fellow soldier in his squad. Alaward and another member named [[Vaceslv\|Vaceslv]] tried multiple times to get Kaladin to play cards with them; Kaladin declined, thinking of his experiences with [[Sah\|Sah]] and the other [[Voidbringers\|Voidbringers]].
-Noro's squad, likely including Alaward, was present when Highmarshal [[Azure\|Azure]] revealed how she supplied food for the army.
-Alaward followed Kaladin into [[Kholinar Palace\|Kholinar Palace]] with his squad and fought in the [[/wiki/Siege of Kholinar#Battle of Kholinar Palace]]. Most of his squadmates, including Noro and [[Beard\|Beard]], were killed in the fighting. There were a few survivors, but Alaward is not mentioned as being one of them, and may have died in the battle.
+[[Kaladin]] describe a Alaward como un hombre corpulento.[1] Aunque sus ojos son claros, Alaward pertenece al décimo [[Dahn\|dahn]], el rango más bajo de los [[Ojos claros\|ojos claros]]. Considera inútiles a los 'medieros', es decir, a los ojos claros que tienen al menos el octavo dahn pero no son brillantes señores. Durante una patrulla, insulta a [[Adolin]], que va disfrazado de mediero, diciendo que son "inútiles para todo, excepto para dar malas órdenes y comer el doble de comida que un hombre honrado."[1]
 
+## Historia
 
+Alaward llegó a conocer a Kaladin como compañero de su escuadrón. Alaward y otro miembro llamado [[Vaceslv]] intentaron en múltiples ocasiones que Kaladin jugara a las cartas con ellos; Kaladin se negó, pensando en sus experiencias con [[Sah]] y los demás [[Portadores del Vacío]].[1]
 
-https://coppermind.net/wiki/Alaward
+El escuadrón de Noro, que probablemente incluía a Alaward, estaba presente cuando la alta mariscal [[Celeste]] reveló cómo suministraba alimentos al ejército.[3]
+
+Alaward siguió a Kaladin al [[Palacio de Kholinar\|palacio de Kholinar]] con su escuadrón y luchó en la [[Asedio a Kholinar\|Batalla del Palacio de Kholinar]]. La mayoría de sus compañeros de escuadrón, incluidos Noro y [[Barba]], murieron en el combate.[2] Hubo algunos supervivientes, pero no se menciona a Alaward como uno de ellos, y es posible que haya muerto en la batalla.

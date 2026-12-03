@@ -1,13 +1,13 @@
-|**Jom**|
+---
+url: "https://es.coppermind.net/wiki/Jom"
+---
+|**Jom **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Jom** is a cobbler in [[Kholinar\|Kholinar]].
-He broke his arm before the [[Siege of Kholinar\|Siege of Kholinar]].
-[[Grund\|Grund]] knew of Jom, and suggested to [[Shallan Davar\|Veil]] that Jom would be a good candidate to give extra food to, along with many other candidates. However, the [[Grips\|Grips]] killed all of Grund's friends for the food and terrorized anyone who received food, so it is possible Jom is now dead.
+**Jom** es un zapatero en [[Kholinar]].[1]
 
+Se rompió el brazo antes del [[Asedio a Kholinar\|asedio a Kholinar]].[1]
 
-
-https://coppermind.net/wiki/Jom
+[[Grund]] conocía a Jom y sugirió a [[Shallan Davar\|Velo]] que este sería un buen candidato al que dar comida extra, junto con muchos otros candidatos.[1] Sin embargo, los [[Agarrones]] mataron a todos los amigos de Grund por la comida y aterrorizaron a cualquiera que la recibiera,[2] así que es posible que Jom esté ahora muerto.

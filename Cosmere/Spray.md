@@ -1,18 +1,20 @@
-|**Spray**|
+---
+url: "https://es.coppermind.net/wiki/Spray"
+---
+|**Spray **||
 |-|-|
-|**Type**|Horse|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Caballo|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Spray** is a mare in the [[House Kholin\|Kholin]] warcamp on the [[Shattered Plains\|Shattered Plains]] of [[Roshar\|Roshar]] during the [[War of Reckoning\|War of Reckoning]].
+**Spray** es una yegua del campamento de guerra de los [[Casa Kholin\|Kholin]] en las [[Llanuras Quebradas]] de [[Roshar]] durante la [[Guerra de la Venganza\|guerra de la Venganza]].[1]
 
-## Appearance and Personality
-She is short, with a shaggy mane and brown coat. She is very calm and primarily interested in eating grass and other plants.
+## Apariencia y personalidad
 
-## History
-[[Kaladin\|Kaladin]] chose her as his mount when he was learning to ride a horse. Spray was docile but somewhat stubborn, and she was unwilling to go faster despite Kaladin's urging. [[Adolin Kholin\|Adolin Kholin]] was riding his [[Ryshadium\|Ryshadium]] [[Sureblood\|Sureblood]] nearby and lightly mocked Kaladin, remarking that Spray was fast in her youth, but was at least fifteen years old and was best suited to children.
-Kaladin decided that he needed to try to ride a faster horse, and dismounted Spray in favor of [[Dreamstorm\|Dreamstorm]], despite [[Jenet\|Jenet's]] warnings against doing so. He was bucked off of Dreamstorm, and he returned to Spray.
+Es bajita, de melena desgreñada y pelaje marrón. Es muy tranquila y le interesa sobre todo comer hierba y otras plantas.[1]
 
+## Historia
 
+[[Kaladin]] la eligió como montura cuando estaba aprendiendo a montar a caballo. Spray era dócil pero algo testaruda, y no estaba dispuesta a ir más rápido a pesar de la insistencia de Kaladin. [[Adolin Kholin]] montaba su [[Ryshadio\|ryshadio]], [[Sangre Segura]], cerca y se burló un poco de Kaladin, comentando que Spray fue rápida en su juventud, pero que tenía al menos quince años y era más adecuada para los niños.[1]
 
-https://coppermind.net/wiki/Spray
+Kaladin decidió entonces que necesitaba intentar montar un caballo más rápido, y desmontó a Spray en favor de [[Sueño de Tormenta]], a pesar de las advertencias de [[Jenet]] en contra de hacerlo. Sueño de Tormenta lo derribó y regresó a Spray.[1]

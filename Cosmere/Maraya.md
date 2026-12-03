@@ -1,14 +1,12 @@
-|**Maraya**|
+---
+url: "https://es.coppermind.net/wiki/Maraya"
+---
+|**Maraya **||
 |-|-|
-|**Profession**|Senator|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Maraya** is a member of the [[Elendel\|Elendel]] Senate on [[Scadrial\|Scadrial]].
-She was one of the senators [[Waxillium Ladrian\|Waxillium Ladrian]] attempted to persuade to vote against the [[Elendel Supremacy Bill\|Elendel Supremacy Bill]] in the year 348 [[Catacendre\|PC]], and he was unsure which way she would end up voting.
+**Maraya** es una miembro del Senado de [[Elendel]], en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Maraya
+Es una de las senadoras a las que [[Waxillium Ladrian]] intentó persuadir para que votaran en contra de la [[Ley de la Supremacía de Elendel]].[1]

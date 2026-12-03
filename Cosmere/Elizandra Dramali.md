@@ -1,33 +1,25 @@
-|**Elizandra Dramali**|
+---
+url: "https://es.coppermind.net/wiki/Elizandra_Dramali"
+aliases:
+  - "Elizandra"
+---
+|**Elizandra Dramali **||
 |-|-|
-||
-|**Ethnicity**|[[Koloss\|Koloss]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Allomancer Jak and the Pits of Eltania\|Allomancer Jak and the Pits of Eltania]]*|
+|![[attachments/200px-Elizandra.jpg]]||
+|**Etnia **|[[Koloss]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Alomante Jak y los Pozos de Eltania]]*|
 
-**Elizandra Dramali** is the [[Koloss\|Koloss]]-blooded girlfriend of [[Jak\| Allomancer Jak]].
+**Elizandra Dramali** es la novia  sangre-[[Koloss\|koloss]] de [[Jak\|alomante Jak]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+En los libros de Jak se la describe como una persona muy amable y cariñosa. Sin embargo, también tiene un lado más duro. [[Handerwym]] afirma que "que cualquier frase con menos de tres improperios y un comentario sobre la cuestionable paternidad de Jak no se le puede atribuir fielmente". También amenazó con disparar a Jak en la entrepierna si no incluía cierta frase suya en su libro. A pesar de sus fuertes palabras, le tiene mucho cariño a Jak, para confusión de Handerwym.
 
+![[attachments/200px-Jak_and_Elizandra_by_Shuravf.jpg|Con <<Jak\|Jak>>]] 
+Es delgada, tiene el pelo largo y lleva gafas y pulseras. El propio Jak la describe como extremadamente bella, pero no se sabe si se trata de un ejemplo de hipérbole de Jak. Su piel tiene un ligero tinte azulado debido a su ascendencia koloss, pero lo cubre con maquillaje y guantes.[1] No se sabe si ocultó su herencia a todo el mundo o sólo a Jak.[fn 1]
 
-## Appearance and Personality
-For more images, see [[Elizandra Dramali/Gallery\|/Gallery]].
-She is described in Jak's books as being very gentle and loving. However, she has a harsher side as well. [[Handerwym\|Handerwym]] claims that "any statement that lacks three curses — and a comment about Jak's questionable parentage — cannot truly be attributed to her." She also threatened to shoot Jak in the crotch if he did not include a certain line of hers in his book. Despite her strong words, she is very fond of Jak, much to Handerwym's confusion.
+## Historia
 
-  With <<Jak\|Jak>>
-She is slim, has long hair, and wears glasses and bracelets. Jak himself describes her as being extremely beautiful, but it is uncertain whether this is an example of Jak's hyperbole. Her skin has a slightly blueish tinge due to her Koloss ancestry, but she covers this with makeup and gloves. It is unknown if she hid her heritage from everyone or only Jak.
-
-## History
-The reveal of her koloss blooded heritage in the penultimate episode of the Pits of Eltania almost caused riots in the street of Elendel. A special broadsheet containing the finale was released the next day as a result.
-
-## Trivia
-She may be from the [[Dramal\|Dramal]] clan.
-
-
-https://coppermind.net/wiki/Elizandra_Dramali
+La revelación de su herencia de sangre koloss en el penúltimo episodio de los Pozos de Eltania casi provocó disturbios en las calles de Elendel. Como consecuencia, al día siguiente se publicó una hoja especial con el final.[1]

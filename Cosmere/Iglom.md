@@ -1,13 +1,12 @@
-|**Iglom**|
+---
+url: "https://es.coppermind.net/wiki/Iglom"
+---
+|**Iglom **||
 |-|-|
-|**Profession**|Doctor|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Doctora|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-Dr. **Iglom** is a doctor in the [[DDF\|Defiant Defense Force]].
-She is involved in studying [[Spensa\|Spensa's]] brainwaves. Though Dr. Iglom's colleague, Dr. [[Halbeth\|Halbeth]], believes that the increase in activity in the [[Writellum\|Writellum]] section of Spensa's brain when interacting with the [[Varvax\|Krell]] is proof of the defect, Dr. Iglom is less willing to draw conclusions off data from a single event. [[Ironsides\|Ironsides]] tasks [[Rikolfr\|Rikolfr]] with trying to encourage Dr. Iglom to strongly support the defects existence, particularly in relation to Spensa. In doing so, Ironsides would consider Dr. Iglom to have done her a personal favor.
+La doctora **Iglom** es una médico de la [[FDD\|Fuerza de Defensa Desafiante]].[1]
 
-
-
-https://coppermind.net/wiki/Iglom
+Se dedica a estudiar las ondas cerebrales de [[Spensa]]. Aunque su colega, el doctor [[Halbeth]], cree que el aumento de actividad en la sección [[Writellum]] del cerebro de Spensa al interactuar con los [[Varvax\|krell]] es una prueba del defecto, la doctora Iglom no está tan dispuesta a sacar conclusiones a partir de los datos de un único suceso. [[Férrea]] encarga a [[Rikolfr]] que intente animar a la doctora Iglom a que apoye firmemente la existencia del defecto, sobre todo en relación con Spensa. Al hacerlo, Férrea consideraría que la doctora Iglom le ha hecho un favor personal.[1]

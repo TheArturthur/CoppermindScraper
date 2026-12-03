@@ -1,15 +1,17 @@
-|**Val**|
+---
+url: "https://es.coppermind.net/wiki/Val"
+aliases:
+  - "Clase Val"
+---
+|**Val **||
 |-|-|
-||
-|**Type**|Spacecraft, DDF Ships|
-|**World of Origin**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|![[attachments/200px-DDF_Val-class_Scout_Ship.jpeg]]||
+|**Tipo **|Nave espacial, Nave de la FDD|
+|**Mundo de origen **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-For the character in the Reckoners universe nicknamed Val, see [[Valentine\|Valentine]].
-The **Val** is a class of [[Starfighter\|starfighter]] used by scout teams in the [[DDF\|DDF]].
-Val-class fighters are not heavily armed, as they are designed for scanner avoidance and speed. They have a single 131 Stewart [[Destructor\|destructor]]; larger ships carry as many as four destructors, often using the more powerful 138 Stewart model. The scanning sensors on the Val-class have a longer range and are more sensitive to detail than those used on other DDF ships.
-The members of [[Ranger Flight\|Ranger Flight]] fly Val-class ships.
+El **Val** es una clase de [[Caza estelar\|caza estelar]] utilizada por los equipos de exploradores en la [[FDD]].[1]
 
+Los cazas de clase Val no están muy armados, ya que están diseñados para evitar los escáneres y para ser rápidos. Disponen de un único [[Destructor\|destructor]] Stewart 131; las naves más grandes llevan hasta cuatro destructores, a menudo utilizando el modelo más potente, el 138.[1][2][3] Los sensores de exploración del clase Val tienen un mayor alcance y son más sensibles a los detalles que los utilizados en otras naves de la FDD.[1]
 
-
-https://coppermind.net/wiki/Val
+Los miembros del [[Escuadrón de exploradores\|escuadrón de exploradores]] pilotan naves de clase Val.[2]

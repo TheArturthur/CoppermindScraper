@@ -1,35 +1,32 @@
-|**Longard**|
+---
+url: "https://es.coppermind.net/wiki/Longard"
+---
+|**Longard **||
 |-|-|
-|**City**|[[Elendel\|Elendel]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Ciudad **|[[Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Longard** is a district in the Fifth Octant of [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-It is the location of a foundry which the [[Vanishers\|Vanishers]] use as a base of operations.
+**Longard** es un distrito en el Quinto Octante de [[Elendel]] en [[Scadrial]].[1]
 
-## Contents
+Es donde se encuentra una fundición que los [[Desvanecedores\|desvanecedores]] utilizan como base de operaciones.[2][3]
 
-1 Notable Locations. [[#Notable Locations]] 
+## Ubicaciones importantes
 
-1. [[#Foundry]] 
+### Fundición
 
+La fundición es un edificio de dos plantas de altura al sureste del 5º-6º canal. Tiene un tejado plano con numerosas chimeneas.[3] Cenizas y escoria se amontonaban a lo largo de las paredes. Las ventanas parecen estar cubiertas de hollín, pero en realidad han sido oscurecidas intencionalmente para ocultar el trabajo que se realiza en el interior. Uno de los lados completos del edificio es una enorme puerta que puede deslizarse hacia un lado sobre ruedas, permitiendo un acceso fácil al canal.
 
-2 History. [[#History]] 
-3 Notes. [[#Notes]] 
+En el interior, la mitad del edificio tiene un techo que es el doble de alto de lo normal.[3] La otra mitad tiene un piso superior que contiene suficiente espacio para alojar a alrededor de cincuenta hombres. La fundición no tiene ningún equipo de forja u otras herramientas. Hay áreas oscurecidas en el suelo donde solía estar el equipo, y cerca de estos lugares todavía hay [[Aluminio\|aluminio]] enfriado que se derritió sobre el suelo. Debido a las ventanas oscurecidas, hay poca luz en el interior, y huele a carbón y fuego.
 
+Hay pocas cosas en el desván trasero de la fundición.[3] Está conectado al piso inferior a través de una escalera en la parte trasera. Sirvió como un alojamiento donde podrían vivir alrededor de cincuenta hombres o más. El interior está lleno de armarios rotos, cajas y una selección aleatoria de objetos viejos.
 
-## Notable Locations
-### Foundry
-The foundry is a two-story tall building located on the southeast side of the 5th 6th Canal. It has a flat roof with lots of chimneys. Ashes and slag were heaped in piles along one of its walls. The windows appear to be covered in soot, but they have actually been intentionally darkened to hide the work going on inside. One full side of the building is a massive door that can be slid aside on wheels, allowing for easy access to the canal.
-On the interior, half of the building has a ceiling that is double the normal height. The other half has an upper floor which contains quarters fit for around fifty men. The foundry is clear of any forging equipment or other tools. There are darkened areas of the floor where the equipment used to be, and close to these places there is still cooled [[Aluminum\|aluminum]] that melted to the floor. Due to the darkened windows, there is little light on the interior, and it smells of coal and fire.
-There are few things in the upper loft in the rear of the foundry. It is connected to the ground floor via a staircase in the back. It served as a living quarters that could fit around fifty men or so. The interior is full of broken cupboards, boxes, and a random assortment of old junk.
+## Historia
 
-## History
-The foundry was used as a hideout by the Vanishers for an unknown length of time, perhaps since their inception. Around fifty men lived and worked in the foundry, acting as workers to avoid suspicion. They kept much of their equipment in there, including the [[Machine\|Machine's]] crane apparatus used to swap out the train cars they stole. The Vanishers intentionally darkened the windows with soot to hide what they were doing in there. In addition to storage and living quarters, the foundry was also used for actual forging. The aluminum that was stolen was reworked into guns and bullets by an imprisoned [[Nouxil\|Nouxil]] in the foundry, which were used in the Vanishers' crimes to counteract [[Allomancy\|Allomancy]].
-After the attack on the [[Yomen-Ostlin wedding dinner\|Yomen-Ostlin wedding dinner]], in which several members of the Vanishers were captured, [[Miles Dagouter\|Miles Dagouter]] and [[Clamps\|Clamps]] had the foundry evacuated. Clamps rigged the both floors of the building with dynamite, to kill any who attempted to search the building. The Vanishers removed all the possessions and equipment to the foundry beneath the [[Ironspine Building\|Ironspine Building]].
-After one of the captured Vanishers, [[Sindren\|Sindren]], was tricked into revealing the existence of the Longard foundry, [[Waxillium Ladrian\|Waxillium Ladrian]], [[Wayne\|Wayne]], and [[Marasi Colms\|Marasi Colms]] investigated the building. They interviewed nearby beggars about the activities going on in the building. Wax and Wayne cleared the building of any explosives, but found it almost entirely scrubbed clean. However, Wax found an empty box of [[Citizen Magistrate\|Citizen Magistrate]] cigars, that had numbers written upon it. Recognizing this as the brand smoked by Miles, Wax's suspicions about his role as leader of the Vanishers were confirmed. Later, he comes to realize that the notes on the box were Miles' attempt at keeping rack of [[Edwarn Ladrian\|Mister Suit's]] comings and goings.
-Around a year later, just prior to the rogue [[Kandra\|kandra]] [[Paalm\|Paalm's]] attempted to overthrow the government of [[Elendel\|Elendel]], angry picketers were lining up along Longard Street during one of Governor [[Replar Innate\|Replar Innate's]] speeches to protest governmental corruption and other issues.
+La fundición fue utilizada como escondite por los desvanecedores durante un tiempo desconocido, quizás desde su creación. Alrededor de cincuenta hombres vivían y trabajaban en la fundición, actuando como trabajadores para evitar sospechas.[3] Mantenían gran parte de su equipo allí, incluyendo el aparato de grúa de la [[Máquina]] utilizada para cambiar los vagones de tren que robaban. Los desvanecedores oscurecieron intencionalmente las ventanas con hollín para ocultar lo que estaban haciendo allí. Además de ser utilizado para almacenamiento y alojamiento, la fundición también se utilizaba para la forja real. El aluminio que fue robado fue reutilizado en armas y balas por [[Nouxil]][4] que estaba encarcelado allí, las cuales eran usadas en los crímenes de los desvanecedores para  contrarrestar la [[Alomancia\|alomancia]].[5]
 
+Tras el ataque al [[Banquete nupcial Yomen-Ostlin\|banquete nupcial Yomen-Ostlin]], en el cual fueron capturados numerosos miembros de los desvanecedores,[6] [[Miles Dagouter]] y [[Clamps]] evacuaron la fundición.[3] Clamps instaló dinamita en ambos pisos del edificio,[7] para matar a cualquiera que intentase buscar en el edificio. Los desvanecedores se llevaron todas sus posesiones y equipamiento a la fundición bajo el [[Edificio Columna de Hierro]].[8]
 
+Después de que uno de los desvanecedores capturados, [[Sindren]], fuese engañado para revelar la existencia de la fundición Longard,[2] [[Waxillium Ladrian]], [[Wayne]], y [[Marasi Colms]] investigaron el edificio.[3] Entrevistaron a mendigos cercanos sobre las actividades que se llevaban a cabo en el edificio. Wax y Wayne desactivaron los explosivos en el edificio, pero encontraron que estaba casi completamente limpio de rastros. Sin embargo, Wax encontró una caja vacía de puros [[Magistrados ciudadanos]], que tenía números escritos sobre ella. Reconociéndola como la marca que fumaba Miles, las sospechas de Wax sobre su papel como líder de los desvanecedores fueron confirmadas. Más tarde, se da cuenta de que las anotaciones en la caja eran un intento de Miles de mantener un registro de las entradas y salidas del [[Edwarn Ladrian\|Señor Conjunto]].[9]
 
-https://coppermind.net/wiki/Longard
+Sobre un año después, justo antes de que la [[Kandra\|kandra]] renegada [[Paalm]] intentase derrocar al gobierno de [[Elendel]], manifestantes enojados se estaban alineando a lo largo de la calle Longard durante uno de los discursos del gobernador [[Replar Innate]] para protestar contra la corrupción gubernamental y otros problemas.[10]

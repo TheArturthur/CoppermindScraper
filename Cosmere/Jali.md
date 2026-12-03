@@ -1,14 +1,14 @@
-|**Jali**|
+---
+url: "https://es.coppermind.net/wiki/Jali"
+---
+|**Jali **||
 |-|-|
-|**Died**|[[Battle of Kholinar\|Battle of Kholinar]] ? 1174|
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|[[Batalla de Kholinar]] ? 1174[1]|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Jali** was part of the group of [[Singer\|singers]] that [[Kaladin\|Kaladin]] met in the time he spent traveling to [[Revolar\|Revolar]]. 
-Jali was killed by [[Noro\|Noro]] in the battle in [[Kholinar\|Kholinar's]] palace during the [[Siege of Kholinar\|Siege of Kholinar]].
+**Jali** formaba parte del grupo de [[Cantores\|cantores]] que [[Kaladin]] conoció en el tiempo que pasó viajando a [[Revolar]].
 
-
-
-https://coppermind.net/wiki/Jali
+Fue asesinado por [[Noro]] en la batalla en el palacio de [[Kholinar]] durante el [[Asedio a Kholinar\|asedio a Kholinar]].[1]

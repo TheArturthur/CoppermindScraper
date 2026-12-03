@@ -1,24 +1,25 @@
-|**Loaten**|
+---
+url: "https://es.coppermind.net/wiki/Loaten"
+---
+|**Loaten **||
 |-|-|
-|**Residence**|[[Lonzare\|Lonzare]]|
-|**Ethnicity**|[[Darksider\|Darksider]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Residencia **|[[Lonzare]]|
+|**Etnia **|[[Del Lado Oscuro\|del Lado Oscuro]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
->“*You're infamous on [[Darkside\|Darkside]], you know. Traitor to the dynasty, executed -- or so we're told -- for trying to murder Emperor [[Skathan\|Skathan]] himself.*”
-\- Khrissalla to Loaten.[1]
+>“*Tienes mala reputación en el [[Lado Oscuro]]. Un traidor a la Dinastía, supuestamente ejecutado por intentar asesinar al mismísimo emperador [[Skathan]].  *”
+>\- Khrissalla a Loaten.[1]
 
+**Loaten** es un [[Oscurense\|oscurense]] que vive actualmente en Lonzare, el barrio oscurense de [[Kezare]].
 
-**Loaten** is a [[Darksider\|Darksider]] currently living in Lonzare, the Darksider quarter of [[Kezare\|Kezare]]. 
+## Apariencia y personalidad
 
-## Appearance and Personality
-Loaten is a portly dark skinned man. He has a thin goatee and long thick sideburns but is otherwise bald. He has a distinctive scar on his neck. He wears a pin striped gray robe over a blue shirt, and wears a ring on every one of his fingers.
+Loaten es un hombre corpulento de piel oscura. Tiene una perilla fina y patillas largas y gruesas, pero por lo demás es calvo. Tiene una cicatriz característica en el cuello. Viste una túnica gris a rayas sobre una camisa azul, y lleva un anillo en cada uno de los dedos.[1]
 
-## History
-Loaten was Emperor [[Skathan\|Skathan's]] chief minister of diplomacy. He fell from power when he tried to kill Skathan. He was said to have been executed, but in reality he fled to [[Dayside\|Dayside]].
-Loaten met [[Gevalden\|Gevalden]] during his search for the [[Sand mastery\|Sand Mages]] and knows what became of him. When [[Khriss\|Khriss]] came to Lonzare [[N'Teese\|N'Teese]], for a fee, brought her to see Loaten. He recognized her as the "missing [[Elis\|Elisian]] Duchess". When Khriss asked him for information about what Gevin was searching for and about his fate, but Loaten refused to give her more than hints, saying that he is not allowed to tell her. He then assigned N'Teese to act as her guide while she was in Kezare. [[Nilto\|Nilto]] interrupted their meeting and made her leave the office. As Khriss left the room [[Baon\|Baon]] saw Loaten through the doorway, recognized him as a traitor, and raised his pistol to shoot him before Khriss pacified him and they made a hasty exit.
+## Historia
 
+Loaten era el principal ministro de diplomacia del emperador [[Skathan]]. Perdió el poder cuando intentó matar a Skathan. Se dijo que había sido ejecutado, pero en realidad huyó al [[Lado Diurno]].
 
-
-https://coppermind.net/wiki/Loaten
+Loaten conoció a [[Gevalden]] durante su búsqueda de los [[Maestría de la arena\|magos de la arena]] y sabe qué fue de él. Cuando [[Khriss]] llegó a Lonzare, [[N'Teese]], a cambio de una comisión, la llevó a ver a Loaten. Éste la reconoció como la "duquesa desaparecida de [[Elis]]". Cuando Khriss le pidió información sobre lo que buscaba Gevin y sobre su destino, pero Loaten se negó a darle más que indicios, diciendo que no estaba autorizado a decírselo. Entonces asignó a N'Teese para que actuara como su guía mientras ella estuviera en Kezare. [[Nilto]] interrumpió su reunión y la obligó a abandonar el despacho. Cuando Khriss salió de la habitación, [[Baon]] vio a Loaten a través de la puerta, lo reconoció como un traidor y levantó su pistola para dispararle antes de que Khriss lo apaciguara e hicieran una salida precipitada.

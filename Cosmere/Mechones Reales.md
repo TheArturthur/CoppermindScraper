@@ -1,78 +1,64 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Mechones Reales**|
+---
+url: "https://es.coppermind.net/wiki/Mechones_Reales"
+---
+|**Mechones Reales **||
 |-|-|
-|**Relacionado con**|[[Retornado\|Retornados]]|
-|**Mundo de origen**|[[Nalthis\|Nalthis]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Retornado]]|
+|**Mundo de origen **|[[Nalthis]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-Los **Mechones Reales** son un rasgo hereditario de la Casa Real de [[Idris\|Idris]] en [[Nalthis\|Nalthis]].
-Los miembros de la Casa Real pueden cambiar el color de su pelo o hacer que crezca rápidamente a voluntad. Normalmente, el color de los Mechones Reales refleja por defecto el estado emocional de la persona, pero esto puede controlarse mediante entrenamiento y disciplina. La capacidad de hacer crecer el pelo a voluntad requiere esfuerzo y provoca hambre y agotamiento. Las habilidades de los Mechones Reales pueden extenderse al vello facial.
-Sólo los miembros de la Casa Real que son herederos potenciales al trono tienen y pueden transmitir los Mechones Reales.
+Los **Mechones Reales** son un rasgo hereditario de la casa real de [[Idris]] en [[Nalthis]].[1]
 
-## Sumario
+Los miembros de la casa real, o al menos aquellos que poseen los Mechones Reales, pueden cambiar su aspecto, lo que se ve más a menudo en el cambio de color y longitud del cabello. Sólo los miembros de la casa real que son herederos potenciales al trono tienen y pueden transmitir los Mechones Reales.[2]
 
-1 Indicadores del color del pelo. [[#Indicadores del color del pelo]] 
+## Etimología
 
-1. [[#No vistos a.C3.BAn en pantalla]] 
+Los Mechones Reales deben su nombre a sus portadores y a su apariencia. Los únicos que pueden tenerlos son los miembros de la casa real idriana o Hanald. Además, en la actualidad, los Mechones Reales son capaces de cambiar el color del pelo, aunque pueden hacer mucho más que eso.
 
+## Habilidades
 
-2 Otras habilidades. [[#Otras habilidades]] 
-3 Historia. [[#Historia]] 
-4 Usuarios conocidos. [[#Usuarios conocidos]] 
-5 Curiosidades. [[#Curiosidades]] 
-6 Notas. [[#Notas]] 
+|****Colores de pelo y emoción correspondiente** **||
+|-|-|
+|**Color del pelo **|**Emoción **|
+|Negro|Calma o control[3]|
+|Rojo|Ira, vergüenza,[4] o pasión[5]|
+|Amarillo (o rubio)|Felicidad o entusiasmo[6]|
+|Blanco|Miedo, intimidación o pánico[7][8]|
+|Marrón|Triste o disgustado[9]|
+|Verde|Asqueado[10]|
+|Rosa|Desconocido[10]|
+|Los portadores de los Mechones Reales pueden imitar las canas de los ancianos,[3] aunque se desconoce si ese color está asociado a una emoción concreta.||
 
+En la actualidad, los Mechones Reales se manifiestan generalmente como cambios en el color del pelo, aunque un portador competente puede aprovecharlos para cambiar su aspecto mucho más.[11] Normalmente, el color de los Mechones Reales refleja por defecto el estado emocional de la persona, pero puede controlarse mediante entrenamiento y disciplina.[3][12] Las habilidades de los Mechones Reales pueden extenderse al vello facial.[13] Qué color coincidirá con qué emoción se basa en las asociaciones que la gente de su cultura les dan y la propia perspectiva del usuario.[14]
 
-## Indicadores del color del pelo
-Negro: Calma o control
-Rojo: Ira, vergüenza, o pasión
-Amarillo (o rubio): Felicidad o excitación
-Blanco: Miedo, intimidación o pánico
-Marrón: Tristeza o disgusto
-### No vistos aún en pantalla
-Verde: Desagrado
-Rosa: Desconocido
-Los portadores de los Mechones Reales pueden imitar las canas de los ancianos, aunque se desconoce si ese color está asociado a una emoción concreta. También pueden cambiar el color de su pelo a colores no naturales, como el rosa y el verde. El color que se asociará a cada emoción se basa en las asociaciones que la gente de la cultura les da y en la propia perspectiva del usuario.
+Aunque muchos de sus usuarios creen que los Mechones Reales sólo afectan al pelo, sus portadores pueden cambiar muchos otros aspectos de su aspecto físico,[15][16] como la edad, la estatura y la forma del cuerpo.[17] Esto requiere mucha práctica, energía y concentración. Cambiar la apariencia física utilizando los Mechones Reales es, al menos para algunos usuarios, como mover cualquier otro músculo.[18][19] Este cambio también provoca hambre y cansancio.[18] No pueden cambiar su aspecto tanto como un Retornado; no pueden cambiar sus rasgos físicos lo suficiente como para parecerse a otra persona. Lo más probable es que los Retornados puedan imitar los efectos de los Mechones Reales. También es posible tener los Mechones Reales independientemente de ser un Retornado, como se ve en [[Denth]].[20]
 
-## Otras habilidades
-Al igual que los [[Retornado\|Retornados]], los portadores de los Mechones Reales también pueden cambiar otros aspectos de su aspecto físico. Con la práctica son capaces de cambiar su edad, altura y forma del cuerpo. Sin embargo, no tienen tanta capacidad como un Retornado, ya que no pueden cambiar sus rasgos físicos lo suficiente como para parecerse a otra persona.
-[[Vasher\|Vasher]] sugiere que todos los Retornados pueden alterar su apariencia hasta cierto punto, y señala los Mechones Reales como prueba de que la realeza desciende de un Retornado. Esto indica que todos los Retornados podrían potencialmente imitar los efectos de los Mechones Reales. Por otra parte, se ha revelado que [[Denth\|Denth]] posee los Mechones Reales independientemente de que sea un Retornado.
-Los Mechones Reales pueden volver a crecer, pero requieren energía y concentración. Hacerlo les provoca hambre y cansancio. Siri describe esta sensación como la de mover cualquier otro músculo.
-A los que tienen los Mechones Reales les resulta mucho más fácil aprender a [[Despertar\|despertar]].
-El pelo se puede vender en los mercados de [[T'Telir\|T'Telir]].
+Aquellos con los Mechones Reales lo tienen mucho más fácil para aprender el [[Despertar\|despertar de Nalthis]], lo que imita el hecho de que tener más alientos también hace más fácil aprender a despertar.[21][22]
 
 ## Historia
-El acuerdo entre [[Idris\|Idris]] y [[Hallandren\|Hallandren]] se debió en parte a que el pueblo de Hallandren pedía que su futura realeza tuviera los Mechones Reales. Esto legitimaría aún más el régimen actual y acallaría a aquellos que creían que [[Dedelin\|Dedelin]] era el heredero legítimo al trono.
-Mientras la bañaban, [[Siri\|Siri]] se dio cuenta de que una sirvienta estaba luchando con unos nudos en el pelo. Le ordenó que se lo cortara. Una vez eliminado el pelo, a Siri le volvió a crecer.
-Vivenna, mientras vivía en las calles de [[T'Telir\|T'Telir]], vendía su pelo a cambio de una pequeña cantidad de comida.
 
-## Usuarios conocidos
-A continuación figura una lista de los que se sabe que tienen los Mechones Reales:
+Los Mechones Reales proceden en un principio de [[Vo]], el primer Retornado. Vo era miembro de una expedición de [[Chedesh]] que descubrió un valle paradisíaco, que más tarde se conocería como [[Hallandren]]. Vo murió en circunstancias desconocidas en la misma época en que se descubrió el valle, y pronto retornó a la bahía adyacente a la actual [[T'Telir]]. Durante los ocho días que le fueron concedidos, Vo dejó embarazada a su esposa. Esta, como monarca elegida de la nueva nación de [[Hanald]], establecería un linaje real. Cada heredero potencial de esta línea tendría los Mechones Reales, un signo de ascendencia retornada.
 
+Los miembros de dicha línea continuarían gobernando Hanald durante trescientos años, hasta [[La Multiguerra\|la Multiguerra]]. Esta acabaría provocando que la línea real de Vo abandonara T'Telir para fundar la nación de [[Idris]] en las tierras altas, mientras que Hanald pasó a llamarse [[Hallandren]] y los sacerdotes comenzaron a restar importancia a la línea de sangre de Vo.[23][24]
 
-[[Dedelin\|Dedelin]]
-[[Fafen\|Fafen]]
-[[Ridger\|Ridger]]
-[[Siri\|Siri]]
-[[Vivenna\|Vivenna]]
-[[Denth\|Denth]]
+La estirpe real continuó gobernando Idris durante otros trescientos años. Los sacerdotes, que querían reintroducir los Mechones Reales en la monarquía de Hallandren para legitimar aún más su régimen y acallar a los que creían que [[Dedelin]] era el legítimo heredero al trono,[1] organizaron un matrimonio entre una princesa idriana y el [[Susebron\|rey dios]]. Este matrimonio finalmente se produjo, aunque se desconoce si ambos tuvieron un hijo, y por extensión, si los Mechones Reales fueron reintroducidos en la monarquía.[8]
 
-Vivenna tiene la voluntad más fuerte en términos de control de su cabello, dentro de su familia.
+## Usuarios destacados
+
+Below is a list of Notable people who have the Royal Locks:
+
+- [[Dedelin]][1]
+
+- [[Fafen]]
+
+- [[Ridger]]
+
+- [[Siri]][7]
+
+- [[Vivenna]][3]
+
+- [[Denth]][25]
 
 ## Curiosidades
-[[Brandon Sanderson\|Brandon]] intentó trabajar el pelo que cambiaba de color con la emoción en [[Dark One (franquicia)\|Dark One]] y una historia ambientada en el mundo de los [[Aether of Night\|éteres]].
-## Notas
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El aliento de los dioses\|El aliento de los dioses]] (**[[Nalthis\|Nalthis]]**)**|
-|-|-|
-|**Personajes**|[[Vasher\|Vasher]] · [[Vivenna\|Vivenna]] · [[Sisirinah\|Siri]] · [[Sondeluz\|Sondeluz]] · [[Denth\|Denth]] · [[Susebron\|Susebron]] · [[Llarimar\|Llarimar]] · [[Havarseth\|Dedos Azules]] · [[Encendedora\|Encendedora]] · [[Sangre Nocturna\|Sangre Nocturna]]|
-|**Lugares**|[[Hallandren\|Hallandren]] · [[T'Telir\|T'Telir]] · [[Idris\|Idris]] · [[Kuth\|Kuth]] · [[Huth\|Huth]] · [[Tedradel\|Tedradel]] · [[Corte de los Dioses\|Corte de los Dioses]]|
-|**Magia**|[[Despertar\|Despertar]] · [[Aliento biocrom%C3%A1tico\|Aliento biocromático]] · [[Apagado\|Apagado]] · [[Elevaci%C3%B3n\|Elevación]]· [[%C3%8Dcoralcohol\|Ícoralcohol]] · [[Sinvida\|Sinvida]] · [[Retornado\|Retornado]]|
-|**Mitología**|[[Dotaci%C3%B3n\|Dotación]] · [[Austrismo\|Austrismo]] · [[Los Cinco Sabios\|Los Cinco Sabios]] · [[Tonos iridiscentes\|Tonos iridiscentes]] · [[La Multiguerra\|La Multiguerra]] · [[Fantasmas de Kalad\|Fantasmas de Kalad]]|
-
-
-
-https://es.coppermind.net/wiki/Mechones_Reales
+- [[Brandon Sanderson\|Brandon]] trató de introducir el pelo que cambiaba de color con las emociones en [[Dark One (franquicia)\|Dark One]] y una historia ambientada en el mundo de los [[Aether of Night\|éteres]].[26]

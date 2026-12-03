@@ -1,21 +1,20 @@
-|**Ruri**|
+---
+url: "https://es.coppermind.net/wiki/Ruri"
+---
+|**Ruri **||
 |-|-|
-|**Family**|
-|**Parents**|[[Allriandre\|Allriandre]]|
-|**Ancestors**|[[Durkel\|Durkel]]|
-|**Born**|345 [[Catacendre\|PC]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Familia **||
+|**Padres **|[[Allriandre]]|
+|**Ancestros **|[[Durkel]]|
+|**Nacido en **|345 [[Catacendro\|PC]][1]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
->“*The two of them painted with toothpaste on the wall until the girl was laughing again. Until Ruri understood that mistakes could sometimes turn into amazing, wonderful, cherished things. With the right perspective.*”
-\-Allriandre[1]
+>“*Se pusieron las dos a pintar en la pared con pasta de dientes hasta que la niña rio de nuevo. Hasta que Ruri comprendió que los errores podían convertirse a veces en cosas asombrosas, espléndidas, apreciadas. Con la perspectiva correcta. *”
+>\- Allriandre[1]
 
+**Ruri** es la hija de [[Allriandre]] en [[Elendel]] en [[Scadrial]]. Es pequeña para su edad. Se pone nerviosa con los extraños, pero se siente cómoda con su madre.[1]
 
-**Ruri** is the daughter of [[Allriandre\|Allriandre]] in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]]. She is small for her age. She gets nervous around strangers but feels comfortable with her mother.
-Ruri lived alone with her mother, who rented from Miss [[Coussaint\|Coussaint]] and had their landlady watch Ruri while she worked at the forges. The woman often caused Ruri to feel terrified. One day when Miss Coussaint caught Ruri painting with toothpaste on the wall, she was shouting at the girl when Allriandre came home; after the landlady left, Ruri and her mother continued painting on the wall until she was happy. [[Call\|Call]] and [[Garisel Daring\|Garisel Daring]] then came to speak with Allriandre about [[Wayne\|Wayne's]] estate, and Ruri climbed into her mother's lap and wiped her nose on Allriandre's jumpsuit. She got toothpaste on the note Wayne left for her mother.
-
-
-
-https://coppermind.net/wiki/Ruri
+Ruri vivía sola con su madre, que había alquilado un cuarto a la señorita [[Coussaint]] y tenía a su casera vigilando a Ruri mientras ella trabajaba en la forja. La mujer a menudo hacía que Ruri se sintiera aterrorizada. Un día, cuando la señorita Coussaint pilló a Ruri pintando con pasta de dientes en la pared, estaba gritándole a la niña cuando Allriandre llegó a casa; después de que la casera se marchara, Ruri y su madre siguieron pintando en la pared hasta que ella se sintió feliz. [[Call]] y [[Garisel Daring]] vinieron entonces a hablar con Allriandre sobre la herencia de [[Wayne]], y Ruri se subió al regazo de su madre y se limpió la nariz en su mono. Manchó de pasta de dientes la nota que Wayne dejó para su madre.[1]

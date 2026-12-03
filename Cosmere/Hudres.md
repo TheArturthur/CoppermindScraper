@@ -1,11 +1,11 @@
-|**Hudres**|
+---
+url: "https://es.coppermind.net/wiki/Hudres"
+---
+|**Hudres **||
 |-|-|
-|**World**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Nalthis]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Hudres** is a nation on [[Nalthis\|Nalthis]].
-[[Siri\|Siri]] compares [[Bevalis\|Bevalis]] to the grand cities of [[Xaka\|Xaka]], Hudres, and [[Hallandren\|Hallandren]]. She imagined she would not like such places, as even Bevalis was too busy for her.
+**Hudres** es una nación de [[Nalthis]].
 
-
-
-https://coppermind.net/wiki/Hudres
+[[Siri]] compara [[Bevalis]] con las grandes ciudades de [[Xaka]], Hudres y [[Hallandren]].[1] Imaginó que no le gustarían esos lugares, ya que incluso Bevalis era demasiado ajetreada para ella.

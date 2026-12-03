@@ -1,11 +1,9 @@
-|**Slingshot**|
+---
+url: "https://es.coppermind.net/wiki/Slingshot"
+---
+|**Slingshot **||
 |-|-|
-|**Abilities**|[[Epic\|Epic]]|
-|**Homeworld**|[[Earth (Reckoners)\|Earth (Reckoners)]]|
-|**Introduced In**|*[[The Reckoners\|The Reckoners]]*|
+|**Capacidades **|[[Épico]]|
+|**Mundo natal **|[[Tierra (Reckoners)]]|
 
-**Slingshot** is an [[Epic\|Epic]]. His power is to teleport short distances, though his weakness is unknown. [[/wiki/Motivator#Boomerang]] was made from his cells, meaning he is likely dead.
-
-
-
-https://coppermind.net/wiki/Slingshot
+**Slingshot** is an Epic. His power is to teleport short distances, though his weakness is unknown. A motivator was made from his cells, meaning he is likely dead.[1]

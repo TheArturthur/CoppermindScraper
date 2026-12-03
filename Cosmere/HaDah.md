@@ -1,13 +1,14 @@
-|**HaDah**|
+---
+url: "https://es.coppermind.net/wiki/HaDah"
+---
+|**HaDah **||
 |-|-|
-|**Era**|[[Classical Scadrial\|Classical Scadrial]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Era **|Scadrial clásico|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**HaDah** is a religion from [[Classical Scadrial\|Classical Scadrial]], and has been extinct for a thousand years.
-HaDah is a religion in the south which worships an agricultural god. [[Sazed\|Sazed]] gives  [[Jed\|Jed]] a HaDah funeral after learning from [[Teur\|Teur]] that he was killed by the [[Deepness\|Deepness]].
-The HaDah funeral ceremony involves taking a branch and driving it into the bottom of the grave next to the corpse's head, such that once the grave is full, only the tip of the branch breaches the surface.
+**HaDah** es una religión de la época [[Scadrial clásico\|clásica de Scadrial]], y ha estado extinguida durante mil años.[1]
 
+HaDah es una religión del sur que venera a un dios agrícola. [[Sazed]] realiza un funeral HaDah a [[Jed]] después de enterarse por [[Teur]] de que había sido asesinado por [[La Profundidad\|la Profundidad]].[1]
 
-
-https://coppermind.net/wiki/HaDah
+La ceremonia funeral HaDah consiste en introducir una rama hasta el fondo de la tumba, junto a la cabeza del difunto, de forma que una vez se ha llenado la tumba, tan solo la punta de la rama asoma en la superficie.[1]

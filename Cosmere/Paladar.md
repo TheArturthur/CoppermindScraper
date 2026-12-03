@@ -1,41 +1,35 @@
-|**Paladar**|
+---
+url: "https://es.coppermind.net/wiki/Paladar"
+---
+|**Paladar **||
 |-|-|
-|**Relatives**|[[Loradar Vamah\|Loradar Vamah]]|
-|**Residence**|[[Revolar\|Revolar]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Parientes **|[[Loradar Vamah]]|
+|**Residencia **|[[Revolar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Paladar** is a highlord from [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. He is a relative of Highprince [[Loradar Vamah\|Loradar Vamah]] and rules [[Vamah princedom\|Vamah princedom]] as regent.
+**Paladar** es un alto señor de [[Alezkar]], en [[Roshar]]. Es pariente del alto príncipe [[Loradar Vamah]] y gobierna el [[Principado Vamah\|principado Vamah]] como regente.[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+Paladar es alto y calvo.[1] Tiene los ojos claros y su título de alto señor implica que pertenece al tercer [[Dahn\|dahn]]. Se lo conoce por su avaricia, su corrupción y su dureza.[1]
 
-2. [[#Regent of Vamah Princedom]] 
-2. [[#True Desolation]] 
+## Historia
 
+### Regente del Principado Vamah
 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Paladar ostentó el poder sobre el principado Vamah como regente tanto durante como inmediatamente después de la [[Guerra de la Venganza]], mientras el alto príncipe Vamah se encontraba en los campos de guerra de las [[Llanuras Quebradas]].[1] Vivía en [[Revolar]], la mayor ciudad y sede del poder en el principado Vamah.[2]
 
+Revolar sufrió bajo su liderazgo debido a su avaricia. Muchos [[Ojos oscuros\|ojos oscuros]] que intentaron viajar a la ciudad fueron expulsados, a pesar de poseer el [[Derecho a viajar\|derecho a viajar]].[1] [[Moash]], que procedía de [[Kholinar]], visitaba con frecuencia Revolar con caravanas y señaló que las políticas corruptas de Paladar eran bien conocidas.[1]
 
-## Appearance and Personality
-Paladar is tall and bald. He is lighteyed, and his title as highlord implies that he is of the third [[Dahn\|dahn]]. He is known to be greedy, corrupt, and notoriously harsh.
+### Verdadera Desolación
 
-## History
-### Regent of Vamah Princedom
-Paladar held power over Vamah princedom as regent both during and immediately following the [[War of Reckoning\|War of Reckoning]], while Highprince Vamah was in the warcamps on the [[Shattered Plains\|Shattered Plains]]. He lived in [[Revolar\|Revolar]], the largest city and seat of power in Vamah princedom.
-Revolar suffered under his leadership due to his greed. Many [[Darkeyes\|darkeyes]] who attempted to travel to the city were driven away, despite holding the [[Right of travel\|right of travel]]. [[Moash\|Moash]], who hailed from [[Kholinar\|Kholinar]], frequently visited Revolar with caravans and noted that Paladar's corrupt policies were well-known.
+Paladar se encontraba entre la población humana que fue esclavizada después de que los [[Cantor\|cantores]] capturasen Revolar a principios de 1174. Sin embargo, Paladar fue capaz de ejercer influencia sobre sus compañeros de cautiverio y erigirse en líder, evitando el trabajo mientras acaparaba alimentos y recursos para él y otros ojos claros favorecidos. Estaba especialmente interesado en reclutar soldados entre los cautivos, y también dominaba a varios guardias y mercaderes ojos oscuros.[1] Los caravaneros capturados por los cantores también trabajaban bajo las directrices de Paladar, a pesar de su aversión por él en el pasado.[1] El objetivo de Paladar era recuperar su lugar en la ciudad, y parecía albergar la esperanza de que los ejércitos alezi reconquistasen Revolar.[1]
 
-### True Desolation
-Paladar was among the human population that was enslaved after the [[Singers\|singers]] captured Revolar in early 1174. However, Paladar was able to exert influence over his fellow captives and set himself up as a leader, avoiding labor while hoarding food and resources for himself and other favored lighteyes. He was particularly interested in recruiting soldiers from amongst the captives, and he also held sway over a number of darkeyed guards and merchants. Caravaneers captured by the singers also worked under Paladar's directives, despite their past dislike for him. Paladar's goal was to restore his place within the city, and he seemed to hold out hope that the Alethi armies would recapture Revolar.
-Old [[Guff\|Guff]] brought Moash to Paladar per a standing order to find soldiers; however, when Moash appeared to exhibit mental problems, Paladar told [[Ked\|Ked]] to have Guff beaten for incompetence.
+El viejo [[Guff]] llevó a Moash a Paladar siguiendo una orden permanente de encontrar soldados; sin embargo, cuando Moash pareció mostrar problemas mentales, Paladar le dijo a [[Ked]] que ordenase golpear a Guff por incompetente.[1]
 
-## Trivia
-Paladar's specific familial relationship to Vamah is unclear, but he is likely also related to Vamah's cousin, [[Kalanor\|Kalanor]].
+## Curiosidades
 
-
-https://coppermind.net/wiki/Paladar
+- El parentesco específico de Paladar con Vamah no está claro, pero es probable que también esté emparentado con el primo de Vamah, [[Kalanor]].[3]

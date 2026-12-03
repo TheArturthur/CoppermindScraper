@@ -1,50 +1,42 @@
-|**Redin**|
+---
+url: "https://es.coppermind.net/wiki/Redin"
+---
+|**Redin **||
 |-|-|
-||
-|**Family**|
-|**Parents**|[[Valam\|Valam]]|
-|**Siblings**|[[Sudi Valam\|Sudi Valam]]|
-|**Profession**|Assassin|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Redin_by_Dragontrill.jpg]]||
+|**Familia **||
+|**Padres **|[[Valam]]|
+|**Hermanos **|[[Sudi Valam]]|
+|**Oficio **|Asesino|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*I have been sent by His Highness, Highprince Valam, ruler of these lands. It has come to his attention that dark rumors persist in these lands. Rumors regarding the death of a lighteyed woman.*”
-\-Redin, to Lin Davar[1]
+>“*Me ha enviado su excelencia, el alto príncipe Valam, señor de estas tierras. Ha llamado su atención que oscuros rumores persistan en el territorio. Rumores referidos a la muerte de una ojos claros. *”
+>\- Redin, a Lin Davar[1]
 
+**Redin** es un hijo ilegítimo del [[Alto príncipe\|alto príncipe]] [[Valam]] de [[Jah Keved]] en [[Roshar]]. Supuestamente, actúa como el asesino y verdugo de Valam.[1]
 
-**Redin** is an illegitimate son of [[Highprince\|Highprince]] [[Valam\|Valam]] of [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]]. He purportedly acts as Valam's assassin and executioner.
+## Apariencia y personalidad
 
-## Contents
+Redin es alto y tiene una cara larga y delgada. Tiende a fruncir los labios, lo que le hace parecer molesto o enfadado.[1] Tiene heterocromía, con un ojo de un azul «intenso» y otro marrón oscuro.[1] Viste con ropajes oscuros, incluyendo un abrigo granate (presuntamente el color de la Casa Valam) con volantes en los puños.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Relationships. [[#Relationships]] 
+Es conciso e impávido cuando lleva a cabo las órdenes de [[Valam]], y se rumorea que es despiadado cuando es necesario.[1]
 
-3. [[#Highprince Valam]] 
+La heterocromía de Redin indica que, probablemente, su madre era una [[Ojos oscuros\|ojos oscuros]].[2] Puesto que el color de los ojos determina el estatus social en las naciones [[Vorin\|vorin]], a las pocas personas que tienen heterocromía se las trata con torpeza.[3][1] La condición de Redin como hijo ilegítimo habría sido prácticamente imposible de esconder, y Valam ni siquiera intenta ocultarlo.
 
+## Historia
 
-4 Notes. [[#Notes]] 
+Hacia finales del año 1169 o a principios del 1170, Redin visitó la [[Mansión Davar\|mansión Davar]] mientras [[Lin Davar]] entretenía al brillante señor [[Tavinar]] y le interrogó a Lin acerca de las circunstancias de la muerte de su [[Madre de Shallan\|primera esposa]].[1] Tenía autoridad para realizar dicha investigación porque la Casa Davar era leal al alto príncipe Valam.[4] Redin claramente sospechaba de Lin, que parecía estar suplicándole a Redin y estar volviéndose extremadamente enfadado con él a la vez, aunque el calmado comportamiento de Redin evitó que Lin se pusiese verdaderamente enfurecido.[1] Después de que Lin se mostrase recalcitrante, Redin pidió abiertamente que los testigos dieran un paso al frente, de forma que lo oyeran los hijos de Lin.[1] Aunque ninguno de ellos dijo nada, se acordarían de esta oferta años más tarde, cuando Lin se empezase a descontrolar.[5]
 
+>“*No pienso quedarme aquí tendido y permitir que Taravangian soborne a mis propios criados para que me envenenen. ¡Hazlo, muchacho! ¿O no puedes ocuparte de una cosa sencilla que...?*”
+>\- Últimas palabras de Valam a Redin[6]
 
-## Appearance and Personality
-Redin is tall and has a long, slender face. He tends to purse his lips, giving him an angry or annoyed appearance. He has , with one eye of 'intense' blue and one that is dark brown. He is seen wearing dark clothing, including a maroon coat (presumably the color of House Valam) with ruffles at the cuffs.
-He is terse and unflappable when carrying out [[Valam\|Valam's]] orders, and is rumored to be brutal when necessary.
-Redin's heterochromia likely indicates that his mother was [[Darkeyed\|darkeyed]]. Since eye color determines social status in [[Vorin\|Vorin]] nations, the few people that have heterochromia are treated awkwardly. Redin's status as an illegitimate son would have been nearly impossible to hide, and Valam makes no attempt to do so.
+Redin estuvo presente en el lecho de muerte de Valam, al final de la guerra civil [[Jah Keved\|veden]] a finales del año 1173, vigilando al recién coronado rey. El rey Valam afirmó que Redin era su único hijo con vida en ese momento, indicando que su hermanastra mayor, [[Sudi Valam]], había fallecido recientemente. Pese a que Valam había descubierto las maquinaciones de [[Taravangian]] para hacerse con el poder en Jah Keved, proclamó a dicho hombre como su heredero y, por tanto, sucesor al trono veden tras darse cuenta de que era algo inevitable. Le pidió a Redin que lo apuñalara en el corazón puesto que no quería esperar a que alguien lo envenenara; Redin vaciló y dudó pero finalmente lo hizo, matando a Valam antes de salir furioso de la habitación. [[Mrall]] y Taravangian se percataron de que la última petición de Valam era particularmente cruel; Redin no solo tuvo que matar a su padre, sino que el parricidio era motivo probable para descalificarlo de cualquier reclamo del trono en el futuro.[6]
 
-## History
-In late 1169 or early 1170, Redin visited the [[Davar mansion\|Davar mansion]] while [[Lin Davar\|Lin Davar]] was entertaining Brightlord [[Tavinar\|Tavinar]] and questioned Lin about the circumstances of his [[Shallan's mother\|first wife's]] death. He had authority to perform an inquest because House Davar owed fealty to Highprince Valam. Redin was obviously suspicious of Lin, who seemed to both plead with Redin and become extremely angry with him, although Redin's smooth demeanor prevented Lin from becoming truly enraged. After Lin proved to be recalcitrant, Redin openly asked witnesses to come forward within earshot of the Davar children. Although none of them spoke up, they remembered this offer years later when Lin was spiraling out of control.
+## Relaciones
 
->“*I won’t lie here and let Taravangian coax my own servants into poisoning me. Do it, boy! Or can’t you do a single thing that—*”
-\-Valam's last words to Redin[6]
+### Alto príncipe Valam
 
-Redin was present at Valam's deathbed at the end of the [[Jah Keved\|Veden]] civil war in late 1173, standing guard over the newly-crowned king. King Valam stated that Redin was his only living child at that point, indicating that Redin's older half-sister [[Sudi Valam\|Sudi Valam]] had recently died. Although Valam had figured out [[Taravangian\|Taravangian's]] machinations to seize power in Jah Keved, he announced Taravangian as his heir and successor to the Veden throne after realizing that it was inevitable. He asked Redin to stab him through the heart as he did not want to wait for someone to poison him; Redin wavered and hesitated but eventually complied, killing Valam before storming out of the room. [[Mrall\|Mrall]] and Taravangian noted that Valam's final request was particularly cruel; not only did Redin have to kill his father, but the patricide was also likely to disqualify him from any future claim to the throne.
-
-## Relationships
-### Highprince Valam
-Valam typically addresses Redin as "bastard". He treats Redin with obvious disdain even though he regularly deploys him as a valuable resource to maintain control over his vassals. Despite his reputation of being "ruthless", Redin seems to have a soft spot for his father and always seeks his approval; [[Taravangian\|Taravangian]] thinks Redin looks "helpless" when Valam is on his deathbed.
-
-
-
-https://coppermind.net/wiki/Redin
+Valam normalmente se dirige a él como "bastardo". Lo trata con evidente desdén aunque normalmente lo utiliza como un recurso valioso para mantener el control sobre sus vasallos.[6][1] A pesar de tener una reputación de ser "implacable", Redin parce tener un punto débil por su padre y siempre busca su aprobación; [[Taravangian]] piensa que Redin parece "desamparado" cuando Valam está en su lecho de muerte.[6]

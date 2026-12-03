@@ -1,16 +1,15 @@
-|**Kazilah**|
+---
+url: "https://es.coppermind.net/wiki/Kazilah"
+---
+|**Kazilah **||
 |-|-|
-|**Died**|Executed|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*In short, if any presume Kazilah to be innocent, you must look at the facts and deny them in their entirety; to say that the Radiants were destitute of integrity for this execution of one their own, one who had obviously fraternized with the unwholesome elements, indicates the most slothful of reasoning; for the enemy’s baleful influence demanded vigilance on all occasions, of war and of peace.*”
-\-From Words of Radiance, chapter 32, page 17[1]
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+>“*En resumen, si alguien piensa que Kazilah era inocente, que examine los hechos y los niegue por completo; decir que los Radiantes perdieron su integridad al ejecutar a uno de los suyos, alguien que había confraternizado de manera tan obvia con los elementos impuros, indica el más indolente de los razonamientos; pues la siniestra influencia del enemigo exigía vigilancia en todas las ocasiones, en la paz y en la guerra.  *”
+>\- De Palabras radiantes, capítulo 32, página 17[1]
 
-**Kazilah** is a historical figure and possible member of the [[Knights Radiant\|Knights Radiant]] mentioned in *[[Words of Radiance (in-world)\|Words of Radiance]]* on [[Roshar\|Roshar]]. They were found to be guilty of fraternizing with "unwholesome elements," possibly some sort of agent of [[Odium\|Odium]], and executed for it. Their condemnation by other Radiants was a part of the reason the [[Order of Skybreakers\|Skybreakers]] gave for the growing rift between the Orders, which led to them splitting off before the [[Recreance\|Recreance]].
-
-
-
-https://coppermind.net/wiki/Kazilah
+**Kazilah** es una figura histórica y posible miembro de los [[Caballeros Radiantes]] mencionada en *[[Palabras radiantes (in-world)\|Palabras radiantes]]*.[1] Fue declarade culpable de confraternizar con «elementos impuros», posiblemente algún tipo de agente de [[Odium]].

@@ -1,19 +1,19 @@
-|**Barlesha Lhan**|
+---
+url: "https://es.coppermind.net/wiki/Barlesha_Lhan"
+---
+|**Barlesha Lhan **||
 |-|-|
-|**Profession**|Scholar|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Way of Kings\|Way of Kings]]*|
+|**Oficio **|Erudito|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*Barely worth the time spent scribing them. A popular survey of historical events at best*”
-\-Jasnah's opinion of Topics
+>“*Barely worth the time spent scribing them. A popular survey of historical events at best *”
+>\- la opinión de Jasnah sobre Temas
 
+**Barlesha Lhan** es el autor de ***Temas*** en [[Roshar]].[1]
 
-**Barlesha Lhan** is the author of ***Topics*** on [[Roshar\|Roshar]].
-[[Lin Davar\|Lin Davar]] owned a full set of his books, which [[Shallan\|Shallan]] learned from. When she mentioned to [[Jasnah Kholin\|Jasnah Kholin]] that she had studied them, Jasnah dismissed them, saying that they were not worth the time it took to write them.
+[[Lin Davar]] poseía un set sus libros, los cuales [[Shallan]] leyó. Cuando le menciona a [[Jasnah Kholin]] que los ha estudiado, Jasnah los desestima, diciendo que no valen la pena y que fue una pérdida de tiempo escribirlos.
 
-## Trivia
-According to [[Peter Ahlstrom\|Peter]] they are probably unrelated to the [[Ardent\|ardent]] [[Lhan\|Lhan]].
+## Curiosidades
 
-
-https://coppermind.net/wiki/Barlesha_Lhan
+- Según [[Peter Ahlstrom\|Peter]] probablemente no tenga relación con el [[Fervoroso\|fervoroso]] [[Lhan]].[2]

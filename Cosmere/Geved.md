@@ -1,21 +1,23 @@
-|**Geved**|
+---
+url: "https://es.coppermind.net/wiki/Geved"
+---
+|**Geved **||
 |-|-|
-|**Profession**|Soldier|
-|**Residence**|[[Vedenar\|Vedenar]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Soldado|
+|**Residencia **|[[Vedenar]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Geved** is a veteran soldier from [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]].
+**Geved** es un soldado veterano de [[Jah Keved]], en [[Roshar]].[1]
 
-## Appearance and Personality
-He is elderly and has a stare that looks like it goes through you. He is missing his right arm, and he is wearing a clean uniform with a patch from his defunct platoon when he meets [[Dalinar\|Dalinar]]. He seems to respect the art of war and thinks of it as part of his way of life.
+## Apariencia y personalidad
 
-## History
-Geved mentioned fighting in both international and civil skirmishes. At some point in his military career, he was the only survivor of his platoon. Despite the loss of his arm, he actually seemed to look back on the fighting fondly.
-After the [[Battle of Vedenar\|Battle of Vedenar]], Dalinar visited the city with with [[Taravangian\|Taravangian]]. Dalinar met with a group of sole survivors in a field hospital near one of the city gates. Geved was the last one in line, accompanied by a younger soldier. As a member of Brightlord [[Nalanar\|Nalanar's]] Veden army, Geved had faced Dalinar's Alethi army during a battle at [[Slickrock\|Slickrock]] prior to the [[War of Reckoning\|War of Reckoning]], and had always wanted to meet the Blackthorn. After reminiscing with him about Slickrock, Dalinar asked about the civil war. Geved becomes agitated, and told him that it was unlike any battles he had experienced in his career. The soldiers would not stop fighting and had insatiable bloodlust. As other soldiers chimed in, Dalinar began to feel the [[Thrill\|Thrill]], and realized that it left the [[Shattered Plains\|Shattered Plains]] to come to [[Vedenar\|Vedenar]].
+Es un anciano y tiene una mirada que parece atravesarte. Le falta el brazo derecho y lleva un uniforme limpio con un parche de su pelotón desaparecido cuando conoce a [[Dalinar]]. Parece respetar el arte de la guerra y lo considera parte de su forma de vida.[1]
 
+## Historia
 
+Geved mencionó haber luchado tanto en escaramuzas internacionales como civiles. En algún momento de su carrera militar, fue el único superviviente de su pelotón. A pesar de la pérdida de su brazo, parece recordar la lucha con cariño.[1]
 
-https://coppermind.net/wiki/Geved
+Tras la [[Batalla de Vedenar]], Dalinar visitó la ciudad con [[Taravangian]]. Dalinar se reunió con un grupo de supervivientes solitarios en un hospital de campaña cerca de una de las puertas de la ciudad. Geved era el último de la fila, acompañado por un soldado más joven. Como miembro del ejército veden del brillante [[Nalanar]], Geved se había enfrentado al ejército alezi de Dalinar durante una batalla en [[Rocadiza]] antes de la [[Guerra de la Venganza]], y siempre había querido conocer al Espina Negra. Después de recordar con él lo ocurrido en Rocadiza, Dalinar le preguntó sobre la guerra civil. Geved se puso nervioso y le dijo que era diferente a cualquier batalla que había experimentado en su carrera. Los soldados no dejaban de pelear y tenían una sed insaciable de sangre. Mientras otros soldados se acercaban, Dalinar empezó a sentir [[La Emoción\|la Emoción]], y se dio cuenta de que había abandonado las [[Llanuras Quebradas]] para venir a [[Vedenar]].[1]

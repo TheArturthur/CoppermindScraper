@@ -1,12 +1,12 @@
-|**Faradana**|
+---
+url: "https://es.coppermind.net/wiki/Faradana"
+---
+|**Faradana **||
 |-|-|
-|**Region**|[[Roughs\|The Roughs]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Los Áridos]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Faradana** is a city in the northern [[Roughs\|Roughs]]. It is south of [[Far Dorest\|Far Dorest]].
-A bandit, [[Taraco\|Taraco]], shot a lawkeeper in Faradana, but [[Waxillium Ladrian\|Waxillium Ladrian]] did not know that at the time when he captured Taraco.
+**Faradana** es una ciudad de [[Los Áridos\|los Áridos]] del norte.[1] Está al sur de [[Lejano Dorest]].
 
-
-
-https://coppermind.net/wiki/Faradana
+Un bandido, [[Taraco]], disparó a un vigilante de la ley en Faradana, pero [[Waxillium Ladrian]] no lo sabía cuando le capturó.[2]

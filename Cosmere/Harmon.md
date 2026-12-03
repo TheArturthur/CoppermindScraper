@@ -1,19 +1,18 @@
-|**Harmon**|
+---
+url: "https://es.coppermind.net/wiki/Harmon"
+---
+|**Harmon **||
 |-|-|
-|**Profession**|Burglar|
-|**Groups**|[[Camon's crew\|Camon's crew]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Oficio **|Ladrón|
+|**Grupo **|[[Banda de Camon]]|
+|**Residencia **|[[Luthadel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
->“*Now, that's just plantation-skaa foolishness. We’ve all gone out in the mists.*”
-\-Harmon on Hrud's theory about Kelsier[1]
+>“*Eso son tonterías de los skaa de las plantaciones. Todos hemos estado ahí fuera, en las brumas. *”
+>\- Harmon acerca de la teoría de Hrud sobre Kelsier[1]
 
+**Harmon** es un ladrón de la [[Banda de Camon\|banda de Camon]] en [[Luthadel]] en [[Scadrial]]. Es un hombre viejo de barba descuidada.[1]
 
-**Harmon** is a burglar in [[Camon's crew\|Camon's crew]] in [[Luthadel\|Luthadel]] on [[Scadrial\|Scadrial]]. He is an older man with a scraggly beard.
-Harmon and the rest of [[Camon\|Camon's]] group, then reporting to [[Milev\|Milev]], told the story of the Survivor of Hathsin to [[Vin\|Vin]] just before [[Kelsier's crew\|Kelsier's crew]] arrived at their safe house. Harmon dismissed [[Hrud\|Hrud's]] notion that [[Kelsier\|Kelsier]] was something other than a man but posited that he was a [[Allomancy\|mistborn]]. He and Milev's crew left, leaving Vin behind to attend the meeting with Kelsier's crew.
-
-
-
-https://coppermind.net/wiki/Harmon
+Harmon y el resto del grupo de [[Camon]], que en ese momento estaban bajo las órdenes de [[Milev]], contaron la historia del Superviviente de Hathsin a [[Vin]] justo antes de que la [[Banda de Kelsier\|banda de Kelsier]] llegara a su guarida. Harmon desechó la idea de [[Hrud]] de que [[Kelsier]] no fuera humano, pero planteó la posibilidad de que fuera un [[Nacido de la bruma (alomante)\|nacido de la bruma]]. Se fue con el resto de la banda de Milev, dejando atrás a Vin para que se quedara a la reunión de la banda de Kelsier.[1]

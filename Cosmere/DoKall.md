@@ -1,12 +1,12 @@
-|**DoKall**|
+---
+url: "https://es.coppermind.net/wiki/DoKall"
+---
+|**DoKall **||
 |-|-|
-|**Type**|Liquid|
-|**World of Origin**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Líquido|
+|**Mundo de origen **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-**DoKall** is a substance used on [[Taldain\|Taldain's]] [[Dayside\|Dayside]] to make objects water resistant.
-The shells of [[Terha\|terha]] are doused with DoKall from infancy in order to keep their shells tough and resilient.
+El **DoKall** es una sustancia utilizada en el [[Lado Diurno]] de [[Taldain]] para hacer que los objetos sean resistentes al agua.[1]
 
-
-
-https://coppermind.net/wiki/DoKall
+Los caparazones de los [[Terha\|terha]] se rocían con DoKall desde la infancia para mantenerlos duros y resistentes.[1]

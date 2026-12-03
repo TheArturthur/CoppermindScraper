@@ -1,12 +1,12 @@
-|**Megan**|
+---
+url: "https://es.coppermind.net/wiki/Megan"
+---
+|**Megan **||
 |-|-|
-|**Profession**|Cleaner|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
-|**Introduced In**|*[[Legion\|Legion]]*|
-For the member of the [[Reckoners\|Reckoners]], see [[Megan Tarash\|Megan Tarash]].
-**Megan** is on the cleaning staff of [[Stephen Leeds\|Stephen Leeds']] mansion.
-[[Ivy (Legion)\|Ivy]] thinks she will quit soon due to Stephen's strangeness.
+|**Oficio **|Cleaner|
+|**Mundo natal **|[[Tierra (Legión)]]|
+|**Presentado en **|*Legion*|
 
+**Megan** is on the cleaning staff of [[Stephen Leeds]]' mansion.[1]
 
-
-https://coppermind.net/wiki/Megan
+[[Ivy]] thinks she will quit soon due to Stephen's strangeness.[1]

@@ -1,16 +1,17 @@
-|**Toorim**|
+---
+url: "https://es.coppermind.net/wiki/Toorim"
+---
+|**Toorim **||
 |-|-|
-|**Died**|Ishi 1172|
-|**Profession**|Member of Kaladin's squad in Amaram's army|
-|**Groups**|Amaram's army, [[Kaladin's squad\|Kaladin's squad]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Ishi 1172[1]|
+|**Oficio **|Miembro del escuadrón de Kaladin en el ejército de Amaram|
+|**Grupo **|Ejército de Amaram, [[Escuadrón de Kaladin]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Toorim** was a soldier in [[Amaram\|Amaram's]] army in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. He was a member of [[Kaladin\|Kaladin's]] squad.
-Toorim searched the brightlord that Kaladin killed for spheres, but did not find any. Toorim thought the brightlord either brought no spheres or they were hidden under his breastplate. Stealing from the dead was prohibited, but Kaladin did not mind Toorim searching for the spheres.
-Toorim also alerted Kaladin to an unknown [[Veden\|Veden]] [[Shardbearer\|Shardbearer]], which killed him, along with [[Acis\|Acis]], [[Hamel\|Hamel]], [[Raksha\|Raksha]], [[Navar\|Navar]] and eleven other members of [[Kaladin\|Kaladin's]] squad. It was later discovered by [[Shallan Davar\|Shallan Davar]] by identification of his [[Shardblade\|Shardblade]], in the current possession of [[Amaram\|Amaram]], that the Veden Shardbearer was [[Helaran Davar\|Helaran Davar]].
+**Toorim** era un soldado del ejército de [[Amaram]] en [[Alezkar]], [[Roshar]].[1] Era miembro del escuadrón de [[Kaladin]].
 
+Toorim buscó esferas en el brillante señor que mató Kaladin, pero no encontró ninguna. Pensó que el brillante señor no había traído esferas o que estaban ocultas bajo su coraza.[1] Robar a los muertos estaba prohibido, pero a Kaladin no le importaba que Toorim buscase las esferas.[1]
 
-
-https://coppermind.net/wiki/Toorim
+Toorim también alertó a Kaladin sobre un desconocido [[Portador de esquirlada\|portador de esquirlada]] [[Veden\|veden]], quien lo mató junto a [[Acis]], [[Hamel]], [[Raksha]], [[Navar]] y otros once miembros del escuadrón de [[Kaladin]]. Más tarde, [[Shallan Davar]] descubrió mediante la identificación de su [[Hoja esquirlada\|hoja esquirlada]], actualmente en posesión de [[Amaram]], que el veden portador de esquirlada era [[Helaran Davar]].[2]

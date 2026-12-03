@@ -1,71 +1,74 @@
-|**Diem**|
+---
+url: "https://es.coppermind.net/wiki/Diem"
+aliases:
+  - "Acolento"
+  - "Mastrell"
+---
+|**Diem **||
 |-|-|
-||
-|**Leader**|Lord Mastrell [[Kenton\|Kenton]]|
-|**Headquarters**|The Diem|
-|**World of Origin**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-> [!info] This page or section needs to be updated with new information for *[[White Sand\|White Sand]]*!Be aware that in its current state, it may not include all additional content yet.
+|![[attachments/200px-Professions_Diem.jpg]]||
+|**Líder **|Lord mastrell [[Kenton]]|
+|**Cuartel General **|The Diem|
+|**Mundo de origen **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-The **Diem** refers to both the [[/wiki/Lossand#Politics]] of [[Sand mastery\|sand masters]], known formally as the **Diem of the Sand**, and the building used as their headquarters. The Diem of the Sand is one of the eight recognized [[Lossand\|Lossandin]] Professions. The [[Kerztian\|Kerztian]] word for sand master is **Ry'Kensha**. It is led by the [[/wiki/Taishin#The Lord Mastrell]]. The current Lord Mastrell is [[Kenton\|Kenton]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Arena Blanca]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+El **Diem** se refiere tanto al [[Lossand\|Oficio]] de [[Maestría de la arena\|los maestros de la arena]], conocida formalmente como el **Diem de la Arena**, como al edificio utilizado como su sede. El Diem de la Arena es una de las ocho profesiones [[Lossand\|lossandinas]] reconocidas. La palabra [[Kerzta\|kerztiana]] para maestro de la arena es **Ry'Kensha**. Está dirigido por el [[Taishin\|lord mastrell]], que en la actualidad es [[Kenton]].
 
-1 Headquarters. [[#Headquarters]] 
-2 Guild recruitment. [[#Guild recruitment]] 
-3 Organization. [[#Organization]] 
-4 The Diem's Future. [[#The Diem.27s Future]] 
-5 Notable Members. [[#Notable Members]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+## Sede
 
+>“*Estas construcciones siempre han sido un enigma. Creadas a partir de arenisca blanca que nunca se desgasta. *”
+>\- Kenton[1]
 
-## Headquarters
->“*This building has always been an enigma. Older than the sand masters, formed of a single block of white sandstone that can never be worn down.*”
-\-Kenton[1]
+El Diem de la Arena tiene su sede en un edificio también conocido como el Diem. El edificio en sí es anterior a la existencia de los maestros de la arena. Está hecho de un único bloque de arenisca blanca que se cree que es eterno e imperecedero.[1]
 
+El Diem está situado en las afueras de [[Kezare]]. Incluye viviendas para todos los miembros del gremio. Al carecer de escaleras, sólo se podía acceder a los niveles superiores mediante el uso de la maestría de la arena, hasta que el lord mastrell [[Kenton]] ordenó que se instalaran escaleras.[2]
 
-The Diem of the Sand is headquartered in a building also known as the Diem. The building itself predates the existence of the sand masters. It is made of a single block of white sandstone that is thought to be eternal and everlasting.
-The Diem is located on the outskirts of [[Kezare\|Kezare]]. It includes housing for all members of the guild. With no stairs, the upper levels were only accessible by use of sand mastery until Lord Mastrell [[Kenton\|Kenton's]] order that ladders be set up.
+## Reclutamiento en el gremio
 
-## Guild recruitment
-Lossandin children who wish to gain entry into the Diem of the Sand and become sand masters are subjected to a demanding entrance exam. Those who display any talent at all are entitled by law to enter the guild with the rank of acolent, although those of very weak talent are discouraged from entering. Once a student is accepted as an acolent, they are trained in the ways of sand mastery until they are deemed worthy for advancement into one of the seven permanent sand master ranks by the Lord Mastrell. It takes approximately four years for a child to graduate into the permanent ranks, although it may take longer for those who are weak or who refuse the initial advancement.
+Los niños lossandinos que desean entrar en el Diem de la Arena y convertirse en maestros de la arena se someten a un exigente examen de ingreso. Los que muestran algún talento tienen derecho por ley a entrar en el gremio con el rango de acolentos, aunque se disuade de entrar a los de talento muy débil. Una vez que se acepta a un estudiante como acolento, se le forma en los caminos de la maestría de la arena hasta que el lord mastrell lo considera digno de ascender a uno de los siete rangos permanentes de maestro de la arena. Un niño tarda aproximadamente cuatro años en graduarse en los rangos permanentes, aunque puede llevar más tiempo a los que son débiles o rechazan el avance inicial.[3]
 
-## Organization
-The sand masters maintain a strict hierarchy of ranks. All sand masters wear a colored sash at their waist indicating their rank. Ranks are permanent upon advancement from acolent. The sole criteria for advancement is one's ability in sand mastery, typically categorized by how many ribbons they can control. The Lord Mastrell, himself a mastrell, leads the Diem and serves as [[Taisha\|Taisha]] for the Sand Profession. Recruits seeking acceptance into the Diem wear brown robes and sashes.
+## Organización
 
-|**Diem Ranks**|
-|-|-|
-|**Title**|**Sash Color**|**Ribbons required**|
-|Recruit|Brown Robes||
-|Acolent|White|Bond|
-|Underfen|Gray|1|
-|Fen|Green|2-5|
-|Diemfen|Blue|4-7|
-|Underlestrell|Purple|6-10|
-|Lestrell|Red|9-12|
-|Undermastrell|Orange|11-14|
-|Mastrell|Gold|15 or greater|
-|Lord Mastrell|Gold|Election|
+Los maestros de la arena mantienen una estricta jerarquía de rangos. Todos los maestros de la arena llevan una faja de color en la cintura que indica su rango. Los rangos son permanentes al ascender de acolento. El único criterio para ascender es la habilidad en la maestría de la arena, que se suele clasificar según el número de cintas que puedan controlar.[4] El lord mastrell, siendo él mismo un mastrell, dirige el Diem y sirve como [[Taisha\|taisha]] para el Oficio de la Arena. Los reclutas que buscan ser aceptados en el Diem visten túnicas y fajas marrones.[4]
 
-## The Diem's Future
->“*The Diem is not well liked here. It is in debt and, from what I have seen, you will have a difficult time bringing the other sand masters to heel. *”
-\-Lady Heelis to Kenton[5]
+|**Rangos del Diem **|||
+|-|-|-|
+|**Título**|**Color del fajín**|**Cintas necesarias **|
+|Recluta|Túnica marrón||
+|Acolento|Blanco|Conectar con la arena|
+|Infrafen|Gris|1|
+|Fen|Verde|2-5|
+|Diemfen|Azul|4-7|
+|Infralestrell|Morado|6-10|
+|Lestrell|Rojo|9-12|
+|Inframastrell|Naranja|11-14|
+|Mastrell|Dorado|15 o más|
+|Lord Mastrell|Dorado|Mediante elección|
 
+## El futuro del Diem
 
-Public opinion of the Diem is currently very poor. The sand masters are known for being prideful and arrogant. The Diem has also taken on a significant amount of debt while producing little of value for society in quite some time. These complaints have led the [[Taishin\|Taishin]] to vote in favor of permanently disbanding the Diem's official status in Lossand. The vote was declared void and delayed for two weeks as Kenton, the acting Lord Mastrell, was not properly informed beforehand.
+>“*impopular, está endeudado e incluso sus miembros tienen lealtades divididas. No te envidio el reto que afrontas. *”
+>\- Lady Heelis a Kenton[5]
 
-## Notable Members
+La opinión pública sobre el Diem es actualmente muy pobre. Los maestros de la arena tienen fama de orgullosos y arrogantes. Además, se ha endeudado mucho y no ha aportado gran cosa a la sociedad en mucho tiempo. Estas quejas han llevado a los [[Taishin]] a votar a favor de la disolución permanente del estatus oficial del Diem en Lossand. La votación se declaró nula y se retrasó dos semanas, ya que Kenton, el lord mastrell en funciones, no fue debidamente informado de antemano.
 
-[[Kenton\|Kenton]]: Current Lord Mastrell
-[[Praxton\|Praxton]]: Lord Mastrell before Kenton
-[[Drile\|Drile]]: Undermastrell
-[[Elorin\|Elorin]]: Undermastrell who betrayed the Diem
-[[Dirin\|Dirin]]: Undermastrell, Kenton's Friend
+## Miembros destacados
 
-## Trivia
-The word "diem" means "day" in Latin.
-The Diem at one stage noticed and began investigating the presence of Hoid.
+- [[Kenton]]: Actual lord mastrell
 
+- [[Praxton]]: Lord mastrell antes de Kenton
 
-https://coppermind.net/wiki/Diem
+- [[Drile]]: Inframastrell
+
+- [[Elorin]]: Inframastrell que traicionó al Diem
+
+- [[Dirin]]: Inframastrell, amigo de Kenton
+
+## Curiosidades
+
+- La palabra "diem" significa "día" en latín.
+
+- En un momento dado, el Diem fue consciente de la presencia de Hoid y empezó a investigarlo.[6]

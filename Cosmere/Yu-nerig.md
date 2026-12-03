@@ -1,37 +1,28 @@
-|**Yu-nerig**|
+---
+url: "https://es.coppermind.net/wiki/Yu-nerig"
+---
+|**Yu-nerig **||
 |-|-|
-|**Type**|Greatshell|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Grancaparazón|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Yu-nerig** are a species of marine [[Greatshell\|greatshell]] found in the [[Reshi Sea\|Reshi Sea]], commonly sighted near [[Marabethia\|Marabethia]] and [[Herdaz\|Herdaz]] on [[Roshar\|Roshar]].
+Los **Yu-nerig** son una especie de [[Grancaparazón\|grancaparazón]] marino que se encuentra en el [[Mar Reshi\|mar Reshi]], y que suele avistarse cerca de [[Marabezia]] y [[Herdaz]] en [[Roshar]].[1]
 
-## Contents
+## Apariencia y anatomía
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
-2 Ecology. [[#Ecology]] 
-3 Culture. [[#Culture]] 
+Como todas las especies de grancaparazones, los yu-nerig contienen una [[Gema corazón\|gema corazón]], más pequeña que los de especies más grandes como los [[Abismoide\|abismoides]], pero de tamaño respetable.[2] Las crisálidas que fabrican cuando pupan son similares en forma y textura a las de los abismoides.[1]
 
-3. [[#Marabethia]] 
-3. [[#Herdaz]] 
+## Ecología
 
+Los yu-nerig viven normalmente en las profundidades marinas y sólo se acercan a tierra para pupar.[2][1] También forman vínculos simbióticos con los spren, como la mayoría de las criaturas de Roshar.[3] Este es uno de los factores que les permiten, como a todos los grancaparazones, crecer hasta alcanzar tamaños tan grandes.[4] Los yu-nerig prefieren habitar las puntas de las penínsulas herdazianas. Son muy reservados, pero pueden volverse hostiles si los humanos navegan o nadan cerca de ellos.[5] Se sabe que pueden trepar a la cubierta de un barco para atacar a su tripulación.[6]
 
-4 Notes. [[#Notes]] 
+## Cultura
 
+### Marabezia
 
-## Appearance and Anatomy
-Like all greatshell species, yu-nerig contain [[Gemheart\|gemhearts]] - smaller than those of larger species like [[Chasmfiend\|chasmfiends]], but still of respectable size. The chrysalises they make when they pupate are similar in shape and texture to those of chasmfiends.
-
-## Ecology
-Yu-nerig normally live in the sea depths, and only come onto land to pupate. They also form symbiotic bonds with spren, like most creatures on Roshar.  This is one of the factors that allow them, like all greatshells, to grow to such large sizes. The Yu-nerig prefer to inhabit the tips of the Herdazian peninsulas. They keep to themselves, but they can become hostile if humans sail or swim close to them. They have been known to haul themselves onto the deck of a ship in order to attack its crew.
-
-## Culture
-### Marabethia
-Marabethian criminal code allows the prisoners condemned to capital punishment to be used as a bait for the yu-nerig in order to be pardoned. The criminals are dangled over a seaside cliff when the water is at high tide with a cut sliced in each of their cheeks, and told their crimes will be pardoned if they hang there for a week and are not eaten by the yu-nerig. They are usually attacked within the first day, however most prisoners still opt to take the chance. The Marabethian saying of "you have eyes of red and blue" is a reference to this, as they say the prisoners can see only two things: red for the blood dripping from their wounds and blue for the sea. Yu-nerig only attack the prisoners during high tide, although the reason for this is unclear. They are also known for their succulent flavor.
+El código penal marabeziano permite que los prisioneros condenados a pena capital sean utilizados como cebo para los yu-nerig, a cambio de un indulto. Los criminales son colgados sobre un acantilado costero durante la pleamar, con cortes en ambas mejillas, y se les dice que sus crímenes serán perdonados si permanecen allí durante una semana sin ser devorados por los yu-nerig. Sin embargo, suelen ser atacados durante el primer día, aunque la mayoría de los prisioneros optan por arriesgarse. El dicho marabeziano «tienes ojos de rojo y azul» hace referencia a esto, ya que se dice que los prisioneros solo pueden ver dos cosas: rojo por la sangre que gotea de sus heridas y azul por el mar.[2] También son conocidos por su sabor suculento.[2]
 
 ### Herdaz
-Herdazian criminals have been known to engage in ‘hog wrestling’ as a punishment. Most assume that they’re actually wrestling a hog, however, “the hog”, is actually a yu-nerig. They’re usually doused in oil and left on the beach, where a yu-nerig will attack them. Because of the danger a yu-nerig represents, Herdazians view fishing as low and distasteful work.
 
-
-
-https://coppermind.net/wiki/Yu-nerig
+Se sabe que los criminales herdazianos practican la «lucha con cerdos» como castigo. La mayoría asume que realmente están luchando con un cerdo, sin embargo, «el cerdo» es en realidad un yu-nerig. Normalmente se les rocía con aceite y se les deja en la playa, donde un yu-nerig les ataca.[7] Debido al peligro que representa, los herdazianos consideran la pesca un trabajo humilde y desagradable.[5]

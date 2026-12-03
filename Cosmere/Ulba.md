@@ -1,22 +1,23 @@
-|**Ulba**|
+---
+url: "https://es.coppermind.net/wiki/Ulba"
+---
+|**Ulba **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Lem\|Lem]]|
-|**Children**|[[Tress\|Tress]]|
-|**Residence**|[[Diggen's Point\|Diggen's Point]]|
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Familia **||
+|**Cónyuge **|[[Lem]]|
+|**Hijos **|[[Trenza]]|
+|**Residencia **|[[Punta de Diggen]]|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Trenza del mar Esmeralda]]*|
 
->“*Everything is extraordinary about you, Tress. That's why nothing in particular stands out.*”
-\-Ulba[1]
+>“*Tú lo tienes todo extraordinario, Trenza. Por eso no hay nada en particular que destaque. *”
+>\- Ulba[1]
 
+**Ulba** es una ciudadana de [[Punta de Diggen]] en [[Lumar]]. Es la madre de [[Trenza]].[2] Ulba es amable, práctica y comprensiva.[3]
 
-**Ulba** is a citizen of [[Diggen's Point\|Diggen's Point]] on [[Lumar\|Lumar]]. She is [[Tress\|Tress']] mother. Ulba is kind, practical and supportive.
-To make money, Ulba spends her days knitting socks and selling them to sailors. Her husband [[Lem\|Lem]] helps her with this task. However, the cost of the yarn means this is not a very profitable job. Ulba is a capable seamstress and alters a spare inspector's uniform to fit Tress.
-Ulba cares deeply about her family and wants to keep them safe--she used to give up part of her meals to her children, and as a result was very thin until Tress took over buying and preparing food for the family. She is physically affectionate with Tress. She initially thinks Tress's plan to save [[Charlie\|Charlie]] is "lunacy," but once she is convinced by Tress and Lem, she is supportive and helpful. She takes notes on the ships that enter and leave, and studies how outgoing shipments are searched to find a way for Tress to escape.
-Ulba joined Tress on the *[[Two Cups\|Two Cups]]* following the king's declaration that the citizens of Diggen's Point are permitted to leave.
+Para ganar dinero, Ulba se pasa el día tejiendo calcetines y vendiéndolos a los marineros. Su marido [[Lem]] la ayuda en esta tarea. Sin embargo, el coste del hilo hace que no sea un trabajo muy rentable. Ulba es una hábil costurera y modifica un uniforme de inspectora de repuesto para adaptarlo a Trenza.[4]
 
+Ulba se preocupa mucho por su familia y quiere mantenerla a salvo: solía ceder parte de sus comidas a sus hijos y, como resultado, estaba muy delgada hasta que Trenza se hizo cargo de comprar y preparar la comida para la familia. Se muestra físicamente cariñosa con Trenza.[3] Al principio piensa que el plan de Trenza para salvar a [[Charlie]] es una «locura», pero una vez convencida por esta y Lem, se muestra comprensiva y colaboradora. Toma notas de los barcos que entran y salen y estudia cómo se registran los cargamentos salientes para encontrar una forma de que Trenza escape.[1]
 
-
-https://coppermind.net/wiki/Ulba
+Ulba se unió a Trenza en el *[[Dos tazas]]* tras la declaración del rey de que los ciudadanos de Punta de Diggen pueden marcharse.[5]

@@ -1,18 +1,19 @@
-|**Theopolis**|
+---
+url: "https://es.coppermind.net/wiki/Theopolis"
+---
+|**Theopolis **||
 |-|-|
-|**Residence**|[[Forests of Hell\|The Forests of Hell]]|
-|**Homeworld**|[[Threnody\|Threnody]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows for Silence in the Forests of Hell\|Shadows for Silence in the Forests of Hell]]*|
+|**Residencia **|[[Bosques del infierno\|Los bosques del infierno]]|
+|**Mundo natal **|[[Treno]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras por Silencio en los bosques del infierno]]*|
 
-**Theopolis** is a fort tax collector and a loan shark.
+**Theopolis** es un recaudador de impuestos del fuerte y un usurero.[1]
 
-## Appearance
-He possesses a smooth voice and a clean-shaven face. His gangly frame is adorned commonly in clean simple clothing, with no markings of his station. He has a patronizing smile.
+## Apariencia
 
-## Personality
-He is a dangerous, unscrupulous man who covets after [[Silence Montane\|Silence Montane's]] [[Waystop\|waystop]]. Silence does not want anybody to know that she is the bounty hunter White Fox, so she gives the criminal's body to Theopolis and he uses his connections in [[Lastport\|Lastport]] to get the bounty quietly. He keeps half the bounty money and gives the rest back to Silence. He is skilled at this due to his vast knowledge of places to hide things. He finally meets his demise at the hands of the [[Shade\|shade]] of [[Silence's grandmother\|Silence's grandmother]].
+Posee una voz suave y un rostro bien afeitado. Su complexión desgarbada se adorna habitualmente con ropas limpias y sencillas, sin señales de su posición. Tiene una sonrisa condescendiente.[1]
 
+## Personalidad
 
-
-https://coppermind.net/wiki/Theopolis
+Es un hombre peligroso y sin escrúpulos que codicia la [[Posada de Silencio\|posada]] de [[Silencio Montane]]. Silencio no quiere que nadie sepa que ella es el cazarrecompensas Zorro Blanco, así que entrega el cadáver de los criminales a Theopolis y éste utiliza sus contactos en [[Último Puerto]] para conseguir las recompensas tranquilamente. Se queda con la mitad del dinero de la recompensa y devuelve el resto a Silencio. Es muy hábil en esto debido a su vasto conocimiento de los lugares donde esconder cosas. Finalmente, muere a manos de la [[Umbra\|umbra]] de la abuela de [[Silencio]].[1]

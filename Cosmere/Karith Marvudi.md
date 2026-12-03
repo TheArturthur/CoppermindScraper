@@ -1,13 +1,12 @@
-|**Karith Marvudi**|
+---
+url: "https://es.coppermind.net/wiki/Karith_Marvudi"
+---
+|**Karith Marvudi **||
 |-|-|
-|**Spouse**||
-|**Titles**|Captain|
-|**Skills**|Piloting a |
-|**Homeworld**|*Unknown*|
-|**Introduced In**|*[[Heuristic Algorithm and Reasoning Response Engine\|Heuristic Algorithm and Reasoning Response Engine]]*|
+|**Cónyuge **|Maragette|
+|**Títulos **|Captain|
+|**Habilidades **|Piloting a mechanized infantry unit|
+|**Mundo natal **|*Desconocido*|
+|**Presentado en **|*[[Heuristic Algorithm and Reasoning Response Engine]]*|
 
-Captain **Karith Marvudi** is a member of the  and co-pilot of a  with [[HARRE\|HARRE]]. He was assigned to liaise with the  on  and help with their defense against a  outbreak near .
-
-
-
-https://coppermind.net/wiki/Karith_Marvudi
+Captain **Karith Marvudi** is a member of the Advisory Corps and co-pilot of a mechanized infantry unit with [[HARRE]]. He was assigned to liaise with the Panesthians on Milacria and help with their defense against a Self-Replicating Machine Infestation outbreak near one of their cities.[1]

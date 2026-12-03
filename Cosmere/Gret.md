@@ -1,36 +1,31 @@
-|**Gret**|
+---
+url: "https://es.coppermind.net/wiki/Gret"
+---
+|**Gret **||
 |-|-|
-|**Parents**|[[Sor\|Sor]]|
-|**Residence**|[[Diggen's Point\|Diggen's Point]]|
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Padres **|[[Sor]]|
+|**Residencia **|[[Punta de Diggen]]|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Trenza del mar Esmeralda]]*|
 
-**Gret** is a citizen of [[Diggen's Point\|Diggen's Point]] on [[Lumar\|Lumar]]. She assists [[Tress\|Tress]] in escaping the Rock.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Trenza del mar Esmeralda]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Gret** es una ciudadana de [[Punta de Diggen]] en [[Lumar]]. Ayuda a [[Trenza]] a escapar de la Roca. [1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+## Apariencia y personalidad
 
-2. [[#Diggen.27s Point and Tress.27 Escape]] 
-2. [[#Tress.27 Return]] 
+Gret es una mujer joven de pelo negro. Es lo bastante delgada y pequeña para caber cómodamente en un barril de cerveza y aún así tener espacio para aislar el interior con plumas.[2]
 
+## Historia
 
-3 Notes. [[#Notes]] 
+### Punta de Diggen y la fuga de Trenza
 
+Gret, como la mayoría de los residentes de [[Punta de Diggen]], vivió en la Roca durante la mayor parte de su vida. Al igual que a los que vivían allí con ella, no se le permitía marcharse.[3]
 
-## Appearance and Personality
-Gret is a young, raven-haired woman. She is slight and small enough to fit comfortably in an ale barrel, and still have room to insulate the inside with feathers.
+Participó en el plan para ayudar a [[Trenza]] a escapar a bordo del *[[Sueño de Oot]]* escondiéndose en un barril de cerveza lleno de plumas para amortiguar su respiración y, posteriormente, dejándose descubrir por el inspector. Esta declaró a voz en grito que la traición de Gret sería comunicada al rey Glauco.[2] Sin embargo, ella; junto con [[Ladrillo]], [[Gremmy]] y su padre [[Sor]] sabían que esto era una treta, ya que el inspector, era en realidad Trenza disfrazada. Cuando Trenza embarcó en el *Sueño de Oot* y zarpó, se escabulló silenciosamente. Las únicas personas que sabían de su participación eran Trenza, Gremmy, Ladrillo y su padre.[1]
 
-## History
-### Diggen's Point and Tress' Escape
-Gret, like most residents of [[Diggen's Point\|Diggen's Point]], lived on the Rock for most of her life. Similar to those that lived there with her, she was not allowed to leave.
-She took part in the plan to help [[Tress\|Tress]] escape aboard the *[[Oot's Dream\|Oot's Dream]]* by hiding herself in an ale barrel full of feathers to muffle her breathing and subsequently allowing herself to be discovered by the [[Inspector\|inspector]]. The inspector loudly declared that Gret's betrayal would be reported to the [[Verdant King\|Verdant King]]. However, she; along with [[Brick\|Brick]], [[Gremmy\|Gremmy]], and her father [[Sor\|Sor]], knew this to be a ruse, for the inspector was actually Tress in disguise. By the time Tress had boarded the *Oot's Dream* and sailed off, Gret had quietly slipped away. The only people to know of her involvement were Tress, Gremmy, Brick, and her father.
+### Regreso de Trenza
 
-### Tress' Return
-Tress returned to Diggen's Point as captain of the *[[Two Cups\|Two Cups]]*, but only for long enough to deliver the king's new instructions, along with several other letters, and retrieve her family. During her return, she took special care to thank Gremmy, Brick, Gret, and Sor for their assistance in helping her initially escape the Rock.
-
-
-
-https://coppermind.net/wiki/Gret
+Trenza regresó a Punta de Diggen, como capitana del *[[Dos tazas]]*, pero sólo  lo suficiente para entregar las nuevas instrucciones del rey, junto con varias otras cartas, y recuperar a su familia. Durante su regreso, tuvo especial cuidado en agradecer a Gremmy, Ladrillo, Gret y Sor su ayuda para escapar inicialmente de la Roca.[4]

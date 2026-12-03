@@ -1,33 +1,30 @@
-|**Lady Patresen**|
+---
+url: "https://es.coppermind.net/wiki/Lady_Patresen"
+aliases:
+  - "Patresen"
+---
+|**Lady Patresen **||
 |-|-|
-|**Residence**|[[Fadrex City\|Fadrex City]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hero of Ages\|The Hero of Ages]]*|
+|**Residencia **|[[Ciudad Fadrex]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Héroe de las Eras]]*|
 
-Lady **Patresen** was a [[Noble\|noble]] from the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]].  House Patresen was a cousin family to [[House Elariel\|House Elariel]] with a presence in [[Fadrex City\|Fadrex City]].
+Lady **Patresen** era una [[Noble\|noble]] del [[Imperio Final]] en [[Scadrial]].  La Casa Patresen era una familia prima de la [[Casa Elariel]] con presencia en la ciudad de [[Ciudad Fadrex\|Fadrex]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Lady Patresen tenía la piel bronceada y el cabello oscuro. Como una noble importante, es arrogante y está acostumbrada a estar en control de la situación.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Lady Patresen had tan skin and dark hair. As an important noble, she is arrogant and used to being in control of the situation.
+Es conocida por sus habilidades lectoras.[2]
 
-## Attributes and Abilities
-She is known for her proofreading abilities.
+## Historia
 
-## History
-She was one of the important women at [[Aradan Yomen\|Aradan Yomen's]] ball. In order to begin understanding the local politics, [[Vin\|Vin]] confronts her in front of her group of women with a claim that she is planning to abandon the city. Vin then makes clear that she has earned her reputation, citing her killing of [[Shan Elariel\|Shan Elariel]], and says that she and [[Elend Venture\|Elend Venture]] will conquer the city and will have little use for those who opposed them when they do. Vin abruptly leaves, and Patresen's group of women soon abandon her for Vin.
+Era una de las mujeres importantes en la fiesta de [[Aradan Yomen]]. Para empezar a entender la política local, [[Vin]] se enfrenta a ella frente a su grupo de mujeres con afirmando que ella está planeando abandonar la ciudad. Luego, Vin deja en claro que se ha ganado su reputación, citando como asesinó a [[Shan Elariel]], y dice que ella y [[Elend Venture]] conquistarán la ciudad y habrá poco sitio para aquellos que se les opongan cuando lo hagan. Vin se marcha abruptamente, y el grupo de mujeres de Patresen la abandona por Vin.[1]
 
-## Trivia
-Brandon's friend Janci Patterson helped him get the scene with Patresen right, and so got to rename the character. She chose to name the character after herself, thinking it would be cool to be "the girl who gets spurned by Vin."
+## Curiosidades
 
-
-https://coppermind.net/wiki/Lady_Patresen
+- La amiga de Brandon, Janci Patterson, lo ayudó a realizar la escena con Patresen correctamente y, de esta forma, tuvo la oportunidad de renombrar el personaje. Decidió ponerle su propio nombre, pensando que sería genial ser "la chica que es despreciada por Vin".[3]

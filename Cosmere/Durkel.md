@@ -1,15 +1,13 @@
-|**Durkel**|
+---
+url: "https://es.coppermind.net/wiki/Durkel"
+---
+|**Durkel **||
 |-|-|
-|**Family**|
-|**Children**|[[Allriandre\|Allriandre]]|
-|**Descendants**|[[Ruri\|Ruri]]|
-|**Died**|Shot by [[Wayne\|Wayne]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Alloy of Law\|Alloy of Law]]*|
+|**Familia **||
+|**Hijos **|[[Allriandre]]|
+|**Descendientes **|[[Ruri]]|
+|**Fallecido **|Asesinado por un disparo de [[Wayne]][1]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Durkel** is the father of [[Allriandre\|Allriandre]] and her sisters on [[Scadrial\|Scadrial]]. Durkel is his surname. He worked as an accountant in the [[Roughs\|Roughs]] and would scribe letters for the miners and other workers. He was killed by a sixteen year old [[Wayne\|Wayne]] during a robbery.
-
-
-
-https://coppermind.net/wiki/Durkel
+**Durkel** es el padre de [[Allriandre]] y sus hermanas en [[Scadrial]]. Durkel es su apellido.[2] Trabajaba como contable en los Áridos y escribía cartas para los mineros y otros trabajadores.[3] Fue asesinado durante un robo por [[Wayne]] cuando este tenía dieciséis años.[1]

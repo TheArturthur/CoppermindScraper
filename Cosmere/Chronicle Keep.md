@@ -1,13 +1,13 @@
-|**Chronicle Keep**|
+---
+url: "https://es.coppermind.net/wiki/Chronicle_Keep"
+---
+|**Chronicle Keep **||
 |-|-|
-|**Ruled by**|[[Feotora\|Feotora]]|
-|**Region**|[[Kingdoms of Light\|Kingdoms of Light]]|
-|**World**|[[Mirandus\|Mirandus]]|
+|**Gobernado por **|[[Feotora]]|
+|**Región **|[[Kingdoms of Light]]🐱︎|
+|**Mundo **|[[Mirandus]]🐱︎|
 
-> [!info] This page or section needs to be updated with new information for *[[Dark One Book 1\|Dark One Book 1]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Dark One Libro 1]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-The **Chronicle Keep** is the castle where [[Feotora\|Feotora]] grew up as a child on [[Mirandus\|Mirandus]] in the [[Kingdoms of Light\|Kingdoms of Light]] and the place where the current ruler holds court.
-
-
-
-https://coppermind.net/wiki/Chronicle_Keep
+The **Chronicle Keep** is the castle where [[Feotora]] grew up as a child on [[Mirandus]] in the [[Kingdoms of Light]] and the place where the current ruler holds court.[1]

@@ -1,78 +1,79 @@
-|**Peet**|
+---
+url: "https://es.coppermind.net/wiki/Peet"
+---
+|**Peet **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Ka\|Ka]]|
-|**Abilities**|[[Order of Windrunners\|Windrunner]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] , [[Bridge Four\|Bridge Four]], Sadeas army , Kholin army|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Peet_by_Marie_Seeberger.jpg]]||
+|**Familia **||
+|**Cónyuge **|[[Ka]]|
+|**Capacidades **|[[Orden de los Corredores del Viento\|Corredor del Viento]][1]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Corredores del Viento\|Corredor del Viento]]), [[Puente Cuatro]]🐱︎, Ejército de Sadeas (anteriormente), Ejército de Kholin|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Peet** is a member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]] and a [[Windrunner\|Windrunner]].
+**Peet** es un miembro del [[Puente Cuatro]] y [[Corredor del Viento]] en [[Roshar]].[2][1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Peet es delgado, calvo y de rostro ovalado.[3][4] Otros lo ven como una persona de confianza.[5]
 
-3. [[#Bridgeman]] 
-3. [[#Freedom]] 
-3. [[#Windrunner Squire]] 
-3. [[#Windrunner]] 
+## Atributos y habilidades
 
+Peet está entrenado en el uso de la lanza.[3] También es un Corredor del Viento, habiendo jurado al menos el [[Palabras Inmortales\|Primer Ideal]] de los [[Caballeros Radiantes]]. Esto le permite absorber [[Luz tormentosa\|luz tormentosa]] y utilizar las [[Potencia\|Potencias]] de [[Potenciación\|Gravitación]] y [[Potenciación\|Adhesión]].[6][7]
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+## Historia
 
+### Hombre del puente
 
-## Appearance and Personality
-Peet is lean and balding with an oval face. Others see him as quietly dependable.
+Peet fue uno de los miembros del Puente Cuatro que se resistió obstinadamente a los esfuerzos de Kaladin por hacerse cargo del grupo.[8] Sin embargo, ayudó a Kaladin trayéndole una cantimplora de agua mientras realizaba una cirugía de campo básica a [[Leyten]] en una carrera del puente.[2] Él y [[Narm]] resultaron heridos en una de las primeras carreras del puente tras la decisión de Kaladin de salvar al Puente Cuatro, sumándose al número de [[Hombres de los puentes\|hombres de los puentes]] de la cuadrilla que aún necesitaban comida pero no cobraban.[9]
 
-## Attributes and Abilities
-Peet is trained in the use of the spear. He is also a Windrunner, having sworn at least the [[/wiki/Immortal Words#The First Ideal]] of the [[Knights Radiant\|Knights Radiant]]. This allows him to draw in [[Stormlight\|Stormlight]] and use the [[Surge\|Surges]] of [[/wiki/Surgebinding#Gravitation]] and [[/wiki/Surgebinding#Adhesion]].
+Cuando Kaladin se curó de su paso por la tormenta, descubrió que Peet y [[Hobber]] se habían curado lo suficiente como para volver a cargar con el puente. Más tarde, la cuadrilla le hizo un regalo a [[Roca]] en agradecimiento por su guiso nocturno, y Peet le señaló que además de la navaja había un trozo de acero pulido a modo de espejo, un poco de jabón y un asentador para afilarla.[10]
 
-## History
-### Bridgeman
-Peet was one of the members of Bridge Four who stubbornly resisted Kaladin's efforts to take charge of the group. He did, however, assist Kaladin by fetching a watergourd for him while he did some basic field surgery on [[Leyten\|Leyten]] on a bridge run. He and [[Narm\|Narm]] were wounded in one of the first bridge runs after Kaladin's decision to save Bridge Four, adding to the number of [[Bridgemen\|bridgemen]] from the crew who still needed food but drew no pay.
-After Kaladin healed from his time in the highstorm, he found that Peet and [[Hobber\|Hobber]] had both healed enough to join in again with carrying the bridge. Later, the crew gave [[Rock\|Rock]] a gift in appreciation of his nightly stew, and Peet pointed out to him that besides the razor there were also a piece of polished steel for a mirror, some soap, and a strop for sharpening.
-When Brightlord [[Hashal\|Hashal]] replaced [[Lamaril\|Lamaril]] as captain over the bridgemen, he assigned Bridge Four permanently to chasm duty. Peet grew worried and asked Kaladin what they would do, not knowing that Kaladin himself was dealing with growing doubts that he would be able to help Bridge Four at all. Later, in the chasms, Kaladin offered to train the bridgemen to use a spear in preparation for an eventual escape attempt, and the entire group agreed to his plan.
-Bridge Four trained in the chasms until they had rudimentary skill as spearmen and used the bridge runs to practice their method of using [[Parshendi\|Parshendi]] carapace as armor that would draw the enemy's attention to a select few bridgemen instead of the group at large. Peet and the rest of the Bridge Four went on the joint assault between [[Dalinar\|Dalinar]] and [[Torol Sadeas\|Torol Sadeas]] that culminated in the [[Battle of the Tower\|Battle of the Tower]]. After Sadeas' betrayal, when Kaladin noticed him retreating, he told Rock and Peet to take the wounded [[Teft\|Teft]] and help him along.
+Cuando el brillante señor [[Hashal]] sustituyó a [[Lamaril]] como capitán de los hombres del puente, asignó al Puente Cuatro de forma permanente al servicio de los abismos. Peet se preocupó y preguntó a Kaladin qué harían, sin saber que el propio Kaladin tenía cada vez más dudas sobre si podría ayudar al Puente Cuatro. Más tarde, en los abismos, Kaladin se ofreció a entrenar a los hombres del puente en el uso de la lanza como preparación para un futuro intento de huida, y todo el grupo estuvo de acuerdo con su plan.[3]
 
->“*“Stormfather,” Peet whispered. “What … what is he?”“He’s our bridgeleader,” Teft said.*”
-\-After Kaladin swears the Second Ideal[13]
+El Puente Cuatro se entrenó en los abismos hasta adquirir una destreza básica como lanceros y utilizó las carreras del puente para practicar su método de utilizar el caparazón [[Parshendi\|parshendi]] como armadura que atraería la atención del enemigo hacia unos pocos hombres del puente en lugar de hacia el grupo en general. Peet y el resto del Puente Cuatro participaron en el asalto conjunto entre [[Dalinar]] y [[Torol Sadeas]] que culminó en la [[Batalla de la Torre\|batalla de la Torre]].[11] Tras la traición de Sadeas, cuando Kaladin notó que se retiraba, les dijo a Roca y Peet que se llevasen a [[Teft]], que estaba herido, y lo ayudasen.[12]
 
-Bridge Four had an opportunity to escape the army with their bridge on the way from the [[Tower (Roshar)\|Tower]] back to the warcamp, but the men all wholeheartedly backed Kaladin's decision to return to the Tower to aid Dalinar. After Kaladin spoke the Second Ideal of the [[Windrunners\|Windrunners]], Peet was stunned by what he saw as Kaladin singlehandedly took on the Parshendi at the far end of their bridge.
-Dalinar traded [[Oathbringer (Shardblade)\|Oathbringer]] for the lives of all of Sadeas' bridgemen, bringing them over to his warcamp and offering them a place in his army. That night around the fire, Kaladin showed the men his ability to breathe in [[Stormlight\|Stormlight]] and explained that he didn't know much about his abilities. Rock suggested throwing Kaladin off a cliff, and Peet, missing the humor of Rock's novel way to get Kaladin to manifest his powers, wanted to know what good that would do.
+>“*—Padre Tormenta —susurró Peet—. ¿Qué..., qué es? —Es nuestro jefe de puente —dijo Teft.*”
+>\- Después de que Kaladin jure el Segundo Ideal[13]
 
-### Freedom
-Peet and the rest of Bridge Four, accepting positions as Dalinar's guards, undertook the duties of guarding the Kholins and training the rest of the brigemen to turn them into soldiers. As free men, they sometimes went out into the market on free evenings; Peet met a barmaid named [[Ka\|Ka]] at the [[Ornery Chull\|Ornery Chull]] during these trips and began showing interest in her.
-On the excursion when Kaladin joined Peet, [[Sigzil\|Sigzil]], [[Moash\|Moash]], and [[Rock\|Rock]] on their trip to the tavern, Peet was able to secure them a table only because of his relationship with Ka. Sigzil, seeing the two of them interact, was prompted to discuss housing for married members of Bridge Four with Kaladin, who had not given a thought to the issue. Once the group was seated, Peet joined in the discussion as Rock related the story of the creation of the [[Horneater Peaks\|Horneater Peaks]] until Ka came by again and Peet got up to help her bus the tables.
+El Puente Cuatro tuvo la oportunidad de escapar del ejército con su puente en el camino desde la [[Torre (Roshar)\|Torre]] de vuelta al campamento de guerra, pero todos los hombres apoyaron incondicionalmente la decisión de Kaladin de volver a la Torre para ayudar a Dalinar.[14] Después de que Kaladin pronunciase el Segundo Ideal de los [[Corredores del Viento]], Peet se quedó atónito al ver cómo Kaladin se enfrentaba sin ayuda a los parshendi en el extremo más alejado de su puente.[13]
 
->“*Peet closed the door, then looked at Adolin, raising an eyebrow. Great. Now he was getting attitude from the bridgemen.*”
-\-After Relis confronts Adolin[18]
+Dalinar intercambió a [[Juramentada (hoja esquirlada)\|Juramentada]] por las vidas de todos los hombres del puente de Sadeas, llevándolos a su campamento de guerra y ofreciéndoles un lugar en su ejército. Esa noche, alrededor del fuego, Kaladin mostró a los hombres su capacidad de absorber [[Luz tormentosa\|luz tormentosa]] y les explicó que no sabía mucho sobre sus habilidades. Roca sugirió arrojar a Kaladin por un acantilado, y Peet, perdiéndose la gracia de la forma novedosa de Roca de hacer que Kaladin manifestase sus poderes, quiso saber de qué serviría eso.[15]
 
-As the Kholin family guards, Bridge Four supplied members to guard [[Adolin\|Adolin]] as well as Dalinar and the [[Elhokar\|king]]; on the day of Adolin's duel against [[Elit\|Elit]], Peet and another bridgeman were on duty in Adolin's staging room. After [[Relis\|Relis]] stormed in to confront Adolin, the bridgemen witnessed Adolin make his disastrous agreement to fight Relis and "whomever" he would bring.
-Bridge Four accompanied Dalinar on his expedition to [[Stormseat\|Stormseat]] that culminated in the [[Battle of Narak\|Battle of Narak]] and the discovery of [[Urithiru\|Urithiru]]. Peet was part of the group that went with [[Shallan\|Shallan]] to explore the plateau that turned out to be an [[Oathgate\|Oathgate]] platform. He returned to Dalinar to tell him the Alethi armies needed to get onto that plateau to escape the converging [[Everstorm\|Everstorm]] and [[Highstorm\|highstorm]]. Shallan succeeded in transporting them all to Urithiru, after which Peet and the others of Bridge Four who had survived the battle returned to the [[Shattered Plains\|Shattered Plains]] to await Kaladin's return from his fight with [[Szeth\|Szeth]].
+### Libertad
 
-### Windrunner Squire
->“*Peet, don’t think I haven’t seen you glowing.*”
-\-Kaladin[6]
+Peet y el resto del Puente Cuatro, aceptando puestos como guardias de Dalinar, asumieron las tareas de vigilar a los Kholin y entrenar al resto de los hombres del puente para convertirlos en soldados.[16] Como hombres libres, a veces salían al mercado en las tardes de descanso; Peet conoció a una camarera llamada [[Ka]] en el [[Chull Gruñón]] durante estos paseos y empezó a mostrar interés por ella.[17][4]
 
+En la excursión en la que Kaladin se unió a Peet, [[Sigzil]], [[Moash]] y [[Roca]] en su viaje a la taberna, Peet pudo asegurarles una mesa gracias únicamente a su relación con Ka. Sigzil, al verlos interactuar, se sintió impulsado a hablar de la posibilidad de alojamiento para los miembros casados del Puente Cuatro con Kaladin, que no había pensado en el tema. Una vez que el grupo tomó asiento, Peet se unió a la conversación mientras Roca relataba la historia de la creación de los [[Picos Comecuernos]] hasta que Ka volvió a pasar y Peet se levantó para ayudarla a recoger las mesas.[4]
 
-After moving into Urithiru, groups of soldiers and scouts, including Bridge Four, explored the city's maze-like tunnels. On one scouting trip, Bridge Four discovered Sadeas' corpse. When they later found the body of [[Vedekar Perel\|Vedekar Perel]], Peet noted that it looked remarkably like what happened to Sadeas. Later, he and [[Leyten\|Leyten]] discovered [[Oathbringer (Shardblade)\|Oathbringer]] in a planter, where it had fallen after [[Adolin\|Adolin]] threw it out the window. They showed the [[Shardblade\|Shardblade]] to [[Dalinar\|Dalinar]], who took possession of it again.
-Sometime after vacating the warcamps in favor of Urithiru, Peet and Ka became betrothed. Sigzil, seeing that their impending marriage presented a deadline of sorts, brought up to Kaladin for the second time the issue of requisitioning housing for married members of Bridge Four.
-As he was one of the first members of Bridge Four to become a squire, Kaladin assigned Peet to teach a group of bridgemen how to breathe in Stormlight during a Windrunner squire recruiting session. Later that day, [[Hobber\|Hobber]] used some Stormlight to heal his legs, and [[Drehy\|Drehy]] and Peet were the first ones there to help him stand for the first time. During another of the training sessions, Peet trained the ten newest squires, including [[Lyn\|Lyn]] and [[Colot\|Colot]], leading them in practice with [[Lashing\|Lashings]]. After Kaladin left on the expedition to [[Kholinar\|Kholinar]], Dalinar lent Bridge Four [[Jezrien\|Jezrien's]] [[Honorblade\|Honorblade]] so they could continue practicing with their Windrunner powers.
-Peet was with the group that accompanied Dalinar to [[Thaylen City\|Thaylen City]] to check on [[Amaram\|Amaram's]] progress helping rebuild the city and to meet with Queen [[Fen\|Fen]] and the other monarchs who had joined their coalition. After the [[Eila Stele\|Eila Stele's]] translation was distributed to the coalition, Bridge Four left the city and returned to Urithiru. When they arrived back at the barracks, they discovered Rock and [[Bisig\|Bisig]] injured and unconscious in the barracks while [[Eth\|Eth]], the one who had held the Honorblade that day, was dead. Peet tended to Bisig and suggested that Rock be treated by [[Renarin\|Renarin]]. Shortly after, Bisig regained consciousness enough to relate to them what had transpired.
-After defeating an invasion of Parshendi, the new full Windrunner Teft led Bridge Four and a division of Alethi soldiers through Urithiru's Oathgate into the middle of the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. Later, at [[Taravangian\|Taravangian's]] request during the post-battle efforts, Teft, Leyten, and Peet transported a twenty-foot square platform carrying the wounded towards the upper city.
+>“*Peet cerró la puerta y luego miró a Adolin, alzando una ceja. Magnífico. Ahora recibía reprimendas de los hombres del puente.*”
+>\- Después de que Relis se enfrente a Adolin[18]
 
-### Windrunner
-Following the battle at Thaylen City, Peet bonded a spren of his own. He likely participated in the evacuation of [[Hearthstone\|Hearthstone]] with his fellow Windrunners, engaging the [[Fused\|Fused]] in combat, before returning to Urithiru. Following Kaladin's retirement, Peet and a majority of the Bridge Four Windrunners joined Dalinar's forces on the battlefield in [[Emul\|Emul]]. Following the occupation of Urithiru, Peet returned for Teft's funeral, along with the rest of Bridge Four.
+Como guardianes de la familia Kholin, el Puente Cuatro proporcionó miembros para vigilar a [[Adolin]], así como a Dalinar y al [[Elhokar\|rey]]; el día del duelo de Adolin contra [[Elit]], Peet y otro hombre del puente estaban de guardia en la sala de preparación de Adolin. Después de que [[Relis]] irrumpiese para enfrentarse a Adolin, los hombres del puente presenciaron cómo Adolin llegaba a su desastroso acuerdo de luchar contra Relis y «quienquiera» que trajese.[18]
 
-## Trivia
-Peet is a cameo for [[Peter Ahlstrom\|Peter Ahlstrom]], [[Brandon Sanderson\|Brandon Sanderson's]] assistant and friend.
+El Puente Cuatro acompañó a Dalinar en su expedición a [[Sedetormenta]] que culminó en la [[Batalla de Narak\|batalla de Narak]] y el descubrimiento de [[Urithiru]]. Peet formaba parte del grupo que fue con [[Shallan]] a explorar la meseta que resultó ser la plataforma de una [[Puerta Jurada]]. Volvió a Dalinar para decirle que los ejércitos alezi necesitaban llegar a esa meseta para escapar de la [[Tormenta eterna\|tormenta eterna]] y la [[Alta tormenta\|alta tormenta]] que confluían.[19] Shallan consiguió transportarlos a todos a Urithiru, tras lo cual Peet y los demás del Puente Cuatro que habían sobrevivido a la batalla regresaron a las [[Llanuras Quebradas]] para esperar el regreso de Kaladin de su lucha con [[Szeth]].[20]
 
+### Escudero de los Corredores del Viento
 
-https://coppermind.net/wiki/Peet
+>“*Peet, no creas que no te he visto brillar. *”
+>\- Kaladin[6]
+
+Tras instalarse en Urithiru, grupos de soldados y exploradores, incluido el Puente Cuatro, exploraron los laberínticos túneles de la ciudad. En un viaje de exploración, el Puente Cuatro descubrió el cadáver de Sadeas.[21] Cuando más tarde encontraron el cadáver de [[Vedekar Perel]], Peet observó que se parecía mucho a lo que le había ocurrido a Sadeas.[22] Más tarde, él y [[Leyten]] encontraron a [[Juramentada (hoja esquirlada)\|Juramentada]] en una plantación, donde había caído después de que [[Adolin]] la arrojase por la ventana. Mostraron la [[Hoja esquirlada\|hoja esquirlada]] a [[Dalinar]], que volvió a apoderarse de ella.[23]
+
+Algún tiempo después de abandonar los campos de guerra para ir a Urithiru, Peet y Ka se prometieron. Sigzil, viendo que su inminente matrimonio suponía una especie de fecha límite, planteó a Kaladin por segunda vez la cuestión de solicitar alojamiento para los miembros casados del Puente Cuatro.[24]
+
+Como fue uno de los primeros miembros del Puente Cuatro en convertirse en escudero, Kaladin asignó a Peet la tarea de enseñar a un grupo de hombres del puente a inspirar luz tormentosa durante una sesión de reclutamiento de escuderos de los Corredores del Viento. Más tarde, ese mismo día, [[Hobber]] utilizó un poco de luz tormentosa para curarle las piernas, siendo [[Drehy]] y Peet los primeros en ayudarlo a ponerse de pie por primera vez.[6] Durante otra de las sesiones de entrenamiento, Peet adiestró a los diez escuderos más nuevos, entre ellos [[Lyn]] y [[Colot]], dirigiéndolos en la práctica con [[Enlace\|enlaces]].[7] Después de que Kaladin partiese en la expedición a [[Kholinar]], Dalinar prestó al Puente Cuatro la [[Hoja de Honor]] de [[Jezrien]] para que pudiesen seguir practicando con sus poderes de Corredores del Viento.[25]
+
+Peet estaba con el grupo que acompañó a Dalinar a [[Ciudad Thaylen]] para comprobar los progresos de [[Amaram]] ayudando a reconstruir la ciudad y para reunirse con la reina [[Fen]] y los demás monarcas que se habían unido a su coalición. Después de que la traducción del [[Eila Stele]] fuese distribuida entre la coalición, el Puente Cuatro abandonó la ciudad y regresó a Urithiru. Cuando llegaron de vuelta al cuartel, descubrieron a Roca y a [[Bisig]] heridos e inconscientes allí, mientras que [[Eth]], el que había empuñado la Hoja de Honor aquel día, estaba muerto. Peet atendió a Bisig y sugirió que Roca fuese tratado por [[Renarin]]. Poco después, Bisig recobró la consciencia lo suficiente como para explicarles lo sucedido.[26]
+
+Tras derrotar a una invasión de Parshendi, el nuevo Corredor del Viento Teft lideró el Puente Cuatro y una división de soldados alezi a través de la Puerta Jurada de Urithiru en medio de la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]].[27] Más tarde, a petición de [[Taravangian]] durante los esfuerzos posteriores a la batalla, Teft, Leyten y Peet transportaron una plataforma cuadrada de seis metros que transportaba a los heridos hacia la parte superior de la ciudad.[28]
+
+### Corredor del Viento
+
+Tras la batalla de Ciudad Thaylen, Peet vinculó un spren propio.[1] Probablemente participó en la evacuación de [[Piedralar]] con sus compañeros Corredores del Viento, enfrentándose a los [[Fusionado\|Fusionados]] en combate, antes de regresar a Urithiru.[29] Tras la retirada de Kaladin, Peet y la mayoría de los Corredores del Viento del Puente Cuatro se unieron a las fuerzas de Dalinar en el campo de batalla de [[Emul]].[30] Tras la ocupación de Urithiru, Peet regresó para el funeral de Teft, junto con el resto del Puente Cuatro.[31]
+
+## Curiosidades
+
+- Peet es un cameo de [[Peter Ahlstrom]], ayudante y amigo de [[Brandon Sanderson]].[32][33]

@@ -1,19 +1,22 @@
-|**Diamond**|
+---
+url: "https://es.coppermind.net/wiki/Diamond"
+---
+|**Diamond **||
 |-|-|
-|**Profession**|Arms dealer|
-|**Homeworld**|[[Earth (Reckoners)\|Earth (Reckoners)]]|
-|**Introduced In**|*[[Steelheart\|Steelheart]]*|
+|**Oficio **|Arms dealer|
+|**Mundo natal **|[[Tierra (Reckoners)]]|
+|**Presentado en **|*[[Steelheart]]*|
 
-For details of the gemstone used on [[Roshar\|Roshar]], see [[/wiki/Polestone#Diamond]].
-**Diamond** is a weapons dealer active in the [[Fractured States\|Fractured States]].  He has business with [[Epic\|Epics]], like [[Steelheart (Epic)\|Steelheart]], and anti-Epic groups, like the [[Reckoners\|Reckoners]], alike.  He does however have a strict policy of not discussing his clients.
-He is described as having long, white hair that is beginning to recede and a beard.
-He sells a variety of weapons, ranging from different firearms to high-end [[Epic-based technologies\|Epic-based technologies]]. He accepts Epic's gene sample as high currency.
-Diamond is fond of using and selling explosives.
+**Diamond** is a weapons dealer active in the Fractured States.  He has business with Epics, like Steelheart, and anti-Epic groups, like the [[Reckoners]], alike.[1]  He does however have a strict policy of not discussing his clients.[2]
+
+He is described as having long, white hair that is beginning to recede and a beard.[3]
+
+He sells a variety of weapons, ranging from different firearms to high-end Epic-based technologies. He accepts Epic's gene sample as high currency.[3]
+
+Diamond is fond of using and selling explosives.[3]
 
 ## History
-Diamond set up shop in the catacombs beneath [[Newcago\|Newcago]] not long after the death of the Epic [[Fortuity\|Fortuity]], where the Reckoners purchased an Epic-based . He agreed not to mention the existence of the gun, which was vital to the Reckoners' plan to ensure that Steelheart would be lured out to face a new "[[Limelight\|Epic]]".
-He was placed in "protective custody" by the Reckoners following an encounter between them and the Epic [[Nightwielder\|Nightwielder]] that occurred in his shop.
 
+Diamond set up shop in the catacombs beneath Newcago not long after the death of the Epic [[Fortuity]], where the Reckoners purchased an Epic-based gauss gun.[1][3] He agreed not to mention the existence of the gun, which was vital to the Reckoners' plan to ensure that Steelheart would be lured out to face a new "[[Limelight\|Epic]]".[3]
 
-
-https://coppermind.net/wiki/Diamond
+He was placed in "protective custody" by the Reckoners following an encounter between them and the Epic [[Nightwielder]] that occurred in his shop.[4]

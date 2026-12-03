@@ -1,21 +1,22 @@
-|**Uvara**|
+---
+url: "https://es.coppermind.net/wiki/Uvara"
+---
+|**Uvara **||
 |-|-|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
->“*These Uvara, these People of the Great Abyss, were prone to astonishing cruelty. If one of their members did something wrong—something the slightest bit untoward or unfavorable—the others would slaughter him or her. Each time he asked, Derethil’s caretaker gave him the same answer. ‘Our emperor will not suffer failure.’*”
-\-from Hoid's version of the tale of the Wandersail[1]
+>“*Estos uvara, el pueblo del Gran Abismo, practicaban una crueldad sorprendente. Si uno de sus miembros hacía algo mal, algo ligeramente inconveniente o desfavorable, los demás lo mataban. Cada vez que Derethil preguntaba, su cuidadora le daba la misma respuesta: «Nuestro emperador no tolera el fracaso». *”
+>\- De la versión de Hoid de la historia del Vela Errante[1]
 
+Los **uvara**, también conocidos como el **pueblo del Gran Abismo**, podrían ser una sociedad mitológica que vivía en islas inexploradas de los océanos de [[Roshar]].[1]
 
-The **Uvara**, also known as the **People of the Great Abyss**, are a possibly mythical society that lived on uncharted islands in the oceans of [[Roshar\|Roshar]].
+## Historia
 
-## History
-The Uvara are only known from the legend of the *[[Wandersail\|Wandersail]]* as told to [[Kaladin\|Kaladin]] by [[Hoid\|Hoid]]. A king named [[Derethil\|Derethil]] decided to attempt to sail through a [[Highstorm\|highstorm]] on the open ocean in an attempt to find the origin of the [[Voidbringers\|Voidbringers]]. The ship was blown out to sea and wrecked on a ring of islands that surrounded a huge whirlpool. Derethil and his crew encountered the native people known as the Uvara, who had long, limber bodies and wore clothing and accessories not found elsewhere on Roshar. The Uvara appeared to be peaceable and friendly, and helped the crew regain their health and rebuild their ship. However, Derethil's crew soon witnessed them violently killing each other if they made any kind of mistake, in fear of displeasing their emperor. The emperor lived in a tower on the largest of the islands, and the Uvara believed that he demanded perfection from his subjects.
-Disturbed by the violence, Derethil and his crew raided the tower and discovered that the emperor had actually been dead for years. When the Uvara realized that they alone were responsible for all of the death and violence, their entire society was thrown into chaos and rioting.  A single member of the Uvara, [[Nafti\|Nafti]], joined Derethil and his crew to escape the riots and became a crewmember on the *Wandersail*.
+Los uvara solo son conocidos por la leyenda del *[[Vela Errante]]* tal y como se la contó [[Hoid]] a [[Kaladin]]. Un rey llamado [[Derethil]] tomó la decisión de tratar de atravesar una [[Alta tormenta\|alta tormenta]] navegando a mar abierto en un intento de hallar el origen de los [[Portadores del Vacío]]. El barco fue lanzado al mar y encalló en un anillo de islas que rodeaban un enorme remolino. Derethil y su tripulación se encontraron con el pueblo nativo, conocido como los uvara, que tenían cuerpos largos y flexibles y llevaban ropas y accesorios que no se podían encontrar en ningún otro lugar de Roshar. Los uvara parecían ser pacíficos y amigables, y ayudaron a la tripulación a recuperar la salud y reconstruir su barco. Sin embargo, la tripulación de Derethil presenció enseguida cómo se asesinaban entre ellos de manera violenta si alguno cometía cualquier tipo de equivocación, por miedo a contrariar a su emperador. El emperador vivía en una torre en la más grande de las islas y los uvara creían que este exigía la perfección a todos sus súbditos.[1]
 
-## Historicity
-The tale of the *Wandersail* is known in several nations of Roshar, but some regard it only as a myth. Hoid answers cryptically when Kaladin questions the story's authenticity. At the same time, there may be elements of truth to the story.
+Perturbados por la violencia, Derethil y sus hombres irrumpieron en la torre y descubrieron que el emperador había muerto hace años. Cuando los uvara cayeron en la cuenta de que solo ellos eran los responsables de tanta muerte y violencia, toda su sociedad se sumió en el caos y los disturbios. Solo una uvara, [[Nafti]], se unió a Derethil y su tripulación para escapar de los disturbios y se convirtió en un miembro más de la tripulación del *Vela Errante*.[1]
 
+## Historicidad
 
-
-https://coppermind.net/wiki/Uvara
+La historia del *Vela Errante* es conocida en varias naciones de Roshar, pero algunos solo la consideran un mito.[2] Hoid responde de manera críptica cuando Kaladin le pregunta por su autenticidad.[1] No obstante, puede que haya algo de verdad en la historia.[3]

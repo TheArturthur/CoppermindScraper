@@ -1,14 +1,14 @@
-|**Lord Erikell**|
+---
+url: "https://es.coppermind.net/wiki/Lord_Erikell"
+---
+|**Lord Erikell **||
 |-|-|
-|**[[House Erikell\|House Erikell]]**|
-|**Relatives**|[[Chip Erikell\|Chip Erikell]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**[[Casa Erikell]] **||
+|**Parientes **|[[Chip Erikell]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-**Lord Erikell** is the head of [[House Erikell\|House Erikell]] in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-He was present at [[Lady ZoBell's party\|Lady ZoBell's party]] in 342 [[Catacendre\|PC]]. He spoke to Governor [[Replar Innate\|Replar Innate]] shortly before [[Wax\|Wax]] and [[Steris\|Steris]] did.
+**Lord Erikell** es el cabeza de familia de la [[Casa Erikell]] en [[Elendel]], en [[Scadrial]].
 
-
-
-https://coppermind.net/wiki/Lord_Erikell
+Estaba presente en la [[Fiesta de lady ZoBell\|fiesta de lady ZoBell]] en 342 [[Catacendro\|PC]]. Habló con el gobernador [[Replar Innate]] poco antes de que [[Wax]] y [[Steris]] lo hiciesen.[1]

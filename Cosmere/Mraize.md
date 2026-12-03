@@ -1,150 +1,163 @@
-|**Mraize**|
+---
+url: "https://es.coppermind.net/wiki/Mraize"
+aliases:
+  - "Betd"
+---
+|**Mraize **||
 |-|-|
-||
-|**Died**|Palahanah 1175|
-|**Abilities**|[[Order of Lightweavers\|Lightweaver]]|
-|**Bonded With**|[[Mraize's Aviar\|Mraize's Aviar]], unknown [[/wiki/Sja-anat#Corruption]] [[Cryptic\|Cryptic]]|
-|**Aliases**|Gobby|
-|**Groups**|[[Ghostbloods\|Ghostbloods]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Mraize.jpg]]||
+|**Fallecido **|Palahanah 1175[1]|
+|**Capacidades **|[[Orden de los Tejedores de Luz\|Tejedor de Luz]],[2]|
+|**Vinculado con **|[[Aviar de Mraize]], [[Críptico\|críptico]] [[Sja-anat\|iluminado]] desconocido|
+|**Apodos **|Gobby[3]|
+|**Grupo **|[[Los Sangre Espectral]]🐱︎|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]][4]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*Morality is as ephemeral as the changing weather.*”
-\-Mraize[5]
+>“*La moralidad es tan efímera como el clima cambiante. *”
+>\- Mraize[5]
 
+**Betd'**, más conocido por su título de **Mraize'**,[1] es un miembro de los [[Sangre Espectral]] en [[Roshar]]. Nació en este planeta[6] y posee varios artefactos de todo el Cosmere. Su título no es de origen [[Vorin\|vorin]]; posiblemente sea thayleño, ya que Mraize es de [[Thaylenah]][4] y se refiere a [[Iyatil]] como su [[Babsk\|babsk]], un título thayleño.
 
-**Betd**, better known by his title of **Mraize**, is a member of the [[Ghostbloods\|Ghostbloods]] on [[Roshar\|Roshar]]. He is a Rosharan born and is in possession of several artifacts from across the cosmere. His title is not [[Vorin\|Vorin]] in origin; it could possibly be [[Thaylen\|Thaylen]], as Mraize is from Thaylenah and refers to [[Iyatil\|Iyatil]] as his [[Babsk\|babsk]], a Thaylen title.
+## Apariencia y personalidad
 
-## Contents
+![[attachments/250px-Mraize_by_Elisgardor.jpg|]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+>“*La verdad destruye a más gente de la que salva. *”
+>\- Mraize a Shallan[7]
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+### Apariencia
 
+Mraize es un hombre alto, de pelo negro azabache y ojos violeta claro.[8] Su rostro y sus manos están cubiertos de cicatrices, incluida una que le cruza la mejilla verticalmente y le deforma el labio superior. Se tiñe las cejas de negro y se las corta.[9] Casi siempre va elegantemente vestido con trajes finos, vistiendo de blanco la primera vez que [[Shallan Davar]] lo conoce. Lleva un anillo de oro en el dedo corazón con el símbolo de tres diamantes de los Sangre Espectral.
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Cuando se disfraza de Gobby, Mraize lleva un uniforme de guardia negro y dorado del principado de [[Sebarial]]. Como Gobby, mantiene una relación cordial con [[Jushu]], [[Eylita]] y [[Balat]].[3]
 
-3. [[#Early Life]] 
-3. [[#The Shattered Plains]] 
-3. [[#Urithiru]] 
-3. [[#Pursuit of the Sons of Honor]] 
-3. [[#Seeking Mishram]] 
-3. [[#Death]] 
+### Personalidad
 
+Mraize tiene un aire refinado que parece chocar con su apariencia con cicatrices. Suele hablar en voz baja y con calma pero con audacia, con un acento que Shallan no puede reconocer.[8] A pesar de sus maneras cultas, no siempre se muestra serio, volviéndose cálido y amistoso cuando Shallan le impresiona. Algo en él le recuerda a Shallan a [[Hoid]] cuando lo ve por primera vez, aunque rápidamente niega cualquier parecido cuando él se vuelve hacia ella.[10] Nunca parece alterarse o sorprenderse por las malas noticias.[11]
 
-4 Relationships. [[#Relationships]] 
+Mraize se considera «cazador» en varios aspectos. Tiene trofeos de varios animales notables de Roshar expuestos en su escondite, incluyendo un colmillo de [[Espinablanca\|espinablanca]], un cráneo de [[Santhid\|santhid]] y [[Gema corazón\|gemas corazón]] de [[Grancaparazón\|grancaparazones]]. También habla con desdén del supuesto miedo de [[Tyn]] a reunirse con él, afirmando que la aparente cobardía demuestra que está actuando como una «presa», y se refiere a [[Amaram]] como su presa actual.[10] Shallan lo ve como un cazador que no espera a las oportunidades sino que sale a buscarlas.[12] Sueña con la oportunidad de explorar el [[Cosmere]] y llevarse trofeos de los planetas que visita.[13]
 
-4. [[#Shallan Davar]] 
-4. [[#Iyatil]] 
-4. [[#Restares]] 
-4. [[#Thaidakar]] 
-4. [[#Taravangian]] 
+A pesar de su ocasional aire simpático, no tiene ningún problema en matar, o incluso en dejar que sus aliados intenten matar a alguien que le interesa, ya que da permiso implícito a los otros Sangre Espectral para que intenten asesinar a Shallan antes de que se convierta en miembro de pleno derecho. Menciona que le gusta aprender las armas locales de las culturas que quiere entender. Utiliza una cerbatana con dardos envenenados que, al parecer, es un arma de caza parshendi.[14] También habla de torturar a Shallan para obtener información como «entretenimiento».[10] Está dispuesto a chantajear, persuadir y manipular a la gente para conseguir sus objetivos.*[Falta cita]*
 
+Partiendo de esta brújula moral, cree que la moralidad es efímera y cambiante, y que varía según cómo se mire. Por lo tanto, la considera un eje que le interesa poco, y al que presta poca atención.[5] De vez en cuando esgrime argumentos morales para manipular a la gente, como el argumento utilitarista de sacrificar a [[Kalak]] para mejorar la vida de muchos, pero no da muestras de creer realmente en ninguna filosofía moral más allá de sus propios intereses y los de los Sangre Espectral.[15]
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+No perdona a los que le traicionan.[16][17] A pesar de su falta de moralidad, o tal vez debido a ella, se consideraba «bueno», aunque no de la misma manera que cualquier persona equilibrada.[18]
 
+Como miembro de los Sangre Espectral, Mraize busca una forma de sacar la [[Investidura]] del mundo a través de [[Shadesmar]]. Hasta la muerte de [[Ialai Sadeas]], dio caza a los [[Hijos de Honor]] ya que temía que estuvieran cerca de descubrir el secreto para hacerlo posible. No le interesa ver a [[Odium]] gobernar Roshar.[3]
 
-## Appearance and Personality
- 
-For more images, see [[Mraize/Gallery\|/Gallery]].
->“*The truth destroys more people than it saves.*”
-\-Mraize to Shallan[7]
+Se refiere a los parshendi como los [[Oyente\|oyentes]], uno de los pocos en los [[Llanuras Quebradas\|campamentos de guerra]] que lo hace.[5]
 
+## Atributos y habilidades
 
-### Appearance
-Mraize is a tall man with jet black hair and light violet eyes. His face and hands are both covered in scars, including one which crosses his cheek vertically and deforms his upper lip. He dyes his eyebrows black and cuts them short. He is almost always sharply dressed in fine suits, wearing white the first time [[Shallan Davar\|Shallan Davar]] meets him. He wears a golden signet ring on his middle finger with the three-diamond symbol of the Ghostbloods.
-When disguised as Gobby, Mraize wears a black and gold guard's uniform from the [[Sebarial\|Sebarial]] princedom. As Gobby, he has a cordial relationship with [[Jushu\|Jushu]], [[Eylita\|Eylita]], and [[Balat\|Balat]].
+Su poder reside principalmente en sus conocimientos y posesiones; aunque ha visitado Shadesmar, nunca se le ha permitido salir del mundo.[19] Entre sus posesiones tiene [[Aviar de Mraize\|un «pollo verde»]] que se sabe que es un [[Aviar\|aviar]], aunque se desconoce su habilidad.[20][21] Tiene un [[Seon\|seon]] de [[Sel]].[17] También tiene [[Arena (Taldain)\|arena]] de [[Taldain]][22], una rama fain de [[Yolen]] con escrituras extrañas,[23] un cuchillo de plata y un [[Éter\|éter]] que no puede usar.[24][25][22] Además, se cree que tiene [[Lágrimas de Edgli\|lágrimas de Edgli]].[10] Muchas de estas posesiones y conocimientos fueron obtenidos del comercio con seres que no son de Roshar.[26][20][17][22][23][27]
 
-### Personality
-Mraize has a refined air which seems to conflict with his scarred appearance. He usually speaks quietly and calmly, but boldly, with an accent Shallan cannot recognize. Despite his cultured manner, he is not always serious, growing warm and friendly when Shallan has impressed him. Something about him reminds Shallan of [[Hoid\|Hoid]] when she first sees him, though she quickly denies any resemblance when he turns toward her. He never seems to be upset or surprised by bad news.
-Mraize thinks of himself as "hunter" in several respects. He has trophies from several notable animals in Roshar on display in his hideout, including a [[Whitespine\|whitespine]] tusk, a [[Santhid\|Santhid]] skull and [[Gemheart\|gemhearts]] from [[Greatshell\|greatshells]]. He speaks with disdain of [[Tyn\|Tyn's]] supposed fear of meeting with him, stating that the apparent cowardice shows she is acting like "prey", and refers to [[Amaram\|Amaram]] as his current prey. Shallan sees him as a hunter, not waiting for opportunities, but going out and finding them. He dreams of the opportunity to explore the [[Cosmere\|cosmere]] and take trophies from the planets he visits.
-Despite his occasional likeable air, he has no problem with killing, or even letting his allies attempt to kill someone he is interested in, as he gives the other Ghostbloods implicit permission to attempt to assassinate Shallan before she becomes a full member. He mentions he likes to learn the local weapons of cultures he wants to understand. He makes use of a blowgun with poisoned darts which is apparently a [[Parshendi\|Parshendi]] hunting weapon. He also speaks of torturing Shallan for information as "fun." He is willing to blackmail, persuade and manipulate people in order to achieve his objectives.
-Following from this moral compass, he believes that morality is ephemeral and ever-changing, and that it changes depending on how you look at it. Therefore, he considers it an axis he has little interest in, and he pays little heed to it. He occasionally makes moral arguments to manipulate people, such as a utilitarian argument of sacrificing [[Kalak\|Kalak]] to improve the lives of many, but he shows no signs of truly believing in any moral philosophy beyond his own interests and those of the Ghostbloods.
-He is unforgiving of those that betray him. Despite his lack of morals—or perhaps because of it—he would consider himself to be "nice", although not in the same way of any well-adjusted person.
-As a member of the Ghostbloods, Mraize is seeking a way to get [[Investiture\|Investiture]] off-world through [[Shadesmar\|Shadesmar]]. Until the death of [[Ialai Sadeas\|Ialai Sadeas]], he hunted the [[Sons of Honor\|Sons of Honor]] as he feared that they were close to discovering the secret of making this possible. He is not interested in seeing [[Odium\|Odium]] rule Roshar.
-He refers to the Parshendi as the [[Listeners\|listeners]], one of few in the [[/wiki/Shattered Plains#Warcamps]] to do so.
+Mraize es hábil con los disfraces. Suele disfrazarse de «Gobby», un guardia [[Alezi\|alezi]]. Shallan aprecia su habilidad, pero la considera deficiente. Cree que es él quien lleva el personaje, y no al revés, lo que hace que su verdadera personalidad salga a la luz.[28][3]
 
-## Attributes and Abilities
-Mraize's power resides primarily in his knowledge and possessions; though he has visited Shadesmar, he has never been allowed off-world. Among his possessions he has [[Mraize's Aviar\|a "green chicken"]] which is known to be an [[Aviar\|Aviar]], although its ability is unknown. He has a [[Seon\|seon]] from [[Sel\|Sel]]. He also has [[Sand (Taldain)\|sand]] from [[Taldain\|Taldain]], a [[Yolish\|Yolish]] [[Fain\|fain]] branch with weird scripts, a silver knife, and an [[Aether\|aether]] he cannot use. He is also believed to have [[Tears of Edgli\|Tears of Edgli]]. Many of these possessions and knowledge were gained from trades with beings not of Roshar.
-Mraize is skilled with disguises. A frequent disguise of his is "Gobby", an [[Alethi\|Alethi]] guard. Shallan appreciates his skill, but views it as lacking. She thinks that he wears the persona, rather than the other way around, which causes his true personality to show through.
-Due to his bond with an [[/wiki/Sja-anat#Corruption]] [[Cryptic\|Cryptic]], Mraize has access to the [[Surge\|Surge]] of [[/wiki/Surgebinding#Illumination]], which he uses to enhance his disguises. It is unknown whether Sja-anat's corruption affects his access to [[Transformation\|Transformation]].
-Mraize also seems to have an uncanny ability to sense the presence of others. Whether this is due to his having enough [[BioChromatic Breath\|Breath]] to have reached the [[/wiki/Heightening#Fourth Heightening]] or to some other, more mundane means is unclear.
+Debido a su vínculo con un [[Críptico\|críptico]] [[Sja-anat\|iluminado]], Mraize tiene acceso a la [[Potencia\|potencia]] de  [[Potenciación\|tejido de luz]], que utiliza para mejorar sus disfraces.[29][19] Se desconoce si la corrupción de Sja-anat afecta a su acceso a la [[Transformación]].
 
-## History
-### Early Life
-Mraize, born as Betd, was born on Roshar in an unknown year in Thaylenah.
-At some point, he became a member of the Ghostbloods. He also at some point bonded with an Aviar.
+Mraize también parece tener una extraña capacidad para sentir la presencia de los demás.[3] No está claro si esto se debe a que tiene suficiente [[Aliento biocromático\|aliento]] para haber alcanzado el [[Elevación\|Cuarta Elevación]] o a algún otro medio más mundano. Mraize siempre vigila las puertas.
 
-### The Shattered Plains
-Mraize, as a member of the Ghostbloods, reported to Iyatil, who reported to Master [[Thaidakar\|Thaidakar]]. He was confirmed to be behind the assassination attempt on [[Jasnah Kholin\|Jasnah Kholin]] that took place on the *[[Wind's Pleasure\|Wind's Pleasure]]*. He had sent a hunter, [[Tyn\|Tyn]], to execute the task. When he sent a [[Spanreed\|spanreed]] message to Tyn, Shallan, who had killed her, intercepted it and decided to go meet him herself, disguised as Veil. When they met, Shallan kept the pretense of Tyn being alive and managed to get Mraize to trust her with a task. She was to break into Amaram's manor and find the secrets he kept and report them back. Shallan agreed and manages to escape without being followed.
-After that, he was also confirmed to have surveilled the site to supervise the task. He was pleased when he saw Veil again; he initially thought she had not completed her task, but she delivered maps and some texts from Amaram. He was also amazed with her drawing skills and deduced that she had killed Tyn. Mraize offered her the opportunity to be part of the organization, but explicitly said that she was not in yet, and that killing people within the organization was not encouraged at all. On her way out, she decided not to take the coach and hid; she later found that they had killed her coachman during a failed attempt on her life.
-The second task Mraize asked of Veil (Shallan) was to get information from a madman inside [[Dalinar\|Dalinar]]’s warcamp, as well as confirm his allegiance. He was aware that [[Gavilar\|Gavilar]] had learned some information of an extraordinary nature. After Shallan managed to complete her task and deliver information on the madman, who was later revealed to be the [[Herald\|Herald]] [[Talenel\|Talenel]], Mraize accepted her into the Ghostbloods. He also said that “the truth destroys more people than it saves”.
+## Historia
 
-  As an agent of the Ghostbloods
+### Juventud
+
+Mraize, llamado Betd, nació en Roshar en un año desconocido en Thaylenah.[6][27][4][1]
+
+En algún momento, se unió a los Sangre Espectral. También en algún momento se vinculó con un aviar.[5][20]
+
+### Las Llanuras Quebradas
+
+Mraize, como miembro de los [[Sangre Espectral]], informaba a Iyatil, quien informaba al maestro [[Thaidakar]].[12] Se confirmó que estaba detrás del intento de asesinato de [[Jasnah Kholin]] que tuvo lugar en el *[[Placer del Viento]]*. Había enviado a una cazadora, [[Tyn]], para llevar a cabo la tarea. Cuando envió un mensaje a través de [[Vinculacañas\|vinculacañas]] a Tyn, Shallan, que la había matado, lo interceptó y decidió ir a su encuentro ella misma disfrazada de Velo. Cuando se reunieron, Shallan mantuvo el pretexto de que Tyn estaba viva y consiguió que Mraize le confiara una tarea. Debía entrar en la mansión de [[Amaram]] y encontrar los secretos que guardaba e informar de ellos. Shallan aceptó y logró escapar sin ser seguida.[10]
+
+Después, se confirmó que él también había vigilado el lugar para supervisar la tarea. Se alegró cuando volvió a ver a Velo; al principio pensó que no había completado su tarea, pero ésta le entregó mapas y algunos textos de Amaram. También le sorprendió su habilidad para el dibujo y dedujo que había matado a Tyn. Mraize le ofreció la oportunidad de formar parte de la organización, pero le dijo explícitamente que aún no estaba dentro, y que no se fomentaba en absoluto el asesinato de personas dentro de ésta. Al salir, decidió no coger el carruaje y se escondió; más tarde descubrió que habían matado a su cochero durante un intento fallido de asesinato.[14]
+
+La segunda tarea que Mraize le pidió a Velo (Shallan) fue obtener información de un loco dentro del campamento de guerra de [[Dalinar]], así como confirmar su lealtad. Era consciente de que [[Gavilar]] se había enterado de una información de carácter extraordinario. Después de que Shallan consiguiera completar su tarea y entregar información sobre el loco, que más tarde se reveló como el [[Heraldo]] [[Talenel]], Mraize la aceptó en los Sangre Espectral. También dijo que «la verdad destruye a más gente de la que salva».[7]
+
+![[attachments/200px-Ghostblood_Agent_by_Soph_P.jpg|Como agente de los Sangre Espectral]] 
+
 ### Urithiru
-During the [[Battle of Narak\|Battle of Narak]], Mraize discovered Shallan's true identity. He confronted her days later in [[Urithiru\|Urithiru]], stating his belief that she was "herself" when she was Veil. He explained that he had her brothers in custody and would deliver them as reward for her services, but wanted to continue working with her. He revealed deep knowledge of the Davar family and confirmed that they owed him a [[Soulcaster\|Soulcaster]].
-Shortly after, he found a position in the inner circle of Ialai Sadeas to keep a close eye on her as she had interests of her own, without allegiances to other humans or listeners. He was seen wearing a [[Sadeas princedom\|Sadeas]] uniform, and was likely the scarred guardsman that carried Ialai's chair to the first meeting of the [[House Kholin\|Kholin]] [[Coalition of monarchs\|coalition]], defying [[Navani\|Navani's]] order that the participants should carry their own chairs.
-Though his whereabouts and end goals were often unclear, he continued to request more tasks of Shallan. The first was to secure Urithiru and to hunt the source of darkness and expunge it. Mraize promised information on [[Helaran\|Helaran]] in exchange for the first task, and later complied. He told her that Helaran was a [[Skybreaker\|Skybreaker]] acolyte who probably went to kill Amaram on their behalf. On the day of Shallan's wedding, he sent her brothers to her with a note, stating that they were her wedding gift, and that he was giving her an additional reward for completing her task in Urithiru; he reduced her family's debt owed from the destruction of the Soulcaster. The note also explained Shallan's next task: to find the [[Unmade\|Unmade]] who seemed willing to break from Odium and persuade her to join the Ghostbloods.
-He also plotted a trap for the Herald [[Shalash\|Shalash]], attracting her with a painting by [[Dandos Heraldin\|Dandos Heraldin]] that depicted her. When she came to destroy it, he let her know the location of [[Talenel\|Talenel]].
 
-### Pursuit of the Sons of Honor
-Mraize and the Ghostbloods hunted and killed the [[Sons of Honor\|Sons of Honor]], including [[Thanadal\|Thanadal]] and [[Vamah\|Vamah]]. Mraize infiltrated Ialai Sadeas's camp as Gobby. Shallan, as Radiant, assassinated Ialai, although she did so because she believed the act to be for the good of [[Alethkar\|Alethkar]], not because Mraize had ordered it. Mraize believed at this point that the Sons of Honor were defunct.
+Durante la [[Batalla de Narak\|batalla de Narak]], Mraize descubrió la verdadera identidad de Shallan. Se enfrentó a ella días después en [[Urithiru]], declarando su creencia de que era «ella misma» cuando era Velo. Le explicó que tenía a sus hermanos bajo su custodia y que se los entregaría como recompensa por sus servicios, pero que quería seguir trabajando con ella. Reveló un profundo conocimiento de la familia Davar y confirmó que le debían un [[Moldear almas\|moldeador de almas]].[30]
 
->“*A part that can be that strong. Let that side of you do what needs to be done. Save your [[Adolin\|husband]], your [[Jah Keved\|kingdom]], and your world all at once. Become that hunter, Shallan. Become the knife.*”
-\-Mraize to Shallan[15]
+Poco después, encontró un puesto en el círculo íntimo de Ialai Sadeas para vigilarla de cerca, ya que tenía intereses propios, sin lealtades con otros humanos u oyentes.[5] Se le vio vistiendo un uniforme de [[Principado Sadeas\|Sadeas]],[5] y es probable que fuera el guardia con cicatrices que llevó la silla de Ialai a la primera reunión de la [[Coalición de monarcas\|coalición]] [[Kholin]], desafiando la orden de [[Navani]] de que los participantes llevaran sus propias sillas.[31]
 
-Shallan brokered a deal with Sja-anat to have [[Tumi\|Tumi]], an Enlightened [[Mistspren\|mistspren]], meet with Mraize. Mraize believed the deal included bonding Tumi to a Ghostblood. Mraize expressed interest in bringing Sja-anat to their side, looking to take advantage of her ancient knowledge.
-Mraize met with Shallan at Urithiru as Gobby. He asked her to hunt [[Restares\|Restares]], leader of the Sons of Honor, in [[Lasting Integrity\|Lasting Integrity]]. In return, he offered to tell her everything, and allow her to ask any question. He also offered her the choice to leave the Ghostbloods, and promised he and his babsk (Iyatil) would not hunt her and would discourage other Ghostbloods from doing so. He implied that he had a spy close to her, a practice he experienced with Iyatil. To aid in this mission, he gives her a rare communication cube containing the seon [[Ala\|Ala]], allowing them to communicate across realms.
-While Shallan travelled to Lasting Integrity, she worked to identify Mraize's spy, planting misinformation amongst her [[Unseen Court\|Unseen Court]]. Mraize mistakenly confirms the misinformation from [[Beryl\|Beryl]], though it is later discovered that he obtained this while spying on communications between [[Pattern\|Pattern]] and [[Wit\|Wit]].
-During this time, Mraize hunted and killed [[Gereh\|Gereh]] within Urithiru. [[Lift\|Lift]] tried to interfere, allowing Mraize to capture her in an [[Aluminum\|aluminum]] cage, which was his main goal. He gave her as a gift to [[Raboniel\|Raboniel]] as part of a request for the [[Fused\|Fused]] to negotiate with his master for the right to utilize the [[Oathgate\|Oathgates]]. Mraize also gave her a large pouch full of Taldainian sand.
+Aunque su paradero y sus objetivos finales a menudo estaban poco claros, siguió solicitando más tareas a Shallan. La primera era asegurar Urithiru y dar caza a la fuente de la oscuridad y expulsarla.[5] Mraize le prometió información sobre [[Helaran]] a cambio de la primera tarea,[5] y luego cumplió. Le dijo que Helaran era un acólito de los [[Rompedores del Cielo]] que probablemente fue a matar a Amaram en su nombre.[32] El día de la boda de Shallan, le envió a sus hermanos con una nota en la que decía que eran su regalo de bodas y que le daba una recompensa adicional por completar su tarea en Urithiru; reducía la deuda de su familia por la destrucción del moldeador de almas. La nota también explicaba la siguiente tarea de Shallan: encontrar al [[Deshecho]] que parecía dispuesto a apartarse de Odium y convencerla de que se uniera a los Sangre Espectral.[33]
 
->“*Killing Sadeas saved thousands of lives. Delivering Kelek to us, sending the honorspren to bond [[Windrunners\|Windrunners]], could save millions.*”
-\-Mraize to Shallan[15]
+También planeó una trampa para la Heraldo [[Shalash]] atrayéndola con una obra de [[Dandos Heraldin]]. Cuando ella vino a destruirla, le hizo saber la ubicación de [[Talenel]].[34]
 
-In Lasting Integrity, Shallan sought out Restares, confirming with Mraize for any suspicious humans, and he ruled them out one by one. Shallan was upset Mraize withheld information, when she discovered Restares was actually the Herald Kelek. Mraize had hidden a [[Raysium\|raysium]] dagger within the communication cube. Mraize asked Shallan to collect Kelek's soul, and in return, she'd become a full member of the Ghostbloods. He argued that the Heralds abandoned the [[Oathpact\|Oathpact]] and even though they knew the Fused were back, they either hid or helped hasten the [[Desolation\|desolation]]. This would also give Shallan the opportunity to impersonate Kelek to save [[Adolin\|Adolin]] from the [[Honorspren\|honorspren's]] judgment.
-Shallan decided not to kill Kelek and informed Mraize that she was quitting the Ghostbloods. With Kelek's help, Shallan freed Ala, who pretended to have the demeanor of abused child from her time with Mraize (although it remained loyal to the Ghostbloods). Kelek believed that [[Deadeye\|deadeye]] [[Spren\|spren]] did not exist before the [[Recreance\|Recreance]], and this was why Mraize hunted him. Shallan told him to leave Urithiru and that she'd hunt the gemstone containing [[Ba-Ado-Mishram\|Ba-Ado-Mishram]]. She also passed on an insult from Hoid for Thaidakar. Mraize warned her that she'd made an enemy of the most powerful organization in the [[Cosmere\|cosmere]]. He would later pass on Hoid's message to Thaidakar.
+### Persecución de los Hijos de Honor
 
-### Seeking Mishram
-  Mraize and his Aviar
-During the ten days before the [[Contest of champions\|contest of champions]], Mraize and Iyatil sought to enter the [[Spiritual Realm\|Spiritual Realm]] and find the prison of Ba-Ado-Mishram to obtain leverage against [[Odium\|Odium]].
-At the meeting at the Ghostbloods' hideout in [[Narak\|Narak]], he indicated that a "special contact" had told him of [[Dalinar\|Dalinar]] and Navani's planned trip to the Spiritual Realm and that he and Iyatil would follow them there. Before leaving, he placed [[Zora\|Zora]] in charge of the Rosharan Ghostbloods cell. By the time of the meeting, he had already obtained [[Anti-Stormlight\|anti-Stormlight]] and bonded an Enlightened spren. Although he discussed Shallan as a threat with both Iyatil and Sja-anat, he did not notice her presence at the meeting until Iyatil unmasked her. He briefly confronted her before Iyatil shot her with an anti-Stormlight crossbow bolt and, using Iyatil's [[Elsecaller\|Elsecaller]] abilities, transferred himself and [[Lieke\|Lieke]] to Shadesmar.
-Once in Shadesmar, the three disguised themselves as guards traveling with some [[Windrunners\|Windrunners]] from Narak to Urithiru (via Oathgate). They accompanied Shallan, [[Renarin\|Renarin]], [[Rlain\|Rlain]], and the two Windrunners to the Cognitive counterpart of where Dalinar and Navani were preparing to cross over to the Spiritual Realm. As the perpendicularity opened, Shallan realized the ruse, which caused the Ghostbloods to attack the Windrunners. After a short fight resulting in Lieke's death, Iyatil and Mraize lured the Windrunners away by telling them that the guards whose places they'd taken were being held as insurance. Mraize then stabbed the perpendicularity with an anti-Stormlight dagger, collapsing it. This sucked him and the others remaining in Shadesmar, along with [[Gavinor\|Gavinor]], into the Spiritual Realm and cut off Navani and Dalinar's way out.
+Mraize y los Sangre Espectral cazaron y mataron a los [[Hijos de Honor]], incluidos [[Thanadal]] y [[Vamah]].[35] Mraize se infiltró en el campamento de Ialai Sadeas como Gobby.[3] Ialai fue asesinada por Shallan, como Radiante, asesinó a Ialai, aunque lo hizo porque creía que el acto era por el bien de [[Alezkar]], no porque Mraize lo hubiera ordenado.[35] Mraize creía en ese momento que los Hijos de Honor habían desaparecido.[3]
 
->“*Why would I recruit someone I wasn't at least in part frightened of? Why hunt something that can't fight back?*”
-\-Mraize to Shallan[28]
+>“*Una parte que sí puede ser lo bastante fuerte. Deja que esa parte de ti haga lo que debe hacerse. Salva a tu [[Adolin\|marido]], tu [[Jah Keved\|reino]], tu mundo, todo a la vez. Conviértete en esa cazadora, Shallan. Conviértete en la daga.*”
+>\- Mraize a Shallan[15]
 
-In the Spiritual Realm, Mraize took the form of various characters within the visions to follow Dalinar towards Mishram. In the first, a vision of humankind first fleeing [[Ashyn\|Ashyn]], Shallan recognized him pretending to check animals for wounds because he acted with similar bumbling good-naturedness as in his "Gobby" persona. She tried to stab him, but failed, so she instead feinted another attack and hid her knife when he retaliated. This tricked the characters of the vision into restraining him and keeping him away from her.
-In the next vision, which showed the Heralds swearing their oaths to [[Honor\|Honor]], Mraize took the [[Shard\|Shard's]] place. He imitated him perfectly until left alone with Shallan, Renarin, and Rlain, at which point he attacked Shallan again. The spren of Rlain and Renarin quickly pulled them out of the vision, leaving Shallan and Mraize to fight alone. As they fought, he pointed out that Mishram remained imprisoned only because Odium wanted her to remain so. He entreated Shallan's help, explaining that Thaidakar feared Odium's escape, and obtaining the prison would provide leverage against the Shard. She disagreed, likening Odium's fear of Mishram to [[Adonalsium\|Adonalsium's]] murder and Mraize's fear of her. She then attacked him one final time, but before she could kill him, Iyatil pretended to be [[Formless\|Formless]] and disturbed her enough to cause her to pull out of the vision.
-Mraize was largely uninvolved in the next several visions. In one, he took the role of a soldier, but hesitated to attack Shallan after she spoke with Mishram. However, they did not interact until Shallan entered a vision led by Mraize himself, situated on a beach in Thaylenah. In that vision, he talked to her about his dreams of traveling the cosmere, and how they had been denied because he chose poorly in attempting to recruit her. She correctly guessed both that his punishment would be reduced if he could kill her, and that part of the point of the vision was to distract her while Iyatil searched for the prison. He ended the conversation by warning her that, one way or the other, their next confrontation would be the end.
+Shallan negoció un trato con Sja-anat para que [[Tumi]], un [[Brumaspren\|brumaspren]] Iluminado, se reuniera con Mraize. Mraize creía que el trato incluía vincular a Tumi con un Sangre Espectral. Mraize expresó su interés en atraer a Sja-anat a su bando, con la intención de aprovechar sus conocimientos ancestrales.[36]
 
-### Death
-Mraize and Iyatil followed Shallan, Renarin, and Rlain to Mishram's prison when Shallan found the mindset that allowed the [[Connection\|Connection]] to summon the vision. Mraize wore his own face, while Iyatil maintained that of Formless. Mraize claimed that Iyatil was still watching Dalinar, but Shallan saw through the lie and realized Iyatil's disguise. Shallan lethally wounded her with her anti-Stormlight knife. Iyatil reflexively breathed in [[Stormlight\|Stormlight]], which killed her. Mraize subtly took an anti-Stormlight knife from Iyatil's corpse, intending that Shallan wouldn't notice it. As the two faced off, Shallan Lightweaved a possible future for Mraize, depicting him as the Unseen Court's agent offworld. He considered, but rejected, the offer, deciding either to kill or recruit Shallan instead.
-While Mraize was distracted by looking at the illusion, Shallan placed illusions on herself and Pattern to make them look like one another. She then, as Pattern, tried to tackle Mraize, who assumed that Shallan was trying to get him to use up his anti-Stormlight on the spren. When she attacked him with a knife, though, he realized the illusion. He thought that Shallan seemed to have switched their knives so that hers was now loaded with anti-Stormlight and his was empty. This was also an illusion, though; she had never switched the knives, she had just placed Lightweavings on both. Mraize dropped his knife and grabbed Shallan's, stabbing her in the chest while she stabbed him in the stomach. Now full of anti-Stormlight, Mraize reflexively pulled in Stormlight to heal, which killed him.
+Mraize se reunió con Shallan en Urithiru como Gobby. Le pidió que cazara a [[Restares]], líder de los Hijos de Honor, en [[Integridad Duradera]]. A cambio, le ofreció contarle todo y permitirle hacer cualquier pregunta. También le ofreció la opción de abandonar a los Sangre Espectral, y le prometió que él y su babsk (Iyatil) no la cazarían y disuadirían a otros Sangre Espectral de hacerlo. Dio a entender que tenía un espía cerca de ella, una práctica que él mismo experimentó con Iyatil.[3] Para ayudar en esta misión, le dio un extraño cubo de comunicación que contiene al seon [[Ala]], que les permite comunicarse a través de los reinos.[17]
 
-## Relationships
+Mientras Shallan viajaba a Integridad Duradera, trabajó para identificar al espía de Mraize, sembrando información errónea entre [[La Corte Inadvertida\|la Corte Inadvertida]].[37] Mraize confirmó por error la información falsa de [[Berila]], aunque luego se descubrió que la obtuvo mientras espiaba las comunicaciones entre [[Patrón]] y [[Sagaz]].[11]
+
+Durante este tiempo, Mraize cazó y mató a [[Gereh]] dentro de Urithiru. [[Lift]] intentó interferir, permitiendo a Mraize capturarla en una jaula de [[Aluminio\|aluminio]], que era su principal objetivo.[38][39] Se la regaló a [[Rabeniel]] como parte de una petición para que los [[Fusionado\|Fusionados]] negociaran con su amo el derecho a utilizar las [[Puertas Juradas]]. Mraize también le dio una gran bolsa llena de arena de Taldain.[8]
+
+>“*Matar a Sadeas salvó miles de vidas. Entregarnos a Kelek, enviar a los honorspren a vincularse con [[Corredores del Viento]], podría salvar millones.*”
+>\- Mraize a Shallan[15]
+
+En Integridad Duradera, Shallan buscó a Restares, confirmando con Mraize si había algún humano sospechoso, y éste los descartó uno a uno.[16] Shallan se molestó porque Mraize le ocultaba información cuando descubrió que Restares era en realidad el Heraldo Kelek.[15] Mraize había escondido una daga de [[Raysio\|raysio]] dentro del cubo de comunicación y le pidió a Shallan que recogiera el alma de Kelek; a cambio, se convertiría en miembro de pleno derecho de los Sangre Espectral. Argumentó que los Heraldos abandonaron el [[Juramento]] y, aunque sabían que los Fusionados habían vuelto, se escondieron o ayudaron a acelerar la [[Desolación]]. Esto también daría a Shallan la oportunidad de hacerse pasar por Kelek para salvar a [[Adolin]] en el juicio de los [[Honorspren\|honorspren]].[15]
+
+Shallan decidió no matar a Kelek e informó a Mraize de que abandonaba a los Sangre Espectral. Con la ayuda de Kelek, Shallan liberó a Ala, que pretendía tener el comportamiento de una niña maltratada de su época con Mraize (aunque seguía siendo leal a los Sangre Espectral). Kelek creía que los [[Spren\|spren]] [[Ojomuerto\|ojomuertos]] no existían antes de la [[Traición]], y por eso Mraize lo perseguía. Shallan le dijo que abandonara Urithiru y que ella cazaría la gema que contenía a [[Ba-Ado-Mishram]]. También le transmitió un insulto de Hoid para Thaidakar. Mraize le advirtió de que se había convertido en enemiga de la organización más poderosa del [[Cosmere]].[17] Más tarde transmitiría el mensaje de Hoid a Thaidakar.[40]
+
+### Buscando a Mishram
+
+![[attachments/250px-Mraize_with_Aviar.jpeg|Mraize y su aviar]] 
+Durante los diez días previos al [[Duelo de campeones\|duelo de campeones]], Mraize e Iyatil intentaron entrar en el [[Reino Espiritual]] y encontrar la prisión de Ba-Ado-Mishram para obtener ventaja contra [[Odium]].
+
+En la reunión en el escondite de los Sangre Espectral en [[Narak]], indicó que un «contacto especial» le había hablado del viaje planeado por [[Dalinar]] y Navani al Reino Espiritual y que él e Iyatil les seguirían hasta allí. Antes de partir, puso a [[Zora]] a cargo de la célula de Sangre Espectral roshariana.[41] En el momento de la reunión, ya había obtenido [[Antiluz tormentosa\|antiluz tormentosa]] y vinculado a un spren iluminado. Aunque habló de Shallan como una amenaza tanto con Iyatil como con Sja-anat, no se percató de su presencia en la reunión hasta que Iyatil la desenmascaró.[42] Se enfrentó brevemente a ella antes de que Iyatil le disparara con una ballesta antiluz tormentosa y, utilizando las habilidades de Iyatil de los [[Nominadores de lo Otro]], los trasladara a él y a [[Lieke]] a Shadesmar.[43][44]
+
+Una vez en Shadesmar, los tres se disfrazaron de guardias que viajaban con algunos [[Corredores del Viento]] de Narak a Urithiru (a través de Puerta Jurada). Acompañaron a Shallan, [[Renarin]], [[Rlain]] y a los dos Corredores del Viento hasta la contrapartida cognitiva de donde Dalinar y Navani se preparaban para cruzar al Reino Espiritual.[9] Al abrirse la perpendicularidad, Shallan se dio cuenta de la treta, lo que provocó que los Sangre Espectral atacaran a los Corredores del Viento. Tras una breve pelea que acabó con la muerte de Lieke, Iyatil y Mraize atrajeron a los Corredores del Viento diciéndoles que los guardias cuyos puestos habían ocupado estaban retenidos como medida de seguridad. A continuación, Mraize apuñaló la perpendicularidad con una daga de antiluz tormentosa, colapsándola. Esto le arrastró a él y a los demás que quedaban en Shadesmar, junto con [[Gavinor]], al Reino Espiritual, y les cerró el camino de salida a Navani y Dalinar.[29]
+
+>“*¿Por qué iba a reclutar a nadie que no me asustara al menos un poco? ¿Por qué cazar a nadie incapaz de resistirse?*”
+>\- Mraize a Shallan[28]
+
+En el Reino Espiritual, Mraize tomó la forma de varios personajes dentro de las visiones para seguir a Dalinar hacia Mishram. En la primera, una visión de la humanidad huyendo por primera vez de [[Ashyn]], Shallan lo reconoció fingiendo revisar a los animales en busca de heridas porque actuaba con una bonachonería similar a la de su personaje «Gobby». Intentó apuñalarlo, pero falló, así que en su lugar fingió otro ataque y escondió su cuchillo cuando él contraatacó. Esto engañó a los personajes de la visión para que lo sujetaran y lo mantuvieran alejado de ella.[28]
+
+En la siguiente visión, que mostraba a los Heraldos prestando juramento a [[Honor]], Mraize ocupó el lugar de la [[Esquirla]]. Lo imitó a la perfección hasta que se quedó a solas con Shallan, Renarin y Rlain, momento en el que volvió a atacar a Shallan. Los spren de Renarin y Rlain los sacaron rápidamente de la visión, dejando que Shallan y Mraize lucharan solos. Mientras luchaban, él señaló que Mishram seguía prisionera sólo porque Odium quería que siguiera así. Suplicó la ayuda de Shallan, explicando que Thaidakar temía la fuga de Odium, y que obtener la prisión sería una ventaja contra la Esquirla. Ella no estuvo de acuerdo, comparando el miedo de Odium a Mishram con el asesinato de [[Adonalsium]] y el miedo de Mraize a ella. Entonces lo atacó por última vez, pero antes de que pudiera matarlo, Iyatil se hizo pasar por [[Sinforma]] y la perturbó lo suficiente como para hacerla salir de la visión.[45]
+
+Mraize no participó en las siguientes visiones. En una, adoptó el papel de un soldado, pero dudó en atacar a Shallan después de que ella hablara con Mishram.[46] Sin embargo, no interactuaron hasta que Shallan entró en una visión dirigida por el propio Mraize, situada en una playa de Thaylenah.[47] En esa visión, él le habló de sus sueños de viajar por el Cosmere, y de cómo se le habían negado por haber elegido mal al intentar reclutarla. Ella adivinó correctamente que su castigo se reduciría si conseguía matarla, y que parte del objetivo de la visión era distraerla mientras Iyatil buscaba la prisión. Terminó la conversación advirtiéndole de que, de un modo u otro, su próximo enfrentamiento sería el final.[13]
+
+### Muerte
+
+Mraize e Iyatil siguieron a Shallan, Renarin y Rlain hasta la prisión de Mishram cuando Shallan encontró la forma de pensar que permitía a la [[Conexión]] invocar la visión.[48] Mraize llevaba su propio rostro, mientras que Iyatil mantenía el de Sin Forma. Mraize afirmó que Iyatil seguía vigilando a Dalinar, pero Shallan vio a través de la mentira y se dio cuenta del disfraz de Iyatil.[49] Shallan la hirió letalmente con su cuchillo de antiluz tormentosa. Por reflejo, Iyatil inhaló [[Luz tormentosa\|luz tormentosa]], lo que la mató. Mraize cogió sutilmente un cuchillo de antiluz tormentosa del cadáver de Iyatil, con la intención de que Shallan no se diera cuenta. Mientras ambos se enfrentaban, Shallan hizo un tejió con luz de un posible futuro para Mraize, representándolo como agente de la Corte Inadvertida fuera del mundo. Éste consideró la oferta, pero la rechazó, decidiendo matar o reclutar a Shallan en su lugar.[19]
+
+Mientras Mraize estaba distraído mirando la ilusión, Shallan colocó ilusiones sobre sí misma y sobre Patrón para que se parecieran. Entonces, como Patrón, intentó atacar a Mraize, que supuso que Shallan quería que usara su antiluz tormentosa con el spren. Sin embargo, cuando ella lo atacó con un cuchillo, se dio cuenta de la ilusión. Pensó que Shallan había intercambiado sus cuchillos, de modo que el suyo estaba cargado de antiluz tormentosa y el de ella vacío. Pero también se trataba de una ilusión: Shallan no había cambiado los cuchillos, sino que les había puesto tejido de luz a los dos. Mraize soltó su cuchillo y agarró el de Shallan, apuñalándola en el pecho mientras ella lo apuñalaba en el estómago. Ahora, lleno de antiluz tormentosa, Mraize tiró por reflejo de luz tormentosa para curarse, lo que le causó la muerte.[1]
+
+## Relaciones
+
 ### Shallan Davar
-Mraize is Shallan's direct superior within the Ghostbloods, and he gives her most of her missions for that organization. However, Shallan saw him as an enemy who she needs to work against, and that she only does as he asks in order to discover more about him. Mraize originally knew her by the codename "Veil," and saw her as a valuable and competent asset with many skills. He often calls her "little knife" when speaking with her. By the time the Alethi are starting to occupy Urithiru after its rediscovery, he had discovered her true identity, but simply believed this made her more valuable.
-After failing to kill Restares, Shallan leaves the Ghostbloods. Mraize notes that this places her as an enemy of the Ghostbloods; however, he personally views her simply as an obstacle. Despite their enmity, Mraize still seeks to convince her to join him up until his death.
+
+Mraize es el superior directo de Shallan dentro de los Sangre Espectral, y él le encarga la mayoría de las misiones para esa organización. Sin embargo, Shallan lo ve como un enemigo contra el que debe trabajar, y sólo hace lo que él le pide para descubrir más sobre él. Mraize la conocía originalmente por el nombre en clave «Velo», y la veía como un activo valioso y competente con muchas habilidades. A menudo la llama «daga» cuando habla con ella. Para cuando los alezi comienzan a ocupar Urithiru tras su redescubrimiento, él ya había descubierto su verdadera identidad, pero simplemente creía que esto la hacía más valiosa.
+
+Tras fracasar en su intento de matar a Restares, Shallan abandona a los Sangre Espectral.[16] Mraize señala que esto la convierte en enemiga de la organización; sin embargo, él la considera simplemente un obstáculo.[42] A pesar de su enemistad, Mraize sigue intentando convencerla de que se una a él hasta su muerte.[19]
 
 ### Iyatil
-At first glance, Iyatil seems to be one of Mraize's lackeys and a fellow Ghostbloods member, or perhaps his second-in-command. She is the one who follows Shallan while Mraize is investigating her, and presumably reports back to him. However, with Shallan, Iyatil mentions that he is her student, not her master, making her a viable candidate for his babsk. Mraize both respects and dislikes her; he views learning under her as a privilege, but resents her restrictions on his [[Worldhopping\|interplanetary travel]].
+
+A primera vista, Iyatil parece ser una de las lacayas de Mraize y una compañera de los Sangre Espectral, o quizás su segunda al mando. Es la que sigue a Shallan mientras Mraize la investiga, y presumiblemente le informa. Sin embargo, con Shallan, Iyatil menciona que es su alumno, no su maestro, lo que la convierte en una candidata viable para su babsk.[50][26] Mraize la respeta y le desagrada a la vez; considera que aprender con ella es un privilegio, pero le molestan las restricciones que impone a sus [[Saltar mundos\|viajes interplanetarios]].[19]
 
 ### Restares
-Mraize speaks of [[Restares\|Restares]] as an enemy of the Ghostbloods. He sends Shallan to capture Restares with a [[Raysium\|raysium]] dagger, believing the Herald to have information that would benefit the Ghostbloods. After Shallan refuses the mission, he has [[Felt\|Felt]] and Ala capture and interrogate Restares more conventionally.
+
+Mraize habla de [[Restares]] como enemigo de los Sangre Espectral. Envía a Shallan a capturar a Restares con una daga de [[Raysio\|raysio]], creyendo que el Heraldo tiene información que beneficiaría a los Sangre Espectral.[15] Después de que Shallan rechace la misión, hace que [[Felt]] y Ala capturen e interroguen a Restares de forma más convencional.[51]
 
 ### Thaidakar
-Mraize refers to him as Master [[Thaidakar\|Thaidakar]], and sends the information Shallan manages to get from Amaram to him.
+
+Mraize se refiere a él como el maestro [[Thaidakar]], y le envía la información que Shallan logra obtener de Amaram.[14]
 
 ### Taravangian
-While Mraize and Taravangian do not interact, [[Adrotagia\|Adrotagia]], one of Taravangian's companions, makes a note on the [[Diagram (group)\|Diagram]] wondering if a section of it refers to Mraize. Mraize seems to be speaking of Taravangian when he says "I'm not worried about that one. The old fool sows chaos, but does not reach for the power offered by opportunity. He hides in his insignificant city, listening to its songs, thinking he plays in world events. He has no idea. His is not the position of the hunter." After Taravangian's Ascension, Mraize shares Thaidakar's wariness around him, especially the potential for his escaping the Roshar system. He therefore seeks to take [[Ba-Ado-Mishram\|Ba-Ado-Mishram's]] prison for leverage over the Shard.
 
-## Trivia
-Mraize was previously assumed to be a [[Worldhopper\|worldhopper]] from his habit of collecting trophies from foreign planets and general knowledge of the cosmere, and was stated to have been off-world in several interviews. However, he flatly states he has never been off-world.
+Aunque Mraize y Taravangian no interactúan, [[Adrotagia]], una de las compañeras de Taravangian, hace una nota en el [[Diagrama (literatura)\|Diagrama]] preguntándose si una sección del mismo se refiere a Mraize. Mraize parece estar hablando de Taravangian cuando dice «No me preocupa eso. El viejo necio siembra el caos, pero no busca el poder que ofrece la oportunidad. Se esconde en su insignificante ciudad, escuchando sus canciones, pensando que interviene en los acontecimientos del mundo. No tiene ni idea. No está en la posición del cazador.»[14] Tras la Ascensión de Taravangian, Mraize comparte la desconfianza de Thaidakar hacia él, especialmente ante la posibilidad de que escape del sistema de Roshar. Por ello, intenta apropiarse de la prisión de [[Ba-Ado-Mishram]] para obtener influencia sobre la Esquirla.[45]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Mraize
+- Anteriormente se suponía que Mraize era un [[Saltamundos\|saltamundos]] por su hábito de coleccionar trofeos de planetas extranjeros y su conocimiento general del Cosmere, y se afirmó que había estado fuera del mundo en varias entrevistas.[27][26] Sin embargo, afirma rotundamente que nunca ha estado fuera de este mundo.[19]

@@ -1,13 +1,15 @@
-|**Melerand**|
+---
+url: "https://es.coppermind.net/wiki/Melerand"
+---
+|**Melerand **||
 |-|-|
-|**World**|[[Yolen\|Yolen]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Yolen]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Melerand** is the name of a kingdom on [[Yolen\|Yolen]] in the [[Cosmere\|cosmere]].
+**Melerand** es el nombre de un reino del planeta [[Yolen]] dentro del [[Cosmere]].[1]
 
-## Trivia
-The name Melerand has not appeared in any published work, but it is used in *[[Dragonsteel Prime\|Dragonsteel Prime]]*.
-In *[[Alcatraz Versus the Evil Librarians (book)\|Alcatraz Versus the Evil Librarians]]*, [[Nalhalla\|Nalhalla]] was originally named Melerand as an in-joke reference to the kingdom from *Dragonsteel Prime*. Brandon later decided that the two should not exist in the same continuum and it was renamed.
+## Curiosidades
 
+- El nombre de Melerand no ha aparecido en ninguna obra publicada, pero se usa en *[[Dragonsteel Prime]]*.[2]
 
-https://coppermind.net/wiki/Melerand
+- En *[[Alcatraz contra los bibliotecarios malvados (libro)\|Alcatraz contra los bibliotecarios malvados]]*, [[Nalhalla]] recibió originalmente el nombre de Melerand como una broma interna, haciendo referencia al reino de *Dragonsteel Prime*. Más tarde, Brandon decidió que la nomenclatura no debería usarse en ambos universos a la vez y se le cambió el nombre.[1]

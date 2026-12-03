@@ -1,50 +1,50 @@
-|**Reinos Plateados**|
+---
+url: "https://es.coppermind.net/wiki/Reinos_Plateados"
+aliases:
+  - "Reino Plateado"
+  - "Reinos de Época"
+---
+|**Reinos Plateados **||
 |-|-|
-||
-|**Mundo**|[[Roshar\|Roshar]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|||
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Juramentada\|Juramentada]]* y *[[El ritmo de la guerra\|El ritmo de la guerra]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Juramentada]]* y *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-The **Silver Kingdoms**, or the **Epoch Kingdoms**, are an ancient coalition of nations on the planet of [[Roshar\|Roshar]], dating back to the era of the [[Knights Radiant\|Knights Radiant]].
+Los **Reinos Plateados**, o los **Reinos de Época**, son una antigua coalición de naciones en el planeta de [[Roshar]], que se remonta a la era de los [[Caballeros Radiantes]].[1][2]
 
-## Overview
-The era when the Silver Kingdoms existed is called the **Silver Kingdoms Epoch** or the **Heraldic Epochs**. There were ten kingdoms, each of which had a perfectly palindromic name - a reflection of the holiness of symmetry that can be found in . However, it's more than likely that those names predate the rise of Vorin religion.
-Each country had its own purpose within the war against the [[Voidbringer\|Voidbringers]], likely preordained by the [[Herald\|Heralds]] - for example, [[Alethela\|Alethela]] was the "protector state", set up to preserve the arts of war and train people in case of a [[Desolation\|Desolation]]. All ten states had their own [[Oathgate\|Oathgates]] within their capital cities, connecting them to the Knight Radiant tower city of [[Urithiru\|Urithiru]]. Within Urithiru, each of the states is said to have had a throne set up for its ruler.
-In the modern era, most of the Silver Kingdoms have splintered, evolved into successor states that lack continuity of government with their ancient antecedents, or ceased to exist entirely, with [[Shin Kak Nish\|Shin Kak Nish]] (now called [[Shinovar\|Shinovar]]) and perhaps [[Aimia\|Aimia]] being the only known exceptions (although the [[Scouring of Aimia\|Scouring of Aimia]] makes its current status unclear). Most, like [[Makabakam\|Makabakam]], have splintered into a number of smaller states, while [[Natanatan\|Natanatan]] has fallen completely, having been reduced to a small number of stateless settlements and a lone city-state of [[New Natanan\|New Natanan]]. However, the modern cultural, ethnic and linguistic make-up of Roshar still reflects that of those ancient kingdoms, and many current borders lie along similar lines to those of old. Many (though not all) of the splinter states that were once Makabakam give nominal fealty to the ruler of [[Azir\|Azir]], but these states are not truly united in a political sense. Alethela splintered at some time in the past before eventually being reunited into [[Alethkar\|Alethkar]] under the . [[Valhav\|Valhav]] appears to have undergone a similar process, ultimately succeeded in modern times by [[Jah Keved\|Jah Keved]]. The Silver Kingdom of Iri has been divided into two nations, modern [[Iri\|Iri]] and [[Rira (country)\|Rira]]; it is unknown whether one or both of these states is continuous with the ancient kingdom. [[Rishir\|Rishir]] appears to have disappeared entirely, replaced by [[Herdaz\|Herdaz]], although it is likely related to the people of the [[Reshi Isles\|Reshi Isles]], which were part of its territory and which contain its Oathgate. [[Thalath\|Thalath]]'s continental territory is largely ungoverned in the modern age, though it does contain the city state of [[Kharbranth\|Kharbranth]], but the island nation of [[Thaylenah\|Thaylenah]] appears to be a successor state of some sort. Like Makabakam, the ancient kingdom of [[Sela Tales\|Sela Tales]] is divided in modern times into several nations; little is known about their relationships to each other or to the old kingdom.
-The Silver Kingdoms were:
+## Visión general
 
+El tiempo en que existieron los Reinos Plateados se denomina **Época de los Reinos Plateados**.[2] o **Épocas Heráldicas**. Había diez reinos, cada uno de los cuales tenía un nombre perfectamente palindrómico, reflejo de la santidad de la simetría que se encuentra en el [[Vorinismo\|vorinismo]]. Sin embargo, es más que probable que esos nombres sean anteriores al surgimiento de esta religión.[1]
 
-[[Iri\|Iri]]
-[[Shin Kak Nish\|Shin Kak Nish]]
-[[Sela Tales\|Sela Tales]]
-[[Aimia\|Aimia]]
-[[Makabakam\|Makabakam]]
-[[Valhav\|Valhav]]
-[[Rishir\|Rishir]]
-[[Alethela\|Alethela]]
-[[Natanatan\|Natanatan]]
-[[Thalath\|Thalath]]
+Cada país tenía su propio propósito dentro de la guerra contra los [[Portadores del Vacío]], probablemente predeterminado por los [[Heraldo\|Heraldos]] - por ejemplo, [[Alezela]] era el «estado protector», creado para preservar las artes de la guerra y entrenar a la gente en caso de una [[Desolación]].[1] Los diez estados tenían sus propias [[Puertas Juradas]] dentro de sus capitales, que los conectaban con [[Urithiru]], la ciudad torre de los Caballeros Radiantes.[3] Se dice que en Urithiru cada uno de los estados tenía un trono preparado para su gobernante.[4]
 
-## Trivia
-In , the Epoch Kingdoms were [[Silnasen\|Silnasen]], Riemak, Kavenar, [[Alethkar\|Alethkar]], [[Jah Keved\|Jah Keved]], Svadenar, Thalenah, Prallah, and Inava.
-## Notes
+En la era moderna, la mayoría de los Reinos Plateados se han escindido, han evolucionado en estados sucesores que carecen de continuidad de gobierno con sus antiguos antepasados, o han dejado de existir por completo, siendo [[Shin Kak Nish]] (ahora llamado [[Shinovar]]) y quizás [[Aimia]] las únicas excepciones conocidas (aunque [[La destrucción de Aimia\|la destrucción de Aimia]] hace que su estado actual no esté claro). La mayoría, como [[Makabakam]], se han escindido en una serie de estados más pequeños, mientras que [[Natanatan]] ha caído por completo, habiéndose reducido a un pequeño número de asentamientos sin estado y a la solitaria ciudad-estado de [[Nueva Natanan]]. Sin embargo, la composición cultural, étnica y lingüística moderna de Roshar sigue reflejando la de aquellos antiguos reinos, y muchas de las fronteras actuales siguen líneas similares a las de antaño. Muchos (aunque no todos) de los estados escindidos que una vez fueron Makabakam rinden lealtad nominal al gobernante de [[Azir]], pero estos estados no están realmente unidos en un sentido político. Alezela se escindió en algún momento del pasado antes de reunificarse en [[Alezkar]] bajo el mandato del [[Hacedor de Soles]]. [[Valhav]] parece haber sufrido un proceso similar, sucedido en última instancia en los tiempos modernos por [[Jah Keved]]. El Reino Plateado de Iri se ha dividido en dos naciones, la moderna [[Iri]] y [[Rira (país)\|Rira]]; se desconoce si uno de estos estados o ambos tienen continuidad con el antiguo reino. [[Rishir]] se ha dividido en [[Herdaz]] y los numerosos reinos de las [[Islas Reshi]], mientras que su capital, Kurth, ahora forma parte de Rira. El territorio continental de [[Thalath]] está en gran parte sin gobernar en la era moderna, aunque contiene la ciudad estado de [[Kharbranth]], pero la nación insular de [[Thaylenah]] parece ser un estado sucesor de algún tipo. Al igual que Makabakam, el antiguo reino de [[Sela Tales]] está dividido en tiempos modernos en varias naciones; poco se sabe de sus relaciones entre sí o con el antiguo reino.[5]
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
+Los Reinos Plateados fueron[2]:
 
+- [[Iri]]
 
+- [[Shin Kak Nish]]
 
-https://es.coppermind.net/wiki/Reinos_Plateados
+- [[Sela Tales]]
+
+- [[Aimia]]
+
+- [[Makabakam]]
+
+- [[Valhav]]
+
+- [[Rishir]]
+
+- [[Alezela]]
+
+- [[Natanatan]]
+
+- [[Thalath]]
+
+## Curiosidades
+
+- En *[[El camino de los reyes Prime]]*, los Reinos de Época eran [[Silnasen]], Riemak, Kavenar, [[Alezkar]], [[Jah Keved]], Svadenar, Thalenah, Prallah, and Inava.[6]

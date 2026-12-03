@@ -1,32 +1,24 @@
-|**Irich**|
+---
+url: "https://es.coppermind.net/wiki/Irich"
+---
+|**Irich **||
 |-|-|
-|**Abilities**|[[/wiki/Chromium#Allomantic Use]]|
-|**Groups**|[[Set\|Set]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Capacidades **|[[Cromo\|Sanguijuela]][1]|
+|**Grupo **|[[El Grupo]]🐱︎|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Brazales de Duelo]]*|
 
-**Professor Irich** is a scientist and a member of the [[Set\|Set]] on [[Scadrial\|Scadrial]]. Within the Set, he holds the rank of Array. He is a [[Chromium\|chromium]] [[Misting\|Misting]] (aka a [[Leecher\|Leecher]]).
+El **profesor Irich** es un científico y miembro del [[El Grupo\|Grupo]] en [[Scadrial]]. Dentro del Grupo ostenta el rango de matriz/colector.[1] Es un [[Brumoso\|brumoso]] de [[Cromo\|cromo]] (también denominado [[Sanguijuela\|sanguijuela]]).
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+Irich es delgado, de unos seis pies de alto (unos 180 cm) y tiene la cara estrecha y el pelo oscuro.[2] Tiene una enfermedad degenerativa que debilita sus músculos y dificulta la respiración.[1] Su médico le ha dicho que la enfermedad acabará matándole, y él puede sentir cómo su condición empeora día tras día.[3] Lleva un bastón para ayudarse al caminar, y su manera de andar cambia cada pocos meses debido a la rápida degeneración de sus músculos.[3] El bastón y su postura encorvada hacen que parezca más viejo de lo que realmente es.[3] A Irich no le importa ni el poder ni la autoridad que tiene como matriz, ya que ninguna de ambas cosas puede prolongar su vida.[1]
 
-2. [[#Activities with The Set]] 
+## Historia
 
+## Actividades dentro del Grupo
 
-3 Notes. [[#Notes]] 
+Irich estuvo implicado en el ataque al tren que llevaba a [[Waxillium Ladrian]] y a sus compañeros hacia [[Nueva Seran]]. En su encuentro con [[Marasi Colms]], Irich escapó. Con las prisas se le cayó el [[Cubo básico\| cubo básico]] que llevaba, el cual [[Marasi Colms\|Marasi]] encontró[3] y descubriendo eventualmente que podría usarse como una granada [[Alomancia\|alomántica]].[4]
 
-
-## Appearance and Personality
-Irich is thin, approximately six feet tall, and has a narrow face and dark hair. He has a degenerative disease that weakens his muscles and makes breathing difficult. His physician has told him that the disease will eventually kill him, and he can tell that his condition is worsening daily. He carries a cane to assist his walking, and his gait has been changing every few months due to the rapid degeneration of his muscles. The cane and his stooped posture can make him appear to be older than he is. Irich doesn't care about the power and authority he holds as an Array, as neither can prolong his life.
-
-## History
-### Activities with The Set
-He was involved in the attack on the train that carried [[Waxillium Ladrian\|Waxillium Ladrian]] and his companions to [[New Seran\|New Seran]]. Upon encountering [[Marasi Colms\|Marasi Colms]], Irich fled. In his haste, he dropped the [[Primer cube\|primer cube]] he was carrying, which [[Marasi Colms\|Marasi Colms]] recovered and eventually discovered could be used as an [[Allomancy\|allomantic]] grenade.
-He is in charge of studying the wrecked [[Southern Scadrian\|Southern Scadrian]] vessel-- the *[[Brunstell\|Brunstell]]* --recovered by the Set in [[Dulsing\|Dulsing]]. He is intrigued by its many mysteries but is focused on creating a weapon for the [[Telsin\|Sequence]] and [[Mister Suit\|Mister Suit]].
-
-
-
-https://coppermind.net/wiki/Irich
+Irich está a cargo del estudio de la nave naufragada [[Scadriano del sur\|de Scadrial del sur]], el *[[Brunstell]]*, que el Grupo rescató en [[Dulsing]].[1] Está intrigado por sus múltiples misterios, pero se concentra en crear un arma para [[Telsin\|la secuencia]] y el [[Señor Conjunto]].

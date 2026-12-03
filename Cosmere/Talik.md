@@ -1,41 +1,37 @@
-|**Talik**|
+---
+url: "https://es.coppermind.net/wiki/Talik"
+---
+|**Talik **||
 |-|-|
-||
-|**Parents**|[[Ral-na\|Ral-na]]|
-|**Residence**|[[Relu-na\|Relu-na]]|
-|**Nationality**|[[Reshi\|Reshi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Talik_Cropped_by_Laurys_L.jpg]]||
+|**Padres **|[[Ral-na]][1]|
+|**Residencia **|[[Relu-na]]|
+|**Nacionalidad **|[[De las islas Reshi\|de las islas Reshi]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-**Talik** is a [[Reshi\|Reshi]] trademaster who lives on [[Relu-na\|Relu-na]]. He is the son of the king of the island, [[Ral-na\|Ral-na]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Talik** es un maestro comerciante [[Reshi\|reshi]] que vive en [[Relu-na]]. Es el hijo del rey de la isla, [[Ral-na]].[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+## Apariencia y personalidad
 
-2. [[#Reshi Isles]] 
-2. [[#Rysn.27s Journey to Akinah]] 
+Cuando se produce el encuentro entre [[Rysn]] y Talik, este lleva el taparrabos y los borlones típicos de Relu-na, dejando a la vista sus hombros bronceados y desnudos, y tiene el pelo recogido en dos trenzas. Habla un [[Thayleño\|thayleño]] tan perfecto que Rysn siente la necesidad de comprobar si tiene cejas thayleñas.
 
+Parece tener una personalidad brusca y arrogante durante la negociación con Rysn, aunque puede que simplemente esté fingiéndolo como parte de su plan con [[Vstim]].
 
-3 Notes. [[#Notes]] 
+## Historia
 
+### Islas Reshi
 
-## Appearance and Personality
-When Talik meets with [[Rysn\|Rysn]], he is wearing the wrap and tassels common on Relu-na, leaving his tan shoulders bare, and has his hair in two braids. He speaks [[Thaylen\|Thaylen]] so flawlessly that Rysn feels the need to check him for Thaylen eyebrows.
-He appears to have a curt, imperious personality during the negotiation with Rysn, although that may simply be part of the act he puts on as part of his plan with [[Vstim\|Vstim]].
+Talik es hijo del rey de Relu-na y su consorte. Cuando era un niño, sus padres le enviaron a [[Thaylenah]] para formarse con [[Vstim]] como su [[Babsk\|babsk]]; una vez terminó su aprendizaje, se convirtió en un maestro comerciante y regresó a la isla para ejercer de intérprete para el rey y comerciar con los extranjeros.[2]
 
-## History
-### Reshi Isles
-Talik was born to the king and king's consort of Relu-na. His parents sent him to [[Thaylenah\|Thaylenah]] to train with [[Vstim\|Vstim]] as his [[Babsk\|babsk]] when he was a child; he finished his apprenticeship, becoming a trademaster, and returned to the island to interpret for the king and negotiate trade with outsiders.
-Before Vstim and [[Rysn\|Rysn]] visit Relu-na, Talik and Vstim agree to fabricate a tough, high-stakes trading situation as practice for Rysn. Unfortunately, it goes wrong when Rysn, desperately wanting to complete the trade, paralyzes herself by jumping off the island and falling into the ocean.
+Antes de que Vstim y [[Rysn]] visitaran Relu-na, Talik y Vstim acordaron inventarse un escenario comercial complicado y de gran importancia como práctica para Rysn. Desafortunadamente, las cosas salen mal cuando Rysn, ansiando desesperadamente llevar a término el negocio, se queda paralítica tras saltar de la isla y caer al océano.[2]
 
-### Rysn's Journey to Akinah
-Prior to Rysn departing, Talik met with her in her office in Thaylenah. He offered Rysn advise in regards to the ailing [[Chiri-Chiri\|Chiri-Chiri]], telling her that she must take Chiri-Chiri to the lost city of [[Akinah\|Akinah]], in [[Aimia\|Aimia]].
+### Viaje de Rysn a Akinah
 
-
-
-https://coppermind.net/wiki/Talik
+Previo a la partida de Rysn, Talik se reúne con ella en su oficina de Thaylenah. Le ofrece consejo a Rysn con respecto a [[Chiri-Chiri]] y su dolencia; le dice que debe llevar a Chiri-Chiri a la ciudad perdida de [[Akinah]], en [[Aimia]].[3]

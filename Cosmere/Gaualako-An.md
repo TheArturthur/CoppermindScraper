@@ -1,12 +1,12 @@
-|**Gaualako-An**|
+---
+url: "https://es.coppermind.net/wiki/Gaualako-An"
+---
+|**Gaualako-An **||
 |-|-|
-|**Type**|Spacecraft|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|**Tipo **|Nave espacial|
+|**Universo **|[[Citoverso]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Starsight\|Starsight]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Estelar]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Gaualako-An** is the flagship of the [[Kitsen\|kitsen]] Captain [[Hesho\|Hesho]]. Its name, roughly translated, means "Big Enough to Kill You."
-
-
-
-https://coppermind.net/wiki/Gaualako-An
+**Gaualako-An** es el buque insignia del capitán [[Kitsen\|kitsen]] [[Hesho]]. Su nombre, traducido a grandes rasgos, significa "Bastante Grande Para Matarte". [1]

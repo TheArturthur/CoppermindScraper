@@ -1,17 +1,17 @@
-|**NanHar**|
+---
+url: "https://es.coppermind.net/wiki/NanHar"
+---
+|**NanHar **||
 |-|-|
-|**Family**|
-|**Siblings**|[[NanKhet\|NanKhet]]|
-|**Died**||
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Familia **||
+|**Hermanos **|[[NanKhet]]|
+|**Fallecido **|[1]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**NanHar** was an ancient king of [[Jah Keved\|Jah Keved]].
-He died from an illness while on campaign in what would later become [[Triax\|Triax]], and his brother [[NanKhet\|NanKhet]] inherited his throne.
-NanHar is written of in a history by [[Natata Ved\|Natata Ved]] two centuries after NanKhet's death.
+**NanHar** fue un antiguo rey de [[Jah Keved]].[1]
 
+Murió de una enfermedad durante una campaña en lo que más tarde se convertiría en [[Triax]], y su hermano [[NanKhet]] heredó su trono.[1]
 
-
-https://coppermind.net/wiki/NanHar
+NanHar aparece en una historia de [[Natata Ved]] dos siglos después de la muerte de NanKhet.[1]

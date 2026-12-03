@@ -1,28 +1,23 @@
-|**Tarachin**|
+---
+url: "https://es.coppermind.net/wiki/Tarachin"
+---
+|**Tarachin **||
 |-|-|
-|**Type**|Game|
-|**Origin**|[[Hallandren\|Hallandren]]|
-|**World of Origin**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Juego|
+|**Origen **|[[De Hallandren]]🐱︎|
+|**Mundo de origen **|[[Nalthis]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Tarachin** is a game played in [[Hallandren\|Hallandren]] on [[Nalthis\|Nalthis]].
+El **tarachin** es un juego que se juega en [[Hallandren]] en [[Nalthis]].[1]
 
-## Contents
+## Jugabilidad
 
-1 Gameplay. [[#Gameplay]] 
-2 As a Returned Pastime. [[#As a Returned Pastime]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+El tarachín se centra en el lanzamiento de bolas a un campo que está marcado como un tablero de juego con un complejo patrón de cuerdas y estacas. Las bolas están hechas de madera tallada con núcleos de plomo, y están pintadas de diferentes colores dependiendo de su función en el juego, incluyendo «esferas inversas,» que son de color naranja, y «esferas dobladoras,» que son de color azul oscuro con anillos tallados.[1] El tarachín se considera un juego muy difícil porque tiene reglas complicadas y requiere fuerza física, precisión y estrategia. Lo suelen jugar los ricos.[1]
 
+## Como pasatiempo Retornado
 
-## Gameplay
-Tarachin is centered around throwing balls onto a field that is marked as a game board with a complex pattern of ropes and stakes. The balls are made of carved wood with lead cores, and are painted different colors depending on their function in the game, including "reversal spheres," which are orange, and "doubling spheres," which are deep blue with carved rings. Tarachin is considered a very difficult game because it has complicated rules and requires physical strength, precision, and strategy. It is usually played by the wealthy.
+En la [[Corte de los Dioses]], las bolas de tarachin y el campo son más grandes de lo normal debido al tamaño y la fuerza de los [[Retornado\|Retornados]]. Como el campo tiene que ser tan grande, suelen jugar desde un balcón para poder ver todo el tablero. Los criados y escribas llevan la cuenta del marcador. [[Amaclima]], [[Bendicevidas]] y [[Llamaverdades]] son jugadores dedicados que juegan todas las semanas. Aprovechan el tiempo jugando para cotillear y hacer política.[1] [[Sondeluz]] se une a ellos en varias ocasiones, y vence repetidamente al trío de compañeros Retornados a pesar de no conocer las reglas. Por lo tanto, cree que el juego es defectuoso, pero disfruta molestándolos con sus victorias. No participa en sus intrigas, pero al oírlas se da cuenta de que el artificio puede ser necesario para conseguir algo en la corte.[1]
 
-## As a Returned Pastime
-In the [[Court of Gods\|Court of Gods]], the Tarachin balls and field are larger than normal because of the size and strength of the [[Returned\|Returned]]. Because the field has to be so large, the Returned usually play from a balcony in order to see the whole board. Servants and scribes keep track of the score. [[Weatherlove\|Weatherlove]], [[Lifeblesser\|Lifeblesser]] and [[Truthcall\|Truthcall]] are dedicated players that play every week. They use the time playing to gossip and politick. [[Lightsong\|Lightsong]] joins them on several occasions, and repeatedly beats the trio of fellow Returned despite not knowing the rules. He therefore believes that the game is flawed, but he enjoys annoying them with his victories. He does not participate in their scheming, but hearing it makes him realize that artifice may be necessary to get anything done in the court.
+## Curiosidades
 
-## Trivia
-The Tarachin scene was one of the last scenes written for *Warbreaker* and was intended to show Lightsong interacting with a few "ordinary" gods. Brandon intentionally designed the game to be extravagant yet requiring very little effort from the Returned. He also compared it to a game called "Stones" that he had written for a deleted scene from *[[Elantris (book)\|Elantris]]* featuring the [[Mad Prince\|Mad Prince]].
-
-
-https://coppermind.net/wiki/Tarachin
+- La escena del tarachin fue una de las últimas escritas para *El aliento de los dioses* y pretendía mostrar a Sondeluz interactuando con algunos dioses "corrientes". Brandon diseñó intencionadamente el juego para que fuera extravagante pero requiriera muy poco esfuerzo por parte del Retornado.[2] También lo comparó con un juego llamado "Piedras" que había escrito para una escena eliminada de *[[Elantris (libro)\|Elantris]]* en la que aparecía el [[Príncipe loco]].[2][3]

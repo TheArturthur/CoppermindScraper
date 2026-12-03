@@ -1,18 +1,20 @@
-|**Kalami**|
+---
+url: "https://es.coppermind.net/wiki/Kalami"
+---
+|**Kalami **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Teleb\|Teleb]]|
-|**Profession**|Historian|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Familia **||
+|**Cónyuge **|[[Teleb]]|
+|**Oficio **|Historiador|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Oathbringer\|Oathbringer]]* and *[[Rhythm of War\|Rhythm of War]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Juramentada]]* y *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Kalami** is a lighteyed historian of note on [[Roshar\|Roshar]] and a senior scribe of [[House Kholin\|House Kholin]]. She has long dark hair and is married to [[Teleb\|Teleb]]. 
-She planned to write a history of the [[War of Reckoning\|War of Reckoning]] and had gained permission to record meetings such as the discussion between [[Dalinar\|Dalinar]] and Teleb on whether or not they would run a plateau assault.
-After losing her husband in the [[Battle of Narak\|Battle of Narak]], she throws herself into her work as a historian and a scribe. She has done scholarly work on Vorin theory, so she could provide Dalinar with some information about the [[Desolation\|Desolations]]. She is also present to scribe the communication between Dalinar and the other monarchs on his first attempt to unify them against the [[Voidbringer\|Voidbringers]].
+**Kalami** es una historiadora de ojos claros destacada en [[Roshar]] y escriba principal de la [[Casa Kholin]].[1][2] Tiene el pelo largo y oscuro y está casada con [[Teleb]].
 
+Planeaba escribir una historia de la [[Guerra de la Venganza]] y había obtenido permiso para grabar reuniones como la discusión entre [[Dalinar]] y Teleb sobre si realizarían o no un asalto a la meseta.
 
-
-https://coppermind.net/wiki/Kalami
+Tras perder a su marido en la [[Batalla de Narak\|batalla de Narak]], se dedica a su trabajo como historiadora y escriba. Ha realizado trabajos académicos sobre la teoría vorin, por lo que podría proporcionar a Dalinar cierta información sobre las [[Desolación\|Desolaciones]].[3] También está presente para escribir la comunicación entre Dalinar y los otros monarcas en su primer intento de unificarlos contra los [[Portadores del Vacío]].[2]

@@ -1,31 +1,29 @@
-|**Ristina**|
+---
+url: "https://es.coppermind.net/wiki/Ristina"
+---
+|**Ristina **||
 |-|-|
-|**Profession**|Scribe|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Ethnicity**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Escriba|
+|**Residencia **|[[Urithiru]]|
+|**Etnia **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Ristina** is an [[Alethi\|Alethi]] scribe in [[Urithiru\|Urithiru]].
+**Ristina** es una escriba [[Alezi\|alezi]]  en [[Urithiru]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Ristina es muy bajita.[1] Y tiene sentido del humos, a diferencia de muchos escribas.[2]
 
+## Historia
 
-## Appearance and Personality
-She is very short. She has a sense of humor, unlike many scribes.
+Estaba trabajando en la [[Puerta Jurada]] de [[Narak]] en el día en que [[Cikatriz]] y [[Lyn]] se convirtieron en [[Caballeros Radiantes\|escuderos de Radiante]]. Apuntaba quien pasaba a través de la Puerta Jurada, y amonestó a [[Kaladin]] por llegar tarde de parte de los mercaderes que habían estado esperando. Cuando él le dijo que contestara a los mercaderes diciendoles que los [[Caballeros Radiantes]] no eran sus "porteros", ella sonrió y apuntó algo, como si pretendiera decirselo palabra por palabra a los mercaderes.[2]
 
-## History
-She was on duty at the [[Narak\|Narak]] [[Oathgate\|Oathgate]] on the day that [[Skar\|Skar]] and [[Lyn\|Lyn]] became [[/wiki/Knights Radiant#Squires]]. She used a ledger to note who traveled through the Oathgate, and chided a tardy [[Kaladin\|Kaladin]] on behalf of the waiting merchants. When he said to tell them that the [[Knights Radiant\|Knights Radiant]] are not "their doormen," she smirked and wrote something down, as if to tell the merchants exactly that.
-Skar liked her sense of humor, and the two later started dating. Because Kaladin liked intelligent women and did not care about height, [[Adolin\|Adolin]] thought Ristina could have been a good match for him had she not been with Skar.
+A Cikatriz le gustó su sentido del humor, y más tarde los dos empiezan a salir.[2][1] Ya que a Kaladin le gustan las mujeres inteligentes y no le importa su altura, [[Adolin]] pensó que Ristina podría haber sido una buena pareja para Kaladin si esta no hubiera estado con Cikatriz.[1]
 
-## Trivia
-Skar is a cameo for Brandon's friend [[Ethan Skarstedt\|Ethan Skarstedt]], and Ristina may be a cameo for his wife Kristina.
+## Curiosidades
 
+- Cikatriz es un cameo del amigo de Brandon [[Ethan Skarstedt]][NdT 1], y Ristina puede que sea un cameo de su mujer Kristina.[3]
 
-https://coppermind.net/wiki/Ristina
+## Notas del traductor

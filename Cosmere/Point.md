@@ -1,10 +1,10 @@
-|**Point**|
+---
+url: "https://es.coppermind.net/wiki/Point"
+aliases:
+  - "Officer's Walk"
+---
+|**Point **||
 |-|-|
-|**Nation**|[[High Empire\|High Empire]]|
+|**Nación **|[[High Empire]]🐱︎|
 
-The **Point** is believed to be the capitol of the [[Imperial Homeworld\|Imperial Homeworld]]. It contains the [[Officer's Walk\|Officer's Walk]], a spaceport and the Emperors command center.
-
-
-
-
-https://coppermind.net/wiki/Point
+The **Point** is believed to be the capitol of the [[Imperial Homeworld]]. It contains the [[Officer's Walk]], a spaceport and the Emperors command center.[1]

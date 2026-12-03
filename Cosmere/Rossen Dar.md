@@ -1,13 +1,13 @@
-|**Rossen Dar**|
+---
+url: "https://es.coppermind.net/wiki/Rossen_Dar"
+---
+|**Rossen Dar **||
 |-|-|
-|**Nation**|[[Marat\|Marat]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Marat]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Rossen Dar** is a city in southern [[Marat\|Marat]] on [[Roshar\|Roshar]], located along the coast of the [[Southern Depths\|Southern Depths]] and near the [[Tukar\|Tukari]] border. It is west of [[Jabom\|Jabom]].
-The port city of Rossen Dar is the center of Marati commerce. Foreign tradespeople crowd the city’s bazaar, eager to purchase fine housewares. A cluster of luxury villas, constructed entirely of [[Crem\|crem]], stands proud in Rossen Dar’s northern reaches. For centuries, expert masons have maintained these villas with unwavering devotion. After every highstorm, the crem sludge on the roofs and sides of the villas is spread out evenly to preserve their structural integrity and overall design. Then begins the tedious work of etching the family’s ancestral patterns back into every brick while the crem is still wet.
-Through the ages, these villas have grown nearer together as sediment from highstorms increases their bulk. Few people are privy to what the insides of the villas look like, but rumors suggest that the entry halls are as long as the interior living spaces within.
+**Rossen Dar** es una ciudad del sur de [[Marat]], en [[Roshar]], situada a lo largo de la costa de las [[Profundidades Meridionales]] y cerca de la frontera con [[Tukar]]. Está al oeste de [[Jabom]].[1]
 
-
-
-https://coppermind.net/wiki/Rossen_Dar
+La ciudad portuaria de Rossen Dar es el centro del comercio marati. Los comerciantes extranjeros abarrotan el bazar de la ciudad, ansiosos por comprar artículos domésticos de calidad. Un conjunto de villas de lujo, construidas íntegramente con [[Crem\|crem]], se alza orgulloso en el extremo norte de Rossen Dar. Durante siglos, expertos albañiles han mantenido estas villas con una devoción inquebrantable. Después de cada alta tormenta, el crem de los tejados y los laterales de las villas se extiende de manera uniforme para preservar su integridad estructural y su diseño general. A continuación, comienza el tedioso trabajo de grabar los patrones ancestrales de la familia en cada ladrillo mientras el crem aún está húmedo.[2]
+A lo largo de los siglos, estas villas se han ido acercando entre sí a medida que los sedimentos de las altas tormentas aumentaban su volumen. Pocas personas conocen el aspecto interior de las villas, pero los rumores sugieren que los vestíbulos de entrada son tan largos como los espacios habitables interiores.[2]

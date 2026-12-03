@@ -1,14 +1,14 @@
-|**Karm**|
+---
+url: "https://es.coppermind.net/wiki/Karm"
+---
+|**Karm **||
 |-|-|
-|**Abilities**|[[Surgebinder\|Surgebinder]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Capacidades **|[[Potenciador]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Karm** was a historical figure on [[Roshar\|Roshar]].
-He was an advisor to [[Nohadon\|Nohadon]] and once led a group of Surgebinders. He was [[Dalinar\|Dalinar's]] host in one of his [[Dalinar's visions\|visions]]. He was a "man of letters," though he lost his right arm at some point before the vision. It seemed Nohadon was comfortable with Karm, talking casually with him at the time of the vision.
-When Dalinar brings [[Venli\|Venli]] into the same vision, she plays the role of Karm, but has a Parshendi appearance. Dalinar then distracts Nohadon in order to talk to Venli.
+**Karm** fue una figura histótica de [[Roshar]].
 
+Era un consejero de [[Nohadon]], y hubo un tiempo en el que lideraba un grupo de potenciadores. Es una de las personas cuyo punto de vista experimenta [[Dalinar]] en sus [[Visiones de Dalinar\|visiones]]. Era un hombre de letras, y pierde su brazo derecho en algún momento anterior a los hechos de la visión.[1]
 
-
-https://coppermind.net/wiki/Karm
+Cuando Dalinar invita a [[Venli]] a esa visión, ella toma el papel de Karm, pero adopta la apariencia de una parshendi. Dalinar distrae a Nohadon para poder hablar con ella.[2]

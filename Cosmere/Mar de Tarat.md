@@ -1,32 +1,15 @@
-|**Mar de Tarat**|
+---
+url: "https://es.coppermind.net/wiki/Mar_de_Tarat"
+---
+|**Mar de Tarat **||
 |-|-|
-||
-|**Tipo**|Sea|
-|**Mundo**|[[Roshar\|Roshar]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Mar_de_Tarat_locator.png]]||
+|**Tipo **|Mar|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-The **Tarat Sea** is a gulf of the [[Southern Depths\|Southern Depths]] on [[Roshar\|Roshar]].
-It is surrounded by the southern coasts of [[Alethkar\|Alethkar]], [[Jah Keved\|Jah Keved]], [[Triax\|Triax]], [[Tu Fallia\|Tu Fallia]], [[Greater Hexi\|Greater Hexi]], the northern coast of [[Frostlands\|Frostlands]], and the city-state of [[Kharbranth\|Kharbranth]] and opens into [[Longbrow's Straits\|Longbrow's Straits]]. There are a number of islands near the coasts of Triax, Tu Fallia and Greater Hexi. Many of the southern rivers in Alethkar and Jah Keved, including the [[Deathbend River\|Deathbend River]], flow into the Tarat Sea.
-The war-room prior to the [[Battle of Thaylen Field\|Battle of Thaylen Field]] features a map of the gulf, marking the locations of parts of the Azish and Kharbranth fleets. After the battle, [[Kaladin\|Kaladin]] is sent to find , [[Drehy\|Drehy]] and [[Gavinor Kholin\|Gavinor Kholin]] and flies over the gulf from Kharbranth to meet them. During the following year, while [[Dalinar\|Dalinar]] is focusing the [[Coalition of monarchs\|coalition's]] army on recapturing Alethkar, he manages to retake only the part touching the Tarat Sea. This front can be easily resupplied and is strategic to helping reinforce the coalition's navy in that area, but ultimately  convinces Dalinar and the rest of the coalition to abandon Alethkar for the time being.
+El **mar de Tarat** es un golfo de las [[Profundidades Meridionales]] en [[Roshar]].
 
-## Notes
+Está rodeado por las costas meridionales de [[Alezkar]], [[Jah Keved]], [[Triax]], [[Tu Fallia]], [[Gran Hexi]], la costa septentrional de las [[Tierras Heladas]] y la ciudad-estado de [[Kharbranth]] y se abre a los [[Estrechos de Ceño Largo\|estrechos de Ceño Largo]]. Hay varias islas cerca de las costas de Triax, Tu Fallia y Gran Hexi.[1] Muchos de los ríos meridionales de Alethkar y Jah Keved, incluido el [[Río Curva de la Muerte\|río Curva de la Muerte]], desembocan en el mar de Tarat.[2]
 
-> [!info] ¡Esta página está completa!Esta página contiene todo el conocimiento que tenemos sobre este tema en este momento.
-Chaos2651 (talk) 07:36, 17 March 2022 (UTC)
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
-
-
-
-https://es.coppermind.net/wiki/Mar_de_Tarat
+En la sala de guerra previa a la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]] se muestra un mapa del golfo, marcando las ubicaciones de partes de las flotas azishiana y de Kharbranth.[3] Tras la batalla, [[Kaladin]] es enviado a buscar a [[Cikatriz]], [[Drehy]] y [[Gavinor Kholin]] sobrevolando el golfo desde Kharbranth para reunirse con ellos.[4] Durante el año siguiente, mientras [[Dalinar]] centra el ejército de la [[Coalición de monarcas\|coalición]] en reconquistar Alezkar, solo consigue retomar la parte que toca el mar de Tarat. Este frente puede reabastecerse fácilmente y es estratégico para ayudar a reforzar la armada de la coalición en esa zona, pero finalmente [[El Visón\|el Visón]] convence a Dalinar y al resto de la coalición de abandonar Alezkar por el momento.[5]

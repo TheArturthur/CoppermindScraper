@@ -1,8 +1,10 @@
-**Sophie Campbell** is the artist who did the coloring for *[[White Sand\|White Sand Volume 1]]*.
+---
+url: "https://es.coppermind.net/wiki/Sophie_Campbell"
+---
+**Sophie Campbell** is the artist who did the coloring for *White Sand Volume 1*.[1]
 
 ## See Also
 
+- Wikipedia
 
-
-
-https://coppermind.net/wiki/Sophie_Campbell
+- Deviant Art

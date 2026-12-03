@@ -1,48 +1,41 @@
-|**Malise Gevelmar**|
+---
+url: "https://es.coppermind.net/wiki/Malise_Gevelmar"
+---
+|**Malise Gevelmar **||
 |-|-|
-||
-|**[[House Davar\|House Davar]]**|
-|**Spouse**|[[Lin Davar\|Lin Davar]]|
-|**Children**|[[Helaran\|Helaran]], [[Balat\|Balat]], [[Wikim\|Wikim]], [[Jushu\|Jushu]], [[Shallan\|Shallan]] (stepchildren)|
-|**Parents**|Brightlord [[Gevelmar\|Gevelmar]]|
-|**Born**|c. ? 1147|
-|**Died**|Ish 1172 - killed by [[Lin Davar\|Lin]]|
-|**Religion**|Vorinism|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Lin_and_Malise_Davar_by_Marie_Seeberger.jpg]]||
+|**[[Casa Davar]] **||
+|**Cónyuge **|[[Lin Davar]]|
+|**Hijos **|[[Helaran]], [[Balat]], [[Wikim]], [[Jushu]], [[Shallan]] (hijastros)|
+|**Padres **|Brillante señor [[Gevelmar]]|
+|**Nacido en **|c. ? 1147[fn 1]|
+|**Fallecido **|Ish 1172 - asesinada por [[Lin Davar\|Lin]][2]|
+|**Religión **|Vorinismo|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Malise Gevelmar** is a [[Lighteyes\|lighteyes]] from [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]]. She is the second wife of [[Lin Davar\|Lin Davar]] and the stepmother of his children, including [[Shallan\|Shallan]].
+**Malise Gevelmar**[fn 2] es una [[Ojos claros\|ojos claros]] de [[Jah Keved]] en [[Roshar]]. Es la segunda esposa de [[Lin Davar]] y la madrastra de sus hijos, incluyendo a [[Shallan]].
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Relationships. [[#Relationships]] 
+Malise es baja de estatura y regordeta.[4] Tiene «rasgos finos» y el pelo negro con mechones rubios.[1]
 
-3. [[#Lin Davar]] 
-3. [[#Shallan Davar]] 
+Es la hija pequeña del brillante señor [[Gevelmar]].[5] La casa Gevelmar es rural y no especialmente notable.[6] Como miembro de la nobleza, Malise tiene cierto desprecio por aquellos de [[Dahn\|dahn]] inferior.[5] Normalmente no representa ninguna amenaza, pero es capaz de sentir una ira considerable.[4]
 
+## Historia
 
-4 Notes. [[#Notes]] 
+Poco después de la muerte de la [[Madre de Shallan\|madre de Shallan]], su padre se casa con Malise y se muda a la finca de la casa Davar en el [[Principado Valam\|principado Valam]].[7] En ese momento, la familia Davar está en bancarrota, el hijo mayor [[Helaran]] ha dejado la familia, y Lin está cada vez más inestable, a menudo arrojando cosas a sus sirvientes o golpeándolos severamente.[5] Durante los siguientes años, la cordura de Lin va disminuyendo gradualmente a pesar del descubrimiento de valiosas canteras en las tierras de los Davar.[2]
 
+Al principio, Malise acepta la historia de Lin de que la [[Madre de Shallan\|madre de Shallan]] fue asesinada por su amante en un asesinato-suicidio,[5] pero más tarde se cuestiona si es cierto cuando Lin comienza a agredirla.[1] Cuando Lin ordena a [[Rin]] que asesine a su propio hijo Helaran,[4] Malise protesta efusivamente. Lin se enfurece y la golpea, rompiéndole el brazo y encerrándola en su habitación.[8] [[Shallan]] intenta organizar la fuga de [[Balat]] y Malise para escapar de la casa,[8] pero poco antes de la fuga, Malise revela el plan y Lin la mata a golpes en la cabeza.[2] Balat se enfrenta a Lin, pero Lin lo hiere gravemente e intenta atacar a [[Eylita]]. La muerte de Malise lleva a Shallan a darle vino envenenado con [[Ruinaoscura\|ruinaoscura]] a Lin, lo cual lo deja incapacitado.[2] Shallan se ve obligada a matar a Lin y la familia descubre el [[Moldeador de almas Davar\|moldeador de almas Davar]] roto,[2] lo que desencadena los eventos que llevan a Shallan a intentar ser pupila de [[Jasnah Kholin]].
 
-## Appearance and Personality
-Malise is short and plump. She has "buttonlike features" and black hair with blonde streaks.
-She is the youngest daughter of Brightlord [[Gevelmar\|Gevelmar]]. House Gevelmar is rural and not particularly notable. As a member of the nobility, she has some disdain for those of lower [[Dahn\|dahn]]. She is generally non-threatening, but is capable of significant anger.
+## Relaciones
 
-## History
-Shortly after [[Shallan's mother\|Shallan's mother]] died, her father married Malise and she moved into the Davar estate in [[Valam princedom\|Valam princedom]]. Around that time, the Davar family was going broke, the oldest son [[Helaran\|Helaran]] had deserted the family, and Lin was increasingly unstable, often throwing things at his servants or beating them severely. Over the next few years, Lin's sanity seemed to gradually decline despite the discovery of valuable quarries on Davar lands.
-Malise initially accepted Lin's story that [[Shallan's mother\|Shallan's mother]] was killed by her lover in a murder-suicide, but later questioned whether this was true after Lin began battering her. When Lin later ordered [[Rin\|Rin]] to assassinate Lin's own son Helaran, Malise vehemently protested. Lin became enraged and beat her, breaking her arm and imprisoning her in her room. [[Shallan\|Shallan]] tried to arrange for [[Balat\|Balat]] and Malise to escape the house, but shortly before the planned escape, Malise revealed the plan and Lin killed her with blows to the head. Balat confronted Lin, but Lin severely injured him and attempted to attack [[Eylita\|Eylita]]. However, Malise's death prompted Shallan to give Lin wine poisoned with [[Blackbane\|blackbane]], which incapacitated him. Shallan was forced to kill Lin and the family discovered the broken [[Davar soulcaster\|Davar soulcaster]], setting events into motion that resulted in Shallan seeking an apprenticeship with [[Jasnah Kholin\|Jasnah Kholin]].
-
-## Relationships
 ### Lin Davar
-Malise is sent to marry Lin by her father in an arranged marriage, and they are married less than a month after meeting each other. Approximately six months after her marriage to Lin, [[Wikim\|Wikim]] notes that Malise cries every other night. Lin beats Malise, scaring off one of Shallan's tutors named [[Hasheh\|Hasheh]]. Lin's behavior causes multiple tutors to quit, and Malise is stuck looking for replacements. As things devolve in the Davar household, Malise regrets the marriage. She tells Shallan that there is a "beast" inside Lin and that he cannot let things go. She believes he will ultimately kill the entire family.
+
+Malise es enviada por su padre para casarse con Lin en un matrimonio concertado, y se casan menos de un mes después de conocerse.[5] Aproximadamente seis meses después de su matrimonio con Lin, [[Wikim]] nota que Malise llora una noche de cada dos.[1] Lin golpea a Malise, ahuyentando a una de las tutoras de Shallan llamada [[Hasheh]].[1] El comportamiento de Lin provoca la renuncia de varias tutoras, y Malise se ve obligada a buscar reemplazos cada vez.[8] A medida que las cosas empeoran en la casa Davar, Malise se arrepiente de su matrimonio.[8] Le dice a Shallan que hay una «bestia» dentro de Lin y que no les dejará marchar. Cree que al final Lin acabará matando a toda la familia.[8]
 
 ### Shallan Davar
-Malise oversees Shallan's studies despite her own lack of education. Since the Davars cannot retain tutors, Malise wants to teach Shallan, but she is not equipped to do so; her family ignored education like many rural [[Veden\|Veden]] houses. She is able to read [[Women's script\|women's script]] but has little knowledge about history or other subjects.  Like Shallan's brothers, Malise harbors some resentment that Shallan is the only one in the family who avoids Lin's wrath. Shallan feels like she barely knows her stepmother despite years of living together, but does feel protective of her.
 
-
-
-https://coppermind.net/wiki/Malise_Gevelmar
+Malise supervisa la formación de Shallan a pesar de su propia falta de educación.[8] Como los Davar no consiguen mantener a las tutoras, Malise intenta enseñar a Shallan, pero no está capacitada para hacerlo; su familia ignoró la educación como muchas casas rurales [[Veden\|veden]].[9] Puede leer la [[Escritura femenina\|escritura femenina]][1] pero tiene poco conocimiento sobre historia u otras materias.[8] Al igual que los hermanos de Shallan, Malise alberga cierto resentimiento hacia Shallan por ser la única en la familia que evita la ira de Lin.[8] Shallan siente que apenas conoce a su madrastra a pesar de los años de convivencia, pero se siente su protectora.[8]

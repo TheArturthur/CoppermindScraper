@@ -1,11 +1,11 @@
-|**Skop**|
+---
+url: "https://es.coppermind.net/wiki/Skop"
+---
+|**Skop **||
 |-|-|
-|**World of Origin**|[[Earth (Frugal Wizard)\|Earth (Frugal Wizard)]]|
+|**Mundo de origen **|[[Tierra (Mago frugal)]]|
 
-> [!info] This page or section needs to be updated with new information for *[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-A **skop** is a person who tells stories and protects people from malevolent [[Landswight\|landswights]] and other entities. They are known as **skalds** to the [[Hordamen\|Hordamen]]. Hordamen are the name of  in this alternate dimension. Skops are losing their power of wights and mostly pretending to help, with the main example being [[Sefawynn\|Sefawynn]]. Hordamen skops seem to be more effective, and can use their boasts to intimidate landswights and weaken the protection of [[Runestone\|runestones]].
-
-
-
-https://coppermind.net/wiki/Skop
+Un **skop** es una persona que cuenta historias y protege a la gente de los [[Espectro de tierra\|espectros de tierra]] malévolos y de otras entidades.[1] Los [[Hordaleses\|hordaleses]] los conocen como **skalds**. Los hordaleses son el equivalente a los vikingos en esta dimensión alternativa. Los skops están perdiendo su poder sobre los espectros y la mayoría solo fingen ayudar, siendo [[Sefawynn]] el ejemplo principal.[2] Los skops hordaleses parecen ser más efectivos y pueden usar sus alardes para intimidar a los espectros de  tierra y debilitar la protección de las [[Piedra rúnica\|piedras runicas]].[1]

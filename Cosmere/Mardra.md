@@ -1,18 +1,19 @@
-|**Mardra**|
+---
+url: "https://es.coppermind.net/wiki/Mardra"
+---
+|**Mardra **||
 |-|-|
-|**Spouse**|[[Hammond\|Hammond]]|
-|**Profession**|Seamstress|
-|**Groups**|[[Originators\|Originators]]|
-|**Residence**|Unnamed [[Luthadel\|Luthadel]] satellite city|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hero of Ages\|The Hero of Ages]]*|
+|**Cónyuge **|[[Hammond]]|
+|**Oficio **|Costurera[1]|
+|**Grupo **|[[Originadores]]🐱︎|
+|**Residencia **|Ciudad anónima satélite de [[Luthadel]][1]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Héroe de las Eras]]*|
 
-**Mardra** is a [[Skaa\|skaa]] woman from the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]].
-She is married to [[Hammond\|Hammond]] and has two children. She avoids the shadier side of Ham's life by living in a satellite city of [[Luthadel\|Luthadel]] and doesn't get to know any of his crew friends. She is a seamstress to keep up appearances and advertises that Ham works in the [[Luthadel Garrison\|Luthadel Garrison]]. Ham works to enable them to emigrate away from the [[Central Dominance\|Central Dominance]]
-She and her family survive the [[Catacendre\|Catacendre]], and meet up with Ham after, before the survivors climb out of the caves under the [[Field of Rebirth\|Field of Rebirth]].
+**Mardra** es una mujer [[Skaa\|skaa]] del [[Imperio Final]], en [[Scadrial]].
 
+Está casada con [[Hammond]] y tiene dos hijos.[2] Ella evita el lado más turbio de la vida de Ham viviendo en una ciudad satélite de [[Luthadel]] y no llega a conocer a ninguno de sus amigos de la banda. Ella es costurera para mantener las apariencias y comenta que Ham trabaja en la [[Guarnición de Luthadel]]. Ham trabaja para permitirles emigrar lejos del [[Dominio Central]].[1]
 
-
-https://coppermind.net/wiki/Mardra
+Ella y su familia sobrevive al [[Catacendro]], y se encuentra con Ham después, antes de que los supervivientes salgan de las cuevas bajo el [[Campo del Renacimiento]].[3]

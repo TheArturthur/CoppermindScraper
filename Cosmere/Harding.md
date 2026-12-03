@@ -1,22 +1,27 @@
-|**Harding**|
+---
+url: "https://es.coppermind.net/wiki/Harding"
+aliases:
+  - "Inspector Harding"
+---
+|**Harding **||
 |-|-|
-|**Aliases**|The Scribbler|
-|**Powers**|[[Rithmatics\|Rithmatics]], chalkling control |
-|**Profession**|Law enforcement|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|**Apodos **|El Garabatos|
+|**Poderes **|[[Rithmática]], control de tizoides (los dos a través de un [[Olvidado]])|
+|**Oficio **|Fuerzas de la ley‏‎|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
+|**Presentado en **|*[[El rithmatista]]*|
 
-Inspector **Harding** is a federal inspector of the [[United Isles of America\|United Isles of America]].
+El inspector **Harding** es un inspector general de las [[Islas Unidas de América]].[1]
 
-## Attributes and Abilities
-He often rides an Equilix Horse and uses spring rifle as weapon. With the [[Rithmatics\|Rithmatic]] powers granted by a [[Forgotten\|Forgotten]], he draws with a chalk on the tip of the rifle. He seems to have the inherent ability to draw quite perfect circles and lines; however, he knows nothing of drawing a proper defense and can be easily fooled in a duel.
+## Atributos  y habilidades
 
-## History
-Prior to working as a federal inspector, Harding was a soldier at the [[Tower of Nebrask\|Tower of Nebrask]]. One day, he went into a breach with [[Andrew Nalizar\|Andrew Nalizar]] to save [[William Muns\|William Muns]], and was possessed by a [[Forgotten\|Forgotten]].
-He is sent to [[Armedius Academy\|Armedius Academy]] to investigate the disappearance of [[Lilly Whiting\|Lilly Whiting]], which becomes the case of the Scribbler.
-[[Thomas York\|Principal York]] assigns him Professor [[Fitch\|Fitch]] to assist in the investigation.
-Harding, however, was the Scribbler. [[/wiki/Chalkling#Wild Chalklings]] under the command of his Forgotten had consumed William Muns, and he traveled to Armedius to continue this work. He first attacked and consumed [[Lilly Whiting\|Lilly Whiting]], to spread panic between the students. Then, he insisted that students stay at school under his protection, abducting [[Charles Calloway\|Charles Calloway]], the son of a knight senator, at his home to further discourage any thoughts on leaving the school. After all students were concentrated at the school as he had planned, he went on, attacking and consuming the students methodically. Eventually, he is stopped by [[Fitch\|Fitch]], [[Melody\|Melody]] and [[Joel\|Joel]], and the people consumed by his wild chalklings are released.
+A menudo se desplaza con un corcel equílix [2]  y usa un rifle de resorte como arma.[3] Con los poderes [[Rithmática\|rithmáticos]] concedidos por el [[Olvidado]], dibuja con una tiza atada a la punta de su rifle.[4][3] Parece tener la habilidad innata de dibujar círculos y lineas casi perfectos. Sin embargo, no parece saber como dibujar defensas adecuadas y es fácil engañarlo en un duelo.[3]
 
+## Historia
 
+Antes de trabajar como inspector federal, Harding era un soldado en la [[Torre de Nebrask]]. Un día, fue a una brecha con [[Andrew Nalizar]] para salvar a [[William Muns]], y fue poseido por un [[Olvidado]].
 
-https://coppermind.net/wiki/Harding
+Es enviado a la [[Academia Armedius]] para investigar la desaparición de [[Lilly Whiting]], lo cual se convierte en el caso del Garabatos.
+El [[Thomas York\|director York]] le asigna al Profesor [[Fitch]] para ayudar en la investigación.[5]
+
+Pero resulta que Harding mismo era el Garabatos. Los [[Tizoide\|tizoides salvajes]] bajo el control de su Olvidado habían consumido a William Muns, y viajó a Armedius para continuar con su trabajo.[3] Primero atacó y consumió a [[Lilly Whiting]] para provocar el pánico entre los estudiantes. Luego insistió en que los estudiantes se quedaran en la escuela bajo su protección y, para convencerlos de que no abandonaran la escuela bajo ningún concepto, consumió a [[Charles Calloway]], el hijo de un caballero senador, mientras estaba en su casa.[4] Cuando concentró al resto de estudiantes en la escuela como planeaba, continuó atancandolos y consumiendolos a todos metódicamente. Al final, fue detenido por [[Fitch]], [[Melody]] y [[Joel]] y la gente que había sido consumida por los tizoides salvajes fue liberada.[3]

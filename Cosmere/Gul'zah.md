@@ -1,14 +1,14 @@
-|**Gul'zah**|
+---
+url: "https://es.coppermind.net/wiki/Gul'zah"
+---
+|**Gul'zah **||
 |-|-|
-|**Species**|[[Burl (species)\|Burl]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Starsight\|Starsight]]*|
+|**Especie **|[[Burl (especie)\|Burl]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Estelar]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Starsight\|Starsight]]* and *[[Cytonic (book)\|Cytonic]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Estelar]]* y *[[Citónica (libro)\|Citónica]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Gul'zah** is a [[Burl (species)\|burl]] who takes the pilot's test under the auspices of the [[Superiority\|Superiority]] [[Department of Protective Services\|Department of Protective Services]]. He protests the use of live-fire in the test, and is released from the program. He is later involved in public demonstrations against the same, and is exiled to the [[Nowhere\|nowhere]] by the Department of Protective Services.
-
-
-
-https://coppermind.net/wiki/Gul%27zah
+**Gul'zah** es un [[Burl (especie)\|burl]] que realiza la prueba de piloto bajo los auspicios del [[Departamento de Servicios de Protección]] de la [[Supremacía]]. Protesta por el uso de fuego real en la prueba, y es apartado del programa.[1] Más tarde participa en manifestaciones públicas contra el mismo,[2] y es exiliado a la [[Ninguna-parte\|ninguna-parte]] por el Departamento de Servicios de Protección.[3]

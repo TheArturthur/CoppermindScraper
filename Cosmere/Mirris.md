@@ -1,39 +1,25 @@
-|**Mirris**|
+---
+url: "https://es.coppermind.net/wiki/Mirris"
+---
+|**Mirris **||
 |-|-|
-||
-|**Abilities**|Mental shielding|
-|**Bonded With**|[[Vathi\|Vathi]]|
-|**Species**|Aviar (Streamer)|
-|**Homeworld**|[[First of the Sun\|First of the Sun]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Isles of the Emberdark\|Isles of the Emberdark]]*|
+|**Capacidades **|Blindaje mental|
+|**Vinculado con **|[[Vathi]]|
+|**Especie **|Aviar (arroyal)|
+|**Mundo natal **|[[Primero del Sol]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sexto del Ocaso]]*|
 
-**Mirris** is an [[Aviar\|Aviar]] on [[First of the Sun\|First of the Sun]] bonded with [[Vathi\|Vathi]].
+**Mirris** es una [[Aviar\|aviar]] en [[Primero del Sol]]. Es propiedad de [[Vathi]].
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Mirris mide unos tres puños de alto, como la mayoría de los aviares.[1] Tiene un plumaje blanco y verde tenue, y [[Sexto del Ocaso]] se refiere a su raza como «arroyal».[1] Son nativos de algunas islas del [[Panteón]], aunque [[Patji (isla)\|Patji]] no es una de ellas.[1] Mirris parece reservada con los extraños, y silba tanto a Ocaso como a [[Kokerlii]].[1] A veces, Vathi la consuela haciendo chasquidos.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-  Mirris and Vathi
-Like most Aviar, Mirris is about three fists tall. She has subdued white and green plumage and is a breed of Aviar called a "streamer" which is native to some islands of the [[Pantheon\|Pantheon]], though not [[Patji (island)\|Patji]].
-Mirris becomes aggressive towards strangers when injured, hissing at both [[Sixth of the Dusk\|Sixth of the Dusk]] and [[Kokerlii\|Kokerlii]] even when the former is applying care. Vathi sometimes comforts her by making clicking sounds.
-When not in danger, Mirris is affectionate and nurturing toward both [[Rokke\|Rokke]] and Dusk.
+Mirris es la única aviar de Vathi y ambas están vinculadas; Vathi se sorprende al saber que un humano puede vincular a varios aviares.[2][1] Al igual que Kokerlii, el «talento» aviar de Mirris es la capacidad de ocultar la actividad mental en su entorno inmediato.[1] Esta habilidad permite a Vathi eludir a los numerosos depredadores de Patji que cazan percibiendo los pensamientos.[1] Es probable que Mirris también pueda ocultar el uso de algunas formas de [[Investidura]].[3] Sus alas no están cortadas.[1]
 
-## Attributes and Abilities
-For more information, see [[Aviar\|Aviar]].
-Mirris has a [[Nahel bond\|Nahel bond]] with Vathi and through it bestows on her the "talent" of concealing mental activity in her immediate vicinity; streamers being one of five breeds of Aviar to provide such an ability. It is likely that Mirris would also be able to conceal the use of some forms of [[Investiture\|Investiture]].
+## Historia
 
-## History
-  Vathi and Dusk take an injured Mirris into the trapper's safecamp
-While working as a clerk for the [[Northern Interests Trading Company\|Northern Interests Trading Company]], Vathi brought Mirris on an expedition to Patji. The two joined a scout team searching for a site to place a fortress, but despite Mirris' presence, a [[Deepwalker\|deepwalker]] destroyed the rest of the team. Vathi subsequently decided that she must find a [[Trapper\|trapper]] to have any chance of survival and she and Mirris headed into the jungle.
-Mirris was injured when she and Vathi fell after a "monster" attacked them and Vathi ended up caught in a [[Jellywire\|jellywire]] net outside of Dusk's [[Safecamp\|safecamp]]. Dusk later found them and was pleased to note that Vathi had applied some first aid to Mirris. However, Dusk believed that Mirris's wing was broken and brought the pair into his safecamp where he cleaned Mirris's wound, wrapped her wings to prevent flight, and placed her with his other Aviar to calm her down. Because of her injury, Mirris remained in the safecamp while Dusk and Vathi left to investigate the Company's activities.
-Five years later, Mirris accompanied Vathi to a number of important meetings discussing the [[Ones Above\|Ones Above]] and the future of the [[Eelakin\|Eelakin]] people. She also traveled with Vathi back to Patji and through [[Patji's Eye\|Patji's Eye]], an experience the Aviar disliked, to see off Dusk before his journey. Mirris was also present when Vathi returned to Patji when Dusk returned.
-
-
-
-https://coppermind.net/wiki/Mirris
+Vathi trabajaba para la [[Compañía Comercial Intereses Norteños]] y llevó a Mirris con ella en una expedición a Patji.[1] Las dos se unieron a un equipo de exploradores que buscaba un lugar para colocar una fortaleza, pero a pesar de la presencia de Mirris, un [[Recorrefondos\|recorrefondos]] destruyó al resto del equipo. Posteriormente, Vathi decidió que debía encontrar a un [[Trampero\|trampero]] para tener alguna posibilidad de sobrevivir y ella y Mirris se adentraron en la jungla. Mirris resultó herida cuando ella y Vathi cayeron después de que un «monstruo» las atacara; Vathi acabó atrapada en una red de [[Enredadera gelatinosa\|enredaderas gelatinosas]]. Ocaso las encontró y se alegró al comprobar que Vathi sabía aplicar algunos primeros auxilios a Mirris. Sin embargo, creyó que tenía el ala rota y se llevó a la pareja a su campamento franco, donde limpió la herida de Mirris, le envolvió las alas para evitar que volara y la colocó con sus otros aviares para calmarla. Debido a su herida, Mirris permaneció en el campamento franco cuando Ocaso y Vathi se marcharon para investigar las actividades de la Compañía.[1]

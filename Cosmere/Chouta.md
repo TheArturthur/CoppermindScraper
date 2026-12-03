@@ -1,46 +1,34 @@
-|**Chouta**|
+---
+url: "https://es.coppermind.net/wiki/Chouta"
+---
+|**Chouta **||
 |-|-|
-||
-|**Ingredients**|Flatbread, meat, sauce|
-|**Type**|Street food|
-|**Origin**|[[Herdaz\|Herdaz]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Chouta.jpg]]||
+|**Ingredientes **|Pan plano, carne, salsa|
+|**Tipo **|Comida callejera|
+|**Origen **|[[Herdaz]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->**Lopen**: "*Chouta.**"***Kaladin**: "*Chowder?**"***Lopen**: "*Cha-ou-ta. Herdazian food, gon. Good stuff. You can have a bite, if you want.**"*
-\-Lopen: "Chouta.
-"
-Kaladin: "Chowder?
-"
-Lopen: "Cha-ou-ta. Herdazian food, gon. Good stuff. You can have a bite, if you want.
-"
+>**Lopen**: "*Chouta.* *" * **Kaladin**: "*¿Chota?* *" * **Lopen**: "*Cho-u-ta. Comida herdaziana, gon. Está buena. Puedes darle un mordisco, si quieres.* *"*
 
+La **chouta** es una comida callejera originaria de [[Herdaz]] en [[Roshar]], pero que también ha ganado popularidad fuera de este mundo, al menos en [[Scadrial]]. Consiste en un pan plano frito abierto por arriba que envuelve carne frita y salsa.[2][3] Se puede llevar en una mano y comer mientras se hacen otras cosas.[1]
 
-**Chouta** is a street food that is originally from [[Herdaz\|Herdaz]] on [[Roshar\|Roshar]] but has also gained popularity off-world, at least on [[Scadrial\|Scadrial]]. It consists of fried flatbread wrapped tightly around fried meat and sauce, open on one end. It can be carried in one hand and eaten while doing other things.
+## Ingredientes
 
-## Contents
+El pan plano que se utiliza en la chouta es muy grueso.[1] La carne utilizada en los campos de guerra suele ser [[Flangria\|flangria]], que se mezcla con [[Lavis\|lavis]] molido, se forma en pequeñas bolas, se reboza y se fríe.[2] A continuación, las albóndigas se introducen en el pan frito y se cubren con una generosa cantidad de salsa oscura.[1][2] Los puestos de chouta del campamento de guerra de [[Dalinar]] también venden una variedad rellena de garras de [[Cremlino\|cremlino]] fritas en lugar de albóndigas,[2] y puede haber otras variaciones.[4] La chouta es sabrosa, pero no picante.[5]
 
-1 Ingredients. [[#Ingredients]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+## Historia
 
+[[Lopen]] presentó al [[Puente Cuatro]] la chouta en los campos de guerra. Al principio [[Kaladin]] pensó que era asquerosa,[1], pero [[Sigzil]] y [[Roca]] la probaron y les gustó.[2] Al final, Kaladin se dio por vencido y compró chouta a un vendedor ambulante; se sintió molesto al descubrir que en realidad le gustaba.[6] La afición a la chouta se extendió por el Puente Cuatro, y [[Teft]], [[Cikatriz]], [[Leyten]] y [[Drehy]] fueron vistos más tarde comiéndola.[5][7]
 
-## Ingredients
-The flatbread used in chouta is very thick. The meat often used in the warcamps is [[Flangria\|flangria]], which is mixed with ground [[Lavis\|lavis]], formed into small balls, battered, and fried. The meatballs are then stuffed into the fried bread and covered with a generous amount of dark gravy. The chouta stands in [[Dalinar\|Dalinar's]] warcamp also sell a variety that is stuffed with fried [[Cremling\|cremling]] claws instead of meatballs, and there may be other variations. Chouta is flavorful, but not spicy.
+>“*De las murallas que rodean las mesetas. Hacen que parezcan un puñado de rollos de chouta. Ya sabes, abiertos por arriba. Rellenos de carne.*”
+>\- Rojo[3]
 
-## History
-  The glyph for chouta
-[[Lopen\|Lopen]] introduced [[Bridge Four\|Bridge Four]] to chouta in the warcamps. [[Kaladin\|Kaladin]] initially thought it looked disgusting, but [[Sigzil\|Sigzil]] and [[Rock\|Rock]] tried it and enjoyed it. Kaladin eventually broke down and bought some chouta from a street vendor; he was annoyed to discover that he actually liked it. The love of chouta spread throughout Bridge Four, and [[Teft\|Teft]], [[Skar\|Skar]], [[Leyten\|Leyten]], and [[Drehy\|Drehy]] were all later seen eating it.
+La chouta se vendía en una taberna de [[Kholinar]] visitada por [[Hoid]] y [[Shallan]].[8] También se comía habitualmente en [[Urithiru]].[9] [[Rojo (Roshar)\|Rojo]] comparaba las mesetas de [[Narak]] con chouta después de que construyeran murallas a su alrededor, aunque otros miembros de [[La Corte Inadvertida\|la Corte Inadvertida]] estaban en desacuerdo con esta comparación.[3] A [[Lift]] le gustaba comer chouta; mientras tenía la apariencia de [[Navani Kholin]] durante la estancia de Navani en el [[Reino Espiritual]], Lopen la vio y pensó que resultaba sospechoso que Navani estuviera comiendo chouta.[10] Durante la [[Batalla de Azimir\|batalla de Azimir]], la [[Kaminah\|ayudante de campo]] de [[Adolin]] le preparó varios rollos de chouta para que pudiera comer mientras pasaba tiempo con [[Yanagawn]]. Adolin le ofreció uno de los rollos a [[Gezamal Kushkam]], pero los guardias de Yanagawn tenían prohibido comer durante el servicio.[11]
 
->“*The walls around these plateaus. Makes them look like a bunch of chouta rolls. You know, open at the top? Stuffed with meat.*”
-\-Red[3]
+En 348 [[Catacendro\|PC]], la chouta era fácil de conseguir en el norte de [[Scadrial]]; [[Wayne]] consiguió una chouta muy grasienta en un puesto de comida de [[Bilming]] mientras él, [[Wax]] y [[Marasi]] estaban investigando a [[Maraga]]. Wax pensó que tenía un aspecto asqueroso, pero Wayne argumentó que ese era el aspecto que debía tener la comida callejera.[12]
 
-Chouta was sold at a tavern in [[Kholinar\|Kholinar]] visited by [[Hoid\|Hoid]] and [[Shallan\|Shallan]]. It was also commonly eaten in [[Urithiru\|Urithiru]]. [[Red (Roshar)\|Red]] compared the plateaus of [[Narak\|Narak]] to chouta after they had walls built around them, though other members of the [[Unseen Court\|Unseen Court]] disagreed with the comparison. [[Lift\|Lift]] enjoyed eating chouta; while she was in the guise of [[Navani Kholin\|Navani Kholin]] during Navani's stint in the [[Spiritual Realm\|Spiritual Realm]], Lopen saw her and thought it was suspicious that Navani would be eating it. During the [[Battle of Azimir\|Battle of Azimir]], [[Adolin\|Adolin's]] [[Kaminah\|aide-de-camp]] prepared him several chouta wraps so he could eat while he spent time with [[Yanagawn\|Yanagawn]]. Adolin offered one of the wraps to [[Gezamal Kushkam\|Gezamal Kushkam]], but Yanagawn's guards were prohibited from eating on the job.
-By 348 [[Catacendre\|PC]], chouta was readily available in northern [[Scadrial\|Scadrial]]; [[Wayne\|Wayne]] got some very greasy chouta at a food stand in [[Bilming\|Bilming]] while he, [[Wax\|Wax]], and [[Marasi\|Marasi]] were investigating [[Maraga\|Maraga]]. Wax thought it looked disgusting, but Wayne argued that that was how street food should look.
+## Curiosidades
 
-## Trivia
-[[Brandon Sanderson\|Brandon Sanderson]] has noted that chouta are not inspired by burritos and are closer to "deep-fried meatballs in a ". Brandon is fascinated by the rapid development of portable street food during the industrial revolution, and devised chouta to reflect this concept.
-
-
-https://coppermind.net/wiki/Chouta
+- [[Brandon Sanderson]] ha señalado que la chouta no está inspirada en los burritos y que se parece más a "albóndigas fritas en una sopaipilla".[13][14] A Brandon le fascina el rápido desarrollo de la comida callejera para llevar durante la revolución industrial, e ideó la chouta para reflejar este concepto.[13]

@@ -1,15 +1,15 @@
-|**Hamel**|
+---
+url: "https://es.coppermind.net/wiki/Hamel"
+---
+|**Hamel **||
 |-|-|
-|**Died**|Ishi 1172|
-|**Profession**|Member of Kaladin's squad in Amaram's army|
-|**Groups**|Amaram's army, [[Kaladin's squad\|Kaladin's squad]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Ishi 1172[1]|
+|**Oficio **|Miembro del escuadrón de Kaladin en el ejército de Amaram|
+|**Grupo **|Ejército de Amaram, [[Escuadrón de Kaladin]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Hamel** is a darkeyed soldier in [[Kaladin\|Kaladin's]] squad in Highmarshal [[Meridas Amaram\|Meridas Amaram's]] army on [[Roshar\|Roshar]].
-In 1172, Hamel fought in the battle where a full [[Shardbearer\|Shardbearer]], [[Helaran Davar\|Helaran Davar]], made an attempt to kill Amaram. Hamel joined Kaladin in his charge on the Shardbearer. Hamel was killed by Helaran's Shardblade, along with [[Toorim\|Toorim]], [[Acis\|Acis]], [[Raksha\|Raksha]], [[Navar\|Navar]] and eleven other members of Kaladin's squad.
+**Hamel** es un soldado ojos  oscuros en el pescuadrón de [[Kaladin\|Kaladinen]] el ejército del alto mariscal [[Meridas Amaram]], en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Hamel
+En 1172, Hamel luchó en la batalla sonde un [[Portador de esquirlada\|portador de esquirlada]] completa, [[Helaran Davar]], intentó matar a Amaram.[1] Hamel se unió a Kaladin en su carga contra el portador de esquirlada. Hamel fue asesinado por la hoja esquirlada de Helaran, junto con [[Toorim]], [[Acis]], [[Raksha]], [[Navar]] y otros once miembros del escuadrón de Kaladin.

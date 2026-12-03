@@ -1,17 +1,15 @@
-|**Tesuaka Tatomi**|
+---
+url: "https://es.coppermind.net/wiki/Tesuaka_Tatomi"
+---
+|**Tesuaka Tatomi **||
 |-|-|
-|**Profession**|Painter|
-|**Groups**|[[Nightmare Division\|Nightmare Division]], [[Dreamwatch\|Dreamwatch]]|
-|**Nationality**|[[Nagadan\|Nagadan]]|
-|**Homeworld**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Yumi and the Nightmare Painter\|Yumi and the Nightmare Painter]]*|
+|**Oficio **|Pintor|
+|**Grupo **|[[División de pesadillas]]🐱︎, [[Guardia del Sueño]]🐱︎|
+|**Nacionalidad **|[[De Nagadan\|de Nagadan]]|
+|**Mundo natal **|[[Komashi]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Yumi y el pintor de pesadillas]]*|
 
-**Tesuaka Tatomi** is a full [[Dreamwatch\|Dreamwatch]] member from [[Nagadan\|Nagadan]], and the daughter of a senator. As a central soldier in the Dreamwatch, Tesuaka leads a team of other painters, which includes [[Hikiri\|Hikiri]].
+**Tesuaka Tatomi** es una miembro de pleno derecho de la [[Guardia del Sueño]] de [[Nagadan]] e hija de un senador.[1] Como soldado central de la Guardia del Sueño, Tesuaka lidera un equipo de pintores en el que se incluye a [[Hikiri]].[1]
 
-## History
-Tesuaka's team was summoned to [[Kilahito\|Kilahito]] from [[Jito\|Jito]] after [[Tojin\|Tojin]] reported a stable [[Nightmare\|nightmare]] previously encountered by [[Nikaro\|Nikaro]]. After their arrival, Nikaro attempted to warn them of an incoming army of stable nightmares, and Tesuaka mistook his knock at the door to be a delivery of ordered barbecue. Tesuaka was initially dismissive of Nikaro, but after the painter's continued insistence she paused her game of ping pong to cajole him with praises that he could one day join the Dreamwatch. Tesuaka was forced to seek alternative employment after the Dreamwatch disbanded following the [[Battle of Kilahito\|Battle of Kilahito]].
-
-
-
-https://coppermind.net/wiki/Tesuaka_Tatomi
+El equipo de Tesuaka fue convocado a [[Kilahito]] desde [[Jito]] después de que [[Tojin]] informase de una [[Pesadilla\|pesadilla]] estable encontrada previamente por [[Nikaro]].[2] Tras su llegada, Nikaro intentó advertirles de la llegada de un ejército de pesadillas estables y Tesuaka confundió su llamada a la puerta con una entrega de un pedido de barbacoa. Al principio, Tesuaka se mostró reacia con Nikaro, pero tras la continua insistencia del pintor, hizo una pausa en su partida de ping pong para engatusarle con elogios y decirle que algún día podría unirse a la Guardia del Sueño.[1] Tesuaka se vio obligada a buscar otro empleo tras la disolución de la Guardia del Sueño después de la [[Batalla de Kilahito]].[3]

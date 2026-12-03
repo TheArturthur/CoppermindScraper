@@ -1,15 +1,15 @@
-|**Tenrao**|
+---
+url: "https://es.coppermind.net/wiki/Tenrao"
+---
+|**Tenrao **||
 |-|-|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Capacidades **|[[Elantrino]]|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Tenrao** is an [[Elantrian\|Elantrian]] in [[New Elantris\|New Elantris]] on [[Sel\|Sel]].
-He reports to [[Raoden\|Raoden]] the arrival of [[Sarene\|Sarene]] when she appears to have been converted into an Elantrian.
+**Tenrao** es un [[Elantrino\|elantrino]] en [[Nueva Elantris]] en [[Sel]].[1]
 
-
-
-https://coppermind.net/wiki/Tenrao
+Informa a [[Raoden]] de la llegada de [[Sarene]] cuando parece haberse convertido en elantrina.

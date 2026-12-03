@@ -1,15 +1,14 @@
-|**Stoff**|
+---
+url: "https://es.coppermind.net/wiki/Stoff"
+---
+|**Stoff **||
 |-|-|
-|**Titles**|Vice Admiral |
-|**Groups**|[[DDF\|DDF]]|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Sunreach\|Sunreach]]*|
+|**Títulos **|Vicealmirante (antiguamente)[1]|
+|**Grupo **|[[FDD]]|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Evershore (novella)\|Evershore]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Perpetua]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-Vice Admiral **Stoff** is an officer in the [[Defiant Defense Force\|Defiant Defense Force]].
-
-
-
-https://coppermind.net/wiki/Stoff
+El vicealmirante **Stoff** es un oficial de la [[Fuerza de Defensa Desafiante]].[2]

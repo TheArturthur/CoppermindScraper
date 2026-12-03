@@ -1,19 +1,18 @@
-|**Braches**|
+---
+url: "https://es.coppermind.net/wiki/Braches"
+---
+|**Braches **||
 |-|-|
-|**Died**|c. 0 [[Final Empire\|FE]]|
-|**Era**|[[Classical Scadrial\|Classical Scadrial]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Fallecido **|c. 0 [[Imperio Final\|IF]]|
+|**Era **|[[Scadrial clásico]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*It is so cold. When this is ﬁnished, I think I should like to live where it is warm all year. Braches has told of such places, islands to the south where great mountains create ﬁre.*”
-\-Alendi's logbook[1]
+>“*Hace mucho frío. Cuando esto termine, creo que debería irme a vivir a un sitio donde haga calor todo el año. Braches me ha hablado de esos sitios, islas al sur donde las grandes montañas crean fuego. *”
+>\- Diario de Alendi[1]
 
+**Braches** es un hombre que vivió en [[Scadrial]] durante la [[Scadrial clásico\|era clásica]].[1]
 
-**Braches** is a man who lives on [[Scadrial\|Scadrial]] during the [[Classical Scadrial\|classical era]].
-Braches knew [[Alendi\|Alendi]], the presumed [[Hero of Ages\|Hero of Ages]], and told him tales of islands in the south of Scadrial that have volcanoes. He was known for his inquisitive nature, and once promised Alendi that he would investigate the [[Feruchemy\|Feruchemical]] powers of [[Rashek\|Rashek]] and the rest of the [[Terris\|Terris]] packmen who accompanied Alendi to the [[Well of Ascension\|Well of Ascension]].
-Rashek and the packmen likely killed him when they killed Alendi.
+Branches conocía a [[Alendi]], el supuesto [[Héroe de las Eras]], y le contaba historias de islas con volcanes al sur de Scadrial.[1] Era conocido por su naturaleza inquisitiva, y en una ocasión prometió a Alendi que investigaría los poderes [[Feruquimia\|feruquímicos]] de [[Rashek]] y del resto de porteadores [[Terrisano\|terrisanos]] que los acompañaban al [[Pozo de la Ascensión]].[2]
 
-
-
-https://coppermind.net/wiki/Braches
+Es probable que Rashek y los portadores mataran a Branches cuando mataron a Alendi.

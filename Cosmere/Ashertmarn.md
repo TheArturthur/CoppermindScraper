@@ -1,51 +1,40 @@
-|**Ashertmarn**|
+---
+url: "https://es.coppermind.net/wiki/Ashertmarn"
+---
+|**Ashertmarn **||
 |-|-|
-||
-|**Abilities**|[[Splinter\|Splinter]] of [[Odium\|Odium]]|
-|**Titles**|Heart of the Revel|
-|**Groups**|[[Unmade\|Unmade]]|
-|**Species**|[[Spren\|Spren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Aesudan_and_Ashertmarn.jpg]]||
+|**Capacidades **|[[Astilla]] de [[Odium]]|
+|**Títulos **|Corazón del Festejo|
+|**Grupo **|[[Deshechos]]🐱︎|
+|**Especie **|[[Spren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“*Ashertmarn, the Heart of the Revel, is the final of the three great Mindless Unmade. His gift to men is not prophecy or battle focus, but a lust for indulgence.*”
-\-From Hessi's Mythica, page 224[1]
+>“*Ashertmarn, el Corazón del Festejo, es el último de los tres grandes Deshechos sin mente. Su don a la humanidad no es la profecía ni la concentración en la batalla, sino un anhelo de gratificación. *”
+>\- De Mítica de Hessi, página 203.[1]
 
+**Ashertmarn**, el **Corazón del Festejo**, es un [[Deshecho]] sin mente en Roshar.[2] Durante la [[Verdadera Desolación]], reside en Kholinar y su influencia es [[Aesudan]] mina el gobierno [[Alezi\|alezi]] en la ciudad y la deja abierta al dominio [[Cantor\|cantor]] durante en [[Asedio a Kholinar]].[3]
 
-**Ashertmarn**, the **Heart of the Revel**, is a mindless [[Unmade\|Unmade]] on [[Roshar\|Roshar]]. During the [[True Desolation\|True Desolation]], his residence in [[Kholinar\|Kholinar]] and his influence on [[Aesudan\|Aesudan]] undermine the [[Alethi\|Alethi]] rule in the city and leave it open to [[Singer\|singer]] domination during the [[Siege of Kholinar\|Siege of Kholinar]].
+## Apariencia y personalidad
 
-## Contents
+Ashertmarn tiene forma de un gran corazón negro e inhumano que late con un ritmo irregular. Del corazón brotan gruesas venas negras, que se funden en el suelo cercano.[4]  Ashertmarn es descrito como carente de mente.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+Conduce a la gente a entregarse al exceso, hablando con las personas de la zona para instarlos a que abandonen sus vidas y responsabilidades. Cuanto más cerca te encuentres a él, más difícil es resistir la tentadora solicitud de Ashertmarn.[4] Unos pocos juerguistas excepcionales se entregan tan completamente al Deshecho que se convierten en conductos de su poder cada vez que él está cerca, lo que empuja a otros a unirse al libertinaje.[5]
 
-## Appearance and Personality
-For more images, see [[Ashertmarn/Gallery\|/Gallery]].
-Ashertmarn takes the form of a giant, black, inhuman heart that beats to an irregular rhythm. Thick black veins sprout from the heart, melding with the ground nearby.
-In the Cognitive Realm, Ashertmarn is massive in size, and has long black claws.
-Ashertmarn is described as mindless.
+## Historia
 
-## Attributes and Abilities
->“*Give it all to me. Give me your passion, your hunger, your longing, your loss. Surrender it. You are what you feel.*”
-\-Ashertmarn[3]
+![[attachments/250px-Ashertmarn_by_Eccos.jpg|Enfrentamiento con <<Shallan\|Veil>> en <<Kholinar\|Kholinar>>]] 
 
+Ashertmarn despierta o llega a [[Kholinar]] tras la primera pasada de la [[Tormenta eterna\|tormenta eterna]] a la ciudad.[6][7]
 
-Ashertmarn leads people to indulge in excess. He speaks to the people in his area, urging them to abandon their lives and responsibilities. The closer one is to him, the harder it is to resist Ashertmarn's tempting plea. A few rare revelers give themselves over so utterly to the Unmade that they become conduits of his power whenever he’s near, compelling others to join the debauchery.
-Those who spend time around him, even if resisting his influence, lose their sense of time. Areas that Ashertmarn inhabits have shadows cast over them, even on bright days.
+Durante la misión de auxilio a [[Kholinar]], [[Shallan Davar]] descubrió la presencia de dos [[Deshecho\|Deshechos]], incluyendo a Ashertmarn.[8] Para investigar los festejos, Shallan se ganó cierta reputación al entregar comida a los pobres. Una vez que se oyó hablar de ella, llevó una gran ofrenda de comida al festejo, siendo aceptada en la [[Puerta Jurada]], la ubicación de Ashertmarn.[4] La Puerta estaba dividida en tres secciones. En la más externa, la gente se deleitaba con la abundancia de deliciosas comidas, saciando su hambre de juerga sin pensar en nada. En el siguiente anillo interior, los ocupantes se arrastraban de un lugar a otro, demasiado centrados en el exceso como para mantenerse de pie. La comida aquí se encontraba podrida y con moho, infestada de [[Putrispren\|putrispren]]. En el anillo central se encontraba el propio Deshecho, cubriendo completamente el edificio de control de la Puerta Jurada. Shallan no habría podido salir de la fiesta de no ser por la interrupción de [[Sja-anat]], quien se apareció a Shallan, rompiendo su concentración en el corazón negro.[4]
 
-## History
-  Facing off with <<Shallan\|Veil>> in <<Kholinar\|Kholinar>>
-Ashertmarn awakened/arrived in [[Kholinar\|Kholinar]] when the [[Everstorm\|Everstorm]] first passed over the city.
-During the mission to aid Kholinar, [[Shallan Davar\|Shallan Davar]] discovered the presence of two [[Unmade\|Unmade]], including Ashertmarn. In order to investigate the revel, Shallan created a reputation by delivering food to the poor. Once she had been heard of, she took a large offering of food to the revel and was accepted onto the [[Oathgate\|Oathgate]], Ashertmarn's location. The Oathgate was divided into three sections. In the outer section, the people delighted in an abundance of delicious foods, mindlessly sating their hunger for the revel. In the next ring inward, the occupants crawled from place to place, too focused on the excess to even stand. The food there was rotten and moldy, infested with [[Decayspren\|decayspren]]. In the center ring was the Unmade himself, completely covering the Oathgate's control building. Shallan would not have been able to extract herself from the revel if not for the interruption of [[Sja-anat\|Sja-anat]], who appeared to Shallan, breaking her focus on the black heart.
-Later, when Shallan had to clear the Oathgate platform as an escape route for the people of Kholinar, she tried to banish it the same way she did with [[Re-Shephir\|Re-Shephir]]. After trying to convince Shallan to indulge mindlessly, Ashertmarn retreated for reasons unknown. It's possible he did so so that the Oathgate, whose spren had been corrupted by Sja-anat, could kill Shallan, [[Kaladin\|Kaladin]], [[Adolin\|Adolin]], and [[Azure\|Azure]].
+Más tarde, cuando Shallan tuvo que despejar la plataforma de la Puerta Jurada como ruta de escape para la gente de Kholinar, trató de hacer que se desvaneciera, tal y como hizo con [[Re-Shephir]]. Tras intentar convencer a Shallan para que se satisfaga sin pensar en nada, Ashertmarn se retira por motivos desconocidos.[3] Es posible que lo hiciera para que la Puerta Jurada, cuyo spren había sido corrompido por Sja-anat, pudiera matar a Shallan, [[Kaladin]], [[Adolin]] y [[Celeste]].
 
-## Trivia
-The names of all [[Unmade\|Unmade]] are derived from real-life mythology; however, in Ashertmarn's case, the original source is unclear. It could be derived from West Semitic sea goddess .
+## Curiosidades
 
-
-https://coppermind.net/wiki/Ashertmarn
+- Los nombres de todos los [[Deshecho\|Deshechos]] derivan de nombres mitológicos reales, sin embargo, en el caso de Ashertmarn, la fuente original no está clara. Podría venir de la diosa semítica del mar Asherah.[9]

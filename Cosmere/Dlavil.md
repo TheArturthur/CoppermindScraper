@@ -1,23 +1,26 @@
-|**Dlavil**|
+---
+url: "https://es.coppermind.net/wiki/Dlavil"
+---
+|**Dlavil **||
 |-|-|
-|**Siblings**|[[Iyatil\|Iyatil]]|
-|**Abilities**|[[Worldhopper\|Worldhopper]]|
-|**Groups**|[[Ghostbloods\|Ghostbloods]]|
-|**Ethnicity**|[[Southern Scadrian\|Southern Scadrian]]|
-|**Homeworld**|[[Silverlight\|Silverlight]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Hermanos **|[[Iyatil]]|
+|**Capacidades **|[[Saltamundos]]|
+|**Grupo **|[[Los Sangre Espectral]]🐱︎|
+|**Etnia **|[[De Scadrial del sur\|de Scadrial del sur]]|
+|**Mundo natal **|[[Luzdeplata]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-**Dlavil** is a member of the [[Ghostbloods\|Ghostbloods]], working on [[Scadrial\|Scadrial]] in the city of [[Elendel\|Elendel]]. He is from [[Silverlight\|Silverlight]], but is of [[Southern Scadrian\|Southern Scadrian]] descent. He wears an intricate and fierce-looking Southern Scadrian mask, which he never takes off. It has grown in to the point where it's nearly a part of his skin. He is a brother to [[Iyatil\|Iyatil]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## History
-Dlavil was stationed in [[Elendel\|Elendel]], and likely helped with the city's evacuation when it was threatened by [[Autonomy\|Autonomy's]] agents, per [[Kelsier\|Kelsier's]] orders. Ten hours after the [[Set\|Set's]] bomb detonated, Dlavil was inside the Ghostbloods' Elendel safehouse with Kelsier and several other Ghostbloods. When [[Marasi Colms\|Marasi Colms]] refused Kelsier's offer to join their ranks, Dlavil advocated for silencing her. He argued that she knew too much to be left to her own devices, but [[TwinSoul\|TwinSoul]] and Kelsier disagreed. Kelsier ordered Dlavil to not act against Marasi or anyone else in Elendel without his order.
+**Dlavil** es un miembro de los [[Sangre Espectral]] que trabaja en [[Scadrial]], en la ciudad de [[Elendel]]. Es natal de [[Luzdeplata]], aunque su ascendencia es de [[Scadriano del sur\|Scadrial del Sur]]. Lleva puesta una máscara con un diseño intrincado y feroz que nunca se quita. Ha crecido hasta el punto de que ya es casi parte de su piel. Es hermano de [[Iyatil]].[1]
 
->“*She knows our secrets. She knows this base. She saw what you and Moonlight can do. She glimpsed the maps, the powers, the knowledge. She is dangerous to us now.*”
-\-Dlavil to TwinSoul[1]
+## Historia
 
+Dlavil estaba en [[Elendel]] en el momento en que ésta estaba siendo amenazada por los agentes de [[Autonomía]] y probablemente ayudó a evacuar la ciudad por orden de [[Kelsier]][2]. Diez horas después de que la bomba del [[El Grupo\|Grupo]] detonara, Dlavil se encontraba en la casa franca de los Sangre Espectral en Elendel, junto a Kelsier y otros miembos del grupo. Cuando [[Marasi Colms]] rechazó la oferta de Kelsier de unirse a sus filas, Dlavil se mostró partidario de silenciarla. Según él, Marasi sabía demasiado como para dejarla marchar por su cuenta, pero [[AlmaDoble]] y Kelsier no estaban de acuerdo. Kelsier ordenó a Dlavil no actuar contra Marasi ni contra nadie en Elendel si no era por orden suya.[1]
 
-
-https://coppermind.net/wiki/Dlavil
+>“*Conoce nuestros secretos. Conoce esta base. Ha visto lo que podéis hacer Luzdeluna y tú. Ha vislumbrado los mapas, los poderes, el conocimiento. Ahora es un peligro para nosotros.*”
+>\- Dlavil a AlmaDoble[1]

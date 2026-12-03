@@ -1,32 +1,33 @@
-|**Grund**|
+---
+url: "https://es.coppermind.net/wiki/Grund"
+---
+|**Grund **||
 |-|-|
-|**Died**|Killed by the [[Grips\|Grips]], Nanaches 1174|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|Asesinado por los [[Agarrones]], Nanaches 1174[1]|
+|**Residencia **|[[Kholinar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-For ’s mentor and the abbot of the [[Monastery of the Final Word\|Monastery of the Final Word]], see [[Brother Grund\|Brother Grund]].
->“*As she curled up on the floor, Grund’s death seemed a shadow of everything else, of her good intentions turned arrogant.*”
-\-Shallan[2]
+>“*Allí, hecha un ovillo en el suelo, la muerte de Grund se le antojó una sombra de todo lo demás, de sus buenas intenciones convertidas en arrogancia. *”
+>\- Shallan[2]
 
+**Grund** es un granuja en [[Kholinar]], en [[Roshar]], durante la [[Verdadera Desolación]].[3]
 
-**Grund** is an urchin in [[Kholinar\|Kholinar]] on [[Roshar\|Roshar]] during the [[True Desolation\|True Desolation]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Grund has [[Darkeyes\|dark]] green eyes and a malformed hand. He is typically grimy and is generally accepting of his station in life. He occupies himself by drawing or doing small jobs like recovering hogshide from old shoes.
+Grund tiene ojos verdes [[Ojos oscuros\|oscuros]] y una mano deforme.[4][5] Normalmente está mugriento y generalmente acepta su posición en la vida.[4][3] Se entretiene dibujando o haciendo pequeños trabajos, como recuperar cuero de cerdo de zapatos viejos.[3][5]
 
-## History
-During the [[Siege of Kholinar\|Siege of Kholinar]], Grund lived with [[Ma\|Ma]] and [[Seland\|Seland]] in an abandoned shop in [[Ringington market\|Ringington market]] that had been damaged by the [[Everstorm\|Everstorm]]. He hung around the [[Secure Keeps\|Secure Keeps]], where [[Velalant\|Velalant]] was giving away grain mostly to households of [[Lighteyes\|lighteyes]], and attracted the attention of [[Shallan Davar\|Shallan Davar]], who was there with [[Elhokar Kholin\|Elhokar Kholin]] as part of his task force to recover the city. Shallan bribed Grund with one of her meat sticks to tell her about the food distribution, but he fled after receiving a second stick. She returned to the market many times after that and met with Grund to get information. Unfortunately, Shallan's attention attracted the attention of the [[Grips\|Grips]] as well, a local gang that took the food from Grund and beat him if he tried to hold back. They instructed Grund to wait around for Shallan and came to collect when she left. While he was initially excited to see Shallan every time she showed up, he became more and more jaded and reserved.
-Wanting to attract the attention of the [[Cult of Moments\|Cult of Moments]] by giving away food, Shallan asked Grund for a list of people who were poor and needing food but unable to collect from Velalant's distributions. At his word, she began bringing food to people such as [[Muri\|Muri]], [[Jom\|Jom]], and others. She also asked Grund to look for a copy of [[Hessi\|Hessi's]] *[[Mythica\|Mythica]]*, and he eventually found one for her with the help of the Grips. Eventually the situation between Grund and the Grips became so dangerous that Ma and Seland moved out, leaving Grund alone in the old shop; he lied about their motivation to Shallan, saying that they had left because they thought the condition of the building was getting too dangerous.
+## Historia
 
->“*My **life** was waiting for you. If I wasn't here when you came, or if I tried to hide the food, they beat me.*”
-\-Grund to Shallan[1]
+Durante el [[Asedio a Kholinar]], Grund vivió con [[Ma]] y [[Seland]] en una tienda abandonada del [[Mercado de Ringington\|mercado de Ringington]] que había sido dañada por la [[Tormenta eterna\|tormenta eterna]].[3][5] Merodeaba por los [[Ahorros seguros]], donde [[Velalant]] regalaba grano principalmente a los hogares de [[Ojos claros\|ojos claros]], y atrajo la atención de [[Shallan Davar]], que se encontraba allí con [[Elhokar Kholin]] como parte de su grupo para recuperar la ciudad. Shallan sobornó a Grund con uno de sus palos de carne para que le hablara del reparto de comida, pero éste huyó tras recibir un segundo palo.[4] Volvió al mercado muchas veces después de aquello y se reunió con Grund para obtener información.[3] Por desgracia, la atención de Shallan atrajo también la de los [[Agarrones]], una banda local que le quitaba la comida a Grund y lo golpeaba si intentaba resistirse. Le ordenaron a Grund que esperase a Shallan y vinieron a llevarsela cuando se marchó.[1] Aunque al principio le entusiasmaba ver a Shallan cada vez que aparecía, cada vez se mostraba más hastiado y reservado.[3][5]
 
-After Shallan's visit to the revel, she took some more food to Grund. Thinking she was the gang, he hid from her at first. He tried to cover up his unease, but Shallan noticed that he was unhappy to see her and seemed too eager to please. Promising that she would be back in a few days with another big haul, Shallan left him only to change her disguise and double back to listen outside the shop. In the meantime, the Grips came to confront Grund. Displeased with the meager amount of food that day, the gang started beating Grund. Shallan witnessed it and shouted at the men angrily; as they scrambled to get away, one of them struck Grund's head with a cudgel and broke his skull. He lived long enough to tell Shallan how much he and all of the other people she had 'blessed' with food handouts hated her because of the position they were in with the Grips. She immediately went to check on Muri, who was about to flee from the gang herself and confirmed Grund's story.
-Shallan was guilt-ridden by Grund's death. She huddled, overwhelmed, on the floor in Muri's hovel thinking about Grund and the many others she had failed until [[Wit\|Wit]] arrived and told her that the men in the market had formed a militia and forced the Grips to hand over the man who had murdered Grund.
+Deseosa de atraer la atención del [[Culto de los Momentos]] regalando alimentos, Shallan pidió a Grund una lista de personas pobres y necesitadas de comida que no podían conseguirla en los repartos de Velalant. En su palabra, empezó a llevar comida a gente como [[Muri]], [[Jom]] y otros.[3] También le pidió a Grund que buscara una copia de *[[Mítica]]* de [[Hessi]], y él acabó encontrándola con la ayuda de los Agarrones.[3][6][1] Finalmente, la situación entre Grund y los Agarrones se volvió tan peligrosa que Ma y Seland se marcharon, dejando a Grund solo en la vieja tienda; él mintió sobre su motivación a Shallan, diciendo que se habían marchado porque pensaban que el estado del edificio se estaba volviendo demasiado peligroso.[5]
 
+>“*Mi **vida** se convirtió en esperarte. Si no estaba aquí cuando venías, o si intentaba esconder la comida, me pegaban.*”
+>\- Grund a Shallan[1]
 
+Tras la visita de Shallan a la taberna, le llevó más comida a Grund. Pensando que era la banda, al principio se escondió de ella. Intentó disimular su malestar, pero Shallan se dio cuenta de que no se alegraba de verla y parecía demasiado ansioso por complacerla. Prometiendo que volvería en unos días con otro gran botín, Shallan lo dejó sólo para cambiar de disfraz y volver a escuchar fuera de la tienda. Mientras tanto, los Agarrones vinieron a enfrentarse a Grund. Disgustados por la escasa cantidad de comida de ese día, la banda empezó a golpear a Grund. Shallan lo presenció y gritó a los hombres con rabia; mientras se apresuraban a huir, uno de ellos golpeó la cabeza de Grund con un garrote y le rompió el cráneo. Vivió lo suficiente como para contarle a Shallan cuánto él y todas las demás personas a las que ella había "bendecido" con distribuciones de comida la odiaban debido a la posición en la que se encontraban con los Agarrones. Inmediatamente fue a ver a Muri, que estaba a punto de huir de la banda, y confirmó la historia de Grund.[1]
 
-https://coppermind.net/wiki/Grund
+Shallan se sentía culpable por la muerte de Grund. Se acurrucó, abrumada, en el suelo de la chavola de Muri pensando en Grund y en los muchos otros a los que había fallado hasta que [[Sagaz]] llegó y le dijo que los hombres del mercado habían formado una milicia y obligado a los Agarrones a entregar al hombre que había asesinado a Grund.[2]

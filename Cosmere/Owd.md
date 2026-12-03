@@ -1,12 +1,12 @@
-|**Owd**|
+---
+url: "https://es.coppermind.net/wiki/Owd"
+---
+|**Owd **||
 |-|-|
-|**Nation**|[[Azir\|Azir]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Azir]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Owd** is a town in eastern [[Azir\|Azir]] on [[Roshar\|Roshar]], located along the river that separates Azir and [[Emul\|Emul]].
-In the [[Cognitive Realm\|Cognitive Realm]], the river that flows by Owd is a peninsula, and Owd seems to be near [[Perpetual Sobriety\|Perpetual Sobriety]].
+**Owd** es una ciudad del este de [[Azir]], en [[Roshar]], situada a lo largo del río que separa Azir y [[Emul]].[1]
 
-
-
-https://coppermind.net/wiki/Owd
+En el [[Reino Cognitivo]], el río que fluye junto a Owd es una península y Owd parece estar cerca de [[Sobriedad Perpetua]].[2]

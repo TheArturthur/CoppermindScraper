@@ -1,30 +1,24 @@
-|**Tyden**|
+---
+url: "https://es.coppermind.net/wiki/Tyden"
+---
+|**Tyden **||
 |-|-|
-|**Spouse**|[[Carlee\|Carlee]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Cónyuge **|[[Carlee]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**Tyden** is a [[Noble\|nobleman]] in the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]].
+**Tyden** es un [[Noble\|noble]] del [[Imperio Final]], en [[Scadrial]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Relationships. [[#Relationships]] 
-4 Notes. [[#Notes]] 
+Tyden muestra un desprecio extremo hacia los [[Skaa\|skaa]], y [[Vin]] cree que probablemente los maltrataría o mataría sin remordimientos. No es muy inteligente y Vin cree que su sentido del humor encajaría mejor con la [[Banda de Camon\|banda de Camon]] que con la nobleza.[1]
 
+## Historia
 
-## Appearance and Personality
-Tyden exhibits extreme disdain for [[Skaa\|skaa]], and [[Vin\|Vin]] believes that he would likely abuse or kill them without remorse. He is not very clever, and Vin thinks his sense of humor would have fit in better with [[Camon's crew\|Camon's crew]] than it does with the nobility.
+Durante un baile en el [[Torreón Hasting]], fue parte de una conersación con Vin, [[Kliss]], [[Milen Davenpleu]], y otros nobles sobre los eventos recientes en [[Luthadel]]. Contribuyó poco, aparte de un chiste mal recibido sobre la muerte de [[Ardous Geffenry]]. Se molestó bastante cuando Kliss mencionó los robos por parte de skaa locales. Su esposa [[Carlee]] insinuó que su incompetencia lo llevó a ser estafado por una panda de ladrones, lo que podría explicar su extrema animadversión hacia ellos.[1]
 
-## History
-During a ball at [[Keep Hasting\|Keep Hasting]], he was part of a conversation with Vin, [[Kliss\|Kliss]], [[Milen Davenpleu\|Milen Davenpleu]], and other nobles about recent events in [[Luthadel\|Luthadel]]. He contributed little, other than a poorly-received joke about [[Ardous Geffenry\|Ardous Geffenry's]] death. He became quite upset when Kliss mentioned local skaa thieving activity. His wife [[Carlee\|Carlee]] implied that his incompetence led him to be scammed by a thieving crew, perhaps explaining his extreme anger towards them.
+## Relaciones
 
-## Relationships
-Carlee, who is relatively young, often publicly mocks him for his mistakes. He took part in a regular [[Shelldry\|shelldry]] group with Milen, [[Rene\|Rene]], and another noble.
-
-
-
-https://coppermind.net/wiki/Tyden
+Carlee, quien es relativamente joven, a menudo se burla públicamente de él por sus errores. Forma parte de un grupo que juega habitualmente al [[Juego de las conchas\|juego de las conchas]] en el que están Milen, [[Rene]], y otro noble.[1]

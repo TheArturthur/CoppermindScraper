@@ -1,11 +1,11 @@
-|**Dionia**|
+---
+url: "https://es.coppermind.net/wiki/Dionia"
+---
+|**Dionia **||
 |-|-|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Dionia** was the [[Arelon\|Aonic]] term for influenza. Its name is based off of [[/wiki/Aon#Dio]], which means cold.
-When Duke [[Telrii\|Telrii's]] daughter [[Shaor\|Soine]] was taken by the [[Shaod\|Shaod]], he claimed she had died of dionia, but there were rumors around the court about what had actually happened.
+**Dionia** era el término [[Arelon\|aónico]] para la gripe.[1] Su nombre se basa en el [[Aon\|aon Dio]], que significa frío.
 
-
-
-https://coppermind.net/wiki/Dionia
+Cuando la hija del duque [[Telrii]], [[Shaor\|Soine]], fue tomada por la Shaod, éste afirmó que había muerto de dionia, pero en la corte corrían rumores sobre lo que había ocurrido en realidad.[2]

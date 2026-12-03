@@ -1,34 +1,32 @@
-|**Tu Fallia**|
+---
+url: "https://es.coppermind.net/wiki/Tu_Fallia"
+---
+|**Tu Fallia **||
 |-|-|
-||
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Tu_Fallia.png]]||
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Tu Fallia** is a small nation in southern [[Roshar\|Roshar]].
+**Tu Fallia** es una pequeña nación en el sur de [[Roshar]].[1]
 
-## Contents
+## Geografía y ecología
 
-1 Geography and Ecology. [[#Geography and Ecology]] 
-2 History. [[#History]] 
-3 Politics. [[#Politics]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Limita con [[Gran Hexi]], [[Triax]], [[Emul]] y [[Tu Bayla]]. Se encuentra al borde del [[Mar de Tarat\|mar de Tarat]].[1]
 
+El [[Padre Tormenta]] muestra a [[Dalinar Kholin]] la zona alrededor de Tu Fallia y [[Triax]] en una visión. Dalinar tiene poca experiencia con Tu Fallia, y describe valles exuberantes con flora de grandes hojas verdes y lianas fuertemente anudadas; y fauna de piel correosa y largos tentáculos por brazos, capaz de apretujarse en estrechos huecos bajo la maleza para protegerse de las fuertes tormentas.[2]
 
-## Geography and Ecology
-It borders [[Greater Hexi\|Greater Hexi]], [[Triax\|Triax]], [[Emul\|Emul]], and [[Tu Bayla\|Tu Bayla]]. It is on the edge of the [[Tarat Sea\|Tarat Sea]].
-The [[Stormfather\|Stormfather]] shows [[Dalinar Kholin\|Dalinar Kholin]] the area around Tu Fallia and [[Triax\|Triax]] in a vision. Dalinar has little experience with Tu Fallia and describes lush valleys containing flora with large green leaves and tightly knotted vines; and fauna with leathery skin and long tentacles for arms that were able to squeeze into tight pockets under the underbrush to protect themselves from highstorms.
-It has an area of around 127,000 km, making it the smallest known nation on Roshar.
+Tiene una superficie de unos 127 000 km2,[3] convirtiéndola en la nación más pequeña conocida en Roshar.
 
-## History
-During the [[Silver Kingdoms\|Silver Kingdoms]] era, Tu Fallia was a part of [[Makabakam\|Makabakam]].
-[[Urithiru\|Urithiru]] has an underground system of caverns, and there is a stream that leads to an exit in the mountain foothills of Tu Fallia after several days' march. [[Re-Shephir\|Re-Shephir]] was suspected to have fled through this exit after her confrontation with [[Shallan Davar\|Shallan Davar]].
+## Historia
 
-## Politics
-[[Szeth\|Szeth]] considers Tu Fallia a nomadic backwater similar to [[Hexi\|Hexi]]. It is only nominally a "nation," and it lacks any form of organized government, even compared to the loose tribal coalition of [[Marat\|Marat]].
+Durante la época de los [[Reinos Plateados]], Tu Fallia formaba parte de [[Makabakam]].[4]
 
-## Trivia
-In comparison to real-world nations, it is somewhat larger than Eritrea.
+[[Urithiru]] tiene un sistema subterráneo de cavernas donde hay un arroyo que conduce a una salida en las laderas de las montañas de Tu Fallia tras varios días de marcha. Se sospecha que [[Re-Shephir]] huyó por esta salida tras su enfrentamiento con [[Shallan Davar]].[5]
 
+## Política
 
-https://coppermind.net/wiki/Tu_Fallia
+[[Szeth]] considera Tu Fallia un remanso nómada similar a [[Hexi]]. Es solo una «nación» de forma nominal ya que carece de cualquier forma de gobierno organizado, incluso en comparación con la laxa coalición tribal de [[Marat]].[6]
+
+## Curiosidades
+
+- En comparación con las naciones del mundo real, es algo mayor que Eritrea.

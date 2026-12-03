@@ -1,17 +1,16 @@
-|**Balsas**|
+---
+url: "https://es.coppermind.net/wiki/Balsas"
+---
+|**Balsas **||
 |-|-|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Residencia **|[[Piedralar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“* Well? You've threatened violence against me. Come. Hit me. Rob me. Do it knowing I've lived among you almost my entire life. Do it knowing that I've healed your children. Come in. Bleed one of your own!*”
-\- Lirin to Balsas and the other robbers[1]
+>“* ¿Bien?. Me habéis amenazado. Venid. Golpeadme. Robadme. Hacedlo sabiendo que he vivido entre vosotros toda mi vida. Hacedlo sabiendo que he curado a vuestros hijos. Pasad. ¡Haced sangrar a uno de los vuestros! *”
+>\- Lirin a Balsas y los demás ladrones[1]
 
+**Balsas** es un habitante de [[Piedralar]] en [[Roshar]] durante la [[Era de la Soledad]].[1]
 
-**Balsas** is a resident of [[Hearthstone\|Hearthstone]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-In 1167, Balsas, [[Horl\|Horl]], [[Luten\|Luten]] and others tried to rob [[Lirin\|Lirin]] of the [[Sphere\|spheres]] he got from Brightlord [[Wistiow\|Wistiow]]. Brightlord [[Roshone\|Roshone]] had convinced them that Lirin had stolen the spheres. Balsas and the others were caught by Lirin outside his home, where he confronted them, shaming them for their behavior. Despite the black mask that Balsas was wearing, [[Kaladin\|Kaladin]] recognized him by the nice new coat he was wearing. Once they were caught by Lirin, Balsas and the rest left Lirin's home, ashamed.
-
-
-
-https://coppermind.net/wiki/Balsas
+En 1167, Balsas, [[Horl]], [[Luten]] y algunos otros intentaron robarle a [[Lirin]] las [[Esfera\|esferas]] que había obtenido del brillante señor [[Wistiow]].[1] El brillante señor [[Roshone]] los había convencido de que Lirin había robado esas esferas. Balsas y el resto fueron sorprendidos por Lirin en el exterior de su casa, donde se enfrentó a ellos y los reprendió por su comportamiento. A pesar de la máscara negra que Balsas llevaba, [[Kaladin]] lo reconoció por el bonito abrigo nuevo que portaba. Tras ser sorprendidos por Lirin, Balsas y el resto de los hombres se marcharon de la casa de Lirin, avergonzados.

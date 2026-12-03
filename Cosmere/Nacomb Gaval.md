@@ -1,16 +1,17 @@
-|**Nacomb Gaval**|
+---
+url: "https://es.coppermind.net/wiki/Nacomb_Gaval"
+---
+|**Nacomb Gaval **||
 |-|-|
-|**Profession**|Captain in Kholin army|
-|**Groups**|Kholin army|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Capitán en el Ejército de Kholin|
+|**Grupo **|Ejército de Kholin|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Nacomb Gaval** is a young [[Lighteyes\|lighteyed]] soldier in  Kholin army during the [[War of Reckoning\|War of Reckoning]] on [[Roshar\|Roshar]].
-After most of his superior officers were killed during the [[Battle of the Tower\|Battle of the Tower]], Gaval was promoted and given a field commission as commander of the rear guard by [[Kaladin\|Kaladin]]. He was ordered to oversee the retreat of the rest of [[Dalinar\|Dalinar's]] army. Once he took command, the army begins to retreat over the bridge in a quick, orderly fashion. Dalinar allowed him to keep this promotion, feeling he had earned it.
-Gaval was later a member of [[Dalinar Kholin\|Dalinar Kholin's]] expedition to the center of the [[Shattered Plains\|Shattered Plains]]. He participated in the [[Battle of Narak\|Battle of Narak]], leading the troop of soldiers accompanying Renarin and Shallan in their investigation of the [[Stormseat\|Stormseat]] [[Oathgate\|Oathgate]]. At some point, Gaval became [[Adolin\|Adolin's]] [[Shardplate\|Plate]] standby, wearing Adolin's Shardplate when he was unavailable to do so. During the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Adolin hoped that Gaval was heading to the battle with his Plate, but the two never met during that battle.
+**Nacomb Gaval** es un joven soldado [[Ojos claros\|ojos claros]] en el  ejército de Kholin durante la [[Guerra de la Venganza\|guerra de la Venganza]] en [[Roshar]].[1]
 
+Después de que muchos de los oficiales superiores pereciesen durante la [[Batalla de la Torre\|batalla de la Torre]], Kaladin ascendió a Gaval y le encargó la misión de campo como comandante de la retaguardia [[Kaladin]]. Se le ordenó supervisar la retirada del resto del ejército de [[Dalinar]]. En cuanto tomó el mando, el ejército comenzó a retirarse a través del puente rápida y ordenadamente.[1] Dalinar le permitió conservar este ascenso, creyendo que se la había ganado.
 
-
-https://coppermind.net/wiki/Nacomb_Gaval
+Gaval fue, más tarde, un miembro de la expedición de [[Dalinar Kholin]] hacia el centro de las [[Llanuras Quebradas]]. Participó en la [[Batalla de Narak\|batalla de Narak]], dirigiendo la tropa de soldados que acompañó a Renarin y Shallan a investigar la [[Puerta Jurada]] de [[Sedetormenta]].[2] En algún momento, Gaval se convirtió en el portador sustituto de la [[Armadura esquirlada\|armadura esquirlada]] de [[Adolin]], utilizándola cuando este último no podía hacerlo. Durante la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], Adolin esperaba que Gaval hubiese entrado en batalla con su armadura, pero nunca se cruzaron durante la refriega.[3]

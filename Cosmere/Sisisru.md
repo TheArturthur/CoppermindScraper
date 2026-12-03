@@ -1,13 +1,13 @@
-|**Sisisru**|
+---
+url: "https://es.coppermind.net/wiki/Sisisru"
+---
+|**Sisisru **||
 |-|-|
-|**Species**|[[Aviar\|Aviar]]|
-|**Homeworld**|[[First of the Sun\|First of the Sun]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Isles of the Emberdark\|Isles of the Emberdark]]*|
+|**Especie **|[[Aviar]]|
+|**Mundo natal **|[[Primero del Sol]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sexto del Ocaso]]*|
 
-**Sisisru** is a female [[Aviar\|Aviar]] being raised by [[Sixth of the Dusk (character)\|Sixth of the Dusk]] on [[Patji (island)\|Patji]], an island in the [[Pantheon\|Pantheon]] on [[First of the Sun\|First of the Sun]].
-She lives in a nesting box with other Aviar in one of Dusk's [[Safecamp\|safecamps]]. She is not one of Dusk's primary Aviar companions, and her species and Aviar talent are unknown.
+**Sisisru** es una hembra [[Aviar\|aviar]] criada por [[Sexto del Ocaso (personaje)\|Sexto del Ocaso]] en [[Patji (isla)\|Patji]], una isla del [[Panteón]] en [[Primero del Sol]].[1]
 
-
-
-https://coppermind.net/wiki/Sisisru
+Vive en una caja nido con otros aviares en uno de los campamentos francos de Ocaso. No es una de las principales compañeras aviares de Ocaso, y se desconocen su especie y su talento aviar.[1]

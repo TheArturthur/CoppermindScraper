@@ -1,12 +1,10 @@
-**Huck** is a talking rat who was cursed by the [[Sorceress\|Sorceress]]. He later befriends [[Tress\|Tress]] on her quest to save [[Charlie\|Charlie]]. He's described as a "common black rat" with "beady little eyes," and often stands in a "very ratlike pose."
+---
+url: "https://es.coppermind.net/wiki/Huck"
+---
+**Huck** es una rata parlante que fue maldecida por la [[Hechicera]]. Más tarde se hace amigo de [[Trenza]] en su búsqueda para salvar a [[Charlie]]. Se lo describe como una «rata negra común» con «ojillos brillantes» y que a menudo adopta una «pose muy propia de una rata».
 
-## Spoiler Warning
-The following link contains major spoilers for the whole of *[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*. Please be very sure you have either read the book or are happy to be spoiled on some major points of the story.
+## Aviso de spoiler
 
-[[Charlie\|SPOILERS AHEAD]]
+El siguiente enlace contiene spoilers importantes de todo *[[Trenza del mar Esmeralda]]*. Por favor, asegúrate de haber leído el libro o de querer que te desvelen algunos puntos importantes de la historia.
 
-
-
-
-
-https://coppermind.net/wiki/Huck
+[[Charlie\|SPOILERS ADELANTE]]

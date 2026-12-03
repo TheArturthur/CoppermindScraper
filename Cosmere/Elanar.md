@@ -1,13 +1,13 @@
-|**Elanar**|
+---
+url: "https://es.coppermind.net/wiki/Elanar"
+---
+|**Elanar **||
 |-|-|
-||
-|**Nation**|[[Jah Keved\|Jah Keved]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Elanar_locator.png]]||
+|**Nación **|[[Jah Keved]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Elanar** is a city in [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-Elanar is located in west-central Jah Keved, not far from its border with [[Tu Bayla\|Tu Bayla]].
+**Elanar** es una ciudad en [[Jah Keved]], en [[Roshar]] durante la [[Era de la Soledad]].[1]
 
-
-
-https://coppermind.net/wiki/Elanar
+Elanar está ubicado en el centro-oeste de Jah Keved, no lejos de su frontera con [[Tu Bayla]].[1]

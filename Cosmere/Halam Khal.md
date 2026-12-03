@@ -1,44 +1,45 @@
-|**Halam Khal**|
+---
+url: "https://es.coppermind.net/wiki/Halam_Khal"
+aliases:
+  - "Capitán Khal"
+  - "Halam"
+---
+|**Halam Khal **||
 |-|-|
-|**Family**|
-|**Parents**|[[General Khal\|General Khal]], [[Teshav\|Teshav]]|
-|**Siblings**|[[Aratin\|Aratin]], [[Meleran\|Meleran]]|
-|**Relatives**|[[Idani\|Idani]] |
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Profession**|Captain in Kholin army|
-|**Groups**|Kholin army|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Familia **||
+|**Padres **|[[General Khal]], [[Teshav]]|
+|**Hermanos **|[[Aratin]], [[Meleran]]|
+|**Parientes **|[[Idani]] (primo)|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Oficio **|Capitán en el Ejército de Kholin|
+|**Grupo **|Ejército de Kholin|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-Captain **Halam Khal** is a [[Lighteyed\|lighteyed]] officer and [[Shardbearer\|Shardbearer]] in the Kholin army on [[Roshar\|Roshar]]. He is the eldest son of [[General Khal\|General Khal]] and Brightness [[Teshav\|Teshav]].
+El capitán **Halam Khal** es un oficial [[Ojos claros\|ojos claros]] y [[Portador de esquirlada\|portador de esquirlada]] en el ejército de Kholin en [[Roshar]]. Es el hijo mayor del [[General Khal\|general Khal]] y la brillante [[Teshav]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Poco se sabe de la apariencia de Halam Khal. Sus ojos son [[Ojos claros\|claros]], bien amarillos o bien violetas según de quien los haya heredado. Como todos los [[Alezi\|alezi]], es moreno de piel. Incluso sus parientes lo consideran alto.[2]
 
+Khal es un soldado confiable. Su padre le confía su juego de [[Portador de esquirlada\|esquirlas]], y a menudo deja que actúe por su cuenta, confiando, con todo el derecho, en que el capitán tendrá éxito.[3] Halam ha sido enseñado a enfrentarse a cualquier desafío que surja, incluso si el oponente es su superior.[1] Cuando no está en batalla o cumpliendo otros deberes, a menudo se lo ve cerca de su padre.[4]
 
-## Appearance and Personality
-Little is known about Halam Khal's appearance. His eyes are [[Lighteyes\|light]], either yellow or violet depending on which of his parents he takes after. Like all [[Alethi\|Alethi]], he's tan. Even his kinsmen consider him tall.
-Khal is a dependable soldier. [[General Khal\|His father]] trusts him with his set of [[Shardbearer\|Shards]], and often leaves him to act on his own, trusting--rightfully so--that the captain will succeed. Halam has been taught to take on any challenge that arises, even if the opponent is his superior. When not in battle or fulfilling other duties, he is usually seen close by his father's side.
+## Atributos y habilidades
 
-## Attributes and Abilities
-Halam is a trained soldier with considerable skill. He is present in most major engagements during the [[War of Reckoning\|War of Reckoning]]  and the [[True Desolation\|True Desolation]] and comes out of them essentially unscathed. He's also a trained [[Shardbearer\|Shardbearer]], and though he does not have [[Shardplate\|Plate]] or a [[Shardblade\|Blade]] of his own, he is skilled in using his father's weapons. It's possible, however, that [[General Khal\|General Khal]] ends up bestowing his own Plate on him, as following the [[Battle of Narak\|Battle of Narak]] others refer to Halam as a Shardbearer, and he is seen wearing his father's Plate far more often than his father is.
-As his father's eldest son, Halam is the heir to the Khal lands, although they are likely conquered by Voidbringers.
+Halam es un soldado entrenado con una habilidad considerable. Está presente en la mayoría de los enfrentamientos durante la [[Guerra de la Venganza\|guerra de la Venganza]] y la [[Verdadera Desolación]] y sale de ellas prácticamente intacto.[3][4] También es un [[Portador de esquirlada\|portador de esquirlada]] entrenado, y aunque no tiene [[Armadura esquirlada\|armadura]] ni [[Hoja esquirlada\|espada]] propias, demuestra habilidad usando las armas de su padre.[3] Es posible, no obstante, que el [[General Khal\|general Khal]] acabe entregándole su propia armadura, pues tras la [[Batalla de Narak\|batalla de Narak]] otros se referían a Halam como portador de esquirlada, y es visto llevando la armadura de su padre más a menudo que su propio padre.[1][2][5]
 
-## History
-Nothing is known of Halam Khal's early life except that he was born to [[General Khal\|General Khal]] and Brightness [[Teshav\|Teshav]]. Like many [[Alethi\|Alethi]] Brightlords, he joined the military, and by 1173 he reached the rank of captain. He was a member of the war party led by [[Dalinar Kholin\|Dalinar Kholin]] out onto the [[Shattered Plains\|Shattered Plains]] to fight the [[Parshendi\|Parshendi]]. He fought in the [[Battle of Narak\|Battle of Narak]] along with the less-skilled armies on [[Highprince\|Highprince]] [[Roion\|Roion's]] front. For this, his father lent him his own [[Shardplate\|Shardplate]] and [[Shardblade\|Shardblade]].
-Despite Captain Khal's best efforts, Roion's troops were routed by the Parshendi. Trapped and nearly overwhelmed, Halam was rescued when Brightlady [[Navani\|Navani's]] [[Artifabrian\|artifabrians]] put their moisture-attracting [[Fabrial\|fabrials]] into action, allowing archers to give Khal and his men cover as they retreated. Captain Khal returned from the front on foot, bearing [[Teleb\|Teleb's]] borrowed King's Blade, which he had recovered from the other man's corpse. He was sent to another part of the battlefield immediately upon his return.
-Halam survived the battle and came to [[Urithiru\|Urithiru]] along with the rest of his family. At some point, the princess of [[Yezier\|Yezier]] began courting him, perhaps in hopes of tying her country to the [[House Kholin\|Kholins]] and their military. He and his father briefly visited [[Thaylen City\|Thaylen City]], but before the [[Battle of Thaylen Field\|Battle of Thaylen Field]] began, they transferred back to Urithiru to gather their soldiers and were subsequently stuck there when the tower came under attack from the [[Fused\|Fused]]. After that assault was pushed back, they led an Alethi relief force consisting of two thousand sodiers and three Shardbearers to aid Thaylen City. The captain survived that battle as well.
+Como primogénito de su padre, Halam es el heredero a las tierras de Khal, aunque es probable que hayan sido conquistadas por Portadores del Vacío.[1]
 
-## Trivia
-Halam goes unnamed throughout the entirety of *[[Words of Radiance\|Words of Radiance]]*, being referred to only as "Captain Khal".
+## Historia
 
+No se conoce nada de la vida temprana de Halam Khal excepto que nació del [[General Khal\|general Khal]] y la brillante [[Teshav]]. Como muchos señores brillantes alezi, se unió al ejército, y en 1173 llegó al rango de capitán. Era miembro de la partida de guerra liderada por [[Dalinar Kholin]] hacia el interior de las [[Llanuras Quebradas]] para combatir a los [[Parshendi\|parshendi]]. Combatió en la [[Batalla de Narak\|batalla de Narak]] junto con los ejércitos menos habilidosos en el frente del alto príncipe [[Roion]]. Por ello, su padre le dejó sus propias [[Armadura esquirlada\|armadura esquirlada]] y [[Espada esquirlada\|espada esquirlada]].[6]
 
-https://coppermind.net/wiki/Halam_Khal
+A pesar de los esfuerzos del Capitán Khal, las tropas de Roion fueron derrotadas por los parshendi.[3] Atrapado y casi sobrepasado, Halam fue rescatado cuando los [[Artifabriano\|artifabrianos]] de la brillante señora [[Navani]] pusieron en acción sus [[Fabrial\|fabriales]] atractores de humedad, permitiendo a los arqueros proporcionar a Khal y a sus hombres cobertura mientras se retiraban. El capitán Khal regresó del frente a pie, llevando la hoja del rey prestada de [[Teleb]], que había recuperado del cuerpo del otro hombre.[7] Fue enviado a otro punto del campo de batalla inmediatamente tras su regreso.[8]
+
+Halam sobrevivió a la batalla y fue junto a su familia a [[Urithiru]].[1] En algún momento, la princesa de [[Yezier]] empezó a cortejarlo, quizá con esperanzas de unir su país a los [[Casa Kholin\|Kholins]] y su fuerza militar.[2] Él y su padre visitaron brevemente [[Ciudad Thaylen]], pero antes de que la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]] empezara, regresaron a Urithiru para reunir soldados y se quedaron atrapados cuando la torre sufrió el ataque de los [[Fusionado\|Fusionados]]. Después de que el asalto fuese contrarrestado, lideraron una fuerza de liberación alezi formada por dos mil soldados y tres portadores de esquirlada para ayudar a Ciudad Thaylen.[4] El capitán también sobrevivió a esa batalla.[5]
+
+## Curiosidades
+
+- Halam permanece sin ser nombrado durante la totalidad de *[[Palabras radiantes]]*, haciéndose referencia a él solo como «capitán Khal».

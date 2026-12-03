@@ -1,17 +1,18 @@
-|**Vehah**|
+---
+url: "https://es.coppermind.net/wiki/Vehah"
+---
+|**Vehah **||
 |-|-|
-|**Type**|Sport|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Deporte|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Vehah** is a traditional wrestling style in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. It may be the only type of wrestling commonly practiced in the country, as "wrestling" appears to refer to vehah by default.
+**Vehah** es un estilo de lucha tradicional en [[Alezkar]], [[Roshar]]. Puede que sea el único tipo de lucha libre que se practica habitualmente en el país, ya que «lucha» parece referirse a la vehah por defecto.[1]
 
-## Rules and Strategy
-In a traditional vehah match, the participants wear only sparring leggings; grabbing the opponent's hair or leggings is prohibited. A match starts with the participants standing, but eventually moves to the ground; it is advantageous to control how that happens.
+## Reglas y estrategia
 
-## History
-After the Alethi armies moved to [[Urithiru\|Urithiru]], [[Dalinar Kholin\|Dalinar Kholin]] was craving a physical challenge and headed to the practice grounds. He engaged in a vehah match with [[Aratin Khal\|Aratin Khal]], who had not lost in months. Dalinar enjoyed the simplicity of the struggle, but noted that he was out of practice and his reactions were a bit slow. Aratin gained the advantage, pinning Dalinar to the ground; Dalinar momentarily considered reaching for the [[Thrill\|Thrill]] or using [[Stormlight\|Stormlight]], but thought better of it. Despite Aratin's youth and leverage, Dalinar seemed to be close to breaking Aratin's grip when [[Navani Kholin\|Navani]] interrupted the match. Dalinar acknowledged that Aratin was the victor, but quietly claimed to Navani that he "almost had him anyway".
+En un combate de vehah tradicional, los participantes solo llevan perneras; está prohibido agarrar el pelo o las perneras del adversario. Un combate comienza con los participantes de pie, pero con el tiempo se traslada al suelo; es ventajoso controlar cómo sucede.[1]
 
+## Historia
 
-
-https://coppermind.net/wiki/Vehah
+Después de que los ejércitos alezi se trasladasen a [[Urithiru]], [[Dalinar Kholin]] ansiaba un desafío físico y se dirigió a los campos de entrenamiento. Entabló un combate vehah con [[Aratin Khal]], que llevaba meses sin perder. Dalinar disfrutó de la sencillez de la lucha, pero notó que le faltaba práctica y que sus reacciones eran un poco lentas. Aratin ganó ventaja, inmovilizando a Dalinar contra el suelo; Dalinar consideró momentáneamente echar mano de [[La Emoción\|la Emoción]] o usar [[Luz tormentosa\|luz tormentosa]], pero se lo pensó mejor. A pesar de la juventud y la ventaja de Aratin, Dalinar parecía estar a punto de romper su dominio cuando [[Navani Kholin\|Navani]] interrumpió el combate. Dalinar reconoció que Aratin era el vencedor, pero afirmó en voz baja a Navani que «ya casi era mío».[1]

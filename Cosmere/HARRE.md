@@ -1,14 +1,12 @@
-|**HARRE**|
+---
+url: "https://es.coppermind.net/wiki/HARRE"
+---
+|**HARRE **||
 |-|-|
-|**Aliases**|Harry|
-|**Skills**|Piloting a |
-|**Species**|AI|
-|**Homeworld**|*Unknown*|
-|**Introduced In**|*[[Heuristic Algorithm and Reasoning Response Engine\|Heuristic Algorithm and Reasoning Response Engine]]*|
+|**Apodos **|Harry|
+|**Habilidades **|Piloting a mechanized infantry unit|
+|**Especie **|AI|
+|**Mundo natal **|*Desconocido*|
+|**Presentado en **|*[[Heuristic Algorithm and Reasoning Response Engine]]*|
 
-This page is about the  character. For the short military sci-fi story of the same name, see [[Heuristic Algorithm and Reasoning Response Engine\|Heuristic Algorithm and Reasoning Response Engine]].
-**HARRE** is an acronym for Heuristic Algorithm and Reasoning Response Engine and the name of the  that co-pilots a  with Captain [[Karith Marvudi\|Karith Marvudi]]. They were assigned to liaise with the  on  and help with their defense against a  outbreak near .
-
-
-
-https://coppermind.net/wiki/HARRE
+**HARRE** is an acronym for Heuristic Algorithm and Reasoning Response Engine and the name of the AI that co-pilots a mechanized infantry unit with Captain [[Karith Marvudi]]. They were assigned to liaise with the Panesthians on Milacria and help with their defense against a Self-Replicating Machine Infestation outbreak near one of their cities.[1]

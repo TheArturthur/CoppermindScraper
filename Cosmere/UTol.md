@@ -1,23 +1,29 @@
-|**UTol**|
+---
+url: "https://es.coppermind.net/wiki/UTol"
+aliases:
+  - "Estrella diurna"
+---
+|**UTol **||
 |-|-|
-||
-|**[[Shard\|Shards]]**|*Unknown*|
-|**[[Investiture\|Investitures]]**|*Unknown*|
-|**System**|[[UTol system\|UTol system]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**[[Esquirla\|Esquirlas]] **|*Desconocido*|
+|**[[Investidura\|Investiduras]] **|*Desconocido*|
+|**Sistema **|[[Sistema UTol]][1]|
+|**Universo **|[[Cosmere]]|
 
-**UTol** is a planet inhabited by [[Sho Del\|Sho Del]] in the [[UTol system\|UTol system]] of the [[Cosmere\|cosmere]]. It is noteworthy as one of few worlds to be inhabited by Sho Del and possibly for other reasons as well.
-The world forms a double planet system along with [[Komashi\|Komashi]], and their barycentre orbits a large red-orange sun. The planet itself is covered primarily by oceans, with relatively few land masses.
-[[Nomad\|Nomad]] likely Skipped to UTol after he left [[Canticle\|Canticle]].
+**UTol** es un planeta habitado por [[Sho del\|sho del]] en el [[Sistema UTol\|sistema UTol]] del [[Cosmere]].[2][1] Es digno de mención como uno de los pocos planetas confirmados en el que viven sho del y posiblemente por otras razones también.[3][1]
 
-## Relationship with Komashi
-From Komashi, the planet appears in the sky as a pale, soft blue "star" known as the daystar; it is the only celestial body whose light is able to penetrate the [[Shroud\|shroud]]. Yumi considers the appearance of the daystar to be an encouraging omen from the [[Hijo\|hijo]].
-[[Hoid\|Hoid]] does not fully understand how the light from UTol penetrates the shroud on Komashi, although he believes it is related to [[Virtuosity\|Virtuosity's]] [[Splinter\|Splintering]] in the region. The Splintering had the notable effect of creating the [[Hijo\|hijo]] on Komashi, but it is unknown if it affected UTol and its inhabitants.
+Este mundo forma un sistema de dos planetas junto con [[Komashi]], y ambos orbitan un gran sol rojo anaranjado.[4][1] El planeta en sí está cubierto en su mayoría por océanos, con relativamente pocas zonas de tierra.[2]
 
-### Research and Exploration
-[[Nagadan\|Nagadan]] scientists on Komashi have been actively observing UTol, initially using telescopes and later employing a [[Hion\|hion]]-powered "[[Space bus\|space bus]]" to orbit the planet. Their surveys indicate that the Sho Del have some settlements on the planet's limited land masses, but primarily reside on the oceans, in boats. The Nagadan have not detected any radio signals from the planet, and theorize that UTol does not have any technologically advanced societies.
-Shortly before the [[Battle of Kilahito\|battle of Kilahito]], the space bus landed on UTol and made first contact with the Sho Del, but the results of that meeting are unknown.
+[[Nómada]] Saltó a UTol después de dejar [[Cántico]].[3]
 
+## Relación con Komashi
 
+Desde Komashi, el planeta aparece en el cielo como una «estrella» de un azul suave y pálido conocida como la estrella diurna, que es el único cuerpo celeste cuya luz puede penetrar la [[Mortaja\|mortaja]].[5][6] Yumi cree que la aparición de la estrella diurna es un buen augurio de los [[Haijo\|haijo]].[6]
 
-https://coppermind.net/wiki/UTol
+[[Hoid]] no entiende del todo cómo puede penetrar la luz de UTol la mortaja de Komashi, pero cree que está relacionado con el [[Astilla\|Astillamiento]] de [[Virtuosismo]] en la región.[5] Este tuvo el efecto notable de crear los [[Haijo\|haijo]] en Komashi,[7] pero se desconoce si afectó a UTol y sus habitantes.
+
+### Investigación y Exploración
+
+Los científicos de [[Nagadan]] en Komashi han estado observando activamente UTol, al principio utilizando telescopios y más tarde un «[[Autobús espacial\|autobús espacial]]» potenciado a base de [[Hion\|hion]] para orbitar el planeta.[8][2] Sus estudios indican que los sho Del tienen algunos asentamientos en las limitadas zonas terrestres del planeta, pero residen principalmente en los océanos, en barcos. En Nagadan no han detectado ninguna señal de radio del planeta, y tienen la teoría de que UTol no tiene sociedades avanzadas tecnológicamente.[2]
+
+Poco antes de la [[Batalla de Kilahito\|batalla de Kilahito]], el autobús espacial aterrizó en UTol e hizo el primer contacto con los sho Del, pero el resultado de este es desconocido.[2]

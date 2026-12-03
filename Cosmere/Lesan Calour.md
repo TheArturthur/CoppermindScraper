@@ -1,14 +1,13 @@
-|**Lesan Calour**|
+---
+url: "https://es.coppermind.net/wiki/Lesan_Calour"
+---
+|**Lesan Calour **||
 |-|-|
-|**Profession**|Publisher|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Oficio **|Editor|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Lesan Calour** is a publisher in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-They own a publishing company known as Lesan Calour & Daughters & Sons, also referred to as [[Calour Publications\|Calour Publications]]. The company, which is headquartered in the 6th Octant of Elendel, publishes novels and *[[The House Record\|The House Record]]* broadsheet.
+**Lesan Calour** es un editor  en [[Elendel]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Lesan_Calour
+Posee una compañía de publicaciones conocida como Lesan Calour e Hijas e Hijos, también conocida como Publicaciones Calour. La compañía, que se ubica en el Sexto Octante de Elendel, publica novelas y el periódico *[[El Archivo Local]]*.[1]

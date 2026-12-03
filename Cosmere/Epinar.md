@@ -1,13 +1,12 @@
-|**Epinar**|
+---
+url: "https://es.coppermind.net/wiki/Epinar"
+---
+|**Epinar **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]] |
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Capacidades **|[[Portador de esquirlada]] (anteriormente)|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Epinar** is a [[Shardbearer\|Shardbearer]] and the former dueling champion.
-In 1173, he dueled with [[Relis Ruthar\|Relis Ruthar]] and lost, losing the title to him.
+**Epinar** es un [[Portador de esquirlada\|portador de esquirlada]] y ex campeón de duelos.
 
-
-
-https://coppermind.net/wiki/Epinar
+En 1173, se batió en duelo con [[Relis Ruthar]] y perdió, perdiendo el título a su favor.[1]

@@ -1,9 +1,8 @@
-|**Seapress**|
+---
+url: "https://es.coppermind.net/wiki/Seapress"
+---
+|**Seapress **||
 |-|-|
-|**Nation**|[[High Empire\|High Empire]]|
+|**Nación **|[[High Empire]]🐱︎|
 
-**Seapress** is a planet in the  that is part of the [[High Empire\|High Empire]].
-
-
-
-https://coppermind.net/wiki/Seapress
+**Seapress** is a planet in the Reaches that is part of the [[High Empire]].[1]

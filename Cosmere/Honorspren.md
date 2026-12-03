@@ -1,112 +1,122 @@
-|**Honorspren**|
+---
+url: "https://es.coppermind.net/wiki/Honorspren"
+---
+|**Honorspren **||
 |-|-|
-||
-|**Type**|Spren|
-|**Abilities**|[[Nahel bond\|Nahel bond]], [[Windrunner\|Windrunner]] magic, [[Splinter\|Splinter]]s of [[Honor\|Honor]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-BocetosShallan-Honorspren.png]]||
+|**Tipo **|Spren|
+|**Capacidades **|[[Vínculo Nahel]], magia de los [[Corredores del Viento]], [[Astilla]]s de [[Honor]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
->“*We're each a bit of power made manifest. We honorspren mimic Honor himself.*”
-\-Syl[1]
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+>“*Somos todos trocitos de poder manifestado. Los honorspren imitamos al propio Honor. *”
+>\- Syl[1]
 
-**Honorspren** are a type of sapient [[Spren\|spren]] capable of forming a [[Nahel bond\|Nahel bond]].
-They are [[Splinter\|Splinters]] of [[Honor\|Honor]] and [[Cultivation\|Cultivation]], though they are almost entirely of Honor. Bonding with one makes someone a [[Knight Radiant\|Knight Radiant]] of the [[Order of Windrunners\|Order of Windrunners]].
+Los **honorspren** son un tipo de [[Spren\|spren]] sapiente capaz de formar un [[Vínculo Nahel\|vínculo Nahel]].[2]
 
-## Contents
+Son [[Astilla\|astillas]] de [[Honor]] y [[Cultivación]], aunque son casi en su totalidad de Honor.[3][4][5] El vínculo con uno convierte a alguien en un [[Caballero Radiante]] de la [[Orden de los Corredores del Viento]].
 
-1 Appearance. [[#Appearance]] 
+## Apariencia
 
-1. [[#Physical Realm]] 
-1. [[#Cognitive Realm]] 
+![[attachments/300px-Honorspren_by_ms-marz.jpg|]] 
 
+### Reino Físico
 
-2 Abilities. [[#Abilities]] 
+En el Reino Físico, los honorspren se parecen a los [[Vientospren\|vientospren]].[6] Pueden cambiar su apariencia, incluyendo formas como el fuego o las nubes, aunque siempre brillan y son de color blanco-azulado.[7][8][9] Dicho esto, por lo general parecen preferir una forma humanoide, ya que les cuesta esfuerzo cambiar y mantener una forma diferente a la que tienen en el Reino Cognitivo.[10] Por lo general, son muy pequeños, solo del tamaño de una mano, pero si es necesario, un honorspren puede hacerse tan alto como una persona normal.[6][11] Podrían llenar una habitación entera, aunque cuanto más grandes son, más esfuerzo les cuesta mantenerse.[12][13]
 
-2. [[#Nahel bond]] 
+Cuanto más poderoso sea su vínculo, más intensas serán la variedad, los detalles y los matices de la forma.[9][12] Esto incluye poder cambiar sus ropas a diferentes colores, como el verde o el rojo.[14][15]
 
+Cuando sus cuerpos cognitivos son forzados a entrar en el Reino Físico y mueren, los honorspren aparecen como un humano con piel muy pálida y con un tono azulado.[16]
 
-3 Culture. [[#Culture]] 
+### Reino Cognitivo
 
-3. [[#Legal Proceedings]] 
+En el [[Reino Cognitivo]], los honorspren son de color blanco azulado y tan grandes como los humanos.[17] Parecen llevar ropa, pero la ropa forma parte de su esencia y no puede cambiarse sin [[Luz tormentosa\|luz tormentosa]].[10] Sus ropas tienden a variar desde uniformes militares hasta túnicas sueltas[18] Su estilo de ropa tiende a correlacionarse con sus creencias personales. Algunos honorspren compran ropa física para usarla en su lugar.[19] El pelo, la piel y la ropa se sienten más o menos igual que un humano.[18]
 
-3. [[#Trial by Witness]] 
+Los honorspren también pueden comprar armas reales para usarlas. [20][18] No pueden desvanecerse ni cambiar de forma.[1] Pueden hacer que su forma parezca cristalina.[21]
 
+## Habilidades
 
+Los honorspren tienen la capacidad de percibir una [[Alta tormenta\|alta tormenta]] días antes de que llegue.[22] Esto está probablemente relacionado con sus orígenes como hijos del Padre Tormenta. También tienen fuertes relojes internos.[14][23]
 
+En el Reino Físico, pueden usar la [[Adhesión]] para pegar objetos pequeños y ligeros[24] y dar pellizcos de energía o mover objetos pequeños.[25][26] Con un vínculo Nahel más fuerte, son capaces de levantar objetos tan pesados como un ladrillo o agarrar a personas con toda su fuerza.[27][28] También pueden cambiar de forma mientras están allí, y elegir quién puede y quién no puede verlos y oírlos,[29] aunque no pueden esconderse de su Potenciador vinculado, un [[Vidente (Roshar)\|vidente]],[30] o de [[Lift]].[31] Debido a su capacidad de cambiar de tamaño, los honorspren pueden colarse por espacios pequeños, como persianas o cerraduras.[31][32]
 
-4 History. [[#History]] 
-5 Notable Honorspren. [[#Notable Honorspren]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+### Vínculo Nahel
 
+Pueden formar un [[Vínculo Nahel\|vínculo Nahel]] con los humanos, convirtiéndolos en [[Potenciación\|potenciadores]] con los poderes de Adhesión y [[Gravitación]]. A cambio, obtienen la capacidad de pensar y actuar como su yo de Shadesmar en el Reino Físico.[33] Entre los honorspren, el vínculo se considera extremadamente íntimo, ya que implica la mezcla de almas.[4] Los honorspren siempre pueden sentir dónde está su potenciador, e incluso si no está despierto.[34][31] También pueden oírlos por encima de los ruidos fuertes, como el viento.[35]
 
-## Appearance
-For more images of Syl in particular, see [[Sylphrena/Gallery\|Sylphrena/Gallery]].
- 
-### Physical Realm
-In the Physical Realm, honorspren look like [[Windspren\|windspren]]. They can change their appearance, including forms like fire or clouds, although they always glow (but not illuminate), and are typically white-blue. This being said, they generally seem to prefer a humanoid form, as it takes effort to change and maintain a form different from how they appear in the Cognitive Realm. Usually, they appear very small -- only about a handspan tall -- but if need be, a honorspren can make themselves as tall as a regular person. They could fill an entire room, though the bigger they are, the more effort it takes to maintain.
-The more powerful their bond becomes, the stronger their variety, details, and hues of the form can be. This includes being able to change their clothes to different colors, such as green or red.
-When their cognitive bodies are forced into the Physical Realm and they die, honorspren appear as a human with very pale skin and a blue cast to them.
+Con un vínculo lo suficientemente fuerte, los honorspren y su potenciador pueden sentir las emociones del otro y comunicarse con la mente.[4][14] Los honorspren también pueden obtener recuerdos de su potenciador de antes de vincularse a través de su Conexión con los vientos y su conexión con el Honor.[36]
 
-### Cognitive Realm
-In the [[Cognitive Realm\|Cognitive Realm]], honorspren are blue-white and as large as humans. They appear to be wearing clothes, but the clothes are part of their essence and cannot be changed without [[Stormlight\|Stormlight]]. Their clothing tend to range from military uniforms to flowing robes. Their clothing style tends to correlate with their personal beliefs. Some honorspren buy physical clothes to wear instead. Their hair, skin, and clothing all feel roughly the same as a human would.
-Honorspren may also buy real weapons to use. They cannot vanish, or shape-shift. They can make their form appear crystalline.
+## Cultura
 
-## Abilities
-Honorspren have the ability to sense an upcoming [[Highstorm\|highstorm]] days before it arrives. This is likely related to their origins as Stormfather's children. They also have strong internal clocks.
-In the Physical Realm, they can use [[Adhesion\|Adhesion]] to stick small, light objects together, and give pinches of energy or move small objects. With a stronger Nahel bond, they are able to lift objects as heavy as a brick or grab people with full force. They can also shape-shift while there, and choose who can and cannot see and hear them, although they cannot hide from their bonded Surgebinder, a [[Sighted\|Sighted]], or [[Lift\|Lift]]. Due to their ability to change size, honorspren can squeeze through small spaces, such as shutters or keyholes.
+![[attachments/280px-Syl_by_Noblesgal.jpg|Un honorspren luchando contra un <<Muertespren\|muertespren>>]] 
 
-### Nahel bond
-They can form a [[Nahel bond\|Nahel bond]] with humans, turning them into [[Surgebinder\|Surgebinders]] with the powers of Adhesion and [[Gravitation\|Gravitation]]. In return, they gain the ability to think and act like their Shadesmar selves in the Physical Realm. Among the honorspren, the bond is considered extremely intimate, as it involves the mixing of souls. Honorspren are always able to sense where their Surgebinder is, even if they are not awake. They can also hear them over loud noises, such as rushing wind.
-With a powerful enough bond, honorspren and their Surgebinder are able to sense each others emotions, as well as communicate with their minds. When an honorspren is a Shardblade, their awareness overlaps with their Radiants. Honorspren can also gain memories of their Surgebinder from before their bond via their Connection to the winds and its Connection to Honor.
+>“*¡Ah! Dice que preferiría hacer negocios con honorspren que navegar otra vez hasta la perpendicularidad. Creo que lo dice como insulto. *”
+>\- Patrón, traduciendo para un cenizaspren.[19]
 
-## Culture
-  An honorspren fighting <<Deathspren\|deathspren>>
->“*Oh! She says she would rather trade with honorspren than take another trip to the perpendicularity. I think this is an insult.*”
-\-Pattern, translating for an ashspren[19]
+Los honorspren están generalmente a favor de la guerra y a vincularse mediante juramentos, y tienen una fuerte tradición militar.[37] Aunque son bastante aislacionistas, están dispuestos a dejar que otros spren vivan junto a ellos, aunque parece que un no-honorspren no puede alcanzar un alto rango en su sociedad. Se creen obligados a seguir el camino de Honor y a servir a lo que creen que son sus intereses. Sin embargo, también son muy respetuosos con los [[Forjadores de Vínculos]], y con el [[Padre Tormenta]] en particular. Esto último se debe probablemente a que muchos de ellos ven al Padre Tormenta como su padre o progenitor.[4]
 
+Los honorspren siguen la moral en lugar de un sistema de leyes, y son obstinados en mantener su particular interpretación de la misma. Es difícil hacerles cambiar de opinión con la lógica, ya que se centran más en lo que sienten que en lo que piensan.[4][38] La obediencia y el orden son muy valorados en su sociedad, y están dispuestos a poner recompensas por sus parientes rebeldes.[11][19][39] Dicho esto, los honorspren se enorgullecen de no ser tan estirados como los [[Altospren\|altospren]], y pueden ser flexibles cuando es necesario.[4] Para la generación más reciente, muchos de sus nombres se relacionan con el viento y las tormentas.[40] La generación más antigua comparte nombres con la antigua nobleza.
 
-Honorspren are generally warlike and oath-bound, with a strong military tradition. While fairly isolationist, they are willing to let other spren live alongside them, though it seems a non-honorspren cannot attain a high rank in their society. They believe themselves to be oathbound to follow Honor's path and serve what they think to be his interests. However, they are also highly respectful of the [[Bondsmith\|Bondsmiths]], and the [[Stormfather\|Stormfather]] Bondsmith in particular. The latter is likely due to many of them seeing the Stormfather as their parent or progenitor.
-Honorspren follow morality instead of a system of laws, and are stubborn in upholding their particular interpretation of it. It is difficult to change their mind with logic, as they focus on what they feel more than what they think. Obedience, hierarchy, and order are highly valued in their society, and they're willing to put up bounties for their rebellious kinsmen. This being said, honorspren pride themselves on not being as uptight as the [[Highspren\|highspren]], and can be flexible when necessary. For the newer generation, many of their names relate to the wind and storms. The older generation share names with ancient nobility.
-Of all spren, honorspren are noted to have the most human mannerisms. They sometimes engage in grand hunts, tracking down and slaying other creatures of Shadesmar, like gloomspren. Some honorspren believe that because [[Singer\|singers]] are the rightful heirs of Roshar, the honorspren should side with the [[Fused\|Fused]] and [[Odium\|Odium]].
-Honorspren are not liked by other types of sapient spren, and seem to avoid them in turn. In [[Celebrant\|Celebrant]], there are none on the streets. Rather, they have their own cities, forming a grand nation with the capital in [[Lasting Integrity\|Lasting Integrity]]. They have several strongholds, including [[Unyielding Fidelity\|Unyielding Fidelity]], in the region of [[Shadesmar\|Shadesmar]] corresponding to [[Kharbranth\|Kharbranth]].
-According to Syl, while honorspren hate [[Inkspren\|inkspren]] and highspren, they merely distrust [[Cryptic\|Cryptics]].
+De todos los spren, los honorspren son los que tienen los modales más humanos.[4][18] A veces se dedican a grandes cacerías, persiguiendo y matando a otras criaturas de Shadesmar, como los melancospren.[41] Algunos honorspren creen que debido a que [[Cantor\|cantores]] son los herederos legítimos de Roshar, los honorspren deberían ponerse del lado de los Fusionados y [[Odium]].[42]
 
-### Legal Proceedings
-The honorspren have a complex legal code that they require all parties involved to understand to at least a basic extent. Defendants are expected to carry their own case, and although they may receive legal counsel outside of the courtroom, lawyers are not employed by honorspren during trials.
-Defendants are permitted to talk during the trial, and during witness testimony, however, the judge can order them gagged at his or her discretion. When permitted, the audience is allowed to ask questions of the defendant, but cannot make statements. If a witness has been called who is too young or cannot be traditionally examined, the High Judge has the authority to question the defendant and speak on the witness’ behalf. Proceedings are overseen by a High Judge, who is accompanied by a group of honorspren officials. If the High Judge is unavailable, one of these officials can adjudicate in the High Judge’s place.
+Los honorspren no son del agrado de otros tipos de spren sapientes, y parecen evitarlos a su vez. En [[Celebrant]] no hay ninguno en las calles.[19] sino que tienen sus propias ciudades, formando una gran nación con capital en [[Integridad Duradera]]. Tienen varias fortalezas, incluida [[Fidelidad Inflexible]], en la región de [[Shadesmar]] correspondiente a [[Kharbranth]].[19]
 
-#### Trial by Witness
-A particular type of trial that is available under honorspren law is **trial by witness**. It is rarely used as it heavily favors the prosecution. This type of trial must be requested and approved by the judge preceding over the case. If the request is accepted, the trial is held in three parts, each on its own day, where multiple witnesses are brought forward by the prosecution, and the defendant is also allowed to present their case. On the first trial day, the prosecution will call three witnesses to speak against the defendant. The second day of trial is for the accused to plead their case and the audience may ask them questions. On the third day, the prosecution can bring forth a final witness, whom the defendant can question, before judgement is made.
+Según Syl, mientras que los honorspren odian a los [[Tintaspren\|tintaspren]] y a los altospren, de los [[Crípticos\|crípticos]] sólo desconfían.[43]
 
-## History
->“*We decided to form ten varieties. Ten because my power loved the symmetry. Ten, because Kor loved me, and knew this made me happy. We started with the first seven, then one variety was born of Kor alone. In counterpoint, and at her urging, I created one variety almost entirely on my own. My angels of Honor.*”
-\-Honor[5]
+### Procedimientos legales
 
+Los honorspren tienen un complejo código legal que exigen que todas las partes implicadas entiendan, al menos, de forma básica. Se espera que los acusados lleven su propio caso, y aunque pueden recibir asesoramiento legal fuera de la sala, los honorspren no emplean abogados durante los juicios.[44]
 
-During the [[Heraldic Epochs\|Heraldic Epochs]], honorspren were created by [[Honor\|Honor]] with [[Cultivation\|Cultivation's]] help. At some point, inspired by the [[Herald\|Heralds]] and their [[Honorblade\|Honorblades]], the honorspren, along with nine other types of sapient spren, began forming [[Nahel bond\|Nahel bonds]] with humans, giving rise to the [[Order of Windrunners\|Order of Windrunners]]. Back then, they had a reputation for being discerning in their choice of who to bond with, more so than many other spren.
-As his death approached, Honor passed the responsibility of creating honorspren to the [[Stormfather\|Stormfather]]. The great spren made a few of them, including [[Sylphrena\|Sylphrena]], yet soon the [[Recreance\|Recreance]] arrived and the vast majority of honorspren became [[Deadeye\|deadeyes]]. Syl was the only survivor among the Stormfather's children, as she was slumbering at the time. Her fate wasn't known, though, and Stormfather didn't create any new honorspren for centuries. Eventually, he made ten. Those ten created more honorspren, with their children creating more and so on.
-Eventually, the honorspren grew into a large nation once more. Sometime in the recent past, they tried to conquer all of [[Shadesmar\|Shadesmar]] -- a failed attempt that left them with poor reputation among other sapient spren. As a result, these days the honorspren keep to themselves, and it's dangerous for them to travel Shadesmar alone.
-Recently, Sylphrena was rediscovered, and brought back to the other honorspren. When she realized a new Desolation was coming, she escaped, leaving the city she's been staying at to enter the [[Physical Realm\|Physical Realm]] and find someone to bond with. This caused the honorspren to post a huge reward for her return.
-After the [[True Desolation\|True Desolation]] began, however, other honorspren started bonding with humans. Some honorspren came to believe that because [[Singer\|singers]] are the rightful heirs of Roshar, the honorspren should follow the example of the [[Highspren\|highspren]] and side with the [[Fused\|Fused]] and [[Odium\|Odium]].
+Los acusados pueden hablar durante el juicio, y durante el testimonio de los testigos, sin embargo, el juez puede ordenar que sean amordazados a su discreción.[45] Cuando se permite, el público puede hacer preguntas al acusado, pero no puede hacer declaraciones.[39] Si se llama a un testigo demasiado joven o que no puede ser examinado tradicionalmente, el Alto Juez tiene autoridad para interrogar al acusado y hablar en su nombre.[46] Los procedimientos son supervisados por un Alto Juez, que está acompañado por un grupo de funcionarios honorspren.[39]  Si el Alto Juez no está disponible, uno de estos funcionarios puede juzgar en su lugar.[46]
 
-## Notable Honorspren
-[[Sylphrena\|Sylphrena]] (bonded to [[Kaladin\|Kaladin]])
-[[Phendorana\|Phendorana]] (bonded to [[Teft\|Teft]])
-[[Notum\|Notum]]
-[[Borea\|Borea]]
-[[Rua\|Rua]] (bonded to [[Lopen\|Lopen]])
-[[Caelinora\|Caelinora]] (bonded to [[Huio\|Huio]])
-[[Vienta\|Vienta]] (previously bonded to [[Sigzil\|Sigzil]])
-[[Riah\|Riah]]
-[[Sekeir\|Sekeir]]
-[[Yunfah\|Yunfah]]
-## Trivia
-Several honorspren have names derived from wind-related myths and legends -- for example, Sylphrena is named after , wind spirits, while Notum and Borea's names come from  and , the Greek gods of South and North wind respectively. Vaiu seems similarly named after , a Hindu deity of winds.
-Brandon developed honorspren from windspren. Originally, there were only four windspren that could bond people, each corresponding to one of the four cardinal directions (for example, Syl was initially called the East Wind). Over time, as the spren developed, honorspren were created and made distinctive from windspren.
+#### Juicio por testimonio
 
+Un tipo particular de juicio que está disponible bajo la ley honorspren es el **juicio por testimonio**. Rara vez se utiliza, ya que favorece en gran medida a la acusación. Este tipo de juicio debe ser solicitado y aprobado por el juez que precede el caso. Si la solicitud es aceptada, el juicio se celebra en tres partes, cada una en su propio día, en las que la acusación presenta múltiples testigos, y también se permite al acusado presentar su caso. El primer día del juicio, la fiscalía llama a tres testigos para que hablen contra el acusado.[44] El segundo día del juicio es para que el acusado exponga su caso y el público pueda hacerle preguntas. El tercer día, la acusación puede presentar un último testigo, al que el acusado puede interrogar, antes de que se dicte sentencia.[44][39]
 
-https://coppermind.net/wiki/Honorspren
+## Historia
+
+>“*Decidimos formar diez variedades. Diez porque a mi poder le gustaba la simetría. Diez porque Kor me amaba y sabía que eso me hacía feliz. Empezamos por los primeros siete, y luego una variedad nació de Kor en exclusiva. Para compensarlo, y a instancias suyas, también yo creé una variedad que era solo mía casi por completo. Mis ángeles de Honor. *”
+>\- Honor[5]
+
+Durante las [[Épocas Heráldicas]], los honorspren fueron creados por [[Honor]] con la ayuda de [[Cultivación]].[5] En algún momento, inspirados por los [[Heraldo\|Heraldos]] y sus hojas de Honor, los honorspren, junto con otros nueve tipos de spren sapientes, empezaron a formar [[Vínculo Nahel\|vínculos Nahel]] con los humanos, dando lugar a la [[Orden de los Corredores del Viento]].[47] En aquel entonces, tenían fama de ser exigentes a la hora de elegir con quién se vinculaban, más que muchos otros spren.[48]
+
+Al acercarse su muerte, Honor pasó la responsabilidad de crear honorspren al [[Padre Tormenta]]. El gran spren creó unos cuantos, entre ellos [[Sylphrena]], pero pronto llegó la [[Día de la Traición\|Traición]] y la gran mayoría de los honorspren se convirtieron en [[Ojomuerto\|ojomuertos]]. Syl fue la única superviviente entre los hijos del Padre Tormenta, ya que estaba durmiendo en ese momento. Sin embargo, su destino no se conoció, y el Padre Tormenta no creó ningún honorspren nuevo durante siglos. Finalmente, creó diez. Esos diez crearon más honorspren, y sus hijos crearon más y así sucesivamente.[4]
+
+Con el tiempo, los honorspren volvieron a convertirse en una gran nación. En algún momento del pasado reciente, intentaron conquistar toda [[Shadesmar]], un intento fallido que les dejó una mala reputación entre otros spren sapientes.[37] Como resultado, en la actualidad los honorspren se mantienen aislados, y es peligroso para ellos viajar solos por Shadesmar.[49]
+
+Recientemente, Sylphrena fue redescubierta y devuelta a los demás honorspren. Cuando se dio cuenta de que se avecinaba una nueva Desolación, escapó, abandonando la ciudad en la que se encontraba para entrar en el [[Reino Físico]] y encontrar a alguien con quien vincularse,[50][4] lo que provocó que los honorspren publicaran una enorme recompensa por su regreso.[19]
+
+Sin embargo, tras el inicio de la [[Verdadera Desolación]], otros honorspren comenzaron a vincularse con los humanos.[11]
+
+## Honorspren destacados
+
+- [[Sylphrena]] (vinculada a [[Kaladin]])
+
+- [[Phendorana]] (vinculada a [[Teft]])
+
+- [[Notum]]
+
+- [[Borea]]
+
+- [[Rua]] (vinculado a [[Lopen]])
+
+- [[Caelinora]] (vinculada a [[Huio]])[51]
+
+- [[Vienta]] (previamente vinculada a [[Sigzil]])
+
+- [[Riah]]
+
+- [[Sekeir]]
+
+- [[Yunfah]]
+
+## Curiosidades
+
+- Varios honorspren tienen nombres derivados de mitos y leyendas relacionados con el viento: por ejemplo, Sylphrena recibe su nombre de las sílfides, los espíritus del viento, mientras que los nombres de Notum y Borea provienen de Notus y Boreas, los dioses griegos del viento del Sur y del Norte, respectivamente. Vaiu parece tener un nombre similar al de Vayu, una deidad hindú del viento.
+
+- Brandon desarrolló a los honorspren a partir de los vientospren. Originalmente, sólo había cuatro vientospren que podían vincularse a las personas, cada uno de los cuales correspondía a una de las cuatro direcciones cardinales (por ejemplo, Syl se llamaba inicialmente Viento del Este). Con el tiempo, a medida que se desarrollaron los spren, se crearon los honorspren y se diferenciaron de los vientospren.[52]

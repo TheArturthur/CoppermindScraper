@@ -1,21 +1,23 @@
-|**Vevidar**|
+---
+url: "https://es.coppermind.net/wiki/Vevidar"
+---
+|**Vevidar **||
 |-|-|
-|**Profession**|Soldier, Quartermaster|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Soldado, intendente|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Vevidar** is a quartermaster in the army of [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]].
+**Vevidar** es un intendente en el ejército de [[Alezkar]] en [[Roshar]].[1]
 
-## Appearance and Personality
-He is beefy and rolls up the sleeves of his shirt. He makes sure to follow the proper procurement procedures, but also talks to Kaladin in a very informal manner. He is a bit nervous around large sums of money.
+## Apariencia y personalidad
 
-## History
-Vevidar was likely a member of the [[House Kholin\|Kholin]] army, as he appeared to have very high-level responsibities under [[Dalinar\|Dalinar's]] leadership. He maintained an office in [[Urithiru\|Urithiru]] where he worked with a stout woman, likely his wife, who served as his scribe.
-He was charged with delivering two large bags of uncut [[/wiki/Polestone#Emerald]] from the Alethi royal gemstone reserve to [[Kaladin\|Kaladin]], who had requisitioned them for use in training the [[Knights Radiant\|Knights Radiant]] and their [[Squire\|squires]] due to their capacity to hold a large amount of [[Stormlight\|Stormlight]]. The gems were worth a princely sum, and Vevidar was nervous about holding them, despite the presence of additional security guards. Kaladin had been secretive about his request, presumably due to the value of the emeralds, and picked the gems up in Vevidar's office after [[Lyn\|Lyn]] delivered a message that they were ready for collection. Vevidar and his wife made sure that Kaladin's paperwork was in order and that he stamped it with his captain's seal before giving him the bags. Vevidar was amazed that Kaladin was allowed to use the gems, but was happy to see them out of his office. However, Kaladin told him that he would be checking gems in and out daily since he only wanted them if they were full of Stormlight.
+Es una persona corpulenta que se arremanga la camisa. Se asegura de seguir los procedimientos de adquisición apropiados, pero habla con Kaladin de manera muy informal. Se pone algo nervioso alrededor de grandes cantidades de dinero.[1]
 
+## Historia
 
+Vevidar probablemente fue miembro del ejército [[Casa Kholin\|Kholin]], puesto que parece tener responsabilidades de alto nivel bajo el liderazgo de [[Dalinar]]. Llevaba una oficina en [[Urithiru]] donde trabajaba con una mujer gruesa, posiblemente su mujer, quien hacía las veces de su escriba.[1]
 
-https://coppermind.net/wiki/Vevidar
+Se le encargó la entrega de dos grandes bolsas de [[Piedrabase\|esmeraldas]] sin tallar procedentes de la reserva real alezi de gemas a [[Kaladin]], que las había solicitado para emplearlas en el entrenamiento de los [[Caballeros Radiantes]] y sus [[Escudero\|escuderos]] debido a su capacidad para mantener grandes cantidades de [[Luz tormentosa\|luz tormentosa]]. Las gemas valían una espléndida fortuna, y Vevidar se puso nervioso al portarlas, a pesar de la presencia adicional de guardias de seguridad. Kaladin había sido reservado con su petición, presumiblemente por el valor de las esmeraldas, y recogió las gemas de la oficina de Vevidar después de que [[Lyn]] avisara de que ya estaban listas para ello. Vevidar y su mujer se aseguraron de que el papeleo de Kaladin estuviese en orden y de que lo sellara con el su sello de capitán antes de entregarle las bolsas. A Vevidar le asombró que Kaladin tuviese permitido usar las gemas, pero se puso contento al verlas fuera de su oficina. Sin embargo, Kaladin le dijo que comprobaría las gemas a diario porque tan solo las quería si estaban llenas de luz tormentosa.[1]

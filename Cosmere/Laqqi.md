@@ -1,16 +1,18 @@
-|**Laqqi**|
+---
+url: "https://es.coppermind.net/wiki/Laqqi"
+---
+|**Laqqi **||
 |-|-|
-|**Nation**|[[Emul\|Emul]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Emul]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Laqqi** is a village in central [[Emul\|Emul]] on [[Roshar\|Roshar]]. It lies in a rural area near the country's northern border with [[Azir\|Azir]].
+**Laqqi** es un pueblo en el centro de [[Emul]], en [[Roshar]]. Se encuentra en una zona rural cercana a la frontera norte del país con [[Azir]]..[1]
 
-## History
-Laqqi and the surrounding lands were contested as part of the war in Emul during the [[True Desolation\|True Desolation]]. [[Odium\|Odium's]] forces took control of most of Emul early in the war, but by early 1175, Azish forces fighting for the [[Coalition of monarchs\|coalition of monarchs]] recaptured the northern half of the country.
-After deciding to launch an offensive into Emul, [[Dalinar\|Dalinar]] set up a warcamp in Laqqi due to its strategic location about a three day march away from the battlefront. A large number of coalition troops, [[Knights Radiant\|Knights Radiant]], and leaders temporarily relocated to the city. New tents and buildings were erected, and the village was fortified against storms and [[Singer\|singer]] attacks. In keeping with cultural norms, the [[Alethi\|Alethi]] leaders stayed in austere stone lodging, while the Azish built the [[Prime Aqasix\|Prime Aqasix]] luxurious quarters. Laqqi served as an effective base, and the offensive into Emul was ultimately successful.
-The warcamp in Laqqi was the site of Odium and Dalinar's agreement to hold a [[Contest of champions\|contest of champions]].
+## Historia
 
+Laqqi y las tierras circundantes fueron disputadas como parte de la guerra de Emul durante la [[Verdadera Desolación]]. Las fuerzas de [[Odium]] tomaron el control de la mayor parte de Emul al principio de la guerra,[2] pero a principios de 1175, Las fuerzas de Azir que luchaban por la [[Coalición de monarcas\|coalición de monarcas]] reconquistaron la mitad norte del país.[1][3]
 
+Tras decidir lanzar una ofensiva contra Emul, [[Dalinar]] estableció un campamento de guerra en Laqqi debido a su ubicación estratégica, a unos tres días de marcha del frente de batalla.[4] Un gran número de tropas de la coalición, [[Caballeros Radiantes]] y líderes se trasladaron temporalmente a la ciudad.[4] Se levantaron nuevas tiendas y edificios, y la aldea se fortificó contra tormentas y ataques de [[Cantores\|cantores]].[5] De acuerdo con las normas culturales, los líderes [[Alezi\|alezi]] se alojaron en austeros alojamientos de piedra, mientras que los azishianos construyeron los lujosos aposentos del [[Aqasix Supremo]].[6] Laqqi sirvió como una base eficaz, y la ofensiva hacia Emul fue finalmente un éxito.[7]
 
-https://coppermind.net/wiki/Laqqi
+El campamento de guerra de Laqqi fue el lugar donde Odium y Dalinar acordaron celebrar un duelo de campeones.[8]

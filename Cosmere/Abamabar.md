@@ -1,16 +1,15 @@
-|**Abamabar**|
+---
+url: "https://es.coppermind.net/wiki/Abamabar"
+---
+|**Abamabar **||
 |-|-|
-|**Era**|[[Heraldic Epochs\|Heraldic Epochs]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Era **|[[Épocas Heráldicas]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“* I walked from Abamabar to [[Urithiru\|Urithiru]].*”
-\- Eighth Parable of The Way of Kings[1]
+>“* Caminé desde Abamabar hasta [[Urithiru]]. *”
+>\- Octava Parábola de El camino de los reyes[1]
 
+**Abamabar** era un lugar en [[Roshar]] durante las [[Épocas Heráldicas]].
 
-**Abamabar** was a location on [[Roshar\|Roshar]] during the [[Heraldic Epochs\|Heraldic Epochs]].
-[[Nohadon\|Nohadon]] claimed to have walked from Abamabar to [[Urithiru\|Urithiru]] in [[The Way of Kings (in-world)\|The Way of Kings]]. [[Dalinar Kholin\|Dalinar Kholin]] believed that this was a long distance. It is unknown whether Abamabar was a city or not, but it seems likely as Urithiru was a city.
-
-
-
-https://coppermind.net/wiki/Abamabar
+[[Nohadon]] afirmó haber caminado desde Abamabar hasta [[Urithiru]] en [[El camino de los reyes (in-world)\|El camino de los reyes]].[2] [[Dalinar Kholin]] creía que era una distancia larga. Se desconoce si Abamabar era una ciudad o no, pero parece probable, ya que Urithiru era una ciudad.

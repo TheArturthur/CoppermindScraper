@@ -1,45 +1,34 @@
-|**Tsa**|
+---
+url: "https://es.coppermind.net/wiki/Tsa"
+---
+|**Tsa **||
 |-|-|
-|**Titles**|Queen|
-|**Skills**|Architect|
-|**Religion**|Worships [[Nomon\|Nomon]]|
-|**Era**|[[Heraldic Epochs\|Heraldic Epochs]]|
-|**Nationality**|[[Natan\|Natan]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Títulos **|Reina|
+|**Habilidades **|Arquitecta|
+|**Religión **|Venera a [[Nomon]]|
+|**Era **|[[Épocas Heráldicas]]|
+|**Nacionalidad **|[[De Natan\|de Natan]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Queen Tsa** was a ruler of the [[Silver Kingdoms\|Silver Kingdom]] of [[Natanatan\|Natanatan]] on [[Roshar\|Roshar]] at some point during the [[Heraldic Epochs\|Heraldic Epochs]]. In addition to being queen, she was an architect and designed great towers in one of her cities. She is known to some modern Rosharans through a folk tale about the Natan people.
+La **reina Tsa** fue una gobernante del [[Reinos Plateados\|Reino Plateado]] de [[Natanatan]], en [[Roshar]], antes de su caída. Además de ser reina, era arquitecta y diseñó grandes torres en una de sus ciudades.[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Tsa es pía y extremadamente devota a [[Nomon]], quien según las creencias de la gente de Natanatan era representado por la luna Nomon.[1] También es bastante astuta, visto que pudo engañar a [[Mishim]].[1] Además es una arquitecta extremadamente hábil, dado que su pueblo no fue capaz de encontrar un solo defecto en el diseño de ninguna de sus torres.[1]
 
-3. [[#In Mythology]] 
-3. [[#Modern Day]] 
+## Historia
 
+### En la mitología
 
-4 Notes. [[#Notes]] 
+Un cuento popular acerca de la reina Tsa y «la más lista de las tres lunas», Mishim, se utiliza para explicar por qué los natanos tienen la piel de color azul.[1] En dicha historia, Mishim trata en primer lugar de convencer a la reina para intercambiar lugares tentándola con descripciones de las maravillosas vistas que se tienen desde los cielos. Sin embargo, Tsa rechaza todos los avances de Mishim, respondiéndole que tales vistas no pertenecen a los mortales. Finalmente, no obstante, Mishim convence a Tsa para que intercambien lugares diciéndole a la reina que una de sus torres tiene un defecto que tan solo es visible desde arriba. Mishim advierte de que el intercambio sería peligroso, dado que debían ocultárselo a la luna [[Nomon]], por lo que Tsa promete hacerse pasar por Mishim y solo mirar sus torres.[1]
 
+Mishim pasa la noche de fiesta entre mortales y está tan cautivada por las festividades que no recuerda que tiene que regresar al cielo hasta que el sol ya ha salido y Tsa, como luna, ya se ha puesto. En consecuencia, se ve obligada a pasar el siguiente día en Roshar, durante el cual teme que sus hermanos descubran lo que ha hecho y así llega a conocer lo que es la inquietud. A pesar de todo, cuando [[Salas]] y más tarde Nomon se alzan, ninguno de los dos la reprende. Finalmente, cuando Tsa se alza, Mishim la llama para preguntarle qué había ocurrido. Tsa le responde que las otras lunas se habían dado cuenta del engaño tan pronto como las dos habían intercambiado lugares y que la habían recibido con festines y canciones, lo que le da celos a Mishim, puesto que sus hermanos nunca habían interactuado así con ella. Tsa comenta que puede que se quede como la luna en vez de volver a Roshar, provocando que Mishim conociera la añoranza. Mishim intenta justificar que Tsa debe regresar, ya que, al haber observado las constelaciones y escuchado a los [[Estrellaspren\|estrellaspren]], había roto su promesa de mirar únicamente las torres. Tsa le responde que su promesa no se ha roto, puesto que el propio Nomon le había dado permiso para hacerlo, pero finalmente cede y acepta regresar a Roshar.[1]
 
-## Appearance and Personality
-Tsa is pious and extremely devoted to [[Nomon\|Nomon]], a moon of [[Roshar\|Roshar]] that was personified and worshipped as a deity by the people of Natanatan. She is also quite clever, as she was said to be able to deceive [[Mishim\|Mishim]].
+Cuando Mishim se ponía aquella misma noche, no obstante, se muestra confundida al escuchar una canción que nunca antes había escuchado, la cual describe como «una canción de risa, de belleza».[1] Unos meses más tarde, cuando está pasando por encima de la ciudad de Tsa, Mishim comprende la canción al ver a Tsa con un niño con la piel de un tenue azul en brazos y se da cuenta de que ha sido engañada. Tsa quería pasar una noche en los cielos para poder tener un hijo con Nomon, a quien los natanos tenían en alta estima.[1]
 
-## Attributes and Abilities
-She is an extremely skilled architect, as her towers reach great heights and her inspectors are unable to find any flaws in their design. She is considered to be the greatest queen in Natanatan's history, and Natanatan flourished as a land of great culture under her rule.
+### En la actualidad
 
-## History
-### In Mythology
-A folk tale about Queen Tsa and "the cleverest of the three moons," Mishim, is used to explain why the people of Natan have blue skin. In the story, Mishim first tries to convince the queen to swap places with her by enticing her with descriptions of the marvelous sights of the heavens. Tsa turns down all of Mishim's advances, however, by telling her that such sights are not for mortals. Finally, however, Mishim convinces Tsa to trade places with her by telling the queen that one of her towers has a flaw that is only visible from above. Mishim warns that this swap will be dangerous, as they must conceal it from the blue moon [[Nomon\|Nomon]], and Tsa promises to pretend to be Mishim and to look only on her towers.
-Mishim spends her night among mortals partying and is so caught up in the festivities that she does not remember that she has to return to the sky until the sun had already risen and Tsa, as the moon, had already set. As a result, she has to spend the next day on Roshar, during which she fears her siblings will discover what she has done and comes to understand the emotion of anxiety. Yet when [[Salas\|Salas]] and then Nomon rise, neither call out to chastise her. At last, when Tsa rises, Mishim calls out to her to ask what had happened. Tsa replies that the other moons realized what had happened as soon as the two had swapped places and that they had welcomed her with feasts and songs, which makes Mishim jealous, as her siblings had never interacted with her like that before. Tsa then remarks that she might stay as the moon rather than return to Roshar, which prompts Mishim to understand the emotion of loss. Mishim attempts to argue that Tsa must return, because, by looking at the constellations and listening to the [[Starspren\|starspren]], she has broken her promise to look only on the towers. Tsa replies that her promise is not broken, for Nomon himself gave her permission to do so, but eventually relents and agrees to return to Roshar.
-As Mishim sets that night, however, she is confused, as she hears a song she has never heard before, which she describes as "a song of laughter [and] of beauty." A few months later, when she is passing over Tsa's city, Mishim understands this song as she sees Tsa holding a baby boy with faintly blue skin and realizes that she was tricked. Tsa wanted to spend a night in the heavens so that she could have a child by Nomon, whom the people of Natan held in high regard. The Natan people are said to have retained blue skin as Nomon's descendants.
+[[Sigzil]] intenta utilizar esta historia para explicarle a [[Kaladin]] por qué se siente responsable de abordar las diferencias religiosas dentro del [[Puente Cuatro]], pero no es capaz de contarla correctamente y termina confundiendo aún más a Kaladin.[2]
 
-### Modern Day
-[[Sigzil\|Sigzil]] attempted to use the story to explain to [[Kaladin\|Kaladin]] why he felt responsible for addressing the religious differences in [[Bridge Four\|Bridge Four]], but he failed to tell it properly and only ended up further confusing Kaladin. Sigzil does not believe that the story is the true explanation of why Natan people have blue skin.
-During the [[Siege of Kholinar\|Siege of Kholinar]], [[Shallan\|Shallan]] saw [[Hoid\|Hoid]] in a market telling the folk tale about Tsa and Mishim. According to Hoid, the story also explained why the "still crafty" Mishim had never tried to leave her place in the heavens since then. Hoid created intricate smoke figures while telling the story, despite not holding any [[Stormlight\|Stormlight]]. Shallan felt like there was something almost supernatural about the smoke, indicating that Hoid was likely using [[Yolish Lightweaving\|Yolish Lightweaving]]. After telling the story, Hoid appeared exhausted and ignored all requests for another story.
-
-
-
-https://coppermind.net/wiki/Tsa
+Durante el [[Asedio a Kholinar\|asedio a Kholinar]], [[Shallan]] ve a [[Hoid]] en un mercado narrando el cuento popular sobre Tsa y Mishim. Según Hoid, la historia también explica por qué desde entonces la «aún astuta» Mishim nunca ha intentado abandonar su sitio en los cielos.[1] Hoid crea figuras de humo mientras cuenta la historia, a lo que Shallan reacciona pensando que «no puede ser natural».[1] Tras contar la historia, Hoid se muestra exhausto e ignora todas las peticiones de que cuente otra.

@@ -1,39 +1,32 @@
-|**Velat**|
+---
+url: "https://es.coppermind.net/wiki/Velat"
+---
+|**Velat **||
 |-|-|
-|**Profession**|Scholar|
-|**Groups**|Kholin army|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|Erudita|
+|**Grupo **|Ejército de Kholin|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-Brightness **Velat** is an [[Alethi\|Alethi]] [[Lighteyes\|lighteyes]] and scholar on [[Roshar\|Roshar]] specializing in cartography.
+La brillante **Velat** es una [[Alezi\|alezi]] [[Ojos claros\|ojos claros]] y erudita en [[Roshar]] especializada en cartografía.[1][2][3]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+Velat es de mediana edad y lleva trenzas apretadas en el pelo. [[Navani Kholin]] cree que intenta ser la madre de todos los que la rodean.[3]
 
-2. [[#War of Reckoning]] 
-2. [[#True Desolation]] 
+## Historia
 
+### Guerra de la Venganza
 
-3 Notes. [[#Notes]] 
+Durante la [[Guerra de la Venganza]], Velat vivió probablemente en el campamento de guerra de [[Casa Kholin\|Kholin]] en las [[Llanuras Quebradas]]. Hacia el final de la guerra, [[Shallan Davar]] fue escoltada a las mesetas por las tropas de [[Dalinar]] para que pudiese observar una crisálida de [[Abismoide\|abismoide]]. Cuando [[Kaladin]] y Shallan se quedaron varados en un abismo, ella le dijo que no llevaba ningún mapa consigo porque había estado usando mapas que le había prestado Velat.[1]
 
+Velat formaba parte, presumiblemente, de un numeroso grupo de escribas y cartógrafos de [[Dalinar Kholin]] que lo acompañaron cuando dirigió una expedición de exploración a las Llanuras Quebradas.[4] Este grupo de eruditos, incluido el cartógrafo real [[Isasik Shulin]], fue posteriormente reclutado por Shallan y [[Navani]] mientras intentaban determinar la ubicación de la [[Puerta Jurada]] en [[Sedetormenta]].[5][4]
 
-## Appearance and Personality
-Velat is middle-aged and wears tight braids in her hair. [[Navani Kholin\|Navani Kholin]] believes that she tries to mother everyone around her.
+Cuando la expedición se acercó a [[Narak]], Velat trabajó con [[Inadara]] e Isasik para interpretar un mapa del interior de las Llanuras Quebradas dibujado por Shallan.[2] Sin embargo, el mapa de Shallan no era del todo exacto, y la nueva información de un explorador permitió finalmente a Shallan precisar la ubicación de la Puerta Jurada.[2]
 
-## History
-### War of Reckoning
-During the [[War of Reckoning\|War of Reckoning]], Velat likely lived in the [[House Kholin\|Kholin]] warcamp on the [[Shattered Plains\|Shattered Plains]]. Towards the end of the war, [[Shallan Davar\|Shallan Davar]] was escorted onto the plateaus by [[Dalinar\|Dalinar's]] troops so that she could observe a [[Chasmfiend\|chasmfiend]] chrysalis. When [[Kaladin\|Kaladin]] and Shallan became stranded in a chasm, she told him that she did not have any maps with her because she had been using maps that she borrowed from Velat.
-Velat was presumably among a large group of [[Dalinar Kholin\|Dalinar Kholin's]] scribes and cartographers that accompanied him as he led a scouting expedition into the Shattered Plains. This group of scholars, including the royal cartographer [[Isasik Shulin\|Isasik Shulin]], was later co-opted by Shallan and [[Navani\|Navani]] as they attempted to determine the location of the [[Oathgate\|Oathgate]] at [[Stormseat\|Stormseat]].
-When the expedition approached [[Narak\|Narak]], Velat worked with [[Inadara\|Inadara]] and Isasik to interpret a map of the inner portion of the Shattered Plains drawn by Shallan. However, Shallan's map was not completely accurate, and new information from a scout ultimately allowed Shallan to pinpoint the location of the Oathgate.
+### Verdadera Desolación
 
-### True Desolation
-During the [[True Desolation\|True Desolation]], Velat moved to [[Urithiru\|Urithiru]] and continued working as a cartographer for the [[Coalition of monarchs\|coalition of monarchs]]. She participated in early missions of the *[[Fourth Bridge\|Fourth Bridge]]*, working with engineers to chart out courses for the airship. She had some apprehension about flying on the ship, but she was the best cartographer available because Isasik was busy with other tasks. While the *Fourth Bridge* was underway, she tethered herself to the deck; she wished that Navani would do the same. She also provided maps to other members of the coalition, including [[Dieno enne Calah\|Dieno enne Calah]].
-
-
-
-https://coppermind.net/wiki/Velat
+Durante la [[Verdadera Desolación]], Velat se trasladó a [[Urithiru]] y siguió trabajando como cartógrafa para la [[Coalición de monarcas\|coalición de monarcas]]. Participó en las primeras misiones del *[[Cuarto Puente]]*, trabajando con los ingenieros para trazar los rumbos de la aeronave. Tenía cierto recelo a volar en la nave, pero era la mejor cartógrafa disponible porque Isasik estaba ocupado con otras tareas. Mientras el *Cuarto Puente* estaba en marcha, se amarró a la cubierta; deseaba que Navani hiciese lo mismo. También proporcionó mapas a otros miembros de la coalición, incluido a [[Dieno enne Calah]].[3]

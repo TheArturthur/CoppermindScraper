@@ -1,13 +1,13 @@
-|**Ken Harris**|
+---
+url: "https://es.coppermind.net/wiki/Ken_Harris"
+---
+|**Ken Harris **||
 |-|-|
-|**Profession**|Police officer|
-|**Homeworld**|[[Evensong\|Evensong]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Defending Elysium\|Defending Elysium]]*|
+|**Oficio **|Oficial de policía|
+|**Mundo natal **|[[Vísperas]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[La defensa del Elíseo]]*|
 
-**Ken Harris** is a police officer on [[Evensong\|Evensong]].
-In 2211, a piece of carapace, presumed to be from the recently-missing [[Varvax\|Varvax]] ambassador, is found in a burning station on Evensong, and Harris is one of the officers investigating the incident under Captain [[Orson Ansed\|Orson Ansed]]; at that point, Ansed considers him a "new kid." He leads Ansed into the building, shows him the burned piece of carapace, and reports that the sensor net recorded nothing. He also notes that the burners are emptied only once a month and that, if the body had been in there any longer, there probably would not have been any traces left. Finally, he informs Ansed that the worker who found the carapace already told the media.
+**Ken Harris** es un agente de policía en [[Vísperas]].[1]
 
-
-
-https://coppermind.net/wiki/Ken_Harris
+En 2211, se encuentra un trozo de caparazón, presuntamente del embajador [[Varvax\|varvax]] recientemente desaparecido, en una estación incendiada en Vísperas, y Harris es uno de los oficiales que investigan el incidente bajo las órdenes del capitán [[Orson Ansed]]; en ese momento, Ansed lo considera un "chico nuevo". Lleva a Ansed al edificio, le muestra el trozo de caparazón quemado e informa de que la red de sensores no registró nada. También señala que los quemadores sólo se vacían una vez al mes y que, si el cuerpo hubiera estado allí más tiempo, probablemente no habría quedado ningún rastro. Por último, informa a Ansed de que el trabajador que encontró el caparazón ya se lo contó a los medios de comunicación.[1]

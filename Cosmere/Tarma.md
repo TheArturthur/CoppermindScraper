@@ -1,16 +1,16 @@
-|**Tarma**|
+---
+url: "https://es.coppermind.net/wiki/Tarma"
+---
+|**Tarma **||
 |-|-|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“* Eleven years of war, and nine out of ten people I once ruled are dead. Do we even have kingdoms to lead any longer?*”
-\- Nohadon to Dalinar[1]
+>“* Once años de guerra, y nueve de cada diez personas a quienes una vez goberné han muerto. ¿Tenemos ya reinos que dirigir? *”
+>\- Nohadon a Dalinar[1]
 
+**Tarma** fue un reino de [[Roshar]] durante la [[Desolación\|Desolaciones]] de las [[Épocas Heráldicas]].[1]
 
-**Tarma** was a kingdom on [[Roshar\|Roshar]] during the [[Desolation\|Desolations]] of the [[Heraldic Epochs\|Heraldic Epochs]].
-In one of Highprince [[Dalinar Kholin\|Dalinar Kholin's]] [[Dalinar's visions\|visions]], King [[Nohadon\|Nohadon]] spoke of Tarma to Dalinar, who had taken the appearance of [[Karm\|Karm]]. Nohadon believed that Tarma, like [[Eiliz\|Eiliz]], would likely not survive the aftermath of the Desolation as too many of its people had perished.
-Tarma was not well known by the [[Era of Solitude\|Era of Solitude]], Dalinar had never heard of the place.
+En una de las [[Visiones de Dalinar\|visiones]] de [[Dalinar Kholin]], el rey [[Nohadon]] habló de Tarma a Dalinar, que había tomado la apariencia de [[Karm]]. Nohadon creía que Tarma, al igual que [[Eiliz]], probablemente no sobreviviría a las secuelas de la Desolación, ya que demasiados de sus habitantes habían perecido.[1]
 
-
-
-https://coppermind.net/wiki/Tarma
+Tarma no era muy conocida en la [[Era de la Soledad]], Dalinar nunca había oído hablar del lugar.[1]

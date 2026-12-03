@@ -1,37 +1,33 @@
-|**Hrdalm**|
+---
+url: "https://es.coppermind.net/wiki/Hrdalm"
+---
+|**Hrdalm **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“*Great Honor in you, Prince [[Adolin\|Adolin]]. Great Passion in me at this aid.*”
-\-Hrdalm[1]
+>“*Gran Honor en ti, príncipe [[Adolin]]. Gran Pasión en mí por esta ayuda. *”
+>\- Hrdalm[1]
 
+**Hrdalm** es un [[Thayleño\|thayleño]] [[Shardbearer]] y un alto guardia que vivía en [[Ciudad Thaylen]], en [[Roshar]], durante la [[Era de la Soledad]].[1] Ayudó a derrotar a uno de los [[Tronador\|tronadores]] durante la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]].
 
-**Hrdalm** is a [[Thaylen\|Thaylen]] [[Shardbearer\|Shardbearer]] and a highguard who lived in [[Thaylen City\|Thaylen City]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]]. He helped to defeat one of the [[Thunderclast\|thunderclasts]] during the [[Battle of Thaylen Field\|Battle of Thaylen Field]].
+## Apariencia y personalidad
 
-## Contents
+Hrdalm tiene una personalidad jovial y sociable.[1] Es muy servicial, más que dispuesto a trabajar con Adolin para acabar con el [[Tronador\|tronador]]. Hrdalm expresó su profunda gratitud hacia Adolin e hizo una reverencia a [[Mayalaran\|Maya]] cuando Adolin le prestó a Hrdalm la [[Hoja esquirlada\|hoja esquirlada]] después de que éste no pudiese continuar la batalla.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Se desconoce el aspecto físico de Hrdalm, pero suele llevar su armadura esquirlada negra.[1] El yelmo tenía cejas thayleñas estilizadas con forma de cuchillos que se desplazan hacia atrás. La armadura estaba pintada de negro y bordeada con un dibujo triangular de escamas entrelazadas.
 
+Hrdalm es capaz de hablar algo en [[Alezi\|alezi]].[1]
 
-## Appearance and Personality
-Hrdalm has a jovial and companionable personality. He is very helpful, more than willing to work with Adolin to take down the [[Thunderclast\|thunderclast]]. Hrdalm expressed deep gratitude towards Adolin and reverence to [[Mayalaran\|Maya]] when Adolin lent Hrdalm the [[Shardblade\|Shardblade]] after he was unable to continue the battle.
-Hrdalm's physical appearance is unknown, but he often wears his black Shardplate. The helm had stylized Thaylen eyebrows shaped like backward sweeping knives. The Plate was painted black and skirted with a triangular pattern of interlocking scales.
-Hrdalm is able to speak in broken [[Alethi\|Alethi]].
+## Atributos y habilidades
 
-## Attributes and Abilities
-Hrdalm owns the [[Shardplate\|Shardplate]] named [[Cvaderln\|Cvaderln]], which had been in his family for generations. He has been trained to use Shardplate and a [[Shardhammer\|Shardhammer]], both of which he owns. He is also capable of ably using a [[Shardblade\|Shardblade]]. He is very skilled with his Shards, able to capably defend himself against both a thunderclast and the [[Fused\|Fused]].
+Hrdalm posee la [[Armadura esquirlada\|armadura esquirlada]] llamada [[Cvaderln]],[1] que había pertenecido a su familia durante generaciones.[2] Ha sido entrenado para usar armadura esquirlada y un [[Martillo esquirlado\|martillo esquirlado]], ambos de su propiedad.[1] También es capaz de utilizar hábilmente una [[Hoja esquirlada\|hoja esquirlada]].[1] Es muy hábil con sus esquirlas, capaz de defenderse tanto de un tronador como de un [[Fusionado]].
 
-## History
-As Hrdalm possesses [[Shardplate\|Shardplate]], he was born into one of the eight ancient Thaylen houses to own Shards. Hrdalm likely received his Shard from his father in his youth.  After receiving his Shard, he served as a member of the highguard, protecting the Thaylen throne. 
-In 1174, during the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Hrdalm came to help Adolin fight the [[Thunderclast\|thunderclast]] [[Kai-garnis\|Kai-garnis]]. He agreed to act as distraction for the monster while Adolin attacked it. However he shortly ended up being pinned by two [[Fused\|Fused]] and saved by Adolin throwing [[Maya\|Maya]] at one of the Fused. He expressed amazement at this feat. After Adolin was chased by the thunderclast down to a lower tier of the city, Hrdalm somehow lost his [[Shardhammer\|Shardhammer]] during the fighting but eventually began using one of the Fused's lances. Hrdalm then climbed down to the lower tier himself and found the injured Adolin. He commanded Adolin to rest as he was too injured to continue. Adolin lent Maya to Hrdalm for the rest of the battle against the thunderclast. He expressed deep reverence and gratitude to Adolin for his generosity. Hrdlam and [[Renarin Kholin\|Renarin Kholin]] immobilized the thunderclast together, Renarin serving as a distraction while Hrdalm cut both of the thunderclast's legs off at the knees.
+## Historia
 
+Como Hrdalm posee una [[Armadura esquirlada\|armadura esquirlada]], nació en una de las ocho antiguas casas thayleñas que poseen esquirlas.[1][2] Hrdalm probablemente recibió su esquirla de su padre en su juventud.[1] Tras recibir su esquirla, sirvió como miembro de la alta guardia, protegiendo el trono thayleño.
 
-
-https://coppermind.net/wiki/Hrdalm
+En 1174, durante la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], Hrdalm vino a ayudar a Adolin a luchar contra el [[Tronador\|tronador]][1] [[Kai-garnis]].[3] Aceptó actuar como distracción para el monstruo mientras Adolin lo atacaba. Sin embargo poco después acaba inmovilizado por dos [[Fusionado\|Fusionados]] y salvado por Adolin lanzando [[Maya]] a uno de los Fusionados. Expresó su asombro ante esta hazaña. Después de que Adolin fuese perseguido por el tronador hasta un nivel inferior de la ciudad, Hrdalm perdió de algún modo su [[Martillo esquirlado\|martillo esquirlado]] durante la lucha, pero finalmente empezó a utilizar una de las lanzas de los Fusionados. Entonces, Hrdalm bajó él mismo a la parte inferior y encontró a Adolin herido. Ordenó a Adolin que descansase, ya que estaba demasiado herido para continuar. Adolin prestó a Maya a Hrdalm durante el resto de la batalla contra el tronador. Expresó su profunda reverencia y gratitud a Adolin por su generosidad. Hrdlam y [[Renarin Kholin]] inmovilizaron juntos al tronador, Renarin sirviendo de distracción mientras Hrdalm le cortaba ambas piernas por las rodillas.

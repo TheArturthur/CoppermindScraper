@@ -1,12 +1,10 @@
-|**Isadan Sao**|
+---
+url: "https://es.coppermind.net/wiki/Isadan_Sao"
+---
+|**Isadan Sao **||
 |-|-|
-|**Profession**|Cartographer|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Oficio **|Cartographer|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Isadan Sao** is a cartographer on [[Sel\|Sel]]. They made a map of [[Arelon\|Arelon]] after the [[Reod\|Reod]].
-
-
-
-https://coppermind.net/wiki/Isadan_Sao
+**Isadan Sao** es un cartógrafo de [[Sel]]. Hizo un mapa de [[Arelon]] después del [[Reod]].[1]

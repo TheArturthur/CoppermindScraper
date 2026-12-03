@@ -1,18 +1,18 @@
-|**Boriar**|
+---
+url: "https://es.coppermind.net/wiki/Boriar"
+---
+|**Boriar **||
 |-|-|
-|**Died**|1173|
-|**Titles**|[[Highprince\|Highprince]] of [[Jah Keved\|Jah Keved]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|1173|
+|**Títulos **|[[Alto príncipe]] de [[Jah Keved]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-Highprince **Boriar** is a [[Highprince\|highprince]] of [[Jah Keved\|Jah Keved]].
+El alto príncipe **Boriar** es un [[Alto príncipe\|alto príncipe]] de [[Jah Keved]].[1]
 
-## History
-Highprince Boriar was one of several highprinces that participated in the Veden Succession War following the assassination of King [[Hanavanar\|Hanavanar]] by the [[Szeth\|Assassin in White]].
-One of Boriar's rivals was Highprince Valam. Boriar was likely one of the seven factions that fought for control of [[Vedenar\|Vedenar]]. Boriar was defeated and killed, although his manner of death is unknown. The newly crowned King Valam, unaware of Boriar's death, wondered what Boriar and the other highprinces would make of Valam making King [[Taravangian\|Taravangian]] as his heir. Taravangian informed Valam of Boriar and the other highprinces' deaths.
+## Historia
 
+El alto príncipe Boriar era uno de los vbarios altos príncipes que participaron el la Guerra de sucesión Veden[1] tras el asesinato del rey [[Hanavanar]] por el [[Szeth\|asesino de blanco]].[2]
 
-
-https://coppermind.net/wiki/Boriar
+Uno de lo srivales de Boriar era el alto príncipe Valam.[1] Boriar era posiblemente una de las siete facciones que lucharon por el control de [[Vedenar]]. Boriar fue derrotado y asesinado, aunque su forma de morir se desconoce. El nuevamente coronado Valam, no consciente de la muerte de Boriar, se preguntaba lo que Boriar y los otros altos príncipes le harían si convertía al rey [[Taravangian]] en su heredero. Taravangian informó a Valam de la muerte de Boriar ay los otros altos príncipes.

@@ -1,66 +1,56 @@
-|**Tukks**|
+---
+url: "https://es.coppermind.net/wiki/Tukks"
+---
+|**Tukks **||
 |-|-|
-|**Died**||
-|**Profession**|Sergeant in Amaram's army|
-|**Groups**|Amaram's army, [[Takers\|Takers]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|[1]|
+|**Oficio **|Sargento en el Ejército de Amaram|
+|**Grupo **|Ejército de Amaram, [[Tomadores]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*Care. The key to fighting isn't lack of passion, it's controlled passion. Care about winning. Care about those you defend. You have to care about something.*”
-\-Tukks[2]
+>“*Care. The key to fighting isn't lack of passion, it's controlled passion. Care about winning. Care about those you defend. You have to care about something. *”
+>\- Tukks[2]
 
+**Tukks** es un sargento [[Alezi\|alezi]] en [[Roshar]]. Es el líder de los [[Tomadores]], un escuadrón de soldados en el ejército de [[Meridas Amaram]] que incluía a [[Kaladin]].[1]
 
-**Tukks** is an [[Alethi\|Alethi]] sergeant on [[Roshar\|Roshar]]. He leads the [[Takers\|Takers]], a squad of soldiers in [[Meridas Amaram\|Meridas Amaram's]] army that included [[Kaladin\|Kaladin]].
+## Apariencia y personalidad
 
-## Contents
+Tukks es más joven que muchos sargentos. Es un hombre bajo con mejillas hundidas, y hay algo extraño con sus rasgos.[3] A veces mastica corteza de [[Profundo\|profundo]].[3]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Relationships. [[#Relationships]] 
+Tukks reprende a sus hombres a menudo[4] y Kaladin considera que es "ruidoso, intolerante y profundamente áspero", aunque admite que también es sabio.[5] Tukks es mucho más empático e introspectivo que otros soldados.[4][3]
 
-4. [[#Kaladin]] 
+## Atributos y habilidades
 
+Tukks tiene una gran habilidad con la lanza, ya que entrena a otros soldados a blandirla en batalla. Se sorprende de la proficiencia natural que parece tener Kaladin con el arma, y es capaz de ayudarle a refinar sus habilidades[4] Emfatiza la necesidad de practicar, tanto para ganar talento como para evitar quedar paralizado en combate.[5][3]
 
-5 Quotes. [[#Quotes]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+Tukks es un líder militar efectivo. Fue ascendido a sargento muy jóven, y entiende bien las dinámicas de su escuadrón. Intenta darles conciencia de facetas de su personalidad que les podrían afectar negativamente en el campo de batalla.[3] Les castigará cuando sea necesario asignandoles trabajos de baja categoría o usando castigos físicos.[3][6]
 
+## Historia
 
-## Appearance and Personality
-Tukks is younger than most sergeants. He is a short man with sunken cheeks, and there is something "off" about his features. He sometimes chews [[Fathom tree\|fathom]] bark.
-Tukks often chides his men and Kaladin considers him to be "loud, intolerant, and profoundly acerbic", although he admits that he is wise. Tukks is far more empathetic and introspective than other soldiers.
+Tukks se unió al ejército de [[Meridas Amaram]] en algún momento de su juventud. Por el 1169, era ya un sargento y lideraba un escuadrón conocido como los [[Tomadores]] que participaba en peleas por la frontera del [[Principado Sadeas\|principado Sadeas]]. Kaladin fue asignado a su escuadrón cuando se unió al ejército. Aunque Tukks ayudó a Kaladin a mejorar sus habilidades de combate, lo que le impactó más fue su consejo de la necesidad de sentir emoción en medio de una batalla para luchar por una causa.[4][2][3]
 
-## Attributes and Abilities
-Tukks is highly skilled with a spear, as he trains other soldiers to wield them in battle. He is shocked by Kaladin's natural proficiency with the weapon, and is able to help him refine his abilities. He emphasizes the need to practice, both to build skill and to avoid freezing in combat.
-Tukks is an effective military leader. He was promoted to sergeant at a young age, and has a good understanding of the dynamics of his squad. He tries to address facets of their personalities that could negatively affect them on the battlefield. He will discipline them as necessary by assigning them to menial duties or perhaps by using corporal punishment.
+Tukks también fue capaz de localizar a [[Tien]] para Kaladin, informandole que su hermano servía en el Séptimo Batallón. Se ofreció a intentar hacer que transferieran a Tien a los Tomadores, pero nunca se dió a cabo.[3]
 
-## History
-Tukks joined [[Meridas Amaram\|Meridas Amaram's]] army at some point in his youth. By 1169, he was a sergeant and led a squad known as the [[Takers\|Takers]] that participated in border skirmishes in the [[Sadeas princedom\|Sadeas princedom]]. Kaladin was assigned to this squad when he joined the army. Although Tukks did help improve Kaladin's combat skills, his enduring effect on Kaladin was advising him of the need to feel emotion in the midst of battle and to fight with cause.
-Tukks was also able to locate [[Tien\|Tien]] on Kaladin's behalf, informing Kaladin that his brother was serving in the Seventh Battalion. He offered to try to get Tien transferred to the Takers, but this never came about.
-Tukks died while serving in Amaram's army, presumably during a battle where Kaladin was present; he is one of the people that Kaladin regrets being unable to protect. It is unclear what happened to the Takers after Tukks died; Kaladin was soon given command of [[Kaladin's squad\|his own squad]] that was not known to use the name.
+Tukks murió en su tiempo en el ejército de Amaran, presuntamente durante una batalla en la que Kaladin estaba presente; él es una de las personas de las que Kaladin se arrepiente no haber podido proteger.[1][7][8] No está claro que pasó con los Tomadores después de la muerte de Tukks; en algún momento posterior a la Kaladin se le dió comando de [[Escuadrón de Kaladin\|su propio escuadrón]] el cual no se conoce que usara ningún nombre concreto.
 
-## Relationships
+## Relaciones
+
 ### Kaladin
+
 >“*Don't worry about the war, or even the battle. Focus on your squadmates, Kal. Keep **them** alive. Be the man **they** need.*”
-\-Tukks[3]
+>\- Tukks[3]
 
-During his training with the Takers, Kaladin froze up while sparring on the practice field, and keenly recalled his subsequent conversation with Tukks. Tukks emphasized that it was normal to feel fear and passion while fighting, and that not everyone dealt with it the same way. He would not want to fight alongside people who felt no emotion. Kaladin struggled to reconcile how Tukks could allow himself to care and still hurt people, and Tukks said he focused on keeping his squadmates alive. Kaladin had difficulty understanding Tukks's point of view at first, but later realized that caring about the fight was the difference between retaining your humanity and becoming a murderer. He did not freeze on the battlefield again until the [[Siege of Kholinar\|Siege of Kholinar]], when he was forced to watch two groups of friends killing each other.
-Kaladin looks back on his time with Tukks fondly. The need to feel emotion on the battlefield was the first lesson that he taught [[Bridge Four\|Bridge Four]]. He feels a sense of familiarity and strength when he falls into a stance that Tukks taught him.
+Durante su entrenamiento con los Tomadores, Kaladin quedó paralizado mientras entrenaba en el campo de práctica, recuerda vividamente su conversación posterior con Tukks. Tukks emfatizó que era normal sentir miedo y pasión mientras luchas, y que no todo el mundo lo trata del mismo modo. Él no querría luchar al lado de gente que no sintiera nada. Kaladin tenía problemas para entender como Tukks podía permitirse preocuparse y aún así hacer daño a otros, y Tukks le dijo que se concentrara en mantener a sus compañeros de escuadrón vivos.[3] Al principio Kaladin no entendía ese modo de ver las cosas, pero más tarde se dió cuenta de que que te importe la pelea es la diferencia entre conservar tu humanidad y convertirte en un asesino. No volvió a quedar paralizado en el campo de batalla hasta el [[Asedio a Kholinar\|asedio a Kholinar]], cuando tubo que presenciar como dos grupos de amigos se mataban entre sí.[9][3]
 
-## Quotes
->“*The first step is to care. Some talk about being emotionless in battle. Well, I suppose it's important to keep your head. But I hate that feeling of killing while calm and cold. I've seen that those who care fight harder, longer, and better than those who don't. It's the difference between mercenaries and real soldiers. It's the difference between fighting to defend your homeland and fighting on foreign stone.It's good to care when you fight, so long as you don't let it consume you. Don't try to stop yourself from feeling. You'll hate who you become.*”
-\-Tukks's advice to Kaladin[4]
+Kaladin recuerda su tiempo con Tukks con cariño.[4] La necesidad de sentir emoción en el campo de batalla fue la primera lección que enseñó al [[Puente Cuatro]].[10] Siente una sensación de familiaridad y fuerza cuando hace las posiciones de lucha que Tukks le enseñó.[11]
 
+## Citas
 
->“*A lot of soldiers, they think that you fight the best if you’re passionless and cold. I think that’s stormleavings. Yes, you need to be focused. Yes, emotions are dangerous. But if you don’t care about anything, what are you? An animal, driven only to kill. Our passion is what makes us human. We have to fight for a reason. So I say that it’s all right to care. We’ll talk about controlling your fear and anger, but remember this as the first lesson I taught you.*”
-\-Kaladin passing on Tukks's lesson to Bridge Four[10]
+>“*The first step is to care. Some talk about being emotionless in battle. Well, I suppose it's important to keep your head. But I hate that feeling of killing while calm and cold. I've seen that those who care fight harder, longer, and better than those who don't. It's the difference between mercenaries and real soldiers. It's the difference between fighting to defend your homeland and fighting on foreign stone. It's good to care when you fight, so long as you don't let it consume you. Don't try to stop yourself from feeling. You'll hate who you become. *”
+>\- Consejo de Tukks a Kaladin[4]
 
-
-## Trivia
-The description of Tukks's appearance as being somehow "off" is an intentional clue that there is something unusual about him.
-
-
-https://coppermind.net/wiki/Tukks
+>“*A lot of soldiers, they think that you fight the best if you’re passionless and cold. I think that’s stormleavings. Yes, you need to be focused. Yes, emotions are dangerous. But if you don’t care about anything, what are you? An animal, driven only to kill. Our passion is what makes us human. We have to fight for a reason. So I say that it’s all right to care. We’ll talk about controlling your fear and anger, but remember this as the first lesson I taught you. *”
+>\- Kaladin pasando el consejo de Tukks al Puente Cuatro[10]

@@ -1,63 +1,62 @@
-|**Roion**|
+---
+url: "https://es.coppermind.net/wiki/Roion"
+---
+|**Roion **||
 |-|-|
-||
-|**Family**|
-|**Children**|[[Roion's son\|Son]]|
-|**Ancestors**|[[Sadees\|Sadees]]|
-|**Died**|[[Battle of Narak\|Battle of Narak]] - Ishishach 1173|
-|**Titles**|[[Highprince\|Highprince]] of [[Alethkar\|Alethkar]]|
-|**Groups**|Roion army|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Roion_by_Marie_Seeberger.jpg]]||
+|**Familia **||
+|**Hijos **|[[Hijo de Roion\|Hijo]]|
+|**Ancestros **|[[Sadees]][1]|
+|**Fallecido **|[[Batalla de Narak]] - Ishishach 1173[2]|
+|**Títulos **|[[Alto príncipe]] de [[Alezkar]]|
+|**Grupo **|Ejército de Roion|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Roion** is a [[Highprince\|highprince]] of [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]].
+**Roion** es un [[Alto príncipe\|alto príncipe]] de [[Alezkar]], en [[Roshar]].
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance & Personality. [[#Appearance .26 Personality]] 
-2 History. [[#History]] 
+El alto príncipe Roion es un hombre alto, de piel clara y barba oscura bien recortada. Su principado es el más pequeño y está situado en la frontera noreste de Alezkar.
 
-2. [[#Contesting Gemhearts on the Plains]] 
-2. [[#Late Stages of War of Reckoning]] 
-2. [[#Expedition and Death]] 
-2. [[#Legacy]] 
+El ejército de Roion es conocido por tener los mejores arqueros.[3] También detesta que la gente lo llame cobarde, y es conocido por reunir a arqueros ejemplares para demostrar su fuerza y acallar las acusaciones de cobardía dentro de sus ejércitos.[4]
 
+## Historia
 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+![[attachments/Glyph-Roion.svg|<<Glifopar\|Glifopar>> de Roion]] 
 
+### La lucha por las gemas corazón en las llanuras
 
-## Appearance & Personality
-Highprince Roion is a tall light-skinned man with a dark, well trimmed beard. His princedom is the smallest and is located on Alethkar's north-eastern border.
-Roion's army is known for having the best archers. He also hates that people call him a coward, and he is known for fielding exemplary archers to showcase his strength while quelling accusations of cowardice within his armies.
+Poco se sabe de los primeros años de Roion y del papel que desempeñó en las guerras de unificación alezi. En algún momento engendró al menos un hijo, que fue su heredero.[5] En 1167, tras el asesinato de su rey [[Gavilar Kholin]], Roion juró el [[Pacto de la Venganza]] con los demás altos príncipes, dando comienzo a la [[Guerra de la Venganza]] contra los [[Oyentes\|oyentes]].[6] Llevó sus ejércitos a los cráteres del margen occidental de las [[Llanuras Quebradas]] y estableció un campamento de guerra en el cráter más septentrional, junto al campamento de Sadeas.[7] Durante los seis años siguientes, Roion compitió con los demás príncipes y con los oyentes por las [[Gema corazón\|gemas corazón]] de los abismoides en periodo de pupa.[8] Su ejército fue particularmente infructuoso, ganó el menor número de gemas corazón de cualquier alto príncipe durante los primeros años de la guerra.[9] A menudo asistía a las fiestas del rey [[Elhokar Kholin]] y en una de ellas fue insultado gravemente por Sagaz.[10]
 
-## History
-  Roion <<Glyphpair\|glyphpair>>
-### Contesting Gemhearts on the Plains
-Little is known of Roion's early life or what role, if any, he played in the Alethi unification wars. At some point he fathered at least one child, a son who was his heir. In 1167, following the assassination of his king [[Gavilar Kholin\|Gavilar Kholin]], Roion swore the [[Vengeance Pact\|Vengeance Pact]] with the other highprinces, beginning the [[War of Reckoning\|War of Reckoning]] against the [[Listeners\|listeners]]. He brought his armies to the craters on the western margin of the [[Shattered Plains\|Shattered Plains]] and set up a warcamp in the northernmost crater, next to the Sadeas camp. Over the course of the next six years, Roion competed with the other highprinces and the listeners for the [[Gemheart\|gemhearts]] of pupating chasmfiends. His army was particularly unsuccessful, he won the fewest gemhearts of any highprince during the early years of the war. He often attended the feasts held by King [[Elhokar Kholin\|Elhokar Kholin]] and was badly insulted by Wit at one such occasion.
-In 1173, he met with Dalinar Kholin to discuss the possibility of a joint plateau assault. Roion needled Dalinar several times during the conversation, asking questions about the fits he experienced during highstorms, questioning whether the Blackthorn was losing his touch. Dalinar tried to convince Roion that a more direct approach to the war was necessary for victory, offering to split any gemhearts won on joint assaults. He hoped to use Roion's superior archers to supplement his heavy infantry. Dalinar hoped Roion's position as the least successful highprince would lead him to agree to a chance at greater spoils. Roion expressed uncertainty over who would keep any captured [[Shards\|Shardbearer]]. Dalinar offered Roion the first full set of Shards if he could keep the second to himself. Ultimately Roion became concerned that Dalinar was attempting to manipulate him to seize his lands, and Dalinar was unable to persuade him otherwise They ended the conversation on uncertain terms, and Roion ultimately declined Dalinar's initial offer soon after.
+En 1173, se reunió con Dalinar Kholin para discutir la posibilidad de un asalto conjunto a la meseta.[9] Roion pinchó a Dalinar varias veces durante la conversación, haciéndole preguntas sobre los ataques que experimentaba durante las altas tormentas, cuestionando si el Espina Negra estaba perdiendo su toque. Dalinar intentó convencer a Roion de que era necesario un enfoque más directo de la guerra para obtener la victoria, ofreciéndose a repartirse las gemas corazón ganadas en los asaltos conjuntos. Esperaba utilizar a los arqueros superiores de Roion para complementar su infantería pesada. Dalinar esperaba que la posición de Roion como el alto príncipe con menos éxito le llevase a aceptar la oportunidad de un mayor botín. Roion expresó su incertidumbre sobre quién se quedaría con las [[Portador de esquirlada\|esquirlas]] capturadas. Dalinar ofreció a Roion el primer juego completo de esquirlas si podía quedarse con el segundo. Al final, Roion se preocupó de que Dalinar intentara manipularle para apoderarse de sus tierras, y Dalinar fue incapaz de persuadirle de lo contrario. La conversación terminó en términos inciertos y, poco después, Roion rechazó la oferta inicial de Dalinar.
 
-### Late Stages of War of Reckoning
-When Dalinar began actively coordinating the plateau run as Highprince of War later that year, Roion was obedient to Dalinar's orders. He would stay behind when Dalinar commanded another highprince to carry out a run, even if the plateau in question was closest to Roion's territory. He also would work in coordination with other highprinces on Dalinar's orders, although occasionally he had gemhearts stolen from him by Sadeas, who defied Dalinar's orders. Following the attempt on Dalinar's life by [[Szeth\|Szeth]], Roion attended the meeting of the highprinces. He was particularly interested in the newly-arrived Shallan Davar, offering her an invitation to stay in his palace in exchange for news from [[Jah Keved\|Jah Keved]]. Roion suspected that the assassination attempt had been ordered by the [[Listeners\|listeners]] because they had grown desperate and indecisive about the direction of the war, uncertain whether to sue for peace or pursue the conflict further. During this time, Roion was asked by Dalinar to join the expedition to the center of the Shattered Plains and agreed to participate, although he was frightened of the idea. He was slated to go on a plateau run before the final highstorm of the year, but Dalinar called it off because of the impending expedition.
+### Fases finales de la Guerra de la Venganza
 
-### Expedition and Death
->“*What of those red eyes? And the flashes of light they cause when they fight? Storms, when I spoke earlier, I didn't mean that I wanted us to go farther. I was just worried at what the Parshendi would do. I . . . there's no easy way to do this, is there?*”
-\-Roion to the other highprinces[15]
+Cuando Dalinar comenzó a coordinar activamente la gestión de la meseta como Alto Príncipe de la Guerra, Roion obedeció las órdenes de Dalinar. Se quedaría atrás cuando Dalinar ordenase a otro alto príncipe llevar a cabo una carrera, aunque la meseta en cuestión fuese la más cercana al territorio de Roion.[11] También trabajaría en coordinación con otros altos príncipes a las órdenes de Dalinar,[12] aunque en ocasiones Sadeas, que desafiaba las órdenes de Dalinar, le robaba gemas corazón.[12] Tras el atentado de [[Szeth]] contra Dalinar, Roion asistió a la reunión de los altos príncipes.[13] Se interesó especialmente por la recién llegada Shallan Davar, ofreciéndole una invitación para alojarse en su palacio a cambio de noticias de [[Jah Keved]]. Roion sospechaba que el intento de asesinato había sido ordenado por los [[Oyentes\|oyentes]] porque se estaban desesperando y estaban indecisos sobre la dirección de la guerra, sin saber si pedir la paz o continuar el conflicto. Durante este tiempo, Dalinar le pidió a Roion que se uniese a la expedición al centro de las Llanuras Quebradas y aceptó participar, aunque le asustaba la idea.[14] Estaba previsto que saliese a correr por la meseta antes de la última alta tormenta del año, pero Dalinar lo canceló debido a la inminente expedición.
 
-Roion was initially the only highprince to muster his army to join Dalinar's expedition to the Shattered Plains. Roion was nervous about Sebarial joining them and did not understand why he had done it, but was grateful for the aid. When Sebarial joined them, the two traded light insults, calling one another cowards. Roion and [[Amaram\|Amaram]] followed Dalinar over to greet [[Aladar\|Aladar]] when the highprince joined them, and Roion witnessed the revelation of Amaram's treachery before they departed. As they approached the encampment at [[Narak\|Narak]], Roion spent his time discussing strategy with Aladar. As they neared the plateau, he debated with the other highprinces on their next move. Initially, Roion spoke in favor of striking the listeners first, as he believed the enemy had no incentive to attack them. Sebarial called him a coward again, but Shallan Davar agreed with Roion that they should move forward. Once the decision had been made though, Roion changed his mind, fearful of the red eyes and strange powers of [[/wiki/Regal#Stormform]]. He claimed he had only spoken in favor of an attack because he was uncertain of the listener's next moves, and realized that the expedition had few remaining options.
-Just before the Battle of Narak, when the Alethi were surrounded by the listeners, Roion joined Dalinar and the other highprinces in the rain for a strategy session. He was panicked at the sight of the red eyes on the nearby plateaus and spent some time staring out at them, unable to believe what he was seeing. Dalinar reassured Roion, asking him to go to his men and show confidence, to give them strength. Roion asked Dalinar if he would save them, and Dalinar replied to him that they would save themselves. This inspired Roion and he and Captain [[Halam Khal\|Halam Khal]] led the attack on the listener-occupied plateau to the north. Roion's troops were not well-trained and so the fighting went poorly, despite the aid of the Shardbearer [[Teleb\|Teleb]] and some of [[Sebarial\|Sebarial's]] men. Ultimately, Roion's lines broke, Teleb fell to the listeners, and Roion himself was trapped on the northern plateau and nearly overwhelmed. Fortunately for Roion, Halam Khal rescued Teleb's Blade and Navani's fabrials allowed Roion's archers to fire in the rain. These advantages along with reinforcements from Dalinar allowed Roion and his army to hastily retreat onto the central plateau. Roion returned to the command tent in hysterics about the battle, requiring Dalinar to calm him. Roion watched as Dalinar spoke to the [[Stormfather\|Stormfather]] about the impending highstorm.
-As the battle ended, he accompanied Dalinar and Navani to the command tent discussing Shallan's news of a path to Urithiru. Dalinar had ordered Roion to lead his army to the Oathgate plateau when they were attacked suddenly by Szeth. Roion initially panicked again, running away from the assassin and raising the alarm. Roion gathered his courage and returned with a small force of soldiers. He attacked Szeth with his sidesword just as the Assassin was about to kill Dalinar. Roion failed to surprise Szeth, who cut the blade from Roion's sword and lashed the highprince upward. Roion flew into the sky screaming, while Szeth slaughtered his soldiers. Roion was killed when the Stormlight ran out and he fell back to the ground.
+### Expedición y muerte
 
-### Legacy
-Roion's death was defined by an action that refuted the criticism of cowardice he often faced in life. Despite failing to injure Szeth at all with his attack, he distracted the Assassin and saved Dalinar's life. His second-most impactful decision was allying with Dalinar in the first place. Bringing his armies on the expedition were helpful, even if they were not the best trained. Roion's army survived the day, organized by Sebarial and safely directed to the Oathgate. They would continue to serve as a part of the Alethi troops in Urithiru, under the command of [[Roion's son\|Roion's son]].
+>“*—¿Y esos ojos rojos? —preguntó Roion. ¿Y los destellos de luz que causan cuando luchan? Tormentas, cuando hablé antes no quería decir que siguiéramos avanzando. Me preocupaba lo que pudieran hacer los parshendi. Yo... no hay ninguna salida fácil, ¿verdad? *”
+>\- Roion a los otros altos príncipes[15]
 
-## Trivia
-Roion was once insulted so severely by Wit that Dalinar thought Roion might be a suspect in the attempt to assassinate Elhokar.
-[[Lopen\|Lopen's]] cousin [[Punio\|Punio]] was originally a member of Roion's army.
+En un principio, Roion fue el único alto príncipe que reunió a su ejército para unirse a la expedición de Dalinar a las Llanuras Quebradas.[16] Roion estaba nervioso de que Sebarial se les uniese sin entender por qué lo había hecho, pero estaba agradecido por la ayuda. Cuando Sebarial se unió a ellos, los dos intercambiaron ligeros insultos, llamándose cobardes. Roion y [[Amaram]] siguieron a Dalinar para saludar a [[Aladar]] cuando el alto príncipe se reunió con ellos, además Roion fue testigo de la revelación de la traición de Amaram antes de que se marchasen. A medida que se acercaban al campamento de [[Narak]], Roion pasaba el tiempo discutiendo la estrategia con Aladar.[17] A medida que se acercaban a la meseta, debatió con los demás altos príncipes su próximo movimiento. Al principio, Roion se pronunció a favor de atacar primero a los oyentes, ya que creía que el enemigo no tenía ningún incentivo para atacarles.[15] Sebarial volvió a llamarle cobarde, pero Shallan Davar coincidió con Roion en que debían seguir adelante. Sin embargo, una vez tomada la decisión, Roion cambió de opinión, temeroso de los ojos rojos y los extraños poderes de los [[Regio\|forma tormenta]]. Afirmó que solo se había pronunciado a favor de un ataque porque no estaba seguro de los próximos movimientos de los oyentes, dándose cuenta de que a la expedición le quedaban pocas opciones.
 
+Justo antes de la Batalla de Narak, cuando los alezi estaban rodeados por los oyentes, Roion se reunió con Dalinar y los demás altos príncipes bajo la lluvia para una sesión de estrategia.[18] Sintió pánico al ver los ojos rojos en las mesetas cercanas y pasó un rato contemplándolos, incapaz de creer lo que estaba viendo. Dalinar tranquilizó a Roion, pidiéndole que se dirigiese a sus hombres y les mostrase confianza, para darles fuerzas. Le preguntó a Dalinar si él los salvaría, y éste le respondió que ellos se salvarían a sí mismos. Esto inspiró a Roion y junto al capitán [[Halam Khal]][18] dirigió el ataque a la meseta ocupada por los oyentes al norte.[19] Las tropas de Roion no estaban bien entrenadas[18] por lo que el combate se desarrolló mal, a pesar de la ayuda del portador de esquirlada [[Teleb]] y de algunos hombres de [[Sebarial]].[18] Al final, las líneas de Roion se rompieron, Teleb cayó ante los oyentes y el propio Roion quedó atrapado en la meseta norte y a punto estuvo de ser arrollado.[3] Afortunadamente para Roion, Halam Khal rescató la Espada de Teleb[20] y los fabriales de Navani permitieron a los arqueros de Roion disparar bajo la lluvia.[3] Estas ventajas, junto con los refuerzos de Dalinar, permitieron a Roion y su ejército retirarse apresuradamente hacia la meseta central.[20] Roion regresó a la tienda de mando histérico por la batalla, y Dalinar tuvo que calmarlo. Roion vio cómo Dalinar hablaba con el [[Padre Tormenta]] sobre la inminente tormenta.
 
-https://coppermind.net/wiki/Roion
+Al terminar la batalla, acompañó a Dalinar y Navani a la tienda de mando comentando las noticias de Shallan sobre un camino a Urithiru.[2] Dalinar había ordenado a Roion que dirigiese a su ejército hacia la meseta de la Puerta Jurada cuando fueron atacados repentinamente por Szeth. Al principio, Roion volvió a entrar en pánico, huyó del asesino y dio la alarma. Roion se armó de valor y regresó con una pequeña fuerza de soldados. Atacó a Szeth con su espada lateral justo cuando el Asesino estaba a punto de matar a Dalinar. Roion no logró sorprender a Szeth, que cortó la hoja de la espada de Roion y enlazó al alto príncipe hacia arriba. Roion voló hacia el cielo gritando, mientras Szeth masacraba a sus soldados. Roion murió cuando la luz tormentosa se agotó y cayó al suelo.
+
+### Legado
+
+La muerte de Roion quedó definida por una acción que refutó las críticas de cobardía a las que a menudo se enfrentó en vida. A pesar de no conseguir herir en absoluto a Szeth con su ataque, distrajo al Asesino y salvó la vida de Dalinar.[2] Su segunda decisión más impactante fue aliarse con Dalinar desde el principio. raer a sus ejércitos a la expedición fue de gran ayuda, aunque no fuesen los mejor entrenados. El ejército de Roion sobrevivió a la jornada, organizado por Sebarial y dirigido con seguridad a la Puerta Jurada.[21] Seguirían sirviendo como parte de las tropas alezi en Urithiru, bajo el mando del [[Hijo de Roion\|hijo de Roion]].[5]
+
+## Curiosidades
+
+- En una ocasión, Sagaz insultó tan gravemente a Roion que Dalinar pensó que podría ser sospechoso del intento de asesinato de Elhokar.[10]
+
+- [[Punio]], el primo de [[Lopen]], era originalmente miembro del ejército de Roion.[22]

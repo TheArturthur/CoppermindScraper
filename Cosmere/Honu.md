@@ -1,14 +1,15 @@
-|**Honu**|
+---
+url: "https://es.coppermind.net/wiki/Honu"
+---
+|**Honu **||
 |-|-|
-|**Ingredients**|Fermented [[Lavis\|lavis]]|
-|**Type**|Alcoholic drink|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Ingredientes **|[[Lavis]] fermentado|
+|**Tipo **|Bebida alcohólica|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Honu** is a type of [[Lavis\|lavis]] grain liquor on [[Roshar\|Roshar]].
-In late 1173, during the [[Weeping\|Weeping]] at the [[Shattered Plains\|Shattered Plains]], [[Zahel\|Zahel]] drank from a bottle of hard honu while he talked to [[Kaladin\|Kaladin]] about washing the sand in the lighteyed dueling grounds.
-The existence of "hard" honu implies that there may be several different types of honu with a variety of alcoholic strengths. Lavis grows throughout Roshar and can also be used to make beer.
+**Honu** es un tipo de licor de grano de [[Lavis\|lavis]] en [[Roshar]].[1]
 
+A finales de 1173, durante el [[Llanto]] en las [[Llanuras Quebradas]], [[Zahel]] bebía de una botella de honu duro mientras hablaba con [[Kaladin]] sobre lavar la arena de los campos de duelo de los ojos claros.[1]
 
-
-https://coppermind.net/wiki/Honu
+La existencia de honu "duro" implica que puede haber varios tipos diferentes de honu con diversos grados alcohólicos.[1] El lavis crece por todo Roshar y también se puede usar para hacer cerveza.[2][3]

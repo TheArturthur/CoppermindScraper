@@ -1,14 +1,16 @@
-|**Covingtar**|
+---
+url: "https://es.coppermind.net/wiki/Covingtar"
+---
+|**Covingtar **||
 |-|-|
-|**Region**|[[Roughs\|The Roughs]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Los Áridos]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Covingtar** is a city in the northern [[Roughs\|Roughs]]. It is west of [[True Madil\|True Madil]] and east of [[Weathering\|Weathering]].
-When [[Wayne\|Wayne]] pretended to be the old woman *Abrigain*, to get information out of a [[House Tekiel\|House Tekiel]] guard, he pretended that his grandson had a bride in Covingtar.
-[[Lessie\|Lessie]] only wore dresses when she and [[Waxillium Ladrian\|Waxillium Ladrian]] went to Covingtar to visit [[Pathian\|Pathian]] gardens, but otherwise never wore dresses.
-Wax killed [[Mustaches\|Mustaches']] brother near Covingtar.
+**Covingtar** es una ciudad del norte de [[Los Áridos\|los Áridos]].[1] Se encuentra al oeste de [[Verdadero Madil]] y al este de [[Erosión]].
 
+Cuando [[Wayne]] se hizo pasar por la anciana *Abrigain*, para sacarle información a un guardia de la [[Casa Tekiel]], fingió que su nieto tenía una novia en Covingtar.[2]
 
+[[Lessie]] sólo llevaba vestidos cuando ella y [[Waxillium Ladrian]] iban a Covingtar a visitar los jardines de los [[El Camino\|caminantes]], pero por lo demás nunca los usaba.[3]
 
-https://coppermind.net/wiki/Covingtar
+Wax mató al hermano de [[Bigotes (Scadrial)\|Bigotes]] cerca de Covingtar.[4]

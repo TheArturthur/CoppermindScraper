@@ -1,37 +1,34 @@
-|**Nuatoma**|
+---
+url: "https://es.coppermind.net/wiki/Nuatoma"
+---
+|**Nuatoma **||
 |-|-|
-|**Related to**|[[Unkalaki\|Unkalaki]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Unkalaki]]🐱︎|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
->“*Many of our nuatoma--this thing, it is the same as your lighteyes, only their eyes are not light--*”
-\-Lunamor to Kaladin and Teft[1]
+>“*Muchos de nuestros nuatoma, que son como los ojos claros, solo que sus ojos no son claros... *”
+>\- Lunamor a Kaladin y Teft[1]
 
+Un ***nuatoma*** es un líder de un clan [[Unkalaki\|unkalaki]] en [[Roshar]]. Son un tipo de noble, el equivalente comecuernos de un [[Brillante señor\|brillante señor]] [[Alezi\|alezi]].[1]
 
-A ***nuatoma*** is a leader of an [[Unkalaki\|Unkalaki]] clan on [[Roshar\|Roshar]]. They are a type of noble, the Horneater equivalent of an [[Alethi\|Alethi]] [[Brightlord\|Brightlord]].
+## Condición social
 
-## Contents
+No está claro cómo un individuo se convierte en *nuatoma*, aunque tanto el orden de nacimiento como la herencia son factores importantes en la posición social unkalaki.[2][3] Dado que todos los unkalaki son [[Ojos oscuros\|ojos oscuros]], el color de ojos no es un factor a tener en cuenta.[1] Los familiares de un *nuatoma* actúan como sus guardianes y sirvientes, y a menudo realizan múltiples trabajos.[1][3] Se da a entender que un *nuatoma* lidera cada uno de los [[Picos Comecuernos]]. Hay escaramuzas ocasionales entre los picos, presumiblemente dirigidas por el *nuatoma*.[1]
 
-1 Social Status. [[#Social Status]] 
-2 Quest for Shards. [[#Quest for Shards]] 
-3 Notable Nuatoma. [[#Notable Nuatoma]] 
-4 Notes. [[#Notes]] 
+Cuando [[Lunamor]] ve a [[Phendorana]], que tiene una importancia evidente entre los [[Honorspren\|honorspren]], le pregunta a [[Syl]] si Phendorana es como un *nuatoma* honorspren; ya que Syl puede recordar a Phendorana reprendiéndola por querer buscar a [[Kaladin]], ella asiente.[3]
 
+## En busca de esquirlas
 
-## Social Status
-It is not clear how an individual becomes *nuatoma*, although both birth order and heritage are major factors in Unkalaki social standing. Since all Unkalaki are [[Darkeyes\|darkeyed]], eye color is not a consideration. The relatives of a *nuatoma* act as their guards and servants, often performing multiple jobs. It is implied that a *nuatoma* leads each of the [[Horneater Peaks\|Horneater Peaks]]. There are occasional skirmishes between peaks, presumably led by the *nuatoma*.
-When [[Lunamor\|Lunamor]] sees [[Phendorana\|Phendorana]], who has obvious importance among [[Honorspren\|honorspren]], he asks [[Syl\|Syl]] if Phendorana is like an honorspren *nuatoma*; because Syl can remember Phendorana berating her for wanting to seek [[Kaladin\|Kaladin]], she agrees.
+>“*Los nuatoma consideran una gran vergüenza que no tengamos espadas. Quieren esas armas con todas sus ganas.*”
+>\- Lunamor[1]
 
-## Quest for Shards
->“*The nuatoma, they see our lack of Shards as a great shame. They want these weapons very badly.*”
-\-Lunamor[1]
+La falta de esquirlas entre los unkalaki es una fuente de vergüenza para los *nuatoma*, y muchos han viajado a [[Vedenar]] o [[Alezkar]] ofreciendo importantes incentivos económicos a cambio de la oportunidad de batirse en duelo con un [[Portador de esquirlada\|portador de esquirlada]] y ganar una esquirla.[1][3] Creen que el primer *nuatoma* en ganar una [[Hoja esquirlada\|hoja esquirlada]] obtendría el poder suficiente para convertirse en el primer *tana'kai* (similar a un rey)[4] en muchos años. O bien el respeto por un portador de esquirlada o el miedo a una derrota fácil impedirían a los otros picos enfrentarse a un *nuatoma* que posea una esquirla.[1]
 
-The lack of Shards among the Unkalaki is a source of embarrassment for the *nuatoma*, and many have traveled to [[Vedenar\|Vedenar]] or [[Alethkar\|Alethkar]] offering significant financial incentives in exchange for the chance to duel a [[Shardbearer\|Shardbearer]] and win a Shard. They believe that the first *nuatoma* to win a [[Shardblade\|Shardblade]] would gain sufficient power to become the first *tana'kai*—similar to a king—in many years. Either the respect for a Shardbearer or the fear of an easy defeat would keep the other peaks from skirmishing with a *nuatoma* who holds a Shard.
-All of the *nuatoma* who have challenged Alethi Shardbearers have been killed. [[Kef'ha\|Kef'ha]], Lunamor's *nuatoma*, chooses to duel [[Torol Sadeas\|Torol Sadeas]], believing that it will be easier to win against someone who only possesses [[Shardplate\|Shardplate]] first, and then to challenge someone else for their Blade afterwards. He believes that his relatives will simply become servants of House Sadeas if he dies. However, sometime in early 1173, Sadeas kills Kef'ha without a proper duel and then kills some of his family members who protest before seizing their property anyway. Sadeas does not know what to do with the surviving Horneaters, but he makes soldiers or servants out of most of them. Lunamor briefly serves as his cook, but he puts [[Chull\|chull]] dung in Sadeas' food, earning him an assignment to the [[Bridge crew\|bridge crews]].
-After [[Cord\|Cord]] receives her Shardplate, Lunamor finds it remarkable that their nation's first Shardbearer is not a *nuatoma*, but a young woman.
+Todos los *nuatoma* que han desafiado a los portadores de esquirlada alezi han muerto.[1] [[Kef'ha]], el *nuatoma* de Lunamor, elige batirse en duelo con [[Torol Sadeas]], creyendo que será más fácil ganar contra alguien que solo posee una [[Armadura esquirlada\|armadura esquirlada]] primero, y desafiar a otro por su hoja después. Cree que sus parientes simplemente se convertirán en sirvientes de la casa Sadeas si él muere. Sin embargo, a principios de 1173, Sadeas mata a Kef'ha sin un duelo apropiado y luego mata a algunos miembros de su familia que protestan antes de apoderarse de sus propiedades de todos modos.[3] Sadeas no sabe qué hacer con los comecuernos supervivientes, pero convierte en soldados o sirvientes a la mayoría de ellos. Lunamor sirve brevemente como su cocinero, pero pone excrementos de [[Chull\|chull]] en la comida de Sadeas, ganándose una asignación a la [[Cuadrilla del puente\|cuadrilla del puente]].[1]
 
-## Notable Nuatoma
-[[Kef'ha\|Kef'ha]]
+Después de que [[Cuerda]] reciba su armadura esquirlada, a Lunamor le llama la atención que el primer portador de esquirlada de su nación no sea un *nuatoma*, sino una mujer joven.[5]
 
+## Nuatoma destacados
 
-https://coppermind.net/wiki/Nuatoma
+- [[Kef'ha]]

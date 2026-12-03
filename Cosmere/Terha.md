@@ -1,27 +1,21 @@
-|**Terha**|
+---
+url: "https://es.coppermind.net/wiki/Terha"
+---
+|**Terha **||
 |-|-|
-|**World of Origin**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-The **terha** is a domesticated animal on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]].
+El **terha** es un animal domesticado en el [[Lado Diurno]] de [[Taldain]].[1]
 
-## Contents
+## Apariencia
 
-1 Appearance. [[#Appearance]] 
-2 Usage. [[#Usage]] 
-3 Taxonomy. [[#Taxonomy]] 
-4 Notes. [[#Notes]] 
+El terha es un cuadrúpedo de gran tamaño. El tamaño y la forma de su cuerpo son similares a los de un rinoceronte, con un cuerpo muy musculoso y patas gruesas.[1] Está cubierto por un caparazón marrón,[2] con una cabeza grande y ovalada que tiene dos grandes cuernos o colmillos en la parte delantera y una coraza redondeada en la parte trasera que ayuda a proteger el cuello.[1] De su larga cola cuelgan placas de caparazón, con una especialmente grande en forma de triángulo en el extremo.[1] Tiene patas con garras que parecen tener pulgares oponibles.[1]
 
+## Usos
 
-## Appearance
-The terha is a large quadruped. The body size and shape is similar to a rhinoceros, with a thickly muscled body and thick legs. It is covered in brown carapace, with a large, oval-shaped head that has two large horns or tusks in the front and rounded armor in the back that helps protect the neck. Plates of carapace hang from its long tail, with a particularly large triangle-shaped plate at the end. It has clawed feet that appear to have opposable thumbs.
+Los terha están domesticados y se utilizan para el transporte mientras cazan [[Cavadizo\|cavadizos]] en la [[Arena profunda\|arena profunda]].[1] Al igual que los [[Tonk\|tonks]], se montan con silla, brida y alforjas.[1] Mientras que los tonks se utilizan para el transporte general, los terha parecen ser mucho más raros y especializados. [[Kenton]] nunca ha montado en uno antes de unirse a lord [[Raagent]] en una cacería de cavadizos.[1] A los terha que se crían para cazar se les trata el caparazón con una sustancia especial llamada [[DoKall]] desde la infancia para evitar que el caparazón se disuelva cuando se moja.[1] Raagent dice que son resistentes, y no son tan asustadizos como los tonks.[1]
 
-## Usage
-Terha are domesticated, and are used for transportation while hunting [[Sandling\|sandlings]] in the [[Deep sand\|deep sand]]. Like [[Tonk\|tonks]], they are ridden using a saddle, bridle, and saddlebags. While tonks are used for general transportation, terha appear to be much more rare and specialized. [[Kenton\|Kenton]] has never ridden a terha before joining Lord [[Raagent\|Raagent]] for a sandling hunt. Terha that are raised to hunt have their carapace treated with a special substance called [[DoKall\|DoKall]] from infancy to prevent the carapace from dissolving when it gets wet. Raagent calls them tough, and they are not as skittish as tonks.
+## Taxonomía
 
-## Taxonomy
-Terha have superficial similarities to both tonks and some species of [[Sandling\|sandlings]], with both having horns and water-soluble carapace. It is unknown if there is a relation, natural or bred, between the creatures.
-
-
-
-https://coppermind.net/wiki/Terha
+Los terha tienen similitudes superficiales tanto con los tonks como con algunas especies de [[Cavadizo\|cavadizos]], ya que ambos tienen cuernos y caparazón hidrosoluble.[1] Se desconoce si existe una relación, natural o de crianza, entre las criaturas.

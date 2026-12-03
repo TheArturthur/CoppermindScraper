@@ -1,14 +1,13 @@
-|**Tao**|
+---
+url: "https://es.coppermind.net/wiki/Tao"
+---
+|**Tao **||
 |-|-|
-|**Abilities**|[[Forger\|Forger]]|
-|**Nationality**|[[MaiPon\|MaiPon]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Emperor's Soul\|The Emperor's Soul]]*|
+|**Capacidades **|[[Falsificador]]|
+|**Nacionalidad **|[[De MaiPon\|de MaiPon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Tao** is a [[Forger\|Forger]] in the [[Rose Empire\|Rose Empire]] on [[Sel\|Sel]].
-He was [[Wan ShaiLu\|Wan ShaiLu's]] first teacher. He taught Shai that each person was a puzzle and that a Forger wasn't a simple scam artist or trickster, but an artist who painted with human perception. He told Shai to respect the people she lied to and if she stole from them enough, she would begin to understand them.
+**Tao** es un [[Falsificador\|falsificador]] en el [[Imperio Rosa]] de [[Sel]].[1]
 
-
-
-https://coppermind.net/wiki/Tao
+Fue el primer maestro de [[Wan ShaiLu]].[1] Enseñó a Shai que cada persona era un rompecabezas y que un falsificador no era un simple estafador o embaucador, sino un artista que pintaba con la percepción humana. Le dijo a Shai que respetara a las personas a las que mentía y que, si les robaba lo suficiente, empezaría a comprenderlas.

@@ -1,31 +1,25 @@
-|**Talnah**|
+---
+url: "https://es.coppermind.net/wiki/Talnah"
+---
+|**Talnah **||
 |-|-|
-|**Died**|Vev 1175|
-|**Profession**|[[Artifabrian\|Artifabrian]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Fallecido **|Vev 1175[1]|
+|**Oficio **|[[Artifabriano]]|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Talnah** is an engineer and [[Artifabrian\|artifabrian]] on [[Roshar\|Roshar]].
+**Talnah** es una ingeniera y [[Artifabriano\|artifabriana]] de [[Roshar]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Es una mujer bajita y el pelo le llega por debajo de las orejas. Lleva un guante en la [[Mano segura\|mano segura]]. Es inteligente y curiosa por naturaleza.[2] Es amigable con sus compañeros eruditos, incluyendo a [[Nem]] y [[Rushu]].[2][1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-She is short, and her hair reaches past her ears. She wears a glove on her [[Safehand\|safehand]]. She is intelligent and naturally curious. She is friendly with her fellow scholars, including [[Nem\|Nem]] and [[Rushu\|Rushu]].
+Talnah es una de las eruditas más versatiles y de confianza de la reina [[Navani]]. Trabajó como joyera antes de dedicarse a las lentes ópticas y es una experta en una gran variedad de materias, incluyendo las [[Piedrabase\|piedrabases]], la fabricación de lentes, las lecturas climáticas y la astronomía.[2][1]
 
-## Attributes and Abilities
-Talnah is one of Queen [[Navani\|Navani's]] most versatile and trusted scholars. She worked as a jeweler before turning to optical lenses, and is an expert on a variety of subjects including [[Polestone\|polestones]], lensmaking, weather readings, and astronomy.
+## Historia
 
-## History
-During the [[True Desolation\|True Desolation]], Talnah was a member of [[Navani\|Navani's]] team of [[Artifabrian\|artifabrians]] and scholars in [[Urithiru\|Urithiru]]. In 1175, she and [[Nem\|Nem]] were tasked by [[Navani\|Navani]] with studying the [[Black sphere\|black sphere]] that [[Gavilar\|Gavilar]] had given to [[Szeth\|Szeth]]. At the time, [[Anti-Voidlight\|anti-Voidlight]] was not well-understood; as Talnah and Nem experimented with the sphere, they inadvertently caused an explosion that destroyed their lab, killing them both. Navani knew that she could not have reasonably expected a sphere to explode, but she still blamed herself for their deaths. She asked [[Rushu\|Rushu]] to perform a detailed forensic analysis on the lab.
-
-
-
-https://coppermind.net/wiki/Talnah
+Durante la [[Verdadera Desolación]], Talnah formaba parte del equipo de [[Artifabriano\|artifabrianos]] y eruditos de [[Navani]] en [[Urithiru]]. En 1175, [[Navani]] les encargó a [[Nem]] y a ella que estudiaran la [[Esfera negra\|esfera negra]] que [[Gavilar]] le había dado a [[Szeth]].[2] Por aquel entonces, la [[Luces\|antiluz del vacío]] no se comprendía del todo; mientras Talnah y Nem experimentaban con la esfera, causaron involuntariamente una explosión que destruyó su laboratorio, matándolas a ambas. Navani sabía que no era razonable haber esperado que una esfera explotara, pero aun así se culpaba por sus muertes. Le pidió a [[Rushu]] que llevara a cabo un minucioso análisis forense en el laboratorio.[1]

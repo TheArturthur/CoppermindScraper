@@ -1,17 +1,14 @@
-|**Triss**|
+---
+url: "https://es.coppermind.net/wiki/Triss"
+---
+|**Triss **||
 |-|-|
-|**Family**|[[House Urbain\|House Urbain]]|
-|**Groups**||
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
-Lady **Triss Urbain** is a [[Noble\|noble]] in [[Luthadel\|Luthadel]] on [[Scadrial\|Scadrial]].
-She attended the last [[House Venture\|Venture]] ball with Lord [[Yestal\|Yestal]]. She was among the nobles that rudely avoided socializing with [[Valette Renoux\|Valette Renoux]] in order to focus on solidifying their existing political alliances. Triss was a member of the , and was one of several nobles mentored by  to become the next [[Lord Ruler\|Lord Ruler]].
+Lady **Triss** es una [[Noble\|noble]] de [[Luthadel]], en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Triss
+Acudió al último baile [[House Venture\|Venture]] con lord [[Yestal]]. Ella estaba entre los nobles que evitaban groseramente socializar con [[Valette Renoux]] para concentrarse en consolidar sus alianzas políticas existentes.[1]

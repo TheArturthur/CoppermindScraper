@@ -1,21 +1,25 @@
-|**Zinkall**|
+---
+url: "https://es.coppermind.net/wiki/Zinkall"
+---
+|**Zinkall **||
 |-|-|
-||
-|**Type**|Weapons|
-|**World of Origin**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Zinkallin_Device.jpg]]||
+|**Tipo **|Armas|
+|**Mundo de origen **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-A **zinkall**, plural **zinkallin**, is a ranged weapon wielded by [[Dayside\|Daysiders]] on [[Taldain\|Taldain]]. It utilizes pneumatics to fire small arrows at high speed.
+Un **zinkall**, plural **zinkallin**, es un arma a distancia utilizada por [[Diurnense\|diurnenses]] en [[Taldain]].
 
-## Characteristics
-A zinkall looks like a set of thin reed-like pipes held together with rope. It is mounted on the forearm, near the wrist. There are usually four or five tubes, although some zinkallin may have many more. Each tube contains a front-loaded arrow that can be launched by the wielder by flicking their wrist to release compressed air, pushing the arrow out of the tube at high speed. Each firing chamber has its own compressed air, and the user must use a levered pump on the top of the zinkall to recharge for the next shot. The arrows are small and are sometimes referred to as darts. The arrowheads can be carved from sandling carapace, making them [[Terken\|terken]], and the arrows usually have fletching on the back of their shafts. Extra arrows can be carried in a small quiver attached to a belt or sling.
-Zinkallin are common weapons on Dayside, being the preferred weapon for duels, battles, and self-defense. They are seen used by [[Kerzta\|Kerztian]] warrior-priests, [[Lossand\|Lossandin]] [[Trackt\|trackts]], and members of [[Sharezan\|Sharezan's]] gang. They appear to be quite accurate, although proficiency may take some practice. Zinkallin can be used in very close quarters and the arrows can be fired in rapid succession. They are very convenient and portable, but lack the power of bows and crossbows. Their exact range is unknown, but they are typically used at short range to wound an opponent before engaging them. Most users wield a single zinkall to allow the use of a melee weapon in their other hand, usually a sword. In some nations of [[Darkside\|Darkside]], they have been made largely obsolete by the discovery of gunpowder.
+## Características
 
-## History
-Zinkallin are seen many times during the events that led to [[Kenton\|Kenton]] becoming [[Lord Mastrell\|Lord Mastrell]]. They were used by the Kerztians in their attack on the [[Diem\|Diem]], by both [[Lokmlen\|Lokmlen]] and [[Ais\|Ais]] during their fight in the market, and by several assassins who tried to kill Kenton.
-[[Khrissalla\|Khrissalla]] found the weapons interesting and noted that they operated on the same basic principles as a pistol. [[Jon Acron\|Jon Acron]] was surprised that the Daysiders had pneumatic technology.
-[[Tain\|Tain]] gave Ais a defective zinkall before luring her into a trap.
+Un zinkall parece un conjunto de tubos finos parecidos a cañas, sujetos con una cuerda. Se monta en el antebrazo, cerca de la muñeca. Suele tener cuatro o cinco tubos, aunque algunos zinkallin pueden tener muchos más.[1]  Cada tubo contiene una pequeña flecha, cargada en la parte delantera, que el portador del zinkall puede lanzar soltando aire comprimido, empujando la flecha fuera del tubo a gran velocidad.[2] Las flechas pueden estar talladas de un caparazón de cavadizo, lo que las convierte en [[Terken\|terken]], y suelen tener plumas en la parte posterior del asta.[3] Un zinkall puede utilizarse en espacios muy reducidos,[3] y las flechas pueden dispararse en rápida sucesión.[4] Aparentemente son bastante precisas, aunque su dominio puede requerir cierta práctica.[5] Se desconoce el alcance exacto de un zinkall, pero suelen utilizarse a corta distancia para herir a un oponente, antes de enfrentarse a él con una espada.[2]
 
+Los zinkallin son armas comunes en Lado Diurno, siendo las preferidas para duelos, batallas y defensa personal.[2] Se ve que las usan los sacerdotes guerreros [[Kerzta\|kerztianos]], los [[Trackt\|trackts]] [[Lossand\|lossandinos]] y los miembros de la banda de [[Sharezan]].[3] La mayoría de los usuarios empuñan un único zinkall, presumiblemente para poder utilizar un arma cuerpo a cuerpo en la otra mano.[2] Pueden llevar flechas adicionales en un pequeño carcaj sujeto a un cinturón o un cabestrillo. En algunas naciones del [[Lado Oscuro]], han quedado obsoletas por el descubrimiento de la pólvora, ya que carecen de la fuerza de las armas de fuego.[3][2]
 
+## Historia
 
-https://coppermind.net/wiki/Zinkall
+Los zinkallin se ven muchas veces durante los acontecimientos que llevaron a [[Kenton]] a convertirse en [[Lord mastrell\|lord mastrell]]. Fueron utilizados por los kerztianos en su ataque contra el [[Diem]],[1] por [[Lokmlen]] y [[Ais]] durante su lucha en el mercado,[3] y por varios asesinos que intentaron matar a Kenton.[4]{[6]
+
+A [[Khrissalla]] le parecieron interesantes las armas y observó que funcionaban con los mismos principios básicos que una pistola.[3]
+
+[[Tain]] dio a Ais un zinkall defectuoso antes de atraerla a una trampa.[7]

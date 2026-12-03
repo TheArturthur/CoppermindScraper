@@ -1,13 +1,13 @@
-|**Vakama**|
+---
+url: "https://es.coppermind.net/wiki/Vakama"
+---
+|**Vakama **||
 |-|-|
-|**Related to**|[[Vorinism\|Vorinism]]|
-|**Type**|Garment|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Vorinismo]]🐱︎|
+|**Tipo **|Prenda|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Vakama** are traditional [[Veden\|Veden]] warrior garments, similar to the [[Alethi\|Alethi]] [[Takama\|takama]], worn on [[Roshar\|Roshar]]. The main difference is that the vakama is pleated, while the takama is straight.
-[[Shallan\|Shallan]] wears a vakama while overseeing training of the [[Unseen Court\|Unseen Court]].
+Las **vakamas** son prendas guerreras tradicionales [[Veden\|veden]], parecidas a las [[Takama\|takamas]] [[Alezi\|alezi]], que se visten en [[Roshar]]. La principal diferencia es que la vakama es una prenda plisada, mientras que la takama es recta.[1]
 
-
-
-https://coppermind.net/wiki/Vakama
+[[Shallan]] lleva una vakama mientras supervisa el entrenamiento de la [[La Corte Inadvertida\|Corte Inadvertida]].[1]

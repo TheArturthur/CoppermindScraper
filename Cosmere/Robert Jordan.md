@@ -1,7 +1,8 @@
-**Robert Jordan** is the author of the [[The Wheel of Time\|The Wheel of Time]] book series.  He died before completing the series and his wife, , chose [[Brandon Sanderson\|Brandon Sanderson]] to finish the series for him.
+---
+url: "https://es.coppermind.net/wiki/Robert_Jordan"
+---
+**Robert Jordan** es el autor de la serie [[La Rueda del Tiempo]]. Murió antes de completarla y su mujer, Harriet McDougal, escogió a [[Brandon Sanderson]] para que terminara la serie por él.[1]
 
-## See also
+## Ver también
 
-
-
-https://coppermind.net/wiki/Robert_Jordan
+- Wikipedia

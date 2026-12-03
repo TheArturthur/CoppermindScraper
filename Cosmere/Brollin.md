@@ -1,14 +1,12 @@
-|**Brollin**|
+---
+url: "https://es.coppermind.net/wiki/Brollin"
+---
+|**Brollin **||
 |-|-|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*The best kind, of course, the kind about monsters and myths. Longtales, some call them—stories told by skaa around the fires, whispering of mistwraiths, shades, spren, and brollins and such.*”
-\-Slowswift in conversation with Vin in Fadrex City
+>“*The best kind, of course, the kind about monsters and myths. Longtales, some call them—stories told by skaa around the fires, whispering of mistwraiths, shades, spren, and brollins and such. *”
+>\- Lentoveloz hablando con Vin en Ciudad Fadrex
 
-
-**Brollins** are mythical creatures on [[Scadrial\|Scadrial]]. The legends of brollins are unknown.
-
-
-
-https://coppermind.net/wiki/Brollin
+Los **brollin** son criaturas místicas en [[Scadrial]].[1][2] Las leyendas acerca de los brollin son desconocidas por el momento.

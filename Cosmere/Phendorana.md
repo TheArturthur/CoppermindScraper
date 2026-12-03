@@ -1,76 +1,67 @@
-|**Phendorana**|
+---
+url: "https://es.coppermind.net/wiki/Phendorana"
+---
+|**Phendorana **||
 |-|-|
-||
-|**Died**|Vevishev 1175|
-|**Abilities**|[[Nahel bond\|Nahel bond]], [[Windrunner\|Windrunner]] magic, [[Splinter\|Splinter]] of [[Honor\|Honor]]|
-|**Bonded With**|[[Teft\|Teft]]|
-|**Species**|[[Honorspren\|Honorspren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Phendorana_by_Shuravf.jpg]]||
+|**Fallecido **|Vevishev 1175[1]|
+|**Capacidades **|[[Vínculo Nahel]], magia de [[Corredor del Viento\|Corredores del Viento]], [[Astilla]] de [[Honor]]|
+|**Vinculado con **|[[Teft]]|
+|**Especie **|[[Honorspren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“*Life breaks us, Teft. Then we fill the cracks with something stronger.*”
-\-Phendorana[2]
+>“*La vida nos rompe, Teft. Y entonces rellenamos las grietas con algo más fuerte. *”
+>\- Phendorana[2]
 
+**Phendorana** es una [[Honorspren\|honorspren]] en [[Roshar]]. Tiene cierto nivel de importancia o autoridad entre los de su especie.[3] Se vinculó con [[Teft]] durante la [[Verdadera Desolación]].[4]
 
-**Phendorana** is an [[Honorspren\|honorspren]] on [[Roshar\|Roshar]]. She has some level of importance or authority among her kind. She bonded [[Teft\|Teft]] during the [[True Desolation\|True Desolation]].
+## Apariencia y personalidad
 
-## Contents
+En el [[Reino Físico]], Phendorana toma la forma de una mujer mayor de tamaño humano y con pelo largo.[3][4] Es notablemente más grande que otros honorspren como [[Rua]] y [[Sylphrena]], que normalmente parecen medir un palmo de altura.[5][6] Su vestimenta parece inicialmente un elegante vestido, pero después de unirse a un [[Corredor del Viento]] se la ve con una práctica falda y blusa al estilo [[Thayleño\|thayleño]].[3][7] Su cabello se mueve como si fuera soplado por un viento fantasma, y se enrosca y desaparece en la niebla.[4][8] Aunque no se la ve en el [[Reino Cognitivo]], es de suponer que tenga una apariencia similar allí.[9]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+[[Teft]] describe a Phendorana como tenaz y un poco cascarrabias, aunque también tiene un lado cálido.[10][7] Syl recuerda vagamente a Phendorana reprendiéndola cuando buscaba a [[Kaladin]], lo que implica que Phendorana tiene un papel de liderazgo entre los honorspren.[3] [[Lopen]] dice que Phendorana a veces da lecciones a sus compañeros honorspren.[11]
 
-3. [[#Post-Recreance]] 
-3. [[#Observing the Refounded Windrunners]] 
-3. [[#Nahel Bond]] 
-3. [[#Power Inhibition and Death]] 
+## Atributos y habilidades
 
+Al igual que otros honorspren, Phendorana es una [[Astilla]] de [[Honor]].[12] Tiene una sustancia mínima en el Reino Físico y brilla con una luz blanca azulada. Puede cambiar de forma a voluntad; aunque prefiere ser de tamaño humano, a veces se hace más pequeña por comodidad.[10] Puede flotar por encima del suelo en lugar de caminar sobre él.[1] Puede elegir ser visible o invisible para los humanos, con algunas excepciones como [[Lunamor]].[13]
 
-4 Relationships. [[#Relationships]] 
+También es capaz de formar un [[Vínculo Nahel\|vínculo Nahel]], aumentando su consciencia en el [[Reino Físico]] y otorgando al humano vinculado habilidades de la [[Orden de los Corredores del Viento]], incluyendo las [[Potenciación\|Potencias]] de [[Potenciación\|Adhesión]] y [[Potenciación\|Gravitación]].[14] Puede hablar directamente en la mente de su Radiante vinculado.[4]
 
-4. [[#Teft]] 
+## Historia
 
+Según [[Notum]], todos los honorspren excepto Syl se convirtieron en [[Ojomuerto\|ojomuertos]] en el [[Día de la Traición]]. El [[Padre Tormenta]] creó otros diez honorspren tras varios cientos de años de luto, y Phendorana estaba entre esos diez spren o descendía de ellos.[15]
 
-5 Notes. [[#Notes]] 
+### Post-Traición
 
+Syl contó que se metió en problemas con Phendorana y los demás honorspren cuando empezó a buscar a Kaladin, ya que los spren se habían mantenido alejados del [[Vínculo Nahel\|vínculo Nahel]] desde la Traición.[3][16] Es probable que Phendorana estuviera al tanto de la gran recompensa que se había ofrecido por la captura y devolución de Syl a [[Integridad Duradera]].[17] Después de que Kaladin y otros humanos empezaran a vincular a los spren una vez más, Syl creía que Phendorana decidió ignorarla porque no quería admitir que estaba equivocada.[3]
 
-## Appearance and Personality
-In the [[Physical Realm\|Physical Realm]], Phendorana takes the form of a human-sized older woman with long hair. This is noticeably larger than other honorspren such as [[Rua\|Rua]] and [[Sylphrena\|Sylphrena]], who usually appears to be about a handspan tall. Her clothing initially looks like an elegant gown, but after bonding a [[Windrunner\|Windrunner]] she is seen in a practical [[Thaylen\|Thaylen]]-style skirt and blouse. Her hair moves as if blown by a phantom wind, and curls and disappears into mist. Although she is not seen in the [[Cognitive Realm\|Cognitive Realm]], she presumably has a similar appearance there.
-[[Teft\|Teft]] describes Phendorana as tenacious and a bit cantankerous, although she also has a warm side. Syl vaguely recalls Phendorana reprimanding her when she was searching for [[Kaladin\|Kaladin]], implying that Phendorana has a leadership role among the honorspren. [[Lopen\|Lopen]] says that Phendorana sometimes lectures her fellow honorspren.
+![[attachments/250px-Phendorana_and_Rua_by_Dragontrill.jpg|]] 
 
-## Attributes and Abilities
-Like other honorspren, Phendorana is a [[Splinter\|Splinter]] of [[Honor\|Honor]]. She has minimal substance in the Physical Realm, and glows with a blue-white light. She is able to change her form at will; although she prefers to be human-sized, she sometimes becomes smaller for convenience. She can float above the ground rather than walking on it. She can choose to be visible or invisible to humans, with a few exceptions such as [[Lunamor\|Lunamor]].
-She is also able to form a [[Nahel bond\|Nahel bond]], increasing her sentience in the [[Physical Realm\|Physical Realm]] and granting a bonded human abilities of the [[Order of Windrunners\|Order of Windrunners]], including the [[Surge\|Surges]] of [[Adhesion\|Adhesion]] and [[Gravitation\|Gravitation]]. She can speak directly into the mind of her bonded Radiant.
+### Observando a los refundados Corredores del Viento
 
-## History
-According to [[Notum\|Notum]], all of the honorspren except for Syl became [[Deadeye\|deadeyes]] on the [[Day of Recreance\|Day of Recreance]]. The [[Stormfather\|Stormfather]] created ten more honorspren after several hundred years of mourning, and Phendorana was either among those ten spren or was descended from them.
+En 1174, [[Lunamor]] vio a Phendorana observando a los [[Escudero\|escuderos]] de [[Corredor del Viento\|Corredores del Viento]] y los aspirantes del [[Puente Cuatro]] formando en las [[Llanuras Quebradas]].[3] Lunamor era la única persona capaz de verla debido a su habilidad como [[Vidente]], o alaii'iku, que le permitía ver [[Spren\|spren]] que eran invisibles para otras personas.[13] Estaba rodeada de varias docenas de honorspren más pequeños, más de los que Lunamor había visto en un solo lugar.[3] Lunamor se refirió a Phendorana como "ali'i'kamura", el dios más importante de los presentes;[3] ya había mencionado anteriormente a ali'i'kamura como un dios que podía ofrecer protección contra el peligro.[18] Preguntó a Sylphrena si Phendorana era similar a un líder del clan [[Unkalaki]] llamado [[Nuatoma\|nuatoma]], y ella respondió «más o menos, a medio camino».[3] Lunamor intentó pensar en una ofrenda adecuada, y descartó el pan y el guiso. Finalmente se acercó a Phendorana con un cuenco lleno de [[Esfera\|esferas]] infundidas de [[Luz tormentosa\|luz tormentosa]]. Phendorana lo miró, luego puso la mano sobre el cuenco y extrajo la luz tormentosa antes de partir como una cinta de luz.[3]
 
-### Post-Recreance
-Syl recounted getting into trouble with Phendorana and the other honorspren when she started seeking Kaladin, as spren had generally shied away from the [[Nahel bond\|Nahel bond]] since the Recreance. It is likely that Phendorana was aware of a large reward that had been offered for Syl's capture and return to [[Lasting Integrity\|Lasting Integrity]]. After Kaladin and other humans began bonding spren once again, Syl believed that Phendorana decided to ignore her because she did not want to admit that she was wrong.
+### Vínculo Nahel
 
- 
-### Observing the Refounded Windrunners
-In 1174, [[Lunamor\|Lunamor]] noticed Phendorana watching the [[Windrunner\|Windrunner]] [[Squire\|squires]] and hopefuls of [[Bridge Four\|Bridge Four]] training on the [[Shattered Plains\|Shattered Plains]]. Lunamor was the only person who saw her, due to his ability as a [[Sighted\|Sighted]], or alaii'iku, that allowed him to see [[Spren\|spren]] that were invisible to other people. She was surrounded by several dozen smaller honorspren, more than Lunamor had ever seen in one place. Lunamor referred to Phendorana as "ali'i'kamura", the most important god present; he had previously mentioned ali'i'kamura as a god that could offer protection from danger. He asked Sylphrena if Phendorana was similar to an [[Unkalaki\|Unkalaki]] clan leader called a [[Nuatoma\|nuatoma]], and she replied "kind of maybe sort of halfway". Lunamor tried to think of a suitable offering, and ruled out bread and stew. He eventually approached Phendorana with a bowl full of [[Stormlight\|Stormlight]]-infused [[Spheres\|spheres]]. Phendorana regarded him, then put her hand over the bowl and drew out the Stormlight before departing as a ribbon of light.
+Phendorana eligió vincularse con [[Teft]] tras observar a los Corredores del Viento practicando en las Llanuras Quebradas. Se la vio por primera vez acompañándolo en [[Urithiru]] antes de la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]]. Le recordó que aún tenía que progresar jurando las [[Palabras Inmortales]]. Debido a la vergüenza que sentía por su adicción al [[Musgoardiente\|musgoardiente]], Teft se resistió a su apoyo y dudó en revelar su vínculo al resto del Puente Cuatro.[4] Teft entró en pánico al enterarse de que la venta de su uniforme del Puente Cuatro había contribuido a la muerte de [[Eth]], pero Phendorana se negó a abandonarlo y, en cambio, lo animó a cumplir sus juramentos.[8] Esto llevó a Teft a decir el [[Palabras Inmortales\|Tercer Ideal de los Corredores del Viento]], lo que permitió a Phendorana convertirse en una [[Espada esquirlada\|lanza esquirlada]] viviente.[2][19]
 
-### Nahel Bond
-Phendorana chose to bond [[Teft\|Teft]] at some point after she had observed the Windrunners practicing on the Shattered Plains. She was first seen accompanying him in [[Urithiru\|Urithiru]] prior to the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. She reminded him that he still had more progress to make swearing the [[Immortal Words\|Immortal Words]]. Due to his ongoing shame regarding his [[Firemoss\|firemoss]] addiction, Teft resisted her support, and was hesitant to reveal their bond to the rest of Bridge Four. Teft panicked after learning that selling his Bridge Four uniform had contributed to [[Eth\|Eth's]] death, but Phendorana refused to abandon him and instead encouraged him to live up to his oaths. This led to Teft swearing the [[/wiki/Knights Radiant/Immortal Words#Ideals of the Order of Windrunners]], allowing Phendorana to become a living [[Shardblade\|Shardspear]].
-After Teft swore the Third Ideal, he revealed Phendorana's presence to the other Knights Radiant, although she generally preferred to remain hidden from sight. [[Lopen\|Lopen]] was aware that Phendorana had authority among honorspren and wondered if she was behind the failure of his previous attempts to swear the Ideal using the same wording as [[Kaladin\|Kaladin]] and [[Teft\|Teft]]. Lopen was later able to swear the Third Ideal after experiencing personal growth, implying that Phendorana was not to blame for the delay.
+Después de que Teft jurara el Tercer Ideal, reveló la presencia de Phendorana a los demás Caballeros Radiantes, aunque por lo general ella prefería permanecer oculta a la vista.[20] [[Lopen]] era consciente de que Phendorana tenía autoridad entre los honorspren y se preguntaba si ella estaba detrás del fracaso de sus anteriores intentos de jurar el Ideal utilizando la misma formulación que [[Kaladin]] y [[Teft]].[11] Lopen pudo jurar el Tercer Ideal más tarde tras experimentar crecimiento personal,[21] lo que implica que Phendorana no era la culpable del retraso.
 
-### Power Inhibition and Death
-When [[Raboniel\|Raboniel]] was able to partially block the powers of the Knights Radiant, Teft was incapacitated and Phendorana disappeared from the Physical Realm; she could not be sensed by Syl. After Teft was revived, he had difficulty summoning Phendorana and she had no memory of what had happened. Like other Windrunners, Teft could not use the [[Surge\|Surge]] of [[Gravitation\|Gravitation]], and Phendorana could not become a Shardweapon.
-Phendorana was present when [[Moash\|Moash]] ambushed [[Lift\|Lift]] and Teft during their attempt to rescue the unconscious Radiants. Teft and Phendorana were able to briefly overcome the tower's obstruction of their bond to form a Shardspear and block a strike from Moash's [[Honorblade\|Honorblade]]. However, this left both of them drained, and as they recovered, Moash produced one of the [[Fused\|Fused's]] [[/wiki/Raysium#weapons]] armed with newly-discovered [[Anti-Stormlight\|anti-Stormlight]]; Raboniel originally intended for the dagger to be used on Syl, but Moash had refused to confront Kaladin. Moash attacked Phendorana directly with the dagger, using [[Sand (Taldain)\|white sand]] to detect her location and stabbing her in the head. Phendorana was shocked, and then writhed in pain as her essence seemed to burn and explode outward, permanently destroying her. Teft experienced a ripping sensation in his soul upon her death; he was distraught, but remained hopeful as he was also killed by Moash.
+### Inhibición de su poder y muerte
 
->“*It hurt so much. Agony like a sudden terrible stillness. Nothingness. Emptiness.*”
-\-Teft, on Phendorana's death[1]
+Cuando [[Rabeniel]] logró bloquear parcialmente los poderes de los Caballeros Radiantes, Teft quedó incapacitado y Phendorana desapareció del Reino Físico; no podía ser percibida por Syl.[22] Después de que Teft fuera reanimado, tuvo dificultades para convocar a Phendorana y ella no recordaba lo que había sucedido.[7] Al igual que otros Corredores del Viento, Teft no podía utilizar la [[Potenciación\|Potencia]] de [[Potenciación\|Gravitación]], y Phendorana no podía convertirse en un arma esquirlada.[22][7]
 
+Phendorana estaba presente cuando [[Moash]] emboscó a [[Lift]] y Teft durante su intento de rescatar a los Radiantes inconscientes. Teft y Phendorana fueron capaces de superar brevemente la obstrucción de su vínculo por parte de la torre para formar una lanza esquirlada y bloquear un golpe de la [[Hoja de Honor\|hoja de Honor]] de Moash. Sin embargo, esto dejó a ambos agotados, y mientras se recuperaban, Moash sacó una de las [[Raysio\|dagas roba-almas]] de los [[Fusionado\|Fusionados]], armada con la recién descubierta [[Luces\|antiluz tormentosa]]; Rabeniel pretendía originalmente que la daga se usara con Syl, pero Moash se había negado a enfrentarse a Kaladin.[23] Moash atacó a Phendorana directamente con la daga, utilizando [[Arena (Taldain)\|arena blanca]] para detectar su ubicación y apuñalándola en la cabeza.[23][1] Phendorana quedó conmocionada, y luego se retorció de dolor mientras su esencia parecía arder y explotar hacia afuera, destruyéndola permanentemente. Teft experimentó una sensación de desgarro en su alma al morir ella; estaba angustiado, pero mantuvo la esperanza incluso mientras era asesinado por Moash.[1]
 
-A sculpture of Phendorana was commissioned after her death so that it could be placed next to Teft's body, which was [[Soulcast\|Soulcast]] into stone. Her soul was not destroyed, and could have reached the [[Beyond\|Beyond]].
+>“*Cuánto dolía. La agonía era como una repentina y terrible quietud. Una nada. Un vacío. *”
+>\- Teft sobre la muerte de Phendorana[1]
 
-## Relationships
+Tras su muerte, se encargó una escultura de Phendorana para colocarla junto al cuerpo de Teft, que fue [[Moldear almas\|moldeado]] a piedra.[24] Su alma no fue destruida y pudo llegar al [[Más Allá]].[25]
+
+## Relaciones
+
 ### Teft
-Teft struggled with firemoss addiction for years and felt that he did not deserve a spren bond even as his fellow bridgemen gained powers. After Phendorana bonded Teft, they had conversations about his childhood trauma and history with the [[Envisagers\|Envisagers]]. Phendorana understands Teft's tendency towards self-loathing like no one else, and her "crusty" personality matches his very well. She does not suffer excuses and is able to push him when he needs it, but she can also offer support, encouragement, and affirmations of his worth. The two also share lighter moments, and Teft thinks she looks like a little child when she grins.
 
-
-
-https://coppermind.net/wiki/Phendorana
+Teft luchó contra la adicción al musgoardiente durante años y sentía que no merecía un vínculo con un spren, incluso cuando sus compañeros de los puentes ganaban poderes.[26] Después de que Phendorana vinculara a Teft, tuvieron conversaciones sobre su trauma infantil y su historia con los [[Vislumbradores]].[27][7] Phendorana entiende como nadie la tendencia de Teft a odiarse a sí mismo, y su personalidad "malhumorada" encaja muy bien con la de él.[7][10] No admite excusas y es capaz de empujarlo cuando lo necesita,[10][8] pero también puede ofrecerle apoyo, ánimo y afirmaciones de su valía.[7][10] Ambos comparten también momentos más amenos, y Teft cree que parece una niña pequeña cuando sonríe.[10]

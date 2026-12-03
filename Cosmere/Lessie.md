@@ -1,10 +1,12 @@
-**Lessie** is a resident of the [[Roughs\|Roughs]] and is married to [[Waxillium Ladrian\|Waxillium Ladrian]].
-While hunting [[Bloody Tan\|Bloody Tan]] in his lair in the town of [[Feltrel\|Feltrel]], Lessie and Wax split up. Bloody Tan took Lessie hostage and used her as a human shield. When Wax attempted to shoot him, Bloody Tan pulled Lessie into the path of the bullet. It struck her in the head, killing her instantly.
+---
+url: "https://es.coppermind.net/wiki/Lessie"
+---
+**Lessie** fue una residente de [[Los Áridos\|los Áridos]] y estuvo casada con [[Waxillium Ladrian]].
 
-## Spoiler Warning
-The following link contains major spoilers for the whole of *[[Shadows of Self\|Shadows of Self]]*. Please be very sure you have either read the book or are happy to be spoiled on some major points of the story.
+Persiguiendo a [[Sangriento Tan]] en su guarida en la ciudad de [[Feltrel]], Lessie y Wax se separaron. Sangriento Tan tomó a Lessie como rehén y la utilizó como escudo humano. Cuando Wax intentó dispararle, Sangriento Tan interpuso a Lessie en el camino de la bala. El disparo la golpeó en la cabeza, matándola al instante.[1]
 
-[[Paalm\|SPOILERS AHEAD]]
+## Aviso de spoiler
 
+El siguiente enlace contiene spoilers importantes para toda la trama de *[[Sombras de identidad]]*. Por favor, asegúrate de que has leído el libro, o de que estás de acuerdo en descubrir algunos de los puntos fundamentales de la historia.
 
-https://coppermind.net/wiki/Lessie
+[[Paalm\|SPOILERS MÁS ADELANTE]]

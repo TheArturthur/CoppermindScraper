@@ -1,14 +1,14 @@
-|**Dalilak**|
+---
+url: "https://es.coppermind.net/wiki/Dalilak"
+---
+|**Dalilak **||
 |-|-|
-||
-|**Princedom**|[[Aladar princedom\|Aladar princedom]]|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Dalilak_locator.png]]||
+|**Principado **|[[Principado Aladar]]🐱︎|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Dalilak** is a large coastal city in northern [[Alethkar\|Alethkar]] in the [[Aladar princedom\|Aladar princedom]]. It is on the coast of the [[Bay of Elibath\|Bay of Elibath]].
-[[Natir\|Natir]], the head steward in Citylord [[Roshone\|Roshone's]] mansion in [[Hearthstone\|Hearthstone]], is from Dalilak, and is brought to Hearthstone after the previous head steward [[Miliv\|Miliv]] dies.
+**Dalilak** es una gran ciudad costera al norte de [[Alezkar]][1] en el [[Principado Aladar\|principado Aladar]].[2] Esta en la costa de la [[Bahía de Elibath\|bahía de Elibath]].
 
-
-
-https://coppermind.net/wiki/Dalilak
+[[Natir]], el mayordomo jefe en la mansión del consistor [[Roshone]] en [[Piedralar]], es de Dalilak, y es llevado a Piedralar tras el fallecimiento de [[Miliv]], el anterior mayordomo jefe.[3][1]

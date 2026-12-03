@@ -1,21 +1,24 @@
-|**Tepper**|
+---
+url: "https://es.coppermind.net/wiki/Tepper"
+---
+|**Tepper **||
 |-|-|
-|**Residence**|[[Tresting plantation\|Tresting plantation]] ([[Central Dominance\|Central Dominance]])|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Residencia **|[[Plantación Tresting]] ([[Dominio Central]])|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**Tepper** is a [[Skaa\|skaa]] elder from the [[Tresting plantation\|Tresting plantation]] on [[Scadrial\|Scadrial]].
+**Tepper** es un miembro del consejo [[Skaa\|skaa]] de la [[Plantación Tresting\|plantación Tresting]] en [[Scadrial]].[1]
 
-## Appearance and Personality
-He is scrawny, and appears to be in his early forties. He has a stern, humorless personality. Like most skaa, he lives in fear of the [[Mist\|mists]], the [[Lord Ruler\|Lord Ruler]], [[Koloss\|koloss]], and his master.
+## Apariencia y personalidad
 
-## History
-Tepper led a group of about thirty skaa that worked for Lord [[Themos Tresting\|Themos Tresting]] and lived in hovels on his plantation. Tepper was young for an elder, and [[Kelsier\|Kelsier]] deduced that [[Mennis\|Mennis]] let him lead even though Mennis had seniority. Mennis implied that he did not have the energy to rein in Tepper's desire to be in charge.
-Tepper kept a close eye on travelling skaa so that they did not upset his masters. He recognized Kelsier as the Survivor, and called him a troublemaker. Tepper had the typical mindset of a skaa during the [[Final Empire\|Final Empire]]—he mostly just wanted to avoid beatings—and was easily shocked by Kelsier's actions and attitude.
-After Lord Tresting ordered [[Jess (Scadrial)\|Jess's]] young daughter to be taken from her home to have sex with him (which would also be a death sentence, due to the ban on skaa-noble children), Kelsier went to the mansion, killed everyone inside, and burned it down. Mennis realized that Kelsier did this in order to force Tepper and his group into action, since the Lord Ruler would likely come to the plantation seeking vengeance. Tepper was stunned by this turn of events, but eventually helped Mennis gather the plantation skaa to prepare for a journey to find other rebels in the [[Arguois caverns\|Arguois caverns]].
+Es muy delgado, y parece tener poco más de cuarenta años. Tiene una personalidad severa y sin sentido del humor. Como la mayoría de skaa, vive con miedo a las [[Bruma\|brumas]], al [[Lord Legislador\|lord Legislador]], a los [[Koloss\|koloss]], y a su amo.[1]
 
+## Historia
 
+Tepper dirigió un grupo de unos treinta skaas que trabajaban para lord [[Themos Tresting]] y vivían en chozas en su plantación. Tepper era joven para un miembro del consejo, y [[Kelsier]] dedujo que [[Mennis]] lo dejó dirigir aunque este tenía más antigüedad. Mennis insinuó que no tenía la energía para controlar el deseo de Tepper de estar al mando.[1]
 
-https://coppermind.net/wiki/Tepper
+Tepper vigilaba de cerca a los viajeros skaa para que no molestasen a sus amos. Reconoció a Kelsier como el Superviviente, y lo llamó alborotador. Tepper tenía la mentalidad típica de un skaa durante el [[Imperio Final]] (sobre todo quería evitar las palizas) y se sorprendió fácilmente por las acciones y la actitud de Kelsier.[1]
+
+Después de que lord Tresting ordenase a la joven hija de Jess ser sacada de su casa para tener sexo con él (que también sería una sentencia de muerte, debido a la prohibición de los hijos mestizos skaa-noble), Kelsier fue a la mansión, los mató a todos dentro, y la quemó. Mennis se dio cuenta de que Kelsier hizo esto para obligar a Tepper y a su grupo a actuar, ya que el lord Legislador probablemente vendría a la plantación buscando venganza. Tepper se quedó atónito por este giro de los acontecimientos, pero finalmente ayudó a Mennis a reunir a los skaa de la plantación para prepararse para un viaje para encontrar a otros rebeldes en las [[Cuevas de Arguois]].[1]

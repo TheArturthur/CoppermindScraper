@@ -1,14 +1,14 @@
-|**Kip**|
+---
+url: "https://es.coppermind.net/wiki/Kip"
+---
+|**Kip **||
 |-|-|
-|**Profession**|Servant|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Oficio **|Sirviente|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Aleación de ley]]*|
 
-**Kip** is a young man that works as a servant for [[House Ladrian\|House Ladrian]].
-Kip gives High Lord [[Waxillium Ladrian\|Waxillium Ladrian]] the post, including an invitation to the [[Yomen-Ostlin wedding dinner\|Yomen-Ostlin wedding dinner]].
+**Kip** es un muchacho que trabaja como sirviente en la [[Casa Ladrian]].[1]
 
-
-
-https://coppermind.net/wiki/Kip
+Kip entrega al gran señor [[Waxillium Ladrian]] el correo, incluyendo una invitación al [[Banquete nupcial Yomen-Ostlin\|banquete nupcial Yomen-Ostlin]].[1]

@@ -1,13 +1,14 @@
-|**Yix**|
+---
+url: "https://es.coppermind.net/wiki/Yix"
+---
+|**Yix **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-**Yix** is a member of [[Macob\|Macob's]] caravan.
-He has golden hair and is likely of [[Iriali\|Iriali]] descent. He is potentially multilingual, though it is unknown which languages he speaks. He wears tan clothing and carries a sword, though unlike in [[Vorin\|Vorin]] society, this is not necessarily indicative of his rank. He is a highly suspicious person and good at moving stealthily.
-He works under [[Tyn\|Tyn]] while travelling with Macob's caravan across the Frostlands and performed duties as a scout. Yix and Tyn found [[Shallan\|Shallan]] and [[Tvlakv\|Tvlakv]] spying on their camp after the caravan had fled a group of bandits. It is likely that Yix died defending the caravan when it was attacked a second time by the bandits.
+**Yix** es un miembro de la caravana de [[Macob]].[1]
 
+Tiene el pelo dorado y es probablemente descendiente [[Iriali\|iriali]].[1][2] Es posiblemente políglota, aunque se desconoce qué idiomas habla. Viste ropas de color canela y lleva una espada, aunque a diferencia de lo que ocurre en la sociedad [[Vorin\|vorin]], esto no es necesariamente indicativo de su rango. Es muy desconfiado y sabe moverse con sigilo.[1]
 
-
-https://coppermind.net/wiki/Yix
+Trabaja a las órdenes de [[Tyn]] mientras viajaba con la caravana de Macob a través de las Tierras Heladas y realizaba tareas de explorador. Yix y Tyn encontraron a [[Shallan]] y [[Tvlakv]] espiando en su campamento después de que la caravana huyese de un grupo de bandidos. Es probable que Yix muriera defendiendo la caravana cuando fue atacada por segunda vez por los bandidos.[1]

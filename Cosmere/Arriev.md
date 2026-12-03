@@ -1,32 +1,28 @@
-|**Arriev**|
+---
+url: "https://es.coppermind.net/wiki/Arriev"
+---
+|**Arriev **||
 |-|-|
-|**Profession**|[[/wiki/Obligator#High Prelan]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Oficio **|[[Obligador\|Sumo Prelado]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-High Prelan **Arriev** is an [[Obligator\|obligator]] of the [[Canton\|Canton of Finance]] on [[Scadrial\|Scadrial]] during the [[Final Empire\|Final Empire]].
+El sumo prelado **Arriev** es un [[Obligador\|obligador]] del [[Cantón\|Cantón de las Finanzas]] en [[Scadrial]] durante el [[Imperio Final]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Viste una túnica gris y su triangular cabeza está afeitada. Tiene tatuajes excepcionalmente complicados alrededor de sus ojos que se extienden hasta sus orejas y su frente, significando su alto rango entre los obligadores.[1] A diferencia de la mayoría de obligadores, no parece un burócrata sino que está en forma y musculado.[1] Es confiado y sagaz, y su apariencia se combina con su personalidad haciéndole parecer amenazador.[1][2]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-He wears gray robes and has a shaved, triangular head. He has exceptionally intricate tattoos around his eyes that extend back to his ears and onto his forehead, signifying his high rank among obligators. Unlike most obligators, he does not look like a bureaucrat and is lean and muscular. He is both confident and cunning, and his appearance combines with his personality to make him seem menacing.
+[[Kelsier]] afirma que todos los obligadores están entrenados para detectar la [[Alomancia\|alomancia]] emocional, pero probablemente Arriev esté particularmente capacitado para ello, ya que se unió a la negociación con [[Camon]] y [[Vin]] cuando ya había dudas al respecto.[1]
 
-## Attributes and Abilities
-[[Kelsier\|Kelsier]] mentions that all obligators are trained to detect emotional [[Allomancy\|Allomancy]], but Arriev is presumably highly skilled in this ability since he stepped in to negotiate with [[Camon\|Camon]] and [[Vin\|Vin]] after they had already aroused suspicion.
+## Historia
 
-## History
-When [[Camon\|Camon]] posed as "Lord Jedue" in an attempt to scam the [[Steel Ministry\|Steel Ministry]] with a fake transportation deal, he initially negotiated with Prelan [[Laird\|Laird]]. After the Ministry turned him down, Camon offered an even better deal that Laird decided to consider after Vin [[Brass\|Soothed]] him. Camon later visited the Canton of Finance building accompanied by [[Vin\|Vin]] and some of his other crew members, expecting to close the deal with Laird. However, Arriev met with them instead, claiming that Laird was unavailable. Arriev mentioned that he did not usually meet with potential vendors, and that he was a member of the board that reviewed Camon's false deal.  Vin and Camon became extremely nervous, as Arriev was clearly more powerful and savvy than Laird. Vin had a bad feeling about the situation, especially after Arriev asked several pointed questions. She did not want to use her [[Allomancy\|Allomancy]], but her worry that Arriev would turn them over to the Canton of Inquisition prompted her to use her abilities anyway. Arriev immediately became more pleasant and closed the deal with Camon, paying him three thousand [[Boxing\|boxings]].
-After the meeting, Vin felt like the interaction had been too easy. [[Kelsier\|Kelsier]] and [[Dockson\|Dockson]] were observing Camon, and saw Arriev exit the bulding with a [[Steel Inquisitor\|Steel Inquisitor]] after the deal was closed. They realized that the Ministry had already been suspicious of Camon and Vin, which is why Arriev was brought into negotiate; he was skilled at detecting emotional Allomancy. Arriev had feigned his suddenly pleasant demeanor, and had assumed that the Inquisitor would be able to retrieve the money given to Camon. Arriev and the Inquisitor conferred before heading in the direction that [[Camon's crew\|Camon's crew]] had gone; two other obligator spies were assigned to track Camon and Vin to their safehouse. Kelsier and Dockson intervened, diverting the Inquisitor and killing the two spies. Arriev's fate is not known.
-Vin's experience with Arriev caused her to avoid obligators as much as possible.
+Cuando [[Camon]] se hace pasar por "lord Jedue" en un intento de timar al [[Ministerio del Acero]] con un acuerdo de transporte falso, las negociaciones comienzan con el prelado [[Laird]].[3] Cuando el Ministerio rechaza su oferta, Camon ofrece una alternativa mejor, que Laird pasa a considerar cuando Vin lo [[Latón\|aplaca]].[3] Más adelante Camon visita el edificio del Cantón de las Finanzas acompañado por [[Vin]] y otros miembros de su banda, esperando cerrar el trato con Laird.[1] Sin embargo, Arriev es quien se encuentra con ellos, afirmando que Laird no está disponible en ese momento. Arriev menciona que no es habitual que se reúna con potenciales vendedores, y que es parte del comité que revisaba el (falso) acuerdo con Camon.[1] Vin y Camon se ponen extremadamente nerviosos, puesto que Arriev es claramente más poderoso y sabio que Laird. Vin tiene un mal presentimiento acerca de la situación, especialmente cuando Arriev hace varias preguntas peliagudas. No quería utilizar su [[Alomancia\|alomancia]], pero su preocupación por que Arriev los delatase ante el Cantón de la Inquisición la llevó a utilizar sus habilidades de todos modos. Arriev inmediatamente se vuelve más amable y cierra el trato con Camon, pagándole tres mil [[Arquilla\|arquillas]].[1]
 
+Tras la reunión, Vin siente que la interacción había sido demasiado fácil.[2] [[Kelsier]] y [[Dockson]] estaban observando a Camon y ven a Arriev salir del edificio junto a un [[Inquisidor de acero\|inquisidor de acero]] una vez cerrado el acuerdo.[1] Se dan cuenta de que el Ministerio había estado sospechando de Camon y Vin, motivo por el cual Arriev había sido llevado a la negociación: era habilidoso detectando la alomancia emocional.[1] Arriev había fingido su repentino trato amable, y había asumido que el inquisidor sería capaz de recuperar el dinero que había dado a Camon. Arriev y el inquisidor se quedan hablando antes de partir en la dirección en la que se había ido la [[Banda de Camon\|banda de Camon]]. Otros dos espías obligadores son asignados para seguir a Camon y a Vin hasta su guarida.[1] Kelsier y Dockson intervienen, distrayendo al inquisidor y matando a los dos espías.[2] No se sabe qué le pasó a Arriev.
 
-
-https://coppermind.net/wiki/Arriev
+La experiencia de Vin con Arrie hizo que evitara a los obligadores en la medida de lo posible.[4]

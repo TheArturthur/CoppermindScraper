@@ -1,71 +1,73 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Los Áridos**|
+---
+url: "https://es.coppermind.net/wiki/Los_Áridos"
+aliases:
+  - "Roughs"
+  - "Áridos del Norte"
+---
+|**Los Áridos **||
 |-|-|
-||
-|**Mundo**|[[Scadrial\|Scadrial]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-MapaCuencaElendel.png]]||
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido\|El metal perdido]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-Los **Áridos** son las regiones fronterizas situadas a las afueras de la [[Cuenca de Elendel\|Cuenca de Elendel]] en [[Scadrial\|Scadrial]]. Están separadas de la cuenca fértil por cadenas montañosas, y se dividen en los **Áridos del Norte** y los **Áridos del Sur** (con el [[R%C3%ADo Puerta de Hierro\|río Puerta de Hierro]] como línea divisoria aproximada).
-Las condiciones ideales en la cuenca significaron que había poca necesidad para expandirse después de la fundación de [[Elendel\|Elendel]]. Como resultado de esto, los Áridos estaban escasamente poblados y menos avanzados que los centros urbanos, incluso generaciones después.
-En el norte habitan jirafas, donde también crecen árboles como la acacia. Más tarde, un movimiento político comenzó a hacer de los Áridos una provincia dentro de la cuenca de Elendel con representación política. Otros en cambio favorecieron la idea de ser su propia nación.
+Los **Áridos** son las regiones fronterizas situadas a las afueras de la [[Cuenca de Elendel]] en [[Scadrial]]. Están separadas de la cuenca fértil por cadenas montañosas, y se dividen en los **Áridos del Norte** y los **Áridos del Sur** (con el [[Río Puerta de Hierro\|río Puerta de Hierro]] como línea divisoria aproximada).[1]
 
-## Sumario
+Las condiciones ideales en la cuenca significaron que había poca necesidad para expandirse después de la fundación de [[Elendel]].[2] Como resultado de esto, los Áridos estaban escasamente poblados y menos avanzados que los centros urbanos, incluso generaciones después.
 
-1 Asentamientos. [[#Asentamientos]] 
-2 Andaduras de Wax. [[#Andaduras de Wax]] 
-3 Residentes notables. [[#Residentes notables]] 
-4 Notas. [[#Notas]] 
+Una vez se inició un movimiento político para hacer de los Áridos una provincia dentro de la Cuenca de Elendel con representación política. Otros dentro de los Áridos preferían la idea de ser su propia nación.[3] Los numerosos ferrocarriles y compañías mineras de los Áridos a menudo ofrecen recompensas a los criminales, y algunos hombres viven de ellas.[4] Aunque los Áridos están tecnológicamente atrasados con respecto a la Cuenca, ésta también se está modernizando rápidamente.[5]
 
+## Geografía y ecología
 
-## Asentamientos
+Los Áridos consisten en vastas llanuras secas y sucias.[4] Los Áridos están expuestos a la luz del sol.[6] Aquí los árboles son desgreñados y bajos,[7] al igual que muchas plantas. Muchas plantas también son espinosas.[4] Los Áridos contienen poca fauna de gran tamaño, pero tienen leones, jirafas y gacelas.[4][8][9]
+
+### Asentamientos
+
 Varios asentamientos son conocidos en los Áridos del norte, muy poco se sabe acerca de los Áridos del sur.
 
-[[Feltrel\|Feltrel]]
-[[Erosi%C3%B3n\|Erosión]]
-[[Verdadero Madil\|Verdadero Madil]]
-[[Callingfale\|Callingfale]]
-[[Covingtar\|Covingtar]]
-[[Faradana\|Faradana]]
-[[Lejano Dorest\|Lejano Dorest]]
-[[Recodo de Isaeuc\|Recodo de Isaeuc]]
-[[Asentamiento Pesoesta%C3%B1o\|Asentamiento Pesoestaño]]
-## Andaduras de Wax
-[[Waxillium\|Waxillium]] sube a los Áridos como cazarrecompensas. Acaba con [[Granito Joe\|Granito Joe]] y [[Peret\| Peret el Negro]], dos de los criminales más importantes de los Áridos. Se encuentra y trabaja con [[Lessie\|Lessie]], [[Wayne\|Wayne]], y [[Miles\|Miles]] allí. Más tarde se da cuenta de que [[Armon%C3%ADa\|Armonía]] lo envió a los Áridos para endurecerlo por lo que tendría que lograr más tarde.
+- [[Feltrel]]
+
+- [[Erosión]]
+
+- [[Verdadero Madil]]
+
+- [[Callingfale]]
+
+- [[Covingtar]]
+
+- [[Faradana]]
+
+- [[Lejano Dorest]]
+
+- [[Recodo de Isaeuc]]
+
+- [[Asentamiento Pesoestaño]]
+
+## Cultura
+
+Los lugareños que viven en los Áridos son muy diferentes aquellos que lo hacen en la Cuenca, aunque muchos de ellos han vivido allí en algún momento. Es posible que los que viven en los Áridos puedan hablar Skaa,[10] aunque tengan acento de los Áridos.[11] No son terriblemente higiénicos. Los lugareños tienen una especie de fatalismo inerente , desconfían de la autoridad y normalmente rehuyen a los agentes policiales, incluso si con ello permiten que los criminales se salgan con la suya. También son de fumar muchos cigarros.[4]  Los pobres comen sobre todo judías y avena, y los Áridos son el hogar de una especie de fruta que tiene una cáscara dura, pero es toda viscosa por dentro. La gente tiene historias sobre dragones.[12] Los Áridos también son el hogar de múltiples clanes koloss.
+
+>“*Si quieres conocer a una persona, escarba en los rescoldos de su fogata.*”
+>\- Un dicho de los Áridos, probablemente de origen koloss.[13]
+
+Hombres y mujeres suelen llevar guardapolvos, que pueden estar decorados con patrones de colores, como un guardapolvo blanco con la parte inferior rojiza. Los sombreros de los Áridos, usados tanto por hombres como por mujeres, suelen ser de ala ancha.[11] También llevan pantalones gruesos de los Áridos y camisas abotonadas.[14] Al parecer, siguen las mismas religiones que los de la Cuenca, incluyendo el caminismo y la iglesia del Superviviente. Las bodas suelen celebrarse en una sencilla capilla de madera.[15] Los espectáculos teatrales suelen ser soeces y nada apropiados.[16]
 
 ## Residentes notables
-Para una lista completa, ver aquí.
-[[Ape Manton\|Ape Manton]]
-[[Sangriento Tan\|Sangriento Tan]]
-[[Jon Dedomuerto\|Jon Dedomuerto]]
-[[Miles Dagouter\|Miles Dagouter]]
-[[Pars\|Pars]]
-[[Peret\|Peret]]
-[[Wayne\|Wayne]] (Anteriormente)
-## Notas
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[Nacidos de la bruma Era 2\|Nacidos de la bruma Era 2]]**|
-|-|-|
-|**Personajes**|[[Waxillium Ladrian\|Waxillium Ladrian]] · [[Wayne\|Wayne]] · [[Marasi Colms\|Marasi Colms]] · [[Steris Harms\|Steris Harms]] · [[MeLaan\|MeLaan]] · [[Miles Dagouter\|Miles Dagouter]] · [[Ranette\|Ranette]] · [[Edwarn Ladrian\|Edwarn Ladrian]] · [[Paalm\|Sangradora]] · [[Claude Aradel\|Claude Aradel]] · [[Telsin Ladrian\|Telsin Ladrian]]|
-|**Lugares**|[[Elendel\|Elendel]] · [[Cuenca de Elendel\|Cuenca de Elendel]] ·  · [[Nueva Seran\|Nueva Seran]] · [[Bilming\|Bilming]] · [[Consorcio Malwish\|Consorcio Malwish]]|
-|**Cultura**|[[Iglesia del Superviviente\|Supervivencialismo]] · [[El Camino\|El Camino]] · [[Lasquismo\|Lasquismo]] · [[Trell (trellismo)\|Trellismo]]|
-|**Organizaciones**|[[El Grupo\|El Grupo]] · [[Desvanecedores\|Desvanecedores]] · [[Sangre Espectral\|Sangre Espectral]]|
-|**Periódicos**|[[El Diario de Elendel\|El Diario de Elendel]] · [[El Archivo Local\|El Archivo Local]] · [[El Nuevo Ascendiente\|El Nuevo Ascendiente]]|
-|**Otros**|[[Alto Imperial\|Alto Imperial]] · [[Acuerdo Alom%C3%A1ntico del 94\|El Acuerdo Alomántico del 94]]|
+- [[Ape Manton]]
 
-|**[[Nacidos de la bruma (saga)\|Nacidos de la bruma]] ([[Scadrial\|Scadrial]])**|
-|-|-|
-|**Libros [[/wiki/Nacidos de la bruma#Era 1]]**|[[El Imperio Final (libro)\| El Imperio Final]] · [[El Pozo de la Ascensi%C3%B3n (libro)\| El Pozo de la Ascensión]] · [[El H%C3%A9roe de las Eras\|El Héroe de las Eras]] |
-|**Libros [[/wiki/Nacidos de la bruma#Era 2]]**|[[Aleaci%C3%B3n de ley\|Aleación de ley]] · [[Sombras de identidad\|Sombras de identidad]] · [[Brazales de Duelo (libro)\| Brazales de Duelo]] · [[El metal perdido\|El metal perdido]]  |
-|**[[Esquirla\|Esquirlas]]**|[[Conservaci%C3%B3n\|Conservación]] · [[Ruina\|Ruina]] · [[Armon%C3%ADa\|Armonía]]|
-|**Historia**|[[Scadrial cl%C3%A1sico\|Scadrial clásico]] · [[El Imperio Final (in-world)\| El Imperio Final]] · [[Catacendro\|Catacendro]] · [[Elendel\|Elendel]] · [[Scadriano del sur\|Scadriano del sur]]|
-|**Magia**|[[Artes met%C3%A1licas\|Artes metálicas]] ([[Alomancia\|Alomancia]], [[Feruquimia\|Feruquimia]], [[Hemalurgia\|Hemalurgia]]) · [[Nacido del metal\|Nacido del metal]] · [[/wiki/Alomancia#Nacido de la bruma]] · [[Brumoso\|Brumoso]] · [[Sabio\|Sabio]] · [[Ferrin\|Ferrin]] · [[Nacidoble\|Nacidoble]] · [[Composici%C3%B3n\|Composición]] · [[Atium\|Atium]] · [[Lerasium\|Lerasium]] · [[Armonium\|Armonium]] · [[Trellium\|Trellium]]|
-|**Multimedia**|[[Mistborn Adventure Game\|Mistborn Adventure Game‎‎]] · Mistborn: Birthright · [[Pel%C3%ADcula de Nacidos de la bruma\|Película de Nacidos de la bruma]] · Mistborn: House War|
+- [[Sangriento Tan]]
 
+- [[Waxillium Ladrian]] (anteriormente)
 
+- [[Jon Dedomuerto]]
 
-https://es.coppermind.net/wiki/Los_%C3%81ridos
+- [[Miles Dagouter]]
+
+- [[Pars]]
+
+- [[Peret]]
+
+- [[Wayne]] (Anteriormente)

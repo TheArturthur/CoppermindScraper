@@ -1,11 +1,10 @@
-|**Vindiel-Cameux**|
+---
+url: "https://es.coppermind.net/wiki/Vindiel-Cameux"
+---
+|**Vindiel-Cameux **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Vindiel-Cameux** is a city in the [[Elendel Basin\|Elendel Basin]]. It is southeast of [[Elendel\|Elendel]], and appears to possibly be named after [[Vin\|Vin]]. However, it is not clear what Cameux is referring to.
-
-
-
-https://coppermind.net/wiki/Vindiel-Cameux
+**Vindiel-Cameux** es una ciudad de la [[Cuenca de Elendel]].[1] Está al sureste de [[Elendel]], y posiblemente lleva el nombre en honor a [[Vin]]. Sin embargo, no está claro a qué se refiere Cameux.

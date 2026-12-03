@@ -1,50 +1,54 @@
-|**Yezier**|
+---
+url: "https://es.coppermind.net/wiki/Yezier"
+---
+|**Yezier **||
 |-|-|
-||
-|**Ethnicity**|[[Makabaki\|Makabaki]]|
-|**Ruled by**|Princess of Yezier|
-|**Region**|[[Makabak\|Makabak]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Yezier_locator.png]]||
+|**Etnia **|[[Makabaki]]|
+|**Gobernado por **|Princesa de Yezier|
+|**Región **|[[Makabak]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Yezier** is a landlocked princedom in southwestern [[Roshar\|Roshar]] and one of the member states of the [[Azir\|Azish Empire]]. It's ruled by a princess.
+**Yezier** es un principado sin salida al mar[1] del sudoeste de [[Roshar]] y uno de los estados miembros del [[Azir\|Imperio azishiano]].[2] Está gobernado por una princesa.[3]
 
-## Contents
+## Etimología
 
-1 Etymology. [[#Etymology]] 
-2 Geography. [[#Geography]] 
-3 History. [[#History]] 
-4 Politics and Culture. [[#Politics and Culture]] 
-5 Notable citizens. [[#Notable citizens]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+Es posible que el término Yezier provenga de *Yaezir*, el nombre que se le da a [[Jezrien]] a lo largo de [[Makabak]].
 
+## Geografía
 
-## Etymology
-Yezier might be derived from *Yaezir*, the name used for [[Jezrien\|Jezrien]] across [[Makabak\|Makabak]].
+Yezier se sitúa en la parte occidental de la región geográfica conocida como [[Makabak]], en el sudoeste de [[Roshar]]. Limita con [[Desh]] por el norte, con [[Azir]] por el este y con [[Tashikk]] y [[Liafor]] por el sur. Su frontera occidental se encuentra sobre un río sin nombre, el cual comparte con [[Alm]], mientras que por el noreste llega hasta las [[Montañas Brumosas]], que separan esta nación de [[Shinovar]].[2] Su territorio abarca unos 396 000 kilómetros cuadrados, lo que lo convierte en el quinto estado más grande del Imperio azishiano y en el decimoséptimo país más grande de Roshar en su conjunto.[4]
 
-## Geography
-Yezier lays in the western part of the geographical region known as [[Makabak\|Makabak]], in the south-west of [[Roshar\|Roshar]]. It's bordered by [[Desh\|Desh]] to the North, [[Azir\|Azir]] to the East, and [[Tashikk\|Tashikk]] and [[Liafor\|Liafor]] to the South. Its western border sits on an unnamed river, which it shares with [[Alm\|Alm]], while in north-east, it reaches the [[Misted Mountains\|Misted Mountains]] separating it from [[Shinovar\|Shinovar]]. It claims about 396 thousand square kilometers of land, making it the fifth largest state in the Azish Empire, and the seventeenth largest country on Roshar as a whole.
-Like most Makabaki states, Yezier appears to be rather dry and sparsely-populated. Other than its border with Alm, there are no major rivers there, and no settlements worth noting.
+Al igual que la mayoría de estados makabaki, Yezier parece ser más bien árido y estar escasamente poblado. Excepto su frontera con Alm, no hay más ríos importantes, ni asentamientos que valga la pena destacar.[2]
 
-## History
-During the [[Silver Kingdoms\|Silver Kingdoms]] era, Yezier was part of [[Makabakam\|Makabakam]]. It's unknown when they split off. Eventually, they joined a Makabaki coalition under the leadership of the [[Prime Aqasix\|Prime Aqasix]], becoming a client state to the [[Azir\|Azish Empire]].
-Following the [[Everstorm\|Everstorm]], [[Dalinar Kholin\|Dalinar Kholin]] sought to persuade them to join his coalition, hoping that they would help convince other states in the region. While he managed to speak with their princess, she demured, awaiting the decision of the Prime Aqasix. After the Azish agreed to join, Yezier followed suit, with the princess herself coming to [[Urithiru\|Urithiru]].
-Shortly before the [[Battle of Thaylen Field\|Battle of Thaylen Field]], the Azish withdrew from the coalition; however, Yezier remained, and the princess sought to tie herself and her country closer to [[Alethkar\|Alethkar]]. This might've been partially motivated by [[Iri\|Iri]] defecting to Odium, as Yezier was worried about being invaded by them.
+## Historia
 
-## Politics and Culture
-Yezier is a member of the [[Azir\|Azish Empire]], and as such subject to the rule of the [[Prime Aqasix\|Prime Aqasix]]. However, the country has rulers of its own - currently, an unnamed princess. Recently, she began courting [[Halam Khal\|Halam Khal]], one of [[House Kholin\|House Kholin's]] highlords, although she cannot marry him without the Prime's permission.
-Yezier is traditionally very close to the Azish throne, and the princess is noted to live in [[Azimir\|Azimir]] for half of every year. Despite this, the nation does not always choose to follow its lead as closely as other nations such as Tashikk. [[Alm\|Alm]]’s  designated diplomat family lives in a quaint palace near the shared border with Yezier.
-The country has no [[Oathgate\|Oathgates]]. It's unknown whether they possess any [[Shardwielding\|Shards]], though ordinarily they, like any other member state, can borrow the Imperial [[Shardblade\|Shardblades]] of Azir. Whether that still holds true during the [[True Desolation\|True Desolation]] is unknown.
-They are known for their [[Stormwarden\|stormwardens]] and timekeepers. The World-class highstorm scholars in Yezier use advanced mathematical theorems to track and predict the arrival of highstorms across Roshar. They then deliver their calculated forecasts to agents in Tashikk via spanreed, where the forecasts are sold and widely distributed across Roshar. Along with the neighboring country of [[Liafor\|Liafor]], they are one of the centers of fashion on Roshar, and have been for decades. Bulk designs are made near the Yezier and Liafor border for export, and top fashion designers from the two nations travel the world with their tailors to make and sell pieces to foreign nobility. They incorporate fine Makabaki fabrics with stylistic modifications to suit the customs and religious requirements of their host countries. They likely speak one or more of the Makabaki languages.
+Durante la época de los [[Reinos Plateados]], Yezier formaba parte de [[Makabakam]].[5] Se desconoce en qué momento se separaron. Con el tiempo se unió a una coalición makabaki bajo el liderazgo del [[Aqasix Supremo]] y se convirtió así en un estado cliente del [[Azir\|Imperio azishiano]].
 
-## Notable citizens
-The princess - the ruler of Yezier. Comes to [[Urithiru\|Urithiru]] personally to plead for help against a possible [[Iri\|Iri]] invasion.
-A [[Skybreaker\|Skybreaker]] - one of [[Nale\|Nale's]] trainees in [[Tashikk\|Tashikk]] is from Yezier, and complains about the Tashikki coyness.
-## Trivia
-Yezier's size is comparable to that of Earth countries of  and .
+Tras la [[Tormenta eterna\|tormenta eterna]], [[Dalinar Kholin]] trató de persuadirles para que se unieran a su coalición, con la esperanza de que les ayudarían en la tarea de convencer a otras naciones de la región.[6] Si bien consiguió hablar con la princesa, ella, en una demostración de modestia, decidió esperar a la decisión del Aqasix Supremo.[3] Después de que los azishianos accedieran a unirse, Yezier siguió su ejemplo y la propia princesa acudió a [[Urithiru]].[7]
 
+Poco antes de la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], los azishianos abandonaron la coalición; sin embargo, Yezier permaneció en ella, y la princesa trató de unir lazos entre ella misma y su país con [[Alezkar]].[8] Es posible que este acto estuviera motivado en cierta medida por el cambio de bando en favor de Odium por parte de [[Iri]], ya que a Yezier le preocupaba que los invadieran.[7]
 
-https://coppermind.net/wiki/Yezier
+## Política y cultura
+
+Yezier es un miembro del [[Azir\|Imperio azishiano]] y, por tanto, está sujeto al gobierno del [[Aqasix Supremo]]. A pesar de esto, el país cuenta con sus propios gobernantes; actualmente una princesa cuyo nombre se desconoce.[3] Recientemente empezó a cortejar a [[Halam Khal]], uno de los altos señores de la [[Casa Kholin\|casa Kholin]], aunque no puede casarse con él sin el permiso del Supremo.[1][8]
+
+Tradicionalmente, Yezier ha sido muy cercano a la corona azishiana, y se sabe que la princesa vive la mitad de cada año en [[Azimir]].[9][8] A pesar de ello, la nación no siempre decide seguir su ejemplo tan de cerca como otras naciones, como Tashikk.[10] La familia diplomática designada por [[Alm]] vive en un pintoresco palacio cerca de la frontera compartida con Yezier.[11]
+
+Esta nación no cuenta con ninguna [[Puerta Jurada]].[3] No se sabe si poseen [[Empleando esquirlada\|esquirladas]], pero generalmente, al igual que cualquier otro estado miembro, pueden tomar prestadas las [[Hoja esquirlada\|hojas esquirladas]] imperiales de Azir.[12] Se desconoce si esto sigue siendo así durante la [[Verdadera Desolación]].
+
+Son conocidos por sus [[Predicetormentas\|predicetormentas]] y guardatiempos.[7] Los eruditos de altas tormentas de clase mundial de Yezier utilizan teoremas matemáticos avanzados para rastrear y predecir la llegada de altas tormentas en Roshar. A continuación, envían sus previsiones calculadas a los agentes de Tashikk a través de vinculacañas, donde se venden y se distribuyen ampliamente por todo Roshar.[10] Junto con el país vecino de Liafor, son uno de los epicentros de la moda en Roshar, y lo han sido durante décadas.[13] Los diseños al por mayor se realizan cerca de la frontera entre Yezier y Liafor para su exportación, y los mejores diseñadores de moda de ambas naciones viajan por todo el mundo con sus sastres para confeccionar y vender piezas a la nobleza extranjera. Incorporan finas telas makabaki con modificaciones estilísticas para combinar con las costumbres y requisitos religiosos de sus países anfitriones.[10] Es probable que hablen uno o más de las lenguas makabaki.[14]
+
+## Habitantes destacados
+
+- La princesa; la gobernante de Yezier. Acude a [[Urithiru]] personalmente para suplicar ayuda contra una posible invasión por parte de [[Iri]].[15]
+
+- Un [[Rompedor del Cielo]]; uno de los discípulos de [[Nale]] en [[Tashikk]] es de Yezier y se queja de la ambigüedad de los tashikki a la hora de responder.[16]
+
+## Curiosidades
+
+- El tamaño de Yezier es comparable al de los países Zimbabue y Paraguay en la Tierra.

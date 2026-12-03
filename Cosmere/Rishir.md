@@ -1,83 +1,68 @@
-|**Rishir**|
+---
+url: "https://es.coppermind.net/wiki/Rishir"
+---
+|**Rishir **||
 |-|-|
-||
-|**Era**|[[Heraldic Epochs\|Heraldic Epochs]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-SK_Rishir_locator.png]]||
+|**Era **|[[Épocas Heráldicas]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Rishir** was one of the northern [[Silver Kingdoms\|Silver Kingdoms]] on [[Roshar\|Roshar]]. [[Valhav\|Valhav]] and [[Alethela\|Alethela]] bordered it to the south. Rishir's [[Oathgate\|Oathgate]] is located in [[Kurth\|Kurth]].
+**Rishir** era uno de los [[Reinos Plateados]] del norte de [[Roshar]]. [[Valhav]] y [[Alezela]] lo bordeaban por el sur.[1] La [[Puerta Jurada]] de Rishir está ubicada en [[Kurth]].[2]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
+### Territorios y accidentes geográficos
 
-1. [[#Territories and Features]] 
+#### Territorios y fronteras
 
-1. [[#Territories and borders]] 
-1. [[#Geographic Features]] 
+Rishir se sitúa en el nordeste de [[Roshar]] y se extiende desde [[Kurth]] al oeste hasta [[Akak]] al este. Por el este y el sudeste limita con [[Alezela]], mientras que por el norte limita con el [[Océano de las Aguas Hirvientes\|océano de las Aguas Hirvientes]] y las [[Profundidades Septentrionales]]. También limita con el reino de [[Valhav]] al sur y posee varias islas cercanas a [[Sela Tales]]. La capital Kurth, y las islas que la rodean, están muy cerca de [[Iri]]. Rishir controla la mayoría de islas del mar Reshi.[1]
 
+#### Accidentes geográficos
 
+La mayor parte de Rishir se sitúa en el [[Mar Reshi\|mar Reshi]], un gran mar lleno de islas en el norte del continente. El reino controla la mayoría de islas de este mar. A través de Rishir discurren un par de ríos importantes y de gran tamaño, ubicados en el continente. El reino no tiene ninguna cadena montañosa destacable.[3][1]
 
+## Cultura
 
-2 Culture. [[#Culture]] 
+#### Escritura y lengua
 
-2. [[#Writing and language]] 
+Sería razonable suponer que las gentes de Rishir hablaban varias lenguas, incluyendo antecesores distantes de los idiomas herdaziano y reshi actuales. El idioma antecesor del herdaziano pertenecía a la familia de lenguas [[Vorin\|vorin]], entre las que también se encuentran los idiomas de los alezi, los thayleños, los natanos y los veden. Los habitantes de las [[Islas Reshi\|islas Reshi]] hablaban un idioma distinto, que probablemente pertenecía a la familia de lenguas iriali.[4]
 
+El pueblo de Rishir escribió utilizando el [[Canto del alba\|canto del alba]]. Al cabo de un tiempo, adaptaron el sistema de escritura original del canto del alba para que se ajustase a sus propias lenguas y desarrollaron su propio sistema. Este proceso empezó con una simple sustitución fonética, mediante la cual utilizaban el canto del alba para transcribir sus propios idiomas.[5]
 
-3 History. [[#History]] 
+## Historia
 
-3. [[#Creation of Roshar]] 
-3. [[#Pre-Human Arrival]] 
-3. [[#The Establishment of Rishir]] 
+### Creación de Roshar
 
-3. [[#Further Desolations]] 
-3. [[#The Last Desolation .28c.-3332.29]] 
-3. [[#After Aharietiam]] 
+La tierra que llegaría a ser conocida como Rishir fue creada por [[Adonalsium]] en algún momento desconocido previo a la [[Fragmentación]], junto con el resto de Roshar y el supercontinente roshariano más de diez mil años antes del año 1174 según el calendario vorin.[6][7][8][9] No está claro cuánto ha cambiado la geografía de Rishir en comparación con el territorio existente en el momento de su creación.
 
+### Anterior a la llegada de los humanos
 
+Antes de que la humanidad llegase a Roshar desde Ashyn, la tierra que llegaría a ser conocida como Rishir estaba habitada por [[Cantor\|cantores]].[10]
 
+Alrededor del año -5825 según el calendario vorin,[11][12] la humanidad llegó a Roshar tras huir de Ashyn y se le concedió la tierra que se convertiría en [[Shin Kak Nish]]. Antes de que pasase una generación,[13] encabezaron una invasión, masacraron a algunos grupos de cantores y los expulsaron de sus tierras, las cuales reclamaron como propias, entre ellas la tierra que llegaría a ser conocida como Rishir.[10] Con el tiempo, los humanos olvidaron esta historia hasta el hallazgo del *[[Eila Stele]]*.[10]
 
-4 Notes. [[#Notes]] 
+### La fundación de Rishir
 
+  Mapa de los Reinos Plateados
+Rishir se fundó durante la época de los [[Reinos Plateados]]. A causa de las Desolaciones, los habitantes de Rishir regresaban continuamente a niveles tempranos de desarrollo tecnológico, y a menudo llegaban al extremo de tener que emplear herramientas de piedra. A pesar de esto, tras cada Desolación iban avanzando con la ayuda de los Heraldos en el momento de su retorno, y solían recibir dicha ayuda de parte de [[Kalak]] y sus [[Escultores de Voluntad]].[14][15][16][17] Algunos manuscritos antiguos y textos que se remontan a esta época hacen mención de enfermedades que se propagaban con rapidez en el este y que mataron a decenas de miles de personas. Es probable que al menos algunas de estas enfermedades se propagasen a Rishir.[18]
 
-## Geography
-### Territories and Features
-#### Territories and borders
-Rishir lies in the north and eastern part of [[Roshar\|Roshar]], stretching from [[Kurth\|Kurth]] in the west to [[Akak\|Akak]] in the east. To the east and southeast, it borders [[Alethela\|Alethela]] while to the north, it borders the [[Steamwater Ocean\|Steamwater Ocean]] and the [[Northern Depths\|Northern Depths]]. It also borders the kingdom of [[Valhav\|Valhav]] in the south and contains a number of islands close to [[Sela Tales\|Sela Tales]]. The capital city of Kurth, and the surrounding islands, are located very close to [[Iri\|Iri]]. Rishir controls most of the islands in the Reshi sea.
+Durante los inicios de la historia de la nación, se creó la ciudad de [[Kurth]] y se convirtió en su capital. Con el tiempo, Kurth se convirtió en la ubicación de la Puerta Jurada de Rishir.[19]
 
-#### Geographic Features
-Most of Rishir lies on or in the [[Reshi Sea\|Reshi Sea]], a large island rich sea in the north of the continent. They control most of the islands in this sea. Rishir has a couple of large and noteworthy rivers running through it, with all of them located on the mainland. The kingdom has no mountain ranges of note.
+#### Más Desolaciones
 
-## Culture
-#### Writing and language
-It can reasonably be assumed that the people of Rishir spoke multiple languages, including distant ancestors of modern day Herdazian and Reshi. The ancestor language of Herdazian belonged to the [[Vorin\|Vorin]] language family, which also contains the languages of the Alethi, the Thaylen, the Natan, and the Veden peoples. The men living on the [[Reshi Isles\|Reshi Isles]] spoke a different language, which likely belonged to the Iriali language family.
-The people of Rishir wrote in the [[Dawnchant\|Dawnchant]]. After a while, they adapted the original Dawnchant script to fit their own languages and developed their own script. This process began with simple phonetic substitution, in which they used the Dawnchant to transcribe their own languages.
+La Sexta Época duró al menos treinta y un años, probablemente bastante más, antes de que llegara la Desolación.[20]
 
-## History
-### Creation of Roshar
-The land that would become known as Rishir was created at an unknown point before the [[Shattering\|Shattering]] by [[Adonalsium\|Adonalsium]], along with the rest of Roshar and the Rosharan supercontinent over ten-thousand years prior to Vorin year 1174. It is unclear how much the geography of Rishir has changed compared to the land at creation.
+Una de las muchas Desolaciones que azotó a la nación, junto con el resto de Roshar, se produjo en el año 337 de la Octava Época. El inicio de esta Desolación fue la liberación de [[Esencia de Medianoche]] en un pequeño asentamiento de [[Natanatan]].[21] Se desconoce cuánto duró esta Desolación.
 
-### Pre-Human Arrival
-Before humanity arrived on Roshar from Ashyn, the land that would come to be known as Rishir was inhabited by [[Singers\|Singers]].
-Circa -5825 in the Vorin calendar, humanity arrived on Roshar after fleeing Ashyn and were granted the land that would become [[Shin Kak Nish\|Shin Kak Nish]]. After less than a generation, they headed an invasion, slaughtering some of the Singers and expelling them from their land, claiming it as their own, this included the land that would come to be known as Rishir. This history was lost to man until the discovery of the [[Eila Stele\|Eila Stele]].
+Más tarde sobrevino otra Desolación, que terminó alrededor del año -3333, durante una época desconocida. A raíz de esto, la sociedad quedó herida y débil, por lo que se vieron forzados a entrar en un periodo de recuperación.[15]
 
-### The Establishment of Rishir
-  Map of the Silver Kingdoms
-Rishir was founded in the [[Silver Kingdoms\|Silver Kingdoms]] Epoch. Due to the Desolations, the people of Rishir were constantly returned back to early technological levels, often to the point of having to make use of stone tools. Though they advanced each time with the help of the Heralds whenever they returned, often receiving this assistance from [[Kalak\|Kalak]] and his [[Willshapers\|Willshapers]]. Old manuscripts and texts dating back to these times mention quick-spreading diseases in the east that killed tens of thousands, and it is likely that at least some of these diseases spread to Rishir.
-Very early in the nation's history, the city of [[Kurth\|Kurth]], was created and made into its capital. Kurth was eventually made into the home of the Rishir Oathgate.
+#### La Última Desolación (c.-3332)
 
-#### Further Desolations
-The Sixth Epoch lasted at least thirty-one years, and likely significantly longer, before its Desolation arrived.
-One of the many Desolations that struck the nation, along with the rest of Roshar, arrived in the year 337 of the Eighth Epoch. This Desolation was heralded by the release of [[Midnight Essence\|Midnight Essence]] in a small settlement in [[Natanatan\|Natanatan]]. The length of this Desolation is unknown.
-Another Desolation occurred later and ended circa -3333, during an unknown Epoch. This left society wounded and weak, forcing them into a period of recovery.
+La Última Desolación fue una Desolación a gran escala que tuvo lugar alrededor del año -3332, aproximadamente 4500 años antes de la [[Verdadera Desolación]]. Esta Desolación fue particularmente devastadora debido a que sucedió tan solo un año después de la anterior, por lo que la sociedad aún estaba debilitada y seguía recuperándose. Cansados de las Desolaciones y de la tortura a la que estaban sometidos en Braize, los nueve Heraldos que aún permanecían en Roshar se negaron a volver a Braize, dejando a Taln como el único Heraldo en el planeta durante milenios.[22][23]
 
-#### The Last Desolation (c.-3332)
-The Last Desolation was a large scale Desolation which occurred circa -3332, around 4500 years before the [[True Desolation\|True Desolation]]. This Desolation was particularly devasting due to the fact that it happened only a year after the previous Desolation, and thus society was weakened and still recovering. Tired of the Desolations and their torture on Braize, the nine Heralds still on Roshar refused to return to Braize, leaving Taln as the sole Herald on the planet for millennia.
-After the Last Desolation, Desolations ceased to ravage the nation. Due to this, society was able to advance much further than ever before, giving them the strength to potentially resist any potential Desolation without complete societal collapse. The era heralded by the Last Desolation came to be known as the Era of Solitude.
+Tras la Última Desolación, las Desolaciones dejaron de arrasar la nación. Gracias a esto, la sociedad fue capaz de avanzar mucho más que nunca, lo que les dio la fuerza suficiente para resistir cualquier potencial Desolación sin sufrir un colapso completo.[24] La era que siguió a la Última Desolación pasó a ser conocida como la Era de la Soledad.[25]
 
-#### After Aharietiam
-At some unknown point in history, after Aharietiam, Rishir collapsed. 4500 years after the Last Desolation, the area that was ruled by Rishir had fractured into many kingdoms and tribes. Foremost among these kingdoms is the kingdom of [[Herdaz\|Herdaz]], but Kurth, the capital, was taken over by [[Rira (country)\|Rira]] and the Reshi isles declared themselves independent, with each island being ruled over by a different king.
+#### Tras Aharietiam
 
-
-
-https://coppermind.net/wiki/Rishir
+En algún momento desconocido de la historia, tras Aharietiam, Rishir sufrió un colapso. 4500 años después de la Última Desolación, el área que gobernaba Rishir se había fracturado en varios reinos y tribus. El más importante de dichos reinos es el reino de [[Herdaz]], pero Kurth, la capital, fue invadida por [[Rira (país)\|Rira]] y las islas Reshi declararon su independencia, con cada isla gobernada por un rey distinto.[3]

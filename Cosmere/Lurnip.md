@@ -1,17 +1,19 @@
-|**Lurnip**|
+---
+url: "https://es.coppermind.net/wiki/Lurnip"
+---
+|**Lurnip **||
 |-|-|
-|**Type**|Plant|
-|**Used for**|Food|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Planta|
+|**Se usa para **|Comida|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Lurnips** are a type of plant native to [[Roshar\|Roshar]].
-Lurnips are green and cultivated as a vegetable. They may be related to the similarly named [[Curnip\|curnips]], an edible species of [[Rockbud\|rockbud]].
+Los **lurnips** son un tipo de planta nativa de [[Roshar]].[1]
 
-## History
-[[Jasnah\|Jasnah]] ate a lurnip as part of a women's vegetable stew during a lunch meeting with [[Taravangian\|Taravangian]] in [[Kharbranth\|Kharbranth]].
-In [[Emul\|Emul]], there was a lurnip famine a few decades before the year 1173, implying that they are a staple food in the region. [[Av\|Av's]] father went to the [[Nightwatcher\|Nightwatcher]] because his family was starving due to the famine.
+Son verdes y se cultivan como verdura.[1] Pueden estar emparentados con los [[Curnip\|curnips]], una especie comestible de [[Rocabrote\|rocabrote]].[2]
 
+## Historia
 
+[[Jasnah]] comió un lurnip como parte de un guiso de verduras para mujeres durante un almuerzo con [[Taravangian]] en [[Kharbranth]].[3]
 
-https://coppermind.net/wiki/Lurnip
+En [[Emul]], hubo una hambruna de lurnip unas décadas antes del año 1173, lo que implica que son un alimento básico en la región. El padre de [[Av]] acudió a la [[Vigilante Nocturna]] porque su familia se moría de hambre debido a la escasez.[4]

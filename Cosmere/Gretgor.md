@@ -1,12 +1,11 @@
-|**Gretgor**|
+---
+url: "https://es.coppermind.net/wiki/Gretgor"
+---
+|**Gretgor **||
 |-|-|
-|**Type**|Weapon|
-|**Owners**|[[Wyrn (character)\|Wyrn]], [[Shu-Dereth\|Derethi church]]|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Arma|
+|**Propietarios **|[[Wyrn (personaje)\|Wyrn]], [[Shu-Dereth\|iglesia derethi]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Gretgor** is a sword used by the first [[Wyrn (character)\|Wyrn]], founder of the [[Fjordell Empire\|Fjordell Empire]]. Although it could be considered mythical, a sword thought to be Gretgor is enshrined in [[Widor\|Widor]].
-
-
-
-https://coppermind.net/wiki/Gretgor
+**Gretgor** es una espada utilizada por el primer [[Wyrn (personaje)\|Wyrn]], fundador del [[Imperio Fjordell]].[1] Aunque podría considerarse mítica,[1] se cree que una espada que está consagrada en [[Widor]] podría ser esta.[2]

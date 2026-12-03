@@ -1,18 +1,16 @@
-|**Heklo**|
+---
+url: "https://es.coppermind.net/wiki/Heklo"
+---
+|**Heklo **||
 |-|-|
-|**Sapient**|Yes|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|**Racional **|Sí|
+|**Universo **|[[Citoverso]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Cytonic (book)\|Cytonic]]* and *[[Defiant (book)\|Defiant]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Citónica (libro)\|Citónica]]* y *[[Desafiante (libro)\|Desafiante]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-The **heklo** are a member species of the [[Superiority\|Superiority]] and one of five species currently at the head of the government. They do not have a large presence on [[Starsight (station)\|Starsight]].
+Los **heklo** son una especie miembro de la [[Supremacía]] y una de las cinco especies que actualmente están al frente del gobierno. No tienen una gran presencia en [[Visión Estelar]].[1]
 
-## Appearance
-They appear to be bird-like and have wings.
+## Apariencia
 
-## History
-When [[Spensa\|Spensa]] first arrives in the [[Nowhere\|Nowhere]], she is apprehended by a group led by a Heklo. They take her [[Doomslug\|Reality Icon]] and try to force her into menial jobs, but [[Chet\|Chet]] shows up and attacks them with a [[Grig\|Grig]].
-
-
-
-https://coppermind.net/wiki/Heklo
+Tienen apariencia de pájaros y alas.

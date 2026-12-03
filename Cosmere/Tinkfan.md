@@ -1,14 +1,16 @@
-|**Tinkfan**|
+---
+url: "https://es.coppermind.net/wiki/Tinkfan"
+---
+|**Tinkfan **||
 |-|-|
-|**Type**|Pastry|
-|**Taste**|Sweet|
-|**Origin**|[[Pahn Kahl\|Pahn Kahl]]|
-|**World of Origin**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Pastel|
+|**Sabor **|Dulce|
+|**Origen **|[[Pahn Kahl]]|
+|**Mundo de origen **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
 
-**Tinkfans** are a sweet pastry from [[Pahn Kahl\|Pahn Kahl]] on [[Nalthis\|Nalthis]]. They are considered a delicacy, eaten by [[Returned\|Returned]] in the [[Court of Gods\|Court of Gods]].
-One is supposed to eat tinkfans in small bites and eat a piece of bread in between bites to clear away the taste.
+Los **tinkfans**[NdT 1] son unos pastelitos dulces de [[Pahn Kahl]] en [[Nalthis]]. Son considerados un manjar, comidos por [[Retornado\|Retornados]] en la [[Corte de los Dioses]].[1]
 
+Se supone que hay que comer los tinkfans en pequeños bocados y comer un trozo de pan entre bocado y bocado para quitar el sabor.[1]
 
-
-https://coppermind.net/wiki/Tinkfan
+## Notas del traductor

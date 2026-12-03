@@ -1,31 +1,33 @@
-|**Amuna**|
+---
+url: "https://es.coppermind.net/wiki/Amuna"
+---
+|**Amuna **||
 |-|-|
-|**Abilities**|[[Splinter\|Splinter]] of [[Honor\|Honor]]|
-|**Species**|[[Honorspren\|Honorspren]]|
-|**Residence**|[[Lasting Integrity\|Lasting Integrity]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Astilla]] de [[Honor]]|
+|**Especie **|[[Honorspren]]|
+|**Residencia **|[[Integridad Duradera]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*I hear their voiceless sorrow; I see their sightless pain. I would have Lasting Integrity pulled down, stone by stone, before I agree to send a single honorspren to suffer a similar fate.*”
-\-Amuna during Adolin's trial[1]
+>“*Soy yo quien escucha su lamento sin voz, quien contempla su dolor sin vista. Antes vería Integridad Duradera derrumbada piedra a piedra que aceptar enviar a un solo honorspren a que sufra un destino similar. *”
+>\- Amuna durante el juicio de Adolin[1]
 
+**Amuna** es una [[Honorspren\|honorspren]] de [[Integridad Duradera]] en el [[Reino Cognitivo\|subastral]] [[Roshar\|roshariano]], [[Shadesmar]]. Es la responsable de cuidar a los [[Ojomuerto\|ojomuertos]] de Integridad Duradera.[1]
 
-**Amuna** is an [[Honorspren\|honorspren]] from [[Lasting Integrity\|Lasting Integrity]] in the [[Roshar\|Rosharan]] [[Subastral\|subastral]], [[Shadesmar\|Shadesmar]]. She is responsible for caring for the [[Deadeye\|deadeyes]] in Lasting Integrity.
+## Apariencia y personalidad
 
-## Appearance and Personality
-Amuna is thin, limber, and willowy. She walks gracefully and manifests her clothing as a stiff shirt and a pleated skirt like a warrior would wear.
-She is very loyal to the group of deadeyes as a whole, but not to each one individually; during [[Adolin\|Adolin's]] trial, she clearly prioritizes defeating the threat that she believes is posed by the humans over [[Mayalaran\|Mayalaran's]] comfort. However, she is sincere in caring for the deadeyes that can fit in the fortress and wishes they could care for more.
+Amuna es delgada, esbelta y grácil. Camina con gracia y manifiesta su vestimenta con una camisa rígida y una falda plisada como la que llevaría un guerrero.[1][2]
 
-## History
-Amuna was born sometime after the [[Recreance\|Recreance]]. At some point she took up residence at [[Lasting Integrity\|Lasting Integrity]] and was given oversight of the care of the [[Deadeye\|deadeyes]]. In 1175 when the [[Coalition of monarchs\|coalition of monarchs]] sent an emissary to the honorspren capital, Amuna took Maya from Adolin when they entered the fortress. She was present during some of Adolin's daily visits to Maya and was presumably busy giving [[Stormlight\|Stormlight]] and other care to other deadeyes in the intervening time.
-During Adolin's trial, Amuna personally testified against him on the opening day. She explained the devastating catastrophe that the Recreance had been to the honorspren population and discussed the possible ramifications of the current bonds, especially that of [[Dalinar\|Dalinar]] and the [[Stormfather\|Stormfather]], being broken. She made an emotional plea not to send any more spren to suffer the fate of the deadeyes, her point reinforced by the presence of two of them sitting silently beside her.
+Es muy leal al grupo de ojomuertos en su conjunto, pero no a cada uno de ellos por separado; durante el juicio de [[Adolin]], es evidente que da prioridad a derrotar la amenaza que cree que suponen los humanos por encima de la comodidad de [[Mayalaran]]. Sin embargo, es sincera en el cuidado de los ojomuertos que caben en la fortaleza y desea que pudieran cuidar a más.[1]
 
->“*This is proof of your lies. Modern Radiants cannot be trusted.*”
-\-Amuna with Testament[2]
+## Historia
 
-On the second day of the trial, Adolin attempted to mount a defense but was interrupted by a coordinated attack among the audience; Amuna, obviously privy to the plan, brought [[Testament\|Testament]] into the forum. She used Testament's very existence to prove that humans had not changed since the Recreance and still posed a great danger to the spren that they bonded. When the final witness against Adolin was revealed on the third and last day of the trial, Amuna led [[Mayalaran\|Mayalaran]] down to the podium. As [[Sekeir\|Sekeir's]] attempts to discredit Adolin and the humans proved too much for Maya to bear, Amuna stepped forward and took one of her arms to keep her in place. After Maya finally was able to express that breaking the [[Knights Radiant\|Radiant]] bond had been a mutual decision, Amuna was too stunned to stop Adolin from brushing her aside to reach Maya.
+Amuna nació en algún momento después de la [[Traición]]. Se instaló posteriormente en [[Integridad Duradera]] y se encargó del cuidado de los [[Ojomuerto\|ojomuertos]]. En 1175, cuando la [[Coalición de monarcas\|coalición de monarcas]] envió un emisario a la capital honorspren, Amuna le arrebató a Maya a Adolin cuando entraron en la fortaleza. Estuvo presente durante algunas de las visitas diarias de Adolin a Maya y es de suponer que estuvo ocupada dando [[Luz tormentosa\|luz tormentosa]] y otros cuidados a otros ojomuertos en ese tiempo.[1]
 
+Durante el juicio de Adolin, Amuna testificó personalmente contra él el día inicial. Explicó la devastadora catástrofe que la Traición había supuesto para la población honorspren y habló de las posibles ramificaciones de la ruptura de los vínculos actuales, especialmente el de [[Dalinar]] y el [[Padre Tormenta]]. Hizo una emotiva petición para que no se enviaran más spren a sufrir el destino de los ojomuertos, y su argumento se vio reforzado por la presencia de dos de ellos sentados en silencio a su lado.[1]
 
+>“*Esto demuestra que mientes. Los Radiantes modernos no son de fiar.*”
+>\- Amuna con Testimonio[2]
 
-https://coppermind.net/wiki/Amuna
+En el segundo día del juicio, Adolin intentó montar una defensa, pero fue interrumpido por un ataque coordinado entre el público; Amuna, obviamente al tanto del plan, trajo a [[Testimonio]] al foro y utilizó su existencia como prueba de que los humanos no habían cambiado desde la Traición y seguían suponiendo un gran peligro para los spren a los que vinculaban.[2] Cuando se reveló el último testigo contra Adolin en el tercer y último día del juicio, Amuna condujo a [[Mayalaran]] hasta el estrado. Cuando los intentos de [[Sekeir]] de desacreditar a Adolin y a los humanos resultaron ser demasiado para que Maya los soportara, Amuna se adelantó y tomó uno de sus brazos para mantenerla en su sitio. Después de que Maya pudiera finalmente expresar que la ruptura del [[Vínculo Nahel\|vínculo Radiante]] había sido una decisión mutua, Amuna estaba demasiado aturdida para impedir que Adolin la apartara para llegar hasta Maya.[3]

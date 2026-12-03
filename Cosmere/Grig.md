@@ -1,10 +1,10 @@
-|**Grig**|
+---
+url: "https://es.coppermind.net/wiki/Grig"
+---
+|**Grig **||
 |-|-|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|**Universo **|[[Citoverso]]|
 
-The **grig** is a species of dinosaur-like creature in the [[Cytoverse\|Cytoverse]], and some inhabit fragments in the [[Nowhere\|nowhere]]. They are reptilian and walk on two legs, with a long tail that trails behind their body. Their eyes are on its shoulders, and its neck is a long and trunk-like, ending in a toothy mouth. It has whiskers along its neck's length to allow it to feel its way through trees. Grigs are large and fierce looking, and are at least more than a meter wide.
-Despite their fearsome appearances, they are usually used as pack animals. They feed on energy, and aren't fazed by energy blasts. They can be tamed by giving them an offering of a small power matrix or other energy source. After a feast, they usually wander off to sleep.
+El **grig** es una especie de criatura parecida a un dinosaurio en el [[Citoverso]], y algunos habitan fragmentos en la [[Ninguna-parte\|ninguna-parte]].[1] Son reptilianos y caminan sobre dos patas, con una larga cola que se arrastra detrás de su cuerpo. Sus ojos están en el torso, y su cuello es largo y en forma de trompa, terminando en una boca dentuda.[2] Tiene bigotes a lo largo del cuello que le permiten orientarse entre los árboles. Los grigs son grandes y de aspecto feroz, y miden al menos más de un metro de ancho.[3]
 
-
-
-https://coppermind.net/wiki/Grig
+A pesar de su aspecto temible, suelen utilizarse como animales de carga. Se alimentan de energía y no se inmutan ante las descargas. Se les puede domesticar ofreciéndoles una pequeña matriz de poder u otra fuente de energía. Después de un festín, suelen irse a dormir.[3]

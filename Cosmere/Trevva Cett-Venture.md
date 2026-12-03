@@ -1,12 +1,10 @@
-|**Trevva Cett-Venture**|
+---
+url: "https://es.coppermind.net/wiki/Trevva_Cett-Venture"
+---
+|**Trevva Cett-Venture **||
 |-|-|
-|**Profession**|Actor|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Oficio **|Actor|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Trevva Cett-Venture** is an actor on [[Scadrial\|Scadrial]]. In 348 [[Catacendre\|PC]], they and [[Penelope Portreau\|Penelope Portreau]] re-enacted [[Waxillium Ladrian\|Waxillium Ladrian's]] discovery of the [[Bands of Mourning\|Bands of Mourning]] on a daily basis at the [[Sovereign's temple\|Sovereign's temple]] as part of [[Basin Bill\|Basin Bill's]] tour package to the area.
-
-
-
-https://coppermind.net/wiki/Trevva_Cett-Venture
+**Trevva Cett-Venture** es un actor en [[Scadrial]]. En 348 [[Catacendro\|PC]], él y [[Penelope Portreau]] representaron de nuevo el descubrimiento de los [[Brazales de Duelo (in-world)\|Brazales de Duelo]] por parte de [[Waxillium Ladrian]] en una obra a diario en el [[Templo del Soberano]] como parte del paquete turistico de [[Bill de la Cuenca]] por la zona.[1]

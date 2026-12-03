@@ -1,18 +1,18 @@
-|**Doril**|
+---
+url: "https://es.coppermind.net/wiki/Doril"
+---
+|**Doril **||
 |-|-|
-|**Abilities**|[[Sand mastery\|Sand master]]|
-|**Titles**|Underfen|
-|**Groups**|[[Diem\|Diem]]|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Nationality**|[[Lossandin\|Lossandin]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Capacidades **|[[Maestría de la arena\|Maestro de la arena]]|
+|**Títulos **|Infrafen|
+|**Grupo **|[[Diem]]🐱︎|
+|**Residencia **|[[Kezare]]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Nacionalidad **|[[De Lossand\|de Lossand]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-[[/wiki/Diem#Organization]] **Doril** is a female [[Sand mastery\|sand master]] on [[Taldain\|Taldain]]. Her rank indicates that she is weak in sand mastery, and she appears to have been a cook for the [[Diem\|Diem]].
-She was an older woman with gray hair, and she was seen wearing an apron over her robes. She approached [[/wiki/Taishin#The Lord Mastrell]] [[Kenton\|Kenton]] asking when the next shipment of [[Zaidon\|zaidon]] would arrive. She was one of several people who interrupted Kenton with relatively mundane questions, which led [[Khriss\|Khriss]] to suggest that he delegate some of his duties to [[Elorin\|Elorin]] and [[Dirin\|Dirin]].
+La [[Diem\|infrafen]] **Doril** es una mujer [[Maestría de la arena\|maestra de la arena]] de [[Taldain]]. Su rango indica que es débil en el manejo de la magia, y parece haber sido cocinera para el [[Diem]].
 
-
-
-https://coppermind.net/wiki/Doril
+Era una mujer mayor, de pelo canoso, y se la vio llevar un delantal sobre la túnica. Se acercó al [[Taishin\|lord Mastrell]] [[Kenton]] preguntando cuándo llegaría el próximo cargamento de [[Zaidon\|zaidon]].[1] Fue una de las varias personas que interrumpieron a Kenton con preguntas relativamente mundanas, lo que llevó a [[Khriss]] a sugerirle que delegara algunas de sus tareas en [[Elorin]] y [[Dirin]].[1]

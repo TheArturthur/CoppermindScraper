@@ -1,54 +1,47 @@
-|**Hatham**|
+---
+url: "https://es.coppermind.net/wiki/Hatham"
+---
+|**Hatham **||
 |-|-|
-|**Family**|
-|**Relatives**|[[Rine Hatham\|Rine Hatham]]|
-|**Ancestors**|[[Sadees\|Sadees]]|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Titles**|[[Highprince\|Highprince]] of [[Alethkar\|Alethkar]], [[Highprince of Works\|Highprince of Works]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Familia **||
+|**Parientes **|[[Rine Hatham]]|
+|**Ancestros **|[[Sadees]][1]|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Títulos **|[[Alto príncipe]] de [[Alezkar]], [[Alto Príncipe de Obras]]|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-This article contains information about the Alethi highprince. For the Alethi highlord with the same house name, see [[Rine Hatham\|Rine Hatham]].
->“*We must present a unified Alethkar. We must not allow ourselves to be attacked one at a time, and we must not squabble.*”
-\-Hatham[2]
+>“*Debemos presentar un Alezkar unificado. No debemos permitir que nos ataquen uno a uno, y no debemos pelearnos. *”
+>\- Hatham[2]
 
+**Hatham** es un [[Alto príncipe\|alto príncipe]] de [[Alezkar]], en [[Roshar]]. Sus colores son el rojo y el dorado,[3] y su [[Principado Hatham\|principado]] está en la frontera occidental de Alezkar.[4]
 
-**Hatham** is a [[Highprince\|highprince]] of [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. His colors are red and gold, and his [[Hatham princedom\|princedom]] is on Alethkar's western border.
+## Apariencia y personalidad
 
-## Contents
+Hatham es un hombre de cuello largo y delgado, rasgos redondeados y ojos anaranjados.[5][6] Habla de una manera suave y demasiado educada, pero refinada.[5][2] Suele llevar prendas que lo hacen destacar.[6] Es conocido por su cortesía, que no se limita a ser utilizada como una máscara para manipulación política.[7]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+Hatham es un planificador cuidadoso y manipulador cuando se trata de política.[8] Involucra a los [[Fervoroso\|fervorosos]] en sus maniobras políticas, un acto que es ilegal y una violación de la costumbre desde la [[Hierocracia]], por mucho que la táctica se haya hecho cada vez más popular.[5] Sin embargo, ha conseguido la compañía de un [[Ryshadio\|ryshadio]] y "dirige un ejército unido".[9][10]
 
-2. [[#The War of Reckoning]] 
-2. [[#Urithiru]] 
+## Historia
 
+### La Guerra de la Venganza
 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Durante la [[Guerra de la Venganza]], Hatham se retrasó en sus pagos al rey [[Elhokar]], uno de los muchos actos de los [[Alto príncipe\|altos príncipes]] que socavaron el gobierno de Elhokar.[11] Cuando [[Dalinar Kholin]] comenzó a acercarse a los altos príncipes uno por uno para intentar unirlos, Hatham declinó muy educadamente aliarse con él.[12] Estaba hablando con un grupo que incluía dos [[Ojos claros\|ojos claros]], un [[Fervoroso\|fervoroso]], y un [[Natano\|natano]] llamado [[Au-nak]] en uno de los [[Cuenca de los festejos\|festejos]] de Elhokar cuando Dalinar se unió a ellos. Discutieron la guerra entre [[Emul]] y [[Tukar]], y Hatham mencionó que su esposa estaría interesada cuando Au-nak explicó que el conflicto se centraba en que ambas naciones querían [[Sesemalex Dar]], ya que la ciudad era una de las [[Ciudades del Alba]]. Hatham intentó resolver el conflicto entre sus compañeros cuando discutían sobre si se trataba de un conflicto religioso o económico e intentó llamar a Au-nak cuando éste se marchó enfadado, sintiéndose insultado por el fervoroso. Hatham persiguió a Au-nak, dejando que su fervoroso explicase a Dalinar que había preparado todo el encuentro para que el natano pasase por alto la rapidez con la que este accedería a sus demandas.[5]
 
-
-## Appearance and Personality
-Hatham is a long-necked, slender man with rounded features and orange eyes. He speaks in a smooth and overly polite, yet refined, manner. He typically sports clothing that makes him stand out. His reputation for politeness extends beyond using it as a front in political manipulation.
-Hatham is a careful, manipulative planner when it comes to politics. He involves [[Ardent\|ardents]] in his political maneuvers, an act which is both illegal and a violation of custom ever since the [[Hierocracy\|Hierocracy]], however increasingly popular the tactic has become. He has, however, managed to gain the companionship of a [[Ryshadium\|Ryshadium]] and he "runs a tight army."
-
-## History
-### The War of Reckoning
-During the [[War of Reckoning\|War of Reckoning]], Hatham fell behind on his payments to King [[Elhokar\|Elhokar]], one of the many acts of the [[Highprince\|highprinces]] which undermined Elhokar's rule. When [[Dalinar Kholin\|Dalinar Kholin]] began approaching the highprinces one by one to try to unite them, Hatham very politely declined to ally himself with Dalinar. He was speaking with a group that included two [[Lighteyes\|lighteyes]], an [[Ardent\|ardent]], and a [[Natan\|Natan]] named [[Au-nak\|Au-nak]] at one of Elhokar's [[Feasting basin\|feasts]] when Dalinar joined them. They discussed the [[Emul\|Emuli]]-[[Tukar\|Tukari]] war, and Hatham mentioned that his wife would be interested when Au-nak explained that the conflict centered around both nations wanting [[Sesemalex Dar\|Sesemalex Dar]], as the city was one of the [[Dawncities\|Dawncities]]. Hatham attempted to resolve the conflict between his companions when they argued over whether it was a religious or economic conflict and tried to call Au-nak back when he left in a huff, feeling insulted by the ardent. Hatham pursued Au-nak, leaving his ardent to explain to Dalinar that he had set up the whole encounter so that the Natan would overlook how quickly Hatham would then agree to his demands.
-Hatham was the only highprince to comment publicly on Dalinar's first announcement as [[Highprince of War\|Highprince of War]], denouncing Elhokar's decision. He did, however, continue to go on assigned plateau runs; when [[Meridas Amaram\|Meridas Amaram]] and [[Torol Sadeas\|Torol Sadeas]] beat him and [[Roion\|Roion]] to a [[Gemheart\|gemheart]], Sadeas threw it to Hatham dismissively. When the highprinces gathered to discuss the [[Szeth\|Assassin in White's]] attack on the king, Hatham seemed the be the leader of the section of highprinces who sought to mediate between the factions that supported either Dalinar or Sadeas. After [[Ialai Sadeas\|Ialai Sadeas]] drew everyone's attention to [[Shallan\|Shallan]], he politely insisted that she tell them why she was at the meeting. Later, he argued against Dalinar's proposal to unite and march on the [[Parshendi\|Parshendi]] camp. Although Dalinar really wished to have Hatham and his army along on the expedition to [[Stormseat\|Stormseat]], he did not come. Following the [[Battle of Narak\|Battle of Narak]] and the collision of the [[Everstorm\|Everstorm]] and a [[Highstorm\|highstorm]] over the [[Shattered Plains\|Shattered Plains]], Hatham received word via [[Spanreed\|spanreed]] of the impending storm and managed to recharge his [[Sphere\|spheres]]. He and most of the remaining highprinces relocated their warcamps to [[Urithiru\|Urithiru]] shortly thereafter.
+Hatham fue el único alto príncipe que comentó públicamente el primer anuncio de Dalinar como [[Alto Príncipe de la Guerra]], denunciando la decisión de Elhokar.[13] Sin embargo, continuó realizando carreras en meseta asignadas; cuando [[Meridas Amaram]] y [[Torol Sadeas]] les ganaron a él y a [[Roion]] una [[Gema corazón\|gema corazón]], Sadeas se lo lanzó a Hatham despectivamente.[9] Cuando los altos príncipes se reunieron para discutir el ataque del [[Szeth\|Asesino de Blanco]] contra el rey, Hatham parecía ser el líder de la facción de altos príncipes que intentaba mediar entre las facciones que apoyaban a Dalinar o a Sadeas. Después de que [[Ialai Sadeas]] llamase la atención de todos sobre [[Shallan]], insistió educadamente en que les contase por qué estaba en la reunión. Más tarde, argumentó en contra de la propuesta de Dalinar de unirse y marchar hacia el campamento [[Parshendi\|parshendi]].[2] Aunque Dalinar realmente deseaba que Hatham y su ejército lo acompañasen en la expedición a [[Sedetormenta]],[10] al final no vino.[14] Tras la [[Batalla de Narak\|batalla de Narak]] y la colisión de la [[Tormenta eterna\|tormenta eterna]] y una [[Alta tormenta\|alta tormenta]] sobre las [[Llanuras Quebradas]], Hatham recibió noticias vía [[Vinculacañas\|vinculacañas]] de la inminente tormenta y consiguió recargar sus [[Esfera\|esferas]].[3] Poco después, él y la mayoría de los altos príncipes restantes trasladaron sus campamentos de guerra a [[Urithiru]].[15]
 
 ### Urithiru
->“*This is not a time when we can afford weak leadership. It is not a time when a would-be king can spend his days locked in his rooms.*”
-\-Hatham to Navani[6]
 
-Once at Urithiru, Hatham held an economic edge as [[Stormlight\|Stormlight]] became scarce. He was named [[Highprince of Works\|Highprince of Works]], the highprince responsible for managing the kingdom's infrastructure, including both physical aspects of systems like sewage disposal and the civil service that carried out the necessary labor. He also tried to grow [[Lavis\|lavis]] on the fields around the tower, but the elevation proved an insurmountable problem at first. Having given his allegiance to Dalinar, he met with [[Navani\|Navani]] alongside [[Sebarial\|Sebarial]], [[Aladar\|Aladar]], and [[Mishinah Bethab\|Mishinah Bethab]] to express their concern over her husband's drunken and reclusive behavior after his memories of the [[Rift\|Rift]] were restored. After they presented their problems, Navani managed to allay their concerns and bolster their spirits as they discussed how to meet the tower's pressing needs. Hatham also attended the meetings of the [[Coalition of monarchs\|coalition of monarchs]] and survived the [[Battle of Thaylen Field\|Battle of Thaylen Field]] to attend Dalinar's post-battle strategy meeting with his generals and scribes.
-Highprince Hatham slowly became someone on whom Dalinar relied, and as the war continued over the following year, he was dispatched to oversee the supply chain from [[Azimir\|Azimir]]. Hatham was also known to pay handsomely, easily up to 1000 marks, for groups to chart the unknown spaces inside Urithiru, emphasizing the prestige of discovering more lost knowledge, artifacts, or infrastructure.
+>“*No es un momento para el que baste un liderazgo débil. No es momento en que quien aspira a ser rey se pase el día encerrado en sus habitaciones.*”
+>\- Hatham a Navani[6]
 
-## Trivia
-The ardent of Hatham's in the confrontation with Au-nak is a [[Worldhopper\|worldhopper]].
+Una vez en Urithiru, Hatham tuvo una ventaja económica, ya que la [[Luz tormentosa\|luz tormentosa]] empezó a escasear.[3] Fue nombrado [[Alto Príncipe de Obras]], el alto príncipe responsable de la gestión de las infraestructuras del reino, incluyendo tanto los aspectos físicos de sistemas como el alcantarillado como el funcionariado que realizaba las labores necesarias.[6] También intentó cultivar [[Lavis\|lavis]] en los campos alrededor de la torre, pero la elevación resultó ser un problema insuperable al principio.[16] Después de dar su lealtad a Dalinar, se reunió con [[Navani]] junto a [[Sebarial]], [[Aladar]] y [[Mishinah Bethab]] para expresar su preocupación por el comportamiento ebrio y reclusivo de su esposo después de que sus recuerdos de la [[Grieta]] fueran restaurados. Tras exponerles sus problemas, Navani consiguió disipar sus preocupaciones y levantarles el ánimo mientras discutían cómo satisfacer las acuciantes necesidades de la torre.[6] Hatham también asistió a las reuniones de la [[Coalición de monarcas\|coalición de monarcas]][7] y sobrevivió a la [[Batalla de la Explanada Thayleña]] para asistir a la reunión estratégica de Dalinar con sus generales y escribas tras la batalla.[17]
 
+El alto príncipe Hatham se convirtió poco a poco en alguien en quien Dalinar confiaba,[6][18] y como la guerra continuó durante el año siguiente, fue enviado a supervisar la cadena de suministro de [[Azimir]].[19] Hatham también era conocido por pagar generosamente (hasta mil marcos con facilidad) a los grupos que cartografiaban los espacios desconocidos dentro de Urithiru, haciendo hincapié en el prestigio de descubrir más conocimientos, artefactos o infraestructuras perdidas.[20]
 
-https://coppermind.net/wiki/Hatham
+## Curiosidades
+
+- El fervoroso de Hatham en el enfrentamiento con Au-nak es un [[Saltamundos\|saltamundos]].[21]

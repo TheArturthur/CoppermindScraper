@@ -1,19 +1,22 @@
-|**Opais**|
+---
+url: "https://es.coppermind.net/wiki/Opais"
+---
+|**Opais **||
 |-|-|
-|**Parents**|[[Karata\|Karata]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Padres **|[[Karata]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Opais** is the daughter of [[Karata\|Karata]] who lived on [[Sel\|Sel]] during the [[Late Era\|Late Era]].
+**Opais** es la hija de [[Karata]] que vivió en [[Sel]] durante la [[Época tardía\|época tardía]].[1]
 
-## History
-When [[Karata\|Karata]] was taken by the [[Shaod\|Shaod]], no one explained to Opais what had happened to her mother. She lived with her father in the guard's quarters in King [[Iadon\|Iadon's]] palace in [[Kae\|Kae]].
-While in [[Elantris (city)\|Elantris]], the children Karata saw reminded her of Opais, so she made taking care of them the priority of her gang.
-Karata attempted to sneak out of Elantris three times to find her daughter, but she was always caught before she managed it. When Karata was about to destroy [[New Elantris\|New Elantris]], [[Raoden\|Raoden]] offered to get her into the palace in exchange for her leaving his people alone.
-Raoden got her into the palace and Karata left a letter explaining what had happened to her, as well as a necklace that she had sneaked past the guards, next to a sleeping Opais.
+## Historia
 
+Cuando [[Karata]] fue tomada por la [[Shaod]], nadie le explicó a Opais lo que le había ocurrido a su madre.[1] Vivía con su padre en los aposentos de la guardia del palacio del rey [[Iadon]] en [[Kae]].[1]
 
+Durante su estancia en [[Elantris (ciudad)\|Elantris]], los niños que veía Karata le recordaban a Opais, por lo que hizo de su cuidado la prioridad de su banda.[1]
 
-https://coppermind.net/wiki/Opais
+Karata intentó escabullirse de Elantris tres veces para encontrar a su hija, pero siempre era atrapada antes de conseguirlo.[2] Cuando estaba a punto de destruir [[Nueva Elantris]], [[Raoden]] se ofreció a llevarla al palacio a cambio de que dejara en paz a su gente.[1]
+
+Raoden la consiguió introducir en palacio y Karata dejó una carta explicando lo que le había ocurrido, así como un collar que había colado entre los guardias, junto a una Opais dormida.[1]

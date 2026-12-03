@@ -1,54 +1,56 @@
-|**Bibliotecario**|
+---
+url: "https://es.coppermind.net/wiki/Bibliotecario#.C3.93rdenes"
+aliases:
+  - "Oculantista oscuro"
+---
+|**Bibliotecario **||
 |-|-|
-|**Mundo de origen**|[[Tierra (Alcatraz)\|Tierra (Alcatraz)]]|
+|**Mundo de origen **|[[Tierra (Alcatraz)]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Bastille contra los bibliotecarios malvados\|Bastille contra los bibliotecarios malvados]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Bastille contra los bibliotecarios malvados]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-The **Librarians** are a cult of librarians which ruled most of the , founded by [[Biblioden\|Biblioden]] on the principle that silimatic technology and oculators should be kept secret from the majority of the world.
-
-## Sumario
-
-1 Orders. [[#Orders]] 
-2 Known Librarians. [[#Known Librarians]] 
-
-2. [[#Wardens of the Standard]] 
-2. [[#Dark Oculators]] 
-2. [[#Scrivener.27s Bones]] 
-2. [[#Other Notable Librarians]] 
-
-
-3 How to Spot Evil Librarians. [[#How to Spot Evil Librarians]] 
-4 Notes. [[#Notes]] 
-
+The **Librarians** are a cult of librarians which ruled most of the Hushlands,[1] founded by [[Biblioden]] on the principle that silimatic technology and oculators should be kept secret from the majority of the world.
 
 ## Orders
+
 The Librarians are divided into four main orders, or groups.
 
+Wardens of the Standard
+The most common Librarians in the Hushlands are masters at cataloging books. They claim to be kindly, but according to Grandpa Smedry, "The whole order is founded on the idea of looking innocent; they’re really the deadliest snakes in the lot." They sent a contingent to Nalhalla to open an embassy and attempt to negotiate a treaty.
+Order of the Shattered Lens
+They are said to take the teachings of Biblioden most seriously and oppose the use of any Silimatic technology. This is taken to the extreme of destroying any that they find, including Oculatory lenses. They also hold symbolic glass-breaking ceremonies where they break even regular glass.  They are said to be the largest sect of the evil Librarians.[2] Cultists from this order are the ones who eventually tie Alcatraz to an altar of outdated encyclopedias. [3]
+Dark Oculators
+Oculator Librarians who often specialize in dangerous, offensive Lenses. They also practice Dark Oculary, including Alivening. [4]
+Scrivener's Bones
+The **Scrivener's Bones** are the smallest of the Librarian factions.[5] They are mercenaries that hire themselves out to the other Librarians. They are not Oculators, and so wield blood-forged Lenses (Lenses made with the blood of an Oculator that can be used by non-Oculators). Some of them augment their bodies with Alivened material, resulting in a hideous cyborg-like appearance. They are fond of using both Hushlander and Free Kingdomer technology, such as when Kilimanjaro used a fighter jet with an Oculatory Lens.[6] The Scrivener's Bones also provided the technology and scientists that allowed [[Shasta Smedry]] to infiltrate the Royal Archives (Not a Library!) of [[Nalhalla]].[7]
 
 ## Known Librarians
+
 ### Wardens of the Standard
-[[Kangchenjunga Sarekgjakka\|Kangchenjunga Sarekgjakka]] was the ambassador to the Council of Kings lobbying for the treaty that would hand over Mokia to the Librarians.
-[[Himalaya Smedry\|Himalaya Smedry]] was part of Warden of the Standard before she defected from the evil librarians.
+
+- [[Kangchenjunga Sarekgjakka\|Kangchenjunga Sarektjåkkå]] was the ambassador to the Council of Kings lobbying for the treaty that would hand over Mokia to the Librarians.
+
+- [[Himalaya Smedry]] was part of Warden of the Standard before she defected from the evil librarians.
+
 ### Dark Oculators
-[[Radrian Blackburn\|Radrian Blackburn]] is the dark oculator who smelted the lenses made from the sands of Rashid stolen from Alcatraz on his thirteenth birthday.
-[[Fitzroy\|Fitzroy]] is the dark oculator who accompanied Shasta Smedry when she infiltrated the Royal Archives to steal a book in the forgotten language.
+
+- [[Radrian Blackburn]] is the dark oculator who smelted the lenses made from the sands of Rashid stolen from Alcatraz on his thirteenth birthday.
+
+- [[Fitzroy]] is the dark oculator who accompanied Shasta Smedry when she infiltrated the Royal Archives to steal a book in the forgotten language.
+
+- Etna is the dark oculator who fought [[Alcatraz]] and [[Bastille]] on their way up the Worldspire.
+
 ### Scrivener's Bones
-[[Kilimanjaro\|Kilimanjaro]] chased Alcatraz after fleeing from the Hushlands and through the Library of Alexandria.
+
+- [[Kilimanjaro]] chased Alcatraz after fleeing from the Hushlands and through the Library of Alexandria.
+
 ### Other Notable Librarians
-[[Shasta Smedry\|Shasta Smedry]] is a known librarian, however her motives and order are unclear even to other librarians.
+
+- [[Shasta Smedry]] is a known librarian, however her motives and order are unclear even to other librarians.
+
+- [[Biblioden]], also known as the Scrivener, was the founder of the Librarians. His death was unconfirmed, leading to his reappearance in the present day.
 
 ## How to Spot Evil Librarians
+
 There are many stereotypes for librarians:
-
-
-## Notes
-
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[Alcatraz contra los bibliotecarios malvados (saga)\|Alcatraz contra los bibliotecarios malvados]]**|
-|-|-|
-|**Personajes**|[[Alcatraz Smedry\|Alcatraz Smedry]] · [[Bastille\|Bastille]] · [[Leavenworth Smedry\|Leavenworth Smedry]] · [[Shasta Smedry\|Shasta Smedry]] · [[Attica Smedry\|Attica Smedry]]|
-|**Magia**|[[Silim%C3%A1tica\|Silimáticas]] · [[Oculantista\|Oculantistas]] · [[Talento Smedry\|Talentos]] · [[Animado\|Animado]] · [[Cr%C3%ADstin\|Crístin]]|
-
-
-
-https://es.coppermind.net/wiki/Bibliotecario

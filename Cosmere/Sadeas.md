@@ -1,14 +1,17 @@
-*This  page lists articles associated with the same title.  If an internal link led you here, please change the link to point directly to the intended article.*
+---
+url: "https://es.coppermind.net/wiki/Sadeas"
+---
+*Esta página de desambiguación enumera artículos que tienen títulos similares. 
+ Si un enlace interno te ha traído hasta aquí, por favor, modifica el enlace para que lleve a la página deseada.*
 
-## People
-[[Torol Sadeas\|Torol Sadeas]] - [[Highprince\|Highprince]] of the Sadeas princedom
-[[Ialai Sadeas\|Ialai Sadeas]] - Torol's wife
-## Places
-[[Sadeas princedom\|Sadeas princedom]] - In the north of [[Alethkar\|Alethkar]]
-The Sadeas warcamp on the [[/wiki/Shattered Plains#Warcamps]]
+## Personas
 
+- [[Torol Sadeas]] - [[Alto príncipe]] del principado Sadeas
 
+- [[Ialai Sadeas]] - La mujer de Torol
 
+## Lugares
 
+- [[Principado Sadeas]] - En el norte de [[Alezkar]]
 
-https://coppermind.net/wiki/Sadeas
+- El campamento de guerra de Sadeas en [[Las Llanuras Quebradas\|las Llanuras Quebradas]]

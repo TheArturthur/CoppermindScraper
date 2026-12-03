@@ -1,14 +1,13 @@
-|**Flend**|
+---
+url: "https://es.coppermind.net/wiki/Flend"
+---
+|**Flend **||
 |-|-|
-|**Profession**|Sailor|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\|Dawnshard]]*|
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Flend** is a [[Thaylen\|Thaylen]] sailor on the *[[Wandersail (1174 ship)\|Wandersail]]*.
-He was a member of the [[Expedition to Akinah\|expedition to Akinah]] and had the day shift in the [[/wiki/Skyeel#Cultural References]]. [[Rysn\|Rysn]] encouraged [[Nikli\|Nikli]] to ask Flend about [[/wiki/Spren#Sailorspren]] in order to fit in better with the crew.
+**Flend** es un marinero [[Thayleño\|thayleño]] en el *[[Vela Errante (barco año 1174)\|Vela Errante]]*.[1]
 
-
-
-https://coppermind.net/wiki/Flend
+Era miembro de la [[Expedición a Akinah\|expedición a Akinah]] y tenía el turno de día en el [[Anguila aérea\|nido de águilas]]. [[Rysn]] alentó a [[Nikli]] para que le preguntase a Flend sobre los [[Spren\|marinerospren]] para encajar mejor con la tripulación.[1]

@@ -1,19 +1,20 @@
-|**Nebrask**|
+---
+url: "https://es.coppermind.net/wiki/Nebrask"
+---
+|**Nebrask **||
 |-|-|
-|**Nation**|[[United Isles of America\|United Isles of America]]|
-|**World**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
+|**Nación **|[[Islas Unidas de América]]🐱︎|
+|**Mundo **|[[Tierra (El rithmatista)]]|
 
->“*Detail the early struggle against the wild chalklings and their eventual isolation in the Tower of Nebrask.*”
-\-An essay question in Armedius Academy[1]
+>“*Detail the early struggle against the wild chalklings and their eventual isolation in the Tower of Nebrask. *”
+>\- An essay question in Armedius Academy[1]
 
+**Nebrask** es una isla en las [[Islas Unidas de América]]. Allí se ubica la [[Torre de Nebrask]], la cual parece ser el origen, o posiblemente el último puesto avanzado, de los [[Tizoides\|tizoides]] salvajes y los [[Olvidado\|Olvidados]]. Los aztekas se negaban a hablar de Nebrask, refiriéndose a ella como una "abominación".*[Falta cita]* Nebrask no es el único portal al mundo de los tizoides.[2]
 
-**Nebrask** is an island in the [[United Isles of America\|United Isles of America]]. It is the location of the [[Tower of Nebrask\|Tower of Nebrask]], which appears to be the source, or possibly the last outpost of the wild [[Chalklings\|chalklings]] and the [[Forgotten\|Forgotten]]. The Azteks would not speak of Nebrask, calling it an abomination. Nebrask is not the only portal to the chalkling world.
+## Relación con los rithmatistas
 
-## Relationship with Rithmatists
-Nebrask is where humanity defends itself from the menace of wild chalklings. The area in which the [[Tower of Nebrask\|Tower]] is located is surrounded by the great chalk circle the size of the city, drawn on the concrete poured onto the ground and protected from rain by canopies. Camps of Rithmatists are stationed outside the circle, maintaining it and containing breaches when they occur. 
-All [[Rithmatics\|Rithmatists]], regardless of gender, undergo their final year of study in Nebrask, where they are taught the powerful [[/wiki/Chalkling#Glyph of Rending]]. Afterward, they are required to serve for ten years at the front, though they may stay longer if they so choose. Actual events happening on Nebrask are shrouded in secrecy. 
-[[Andrew Nalizar\|Andrew Nalizar]] is thought to have spent about two years fighting in Nebrask.
+Nebrask es el lugar donde la humanidad se defiende de la amenaza de los tizoides salvajes. El área en la que se encuentra la [[Torre de Nebrask\|Torre]] está rodeada por un gran círculo de tiza del tamaño de la ciudad, el cual está dibujado sobre el cemento vertido en el suelo y protegido de la lluvia por toldos [3]. Los campamentos de rithmatistas están apostados fuera del círculo. Ellos se encargan de mantener el círculo y contener las brechas cuando ocurren.
 
+Todos los [[Rithmática\|rithmatistas]], sin importar su género, cursan su último año de estudios en Nebrask [4], donde se les enseña el poderoso [[Tizoide\|Glifo del Desgarramiento]] [3]. Posteriormente, se les exige servir durante diez años en el frente [5], aunque pueden optar por quedarse más tiempo, si lo desean. Los acontecimientos reales que ocurren en Nebrask están envueltos en un halo de misterio.
 
-
-https://coppermind.net/wiki/Nebrask
+Se cree que [[Andrew Nalizar]] pasó alrededor de dos años luchando en Nebrask.[6][7]

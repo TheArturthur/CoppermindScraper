@@ -1,17 +1,19 @@
-|**Tarn (Taldain)**|
+---
+url: "https://es.coppermind.net/wiki/Tarn_(Taldain)"
+---
+|**Tarn (Taldain) **||
 |-|-|
-|**Died**|Murdered|
-|**Aliases**|The Tonk|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Fallecido **|Asesinado[1]|
+|**Apodos **|El Tonk|
+|**Residencia **|[[Kezare]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-**Tarn the Tonk** is a street hustler who works for [[Sharezan\|Sharezan]] in [[Kezare\|Kezare]] on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]]. His nickname is derived from the [[Tonk\|tonk]], a slow-witted [[Sandling\|sandling]] used as a beast of burden on [[Dayside\|Dayside]].
-During the investigation of Sharezan by [[Ais\|Ais]] and the other [[Trackt\|trackts]], they offered sanctuary to anyone willing to act as an informant to help them catch the crime lord. A body was soon found in the streets with the back of its skull caved in. [[Tain\|Tain]] and his team recognized the corpse as Tarn the Tonk, a known associate of Sharezan's. Upon searching the body, they found a note from Sharezan that said "I WARNED YOU". They reported their findings back to Ais; she assumed that Tarn was already dead when the note was placed. Tain speculated that the warning was intended to deter their investigation. Tain "discovered" the note while other trackts were not paying attention; since he was later revealed to be Sharezan, it is likely that he planted the note on the corpse himself.
+**Tarn el Tonk** es un estafador callejero que trabaja para [[Sharezan]] en [[Kezare]] en el [[Lado Diurno]] de [[Taldain]].[1] Su apodo deriva del [[Tonk\|tonk]], un [[Cavadizo\|cavadizo]] lento utilizado como bestia de carga en [[Lado Diurno]].
 
-## Trivia
-In the original *White Sand* graphic novels, his name was given as "Rennold Pharl". This was changed for the omnibus edition.
+Durante la investigación sobre Sharezan por parte de [[Ais]] y los demás [[Trackt\|trackts]], ofrecieron refugio a cualquiera que estuviera dispuesto a actuar como informante para ayudarles a atrapar al señor del crimen. Pronto se encontró un cadáver en las calles con la parte posterior del cráneo hundida. [[Tain]] y su equipo reconocieron el cadáver como Tarn el Tonk, un conocido socio de Sharezan. Al registrar el cadáver, encontraron una nota de Sharezan que decía "TE AVISÉ". Informaron de sus hallazgos a Ais; ella supuso que Tarn ya estaba muerto cuando se puso la nota. Tain especuló con que la advertencia pretendía disuadirles de investigar.[1] Tain "descubrió" la nota mientras otros trackts no prestaban atención; como más tarde se reveló que era Sharezan, es probable que él mismo colocara la nota en el cadáver.
 
+## Curiosidades
 
-https://coppermind.net/wiki/Tarn_(Taldain)
+- En las novelas gráficas originales de *Arena Blanca*, su nombre era "Rennold Pharl". Esto se cambió para la edición ómnibus.

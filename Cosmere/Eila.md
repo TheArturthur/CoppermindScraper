@@ -1,13 +1,13 @@
-|**Eila**|
+---
+url: "https://es.coppermind.net/wiki/Eila"
+---
+|**Eila **||
 |-|-|
-|**Era**|[[Era of Solitude\|Era of Solitude]]|
-|**Nation**|[[Iri\|Iri]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-For the document written in [[Dawnchant\|Dawnchant]], see [[Eila Stele\|Eila Stele]].
-**Eila** is a city in [[Iri\|Iri]] in northwestern [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]]. It is located in southern Iri at the foot of the [[Misted Mountains\|Misted Mountains]], near Iri's borders with [[Shinovar\|Shinovar]] and [[Babatharnam\|Babatharnam]].
-The [[Eila Stele\|Eila Stele]], an ancient carving written in [[Dawnchant\|Dawnchant]], presumably originated in or was discovered in the city.
+|**Era **|[[Era de la Soledad]]|
+|**Nación **|[[Iri]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
+**Eila** es una ciudad en [[Iri]] al noroeste de [[Roshar]] durante la [[Era de la Soledad]].[1] Se localiza al sur de Iri al pie de las [[Montañas Brumosas]], cerca de la frontera de Iri con [[Shinovar]] y [[Babatharnam]].[1]
 
-
-https://coppermind.net/wiki/Eila
+El [[Eila Stele]], una antigua talla escrita en el [[Canto del alba]],[2] presumiblemente se realizó o fue descubierta en la ciudad.

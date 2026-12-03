@@ -1,15 +1,16 @@
-|**Kareien**|
+---
+url: "https://es.coppermind.net/wiki/Kareien"
+---
+|**Kareien **||
 |-|-|
-|**Died**|Killed by [[Devinshae\|Devinshae]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Fallecido **|Asesinada por [[Devinshae]][1]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**Kareien** is a [[Skaa\|skaa]] slave on Lord [[Devinshae\|Devinshae's]] plantations in the [[Final Empire\|Final Empire]] of [[Scadrial\|Scadrial]].
-She was in a relationship with [[Dockson\|Dockson]]. Dockson had sneaked between skaa hovels to spend time with her, and other skaa protected them from the taskmasters, as Dockson was not to be out after dark. He had braved the mists for her. Kareien and Dockson's relationship gave hope to the skaa at the Devinshae plantation, and helped them get over their superstition of the mists.
-One night, Kareien was taken by Devinshae, and, as the law required of a noble, she was killed to not create half-breed [[Allomancy\|Allomancers]]. Her corpse was buried the next morning. Dockson was destroyed inside, and left the same day she was buried, as he couldn't continue to be around Kareien's family and Devinshae.
+**Kareien** era una [[Skaa\|skaa]] esclava en las plantaciones de lord [[Devinshae]] en el [[Imperio Final]].[1]
 
+Tuvo una relación con [[Dockson]]. Dockson se coló sigilosamente entre las chozas de los skaa para pasar tiempo con ella, y otros skaa los protegíeron de los capataces, ya que Dockson no debía estar fuera después del anochecer. Él había desafiado a la bruma por ella. La relación de Kareien y Dockson dio esperanza a los skaa en la plantación de Devinshae y les ayudó a superar su superstición por la bruma.[1]
 
-
-https://coppermind.net/wiki/Kareien
+Una noche, Kareien fue capturada por Devinshae y, como la ley exigía para un noble, fue asesinada para no engendrar [[Alomancia\|alomantes]] mestizos. Su cuerpo fue enterrado a la mañana siguiente. Dockson estaba destrozado, y se marchó el mismo día en que fue enterrada, ya que no podía continuar cerca de la familia de Kareien y de Devinshae.[1]

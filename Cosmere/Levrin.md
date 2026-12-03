@@ -1,14 +1,14 @@
-|**Levrin**|
+---
+url: "https://es.coppermind.net/wiki/Levrin"
+---
+|**Levrin **||
 |-|-|
-|**Profession**|Guard|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Guardia|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Levrin** is a member of [[House Davar\|House Davar's]] guard.
-He was hired by [[Lin Davar\|Lin Davar]], along with [[Rin\|Rin]], to replace the former Davar guards, including [[Beal\|Beal]] and [[Ten\|Ten]], sometime around the early days of Lin's involvement with the [[Ghostbloods\|Ghostbloods]].
-[[Balat\|Balat]] describes him as having angry eyes, and remarks that he is not as friendly as his predecessors.
+**Levrin** es un miembro de la guardia de la [[Casa Davar\|casa Davar]].[1]
 
+Fue contratado por [[Lin Davar]], junto con [[Rin]], para reemplazar a los antiguos guardias de Davar, incluidos [[Beal]] y [[Ten]], en algún momento alrededor de los primeros días de la participación de Lin con los [[Sangre Espectral]].[1]
 
-
-https://coppermind.net/wiki/Levrin
+[[Balat]] lo describe con ojos enfadados y comenta que no es tan amable como sus predecesores.[1]

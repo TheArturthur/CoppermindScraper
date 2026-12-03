@@ -1,68 +1,67 @@
-|**Rushu**|
+---
+url: "https://es.coppermind.net/wiki/Rushu"
+---
+|**Rushu **||
 |-|-|
-||
-|**Profession**|Scholar, [[Artifabrian\|Artifabrian]], and [[Ardent\|Ardent]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Rushu.png]]||
+|**Oficio **|Erudita, [[Artifabriano]], y [[Fervoroso]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Dawnshard (novella)\|Dawnshard]]*, *[[Rhythm of War\|Rhythm of War]]*, and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Esquirla del Amanecer (novella)]]*, *[[El ritmo de la guerra]]*, y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*Navani, have you ever wondered why the [[Almighty\|Almighty]] gave beards to men, but not women? For that matter, why do we consider it feminine for a woman to have long hair? Should not more hair be a masculine trait? Many of them have quite a lot of it, you see.*”
-\-Rushu to Navani Kholin[1]
+>“*Navani, have you ever wondered why the Almighty gave beards to men, but not women? For that matter, why do we consider it feminine for a woman to have long hair? Should not more hair be a masculine trait? Many of them have quite a lot of it, you see. *”
+>\- Rushu to Navani Kholin[1]
 
+**Rushu** es une [[Vorinismo\|fervorose]] que trabaja como erudite afiliade al [[Principado Kholin\|principado Kholin]].[2] Rushu está interesade en el estudio de la escritura[2] y los [[Fabrial\|fabriales]],[1] y realiza investigaciones que revolucionan la comprensión de los [[Artifabrianos\|artifabrianos]] sobre el funcionamiento de las [[Hoja esquirlada\|hojas esquirladas]].[3]
 
-**Rushu** is an [[Ardent\|ardent]] that works as scholar affiliated with the [[Kholin princedom\|Kholin princedom]]. Rushu is interested in the study of handwriting and [[Fabrial\|fabrials]], and does research that revolutionizes [[Artifabrian\|artifabrians']] understanding of how [[Shardblade\|Shardblades]] function.
+## Apariencia y personalidad
 
-## Contents
+Rushu es une joven muy atractive. Como muchos miembros del fervor,[4] lleva la cabeza afeitada.[1] Su rostro tiene rasgos delicados, con largas y exuberantes pestañas y labios en forma de botón.[1][2] Al parecer, se da a entender que tienen una identidad de género no binaria.[5][4][1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Rushu es une erudite brillante,[1] pero en ocasiones es algo inconsciente de su entorno.[1][2] No se da cuenta de las insinuaciones o las órdenes implícitas en las palabras de los demás,[1] a menudo se requiere una orden directa y múltiples indicaciones para llamar su atención y hacer que se dé cuenta de lo que se supone que debe hacer.[1][2] Rushu también se distrae a menudo, leyendo informes científicos cuando debería estar ayudando en un experimento.[1] Tiene problemas para concentrarse, y a menudo se va por las ramas y realiza razonamientos aleatorios en las conversaciones,[1] o se emociona mucho.[6] Se unió al fervor para escapar de los avances de los hombres, pero esto no funcionó especialmente bien, ya que sigue recibiendo la atención de muchos de los fervorosos masculinos. Está especialmente interesade en la investigación de los [[Spren\|spren]][1] y en el estudio de la escritura, entre otras cosas.[2] Rushu es también una persona valiente que está dispuesta a arriesgar su seguridad por sus estudios, como demuestra su deseo de montar en el parapeto [[Fabrial\|fabrial]] cuando ascendía.[1]
 
-3. [[#Early Life]] 
-3. [[#Research on the Shattered Plains]] 
-3. [[#Service in Urithiru]] 
-3. [[#Expedition to Aimia]] 
+## Atributos y habilidades
 
+Rushu es une artifabriane experte, que ideó un asiento flotante para [[Rysn Ftori]].[7] También está formade en el uso de un [[Moldeador de almas\|moldeador de almas]], y tiene uno durante la expedición a [[Aimia]].[8]
 
-4 Notes. [[#Notes]] 
+## Historia
 
+### Vida temprana
 
-## Appearance and Personality
-Rushu is a very attractive young person. Like many ardents, they keep their head shaved. Their face has delicate features, with long lush eyelashes and button-like lips. They are seemingly implied to have a non-binary gender identity.
-Rushu is a brilliant scholar, but occasionally somewhat oblivious to their surroundings. They do not notice hints or implied commands in others' words, it often requires a direct command and multiple promptings to get their attention and make them realize what they are supposed to do. Rushu often gets distracted as well, reading scientific reports when they should be helping with an experiment. They have trouble focusing, often wandering off on tangents and random thought experiments in conversation, or getting very excited. They joined the ardentia to escape the advances of men, but this did not work particularly well, as they still receive attention from many of the male ardents. They are particularly interested in [[Spren\|spren]] research and the study of handwriting, among other things. Rushu is also a courageous person that is willing to risk their safety for their studies, as evidenced by their desire to ride on the [[Fabrial\|fabrial]] parapet as it ascended.
+Se desconoce gran parte de la vida temprana de Rushu, pero se unió al fervor en algún momento de su pasado para escapar de las insinuaciones de los hombres, debido a su aspecto extremadamente atractivo.[1] Se convirtió en une de les erudites de los Kholin y trabajó a menudo con la brillante [[Navani Kholin]], que se encariñó con elle y desarrolló una gran estima por la inteligencia de Rushu.
 
-## Attributes and Abilities
-Rushu is a skilled artifabrian, who devised a hovering seat for [[Rysn Ftori\|Rysn Ftori]]. They are also trained in the use of a [[Soulcaster\|Soulcaster]], and have one during the expedition to [[Aimia\|Aimia]].
+### Investigación sobre las Llanuras Quebradas
 
-## History
-### Early Life
-Much about Rushu's early life is unknown, but they joined the ardentia at some point in their past to escape the advances of men, due to their extremely attractive appearance. They became one of the Kholin scholars and worked often with Brightlady [[Navani Kholin\|Navani Kholin]], who became fond of them and developed a high regard for Rushu's intelligence.
+![[attachments/300px-Zahel_and_Rushu_by_Marie_Seeberger.jpg|Rushu y <<Zahel\|Zahel>>]] 
+Rushu fue convocade después de que se descubrieran por primera vez los [[Glifos\|glifos]] con la cuenta atrás de la llegada de la [[Tormenta eterna\|tormenta eterna]]. Rushu observó que los glifos estaban mal dibujados, eran asimétricos y desiguales, además de tener un significado vago. Navani le encargó que hiciera una copia de esos glifos y que no hablara de ellos con nadie, y luego le envió lejos para que Navani pudiera hablar con el [[Alto príncipe\|alto príncipe]] [[Dalinar Kholin]] en privado.[2]
 
-### Research on the Shattered Plains
-  Rushu and <<Zahel\|Zahel>>
-Rushu was summoned after the [[Glyph\|glyphs]] counting down to the arrival of the [[Everstorm\|Everstorm]] were discovered for the first time. Rushu observed that the glyphs were poorly drawn, asymmetrical and uneven, as well as vague in their meaning. They were charged by Navani to make a copy of those glyphs and not to speak of them to anyone, then were sent away so that Navani could speak with [[Highprince\|Highprince]] [[Dalinar Kholin\|Dalinar Kholin]] privately.
-Rushu was also present at Navani's test of the floating parapet made with the use of reverser [[Fabrial\|fabrials]]. They were initially distracted, reading about [[Geranid\|Geranid's]] experiments with [[/wiki/Spren#Flamespren]], but soon focused on the project at hand. Rushu was excited that the parapet seemed to be working, but wished that they could have been on the platform itself to check the gemstones for cracks. Navani sent Rushu to inspect the gems with the other ardents, so that she could speak to her nephew Brightlord [[Adolin\|Adolin]] Kholin privately.
-Rushu also later questioned why [[Shardblade\|Shardblades]] could be summoned or dismissed even if the gemstone on their hilt had gone dun. They spent several weeks in contact with the ardents in [[Kharbranth\|Kharbranth]] via one of the [[Tashikk\|Tashikki]] relay stations to do some research in the [[Palanaeum\|Palanaeum]] on the subject. They reported to Rushu that they had found accounts that the Blades initially were not able to be summoned or dismissed until ornamental gemstones were added to their hilts. They also found stories of the hilts actually changing shape to accept the gemstones. This knowledge that Rushu provided was a breakthrough for artifabrians, helping them to realize that the only function of the gemstone was to aid in bonding the Blade; therefore, it was not part of a fabrial that made the sword supernaturally light and sharp.
+Rushu también estuvo presente en la prueba de Navani del parapeto flotante realizado con el uso de [[Fabrial\|fabriales inversos]]. Al principio estaba distraíde, leyendo sobre los experimentos de [[Geranid]] con [[Llamaspren\|llamaspren]], pero pronto se centró en el proyecto que tenía entre manos. Rushu estaba entusiasmade porque el parapeto parecía funcionar, pero deseaba haber podido estar en la propia plataforma para comprobar que las gemas no tuvieran grietas. Navani envió a Rushu a inspeccionar las gemas con los demás fervorosos, para poder hablar con su sobrino el brillante señor [[Adolin Kholin]] en privado.[1]
 
-### Service in Urithiru
-Shortly after arriving in [[Urithiru\|Urithiru]], Rushu assisted [[Adolin Kholin\|Adolin Kholin]] in directing workers to unload their wagons at the right place in the massive city according to Navani's layout.
-When Dalinar and Navani considered getting married, Navani asked several ardents, including Rushu, to marry them. However, like all of the other ardents, Rushu turned them down, as [[Vorinism\|Vorinism]] considered them siblings by way of Navani's marriage to [[Gavilar Kholin\|Gavilar Kholin]]; they even squeaked and literally ran away.
-Later, Rushu joined King [[Elhokar Kholin\|Elhokar Kholin]], Dalinar, and Navani on a trip to the Alethi warcamps on the [[Shattered Plains\|Shattered Plains]]. The group traveled to the Shattered Plains via the [[Oathgate\|Oathgate]], and then were flown to the warcamps by [[Kaladin\|Kaladin]] and his [[Windrunners\|Windrunners]], which Rushu found exhilarating. Once they arrived, Rushu discussed sketches for a flying ship with Navani and commented that the math wasn't right, though they had trouble focusing, as they were still excited about the experience of flying.
+Más tarde, Rushu también se preguntó por qué las [[Hoja esquirlada\|hojas esquirladas]] podían ser invocadas o rechazadas aunque la gema de su empuñadura se hubiera quedado sin luz. Pasó varias semanas en contacto con los fervorosos de [[Kharbranth]] a través de una de las estaciones de retransmisión de [[Tashikki]] para investigar el tema en el [[Palaneo]]. Informaron a Rushu de que habían encontrado relatos de que, en un principio, las hojas no podían ser invocadas o rechazadas hasta que se añadían gemas ornamentales a sus empuñaduras. También encontraron historias de que las empuñaduras cambiaban de forma para aceptar las gemas. Este conocimiento que Rushu proporcionó fue un gran avance para los artifabrianos, ya que les ayudó a darse cuenta de que la única función de la piedra preciosa era ayudar a vincular la hoja; por lo tanto, no era parte de un fabrial que hacía que la espada fuera sobrenaturalmente ligera y afilada.[3]
 
-### Expedition to Aimia
-[[Navani\|Navani]] selected Rushu to join [[Rysn\|Rysn's]] [[Expedition to Akinah\|expedition to Akinah]]. They got secret details on the mission and briefed [[Lopen\|Lopen]], [[Huio\|Huio]], and [[Cord\|Cord]] when they joined. A few weeks into the voyage, Rushu started experimenting with their fabrials. In the meantime, they reprimanded Lopen for making inappropriate jokes near Rysn. Using a pair of silvery hoops with ruby, they explained conjoining fabrials that move in opposite directions to Rysn. They discussed why spanreeds didn't work on a ship while those other fabrials did, an answer that was based on perception. Rushu proposed to Rysn that they could make Rysn's seat hover in the air, although she would not be able to move it. When putting the fabrials away, Rysn spotted sheets of [[Aluminum\|aluminum]]. The ardent explained that aluminum could block spanreeds and that Navani wanted them to experiment with the sheets.
-When Huio flew to some nearby land to send and receive messages, Rushu gave him some aluminum plates to use in experiments when writing to them on the ship. Later, the expedition camped a night in a small cove. Rushu went to Rysn to experiment with her chair, without waiting for Rysn's permission. They explained that when Huio was playing with their spanreeds he had made an important discovery: if aluminum was placed in the spanreed in the right way, only movement along one plane of motion was transferred to the other reed. They demonstrated the effect by making Rysn's chair hover, then pushing the chair around, something thought to be impossible before. At [[Nikliasorm\|Nikli's]] suggestion, Rysn asked Rushu to report the discovery back to Urithiru immediately. Later, Rushu and Huio installed a mechanism on Rysn's seat that allowed her to hover and rotate her seat.
-When the expedition reached Aimia, Rushu joined Huio and Lopen in a boat going to shore. They arrived on a beach full of gemstones. When one of sailors asked if the treasure was cursed, Rushu answered that they were there to loot the place. Rushu made some sketches of the skeletons on the beach before joining Lopen and several guards to move inwards on the island.
+### Servicio en Urithiru
+
+Poco después de llegar a [[Urithiru]], Rushu ayudó a [[Adolin Kholin]] a dirigir a los trabajadores para que descargaran sus carros en el lugar adecuado de la enorme ciudad, según la disposición de Navani.[9]
+
+Cuando Dalinar y Navani se plantearon casarse, Navani pidió a varios fervorosos, entre ellos Rushu, que les casara. Sin embargo, al igual que todos los demás fervorosos, Rushu los rechazó, ya que el [[Vorinismo\|vorinismo]] los consideraba hermanos por el matrimonio de Navani con [[Gavilar Kholin]]; incluso chilló y salió literalmente corriendo.[10]
+
+Más tarde, Rushu se unió al rey [[Elhokar Kholin]], Dalinar y Navani en un viaje a los campamentos de guerra alezi en las [[Llanuras Quebradas]]. Viajaron a las Llanuras Quebradas a través de la [[Puerta Jurada]], y luego [[Kaladin]] y sus [[Corredores del Viento]] los llevaron volando a los campamentos de guerra, lo que a Rushu le pareció estimulante. Una vez llegaron, discutió con Navani los bocetos de una nave voladora y comentó que los cálculos no eran correctos, aunque le costó concentrarse, ya que seguía emocionade por la experiencia de volar.[6]
+
+### Expedición a Aimia
+
+[[Navani]] seleccionó a Rushu para unirse a la [[Expedición a Akinah\|expedición a Akinah]] de [[Rysn]]. Consiguió detalles secretos sobre la misión e informó a [[Lopen]], [[Huio]] y [[Cuerda]] cuando se unieron.[11] A las pocas semanas del viaje, Rushu empezó a experimentar con sus fabriales. Mientras tanto, reprendió a Lopen por hacer bromas inapropiadas cerca de Rysn. Usando un par de engarces metálicos con rubís, le explicó a Rysn los fabriales parejos que se mueven en direcciones opuestas. Discutieron por qué las vinculacañas no funcionaban en un barco mientras que los otros fabriales sí, una respuesta que se basaba en la percepción. Rushu propuso a Rysn que podía hacer que su asiento flotara en el aire, aunque no podría moverlo. Al guardar los fabriales, Rysn vio láminas de [[Aluminio\|aluminio]]. Le fervorose le explicó que podían bloquear las vinculacañas y que Navani quería que experimentara con ellas.[12]
+
+Cuando Huio voló a alguna tierra cercana para enviar y recibir mensajes, Rushu le dio algunas placas de aluminio para que las utilizara en los experimentos cuando le escribiera en el barco.[13] Más tarde, la expedición acampó una noche en una pequeña cala. Rushu se dirigió a Rysn para experimentar con su silla, sin esperar el permiso de Rysn. Le explicó que cuando Huio estaba jugando con sus vinculacañas había hecho un importante descubrimiento: si el aluminio se colocaba en la vinculacañas de la manera correcta, sólo el movimiento a lo largo de un plano de movimiento se transfería a la otra caña. Demostró el efecto haciendo flotar la silla de Rysn y luego empujando la silla, algo que antes se creía imposible. A sugerencia de [[Nikli]], Rysn pidió a Rushu que informara inmediatamente a Urithiru del descubrimiento.[14] Más tarde, Rushu y Huio instalaron un mecanismo en la silla de Rysn que le permitía flotar y girar su asiento.[7]
+
+Cuando la expedición llegó a Aimia, Rushu se unió a Huio y Lopen en un barco que se dirigía a la orilla[15] y llegaron a una playa llena de gemas. Cuando uno de los marineros preguntó si el tesoro estaba maldito, Rushu respondió que estaban allí para saquear el lugar. Rushu hizo algunos bocetos de los esqueletos de la playa antes de unirse a Lopen y a varios guardias para adentrarse en la isla.[16]
 
 >“*We're here to loot the place, armsman Kstled.... get on with it. I want to sleep in a bed of boundless lucre tonight.*”
-\-Rushu to the sailors on the beaches of Akinah[16]
+>\- Rushu to the sailors on the beaches of Akinah[16]
 
-When they reached the outskirts of the city, Rushu sketched some of the buildings while Lopen flew into the air to look ahead. They moved on and surveyed the city, noting how much it had fallen to rubble. Rushu noted how important this place would be for historians to help understand the past. Lopen asked where to find the [[Oathgate\|Oathgate]], and they replied that most were situated to provide easy access for the ruling class. One of the sailors brought a note from Rysn, warning them that something felt off, as it all looked too perfect. They asked Lopen for one of the gemstones from the beach and inspected it with a jeweler's loupe. It was fake. They wondered why someone would set up such an elaborate deception. After a short time they reached the location of the Oathgate, which was very decayed and without a place to put a Shardblade. They concluded that it was fake as well. The ardent asked the sailors to look for stairs or a trapdoor that could lead down. They quickly found it, and Rushu used a Soulcaster given to them by Navani to remove the wall blocking the entrance to the cavern. They remarked that it would have taken an extraordinary effort to hide the Oathgate down in the cavern. Rushu was proud they managed to crack the secret, but Lopen was worried about the response from whoever was watching the place. Lopen left for the beach and told Rushu to gather the sailors and not to get killed.
-After the battle against the [[Sleepless\|Sleepless]] hordelings, they made a few more rounds through the city to sketch it. Lopen was talking to some rocks, and the ardent asked him if he could be less weird. They moved to the rowboats to get back to the *[[Wandersail (1174 ship)\|Wandersail]]*, and Lopen praised Rysn's negotiation skills, saying he couldn't believe they survived. Rushu concurred that there had been something strange about the situation.
+Cuando llegaron a las afueras de la ciudad, Rushu dibujó algunos de los edificios mientras Lopen volaba en el aire para mirar más allá. Siguieron adelante y examinaron la ciudad, observando lo mucho que se había reducido a escombros. Rushu señaló lo importante que sería este lugar para los historiadores para ayudar a entender el pasado. Lopen preguntó dónde encontrar la [[Puerta Jurada]], y elle respondió que la mayoría estaban situadas para facilitar el acceso de la clase gobernante. Uno de los marineros trajo una nota de Rysn, advirtiéndoles de que algo no encajaba, ya que todo parecía demasiado perfecto. Pidió a Lopen una de las gemas de la playa y la inspeccionó con una lupa de joyero. Era falsa. Se preguntaron por qué alguien habría montado un engaño tan elaborado. Al poco tiempo llegaron a la ubicación de la Puerta Jurada, que estaba muy deteriorada y sin un lugar donde colocar una hoja esquirlada. Llegaron a la conclusión de que eso también era falso. Rushu pidió a los marineros que buscaran unas escaleras o una trampilla que pudiera conducir hacia abajo. La encontraron rápidamente, y Rushu utilizó un moldeador de almas que le había dado Navani para quitar el muro que bloqueaba la entrada a la caverna. Comentó que habría sido necesario un esfuerzo extraordinario para ocultar la Puerta Jurada en la caverna. Rushu estaba orgullose de que hubieran conseguido descifrar el secreto, pero a Lopen le preocupaba la respuesta de quienquiera que estuviera vigilando el lugar. Lopen se fue a la playa y le dijo a Rushu que reuniera a los marineros y que no se dejara matar.[8]
 
-
-
-https://coppermind.net/wiki/Rushu
+Después de la batalla contra los hordinos [[Insomne\|Insomnes]], hicieron unas cuantas vueltas más por la ciudad para dibujarla. Lopen estuvo hablando con unas rocas, y Rushu le preguntó si podía ser menos raro. Se dirigieron a los botes de remos para volver al *[[Vela Errante (barco año 1174)\|Vela Errante]]*, y Lopen alabó las habilidades de negociación de Rysn, diciendo que no podía creer que hubieran sobrevivido. Rushu coincidió en que había habido algo extraño en la situación.[17]

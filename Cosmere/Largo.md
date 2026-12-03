@@ -1,14 +1,15 @@
-|**Largo**|
+---
+url: "https://es.coppermind.net/wiki/Largo"
+---
+|**Largo **||
 |-|-|
-||
-|**Type**|Spacecraft, DDF Ships|
-|**World of Origin**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|![[attachments/200px-Largo_Ship_Design.jpeg]]||
+|**Tipo **|Nave espacial, nave de la FDD|
+|**Mundo de origen **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-The **Largo** is a [[Starfighter\|starfighter]] used by the [[DDF\|DDF]]. It is a heavy fighter ship that armed with destructors and IMP missiles. It is a bulky ship that is unable to out manoeuvre or outrun [[Varvax\|Krell]] ships. The fuselage of a Largo is only a little narrower than that of the two-person [[Dulo\|Dulo]].
-[[Cobb\|Cobb]] believes that [[Jorgen\|Jorgen]] would do well flying a Largo.
-[[Spensa\|Spensa]] trained on a Largo during flight school. She thought it was inferior to [[M-Bot\|M-Bot]], and found it to be slow and commonplace.
+El **Largo** es un [[Caza estelar\|caza estelar]] utilizado por la [[FDD]]. Es una nave de combate pesada armada con destructores y misiles PMI. Es una nave voluminosa que es incapaz de maniobrar o superar a las naves [[Varvax\|krell]].[1] El fuselaje de un Largo es sólo un poco más estrecho que el del [[Dulo]] de dos personas.[2]
 
+[[Cobb]] cree que [[Jorgen]] sería bueno pilotando un Largo.[1]
 
-
-https://coppermind.net/wiki/Largo
+[[Spensa]] entrenó en un Largo durante la escuela de vuelo. Pensaba que era inferior a [[M-Bot]], y lo encontraba lento y vulgar.[1]

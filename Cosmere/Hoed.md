@@ -1,45 +1,33 @@
-|**Hoed**|
+---
+url: "https://es.coppermind.net/wiki/Hoed"
+---
+|**Hoed **||
 |-|-|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-The **Hoed** are a group of post-[[Reod\|Reod]] [[Elantrian\|Elantrians]] that have accumulated so many injuries that they become effectively comatose from the pain.
-
-## Contents
-
-1 Post-Reod. [[#Post-Reod]] 
-
-1. [[#Old Elantris]] 
-1. [[#New Elantris]] 
-
-
-2 Reversal. [[#Reversal]] 
-
-2. [[#Restoration]] 
-
-
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
-
+Los **hoed** son un grupo de [[Elantrino\|elantrinos]] post-[[Reod]] que han acumulado tantas heridas que se han vuelto comatosos por el dolor.[1]
 
 ## Post-Reod
-After the Reod, the Elantrian people stopped healing, so any injuries, however minor, remained indefinitely as painful as the moment they were received. Since the Elantrians were still immortal, some sank beneath the weight of their pain, losing their minds. Many have a phrase or words that they repeat over and over.
 
-### Old Elantris
-Before [[Raoden\|Raoden]] helped create [[Elantris (city)\|New Elantris]], the Hoed made up the majority of the immediately visible Elantrians. They, like the rest of Elantris, were dirty and uncaring. For the most part, they were ignored.
+Tras el Reod, los elantrinos dejaron de curarse, por lo que cualquier herida, por leve que fuera, seguía siendo indefinidamente tan dolorosa como el momento en que se recibió. Como los elantrinos seguían siendo inmortales, algunos se hundieron bajo el peso de su dolor, perdiendo la razón. Muchos tienen una frase o palabras que repiten una y otra vez.[1]
 
-### New Elantris
-Raoden collected the Hoed together in a building in New Elantris, which they called the Hall of the Fallen, where they were cared for. Raoden hoped some of the Hoed might surface with care. While this never came to pass, the Hoed in the Hall of the Fallen were noticeably calmer than Hoed on the streets.
+### Antigua Elantris
 
-## Reversal
-If a Hoed is placed in the [[Devotion's Perpendicularity\|Lake]], their body will appear to dissolve. As the Lake is a [[Perpendicularity\|Perpendicularity]], it likely transfers those placed in it to the [[Cognitive Realm\|Cognitive Realm]]. As the Selish Cognitive Realm is incredibly dangerous, these people are likely then destroyed by the [[Dor\|Dor]], though at least one pre-Reod Elantrian, [[Riino\|Riino]], survived.
+Antes de que [[Raoden]] ayudara a crear [[Elantris (ciudad)\|Nueva Elantris]], los hoed constituían la mayoría de los elantrinos inmediatamente visibles. Al igual que el resto de Elantris, eran sucios e indiferentes. En general, se les ignoraba.
 
-### Restoration
-When the large Aon Rao of Elantris city was completed with the chasm line, the Elantrians were restored to their former glory. Because Raoden and [[Dashe\|Dashe]], who were Hoed, regained their minds, it is assumed that the rest of the Hoed did as well.
+### Nueva Elantris
 
-## Trivia
-The word "Hoed" is based off the Aon "[[/wiki/Aon#Oed]]".
+Raoden reunió a los hoed en un edificio de Nueva Elantris, que llamaron la Sala de los Caídos,[2] donde se les cuidaba.[3] Raoden esperaba que algunos de los hoed pudieran resurgir gracias a los cuidados. Aunque esto nunca llegó a suceder, los hoed de la Sala de los Caídos estaban notablemente más tranquilos que los hoed de las calles.
 
+## Reversión
 
+Si se coloca a los hoed en el [[Perpendicularidad de Devoción\|lago]], su cuerpo parecerá disolverse.[2][4] Como es una [[Perpendicularidad]], es probable que transfiera a los que se colocan en él al [[Reino Cognitivo]]. Como el Reino Cognitivo del planeta es increíblemente peligroso,[5][6] es probable que estas personas sean destruidas por el [[Dor]], aunque al menos un elantrino anterior al Reod, [[Riino]], sobrevivió.[7][8]
 
-https://coppermind.net/wiki/Hoed
+### Restauración
+
+Cuando la gran aon Rao de la ciudad de Elantris se completó con la línea del Abismo, los elantrinos recuperaron su antigua gloria. Dado que Raoden y [[Dashe]], que eran hoed, recuperaron sus mentes, se supone que el resto de los hoed también lo hicieron.
+
+## Curiosidades
+
+La palabra "hoed" se basa en el aon "[[Aon\|Oed]]".[9]

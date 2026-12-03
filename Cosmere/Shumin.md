@@ -1,35 +1,35 @@
-|**Shumin**|
+---
+url: "https://es.coppermind.net/wiki/Shumin"
+---
+|**Shumin **||
 |-|-|
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Shumin** is a [[Singer\|singer]] on [[Roshar\|Roshar]] and a member of [[Venli\|Venli's]] resistance movement.
+**Shumin** es una [[Cantor\|cantora]] en [[Roshar]] y miembro del movimiento de resistencia de [[Venli]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Shumin es una joven mujeren cantora. Su piel es negra jaspeada de rojo brillante. Suele llevar la [[Forma de trabajo\|forma de trabajo]].[1]
 
+Parece tímida cuando está en presencia de los [[Fusionado\|Fusionados]]. En privado, su personalidad es muy desenfadada. No suele tararear ningún [[Ritmo\|ritmo]] para indicar sus emociones, en su lugar utiliza gestos humanos, lenguaje corporal y patrones de habla, incluyendo el uso de «![[Padre Tormenta]]!» como maldición y refiriéndose a Venli como «brillante».[1]
 
-## Appearance and Personality
-Shumin is a young femalen singer. She has primarily black skin with bright red marbling. She usually wears [[Workform\|workform]].
-She seems timid when in the presence of the [[Fused\|Fused]]. In private, her personality is very casual. She does not usually hum to a [[Rhythm\|rhythm]] to indicate her emotions, instead using human gestures, body language, and speech patterns, including the use of "[[Stormfather\|Stormfather]]!" as a curse and referring to Venli as "Brightness".
-She fears [[Odium\|Odium]] and those who follow him, and is excited by the prospect of gaining magical powers from a different source. She has not accepted the notion that it is an honor for a singer to give up their body to a Fused and is very eager to foment a revolt against them. Her enthusiasm makes her unreliable.
+Teme a [[Odium]] y a quienes lo siguen, y le entusiasma la perspectiva de obtener poderes mágicos de una fuente diferente. No ha aceptado la idea de que sea un honor para un cantor ceder su cuerpo a un Fusionado y está muy dispuesta a fomentar una revuelta contra ellos.[1][2] Su entusiasmo la convierte en poco fiable.[3]
 
-## Attributes and Abilities
-Shumin is a common singer. She has bonded a [[Gravitationspren\|gravitationspren]] within her [[Gemheart\|gemheart]], which gives her [[Workform\|workform]]. She is not well-informed regarding the history or the abilities of the Fused.
+## Atributos y habilidades
 
-## History
-Shumin was among Venli's recruits into her group of objectors in [[Kholinar\|Kholinar]] that sought to escape the rule of both humans and Fused. She was recruited close to a year after the [[Battle of Thaylen Field\|Battle of Thaylen Field]], shortly before the Fused occupation of [[Urithiru\|Urithiru]]. Venli had some disdain for Shumin's humanlike attitude and mannerisms, but she knew that singers like Shumin would be the most likely to turn against the Fused.
-Venli arranged for Shumin to "audition" to become an assistant [[Stormsetter\|stormsetter]] for [[Leshwi\|Leshwi]]. [[Dul\|Dul]] and [[Mazish\|Mazish]], who had already been accepted as Leshwi's servants, counseled Shumin about how to behave in order to get the job. Shumin was required to appear before Leshwi in the [[High Chamber\|High Chamber]], including standing at the edge of the room a hundred feet off the ground with no railing. Shumin drew some [[Fearspren\|fearspren]] and was visibly relieved when she was allowed to move away from the edge; Leshwi assessed her as timid, but Venli successfully argued that Shumin should be given a chance to serve.
-Shumin, Venli, Dul, and Mazish retreated to Venli's quarters and discussed their next steps. Shumin was eager to attack the Fused, but Venli informed her that their goal was not revolution, but simply to escape oppression. Shumin was skeptical about the prospects of either finding sympathetic Fused or fleeing without their notice, especially given their [[Surgebinding\|Surgebinding]] powers. Venli revealed that she had been able to imprison her [[Voidspren\|Voidspren]] and still use her powers, which further energized Shumin; however, Venli did not reveal the existence of [[Timbre\|Timbre]].
-After Leshwi's staff was moved to Urithiru, Shumin was careless in attempting to recruit more people to Venli's cause, despite Dul and Venli's repeated warnings against doing so. Venli did not want to send Shumin back to Kholinar where she would not be able to monitor her, and instead tried to isolate her.
-Shumin was present when Venli decided to evacuate her team to Kholinar and then somehow get to the [[Shattered Plains\|Shattered Plains]]. She was particularly upbeat about the prospect of asking [[Kaladin\|Kaladin]] for help. After Leshwi's rebellion and the liberation of the tower, Shumin presumably went to the Shattered Plains via [[Oathgate\|Oathgate]] with the rest of Venli's objectors, seeking to join the other [[Listener\|listeners]].
+Shumin es una cantora común. Ha vinculado un [[Gravitacionspren\|gravitacionspren]] a su [[Gema corazón\|gema corazón]], lo que le proporciona una [[Forma de trabajo\|forma de trabajo]]. No conoce bien la historia ni las habilidades de los Fusionados.[1]
 
+## Historia
 
+Shumin estaba entre los reclutas de Venli en su grupo de objetores en [[Kholinar]] que buscaban escapar del dominio tanto de los humanos como de los Fusionados. Fue reclutada cerca de un año después de la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], poco antes de la ocupación fusionada de [[Urithiru]].[3] Venli sentía cierto desdén por la actitud y los modales humanos de Shumin, pero sabía que los cantores como ella serían los más propensos a volverse contra los Fusionados.[1]
 
-https://coppermind.net/wiki/Shumin
+Venli organizó una «prueba» para que se convirtiese en ayudante [[Cautormentas\|cautormentas]] de [[Leshwi]]. [[Dul]] y [[Mazish]], que ya habían sido aceptados como sirvientes de Leshwi, aconsejaron a Shumin sobre cómo comportarse para conseguir el trabajo. Esta tuvo que comparecer ante Leshwi en la [[Alta Cámara]], lo que incluía estar de pie al borde de la sala a treinta metros del suelo y sin barandilla. Shumin atrajo algunos [[Miedospren\|miedospren]] y se sintió visiblemente aliviada cuando le permitieron alejarse del borde; Leshwi la calificó de tímida, pero Venli argumentó con éxito que debía tener la oportunidad de servir.[1]
+
+Shumin, Venli, Dul y Mazish se retiraron a los aposentos de Venli y discutieron sus próximos pasos. Shumin estaba ansiosa por atacar a los Fusionados, pero Venli le comunicó que su objetivo no era la revolución, sino simplemente escapar de la opresión. Se mostraba escéptica ante las perspectivas de encontrar Fusionados simpatizantes o de huir sin que se diesen cuenta, sobre todo teniendo en cuenta sus poderes de [[Potenciación\|potenciación]]. Venli reveló que había sido capaz de aprisionar a su [[Vacíospren\|vacíospren]] y seguir usando sus poderes, lo que infundió aún más energía a Shumin; sin embargo, Venli no reveló la existencia de [[Timbre]].[1]
+
+Después de que el personal de Leshwi se trasladase a Urithiru, Shumin se mostró descuidada intentando reclutar a más gente para la causa de Venli, a pesar de las repetidas advertencias de Dul y Venli en contra de hacerlo. Venli no quería enviar la de vuelta a Kholinar, donde no podría vigilarla, y en su lugar intentó aislarla.[3]
+
+Shumin estaba presente cuando Venli decidió evacuar a su equipo a Kholinar y luego llegar de alguna manera a las [[Llanuras Quebradas]]. Estaba especialmente animada ante la perspectiva de pedir ayuda a [[Kaladin]].[2] Tras la rebelión de Leshwi y la liberación de la torre, Shumin probablemente se dirigió a las Llanuras Quebradas a través de la [[Puerta Jurada]] con el resto de objetores de Venli, buscando unirse a los demás [[Oyentes\|oyentes]].[4]

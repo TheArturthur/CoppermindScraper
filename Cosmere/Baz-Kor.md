@@ -1,17 +1,16 @@
-|**Baz-Kor**|
+---
+url: "https://es.coppermind.net/wiki/Baz-Kor"
+---
+|**Baz-Kor **||
 |-|-|
-|**Type**|Monks|
-|**Era**|Post-[[Catacendre\|Catacendre]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Monjes|
+|**Era **|Post-[[Catacendro]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*The monks of Baz-Kor had trained me well, their practiced moves designed to get a leecher close enough to touch another Allomancer and drain them of their reserves.*”
-\-Nicelle Sauvage on the Baz-Kor monks.[1]
+>“*Los monjes de Baz-Kor me habían entrenado bien; sus ágiles movimientos están diseñados para conseguir que las sanguijuelas se acerquen lo suficiente a otro alomante y drenar sus defensas. *”
+>\- Nicelle Sauvage sobre los monjes de Baz-Kor.[1]
 
+Los **Baz-Kor** son un grupo de monjes del [[Scadrial]] post-[[Catacendro\|Catacéndrico]].[1]
 
-The **Baz-Kor** are a group of monks on post-[[Catacendre\|Catacendric]] [[Scadrial\|Scadrial]].
-[[Nicelle Sauvage\|Nicelle Sauvage]] claims to have learned techniques to get close enough to use her [[/wiki/Chromium#Allomantic Use]] on [[Allomancy\|Allomancers]] and to knock guns from people's hands from them.
-
-
-
-https://coppermind.net/wiki/Baz-Kor
+[[Nicelle Sauvage]] afirma haber aprendido técnicas para acercarse lo suficiente como para usar su [[Cromo\|cromo]] en [[Alomancia\|alomantes]] y derribar las armas de las manos de la gente.[1]

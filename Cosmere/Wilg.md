@@ -1,36 +1,36 @@
-
-
-|**Wilg**|
+---
+url: "https://es.coppermind.net/wiki/Wilg"
+---
+|**Wilg **||
 |-|-|
-|**Type**|Airship|
-|**Creators**|[[Southern Scadrian\|Southern Scadrians]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Aeronave|
+|**Creadores **|[[Scadriano del sur\|Scadrianos del sur]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*Waxillium must have Pushed, for the room shook, then rose into the air. They weren't in a room at all, but in a small boat that could detach from the main vessel.*”
-\-Marasi's thoughts as Wilg launched[1]
+>“*Waxillium debía de haber empujado, pues el cuarto experimentó otra sacudida y se elevó por los aires. No se encontraban en ninguna habitación, sino a bordo de un pequeño bote que podía separarse de la embarcación principal. *”
+>\- Pensamientos de Marasi mientras despegaba laWilg[1]
 
+La ***Wilg*** es una pequeña aeronave [[Scadriano del sur\|scadriana del sur]]. Es un ejemplo de una clase de naves conocidas como deslizadores[2] y sirve como bote de la aeronave [[Malwish]] de mayor tamaño llamada *[[Brunstell]]*.[1]
 
-***Wilg*** is a small [[Southern Scadrian\|Southern Scadrian]] airship. It is an example of a class of ships known as skimmers and serves as a tender of the larger [[Malwish\|Malwish]] airship *[[Brunstell\|Brunstell]]*.
+## Apariencia y funcionamiento
 
-## Appearance and Function
-*Wilg* is a small ship, approximately six feet wide and twice as long, with a flat bottom. It fits seamlessly into the hull of the *Brunstell* like a drawer in a dresser, and can be accessed through a trapdoor inside the larger ship. It can be deployed by pulling a lever that mechanically pushes it on a "shelf" out of the side of the *Brunstell'*s hull. It has a seating compartment, similar to an automobile, with a glass windshield and sides open to the air. Passengers sit in a few chairs that are bolted to the floor. Larger airships can hold skimmers from other vessels, although it is unclear if they fit neatly into different hulls.
+La *Wilg* es una nave pequeña, de aproximadamente un metro ochenta de ancho y el doble de largo, con un fondo plano. Encaja perfectamente en el casco del *Brunstell* como un cajón en un tocador, y se puede acceder a través de una trampilla dentro de la nave más grande. Puede desplegarse tirando de una palanca que lo empuja mecánicamente hacia una "plataforma" fuera del costado del casco de la *Brunstell*.[1][3] Tiene un compartimiento de asientos, similar a un automóvil, con un parabrisas de vidrio y lados abiertos al aire. Los pasajeros se sientan en unas sillas que están atornilladas al suelo.[1] Las aeronaves más grandes pueden albergar deslizadores de otras naves,[4] aunque no está claro si encajan perfectamente en diferentes cascos.
 
->“*What, you think Wilg flies on clouds and dreams?*”
-\-Allik's reaction to Marasi's ignorance of ettmetal[2]
+>“*¿Te pensabas que la Wilg volaba impulsada por nubes y sueños? *”
+>\- Reacción de Allik al desconocimiento de Marasi sobre el ettmetal[2]
 
+La nave es capaz de volar gracias al uso de la [[Alomancia]]. Un [[Lanzamonedas\|lanzamonedas]] sostiene unas asas que están ancladas al suelo y empuja hacia abajo sobre una placa de metal debajo de la nave para despegar. Adicionalmente, los pasajeros usan [[Feruquimia\|medallones scadrianos del sur]] que incluyen [[Hierro\|hierro]] para reducir su peso, como un [[Ferrin\|ferrin]] [[Hierro\|ajustador]].[1] Una vez en el aire, un gran ventilador alimentado por [[Ettmetal\|ettmetal]] se utiliza para mantener la nave en alto. El ettmetal se activa usando un [[Cubo básico\|cubo básico]] y es configurado para [[Acero\|empujar]] los ventiladores para hacerlos girar.[1][3] Alas de estilo pontón con ventiladores adicionales se despliegan en los costados de la nave para proporcionar impulso hacia adelante y dirección.[1] El piloto tiene un conjunto de palancas para controlar la velocidad de cada ventilador,[3] y los pasajeros pueden ajustar su peso con hierro feruquímico para controlar aún más la altitud del barco.[1] Es capaz de flotar estático en su lugar si es necesario.[5] El pequeño tamaño de la nave permite que sea empujada por el viento, lo que resulta en un viaje bastante accidentado, y el aterrizaje es particularmente difícil.[3][6]
 
-The ship is able to fly through the use of [[Allomancy\|Allomancy]]. A [[Coinshot\|Coinshot]] holds handles that are strapped to the floor and Pushes downwards on a metal plate underneath the ship to take off. Additionally, passengers use [[Unsealed metalminds\|Southern Scadrian medallions]] that include [[Iron\|iron]] to reduce their weight, like a [[Iron\|Skimmer]] [[Ferring\|Ferring]]. Once in the air, a large fan powered by [[Ettmetal\|ettmetal]] is used to keep the ship aloft. The ettmetal is activated using a [[Primer cube\|primer cube]] and is configured to [[Steel\|steelpush]] the fans to make them spin. Pontoon-style wings with additional fans drop into place on the sides of the ship to provide forward thrust and steering. The pilot has a set of levers to control the speed of each fan, and passengers can adjust their weight with Feruchemical iron to further control the ship's altitude. It is capable of hovering in place, if needed. The ship's small size allows it to be pushed around by wind, resulting in a fairly rough ride, and landing is particularly difficult.
-Skimmers move slower than a train, but knowledge of local wind conditions can help pilots take efficient routes. A ship like *Wilg* typically carries enough ettmetal to fly for a few days; a Coinshot could theoretically Push the ship's fans to power them, but this would require a constant supply of steel. The ship is only intended to hold six or fewer passengers, plus their supplies. Spare medallions are typically kept on board for emergencies, including those with the powers of [[Duralumin\|duralumin]], iron, and [[Brass\|brass]].
+Los deslizadores se mueven más lento que un tren, pero el conocimiento de las condiciones locales del viento puede ayudar a los pilotos a tomar rutas eficientes. Una nave como la *Wilg* normalmente lleva suficiente ettmetal para volar por unos días; un lanzamonedas podría teóricamente empujar los ventiladores de la nave para hacerlos funcionar, pero esto requeriría un suministro constante de acero.[2] La nave solo tiene capacidad para seis o menos pasajeros, además de sus suministros.[3] Por lo general, se mantienen medallones de repuesto a bordo para emergencias, incluyendo aquellos con los poderes de [[Duraluminio\|duraluminio]], hierro y [[Latón\|latón]].[1][7]
 
-## History
->“*I don't even speak my own [language] that well. But I’m trying. Seems like a good skill for a skimmer pilot to have, since it’s often my job to pilot Wilg and take people between ships or towers.*”
-\-Allik[2]
+## Historia
 
-In the Malwish homeland, *Wilg* was regularly piloted by [[Allik Neverfar\|Allik Neverfar]]. Its primary purpose was transporting people between larger ships and towers. Allik noted that airship crew members were expected to be more genteel than their seagoing counterparts.
-In 342 [[Catacendre\|PC]], *Wilg* was aboard the *Brunstell* during the Malwish mission to find the [[Sovereign's temple\|Sovereign's temple]] led by [[Jordis\|Jordis]]. It survived the crash of the *Brunstell* and remained in the ship in [[Dulsing\|Dulsing]]. Despite the [[Set\|Set's]] research of *Brunstell*, *Wilg* remained fully operational, and when [[Wax\|Wax]] and [[Wayne\|Wayne's]] team rescued [[Telsin\|Telsin]] and the imprisoned Allik, he led them to the hidden tender and the group was able to escape the area.
-During the initial journey on *Wilg*, Wax and [[Marasi\|Marasi]] asked Allik about the ship's technology; they learned about ettmetal and unsealed metalminds, both previously unknown outside of Southern Scadrial. Telsin surreptitiously watched Allik operate the ship to make sure she knew how it worked. Wax realized that [[Edwarn\|Edwarn]] would be heading for the temple, and Allik piloted *Wilg* into the mountains, eventually landing near the temple. The group hoped to quickly find the [[Bands of Mourning\|Bands of Mourning]] and then escape on *Wilg*, but Edwarn and the Set found the ship and moved it closer to the temple. Edwarn's team was able to launch the large [[Hunter\|Hunter]] airship that had been abandoned at the temple site years before; Telsin scrambled to find *Wilg* but she was shot by Wayne. Wax thought Jordis would want to take *Wilg* back to the *Brunstell*, but when he tried to find it, he discovered that Telsin had managed to survive the shooting and flee on the skimmer.
+>“*Ni siquiera domino el mío [idioma], pero me esfuerzo. Me parece una habilidad recomendable para cualquier piloto de deslizador, pues a menudo debo utilizar la Wilg para transportar personas de una nave a otra, o entre distintas torres*”
+>\- Allik[2]
 
+En la tierra natal de los Malwish, la *Wilg* era regularmente pilotada por [[Allik Nuncalejos]]. Su propósito principal era transportar personas entre barcos y torres más grandes. Allik señaló que se esperaba que los miembros de la tripulación de las aeronaves fuesen más refinados que sus homólogos en el mar.[2]
 
+En 342 [[Catacendro\|PC]], la *Wilg* estaba a bordo de la *Brunstell* durante la misión Malwish para encontrar el [[Templo del Soberano]] liderada por [[Jordis]]. Sobrevivió al accidente de la *Brunstell* y permaneció en la nave en [[Dulsing]]. A pesar de la investigación del [[El Grupo\|Grupo]] sobre la *Brunstell*, la *Wilg* se mantuvo plenamente operativa, y cuando el equipo de [[Wax]] y [[Wayne]] rescató a [[Telsin]] y el apresado Allik, los llevó al bote oculto y el grupo fue capaz de escapar de la zona.[1]
 
-https://coppermind.net/wiki/Wilg
+Durante el viaje inicial en la *Wilg*, Wax y [[Marasi]] le preguntaron a Allik sobre la tecnología de la nave; se enteraron de la existencia del ettmetal y las mentes de metal liberadas, ambos previamente desconocidos fuera de Scadrial del sur.[3][2] Telsin observó disimuladamente a Allik operar la nave para asegurarse de que aprender cómo funcionaba.[8] Wax se dio cuenta de que [[Edwarn]] se dirigiría hacia el templo, y Allik pilotó la *Wilg* hacia las montañas, aterrizando finalmente cerca del templo.[3][5] El grupo esperaba encontrar rápidamente los [[Brazales de Duelo]] y luego escapar en la *Wilg*,[9] pero Edwarn y el Grupo encontraron la nave y la acercaron al templo.[10][8] El equipo de Edwarn logró poner en marcha la gran aeronave [[Cazador]] que había sido abandonada en el sitio del templo años atrás; Telsin se apresuró a encontrar la *Wilg*, pero Wayne le disparó.[8] Wax pensó que Jordis querría llevar la *Wilg* de vuelta a la *Brunstell*, pero cuando intentó encontrarla, descubrió que Telsin había logrado sobrevivir al disparo y escapar en el deslizador.[4]

@@ -1,17 +1,15 @@
-|**Keseg**|
+---
+url: "https://es.coppermind.net/wiki/Keseg"
+---
+|**Keseg **||
 |-|-|
-|**Nationality**|[[JinDo\|JinDo]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Nacionalidad **|[[De JinDo\|de JinDo]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
->“*Keseg taught of unity. But what did he mean? Unity of mind, as my people assume? Unity of love, as your priests claim? Or is it the unity of obedience, as the Derethi believe? In the end, I am left to ponder how mankind managed to complicate such a simple concept.*”
-\-Shuden on Keshu's teachings[1]
+>“*Keseg predicaba la unidad. Pero ¿a qué se refería? ¿Unidad de mente, como asume mi pueblo? ¿Unidad de amor, como dicen vuestros sacerdotes? ¿O la unidad de la obediencia, como creen los derethi? En el fondo, me pregunto cómo ha conseguido la humanidad complicar un concepto tan sencillo. *”
+>\- Shuden sobre las enseñanzas de Keshu[1]
 
+**Keshu**, llamado **Keseg** por los [[Fjordell\|fjordell]], era un anciano filósofo de [[JinDo]] en [[Sel]]. Como gran maestro, recibió el honorífico **KeHwo**.[2]
 
-**Keshu**, called **Keseg** by the [[Fjordell\|Fjordell]], was an elderly philosopher from [[JinDo\|JinDo]] on [[Sel\|Sel]]. As a great teacher, he was given the honorific **KeHwo**.
-Keshu preached unity of all mankind, though the type of unity was unclear. It has been interpreted by various people to mean unity of mind, love, or obedience. While his teachings were revolutionary, combining traditional JinDo concepts with the idea of god and organized religion, he did not consider himself such. He only wished to clarify previous JinDo beliefs. His two disciples [[Korath\|Korath]] and [[Dereth\|Dereth]] collected his teachings in a book called the [[Do-Kando\|Do-Kando]]. The teachings within this book led to the creation of some of the most powerful Selish religions--[[Shu-Keseg\|Shu-Keseg]], [[Shu-Korath\|Shu-Korath]], and [[Shu-Dereth\|Shu-Dereth]].
-
-
-
-https://coppermind.net/wiki/Keseg
+Keshu predicaba la unidad de toda la humanidad, aunque el tipo de unidad no estaba claro. Varias personas lo han interpretado como unidad de mente, amor u obediencia.[1] Aunque sus enseñanzas eran revolucionarias, pues combinaban los conceptos tradicionales de JinDo con la idea de dios y la religión organizada, él no se consideraba tal. Sólo deseaba aclarar las creencias JinDo anteriores. Sus dos discípulos, [[Korath]] y [[Dereth]], recopilaron sus enseñanzas en un libro llamado [[Do-Kando]].Esto condujo a la creación de algunas de las religiones de Sel más poderosas: [[Shu-Keseg]], [[Shu-Korath]] y [[Shu-Dereth]].[2]

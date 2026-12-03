@@ -1,17 +1,18 @@
-|**Kelerand**|
+---
+url: "https://es.coppermind.net/wiki/Kelerand"
+---
+|**Kelerand **||
 |-|-|
-|**Profession**|[[Ardent\|Ardent]] and Swordmaster|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|[[Fervoroso]] y maestro espadachín|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Kelerand** is a [[House Kholin\|Kholin]] swordmaster [[Ardent\|ardent]] in [[Urithiru\|Urithiru]]. He is even better with the sword than [[Dalinar Kholin\|Dalinar Kholin]], besting the highprince in two duels out of three.
+**Kelerand** es un [[Fervoroso\|fervoroso]] y maestro espadachín de los [[Casa Kholin\|Kholin]] en [[Urithiru]]. Es incluso mejor con la espada que [[Dalinar Kholin]], superando al alto príncipe en dos de tres duelos.[1]
 
-## History
-In Urithiru, Kelerand was responsible to some degree for training Dalinar's troops and managing the barracks. Dalinar commended him on the setup of the training facilities and ordered him to expand the training quarters and keep the soldiers busy to prevent fights.
-Kelerand was present in a practice room in Urithiru once when Dalinar wanted to burn off excess energy before a meeting with the [[Iri\|Iriali]] queen. Like many of the other ardents, even the usually jovial swordmasters, Kelerand was made uncomfortable by Dalinar's recent marriage to [[Navani\|Navani]] and his heresy concerning the [[Almighty\|Almighty's]] death. When Dalinar asked to spar with him, he responded that he will do so if commanded, but would rather not.
+## Historia
 
+En Urithiru, Kelerand era responsable hasta cierto punto del entrenamiento de las tropas de Dalinar y de la gestión de los cuarteles. Dalinar lo elogió por el acondicionamiento de las instalaciones de entrenamiento y le ordenó que ampliase los cuarteles de entrenamiento y mantuviese ocupados a los soldados para evitar peleas.[1]
 
-
-https://coppermind.net/wiki/Kelerand
+Kelerand estaba presente en una sala de entrenamiento en Urithiru una vez que Dalinar quiso quemar el exceso de energía antes de una reunión con la reina [[Iri\|iriali]]. Como muchos de los otros fervorosos, incluso los habitualmente joviales espadachines, Kelerand se sintió incómodo por el reciente matrimonio de Dalinar con [[Navani]] y su herejía sobre la muerte del [[Todopoderoso]]. Cuando Dalinar le pidió que se enfrentase a él, respondió que lo haría si se lo ordenaban, pero que prefería no hacerlo.[1]

@@ -1,37 +1,29 @@
-|**Varlance**|
+---
+url: "https://es.coppermind.net/wiki/Varlance"
+---
+|**Varlance **||
 |-|-|
-||
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|![[attachments/200px-Varlance_and_Adawathwyn.jpg]]||
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Lost Metal\|The Lost Metal]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Varlance** is the governor of [[Elendel\|Elendel]] after [[Claude Aradel\|Claude Aradel]]. [[Adawathwyn\|Adawathwyn]] served as his vice governor for a while, but Varlance fired her following the events of the [[Set\|Set's]] attack on Elendel.
+**Varlance** es el gobernador de [[Elendel]] tras [[Claude Aradel]].[1] [[Adawathwyn]] sirvió como su vicegobernadora por un tiempo, pero Varlance la despidió tras los eventos del ataque del [[El Grupo\|Grupo]] a Elendel.[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+El gobernador Varlance es un militar que viste un pañuelo al cuello y se aplica regularmente polvo blanco en la cara, dando un aspecto fantasmagórico, como era la moda en el año 348 [[Catacendro\|PC]][1]*[expandir]*. Algunos lo describen como un individuo altivo que a menudo está preocupado con sus medallas de guerra y es visto por algunos como una presa fácil.[3] También tiene una visión estereotipada de los alguaciles como gente brusca.[4] Durante partes de su mandato como gobernador de Elendel, se apoya fuertemente en su vicegobernadora [[Adawathwyn]], y en otros. Inicialmente parece estar un poco desinformado de lo que los comités o su propia autoridad son capaces de hacer.[3] Sin embargo, pronto se vuelve bastante contundente con la delegación de tareas y responsabilidades a aquellos que considera capaces, como se ve cuando despide a [[Adawathwyn]] del cargo de vicegobernadora, y hace a [[Steris]] responsable de preparativos para desastres de la ciudad.[2]
 
-2. [[#Early Life]] 
-2. [[#As Governor of Elendel]] 
+## Historia
 
+### Juventud
 
-3 Notes. [[#Notes]] 
+Antes de su mandato como gobernador de Elendel, Varlance era un militar. Fue galardonado con varias medallas por su servicio, aunque no era ampliamente conocido el motivo por qué las medallas fueron otorgadas, o cómo las obtuvo.[1]
 
+### Como gobernador de Elendel
 
-## Appearance and Personality
-Govenor Varlance is a military man who wears a cravat and regularly applies ghostly white powder to his face, as is the fashion as of the year 348 [[Catacendre\|PC]]. He comes across to some as a haughty individual who often is preoccupied with his war medals and is viewed by some as being a pushover. He also has a stereotypical view of constables as gruff people. For parts of his term as Govenor of Elendel, he leans heavily on his Vice Govenor [[Adawathwyn\|Adawathwyn]], and others. He initially appears to be somewhat uninformed of what the committees and his own authority are capable of. However; he soon becomes quite decisive in delegating tasks and responsibilities to those who are capable, as shown when he fires [[Adawathwyn\|Adawathwyn]] from the position of Vice Governor, and makes [[Steris\|Steris]] the city's Disaster Preparation Officer.
-
-## History
-### Early Life
-Prior to his term as Governor of Elendel, Varlance was a military man. He was awarded several medals for his service, though it was not widely known what the medals were awarded for, or how he got them.
-
-### As Governor of Elendel
-During his term as Governor, Varlance spent the majority of his time focusing on publicity, park re-dedications and sitting in on Senate meetings. He was comfortable allowing [[Adawathwyn\|Adawathwyn]] be the primary voice of his office. However, as [[Elendel\|Elendel]] is threatened by the [[Set\|Set]] with a bomb from [[Bilming\|Bilming]], he begins to take advice from [[Steris\|Steris]] on how to effectively evacuate the city and grants her the authority needed to keep the city safe from the impending explosion and tsunami. Varlance repeatedly asked constable-general [[Reddi\|Reddi]] for evidence that the Outer Cities were smuggling weapons. After the attack on Elendel is resolved and rebuilding begins, Varlance fires Adawathwyn, and subsequently hires Steris as Elendels Disaster Preparation Officer.
-
-
-
-https://coppermind.net/wiki/Varlance
+Durante su mandato como gobernador, Varlance pasó la mayor parte de su tiempo centrándose en la publicidad, dejando de lado nuevas tareas y sentándose en las reuniones del Senado. Se sentía cómodo dejando a [[Adawathwyn]] ser la voz principal de su mandato. Sin embargo, mientras [[Elendel]] se ve amenazada por [[El Grupo\|el Grupo]] con una bomba desde [[Bilming]], comienza a dejarse aconsejar por [[Steris]] sobre cómo evacuar eficazmente la ciudad[5] y le otorga la autoridad necesaria para mantener la ciudad a salvo de la inminente explosión y tsunami.[6]. Varlance pidió en repetidas ocasiones al alguacil general [[Reddi]] pruebas de que las Ciudades Exteriores realizaban contrabando de armas.[4] Después de que el ataque a Elendel se resolviese y comenzase la reconstrucción, Varlance despide a Adawathwyn, y posteriormente contrata a Steris como responsable de preparativos para desastres de Elendel.[2]

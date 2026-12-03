@@ -1,24 +1,25 @@
-|**Ahan**|
+---
+url: "https://es.coppermind.net/wiki/Ahan"
+---
+|**Ahan **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Seaden\|Seaden]]|
-|**Children**|[[Torena\|Torena]]|
-|**Titles**|Count|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Familia **||
+|**Cónyuge **|[[Seaden]]|
+|**Hijos **|[[Torena]]|
+|**Títulos **|Conde|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (book)\|Elantris]]*|
 
-Count **Ahan** is an [[Arelene\|Arelene]] merchant from [[Sel\|Sel]]. He has a daughter, [[Torena\|Torena]], who is courted by [[Shuden\|Shuden]].
+El conde **Ahan** es un mercader [[Arelon\|areleno]] del planeta [[Sel]].[1] Tiene una hija, [[Torena]], a quien corteja [[Shuden]].[2]
 
-## Appearance and Personality
-Ahan is very fat and has an air of arrogance about him, not seeming to take much seriously. He is impetuous to a fault, often speaking and acting without thinking. It seems that Ahan never quite understands the gravity of his situation until his actions lead to [[Roial\|Roial's]] death. After this, Ahan falls into a deep depression born from self-loathing.
+## Apariencia y personalidad
 
-## History
-Following the [[Reod\|Reod]], Ahan rose to prominence in [[Iadon\|Iadon's]] income-based meritocracy, gaining the title of count. Where his fortune fell within the Arelon system is unknown, but was no higher than fourth. He shared a friendly rivalry with Duke [[Roial\|Roial]] and was constantly trying to either outdo or oppose him. In fact, Ahan joined [[Raoden\|Raoden's]] group thinking he was opposing Roial and was shocked to see that Roial was also a member. After Raoden was taken by the [[Shaod\|Shaod]], Ahan, along with Roial, [[Eondel\|Eondel]] and [[Shuden\|Shuden]], was part of [[Sarene\|Sarene's]] opposition to [[Iadon\|Iadon's]] rule and resistance to [[Hrathen\|Hrathen's]] efforts to convert Arelon.
-Shortly after [[Telrii\|Telrii]] seized control of Arelon in the wake of Iadon's death, Ahan betrayed the group of resisters in an effort to finally best his long-time rival. Ahan initially gloated at his former allies, revealing that he had tried to sell them out to Iadon several times before, but then things took a turn for the unexpected when Telrii had Roial executed for treason. Ahan screamed in horror, as Telrii had promised to only imprison the conspirators, but Telrii only laughed when Ahan protested, ordering his guards to kill the others. The group was saved by Raoden, but even he could not save Roial. Roial's death left Ahan struck with guilt and grief from which he never recovered. He lost much of his weight and thereafter only spoke in a dazed, sickly voice.
+Ahan es un hombre con bastante sobrepeso y actitud arrogante, que no parece tomarse nada con seriedad.[1][3] Es impetuoso en exceso,[3] a menudo hablando y actuando antes de pensar.[4] Parece que Ahan nunca fue consciente de la gravedad de su forma de ser hasta que sus actos propiciaron la muerte de [[Roial]].[3] Tras ese hecho, Ahan cayó en una profunda depresión nacida del autodesprecio.[5]
 
+## Historia
 
+Tras el [[Reod]], Ahan ganó notoriedad en la meritocracia basada en las ganancias impuesta por [[Iadon]], obteniendo el título de conde. No sabemos qué puesto ocupaba su fortuna dentro del sistema establecido en Arelon, pero si que no podía ocupar un lugar por encima del cuarto puesto entre los más ricos.[6] Mantuvo una amistosa rivalidad con el duque [[Roial]] e intentaba, de manera constante, superarlo u oponerse a él. De hecho, Ahan se unió al bando de [[Raoden]] pensando que así se oponía a Roial y se sorprendió al ver que este era también un miembro.[1][4] Después de que la [[Shaod]] tomase a Raoden, Ahan, junto a Roial, [[Eondel]] y [[Shuden]], formó parte de la oposición encabezada por [[Sarene]] al gobierno de [[Iadon]] y su resistencia ante los esfuerzos de [[Hrathen]] para convertir Arelon.[7][8]
 
-https://coppermind.net/wiki/Ahan
+Poco tiempo después de que [[Telrii]] se hiciese con el control de Arelon tras la muerte de Iadon, Ahan traicionó al grupo de opositores en un intento de superar por fin a su largo tiempo rival. Al principio Ahan se regodeó frente a sus antiguos aliados, revelando que había intentado delatarlos varias veces ante Iadon, pero entonces la situación tomó un giro inesperado cuando Telrii mandó ejecutar a Roial por traición. Ahan gritó horrorizado, ya que Telrii había prometido que solo encarcelaría a los integrantes de la conspiración, pero Telrii simplemente se echó a reír ante las protestas de Ahan mientras ordenaba a sus guardias que matasen a los demás. Raoden llegó entonces y salvó al grupo, pero incluso siendo él no pudo hacer nada para salvar a Roial.[3] La muerte de este dejó a Ahan devastado por la culpa y la pena, de las que nunca se recuperaría. Perdió mucho peso y a partir de ese momento cuando hablaba lo hacía con una voz enfermiza y aturdida.[9]

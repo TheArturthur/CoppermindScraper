@@ -1,45 +1,43 @@
-|**Alalhawithador**|
+---
+url: "https://es.coppermind.net/wiki/Alalhawithador"
+---
+|**Alalhawithador **||
 |-|-|
-|**Titles**|Third|
-|**Species**|[[Sleepless\|Sleepless]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\| Dawnshard]]*|
+|**Títulos **|Tercero|
+|**Especie **|[[Insomne]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Esquirla del Amanecer (novella)\|Esquirla del Amanecer]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*This is a mess. It should not have gone this far.*”
-\-Alalhawithador[1]
+>“*Esto es un desastre. No debería haber llegado tan lejos. *”
+>\- Alalhawithador[1]
 
+**Alalhawithador** es un enjambre [[Insomne]] que vive en [[Roshar]].[1]
 
-**Alalhawithador** is a [[Sleepless\|Sleepless]] swarm living on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Contents
+El aspecto de Alalhawithador es desconocido, pero probablemente pueda tomar diferentes formas debido a su filo. Se comunico con otros Insomnes a través de un zumbido bajo y furioso. Es agresivo, y está deseoso de precipitarse a la solución más violenta; [[Nikli]] lo considera el más volatil de los enjambre rosharianos. No obstante, Alalhawithador aprecia la afición de Nikli por los humanos, aunque esto se debe sobre todo a que cree que así Nikli se mezclará mucho mejor entre ellos. Cuando se enfrenta al fracaso, Alalhawithador es ácido y acusador.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Abilities and Attributes. [[#Abilities and Attributes]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+>“*Deberíamos ser más quienes dedicáramos tiempo a estudiar a los humanos, para volvernos como ellos. *”
+>\- Alalhawithador[1]
 
-## Appearance and Personality
-Alalhawithador's appearance is unknown, but it can presumably take on various forms due to its Sleepless physiology. It communicates with the other Sleepless in a low, angry buzz. It is aggressive, and eager to rush to the most violent solution; [[Nikli\|Nikli]] considers it to be the most volatile of all Rosharan swarms. Nonetheless, Alalhawithador appreciates Nikli's fondness for humans, although this is mostly because it believes this will let Nikli blend in among them much better. When faced with failure, Alalhawithador is acerbic and accusatory.
+Alalhawithador es un Insomne, una mente colmena de pequeñas criaturas llamadas "hordinos" a los que se puede criar con distintos propósitos.[2] Como sus funciones cognitivas se distribuyen en múltiples hordinos, se vuelven inmortales.[3]
 
-## Abilities and Attributes
->“*More of us should spend time studying humans, to become like them.*”
-\-Alalhawithador[1]
+Los enjambres más jóvenes comienzan su vida con hordinos que ya cuentan con las mejoras genéticas añadidas por sus predecesores; Alalhawithador por lo tanto es relativamente malo imitando a humanos comparado con los enjambre jóvenes como Nikli. Sin embargo, confía en sus habilidades de combate y se cree capaz de matar a toda una tripulación de humanos, incluyendo a dos [[Caballeros Radiantes]].[1]
 
+## Historia
 
-Alalhawithador is a Sleepless, a hive mind of small creatures known as "hordelings" that it can breed to fulfill specific purposes. As its cognitive functions are spread across multiple hordelings, this makes it effectively immortal.
-New Sleepless swarms start life with the genetic enhancements added by their predecessors; Alalhawithador is therefore relatively unskilled at imitating humans compared to a younger swarm like Nikli. However, it's confident in its combat skills, and believes itself capable of killing a whole crew of humans, including two [[Knights Radiant\|Knights Radiant]].
+Alalhawithador fue el tercer Insomne en [[Insomne\|Separarse]] de [[Yelamaiszin]], el primer enjambre que se estableció en Roshar. Alalhawithador es casi tan viejo como Yelmaiszin; probablemente tenga más de cuatro mil años o incluso más.[1][2] Durante los milenios, fue uno de los enjambres que permanecieron leales a Yelamaiszin y ayudó a proteger [[Akinah]] y esconder la [[Esquirla del Amanecer]] después de la [[Expedición a Akinah\|expedición a Akinah]]. Los enjambre mayores como Alalhawithador tienen un conocimiento excepcional pero soportan la carga de muchos recuerdos difíciles.[1]
 
-## History
-Alalhawithador was the third Sleepless to [[/wiki/Sleepless#Reproduction]] from [[Yelamaiszin\|Yelamaiszin]], the first swarm to settle on Roshar. Alalhawithador is almost as old as Yelmaiszin; it is likely more than four thousand years old, and possibly much older. Over the millennia, it was one of the swarms that remained loyal to Yelamaiszin and helped protect [[Akinah\|Akinah]] and its hidden [[Dawnshard\|Dawnshard]] after the [[Scouring of Aimia\|Scouring of Aimia]]. Older swarms like Alalhawithador are exceptionally knowledgeable, but bear the burden of many difficult memories.
-When the *[[Wandersail (1174 ship)\|Wandersail]]* [[Expedition to Akinah\|sailed for Akinah]], Alalhawithador went along with Nikli's initial plan to simply warn the humans off with manufactured omens. However, after Nikli's first and second attempts failed, it lost patience and began to push for killing all humans on board. When the swarms got sidetracked into discussing humans at large, Alalhawithador pulled them back on track, and pointed out that *[[First Dreams\|First Dreams]]*, the ship whose recovery prompted the expedition, was likely deliberately placed so that someone would find it (presumably by [[Arclomedarian\|Arclomedarian]]).
-Alalhawithador's plans for the crew of the *Wandersail* involved letting them attempt to breach the storm surrounding Akinah; if they managed to survive and land on the beach, it believed the Sleepless could easily kill them all. Other Sleepless agreed with this plan, but Nikli was eventually given one more try to dissuade the crew.
-As a loyal follower of Yelamaiszin, Alalhawithador presumably honored the treaty that was reached with [[Rysn\|Rysn]] and [[Cord\|Cord]] after the discovery of Akinah's secrets.
-Sometime before the final ten days, Alalhawithador had come to respect Rysn.
+Cuando el *[[Vela Errante (barco año 1174)\|Vela Errante]]* [[Expedición a Akinah\|navegó a Akinah]], Alalhawithador estuvo de acuerdo con el plan inicial de Nikli de simplemente advertir a los humanos con presagios fabricados. Sin embargo, después de que fracasaran el primer y segundo intento de Nikli, perdió la paciencia y comenzó a presionar para matar a todos los humanos a bordo. Cuando los enjambres se desviaron para hablar sobre los humanos en general, Alalhawithador los volvió a encaminar y señaló que el *[[Primeros Sueños]]*, el barco cuya recuperación motivó la expedición, probablemente fue colocado deliberadamente para que alguien pudiera encontrarlo (presumiblemente por [[Arclomedarian]]).[1]
 
+Los planes de Alalhawithador para la tripulación del *Vela Errante* implicó dejarles intentar romper la tormenta que rodeaba a Akinah. Si lograban sobrevivir y aterrizar en la playa, creía que los insomnes podrían matarlos a todos fácilmente. Otros Insomnes estuvieron de acuerdo con este plan, pero finalmente Nikli tuvo un intento más para disuadir a la tripulación.[1]
 
+Como fiel seguidor de Yelamaiszin, Alalhawithador presumiblemente respetó el tratado que se alcanzó con [[Rysn]] y [[Cuerda]] después del descubrimiento de los secretos de Akinah.[4]
 
-https://coppermind.net/wiki/Alalhawithador
+En algún momento antes de los últimos diez días, Alalhawithador había llegado a respetar a Rysn.[5]

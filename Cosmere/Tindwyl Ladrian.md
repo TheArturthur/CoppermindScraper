@@ -1,20 +1,19 @@
-|**Tindwyl Ladrian**|
+---
+url: "https://es.coppermind.net/wiki/Tindwyl_Ladrian"
+---
+|**Tindwyl Ladrian **||
 |-|-|
-|**[[House Ladrian\|House Ladrian]]**|
-|**Parents**|[[Steris\|Steris]], [[Waxillium\|Waxillium]]|
-|**Siblings**|[[Maxillium\|Maxillium]]|
-|**Relatives**|[[Marasi\|Marasi]], [[Edwarn\|Edwarn]], [[Telsin\|Telsin]], [[Hinston\|Hinston]], [[Armal\|Armal]]|
-|**Ancestors**|[[Ashweather\|Ashweather]], [[Allrianne's mother\|Allrianne's mother]], [[Edgard Ladrian\|Edgard]], [[Allrianne\|Allrianne]], [[Jackstom Harms\|Jackstom]], [[Vwafendal\|Vwafendal]], [[Spook\|Spook]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**[[Casa Ladrian]] **||
+|**Padres **|[[Steris]] y [[Waxillium]]|
+|**Hermanos **|[[Maxillium]]|
+|**Parientes **|[[Marasi Colms\|Marasi]], [[Edwarn Ladrian\|Edwarn]], [[Telsin Ladrian\|Telsin]], [[Hinston]], [[Armal]]|
+|**Ancestros **|[[Ashweather]], [[Madre de Allrianne\|madre de Allrianne]], [[Edgard Ladrian\|Edgard]], [[Allrianne]], [[Jackstom Harms\|Jackstom]], [[Vwafendal]], [[Fantasma]][1]|
+|**Residencia **|[[Elendel]]|
+|**Etnia **|[[De Terris\|de Terris]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-For the [[Keeper\|Keeper]] from the [[Final Empire\|Final Empire]], see [[Tindwyl\|Tindwyl]].
-**Tindwyl Ladrian** is a young girl on [[Scadrial\|Scadrial]]. She is the second child of [[Steris Harms\|Steris Harms]] and [[Waxillium Ladrian\|Waxillium Ladrian]], and is a couple of years younger than her brother [[Maxillium\|Maxillium]]. Her given name was likely suggested by her mother due to her preference for traditional names. She shares the name of [[Tindwyl\|a prominent Keeper]] who heroically sacrificed her life defending [[Luthadel\|Luthadel]] shortly before the [[Catacendre\|Catacendre]].
-In 348 [[Catacendre\|PC]], the children stayed at [[Jackstom Harms\|their grandfather's]] estate with their governess [[Kath\|Kath]] while Wax tried to prevent a bombing and Steris prepared [[Elendel\|Elendel]] for potential disaster.
+**Tindwyl Ladrian** es una joven de [[Scadrial]]. Es la segunda hija de [[Steris Harms]] y [[Waxillium Ladrian]], y es un par de años menor que su hermano [[Maxillium]].[2] Es probable que su madre sugiriera ese nombre debido a su preferencia por los nombres tradicionales.[2] Comparte el nombre con [[Tindwyl\|una destacada guardadora]] que sacrificó heroicamente su vida defendiendo [[Luthadel]] poco antes del [[Catacendro]].[3]
 
-
-
-https://coppermind.net/wiki/Tindwyl_Ladrian
+En 348 [[Catacendro\|PC]], los niños se quedaron en la finca de [[Jackstom Harms\|su abuelo]] con su institutriz [[Kath]] mientras Wax intentaba evitar la explosión de una bomba y Steris preparaba a [[Elendel]] para un posible desastre.[4]

@@ -1,19 +1,19 @@
-|**Dorgo**|
+---
+url: "https://es.coppermind.net/wiki/Dorgo"
+---
+|**Dorgo **||
 |-|-|
-|**Profession**|Groundcrew|
-|**Residence**|[[Alta Base\|Alta Base]]|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Personal de tierra|
+|**Residencia **|[[Base Alta]]|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Escuadrón]]*|
 
->“*“Listen, Spin, you don’t have a shield. Do you understand? The system was burned out completely, and we ripped it free. You are totally exposed. Other than the shield, your acclivity ring is going to be your biggest worry. It’s on the fritz, and I can’t say if it will cut out or not. Control sphere also got a write-up in our assessment. Eject still works.”*”
-\-Dorgo cautioning Spensa of the functions of Skyward Five before she took off in the Second Battle of Alta.[1]
+>“*Escucha, Peonza. No tienes escudo. ¿Lo entiendes? El sistema estaba fundido del todo, así que se lo sacamos. Volarás expuesta por completo. Aparte del escudo, el anillo de pendiente será lo que más problemas puede darte. Está muy cascado, y no sé si te fallará o no. La esfera de control también la teníamos apuntada para arreglarla. La eyección aún funciona. *”
+>\- Dorgo advirtiendo a Spensa de las funciones de Cielo Cinco antes de que despegara en la Segunda Batalla de Alta.[1]
 
+**Dorgo** es un miembro de la tripulación de tierra de la [[Base Alta]].[2][1][3] Es una persona amable[1] y buen conocedor del funcionamiento de las naves de la FDD.[2]
 
-**Dorgo** is a member of the groundcrew at [[Alta Base\|Alta Base]]. He is a kind person and well knowledgeable about the workings of the [[DDF\|DDF's]] aircrafts.
-He is familiar with the pilots of Alta Base, knowing [[Spensa\|Spensa]] by sight, and knowing detail about Callsign: [[Vigor\|Vigor's]] history in the DDF. He often works with [[Skyward Flight\|Skyward Flight]], and with Spensa's [[Poco\|Poco]] in particular. He's part of the team responsible for dismantling Skyward Five, [[Arturo\|Arturo's]] ship, after it was severely damaged.
-Dorgo has some level of authority, giving the go ahead to allow Spensa to take off in Arturo's damaged ship during the [[Second Battle of Alta\|Second Battle of Alta]], despite no official orders from [[Ironsides\|Ironsides]]. Before she takes off, Dorgo hands Spensa the helmet with her callsign, indicating that someone in the ground crew had taken the time to find her specific helmet, despite the fact that she had been dismissed from the DDF.
+Está familiarizado con los pilotos de la Base Alta, conoce a [[Spensa]] de vista, y sabe detalles sobre la historia del identificador: [[Vigor]] en la FDD.[2] Trabaja a menudo con el [[Escuadrón Cielo]], y con el [[Poco]] de Spensa en particular.[1] Forma parte del equipo responsable del desmantelamiento de Escuadrón Cinco, la nave de [[Arturo]], tras sufrir graves daños.[1]
 
-
-
-https://coppermind.net/wiki/Dorgo
+Dorgo tiene cierto grado de autoridad y da el visto bueno para que Spensa despegue en la nave dañada de Arturo durante la [[Segunda Batalla de Alta]], a pesar de que no hay órdenes oficiales de [[Férrea]]. Antes de despegar, Dorgo le entrega a Spensa el casco con su identificador, lo que indica que alguien del equipo de tierra se había tomado la molestia de encontrar su casco específico, a pesar de que había sido despedida de la FDD.[1]

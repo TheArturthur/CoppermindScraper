@@ -1,12 +1,12 @@
-|**Flangria**|
+---
+url: "https://es.coppermind.net/wiki/Flangria"
+---
+|**Flangria **||
 |-|-|
-|**Type**|Soulcast food|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Comida moldeada|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Flangria** is a type of meat found on [[Roshar\|Roshar]].
-Flangria is produced via [[Soulcasting\|Soulcasting]], which makes it far cheaper than other kinds of meat, although some disdain flangria due to its origin. It is unknown if an animal exists which produces meat called flangria, or if Soulcasting meat always produces flangria. It is often used to cheaply feed large quantities of people, such as bridgemen. It is fried and used in the meatballs for [[Chouta\|chouta]], an inexpensive [[Herdazian\|Herdazian]] food.
+La **flangria** es un tipo de carne que se encuentra en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Flangria
+La flangria se produce con [[Moldear almas\|moldeado de almas]], lo que la hace mucho más barata que otros tipos de carne, aunque algunos desdeñan la flangria debido a su origen.[1] A menudo se utiliza para alimentar a bajo costo grandes cantidades de personas, como a los hombres del puente. Se fríe y se usa en las albóndigas de [[Chouta\|chouta]], una comida [[Herdaziano\|herdaziana]] barata.

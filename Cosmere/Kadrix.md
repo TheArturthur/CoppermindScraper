@@ -1,13 +1,13 @@
-|**Kadrix**|
+---
+url: "https://es.coppermind.net/wiki/Kadrix"
+---
+|**Kadrix **||
 |-|-|
-|**Type**|Island|
-|**Region**|[[Reshi Isles\|The Reshi Isles]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Isla|
+|**Región **|[[Islas Reshi\|Las islas Reshi]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Kadrix** is the largest [[Reshi\|Reshi]] island on [[Roshar\|Roshar]]. It is situated on the equator.
-The inhabitants of Kadrix ride [[Greatshell\|greatshells]].
+**Kadrix** es la isla [[Reshi]] más grande de [[Roshar]].[1] Se encuentra en el ecuador.[2][3][1]
 
-
-
-https://coppermind.net/wiki/Kadrix
+Los habitantes de Kadrix montan [[Grancaparazón\|grancaparazones]].[4]

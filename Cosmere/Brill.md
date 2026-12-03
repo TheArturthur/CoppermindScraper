@@ -1,18 +1,14 @@
-|**Brill**|
+---
+url: "https://es.coppermind.net/wiki/Brill"
+---
+|**Brill **||
 |-|-|
-|**Profession**|Construction worker|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Oficio **|Obrero|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-For the [[Skaa\|skaa]] who was also referred to as Brill, see [[Bilg\|Bilg]].
->“*[[Elors Durnsed\|Mr. Durnsed]] should bloody well keep his head clear of these parts if he knows what's what.*”
-\-Brill, addressing a reporter for The Elendel Daily.[1]
+>“*El [[Elors Durnsed\|señor Durnsed]] debería mantenerse lejos de aquí si sabe lo que le conviene. *”
+>\- Brill, respondiendo a un reportero del Diario de Elendel.[1]
 
-
-**Brill** is a construction worker in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]]. He works as a line riveter and is a member of the [[United Tradeworkers Union\|United Tradeworkers Union]]. When he learned of [[Elors Durnsed\|Elors Durnsed's]] apparent abandonment of his duties as union chief, he and many of his colleagues became extremely angry, nearly to the point of violence.
-
-
-
-https://coppermind.net/wiki/Brill
+**Brill** es un obrero en [[Elendel]], [[Scadrial]]. Trabaja como remachador y es miembro del [[Sindicato de Comerciantes Unidos]]. Cuando se enteró del supuesto abandono de [[Elors Durnsed]] como jefe del sindicato, él y muchos de sus compañeros se enfurecieron, llegando casi a la violencia.[1]

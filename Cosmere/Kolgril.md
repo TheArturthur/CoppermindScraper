@@ -1,14 +1,15 @@
-|**Kolgril**|
+---
+url: "https://es.coppermind.net/wiki/Kolgril"
+---
+|**Kolgril **||
 |-|-|
-|**Type**|Fish|
-|**Native to**|[[Purelake\|Purelake]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Pescado|
+|**Nativo de **|[[Lagopuro]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-The **kolgril** is a fish native to the [[Purelake\|Purelake]].
-The locals of the Purelake believe that the kolgril is very lucky. It is said to cure aching joints for a month after being eaten, and some also report that it allows you to read the shapes of the clouds to determine when friends are going to visit. It is likely that these rumors are true, to an extent, as many of the fish in the Purelake have formed symbiotic bonds with [[Spren\|spren]], making them [[Investiture\|Invested]] in some way--not unlike [[Ryshadium\|Ryshadium]] or [[Aviar\|Aviar]].
-[[Ishikk\|Ishikk]] caught a kolgril one morning and offered it as a gift to [[Maib\|Maib]], who had a particular liking for the fish due to aches in her fingers, in order to put her in his debt and avoid her ongoing attempts to bait him into marriage.
+El **kolgril** es un pez originario del [[Lagopuro]].[1]
 
+Los habitantes de Lagopuro creen que el kolgril da mucha suerte. Se dice que cura los dolores articulares durante un mes después de ser ingerido y también hay quien afirma que permite leer las formas de las nubes para determinar cuándo van a visitarnos los amigos.[1] Es probable que estos rumores sean ciertos, hasta cierto punto, ya que muchos de los peces del Lagopuro han formado vínculos simbióticos con [[Spren\|spren]][2], haciendo que estén [[Investidura\|Investidos]] de alguna manera; no como un [[Ryshadio\|ryshadio]][3] o un [[Aviar\|aviar]].[4]
 
-
-https://coppermind.net/wiki/Kolgril
+Una mañana, [[Ishikk]] pescó un kolgril y se lo ofreció como regalo a [[Maib]], que tenía especial predilección por el pescado debido a los dolores en los dedos, con el fin de ponerla en deuda con él y evitar sus continuos intentos de engatusarle para casarse.[1]

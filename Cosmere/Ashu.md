@@ -1,35 +1,32 @@
-|**Ashu**|
+---
+url: "https://es.coppermind.net/wiki/Ashu"
+---
+|**Ashu **||
 |-|-|
-|**Residence**|[[T'Telir\|T'Telir]]|
-|**Nationality**|[[Idrian\|Idrian]]|
-|**Homeworld**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Warbreaker\|Warbreaker]]*|
+|**Residencia **|[[T'Telir]]|
+|**Nacionalidad **|[[De Idris\|de Idris]]|
+|**Mundo natal **|[[Nalthis]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El aliento de los dioses]]*|
 
-**Ashu** is an [[Idris\|Idrian]] slumlord in [[Hallandren\|Hallandren]] on [[Nalthis\|Nalthis]].
+**Ashu** es un señor de los suburbios [[Idris\|idriano]] en [[Hallandren]] en [[Nalthis]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Viste ropas finas con colores ricos y brillantes, como es común en [[T'Telir]]. Sin embargo, lleva el pelo largo, en contra del típico estilo de clase alta de Hallandren.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-He wears fine clothing with rich, bright colors as is common in [[T'Telir\|T'Telir]]. However, he has long hair, counter to typical Hallandren high-class style.
+Ashu posee como mínimo cincuenta [[Aliento biocromático\|alientos biocromáticos]], ya que [[Vivenna]] señala que tiene, al menos, la Primera [[Elevación]].[1][2]. Esto alarga su vida y le otorga la habilidad de [[Elevación\|reconocimiento del aura]].[1]
 
-## Attributes and Abilities
-Ashu possesses a minimum of fifty [[BioChromatic Breath\|BioChromatic Breaths]], as [[Vivenna\|Vivenna]] notes that he is of at least the First [[Heightening\|Heightening]]. This extends his lifespan and gives him the ability of [[/wiki/Heightening#First Heightening]].
-He is among the most influential slumlords among the Idrian expatriates in [[T'Telir\|T'Telir]]. His position as a slumlord presumably makes him wealthy, and he is able to afford fine clothing and bodyguards.
-He is known to run an illegal Idrian boxing ring.
+Es uno de los señores de los barrios bajos más influyentes entre los idrianos expatriados en [[T'Telir]].[3] Su posición como señor de los suburbios presumiblemente le hace rico, y es capaz de permitirse ropa de lujo y guardaespaldas.[1]
 
-## History
-[[Denth\|Denth]] set up a hard-to-get meeting between [[Vivenna\|Vivenna]] and three powerful Idrian slumlords, including Ashu, to discuss the prospect of war between Hallandren and Idris. Ashu disagreed with Vivenna about a war being inevitable. If a war did occur, Ashu seemed to be solely interested in how he would personally benefit. Vivenna felt bitter disappointment at the self-serving attitudes of the slumlords, and stood to leave; Ashu remarked that the meeting was a waste of time. Ashu and the other slumlords fled when [[Lifeless\|Lifeless]] sent by the city watch attacked the meeting; one of the slumlords was captured and later freed, although it is not clear which one.
+Se sabe que dirige un ring de boxeo idriano ilegal.[1]
 
-## Trivia
-Brandon cites the slumlord scene as an instance where there are distinct characters that each have their own perspectives, but the differences between them are not significant to the plot. When this occurs, he tries to provide adequate detail for readers to imagine the scene, but not so much that it bogs down the action.
+## Historia
 
+[[Denth]] organizó una reunión difícil de conseguir entre [[Vivenna]] y tres poderosos señores de los suburbios idrianos, incluido Ashu, para discutir la posibilidad de una guerra entre Hallandren e Idris. Ashu no estaba de acuerdo con Vivenna en que una guerra fuera inevitable. Si se producía una guerra, Ashu parecía estar interesado únicamente en cómo se beneficiaría personalmente. Vivenna sintió una amarga decepción ante las actitudes egoístas de los señores de los barrios bajos y se levantó para marcharse; Ashu comentó que la reunión había sido una pérdida de tiempo.[1] Ashu y los demás señores huyeron cuando [[Sinvida\|sinvidas]] enviados por la guardia de la ciudad atacaron la reunión; uno de los señores fue capturado y más tarde liberado, aunque no está claro cuál.
 
-https://coppermind.net/wiki/Ashu
+## Curiosidades
+
+- Brandon cita la escena del señor de los suburbios como un ejemplo en el que hay personajes distintos que tienen cada uno su propia perspectiva, pero las diferencias entre ellos no son significativas para la trama. Cuando esto ocurre, intenta ofrecer detalles adecuados para que los lectores imaginen la escena, pero no tantos como para entorpecer la acción.[3]

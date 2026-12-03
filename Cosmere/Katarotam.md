@@ -1,12 +1,11 @@
-|**Katarotam**|
+---
+url: "https://es.coppermind.net/wiki/Katarotam"
+---
+|**Katarotam **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Katarotam** is a [[Lighteyes\|lighteyes]] on [[Roshar\|Roshar]].
-Katarotam has owned several slaves, including [[Kaladin\|Kaladin]], and sometimes beat them. During Kaladin's time as a slave in [[Alethkar\|Alethkar]], he killed some of Kaladin's friends and cheated Kaladin out of food and clothing, reinforcing Kaladin's belief that the lighteyes are "corrupt to the core."
+**Katarotam** es un [[Ojos claros\|ojos claros]] en [[Roshar]].
 
-
-
-https://coppermind.net/wiki/Katarotam
+Katarotam ha sido dueño de varios esclavos, entre ellos [[Kaladin]], a los que a veces golpeaba. Durante el tiempo que Kaladin fue esclavo en [[Alezkar]], mató a algunos de sus amigos y le privó de comida y ropa, reforzando la creencia de este de que los ojos claros son "corruptos hasta la médula".[1][2]

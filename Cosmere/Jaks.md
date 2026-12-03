@@ -1,44 +1,43 @@
-|**Jaks**|
+---
+url: "https://es.coppermind.net/wiki/Jaks"
+aliases:
+  - "Desorejado Jaks"
+---
+|**Jaks **||
 |-|-|
-|**Died**|[[Battle of the Tower\|Battle of the Tower]], Tanatashev 1173|
-|**Profession**|Bridgeman|
-|**Groups**|[[Bridge Four\|Bridge Four]], Sadeas army|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|[[Batalla de la Torre]], Tanatashev 1173[1]|
+|**Oficio **|Hombre del puente|
+|**Grupo **|[[Puente Cuatro]]🐱︎, Ejército de Sadeas|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Earless Jaks** was a member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]]. He was killed during the [[Battle of the Tower\|Battle of the Tower]].
+**Desorejado Jaks** fue un miembro del [[Puente Cuatro]] en [[Roshar]].[2] Murió durante la [[Batalla de la Torre\|batalla de la Torre]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Al igual que muchos de los otros miembros del Puente Cuatro, Desorejado Jaks no veía con buenos ojos el liderazgo de [[Kaladin]] al principio, mostrándose abiertamente hostil hacia él.[2][3] Con el tiempo se ganó el respeto de Kaladin, convirtiéndose en una parte colaboradora del equipo.[4]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Like many of the other Bridge Four members, Earless Jaks did not take kindly to [[Kaladin\|Kaladin]]’s leadership at first, and was openly hostile towards him. He gained respect for Kaladin over time, becoming a willing part of the team.
+Jaks tenía cierto nivel de habilidad artística, ya que fue elegido para pintar los diseños de las armaduras de caparazón diseñadas por [[Leyten]].[4]
 
-## Attributes and Abilities
-Jaks had some level of artistic ability, as he was chosen to paint designs on carapace armor designed by [[Leyten\|Leyten]].
+## Historia
 
-## History
-It is not known how Jaks became a bridgeman or how he lost his ears—in fact, it is not clear if he was actually earless, or if it was just a nickname.
-When Kaladin got the squad assigned to stone gathering duty (while secretly gathering [[Knobweed\|knobweed]] sap), Earless Jaks approached him with [[Dunny\|Dunny]], towing a wooden sled bearing a large stone. As they loaded the boulder into the wagon, Earless Jaks scowled at Kaladin. When Kaladin complimented him, Earless Jaks just glared at him and stalked off. His contempt for Kaladin continued during chasm duty, joining in when [[Sigzil\|Sigzil]] and [[Moash\|Moash]] gibed the bridgeleader.
+No se sabe cómo Jaks se convirtió en hombre del puente ni cómo perdió las orejas; de hecho, no está claro si realmente no tenía orejas o si solo era un apodo.
 
->“*He cares about looking important. Even if he was in the army, I’ll bet he spent his days cleaning out latrines.*”
-\-Earless Jaks taunting Kaladin during chasm duty[3]
+Cuando Kaladin consiguió que le asignasen la tarea de recoger piedras (mientras recogía en secreto savia de [[Matopomo\|matopomo]]), Desorejado Jaks se acercó a él con [[Dunny]], remolcando un trineo de madera que llevaba una gran piedra. Mientras cargaban la roca en el carro, Desorejado Jaks miró a Kaladin con el ceño fruncido. Cuando Kaladin le hizo un cumplido, este se limitó a fulminarlo con la mirada y se alejó.[2] Su desprecio por Kaladin continuó durante el servicio en el abismo, uniéndose a él cuando [[Sigzil]] y [[Moash]] increparon al líder del puente.[3]
 
+>“*Lo que quiere es parecer importante. Aunque estuviera en el ejército, apuesto a que acabará sus días limpiando letrinas. *”
+>\- Desorejado Jaks burlándose de Kaladin durante el servicio en el abismo[3]
 
-After Kaladin performed an advanced kata, Earless Jaks was presumably among the bridgemen who gained a newfound respect for Kaladin. He questioned Kaladin's plan to escape the warcamps, but was presumably among the bridgemen who agreed to learn how to fight after realizing that there was no good alternative. After Bridge Four secured [[Parshendi\|Parshendi]] carapaces and Leyten fashioned armor from them, Earless Jaks purchased blue and white paint and drew designs on the new armor.
-Jaks died in the [[Battle of the Tower\|Battle of the Tower]] alongside [[Malop\|Malop]] and [[Narm\|Narm]]. Kaladin lamented that he couldn’t save the three of them, although he tried his best to focus on the fact that the others had survived.
-[[Kaladin\|Kaladin]] remembered him along with [[Malop\|Malop]], [[Beld\|Beld]], [[Pedin\|Pedin]], [[Rod (Roshar)\|Rod]], [[Mart\|Mart]], [[Goshel\|Goshel]], [[Nalma\|Nalma]], [[Dallet\|Dallet]] and the squad, and [[Tien\|Tien]] while trying, and failing, to say the [[Immortal Words\|Fourth Ideal]] of the [[Windrunners\|Windrunners]]. Kaladin remembered failing Jaks and other members of Bridge Four when [[Moash\|Moash]] confronted him in [[Toralin Roshone\|Toralin Roshone's]] manor.
+Después de que Kaladin ejecutase una kata avanzada, es de suponer que Desorejado Jaks se encontraba entre los hombres del puente que adquirieron un nuevo respeto por Kaladin.[3] Cuestionó el plan de Kaladin para escapar de los campamentos de guerra, pero presumiblemente estuvo entre los hombres del puente que aceptaron aprender a luchar después de darse cuenta de que no había una buena alternativa.[3] Después de que el Puente Cuatro consiguiese caparazones [[Parshendi]] y Leyten fabricase una armadura con ellos, Desorejado Jaks compró pintura azul y blanca y dibujó diseños en la nueva armadura.[4]
 
-## Trivia
-Some early versions of *[[The Way of Kings\|The Way of Kings]]* had a typo that spelled his name as "Earless Jacks".
+Jaks murió en la [[Batalla de la Torre\|batalla de la Torre]] junto a [[Malop]] y [[Narm]].[1] Kaladin lamentó no haber podido salvarlos a los tres, aunque hizo lo posible por concentrarse en el hecho de que los demás habían sobrevivido.[5]
 
+[[Kaladin]] se acordó de él y de [[Malop]], [[Beld]], [[Pedin]], [[Rod (Roshar)\|Rod]], [[Mart]], [[Goshel]], [[Nalma]], [[Dallet]] y el escuadrón, y [[Tien]] mientras intentaba, y fracasaba, decir el [[Palabras Inmortales\|Cuarto Ideal]] de los [[Corredores del Viento]].[6] Kaladin recordó haber fallado a Jaks y a otros miembros del Puente Cuatro cuando [[Moash]] se enfrentó a él en la mansión de [[Toralin Roshone]].[7]
 
-https://coppermind.net/wiki/Jaks
+## Curiosidades
+
+- Algunas de las primeras versiones de *[[El camino de los reyes]]* tenían un error tipográfico que escribía su nombre como "Desorejado Jacks".

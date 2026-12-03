@@ -1,14 +1,14 @@
-|**Danidan**|
+---
+url: "https://es.coppermind.net/wiki/Danidan"
+---
+|**Danidan **||
 |-|-|
-||
-|**Princedom**|[[Ruthar princedom\|Ruthar princedom]]|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Danidan_locator.png]]||
+|**Principado **|[[Principado Ruthar]]🐱︎|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Danidan** is a town in north-central [[Alethkar\|Alethkar]] in [[Ruthar princedom\|Ruthar princedom]] during the [[Era of Solitude\|Era of Solitude]].
-It is located near the border between the Ruthar and the [[Kholin princedom\|Kholin]] princedoms.
+**Danidan** es una ciudad en el centro-norte de [[Alezkar]], en el [[Principado Ruthar\|principado de Ruthar]], durante la [[Era de la Soledad]].[1]
 
-
-
-https://coppermind.net/wiki/Danidan
+Está ubicada cerca de la frontera entre los principados de Ruthar y [[Principado Kholin\|Kholin]].[1]

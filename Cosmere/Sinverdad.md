@@ -1,50 +1,41 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Sinverdad**|
+---
+url: "https://es.coppermind.net/wiki/Sinverdad"
+aliases:
+  - "Piedra Jurada"
+  - "Piedra jurada"
+---
+|**Sinverdad **||
 |-|-|
-|**Relacionado con**|[[Shinovar\|Shinovar]]|
-|**Mundo de origen**|[[Roshar\|Roshar]]|
-|**Universo de origen**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Shinovar]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra\|El ritmo de la guerra]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*Sinverdad soy. Hago lo que mi amo requiere y no pido explicaciones.*”
-\-Szeth, respecto a su juramento[1]
+>“*Sinverdad soy. Hago lo que mi amo requiere y no pido explicaciones. *”
+>\- Szeth, respecto a su juramento[1]
 
+Los **Sinverdad** son la clase social más baja entre la gente de [[Shinovar]]. Aunque no es exactamente lo mismo, existe un significado subyacente a «Sinverdad» que sería algo similar a «mentiroso».[2]
 
-Los **Sinverdad** son la clase social más baja entre la gente de [[Shinovar\|Shinovar]]. Aunque no es exactamente lo mismo, existe un significado subyacente a "Sinverdad" que sería algo similar a "mentiroso".
-Un Sinverdad es esclavo de cualquiera que tenga en su poder su piedra jurada; en lugar de estar sujetos a los principios de su fe, están obligados a obedecer todas las órdenes de sus amos, salvo la de quitarse la vida y, en el caso de [[Szeth\|Szeth-hijo-hijo-Vallano]], entregar su [[Hoja de Honor\|hoja de Honor]]. Debido a esta intensa obediencia, la mayoría de los forasteros consideran muy valiosos a los Sinverdad, sin embargo para los shin son inútiles y no pueden aceptar pago alguno por uno de ellos incluso aunque se les presione.
-Entre los shin está considerado el ser llamado Sinverdad como un terrible castigo. Los Sinverdad tienen que acarrear con la culpa de todos los actos que se les ordena; aunque deben obedecer a sus amos, no están absueltos de la culpa por sus acciones, pese a que los forasteros creen que lo están. Tener prohibido quitarse la vida es parte del castigo también, ya que su propósito es extender su sufrimiento tanto como sea posible.
-Es probable que el concepto de los Sinverdad se origine en las creencias del [[Chamanismo de la piedra\|chamanismo de la piedra]]: Szeth evita el cuestionar los preceptos del chamanismo de la piedra por miedo a que al hacerlo eso le lleve a cuestionar su estatus como Sinverdad.
+Un Sinverdad es esclavo de cualquiera que tenga en su poder su piedra jurada; en lugar de estar sujetos a los principios de su fe, están obligados a obedecer todas las órdenes de sus amos, salvo la de quitarse la vida y, en el caso de [[Szeth\|Szeth-hijo-hijo-Vallano]], entregar su [[Hoja de Honor\|hoja de Honor]].[3] La mayoría de los forasteros consideran a los Sinverdad muy valiosos debido a su gran obediencia, pero los shin los consideran carentes de valor, ya que no pueden aceptar ningún pago por un Sinverdad, aunque se lo impongan.[4]
+
+Ser nombrado Sinverdad se utiliza como un terrible castigo por parte de los shin.[5] Los Sinverdad tienen que cargar con la culpa de todas las acciones que se les ordena realizar: aunque deben obedecer a sus amos, no quedan absueltos de la responsabilidad de sus actos, al contrario de lo que suelen creer los forasteros.[5] La prohibición de quitarse la vida también forma parte del castigo, ya que contribuye a prolongar su sufrimiento tanto como sea posible.[6]
+
+Es probable que el concepto de los Sinverdad se origine en las creencias del [[Chamanismo de la piedra\|chamanismo de la piedra]]: Szeth evita el cuestionar los preceptos del chamanismo de la piedra por miedo a que al hacerlo eso lo lleve a cuestionar su condición de Sinverdad.[7]
 
 ## Convirtiéndose en un Sinverdad
-Los líderes de los shin pueden designar a alguien como un Sinverdad como castigo por una traición a los fundamentos de su pueblo. Szeth es nombrado Sinverdad tras asegurar que los [[Portadores del Vac%C3%ADo\|Portadores del Vacío]] y los [[Caballeros Radiantes\|Caballeros Radiantes]] retornarán a Roshar, algo que los líderes de los shin consideran una mentira peligrosa. Además, aunque esto es un caso especial y no se da habitualmente, porta la [[Hoja de Honor\|hoja de Honor]] de [[Jezrien\|Jezrien]]. A pesar de ser un Sinverdad, los Chamanes de Piedra de Shinovar tienen la intención de ir y reclamar la hoja de Honor que porta Szeth tras su muerte, en caso de producirse.
-Cuando Szeth descubre que la declaración por la que fue llamado mentiroso y hecho un Sinverdad es en realidad cierta, comienza a pensar por sí mismo como si nunca hubiese sido un Sinverdad en absoluto y por tanto deja de seguir las normas que le ataban. Esto podría indicar que es usualmente posible que la condición de Sinverdad de alguien se retire, aunque no está claro ya que en el caso de Szeth es él quien de manera unilateral toma esa decisión, en un momento además en el que se encuentra, en cierto modo, inestable mentalmente.
+
+Los líderes de los shin pueden designar a alguien como un Sinverdad como castigo por una traición a los fundamentos de su pueblo.[8] Szeth es nombrado Sinverdad tras asegurar que los [[Portadores del Vacío]] y los [[Caballeros Radiantes]] retornarán a Roshar, algo que los líderes de los shin consideran una mentira peligrosa.[9] Además, aunque esto es un caso especial y no se da habitualmente, porta la [[Hoja de Honor\|hoja de Honor]] de [[Jezrien]].[10] A pesar de ser un Sinverdad, los Chamanes de Piedra de Shinovar tienen la intención de ir y reclamar la hoja de Honor que porta Szeth tras su muerte, en caso de producirse.[7]
+
+Cuando Szeth descubre que la declaración por la que fue llamado mentiroso y hecho un Sinverdad es en realidad cierta, comienza a pensar por sí mismo como si nunca hubiese sido un Sinverdad en absoluto y por tanto deja de seguir las normas que lo ataban.[11] Esto puede indicar que por lo general es posible revocar la condición de Sinverdad, aunque no es seguro, dado que toma dicha decisión de forma unilateral y se encuentra en un estado mental algo inestable en ese momento.
 
 ## Piedras juradas
-A todo Sinverdad se le asigna, y tiene, una piedra jurada; quienquiera que la posea se convierte en su amo y se exige al Sinverdad que obedezca con rigor sus órdenes. A pesar de la obediencia absoluta que Szeth demuestra a sus amos, las piedras juradas no poseen propiedades mágicas; tan solo es el sentido del deber lo que mantiene a los Sinverdad bajo sus órdenes.
-La piedra jurada de Szeth es un sencillo trozo de roca, aproximadamente del tamaño de una [[Esfera\|esfera]], que tiene incrustados cristales de cuarzo y vetas visibles de hierro. Cuando Taravangian quiso atrapar a Szeth, solicitó una piedra perfectamente redonda y lisa, con una vena de cuarzo; inmediatamente, Szeth la identificó como una posible piedra jurada.
-Cuando nadie posee su piedra jurada, y el Sinverdad es conocedor de ello, están obligados a recuperarla y a quedarse quietos en un lugar hasta que alguien interactúe con ellos. Si la piedra jurada fuese destruida, el Sinverdad podría intentar volver a juntar los trozos, cambiar su devoción hacia el objeto que hubiese destruido la piedra jurada, o regresar a Shinovar para obtener una nueva; si una persona se tragase la piedra, en ese caso el Sinverdad podría tratar a la misma como su amo.
-Los guerreros shin se intercambian por medio de piedras que son muy similares a las piedras juradas.
 
-## Notas
+Cada Sinverdad tiene una piedra jurada asignada; quien la posee se convierte en su amo y el Sinverdad está obligado a obedecer estrictamente sus órdenes.[6] A pesar de la obediencia absoluta que Szeth demuestra a sus amos, las piedras juradas no poseen propiedades mágicas; tan solo es el sentido del deber lo que mantiene a los Sinverdad bajo sus órdenes.[12][13]
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
+La piedra jurada de Szeth es un sencillo trozo de roca, aproximadamente del tamaño de una [[Esfera\|esfera]], que tiene incrustados cristales de cuarzo y una veta visible de hierro.[6] Cuando Taravangian quiso tender una trampa a Szeth, solicitó una piedra perfectamente redonda y lisa, con una veta de cuarzo; inmediatamente, Szeth la identificó como una posible piedra jurada.[14]
 
+Cuando un Sinverdad sabe que nadie posee su piedra jurada, está obligado a recuperarla y permanecer en silencio en el lugar hasta que alguien interactúe con él.[6] Si la piedra jurada fuese destruida, el Sinverdad podría intentar volver a recomponer los pedazos, cambiar su devoción hacia el objeto que hubiese destruido la piedra jurada, o regresar a Shinovar para obtener una nueva[15]; si una persona se tragase la piedra, en ese caso el Sinverdad podría tratar a la misma como su amo.[16]
 
-
-https://es.coppermind.net/wiki/Sinverdad
+Los guerreros shin se intercambian por medio de piedras que son muy similares a las piedras juradas.[17]

@@ -1,18 +1,16 @@
-|**Alakavish**|
+---
+url: "https://es.coppermind.net/wiki/Alakavish"
+---
+|**Alakavish **||
 |-|-|
-|**Died**|*Unknown*|
-|**Abilities**|[[Surgebinder\|Surgebinder]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|*Desconocido*|
+|**Capacidades **|[[Potenciador]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*Our own natures destroy us. Alakavish was a [[Surgebinder\|Surgebinder]]. He should have known better. And yet, the [[Nahel bond\|Nahel bond]] gave him no more wisdom than a regular man.*”
-\-Nohadon on Alakavish and the Nahel bond[1]
+>“*Nuestra propia naturaleza nos destruye. Alakavish era un [[Potenciador\|potenciador]]. Tendría que haberlo sabido. Y sin embargo, el [[Vínculo Nahel\|lazo nahel]] no le dio más sabiduría que a un hombre corriente *”
+>\- Nohadon sobre Alakavish y el vínculo Nahel[1]
 
+**Alakavish** fue un [[Potenciador\|potenciador]] durante la época de [[Nohadon]] en [[Roshar]]. No vinculó a un [[Honorspren\|honorspren]].[1]
 
-**Alakavish** was a [[Surgebinder\|Surgebinder]] during the time of [[Nohadon\|Nohadon]] on [[Roshar\|Roshar]]. He did not bond an [[Honorspren\|honorspren]].
-He somehow brought the world to war prior to a [[Desolation\|Desolation]]. His powers held a large allure to the common people. Eleven years into the Desolation, some wished to blame Alakavish, thinking that if he hadn't caused a war, the Desolation would not have caused so much damage. Nohadon, however, thought Alakavish was a symptom of a greater disease: that humanity would be torn by war and squabbling, and perhaps deserved to lose against the [[Voidbringers\|Voidbringers]].
-
-
-
-https://coppermind.net/wiki/Alakavish
+De alguna manera llevó al mundo a la guerra antes de una [[Desolación]]. Sus poderes tenían un gran atractivo para la gente común. Once años después de la Desolación, algunos querían culpar a Alakavish, pensando que si no hubiera provocado una guerra, la Desolación no habría causado tanto daño. Nohadon, sin embargo, pensaba que Alakavish era un síntoma de una enfermedad mayor: que la humanidad se desgarraría por la guerra y las disputas, y que quizás merecía perder contra los [[Portadores del Vacío]].[1]

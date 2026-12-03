@@ -1,12 +1,12 @@
-|**Teur**|
+---
+url: "https://es.coppermind.net/wiki/Teur"
+---
+|**Teur **||
 |-|-|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Teur** is a resident of a small village of the [[Eastern Dominance\|Eastern Dominance]].
-He witnesses old [[Jed\|Jed]] die, killed by the [[Deepness\|Deepness]]. He explains what he saw to [[Sazed\|Sazed]], and questions Sazed's choice of funeral rites. He is married, and says that his wife can testify that he's never been out in the mists. He has a reputation for tall tales.
+**Teur** es un habitante de un pequeño pueblo del [[Dominio Oriental]].[1]
 
-
-
-https://coppermind.net/wiki/Teur
+Es testigo de la muerte del viejo [[Jed]], asesinado por [[La Profundidad\|la Profundidad]]. Él explica lo que vio a [[Sazed]], y cuestiona su elección de ritos funerarios. Está casado, y dice que su esposa puede testificar que nunca ha estado en la niebla. Tiene fama de cuentista.[1]

@@ -1,38 +1,37 @@
-|**Lamaril**|
+---
+url: "https://es.coppermind.net/wiki/Lamaril"
+---
+|**Lamaril **||
 |-|-|
-|**Died**|c. Kakah 1173|
-|**Profession**|Bridge Captain|
-|**Groups**|Sadeas army|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|c. Kakah 1173[1]|
+|**Oficio **|Capitán de puente|
+|**Grupo **|Ejército de Sadeas|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-Brightlord **Lamaril** was a captain in the Sadeas army on the [[Shattered Plains\|Shattered Plains]] on [[Roshar\|Roshar]]. He oversaw [[Torol Sadeas\|Torol Sadeas's]] [[Bridge crew\|bridge crews]].
+El brillante señor **Lamaril** era un capitán en el ejército de Sadeas en las [[Llanuras Quebradas]], en [[Roshar]]. Supervisó a la [[Cuadrilla del puente\|cuadrilla del puente]] de [[Torol Sadeas]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Lamaril es un [[Ojos claros\|ojos claros]] alto y delgado. Aunque no es un hombre corpulento, su cuerpo torneado indica que no es débil. Lleva barba de corte cuadrado. Su indumentaria incluye una capa verde bosque, uno de los colores de la casa Sadeas.[3]
 
+Es una persona cruel que amenaza de forma despreocupada a sus inferiores y hace que lo teman.[3] No le importan las vidas de los soldados ojos oscuros.[3][4] Sus principales preocupaciones durante su mandato como capitán parecen ser enriquecerse y quedar bien con Sadeas.[3][4] A [[Sylphrena]] no le gusta.[4]
 
-## Appearance and Personality
-Lamaril is a tall, slim [[Lighteyes\|lighteyes]]. Although he is not a large man, his angular body implies that he is not weak. He wears a beard with a square cut. His clothing includes a forest-green cloak, one of the colors of House Sadeas.
-He is a cruel person who casually threatens his inferiors and causes them to fear him. He has no regard for the lives of darkeyed soldiers. His primary concerns during his tenure as a captain appear to be enriching himself and staying in Sadeas's good graces. [[Sylphrena\|Sylphrena]] does not like him.
+## Atributos y habilidades
 
-## Attributes and Abilities
-Lamaril is a landless lighteyes of a very low [[Dahn\|dahn]]; he is referred to as a "near-darkeyes" by Brightlady [[Hashal\|Hashal]].
-He acted as [[Gaz\|Gaz's]] immediate superior and blackmailed Gaz for an unknown reason. Gaz paid Lamaril as much as he could but was not able to satisfy his debt.
+Lamaril es un ojos claros sin tierras de un [[Dahn\|dahn]] muy bajo; la brillante señora [[Hashal]] se refiere a él como "casi ojos negros".[3][5]
 
-## History
-After [[Kaladin\|Kaladin's]] arrival at the [[Shattered Plains\|Shattered Plains]] in 1173, he quickly noticed that Lamaril did not pay much attention to the bridge crews. This allowed [[Bridge Four\|Bridge Four]] to rescue their wounded after a battle instead of taking the mandatory approach of leaving them for dead. However, Lamaril found out about Kaladin's actions and asked Sadeas to execute him. Sadeas instead decided to let the wounded men stay, but withhold their pay and food to demonstrate why they were not a good use of the army's resources.
-Lamaril soon recognized that Kaladin's ambition was dangerous to his army's status quo, and told Gaz that he needed to eliminate Kaladin. Gaz was hesitant, as Kaladin had been giving him small bribes that he used towards his debt to Lamaril, but suggested assassinating him. Lamaril told him that he could not make a  martyr of Kaladin and that he needed to die in battle instead.
-Prior to the army's next plateau assault, Lamaril and Gaz were seen speaking on the battlefield. Gaz gave the other bridge crews new members despite Bridge Four's dwindling numbers, leaving them barely enough men to carry their bridge. Bridge Four was then placed at the head of a Sadeas army assault on the [[Tower (Roshar)\|Tower]], a large plateau that was particularly well-defended by the [[Parshendi\|Parshendi]]. Kaladin successfully led Bridge Four in a new "side carry" technique to block the Parshendi arrows, but their actions unwittingly caused the assault to fail. The Parshendi simply targeted the other bridge crews instead, who disastrously attempted to copy the new technique without any practice. Lamaril was angry, but Kaladin convinced him that if he were executed, it would look like Lamaril was trying to hide his endorsement of the failed side carry technique, since the soldiers saw him speaking to Gaz immediately before the battle. Lamaril instead had Kaladin severely beaten, and he and Gaz stole the [[Sphere\|spheres]] from his pouch.
-Sadeas did not accept Lamaril's attempts to blame the debacle on Kaladin and Gaz, and held Lamaril accountable since he was the ranking lighteyes involved. Sadeas personally executed him in the first hour after returning to the warcamp. He was replaced by Brightlord [[Avarak Matal\|Avarak Matal]]; Matal's wife, Brightlady [[Hashal\|Hashal]], had a very low opinion of Lamaril and his performance running the bridge crews.
+Actuaba como superior inmediato de [[Gaz]][2] y lo chantajeó por una razón desconocida.[3] Gaz pagó a Lamaril todo lo que pudo, pero no pudo satisfacer su deuda.[3]
 
+## Historia
 
+Tras la llegada de [[Kaladin]] a las [[Llanuras Quebradas]] en 1173, enseguida se dio cuenta de que Lamaril no prestaba mucha atención a las cuadrillas de los puentes. Esto permitía al [[Puente Cuatro]] rescatar a sus heridos tras una batalla en lugar de adoptar el enfoque obligatorio de darlos por muertos.[2] Sin embargo, Lamaril se enteró de las acciones de Kaladin y pidió a Sadeas que lo ejecutase. En su lugar, Sadeas decidió dejar que los heridos se quedasen, pero reteniéndoles la paga y la comida para demostrar por qué no eran un buen uso de los recursos del ejército.[6]
 
-https://coppermind.net/wiki/Lamaril
+Lamaril pronto reconoció que la ambición de Kaladin era peligrosa para el statu quo de su ejército, y le dijo a Gaz que tenía que eliminarlo. Gaz dudaba, ya que Kaladin le había estado dando pequeños sobornos que utilizaba para saldar su deuda con Lamaril, pero sugirió asesinarlo. Lamaril le dijo que no podía convertir a Kaladin en un mártir y que, en su lugar, debía morir en combate.[4]
+
+Antes del siguiente asalto del ejército a la meseta, Lamaril y Gaz fueron vistos hablando en el campo de batalla. Gaz dio a las otras cuadrillas de los puentes nuevos miembros a pesar de que el número de miembros del Puente Cuatro disminuía, lo que apenas les dejaba hombres suficientes para llevar su puente. El Puente Cuatro se colocó entonces a la cabeza de un asalto del ejército de Sadeas a la [[Torre (Roshar)\|Torre]], una gran meseta que estaba especialmente bien defendida por los [[Parshendi]].[4] Kaladin dirigió con éxito al Puente Cuatro en una nueva técnica de "porte lateral" para bloquear las flechas parshendi, pero sus acciones provocaron involuntariamente el fracaso del asalto. Los parshendi se limitaron a atacar a las demás tripulaciones del puente, que intentaron copiar la nueva técnica sin haber practicado.[4] Lamaril se enfadó, pero Kaladin lo convenció de que, si lo ejecutaban, parecería que Lamaril intentaba ocultar su apoyo a la fallida técnica de cargar de lado, ya que los soldados lo vieron hablando con Gaz inmediatamente antes de la batalla. En lugar de eso, Lamaril hizo que golpeasen duramente a Kaladin, y él y Gaz robaron las [[Esferas\|esferas]] de su bolsa.[4][1]
+
+Sadeas no aceptó los intentos de Lamaril de culpar de la debacle a Kaladin y Gaz, y lo responsabilizó por ser el ojos claros de mayor rango implicado. Sadeas lo ejecutó personalmente en cuanto regresó al campamento de guerra.[1] Fue sustituido por el brillante señor [[Matal]]; la esposa de Matal, la brillante señora [[Hashal]], tenía muy mala opinión de Lamaril y de su actuación al frente de las cuadrillas de los puentes.[5]

@@ -1,50 +1,45 @@
-|**Kstled**|
+---
+url: "https://es.coppermind.net/wiki/Kstled"
+---
+|**Kstled **||
 |-|-|
-|**Family**|
-|**Siblings**|[[Drlwan\|Drlwan]]|
-|**Profession**|Soldier|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\| Dawnshard]]*|
+|**Familia **||
+|**Hermanos **|[[Dlrwan]]|
+|**Oficio **|Soldado|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Esquirla del Amanecer (novella)\| Esquirla del Amanecer]]*|
 
->“*The men dream terrible dreams full of premonitions, and their dread Passion creates omens.*”
-\-Kstled[1]
+>“*Los hombres tienen unos sueños terribles, llenos de premoniciones, y sus Pasiones temerosas crean augurios. *”
+>\- Kstled[1]
 
+**Kstled** es un soldado [[Thayleño\|thayleño]] en [[Roshar]]. Sirve como condestable del *[[Vela Errante (barco año 1174)\|Vela Errante]]* y lidera a los soldados a bordo del barco. Es hermano de la capitana [[Dlrwan]].[2]
 
-**Kstled** is a [[Thaylen\|Thaylen]] soldier on [[Roshar\|Roshar]]. He serves as the man-at-arms of the *[[Wandersail (1174 ship)\|Wandersail]]* and leads the soldiers aboard the ship. He is the brother of Captain [[Drlwan\|Drlwan]].
+## Apariencia y personalidad
 
-## Contents
+Kstled mantiene sus largas cejas thayleñas elegantemente recogidas detrás de las orejas.[2] Suele llevar una espada corta en la cintura.[3][4]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Relationships. [[#Relationships]] 
+Kstled es [[Vorin\|vorin]], pero (como muchos thayleños) sigue las tradiciones y supersticiones locales. Cree tanto en los presagios negativos como en los positivos, y también cita las [[Pasiones]]. Esto provoca conflictos con [[Rysn]] y Drlwan, que desaprueban que los thayleños modernos den importancia a las supersticiones.[2][1][5]
 
-4. [[#Rysn]] 
+## Atributos y habilidades
 
+Kstled es muy bueno en su trabajo; es valiente y está entrenado en el uso de varias armas.[6][4] Puede detener a alguien muy rápidamente y da a entender que es capaz de realizar interrogatorios eficaces.[3] Es un marino experimentado y se gana la confianza y la lealtad de sus soldados y de toda la tripulación.[2][1][5]
 
-5 Notes. [[#Notes]] 
+## Historia
 
+Kstled era el condestable del *[[Vela Errante (barco año 1174)\|Vela Errante]]* durante la [[Expedición a Akinah\|expedición a Akinah]] en 1174. Antes de que el *Vela Errante* iniciase su viaje, la mascota del barco, una [[Anguila aérea\|anguila aérea]], fue encontrada muerta. Kstled interpretó eso como un mal presagio, pero fue persuadido por [[Rysn]] de que la presencia de un [[Corredor del Viento]] en la nave proporcionaba un contra-presagio. Rechazó la oferta de Rysn de permanecer en tierra tras esta discusión. También estuvo de acuerdo con que [[Cuerda]] sirviese como sustituta de [[Nlan]] como cocinera de la nave.[2]
 
-## Appearance and Personality
-Kstled keeps his long Thaylen eyebrows sleekly tucked behind his ears. He typically wears a shortsword at his waist.
-Kstled is [[Vorin\|Vorin]], but (like many Thaylens) he still follows local traditions and superstitions. He believes in both negative and positive omens, and also cites the [[Passions\|Passions]]. This causes conflict with [[Rysn\|Rysn]] and Drlwan, who disapprove of modern Thaylens putting stock into superstitions.
+Cuando Cuerda descubrió que todo el grano a bordo del barco había sido infestado por gusanos, Kstled interpretó el suceso como un presagio de que el grano había sido maldecido por las Pasiones mediante [[Moldear almas\|moldeado de almas]] oscuro.[1] Más tarde, la tripulación descubrió el cadáver flotante de un [[Santhid\|santhid]], lo que también consideró un mal presagio. Discutió con Rysn sobre si tocar al Santhid era bueno o no.[5]
 
-## Attributes and Abilities
-Kstled is very good at his job; he is courageous and trained in the use of several weapons. He can take someone into custody very quickly and implies that he is capable of effective interrogation. He is an experienced sailor and commands the trust and loyalty of his soldiers and the crew at large.
+Kstled era parte del plan de Rysn para encontrar al traidor en la nave. Cuando empezó a sospechar que [[Nikli]] era un intruso, Rysn tomó medidas para desmentir sus afirmaciones; hizo que Kstled registrase minuciosamente la habitación de Cuerda. Cuando al día siguiente Nikli afirmó haber encontrado veneno en la habitación, Rysn supo que mentía y se enfrentó a ella por ser la traidora. Kstled y dos de sus hombres sometieron a Nikli y lo pusieron bajo custodia;[3] en ese momento, no sabían que Nikli era un [[Insomne]] y que no podía ser retenido.[7]
 
-## History
-Kstled was the man-at-arms of the *[[Wandersail (1174 ship)\|Wandersail]]* during the [[Expedition to Akinah\|expedition to Akinah]] in 1174. Before the *Wandersail* began its journey, the ship's pet [[Skyeel\|skyeel]] was found dead. Kstled interpreted that to be a bad omen, but was persuaded by [[Rysn\|Rysn]] that the presence of a [[Windrunner\|Windrunner]] on the ship provided a counter-omen. He declined Rysn's offer to remain ashore after this discussion. He also agreed with [[Cord\|Cord]] serving as the replacement for [[Nlan\|Nlan]] as the ship's cook.
-When Cord discovered that all the grain aboard the ship had been infested by worms, Kstled interpreted the event as an omen that the grain had been cursed by the Passions through 'dark [[Soulcasting\|Soulcasting']]. The crew later discovered a floating corpse of a [[Santhid\|santhid]], which he also considered to be a bad omen. He argued with Rysn about whether touching the Santhid was a good thing or not.
-Kstled was a part of Rysn's plan to find the traitor on the ship. After she began to suspect [[Nikli\|Nikli]] of subterfuge, Rysn took steps to disprove his claims; she had Kstled thoroughly search Cord's room. When Nikli claimed to have found poison in the room the next day, Rysn knew it was lying and confronted it as the traitor. Kstled and two of his men subdued Nikli and put it into custody; at the time, they did not know Nikli was a [[Sleepless\|Sleepless]] and could not actually be held.
-Upon reaching [[Akinah\|Akinah]], Kstled led a contingent of soldiers ashore to secure the beach. When he found [[Gemheart\|gemhearts]] on the beach, he was concerned that they could be cursed, but [[Rushu\|Rushu]] told him to gather them up anyway.
-When [[Lopen\|Lopen]], [[Huio\|Huio]], and the crew were forced to fight against a large [[Sleepless\|hordeling]], Kstled led the retreat. He did not want to put the *Wandersail* in danger, so he retreated towards the ancient city on the island. After the conflict ended, Kstled returned to the ship with Rushu and the other survivors. He and the rest of the crew presumably became quite rich due to the 'mountain' of gemstones they recovered on the island.
+Al llegar a [[Akinah]], Kstled dirigió un contingente de soldados a tierra para asegurar la playa.[8] Cuando encontró [[Gema corazón\|gemas corazón]] en la playa, lo preocupó que pudieran estar malditas, pero [[Rushu]] le dijo que las recogiese de todos modos.[4]
 
-## Relationships
+Cuando [[Lopen]], [[Huio]] y la tripulación se vieron obligados a luchar contra un gran [[Insomne\|horlino]], Kstled lideró la huida. No quería poner en peligro al *Vela Errante*, así que se retiró hacia la antigua ciudad de la isla.[6] Una vez finalizado el conflicto, Kstled regresó al barco con Rushu y los demás supervivientes. Es de suponer que él y el resto de la tripulación se hicieron bastante ricos gracias a la "montaña" de piedras preciosas que recuperaron en la isla.[9]
+
+## Relaciones
+
 ### Rysn
-Despite Kstled's belief in bad omens, Rysn is often able to convince him to see the good side of bad events. He eventually begins to trust Rysn and demonstrates this by referring to her using the proper title of [[Rebsk\|Rebsk]]. Rysn trusts Kstled enough to make him part of her plan to find the traitor on the ship.
 
-
-
-https://coppermind.net/wiki/Kstled
+A pesar de que Kstled cree en los malos augurios, Rysn a menudo es capaz de convencerlo para que vea el lado bueno de los malos acontecimientos.[2][1][5] Finalmente empieza a confiar en Rysn y lo demuestra refiriéndose a ella utilizando el título propio de [[Rebsk]]. Rysn confía en Kstled lo suficiente como para hacerlo parte de su plan para encontrar al traidor en la nave.[3]

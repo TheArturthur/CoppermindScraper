@@ -1,16 +1,18 @@
-|**Felise Demoux**|
+---
+url: "https://es.coppermind.net/wiki/Felise_Demoux"
+---
+|**Felise Demoux **||
 |-|-|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Brazales de Duelo]]*|
 
-Lady **Felise Demoux** is a noblewoman living in [[New Seran\|New Seran]] on [[Scadrial\|Scadrial]].
+Lady **Felise Demoux** es una noble que vive en [[Nueva Seran]] en [[Scadrial]].[1]
 
-## History
-Lady Demoux was presumably a descendant of Captain [[Demoux\|Demoux]], a member of the [[Skaa rebellion\|skaa rebellion]] in the [[Final Empire\|Final Empire]]. Her only known family was a nephew.
-Lady Demoux kept several prize-winning hounds.
-Lady Demoux and her nephew attended a party held by Lady [[Kelesina Shores\|Kelesina Shores]] in the year 342. Lord [[Waxillium Ladrian\|Waxillium Ladrian]] requested to dance with her by giving an introduction card to her nephew. Before they could begin dancing, [[Khriss\|Khriss]] cut in between them, dancing with Wax to ask him about his abilities. After Khriss left, Waxillium found Lady Demoux and apologized to her profusely. Lady Demoux allowed him the next dance with her, and spent the whole time telling him about her hounds.
+## Historia
 
+Lady Demoux era supuestamente descendiente del capitán [[Demoux]], miembro de la [[Revuelta skaa\|revuelta skaa]] en el [[Imperio Final]].[2] Su única familia conocida era un sobrino.[1]
 
+Lady Demoux crió varios perros de competición premiados.[1]
 
-https://coppermind.net/wiki/Felise_Demoux
+Lady Demoux y su sobrino asistieron a una fiesta celebrada por lady [[Kelesina Shores]] en el año 342.[1] Lord [[Waxillium Ladrian]] solicitó bailar con ella dándole una tarjeta de presentación a su sobrino. Antes de que pudieran empezar a bailar, [[Khriss]] se interpuso entre ellos, bailando con Wax para preguntarle sobre sus habilidades. Después de que Khriss se marchara, Waxillium encontró a lady Demoux y se disculpó ante ella profusamente. Lady Demoux le permitió bailar con ella la siguiente vez, y se pasó todo el tiempo hablándole de sus perros.

@@ -1,15 +1,16 @@
-|**Reveln**|
+---
+url: "https://es.coppermind.net/wiki/Reveln"
+---
+|**Reveln **||
 |-|-|
-|**Nation**|[[Seevis\|Seevis]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Seevis]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-"Revan" redirects here. For the current king of Seevis, see [[Reven\|Reven]].
-**Reveln** is a city in [[Seevis\|Seevis]] on the Dayside of [[Taldain\|Taldain]].
-It is located on the coast of Seevis, in a small bay. It may be the capital of the country.
+**Reveln** es una ciudad de [[Seevis]] en el Lado Diurno de [[Taldain]].[1]
 
-## Trivia
-In the original, three-volume publication of *[[White Sand\|White Sand]]*, the city was named Revan; this was changed in the omnibus edition of the book.
+Está situada en la costa de Seevis, en una pequeña bahía.[1] Puede que sea la capital del país.
 
+## Curiosidades
 
-https://coppermind.net/wiki/Reveln
+- En la publicación original en tres volúmenes de *[[Arena Blanca]]*, la ciudad se llamaba Revan; esto se cambió en la edición ómnibus del libro.

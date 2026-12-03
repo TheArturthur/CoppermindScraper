@@ -1,14 +1,13 @@
-|**Vathe**|
+---
+url: "https://es.coppermind.net/wiki/Vathe"
+---
+|**Vathe **||
 |-|-|
-|**Profession**|Doctor|
-|**Residence**|[[Shorsebroon\|Shorsebroon]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Doctor|
+|**Residencia **|[[Shorse]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Vathe** is a surgeon from [[Shorsebroon\|Shorsebroon]], who trained at the [[Great Concourse of Kharbranth\|Great Concourse of Kharbranth]]. At some point after returning to Shorsebroon, Vathe took on [[Lirin\|Lirin]] as his apprentice surgeon.
-He taught Lirin breathing exercises during his apprenticeship to help him remain calm during surgery.
+**Vathe** es un cirujano de [[Shorse]], que se formó en el [[Gran Cónclave de Kharbranth]]. En algún momento después de regresar a Shorse, Vathe tomó a [[Lirin]] como su aprendiz de cirujano.[1][2]
 
-
-
-https://coppermind.net/wiki/Vathe
+Durante su aprendizaje, enseñó a Lirin ejercicios de respiración para ayudarlo a mantener la calma durante la cirugía.[3]

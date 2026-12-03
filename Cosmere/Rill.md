@@ -1,19 +1,19 @@
-|**Rill**|
+---
+url: "https://es.coppermind.net/wiki/Rill"
+---
+|**Rill **||
 |-|-|
-|**Profession**|Mercenary|
-|**Groups**|[[Diagram (group)\|Diagram]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Mercenario|
+|**Grupo **|[[Diagrama (grupo)\|Diagrama]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*If a king is destroying his country, is it not the right—the duty—of the people to see him removed?*”
-\-Rill, on Elhokar[1]
+>“*If a king is destroying his country, is it not the right—the duty—of the people to see him removed? *”
+>\- Rill, sobre Elhokar[1]
 
+**Rill** es un mercenario de [[Roshar]] y un miembro del [[Diagrama (grupo)\|Diagrama]]. Es uno de los conspiradores del plan de asesinar a [[Elhokar Kholin]], junto con [[Graves]] y [[Danlan]].[1]
 
-**Rill** is a mercenary on [[Roshar\|Roshar]] and a member of the [[Diagram (group)\|Diagram]]. He is a conspirator in the plot to assassinate [[Elhokar Kholin\|Elhokar Kholin]], along with [[Graves\|Graves]] and [[Danlan\|Danlan]].
-He has dark, sunken eyes and short hair. He wears heavy leathers and carries an axe. When Moash introduced [[Kaladin\|Kaladin]] to Rill, Kaladin immediately identified him as a mercenary.
-[[Moash\|Moash]] met Rill before he joined the army, while both of them were working for various caravans. Rill sought out Moash after [[Bridge Four\|Bridge Four]] was liberated and may have been the person to recruit him into the arm of the Diagram led by Graves. Rill agreed with Graves that Elhokar was an incompetent king who was destroying Alethkar. He believed that regicide would save the country, and he saw [[Dalinar\|Dalinar]] as a better candidate to be king. He was present at the [[Ornery Chull\|Ornery Chull]] when Moash tried to convince Kaladin to join their cause. It is unclear what specific role Rill played in the assassination attempt.
+Tiene ojos oscuros y hundidos y  cabello corto. Viste con pieles gruesas y lleva un hacha. Cuando Moash le presenta Rill a [[Kaladin]], este inmediatamente lo reconoce como mercenario.[1]
 
-
-
-https://coppermind.net/wiki/Rill
+[[Moash]] conoció a Rill antes de unirse al ejército, mientras ambos estaban trabajando para varias caravanas. Rill buscó a Moash después de que el [[Puente Cuatro]] fuera liberado y puede que fuera la persona que lo reclutó para la rama del Diagrama liderada por Graves. Rill estaba de acuerdo con Graves de que Elhokar era un rei incompetente que estaba destruyendo Alezkar. Creía que el regicidio salvaría el país, y veía a [[Dalinar]] como mejor candidato a rey. Estaba presente en el [[Chull Gruñón]] cuando Moash trata de convencer a Kaladin de unirse a su causa.[1] No está claro que papel exacto desempeñó Rill en el intento de asesinato.

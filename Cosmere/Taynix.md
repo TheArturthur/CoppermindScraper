@@ -1,92 +1,95 @@
-|**Taynix**|
+---
+url: "https://es.coppermind.net/wiki/Taynix"
+aliases:
+  - "Hiperbabosa"
+---
+|**Taynix **||
 |-|-|
-||
-|**Abilities**|[[Cytonics\|Cytonics]]|
-|**World of Origin**|[[Cambri\|Cambri]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|![[attachments/200px-Taynix_team_by_Heatherly.jpeg]]||
+|**Capacidades **|[[Citónica (habilidad)\|Citónica]]|
+|**Mundo de origen **|[[Cambri]]|
+|**Universo **|[[Citoverso]]|
 
-> [!warning] This page or section contains spoilers for *[[Blightfall (book)\|Blightfall]]*!This may include worldbuilding details or key plot elements from this book. If you don't want to see this information, consider using the Time Machine.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Citónica (libro)\|Citónica]]*, *[[Perpetua]]*, y *[[Desafiante (libro)\|Desafiante]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-> [!info] This page or section needs to be updated with new information for *[[Cytonic (book)\|Cytonic]]*, *[[Evershore (novella)\|Evershore]]*, *[[Defiant (book)\|Defiant]]*, and *[[Blightfall (book)\|Blightfall]]*!Be aware that in its current state, it may not include all additional content yet.
+Los **taynix** son una especie de babosas con capacidades [[Citónica (habilidad)\|citónicas]].[1]
 
-The **taynix** are a species of slugs with [[Cytonics\|cytonic]] abilities.
+## Apariencia y anatomía
 
-## Contents
+Los taynix son algo rechonchos y del tamaño de una barra de pan, pero más planos.[2] Las hiperbabosas tienen la piel de color amarillo brillante y pequeñas espinas azules algo rígidas a lo largo de la espalda, aunque puede haber diferencias de coloración entre los individuos. Las babosas explosivas son similares, pero tienen la piel roja, espinas negras y rayas negras. Las babosas de comunicación son de color púrpura con espinas de color naranja.[3][4] Otra babosa con la capacidad de inhibir la citónica es azul con marcas verde lima.[5] No son viscosas al tacto, se sienten duras como el cuero, pero con una consistencia suave y elástica.[6][7] Aunque no tienen ojos ni ningún componente facial, pueden percibir su entorno, probablemente a través del sonido y el olor, o posiblemente de forma citónica.[8]
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
-2 Behavior. [[#Behavior]] 
-3 Ecology. [[#Ecology]] 
-4 Uses. [[#Uses]] 
+## Comportamiento
 
-4. [[#Hyperslugs]] 
-4. [[#Boomslugs]] 
-4. [[#Inhibitor slugs]] 
-4. [[#Commslugs]] 
-4. [[#Rainbow Taynix]] 
-4. [[#Other Types]] 
+Los taynix son capaces de hacer ruidos estridentes y trinos con sus espinas[2][9] utilizando diferentes tonos, y a veces lo hacen para expresar emociones.[6][10] Son capaces de reproducir una gran variedad de sonidos, ya que a menudo repiten como loros las palabras que se les dicen, así como otros sonidos como gruñidos, gemidos y silbidos.[11][12][9] Tienen una inteligencia superior a la animal,[13] aunque menor que la de un humano adulto,[14] y a veces Babosa Letal corrige la gramática de [[Spensa]].[10] Los taynix también pueden emitir un sonido citónico detectable que es similar a la música suave. Este, aunque sólo es perceptible para los citónicos, puede utilizarse para averiguar su ubicación a grandes distancias.[15]
 
+Los taynix pueden desplazarse arrastrándose,[2] aunque las hiperbabosas pueden teletransportarse para desplazarse. Son capaces de soportar fuerzas gravitatorias intensas, a las que responden poniéndose rígidos y agazapándose, aunque no parecen disfrutar de la experiencia.[6]
 
-5 History. [[#History]] 
-6 Notable Taynix. [[#Notable Taynix]] 
-7 Notes. [[#Notes]] 
+Los taynix también son muy compasivos y amables. Después de que Spensa les mostrara cómo veía a los zapadores, los diversos taynix que la rodeaban reaccionaron con cariño y apoyo.[16]. Mientras realizaba su misión secreta al depósito de suministros de Harkil, Spensa se comunicó citónicamente con una babosa de comunicación que creía que no podía salvarse. A pesar de ello, la babosa envió su mensaje como ella deseaba, y sólo después de que el mensaje fuera enviado pidió a Spensa que rescatara dos babosas inhibidoras y dos hiperbabosas de la instalación.[17] La misma babosa también dio consuelo a Spensa cuando fue encarcelada por Brade y Winzik.[18]
 
+## Ecología
 
-## Appearance and Anatomy
-Taynix are somewhat blobby, and about the size of a loaf of bread, but flatter. The hyperslugs have bright yellow skin and small, blue, somewhat stiff spines along their backs, though there may be coloration differences between individuals. The boomslugs are similar, but have red skin, black spines, and black stripes. The commslugs are purple with orange spines. Another slug with the ability to inhibit cytonics is blue with lime green markings. They are not slimy to the touch, feeling tough like leather, but with a soft, springy consistency. While they do not have eyes or any components of a face, they can still perceive their environment, probably through sound and scent, or possibly cytonically.
+Según la [[Supremacía]], los taynix son originarios del planeta [[Cambri]],[19] aunque desde entonces han emigrado a otros planetas. Se les ha encontrado en [[Detritus]] y en el [[Planeta natal kitsen\|planeta natal kitsen]].[15][20] Poco se sabe sobre sus condiciones de vida naturales, excepto que su dieta consiste principalmente en hongos. Por lo tanto, a menudo se encuentran cerca de estos organismos.[1][8] También les gusta comer setas.[21]
 
-## Behavior
-Taynix are able to make fluting and trilling noises with their spines using different tones, and sometimes do so to express emotion. They are capable of recreating a wide variety of sounds, as they often parrot words said to them, as well as other sounds like grunts, groans, and whistles. They are of above animal intelligence, however below that of adult human intelligence and occasionally Doomslug corrects [[Spensa\|Spensa's]] grammar. Taynix can also give off a cytonically detectable sound that is similar to soft music. This sound, while only perceptible to cytonics, can be used to find out their location over long distances. They are particularly good at recognizing each other's names and seem to be able to comprehend some facial expressions. They can also project images and sometimes feelings to both Cytonics and non-Cytonics.
-Taynix can move by crawling, though hyperslugs can teleport to get around. Taynix are able to handle heavy gravitational forces, responding by going rigid and hunkering down, though they do not seem to enjoy the experience.
-Taynix are also very compassionate and kind. After Spensa showed them how she saw the delvers, the various Taynix around reacted with love and support.. While on her secret mission to the Harkil supply depot, Spensa communicated cytonically with a commslug who believed that it could not be saved. Despite that, the slug sent her message as desired, and only after the message was sent asked Spensa to rescue two inhibitor slugs and two hyperslugs from the facility. The same slug also gave Spensa comfort when she was imprisoned by Brade and Winzik.
+En cautividad, un taynix podía sobrevivir pese a tener unas malas condiciones de vida. La Supremacía los mantenía vivos pero miserables en una caja con comida y agua ocasional. [17]
 
-## Ecology
-According to the [[Superiority\|Superiority]], the taynix are originally from the planet [[Cambri\|Cambri]], though they have since migrated to other planets. They have been found on [[Detritus\|Detritus]] and the [[Kitsen homeworld\|kitsen homeworld]]. Little is known about their natural living conditions, except that their diet consists mostly of fungi. Consequently, they are often found near such organisms. They also enjoy eating mushrooms.
-In captivity, a taynix could survive with poor living conditions. The Superiority kept them alive but miserable in a box with occasional food and water. 
-According to Doomslug, reality ashes are in truth their poop from feasting on the radiation of the nowhere.
+Según Babosa Letal, las cenizas de la realidad son en realidad sus deposiciones tras haberse dado un festín con la radiación de ninguna-parte.
 
-## Uses
-Taynix have various different [[Cytonics\|cytonic]] abilities, with the specific one depending on their species and indicated by their color.
+## Usos
 
-### Hyperslugs
- 
-Hyperslugs, which are yellow with blue spines, have the innate [[Cytonics\|cytonic]] ability to travel through the dimension of the [[Delver\|delvers]]. They are used by the Superiority as hyperdrives since they do not risk drawing the delvers into the universe. To do so, a cage containing the taynix is inserted into a Superiority hyperdrive. During a hyperjump, the hyperslug produces a [[Cytonics\|cytonic]] scream, which distracts the delvers from the passing ship. This scream is apparently only perceptible for beings with cytonic abilities. Cytonics onboard can, intentionally or unintentionally, interfere with the ship's hyperjump process and cause a malfunction, which is usually resolved by replacing the taynix in use with a new one. Engineers can be reluctant to swap in a fresh taynix, though, because doing so leads to a lot of paperwork.
+Los taynix tienen varias habilidades [[Citónica (habilidad)\|citónicas]] diferentes, la específica depende de su especie y viene indicada por su color.
 
-### Boomslugs
-Boomslugs, which are red and black, have an ability that greatly resembles a [[Mindblade\|mindblade]]. When thinking of a delver or else threatened, they send out a powerful force in all directions that is capable of injuring humans. Their attack inflicts a score of shallow cuts on whatever is threatening them. They are generally left alone, due to the danger of mishandling one and setting it off. They can also be used as a sort of "ammo" in powerful hyperweapons like the one on [[Wandering Leaf\|Wandering Leaf]].
+### Hiperbabosas
 
- 
-### Inhibitor slugs
-Inhibitor slugs are blue and green Taynix. FM found this fourth variety of taynix aboard a Superiority ship on [[ReDawn (planet)\|ReDawn]]. They are used as cytonic inhibitors, enabling them to create a large invisible bubble in which cytonic abilities are prevented from being used. Using one’s abilities within this bubble requires a cytonic key, which is likely only known at first by the one who initially interfaced with the taynix.
+![[attachments/184px-Doomslug.png|]] 
+Las hiperbabosas,[4] de color amarillo con espinas azules, tienen la capacidad [[Citónica (habilidad)\|citónica]] innata de viajar por la dimensión de los [[Zapador\|zapadores]]. Son utilizadas por la Supremacía como hipermotores, ya que no corren el riesgo de arrastrar a los zapadores al universo.[1] Para ello, se inserta una jaula que contiene el taynix en un hipermotor de la Supremacía. Durante un hipersalto, las hiperbabosas producen un grito [[Citónica (habilidad)\|citónico]], que distrae a los zapadores del paso de la nave.[22] Al parecer, este grito sólo es perceptible para los seres con habilidades citónicas.[23] Los citónicos a bordo pueden, intencionadamente o no, interferir con el proceso de hipersalto de la nave y causar un mal funcionamiento, que normalmente se resuelve sustituyendo el taynix en uso por uno nuevo.[7][24] Sin embargo, los ingenieros pueden mostrarse reacios a cambiar un taynix por otro nuevo, ya que ello conlleva mucho papeleo.[25]
 
-### Commslugs
-Commslugs, which are purple and orange, have the ability to communicate cytonically. This communication can be received by traditional technology, however, as [[Platform Prime\|Platform Prime]] was able to receive [[Cuna\|Cuna's]] cytonic transmission without needing a commslug. They are also capable of sending double signals, like one named [[Comfort\|Comfort]] did to help [[Spensa\|Spensa]] reach [[Jorgen\|Jorgen]] when she was captured by [[Brade\|Brade]] and [[Winzik\|Winzik]]. They can manage multiple transmissions at once, acting as operator.
+### Babosas explosivas
 
-### Rainbow Taynix
-This variety of taynix has spines that faded between different colors of the rainbow. They are able to create illusions, which they use to alter their own appearance, possibly to hide from [[Delver\|Delvers]], if they were ever to come near one of these slugs.
+Las babosas explosivas,[4] que son rojas y negras, tienen una habilidad que se parece mucho a una [[Hoja mental\|hoja mental]]. Cuando piensan en un zapador o se ven amenazados, lanzan una poderosa fuerza en todas direcciones capaz de herir a los humanos. Su ataque inflige una veintena de cortes superficiales a lo que sea que les esté amenazando. Generalmente se dejan solos, debido al peligro de manipularlos mal y hacerlos estallar.[26] También pueden utilizarse como una especie de «munición» en potentes hiperarmas como la de [[Hoja Errante]].
 
-### Other Types
-Rig and Jorgen discovered several new types of taynix on Detritus. There are wrinkled grey ones with black and white spines, taynix that are blackish that shine with an iridescent blue sheen, and slugs that are smaller than the others, that are teal colored with pink spines. The abilities of these taynix are all unknown.
+![[attachments/220px-Inhibitor_Taynix_by_Colonel_Popcorn.png|]] 
 
-## History
-Prior to the rise of the Superiority, humans were likely aware of the cytonic powers of the taynix; Commander [[Spears\|Spears']] order to [[M-Bot\|M-Bot]] to look for mushrooms was likely because he was trying to find a taynix to power his cytonic hyperdrive.
-In order to cover up the taynix's role in cytonic hyperdrives and maintain a monopoly over FTL travel across the galaxy, the Superiority claimed the taynix were highly venomous invasive species. The Superiority also sent out teams to exterminate taynix that in reality were presumably collecting the taynix in order to power their hyperdrives.
-During her exploration of the Detritus caves, Spensa found a taynix which she nicknamed [[Doomslug\|Doomslug]] and kept as a pet.
-Immediately before the invasion of Detritus, [[Jorgen\|Jorgen]] found a colony of several hundred taynix deep in the caves of Detritus. Many taynix were then paired with humans, and were commonly carried by pilots.
-After the fall of the [[Superiority\|Superiority]], the taynix created a treaty with the [[Delver\|delvers]] requiring permission from the delvers to bring others through the [[Nowhere\|nowhere]]. They were also tasked with visiting planets and judging if the inhabitants were allowed offworld. Many chose to live on [[Detritus\|Detritus]], as it was found to be an ideal habitat for them.
+### Babosas inhibidoras
 
-## Notable Taynix
-For a full list see, see :Category:Taynix.
+Las babosas inhibidoras son taynix azules y verdes.[27] FM encontró esta cuarta variedad de taynix a bordo de una nave de la Supremacía en [[ReAlba (planeta)\|ReAlba]]. Se utilizan como inhibidores citónicos, lo que les permite crear una gran burbuja invisible en la que se impide el uso de habilidades citónicas. El uso de las habilidades de uno dentro de esta burbuja requiere una clave citónica, que es probable que sólo la conozca la persona que inicialmente interactuó con el taynix.[5]
 
-[[Doomslug\|Doomslug]]
-[[Chubs\|Chubs]]
-[[Boomslug\|Boomslug]]
-[[Gill\|Gill]]
-[[Drape\|Drape]]
-[[Happy\|Happy]]
-[[Twist\|Twist]]
-[[Fine\|Fine]]
-[[Comfort\|Comfort]]
+### Babosas de comunicación
 
+Las babosas de comunicación,[4] que son de color púrpura y naranja, tienen la capacidad de comunicarse citónicamente. Esta también puede ser recibida por la tecnología tradicional, al igual que [[Plataforma Primaria]] fue capaz de recibir la transmisión citónica de [[Cuna]] sin necesidad de una babosa de este tipo.[28][29] También son capaces de enviar señales dobles.[18]
 
+## = Taynix arco iris
 
-https://coppermind.net/wiki/Taynix
+Esta variedad de taynix tiene espinas que se difuminan entre los diferentes colores del arco iris.[27] Son capaces de crear ilusiones, que utilizan para alterar su propia apariencia.[30]
+
+### Otros tipos
+
+Gali y Jorgen descubrieron varios tipos nuevos de taynix en Detritus. Los hay grises arrugados con espinas blancas y negras, taynix que son negruzcos que brillan con un resplandor azul iridiscente, y babosas que son más pequeñas que las otras, que son de color verde azulado con espinas rosas. Las habilidades de estos taynix son todas desconocidas.[27]
+
+## Historia
+
+Antes del surgimiento de la Supremacía, los humanos probablemente conocían los poderes citónicos de los taynix; la orden del comandante [[Spears]] a [[M-Bot]] de buscar setas probablemente se debía a que intentaba encontrar un taynix para alimentar su hipermotor citónico.[1]
+
+Para encubrir el papel de los taynix en los hipermotores y mantener el monopolio de los viajes FTL por la galaxia, la Supremacía afirmó que los taynix eran especies invasoras altamente venenosas.[19][1] La Supremacía también envió equipos para exterminar a los taynix que, en realidad, los recolectaban para alimentar sus hipermotores.[20]
+
+Durante su exploración de las cuevas de Detritus, Spensa encontró un taynix al que apodó [[Babosa Letal]] y tuvo como mascota. [2]
+
+Inmediatamente antes de la invasión de Detritus, [[Jorgen]] encontró una colonia de varios cientos de taynix en las profundidades de las cuevas de Detritus.[15]
+
+## Taynix destacados
+
+- [[Babosa Letal]]
+
+- [[Mofletes]]
+
+- [[Babosa Explosiva]]
+
+- [[Branquia]]
+
+- [[Trapo]]
+
+- [[Feliz]]
+
+- [[Vuelta]]
+
+- [[Bien]]

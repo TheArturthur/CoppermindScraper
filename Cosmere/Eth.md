@@ -1,38 +1,38 @@
-|**Eth**|
+---
+url: "https://es.coppermind.net/wiki/Eth"
+---
+|**Eth **||
 |-|-|
-|**Siblings**|[[Mart\|Mart]]|
-|**Died**|c. Nanab 1174, murdered during theft of [[Honorblade\|Honorblade]] from [[Bridge Four\|Bridge Four]]|
-|**Abilities**|[[/wiki/Knights Radiant#Squires]] for [[Order of Windrunners\|Order of Windrunners]]|
-|**Groups**|[[Bridge Four\|Bridge Four]], Sadeas army , Kholin army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Hermanos **|[[Mart]][1]|
+|**Fallecido **|c. Nanab 1174, asesinado durante el robo de la [[Hoja de Honor\|hoja de Honor]] del [[Puente Cuatro]][2]|
+|**Capacidades **|[[Caballeros Radiantes\|Escudero Radiante]] de la [[Orden de los Corredores del Viento]][3]|
+|**Grupo **|[[Puente Cuatro]]🐱︎, Ejército de Sadeas (anteriormente), Ejército de Kholin|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Eth** is a member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]]. [[Mart\|Mart]] is his brother.
+**Eth** es un miembro del [[Puente Cuatro]] en [[Roshar]].[4] [[Mart]] es su hermano.[4]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Eth parece tener una personalidad jovial y disfruta burlándose de sus amigos, incluyendo a [[Cikatriz]] y [[Roca]].[5][6] Como muchas personas, es relativamente ignorante con respecto a la cultura de los [[Oyentes\|oyentes]].[6]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Eth seems to have a good-humored personality and enjoys needling his friends, including [[Skar\|Skar]] and [[Rock\|Rock]]. Like many people, he is relatively ignorant regarding [[Listener\|listener]] culture.
+Eth y varios otros hombres del puente reciben entrenamiento básico de medicina de campo por parte de [[Kaladin]].[7] También tiene entrenamiento en combate y presumiblemente se le considera un combatiente competente, ya que se le asigna la tarea de proteger al rey en varias ocasiones.[1] Eth se convierte en un escudero [[Corredor del Viento]] de [[Kaladin]], lo que le otorga algunas habilidades limitadas con la [[Luz tormentosa]] cuando está cerca de Kaladin.[8] Él fue uno de los hombres del puente que llevaron la [[Hoja de Honor\|hoja de Honor]] de [[Jezrien]], aunque no está claro si realmente la utilizó.[2]
 
-## Attributes and Abilities
-Eth and a number of the other bridgemen receive basic field medic training from [[Kaladin\|Kaladin]]. He also has combat training and is presumably considered to be a competent fighter, since he is assigned to guard the king on several occasions. Eth becomes a [[Windrunner\|Windrunner]] squire to [[Kaladin\|Kaladin]], giving him some limited abilities with [[Stormlight\|Stormlight]] when he is near Kaladin. He was one of several bridgemen that carried [[Jezrien\|Jezrien's]] [[Honorblade\|Honorblade]], although it is unclear if he actually used it.
+## Historia
 
-## History
-Eth and [[Mart\|Mart]] were caught planning to desert, and they were sent to the [[Bridge crew\|bridge crews]] as punishment.
-After [[Dalinar\|Dalinar]] freed Bridge Four, Eth often served as a personal guard for the Kholins alongside his brother and other Bridge Four members. He guarded the door during a meeting that Dalinar and [[Elhokar\|Elhokar]] held at the [[Pinnacle\|Pinnacle]], preventing anyone but Highprinces from entering without permission. During [[Szeth\|Szeth's]] attack on Dalinar, Mart and Eth were assigned to guard the king. After the attack, Eth treated [[Adolin\|Adolin's]] and Dalinar's wounds before Kaladin returned to them. Eth also served as a guard for Adolin. He was present during one of Kaladin's [[Shardblade\|Shardblade]] training sessions and guarded the room where Adolin prepared for his duel against four [[Shardbearer\|Shardbearers]].
-Eth survived Szeth's attack on Dalinar during the [[Battle of Narak\|Battle of Narak]], but his brother Mart did not; Eth mourned over his body.
-He was present during [[Shallan\|Shallan's]] investigation of [[Re-Shephir\|Re-Shephir]] and did not seem to fear the [[Unmade\|Unmade]].
-Eth became a Radiant squire to Kaladin and in one training session stuck a rock to his hand with an errant [[Lashing\|Lashing]], amusing his friends.
-During another practice exercise of Bridge Four, Eth used the term "shellheads" in reference to the [[Voidbringers\|Voidbringers]] before hastily telling [[Rlain\|Rlain]] that he didn't mean any offense. He asked Rlain if he knew why the [[Fused\|Fused]] were attacking trade caravans on the [[Shattered Plains\|Shattered Plains]]. Eth called the Fused Rlain's "kinsmen," to which Rlain responded by saying that the Fused were his enemy and he and his people had spent their entire lives hiding from their old gods.
-Before the [[Battle of Thaylen Field\|Battle of Thaylen Field]], [[Taravangian\|Taravangian]] sent a member of the [[Diagram (group)\|Diagram]] to Bridge Four's barracks to steal [[Jezrien\|Jezrien's]] [[Honorblade\|Honorblade]], which Eth was holding at the time. The assassin used [[Teft\|Teft's]] Bridge Four uniform coat as a disguise to get into the area. During the attack, Rock and [[Bisig\|Bisig]] were badly injured and Eth was killed. Teft had sold his coat to fund his [[Firemoss\|firemoss]] addiction, and he felt responsible for Eth's death.
+Eth y [[Mart]] fueron descubiertos planeando desertar y fueron enviados a las [[Cuadrilla del puente\|cuadrillas de los puentes]] como castigo.[3]
 
+Después de que [[Dalinar]] liberara al Puente Cuatro, Eth a menudo sirvió como guardia personal de los Kholin junto a su hermano y otros miembros del Puente Cuatro. Guardó la puerta durante una reunión que Dalinar y [[Elhokar]] tuvieron en el [[Pináculo (Roshar)\|Pináculo]], impidiendo que entrase cualquiera que no fuese alto príncipe sin permiso.[4] Durante el ataque de [[Szeth]] a Dalinar, Mart y Eth fueron asignados para proteger al rey.[1] Después del ataque, Eth trató las heridas de [[Adolin]] y Dalinar antes de que Kaladin regresase con ellos.[7] Eth también sirvió como guardia para Adolin. Estuvo presente durante una de las sesiones de entrenamiento con [[Hoja esquirlada\|hoja esquirlada]] de Kaladin[9] y guardó la habitación donde Adolin se preparaba para su duelo contra cuatro [[Portador de esquirlada\|portadores de esquirlada]].[10]
 
+Eth sobrevivió al ataque de Szeth a Dalinar durante la [[Batalla de Narak]], pero su hermano Mart no lo hizo; Eth lloró sobre su cuerpo.[11]
 
-https://coppermind.net/wiki/Eth
+Estuvo presente durante la investigación de [[Shallan]] sobre [[Re-Shephir]] y no parecía temer al [[Deshecho]].[5][12]
+
+Eth se convirtió en un escudero Radiante de Kaladin y, en una sesión de entrenamiento, pegó una piedra a su mano con un [[Enlace\|enlace]] de adhesión, divirtiendo a sus amigos.[8]
+
+Durante otro ejercicio de práctica del Puente Cuatro, Eth utilizó el término "cabezas de concha" en referencia a los [[Portadores del Vacío]] antes de decir apresuradamente a [[Rlain]] que no quería ofender. Le preguntó a Rlain si sabía por qué los [[Portadores del Vacío]] estaban atacando caravanas comerciales en las [[Llanuras Quebradas]]. Eth llamó a los fusionados los "parientes" de Rlain, a lo que Rlain respondió diciendo que los Portadores del Vacío eran sus enemigos y él y su gente habían pasado toda su vida escondiéndose de sus antiguos dioses.[6]
+
+Antes de la [[Batalla de la Explanada Thayleña]], [[Taravangian]] mandó a un miembro del [[Diagrama (grupo)\|Diagrama]] a los barracones de Puente Cuatro para robar la [[Hoja de Honor]] de [[Jezrien]], que Eth tenía en ese momento.[2][13] El asesino utilizó la chaqueta del uniforme del Puente Cuatro de [[Teft]] como disfraz para entrar en la zona. Durante el ataque, Roca y [[Bisig]] resultaron gravemente heridos y Eth fue asesinado.[2] Teft se sintió responsable de la muerte de Eth.[14]

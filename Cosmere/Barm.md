@@ -1,20 +1,22 @@
-|**Barm**|
+---
+url: "https://es.coppermind.net/wiki/Barm"
+---
+|**Barm **||
 |-|-|
-|**Profession**|Chef|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Chef|
+|**Residencia **|[[Piedralar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-Barm is a [[Darkeyed\|darkeyed]] chef who works in the kitchen of the citylord's mansion in [[Hearthstone\|Hearthstone]] on [[Roshar\|Roshar]].
+Barm es un chef [[Ojos oscuros\|ojos oscuros]] que trabaja en la cocina de la mansión del consistor de [[Piedralar]], en [[Roshar]].[1]
 
-## Appearance and Personality
-Barm is a tall, slender, [[Darkeyed\|darkeyed]] man. He also has dark hair that he wears braided. 
-While managing his kitchen Barm often walks down the line of the kitchen counter, banging the long metal spoon he carries on a pot or pan every time he gives an order to his subchefs. Barm is an experienced chef and is used to preparing separate food for children in the kitchens.
+## Aparencia y personalidad
 
-## History
-Barm worked as the head chef in the kitchens of Citylord [[Wistiow\|Wistiow's]] mansions, managing the kitchen and several other subchefs. Following Wistiow's death, the new citylord, [[Roshone\|Roshone]] kept Barm on as the chef. When [[Lirin\|Lirin]] came to the mansion to discuss the spheres he had been given by Wistiow, he sent [[Kaladin\|Kaladin]] away to the kitchens for a child's meal. When Barm saw Kaladin enter the kitchens, he knew instantly why he had come and had a servant bring him flatbread and fruited [[Tallew\|tallew]] rice.
+Barm es un hombre [[Ojos oscuros\|ojos oscuros]] alto y delgado.[1] Tiene el pelo oscuro y lo lleva recogido en trenzas.
 
+Mientras dirige su cocina, Barm camina entre las encimeras y va golpeando una olla o sartén con una larga cuchara de metal cada vez que da una orden a sus ayudantes.[1] Barm es un chef con experiencia y está acostumbrado a preparar comida diferente para los niños en la cocina.
 
+## Historia
 
-https://coppermind.net/wiki/Barm
+Barm trabajó como el chef jefe de las cocinas de las mansiones del consistor [[Wistiow]], administrando la cocina y a otros cocineros.[1] Depués de la muerte de Wistiow, el nuevo consistor, [[Roshone]] mantuvo a Barm como chef. Cuando [[Lirin]] fue a la mansión a discutir sobre las esferas que había recibido de Wistiow, envió a [[Kaladin]] a la cocina para que pidiera una comida para niños. Cuando Barm vió entrar a Kaladin, supo inmediatamente porque había venido y hizo que un sirviente le trajera pan y arróz de [[Taliú\|taliú]] afrutado.

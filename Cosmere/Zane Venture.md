@@ -1,77 +1,75 @@
-|**Zane Venture**|
+---
+url: "https://es.coppermind.net/wiki/Zane_Venture"
+aliases:
+  - "Zane"
+---
+|**Zane Venture **||
 |-|-|
-||
-|**[[House Venture\|House Venture]]**|
-|**Parents**|[[Straff\|Straff]]|
-|**Siblings**|[[Elend\|Elend]]|
-|**Died**|1023 [[Final Empire\|FE]]|
-|**Abilities**|[[Allomancy\|Mistborn]], [[Hemalurgy\|Hemalurgist]]|
-|**Aliases**|The Watcher|
-|**Birthplace**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|![[attachments/200px-Zane_portrait.png]]||
+|**[[Casa Venture]] **||
+|**Padres **|[[Straff]]|
+|**Hermanos **|[[Elend]]|
+|**Fallecido **|1023 [[Imperio Final\|IF]]|
+|**Capacidades **|[[Alomancia\|Nacido de la bruma]], [[Hemalurgia\|Hemalurgo]]|
+|**Apodos **|El Acechante|
+|**Lugar de nacimiento **|[[Luthadel]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Zane Venture** is a [[Allomancer\|Mistborn]] on the planet of [[Scadrial\|Scadrial]]. He is the illegitimate son of [[Straff Venture\|Straff Venture]] and the half-brother to [[Elend Venture\|Elend Venture]]. 
+**Zane Venture** es un [[Alomancia\|nacido de la bruma]] del planeta [[Scadrial]]. Es el hijo ilegítimo de [[Straff Venture]] y medio hermano de [[Elend Venture]].
 
-## Contents
+## Apariencia y Personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Relationships. [[#Relationships]] 
+![[attachments/200px-Zane_by_Ydunn_Lopez.jpg|]] 
+Zane comparte ciertos rasgos fenotípicos con su familia, tales como el pelo marrón rizado, que suele dejarse más corto que su hermano. Tiene una constitución nervuda, una cara estrecha y estatura media. Suele vestir todo de negro y, a pesar de ser un nacido de la bruma, no lleva una [[Capa de brumas\|capa de brumas]].[1] Zane tuvo una infancia dura, ya que Straff mantuvo su existencia en secreto debido a su ilegitimidad. A causa de una combinación de su dura infancia y la influencia ejercida por [[Ruina]], tiene una personalidad inestable e incurre en comportamientos desadaptativos tales como la autolesión.
 
-4. [[#Vin]] 
-4. [[#Straff]] 
-4. [[#Amaranta]] 
+Zane tiene un clavo [[Hemalurgia\|hemalúrgico]] que se colocó él mismo, presumiblemente influido por [[Ruina]].[2] En cualquier caso, una consecuencia del clavo es que Ruina puede hablar con él, y a menudo le dice que mate a todo el mundo a su alrededor, haciéndole creer que está loco. Zane se niega a dejar que su locura le controle y se resiste a seguir las órdenes de Ruina, llamándole Dios cuando piensa en la voz de su cabeza, pero aun así ignorándola.[3]
 
+Sin la influencia de Ruina, Zane se habría vuelto menos loco, pero más despiadado, más similar a su padre,[4] y habría sido más parecido a Kelsier.[5]
 
-5 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+![[attachments/230px-MB-Deckbuilder_Card_-_Precise_Shot_by_Gal_Or.jpg|*Tiro preciso*]] 
+Zane es un nacido de la bruma poderoso, el más fuerte que [[Vin]] ha conocido desde [[Kelsier]]. Esto es, en parte, gracias al clavo [[Hemalurgia\|hemalúrgico]] de [[Acero\|acero]] que tiene en el corazón, que le otorga gran fuerza al usar acero [[Alomancia\|alomántico]].[6] Fue uno de los pocos nacidos de la bruma que tenía acceso al [[Duraluminio\|duraluminio]] en el [[Imperio Final]].
 
-## Appearance and Personality
- 
-Zane shares certain phenotypic characteristics with his family such as brown curly hair, which he tends to keep shorter than his brother. He has a wiry build with a narrow face and is of medium height. He often wears all black and, despite being a Mistborn, does not wear a [[Mistcloak\|mistcloak]]. Zane had a difficult childhood, as Straff kept his existence secret due to his illegitimacy. Because of a combination of his harsh upbringing and [[Ruin\|Ruin's]] influence upon him, Zane has an unstable personality, and engages in dysregulated behavior such as self-harm. 
-Zane has a [[Hemalurgic\|Hemalurgic]] spike he placed himself, presumably under [[Ruin\|Ruin's]] influence; however, a consequence of this spike is that Ruin can speak with Zane, and often tells him to kill everyone around him, leading Zane to believe he is insane. Zane refuses to let his insanity control him and he resists following Ruin's orders, calling him God when thinking about the voice in his head, but otherwise ignoring it.
-Without Ruin's influence, Zane would have been less crazy but more ruthless, much like his father, and would have been more similar to Kelsier.
+## Historia
 
-## Attributes and Abilities
-  *Precise Shot*
-Zane is a powerful Mistborn, the strongest [[Vin\|Vin]] has met since [[Kelsier\|Kelsier]]. This is, in part, thanks to a [[Steel\|steel]] [[Hemalurgic\|Hemalurgic]] spike in his heart, which grants him great strength when using [[Allomantic\|Allomantic]] steel. He is one of the few Mistborn in the [[Final Empire\|Final Empire]] who has had access to [[Duralumin\|duralumin]].
+En algún momento después de Romper, consiguió y se clavó a sí mismo un clavo hemalúrgico.[7][8]
 
-## History
-At some point after he Snapped, Zane obtained, and stabbed himself with, a Hemalurgic spike.
-First known as the Watcher, Zane was later identified by [[Vin\|Vin]] when he came to the city with a message from [[Straff\|Straff]]. 
-During their conversation outside of Straff's tent, Vin came to believe that Zane had Snapped in the [[Pits of Hathsin\|Pits of Hathsin]] due to scars seen on his arms. However, this was actually just due to his habit of self-harm to block out Ruin's voice and make his father uncomfortable.
-Straff, suspicious of his son, believed that Zane was constantly attempting to assassinate him. Whenever Straff thought he had been poisoned by his son, he sought help from his former mistress, [[Amaranta\|Amaranta]], who provided him with an antidote. Unfortunately for Straff, Zane and Amaranta were lovers and the woman was working with Zane to convince Straff he had been poisoned, while instead providing him with an addictive substance masked as an antidote. Zane capitalized on the substance's withdrawal effects to convince Straff he was repeatedly being poisoned. Eventually, Straff attempted to have Zane killed in his sleep. Zane, however, had hired a man in the camp to signal if someone was approaching his tent, and managed to escape. He then left Straff's camp to seek out Vin and take her away from Luthadel. 
+Primero conocido como el Acechante, luego fue identificado por [[Vin]] cuando llegó a la ciudad con un mensaje de [[Straff]].
 
->“*You know the really funny thing, Zane? The most amusing part of all this? You're not insane. You never were.*”
-\-Ruin[11]
+Durante su conversación fuera de la tienda de este, Vin llegó a creer que Zane había roto en los [[Pozos de Hathsin]] debido a las cicatrices de sus brazos. Sin embargo, esto se debía simplemente a su hábito de autolesionarse para bloquear la voz de Ruina y molestar a su padre.[9]
 
-Wanting Vin to himself, Zane attempted to convince her that she did not belong in Elend's world, and instead should run away with him. As an attempt to sway her, he sent several of Straff's Allomancers to attack Vin and Elend during an assembly meeting meant to determine the future leadership in Luthadel, reminding her of just how efficiently she could kill and capitalizing on her insecurity about deserving to be with Elend. Zane later approached Vin regarding the attack and told her that [[Ashweather Cett\|Cett]] had been behind the assassination attempt. Zane offered to help Vin get revenge and the two descended upon the portion of Cett's army that was housed in [[House Hasting\|Keep Hasting]], killing roughly a third of the enemy soldiers. Vin hesitated when presented with the opportunity to kill Cett, prompting Zane to try and kill the man instead. Vin persuaded him otherwise, leaving Cett alive. 
-Zane visited Vin one last time to try and persuade Vin to leave with him, promising they could go wherever she wanted. Conflicted, Vin began to follow Zane before deciding that leaving was the wrong choice, realizing that the chief difference between Zane and Elend was that the latter trusted her. She attempted to voice her concerns to Zane; however, he became filled with rage and attacked her, using atium to give himself an advantage. Several times throughout their fight, Zane repeated that Vin was supposed to save him, presumably from his insanity and Ruin's voice. In the end, Vin used Zane's reactions to her atium shadow to give herself two atium shadows, changing her attack based on Zane's counteraction to her own shadow, and stabbed him in the neck, killing him. As he died, Ruin revealed to Zane that he had never been insane.
+Straff sospechaba de Zane y creía que estaba intentando asesinarle constantemente. Cada vez que pensaba que su hijo le había envenenado, buscaba ayuda de su antigua amante, [[Amaranta]], que le daba un antídoto.[3] Desafortunadamente para Straff, Zane y Amaranta eran amantes y la mujer estaba trabajando con él para convencer a Straff de que había sido envenenado, mientras le proporcionaba en su lugar una sustancia adictiva camuflada como antídoto.[10] Zane aprovechó los efectos de la abstinencia para convencer a Straff de que estaba siendo envenenado repetidamente. Llegó un momento en el que Straff intentó matar a Zane mientras dormía. Sin embargo, este había contratado a un hombre en el campamento para que le avisara si alguien se acercaba a su tienda, y consiguió escapar. Después de esto abandonó el campamento de Straff y fue a buscar a Vin para llevársela de Luthadel.
 
-## Relationships
+>“*¿Sabes lo que resulta verdaderamente gracioso, Zane? ¿Lo más divertido de todo esto? No estás loco.*”
+>\- Ruina[11]
+
+Queriendo a Vin para él, Zane intentó convencerla de que no pertenecía al mundo de Elend, y que debería huir con él. En un intento de manipularla, envió a varios alomantes de Straff a atacar a Vin y Elend durante una asamblea decisiva para el futuro liderazgo de Luthadel, recordándole a esta lo eficaz que era matando y ahondando en su inseguridad sobre merecer estar con Elend. Después de esto, Zane fue a decirle a Vin que [[Ashweather Cett\|Cett]] era el que estaba detrás del intento de asesinato. Le ofreció ayuda para vengarse y los dos terminaron atacando la [[Casa Hasting\|fortaleza Hasting]] donde se encontraba parte del ejército de Cett, destruyendo alrededor de un tercio de este. Vin dudó cuando tuvo la oportunidad de matar a Cett, incitando a Zane a hacerlo él. Vin consiguió convencerle de lo contrario, dejando a Cett con vida.
+
+La visitó una última vez para intentar convencerla de irse con él, prometiéndole que irían donde ella quisiera. Dubitativa, Vin comenzó a seguirle antes de decidir que marcharse era un error, dándose cuenta de que la mayor diferencia entre Zane y Elend era que el segundo confiaba en ella. Intentó explicarle sus preocupaciones, pero a este le dio un ataque de cólera y la atacó, utilizando atium para tener ventaja. Varias veces durante la pelea, Zane repitió que se suponía que Vin debía salvarle, presumiblemente de la locura y de la voz de Ruina. Al final, Vin utiliza las reacciones de Zane a su sombra de atium para crear dos sombras, cambiando su ataque basándose en las reacciones de Zane, y le apuñaló en el cuello, matándolo.[11] Mientras moría, Ruina le reveló que nunca había estado loco.
+
+## Relaciones
+
 ### Vin
-  Fighting <<Vin\|Vin>>
->“*I thought, maybe, if you could fight and see just how powerful you were, you'd shake yourself free of Elend’s grip.*”
-\-Zane[12]
 
+![[attachments/250px-Vin_vs_Zane.jpg|Peleando con <<Vin\|Vin>>]] 
 
-Zane is intrigued by Vin from the start, as she is the only one the voice in his head doesn't tell him to kill. This leads him to think that she's supposed to save him, although it was actually because Ruin didn't want to risk Zane actually listening to him and killing the [[Shard\|Shard's]] most instrumental pawn. He watches Vin from afar, and helps her slightly during a fight with a group of Allomancer assassins. Though they are on different sides of the conflict, Zane and Vin often duel in the mists together, engaging in chases and other games. Though they fight, they don't actually try to kill each other. During these outings, Zane routinely tells Vin how she's being used by Elend. When he tries to get Vin to run away with him, she refuses. Zane attacks her, seriously this time, and Vin kills him despite his atium.
+>“*Pensé que, si podías luchar y ver lo poderosa que eras, te librarías del yugo de Elend. *”
+>\- Zane[12]
+
+Vin intriga a Zane desde el principio, ya que es la única persona a la que la voz de su cabeza no le dice que mate. Esto le lleva a pensar que ella iba a salvarle, aunque realmente se debía a que Ruina no quería arriesgarse a que Zane le hiciera caso y matara al peón más importante de la [[Esquirla]].[11] Observa a Vin desde lejos, y le ayuda un poco durante su batalla con un grupo de alomantes asesinos.[13] Aunque se encuentran en bandos opuestos del conflicto, Zane y Vin a veces se baten en duelo en la niebla, con persecuciones u otros juegos. Aunque pelean, no intentan matarse realmente.[14] Durante estas salidas, Zane le insiste a Vin que está siendo usada por Elend.[15] Cuando intenta que ella se escape con él, se niega. Zane la ataca, esta vez en serio, y Vin le mata a pesar de su atium.[11]
 
 ### Straff
->“*A man shouldn't kill his own father.*”
-\-Zane[16]
 
+>“*Un hombre no debe matar a su padre. *”
+>\- Zane[16]
 
-Zane's relationship with his father is somewhat antagonistic. Although Zane completes missions that Straff sends him on, he also commonly cuts himself in front of the man to make him uncomfortable -- but he also does it in order to block out Ruin's telling him to kill Straff, as he believes that a man shouldn't kill his father. Furthermore, he believes Ruin's voice to be an indicator of his own insanity, and therefore wouldn't trust himself to be in Straff's place. Despite this, he doesn't stop one of Straff's serving girls from attempting to poison the man, and he lets him assume that Zane poisoned him whenever Straff experiences the withdrawal symptoms of [[Black Frayn\|Black Frayn]].
+La relación de Zane con su padre es algo antagónica. Aunque realiza las misiones que se le encargan, también suele autolesionarse delante de su padre para molestarle, pero también lo hace para bloquear la voz de Ruina que le dice que le mate, ya que cree que un hombre no debe matar a su padre.[16] También cree que la voz de Ruina es un signo de su locura, y por eso no confía en sí mismo para estar cerca de Straff. A pesar de esto, no impide que una de las sirvientas de Straff intente envenenarle, y permite que crea que es él quien lo está haciendo cada vez que experimenta síntomas de abstinencia al [[Fraín negro\|fraín negro]].[3]
 
 ### Amaranta
-Amaranta is Zane's lover, while also being a mistress to Straff Venture. She is a skilled herbalist, and gave Zane the idea to use Black Frayn on Straff.
-During her affair with Zane, he would often cut her in the same way he cut himself, but he made her feel desirable again. Zane then became distant, and Amaranta blamed Straff.
 
+Amaranta es la amante de Zane, a la vez que amante de Straff Venture. Es una experta herborista, y dio a Zane la idea de utilizar fraín negro en Straff.
 
-
-https://coppermind.net/wiki/Zane_Venture
+Durante su romance con Zane, éste la cortaba a menudo de la misma forma que se cortaba a sí mismo, pero la hacía sentirse deseable de nuevo. Entonces Zane se distanció, y Amaranta culpó a Straff.

@@ -1,23 +1,22 @@
-|**Durk**|
+---
+url: "https://es.coppermind.net/wiki/Durk"
+---
+|**Durk **||
 |-|-|
-|**Profession**|Soldier in Amaram's army|
-|**Groups**|Amaram's army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Soldado en Ejército de Amaram|
+|**Grupo **|Ejército de Amaram|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*Don't hedge bets with your life, Kaladin. Don't put in a chip when you have a pocket full of marks. Bet them all or leave the table.*”
-\-Durk's advice to Kaladin[1]
+>“*No escatimes apuestas con tu vida, Kaladin. No pongas un chip cuando tienes una bolsa llena de marcos. Apuéstalo todo o deja la mesa. *”
+>\- Consejo de Durk a Kaladin[1]
 
+**Durk** es un [[Roshariano\|roshariano]]--probablemente sirviendo en el ejército del brillante [[Meridas Amaram]]-- y posiblemente una de las figuras mentoras o amistades de [[Kaladin]] antes de su llegada a las [[Llanuras Quebradas]].[1]
 
-**Durk** is a [[Rosharan\|Rosharan]]--probably serving in Brightlord [[Meridas Amaram\|Meridas Amaram's]] army--and likely one of [[Kaladin\|Kaladin's]] mentor figures or friends prior to his arrival on the [[Shattered Plains\|Shattered Plains]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Nothing is known of Durk's appearance. He is a fairly superstitious man, and wears a pair of 'lucky boots' into every battle. Durk believes that one should not hedge when living ones life; he should either commit to something fully or not at all.
+No se sabe nada de la apariencia de Durk. Es un hombre bastante supersticioso y lleva un par de "botas de la suerte" en cada batalla.[2] Durk cree que no se deben hacer concesiones al vivir la vida; uno debería comprometerse completamente con algo o no hacerlo en absoluto.[1]
 
-## History
-It is unknown when Durk and Kaladin met. At some point before Kaladin was enslaved, Durk told Kaladin that he was a natural born soldier and an artist with the spear. He also gave Kaladin advice, telling him not to live his life hedging bets. Kaladin often recalls Durk and his advice later on in his life.
+## Historia
 
-
-
-https://coppermind.net/wiki/Durk
+No se sabe cuándo se conocieron Durk y Kaladin. En algún momento antes de que Kaladin fuese esclavizado, Durk le dijo a Kaladin que era un soldado nato y un artista con la lanza.[3] También le dio consejos a Kaladin, diciéndole que no viviera su vida haciendo concesiones.[1] Kaladin a menudo recuerda a Durk y sus consejos más adelante en su vida.[1][2]

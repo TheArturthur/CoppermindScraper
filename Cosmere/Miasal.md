@@ -1,17 +1,17 @@
-|**Miasal**|
+---
+url: "https://es.coppermind.net/wiki/Miasal"
+---
+|**Miasal **||
 |-|-|
-|**Parents**|[[Harl\|Harl]]|
-|**Born**|c. 1161|
-|**Died**|1166|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Padres **|[[Harl]]|
+|**Nacido en **|c. 1161|
+|**Fallecido **|1166[1]|
+|**Residencia **|[[Piedralar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Miasal** was a [[Darkeyes\|darkeyed]] child from [[Hearthstone\|Hearthstone]] on [[Roshar\|Roshar]].
-At five years old, she suffers a fall, severely breaking her leg and suffering a head injury. [[Kaladin\|Kaladin]] happens to be in the area and manages to cauterize her leg wound and stop the blood loss, but he is not able to save her life. Her father, [[Harl\|Harl]], is distraught when she dies. [[Lirin\|Lirin]] later praises Kaladin's actions, but Kaladin sees Miasal's death as his failure.
+**Miasal** era una niña [[Ojos oscuros\|ojos oscuros]] de [[Piedralar]], en [[Roshar]].
 
-
-
-https://coppermind.net/wiki/Miasal
+A los cinco años sufre una caída, se rompe gravemente una pierna y sufre un traumatismo craneoencefálico. [[Kaladin]] se encuentra por casualidad en la zona y consigue cauterizarle la herida de la pierna y detener la pérdida de sangre, pero no consigue salvarle la vida.[1] Su padre, [[Harl]], se angustia cuando ella muere. [[Lirin]] alaba más tarde las acciones de Kaladin, pero Kaladin ve la muerte de Miasal como su fracaso.[1]

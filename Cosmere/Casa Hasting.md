@@ -1,41 +1,34 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Casa Hasting**|
+---
+url: "https://es.coppermind.net/wiki/Casa_Hasting"
+aliases:
+  - "Torreón Hasting"
+---
+|**Casa Hasting **||
 |-|-|
-|**Tipo**|Familia|
-|**Era**|[[Imperio Final\|Imperio Final]]|
-|**Mundo de origen**||
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Familia|
+|**Era **|[[Imperio Final]], [[Elendel]]|
+|**Mundo de origen **||
+|**Universo **|[[Cosmere]]|
 
-La **Casa Hasting** es una casa [[Noble\|noble]] en [[Scadrial\|Scadrial]]. Es la segunda casa más grande del [[Imperio Final\|Imperio Final]] antes del [[Colapso\|Colapso]]. Durante la época del Imperio Final, tenía la reputación de extremo subterfugio. Tras el Colapso, la mayoría de los miembros de la casa se mudaron a [[BasMardin\|BasMardin]], una ciudad que se encuentra más lejos del centro del imperio que de [[Ciudad Fadrex\|Ciudad Fadrex]].
+La **Casa Hasting** es una casa [[Noble\|noble]] en [[Scadrial]]. Es la segunda casa más poderosa del [[Imperio Final]] antes del [[Colapso]].[1][2] Después del Catacendro, se ubicaron en Elendel, y después de tres siglos continuan siendo una gran y poderosa casa noble.[3]
+
+## Posesiones
+
+### Riqueza y Comercio
+
+Durante el Imperio Final, la Casa Hasting fue una de las casas nobles más ricas.Fueron una casa mercantil, lo que significa que dependian principalmente de los contratos para sobrevivir. Una casa con tan obvia y dominante fuente de ingresos era obvio que también tuviera una debilidad, que acabó por convertirse también en la causa de su caída. Eran unos grandes jugadores en el comercio de armas, teniendo sus propias minas y herrerias de acero.[2][4] Como gran noble casa, los Hastings tuvieron acceso a Nacidos de la bruma, y tenían legalmente el permiso para comprar Atium al Lord Legislador.[5]
 
 ## Fortaleza Hasting
-La fortaleza Hasting es la localización de distintos bailes de [[Luthadel\|Luthadel]]. La fortificación consiste en una alta y ancha torre con otras seis torres más que conectan con la central a través de unos caminos en lo alto. Las siete torres están decoradas con patrones en espiral hechos de vidrieras. En el nivel más alto de la torre principal hay un gran salón de baile: un cámara cuadrada con vidrieras recorriendo todo su perímetro y con techo abovedado. Los invitados acceden a esta estancia mediante un sistema de plataformas y poleas operado por skaa. Los balcones recubren el exterior del nivel más elevado de la torre central.
-[[Ashweather Cett\|Ashweather Cett]] se instala aquí durante el [[Asedio de Luthadel\|asedio de Luthadel]].
+
+La Casa Hasting tiene en propiedad una gran fortaleza en [[Luthadel]]. La fortaleza Hasting es la localización de distintos bailes. La fortificación consiste en una alta y ancha torre con otras seis torres más que conectan con la central a través de unos caminos en lo alto. Las siete torres están decoradas con patrones en espiral hechos de vidrieras. En el nivel más alto de la torre principal hay un gran salón de baile: un cámara cuadrada con vidrieras recorriendo todo su perímetro y con techo abovedado. Los invitados acceden a esta estancia mediante un sistema de plataformas y poleas operado por skaa. Los balcones recubren el exterior del nivel más elevado de la torre central.[6][7]
+
+## Historia
+
+La Casa Hasting se fundó por una persona desconocida en un período de tiempo indeterminado durante el Imperio Final. Se sabe, sin embargo, que para el 1005 [[Imperio Final\|IF]] se había convertido en una gran Casa.[8] Durante este tiempo, los Hasting fueron rivales politicos con la [[Casa Venture]].[9] Adicionalmente, la Casa Hasting estaba conectada con la [[Casa Aime]], aunque no está claro el cómo o qué significa exactamente esto. Durante el período del Imperio Final, tuvieron una reputación de de extremo subterfugio.[2] Los Hasting además tambíen tomaron parte de la última Guerra de Casas del Imperio Final. Durante este conflicto, la Casa Renoux (bajo la guía de [[Kelsier]]) empezaron a extender rumores sobre como la Casa Hasting estaba preparandose para la retirada de la ciudad. En verdad, esas preparaciones no eran tal que así, pero unos documentos falsificados probavan lo contrario, esperando que de esa forma la Casa Renoux pudiera debilitar la posición de los Hastings. Sus aliados empezaron a planear sobre la retirada de los Hasting, con algunos marchandose ellos mismos de la ciudad, mientras algunas personas buscaban comprar armas a otras casas, temiendo que los Hastings no fueran capaces de hacer frente a los contratos que tenían una vez se marchasen.[2] Durante el intento de asesinato por parte de Venture y [[Casa Elariel\| Elariel]] a [[Elend]] el heredero de los Venture, los asesinos vieron la oportunidad de librarse también ellos mismos de los Hasting, aunque su intento fue fustrado por [[Vin]].[10] Durante el conflicto, la Fortaleza Hasting fue atacada más de una docena de veces, con seis veces durante una sola semana, y con la retirada de sus aliados y la bancarrota de sus finanzas, acabó eventualmente cayendo.[4]
+
+Siguiendo la caída de la casa y la muerte de Lord Legislador, la mayoría de miembros supervivientes se mudaron a [[BasMardin]], una cidad lejos de [[Luthadel]]. Se quedarón allí durante el Colapso, y tras el golpe de estado de los [[Aradan Yomen\|Yomen]] algunos miembros, incluyendo a Telden, se movieron a [[Ciudad Fadrex]]. La relación de los Hasting con los Yomen era excelente, y algunos estuvieron presentes durante el asedio a la ciudad de Fadrex.[11] La Casa se recuperó después del Catacendro, y una vez más se convirtio en una de las más poderosas.[3] Sabiendo de su fortaleza e importancia, la Casa Hasting presuntamente tiene un escaño en el senado de Elendel.
 
 ## Miembros
 
-## Notas
-
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[/wiki/Nacidos de la bruma#Era 1]]**|
-|-|-|
-|**Personajes**|[[Vin\|Vin]] · [[Kelsier\|Kelsier]] · [[Sazed\|Sazed]] · [[Elend Venture\|Elend Venture]] · [[Marsh\|Marsh]] · [[Fantasma\|Fantasma]] · [[Edgard Ladrian\|Brisa]] · [[Ham\|Ham]] · [[Clubs\|Clubs]] · [[Dockson\|Dockson]] · [[Straff Venture\|Straff Venture]] · [[Zane Venture\|Zane]] · [[Ashweather Cett\|Ashweather Cett]] · [[Tindwyl\|Tindwyl]] · [[Allrianne Cett\|Allrianne Cett]] · [[TenSoon\|TenSoon]] · [[Aradan Yomen\|Yomen]] · [[Quellion\|Quellion]] · [[Rashek\|El lord Legislador]] · [[Alendi\|Alendi]] · [[Kwaan\|Kwaan]]|
-|**Lugares**|[[Imperio Final (in-world)\| Imperio Final]] · [[Dominio (Imperio Final)\|Dominios]] · [[Luthadel\|Luthadel]] · [[Kredik Shaw\|Kredik Shaw]] · [[Pozos de Hathsin\|Pozos de Hathsin]] · [[Tierra Natal kandra\|Tierra Natal kandra]] · [[Urteau\|Urteau]] · [[Ciudad Fadrex\|Ciudad Fadrex]] · [[Tathingdwen\|Tathingdwen]]|
-|**Etnias y especies**|[[Skaa\|Skaa]] · [[Noble\|Nobles]] · [[Terris\|Terrisanos]] · [[Inquisidor de acero\|Inquisidores]] · [[Koloss\|Koloss]] · [[Kandra\|Kandra]] · [[Espectro de la bruma\|Espectros de la bruma]] · [[Scadriano del sur\|Scadrianos del sur]]|
-|**Organizaciones**|[[Revuelta skaa\|Revuelta skaa]] · [[Ministerio del Acero\|Ministerio del Acero]] · [[Guardador\|Guardadores]] ([[S%C3%ADnodo\|Sínodo]]) · [[Forjamundos\|Forjamundos]]|
-|**Mitología**|[[La Profundidad\|La Profundidad]] · [[Profec%C3%ADas de Terris\|Profecías de Terris]] · [[Pozo de la Ascensi%C3%B3n (in-world)\|El Pozo de la Ascensión]]|
-
-|**[[Nacidos de la bruma (saga)\|Nacidos de la bruma]] ([[Scadrial\|Scadrial]])**|
-|-|-|
-|**Libros [[/wiki/Nacidos de la bruma#Era 1]]**|[[El Imperio Final (libro)\| El Imperio Final]] · [[El Pozo de la Ascensi%C3%B3n (libro)\| El Pozo de la Ascensión]] · [[El H%C3%A9roe de las Eras\|El Héroe de las Eras]] |
-|**Libros [[/wiki/Nacidos de la bruma#Era 2]]**|[[Aleaci%C3%B3n de ley\|Aleación de ley]] · [[Sombras de identidad\|Sombras de identidad]] · [[Brazales de Duelo (libro)\| Brazales de Duelo]] · [[El metal perdido\|El metal perdido]]  |
-|**[[Esquirla\|Esquirlas]]**|[[Conservaci%C3%B3n\|Conservación]] · [[Ruina\|Ruina]] · [[Armon%C3%ADa\|Armonía]]|
-|**Historia**|[[Scadrial cl%C3%A1sico\|Scadrial clásico]] · [[El Imperio Final (in-world)\| El Imperio Final]] · [[Catacendro\|Catacendro]] · [[Elendel\|Elendel]] · [[Scadriano del sur\|Scadriano del sur]]|
-|**Magia**|[[Artes met%C3%A1licas\|Artes metálicas]] ([[Alomancia\|Alomancia]], [[Feruquimia\|Feruquimia]], [[Hemalurgia\|Hemalurgia]]) · [[Nacido del metal\|Nacido del metal]] · [[/wiki/Alomancia#Nacido de la bruma]] · [[Brumoso\|Brumoso]] · [[Sabio\|Sabio]] · [[Ferrin\|Ferrin]] · [[Nacidoble\|Nacidoble]] · [[Composici%C3%B3n\|Composición]] · [[Atium\|Atium]] · [[Lerasium\|Lerasium]] · [[Armonium\|Armonium]] · [[Trellium\|Trellium]]|
-|**Multimedia**|[[Mistborn Adventure Game\|Mistborn Adventure Game‎‎]] · Mistborn: Birthright · [[Pel%C3%ADcula de Nacidos de la bruma\|Película de Nacidos de la bruma]] · Mistborn: House War|
-
-
-
-https://es.coppermind.net/wiki/Casa_Hasting
+[[Telden Hasting]]
+Segundo hijo del líder de la Casa Hasting.[2]

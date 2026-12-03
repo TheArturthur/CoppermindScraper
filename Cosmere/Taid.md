@@ -1,16 +1,16 @@
-|**Taid**|
+---
+url: "https://es.coppermind.net/wiki/Taid"
+---
+|**Taid **||
 |-|-|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hope of Elantris\|The Hope of Elantris]]*|
+|**Capacidades **|[[Elantrino]]|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[La esperanza de Elantris]]*|
 
-**Taid** is an [[Elantrian\|Elantrian]].
-He is the adult supervisor of the [[Roost\|Roost]] in [[New Elantris\|New Elantris]].
+**Taid** es un [[Elantrino\|elantrino]].
 
-
-
-https://coppermind.net/wiki/Taid
+Es el supervisor adulto del [[Nido]] en [[Nueva Elantris]].[1]

@@ -1,13 +1,13 @@
-|**Narbin**|
+---
+url: "https://es.coppermind.net/wiki/Narbin"
+---
+|**Narbin **||
 |-|-|
-|**Type**|Plant|
-|**Used for**|Clothing|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Planta|
+|**Se usa para **|Vestimenta|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Narbin** is a type of simple woven cloth on [[Roshar\|Roshar]].
-It is presumably made from a plant that grows near the [[Unclaimed Hills\|Unclaimed Hills]] and the [[Shattered Plains\|Shattered Plains]], as the [[Listener\|listeners]] wore narbin clothing before they were "discovered" by [[Gavilar Kholin\|Gavilar Kholin]] circa 1165. Narbin cloth may also be used in [[Alethkar\|Alethkar]], as [[Matain\|Matain]] was able to easily identify it.
+**Narbin** es un tipo de tela simple tejida en [[Roshar]].
 
-
-
-https://coppermind.net/wiki/Narbin
+Es de suponer que está hecho de una planta que crece cerca de las [[Colinas Irreclamadas]] y las [[Llanuras Quebradas]], ya que los [[Oyente\|oyentes]] llevaban ropa narbin antes de ser «descubiertos» por [[Gavilar Kholin]] hacia 1165. La tela narbin podría utilizarse también en [[Alezkar]], ya que [[Matain]] fue capaz de identificarla fácilmente.[1]

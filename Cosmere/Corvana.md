@@ -1,13 +1,12 @@
-|**Corvana**|
+---
+url: "https://es.coppermind.net/wiki/Corvana"
+---
+|**Corvana **||
 |-|-|
-|**Profession**|Writer|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Escritora|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Corvana** is a scholar on [[Roshar\|Roshar]].
-Corvana wrote the *[[Analectics\|Analectics]]*, a book that contained at least some quotes from the songs of the [[Vanrial\|Vanrial]] that were thought to be in [[Dawnchant\|Dawnchant]]. A copy of her book was owned by Princess [[Jasnah Kholin\|Jasnah Kholin]] and later used by Brightlady [[Navani Kholin\|Navani Kholin]] in 1173 to confirm that Highprince [[Dalinar Kholin\|Dalinar Kholin]] was speaking in the Dawnchant during his visions.
+**Corvana** es una erudita de [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Corvana
+Corvana escribió *[[Analéctica]]*, un libro que contiene varias frases de canciones de los [[Vanrial]] que se pensaba que estaban escritas en el [[Canto del alba\|canto del alba]].[1] La princesa [[Jasnah Kholin]] tiene una copia de este libro, la cual usa la brillante señora [[Navani Kholin]] en 1173 para confirmar que el alto príncipe [[Dalinar Kholin]] habla en el canto del alba en sus visiones.[1]

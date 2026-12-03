@@ -1,11 +1,9 @@
-|**Vishwadhar**|
+---
+url: "https://es.coppermind.net/wiki/Vishwadhar"
+---
+|**Vishwadhar **||
 |-|-|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Cosmere]]|
 
-**Vishwadhar** is an unknown entity mentioned by [[Prasanva\|Prasanva]]. They are mentioned along with [[Silajana\|Silajana]], suggesting they may be a primal [[Aether\|aether]].
-
-
-
-https://coppermind.net/wiki/Vishwadhar
+**Vishwadhar** es una entidad desconocida mencionada por [[Prasanva]]. Se menciona junto con [[Silajana]], lo que sugiere que puede tratarse de un [[Éter\|éter]] primordial.[1]

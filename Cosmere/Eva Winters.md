@@ -1,13 +1,13 @@
-|**Eva Winters**|
+---
+url: "https://es.coppermind.net/wiki/Eva_Winters"
+---
+|**Eva Winters **||
 |-|-|
-|**Profession**|Student|
-|**Residence**|[[Armedius Academy\|Armedius Academy]]|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|**Oficio **|Student|
+|**Residencia **|[[Academia Armedius]]|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
+|**Presentado en **|*The Rithmatist*|
 
-**Eva Winters** is a student at [[Armedius Academy\|Armedius Academy]].
-While [[Joel Saxon\|Joel Saxon]] was trying to tell [[Michael\|Michael]] about the 1888 Melee. [[/wiki/Melee#1888 Crew-Choi duel]] , she walked by the two boys, prompting Michael to smile at her.
+**Eva Winters** is a student at Armedius Academy.[1]
 
-
-
-https://coppermind.net/wiki/Eva_Winters
+While [[Joel Saxon]] was trying to tell [[Michael]] about the 1888 Melee, she walked by the two boys, prompting Michael to smile at her.[1]

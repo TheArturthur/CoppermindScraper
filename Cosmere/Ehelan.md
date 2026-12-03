@@ -1,13 +1,11 @@
-|**Ehelan**|
+---
+url: "https://es.coppermind.net/wiki/Ehelan"
+---
+|**Ehelan **||
 |-|-|
-|**Profession**|Artist|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Oficio **|Artista|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Ehelan** is an artist on [[Sel\|Sel]]. The name, derived from the [[/wiki/Aon#Ehe]], had been one they chose upon reaching maturity as an artist, and to distance themselves from their older works.
-
-
-
-https://coppermind.net/wiki/Ehelan
+**Ehelan** es un artista de [[Sel]]. El nombre, que deriva del [[Aon\|aon Ehe]], fue el que escogió tras alcanzar su madurez como artista y así distanciarse de sus viejas obras.[1]

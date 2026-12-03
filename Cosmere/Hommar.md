@@ -1,9 +1,8 @@
-|**Hommar**|
+---
+url: "https://es.coppermind.net/wiki/Hommar"
+---
+|**Hommar **||
 |-|-|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|**Universo **|[[Citoverso]]|
 
-The **Hommar** are a race of aliens in the [[Cytoverse\|Cytoverse]]. Like other aliens, they are a peaceful society technologically inferior to humans.
-
-
-
-https://coppermind.net/wiki/Hommar
+Los **hommar** son una raza de alienígenas del [[Citoverso]]. Al igual que otros alienígenas, son una sociedad pacífica tecnológicamente inferior a los humanos.[1]

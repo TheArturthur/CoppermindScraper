@@ -1,15 +1,14 @@
-|**Vila Mecant**|
+---
+url: "https://es.coppermind.net/wiki/Vila_Mecant"
+---
+|**Vila Mecant **||
 |-|-|
-|**Abilities**|[[/wiki/Steel#Allomantic Use]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Capacidades **|[[Acero\|Lanzamonedas]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Vila Mecant** is a [[Coinshot\|Coinshot]] from Scadrial and an antagonist of [[Nicki Savage\|Nicki Savage]].
+**Vila Mecant** es una [[Lanzamonedas\|lanzamonedas]] de Scadrial y una antagonista de [[Nicki Savage]].[1]
 
-## History
-During or shortly before the year 348 PC, upon hearing of the [[Compass of Spirits\|Compass of Spirits]], Vila chased Nicki Savage. During their confrontation, Vila managed to pocket the item and throw herself off of a stone outcropping, escaping into the night’s mist. However, she still missed the [[Aluminum\|aluminum]] key to activate the device. Deciding that her best chance to get the key was to ambush Nicelle, Vila waited for Nicki, who had mounted an Ornisaur created by her two Kandra companions, to enter the mists. As soon as she did, Vila emerged and collided with her in mid-air, the pair fought until Nicki clocked Vila across the face, managing to leech her steel reserves. Shocked that she had no way to escape, or rather any attempt to escape ending with a fall and certain death, Vila forgot to hold on to the Ornisaur. She almost fell, but Nicki managed to catch her. In response, Vila punched Nicki in the face, causing her to instinctively let go of Vila, which caused her to plummet. During her fall, she also lost the compass. It is unknown whether or not she survived the fall.
+## Historia
 
-
-
-https://coppermind.net/wiki/Vila_Mecant
+Durante el año 348 PC o poco antes, al oír hablar de la [[Brújula de los Espíritus]], Vila persiguió a Nicki Savage. Durante su enfrentamiento, Vila consiguió embolsarse el objeto y arrojarse desde un saliente de piedra, escapando entre la bruma nocturna. Sin embargo, no encontró la llave de [[Aluminio\|aluminio]] para activar el dispositivo. Decidida a que la mejor forma de conseguir la llave era tender una emboscada a Nicelle, Vila esperó a que Nicki, que había montado un ornisaurio creado por sus dos compañeros kandra, entrara en las brumas. En cuanto lo hizo, Vila emergió y chocó con ella en el aire, la pareja luchó hasta que Nicki golpeó a Vila en la cara, consiguiendo despojarla de sus reservas de acero. Sorprendida por no tener forma de escapar, o más bien por que cualquier intento de escapar acabara en una caída y una muerte segura, Vila se olvidó de agarrarse al ornisaurio. Estuvo a punto de caer, pero Nicki logró atraparla. En respuesta, Vila le dio un puñetazo en la cara, haciendo que ésta se soltara instintivamente de Vila, lo que la hizo caer en picado. Durante la caída, también perdió la brújula.[1] Se desconoce si sobrevivió a la caída.

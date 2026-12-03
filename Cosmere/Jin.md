@@ -1,14 +1,15 @@
-|**Jin**|
+---
+url: "https://es.coppermind.net/wiki/Jin"
+---
+|**Jin **||
 |-|-|
-|**Groups**|[[Ghostbloods\|Ghostbloods]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Grupo **|[[Los Sangre Espectral]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Jin** is a member of the [[Ghostbloods\|Ghostbloods]].
-He is described as a golden-haired man with a bare chest beneath a flowing outer robe.
-During one of [[Shallan\|Shallan's]] interviews with the [[Ghostblood\|Ghostblood's]] [[Mraize\|Mraize]] asks her to draw Jin after only seeing him for a short time. Jin also grumbles about the rain.
+**Jin** es miembro de los [[Sangre Espectral]].[1]
 
+Se le describe como un hombre de cabellos dorados con el pecho desnudo bajo una túnica exterior fluida.[1]
 
-
-https://coppermind.net/wiki/Jin
+Durante una de las entrevistas de [[Shallan]] con los [[Sangre Espectral]], [[Mraize]] le pide que dibuje a Jin tras haberlo visto poco tiempo. Jin también refunfuña por la lluvia.

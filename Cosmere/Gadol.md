@@ -1,19 +1,18 @@
-|**Gadol**|
+---
+url: "https://es.coppermind.net/wiki/Gadol"
+---
+|**Gadol **||
 |-|-|
-|**Died**|? 1173|
-|**Profession**|Bridgeman|
-|**Groups**|[[Bridge Four\|Bridge Four]], Sadeas army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|? 1173[1]|
+|**Oficio **|Hombre de los puentes|
+|**Grupo **|[[Puente Cuatro]]🐱︎, Ejército de Sadeas|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*They break the land itself! They want it, but in their rage they will destroy it. Like the jealous man burns his rich things rather than let them be taken by his enemies! They come!*”
-\-Gadol's Death Rattle[1]
+>“*¡Rompen la misma tierra! La quieren, pero en su furia la destruirán. ¡Igual que el hombre celoso quema sus riquezas antes de dejar que se las queden sus enemigos! ¡Vienen! *”
+>\- Susurro de muerte de Gadol[1]
 
+**Gadol** es un miembro del [[Puente Cuatro]], en [[Roshar]].[1]
 
-**Gadol** is a member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]].
-In 1173, during one of [[Kaladin\|Kaladin's]] first bridgeruns, Gadol took a [[Parshendi\|Parshendi]] arrow in his side and suffered a gash on his temple. Kaladin tried to save him, but the wound was too serious and Kaladin did not have any tools to use for surgery. Gadol died there, speaking a [[Death Rattle\|Death Rattle]] in his final moments.
-
-
-
-https://coppermind.net/wiki/Gadol
+En 1173, durante una de las primeras carreras de [[Kaladin]] con el puente, Gadol recibió una flecha [[Parshendi\|parshendi]] en su costado y sufrió un corte en su sien.[1] Kaladin intentó salvarlo, pero la herida era demasiado grave y Kaladin no tenía herramientas para realizar una cirugía. Gadol murió allí, expresando un [[Susurro de muerte\|susurro de muerte]] en sus últimos momentos.

@@ -1,26 +1,30 @@
-|**Atara**|
+---
+url: "https://es.coppermind.net/wiki/Atara"
+---
+|**Atara **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Telrii\|Telrii]]|
-|**Children**|[[Shaor\|Shaor]]|
-|**Titles**|Queen of [[Arelon\|Arelon]]|
-|**Residence**|[[Kae\|Kae]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Familia **||
+|**Cónyuge **|[[Telrii]]|
+|**Hijos **|[[Shaor]]|
+|**Títulos **|Reina de [[Arelon]]|
+|**Residencia **|[[Kae]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Atara** is Duke [[Telrii\|Telrii's]] wife from [[Arelon\|Arelon]] on [[Sel\|Sel]].
+**Atara** es la esposa del duque [[Telrii]] de [[Arelon]] en [[Sel]].[1]
 
-## Appearance and Personality
-She is small, even among the Arelene. She has shoulder-length curly auburn hair, and she wears expensive clothing and jewelry. Her laugh is a "quiet twitter". [[Sarene\|Sarene]] observes that Atara's needlepoint patterns are always conservative and unimaginative. Her name is based on [[/wiki/Aon#Ata]], meaning grace or smoothness.
+## Apariencia y personalidad
 
-## History
-Atara was likely the mother of [[Soine\|Soine]], Duke Telrii's daughter who was taken by the [[Shaod\|Shaod]] and banished to [[Elantris (city)\|Elantris]] eight years after the [[Reod\|Reod]], although he publicly claimed that she had died of [[Dionia\|dionia]]. It is not clear if Atara was complicit in this cover-up.
-Atara regularly participated in Queen [[Eshen\|Eshen's]] needlepoint group along with a number of prominent Arelene women including [[Seaden\|Seaden]], [[Torena\|Torena]], and [[Daora\|Daora]]. She was present when Sarene joined a meeting of the group. Atara remarked that [[Shu-Korath\|Shu-Korath]] was not very different than [[Shu-Dereth\|Shu-Dereth]], and Seaden warned her not to speak that way around priests. Sarene mentioned that there were some notable differences in the two religions, but Atara brushed this off as irrelevant.
-She was shocked when Sarene offered to teach the Arelene women to fence. When the group told Sarene that Arelene men did not know how to fence either, Atara mentioned that [[Raoden\|Raoden]] was one of the few exceptions to that rule. [[Eondel\|Eondel]] later helped teach the women to fence, and Atara was surprisingly adept with a practice sword, although she was flustered when Eondel touched her wrist while correcting her form.
-Atara was seen at Telrii's side during a lavish party thrown at their mansion. She presumably became queen when Telrii was crowned as king after [[Iadon\|Iadon's]] death. Her fate after Telrii's death is unknown.
+Es pequeña, incluso entre los arelenos. Tiene el pelo castaño rizado hasta los hombros y lleva ropa y joyas caras. Su risa es un "gorjeo tranquilo". [[Sarene]] observa que los diseños bordados de Atara son siempre conservadores y poco imaginativos.[1] Su nombre se basa en el [[Aon\|aon Ata]], que significa gracia o suavidad.[2]
 
+## Historia
 
+Atara era probablemente la madre de [[Soine]], la hija del duque Telrii que fue tomada por la [[Shaod]] y desterrada a [[Elantris (ciudad)\|Elantris]] ocho años después del [[Reod]], aunque él afirmó públicamente que había muerto de [[Dionia\|dionia]].[1] No está claro si Atara fue cómplice de este encubrimiento.
 
-https://coppermind.net/wiki/Atara
+Atara participaba con regularidad en el grupo de bordado de la reina [[Eshen]] junto con varias mujeres destacadas de Arelon, como [[Seaden]], [[Torena]] y [[Daora]]. Estuvo presente cuando Sarene se unió a una de las reuniones del grupo. Atara comentó que el [[Shu-Korath]] no era muy diferente del [[Shu-Dereth]], y Seaden le advirtió que no hablara así cerca de los sacerdotes. Sarene mencionó que había algunas diferencias notables entre las dos religiones, pero Atara lo descartó por considerarlo irrelevante.[1]
+
+Se sorprendió cuando Sarene se ofreció a enseñar esgrima a las mujeres arelenas. Cuando el grupo le dijo a Sarene que los hombres de allí tampoco sabían esgrima, Atara mencionó que [[Raoden]] era una de las pocas excepciones a esa regla.[1] Más tarde, [[Eondel]] ayudó a las mujeres a enseñar esgrima, y Atara se mostró sorprendentemente hábil con una espada de práctica, aunque se puso nerviosa cuando Eondel le tocó la muñeca mientras corregía su forma.[3]
+
+Atara fue vista al lado de Telrii durante una fastuosa fiesta celebrada en su mansión.[1] Se supone que se convirtió en reina cuando Telrii fue coronado rey tras la muerte de [[Iadon]].[4] Su destino tras la muerte de Telrii[5] es desconocido.

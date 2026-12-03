@@ -1,13 +1,11 @@
-|**Schrib Welfor**|
+---
+url: "https://es.coppermind.net/wiki/Schrib_Welfor"
+---
+|**Schrib Welfor **||
 |-|-|
-|**Profession**|Writer|
-|**Residence**|[[Bilming\|Bilming]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Oficio **|Escritor|
+|**Residencia **|[[Bilming]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Schrib Welfor** is an author and a working man in [[Bilming\|Bilming]] on [[Scadrial\|Scadrial]]. The Bilming native wrote a novel called *The Man Who Electrified Time*, which was advertised to be available in all "fine" bookstores on the front page of *[[The Two Seasons\|The Two Seasons]]*, as published on Marewill 19, 348 [[Catacendre\|PC]].
-
-
-
-https://coppermind.net/wiki/Schrib_Welfor
+**Schrib Welfor** es un autor y trabajador en [[Bilming]] en [[Scadrial]]. Este nativo de Bilming escribió una novela llamada *El hombre que electrificó el tiempo*, la cual fue publicitada como disponible en las mejores librerías en la portada de *[[Las Dos Estaciones]]*, tal y como se publica el 19 de voluntademare de 348.[1]

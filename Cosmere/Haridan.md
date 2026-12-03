@@ -1,16 +1,14 @@
-|**Haridan**|
+---
+url: "https://es.coppermind.net/wiki/Haridan"
+---
+|**Haridan **||
 |-|-|
-|**Died**||
-|**Abilities**|[[Worldhopper\|Worldhopper]]|
-|**Titles**|Lieutenant|
-|**Groups**|[[TimeTellers\|TimeTellers]]|
-|**Residence**|[[Canticle\|Canticle]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Sunlit Man\|The Sunlit Man]]*|
+|**Fallecido **|[1]|
+|**Capacidades **|[[Saltamundos]]|
+|**Títulos **|Teniente|
+|**Grupo **|[[Decidores del Tiempo]]🐱︎|
+|**Residencia **|[[Cántico]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Haridan** is a [[Scadrian\|Scadrian]] lieutenant stationed at the Scadrian [[Scadrian research facility\|research facility]] on [[Canticle\|Canticle]], likely as a surveyor. His body is found by one of the [[Cinder King\|Cinder King's]] outriders in a mudslide and his [[Haridan's authorization key\|authorization key]] is given to the Cinder King.
-
-
-
-https://coppermind.net/wiki/Haridan
+**Haridan** es un teniente [[Scadrial\|scadriano]] destinado en el [[Instalación de investigación scadriana\|centro de investigación]] scadriano en [[Cántico]], probablemente como topógrafo.[2][3] Su cuerpo es encontrado por uno de los jinetes del [[Rey Incandescente]] en un alud de lodo y su [[Placa de autorización de Haridan\|llave de autorización]] es entregada a él.[1]

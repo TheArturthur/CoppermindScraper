@@ -1,12 +1,10 @@
-|**Delph**|
+---
+url: "https://es.coppermind.net/wiki/Delph"
+---
+|**Delph **||
 |-|-|
-|**Profession**|Scholar|
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Oficio **|Erudito|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
 
-**Delph** is a scholar from the [[Zephyr Islands\|Zephyr Islands]] in the [[Sapphire Sea\|Sapphire Sea]] on [[Lumar\|Lumar]]. He is a well-known and respected scholar. He claims that [[Xisis\|Xisis]] healed him of late-stage cancerous tumors in the year 1104.
-
-
-
-https://coppermind.net/wiki/Delph
+**Delph** es un erudito de las [[Islas Céfiro\|islas Céfiro]] en el [[Mar Zafiro\|mar Zafiro]] de [[Lumar]]. Es un erudito muy conocido y respetado. Afirma que [[Xisis]] le curó de tumores cancerosos en fase terminal en el año 1104.[1]

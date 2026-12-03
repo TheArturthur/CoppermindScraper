@@ -1,61 +1,57 @@
-|**Tu Bayla**|
+---
+url: "https://es.coppermind.net/wiki/Tu_Bayla"
+---
+|**Tu Bayla **||
 |-|-|
-||
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Tu_Bayla_locator.png]]||
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-**Tu Bayla** is a nation on [[Roshar\|Roshar]]. It was heavily destabilized by the emergence of the Everstorm on Ishishach 1173, leading to famine and political instability. It is looked down upon by the people of most other nations and viewed as a backwater.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Tu Bayla** es una nación de [[Roshar]].[1] Fue fuertemente desestabilizada por la aparición de la tormenta eterna en Ishishach 1173, provocando hambruna e inestabilidad política.[2] La mayoría de las naciones la desprecian y la consideran un lugar atrasado.[2]
 
-1 Geography. [[#Geography]] 
-2 History. [[#History]] 
+## Geografía
 
-2. [[#Silver Kingdoms Epoch]] 
-2. [[#Era of Solitude]] 
-2. [[#Leadup to the True Desolation]] 
+[[Ru Parat]] y [[Fu Namir]] son ciudades de la región. Limita al este con [[Jah Keved]], al norte con el [[Mar Reshi\|mar Reshi]], al sur con una cadena montañosa y comparte fronteras terrestres con [[Yulay]] y [[Marabezia]] al oeste, además de formar la costa oriental del [[Lagopuro]]. Parece tener al menos un río que desemboca en el Lagopuro y otro que desemboca en el mar Reshi, y también puede reclamar algunas de las islas reshi cercanas a su costa.[1] [[Urithiru]] se encuentra en las cordilleras al sur de Tu Bayla.[3]
 
+## Historia
 
-3 Culture. [[#Culture]] 
+### Época de los Reinos Plateados
 
-3. [[#Musical Culture]] 
-3. [[#Naming Conventions]] 
+Tu Bayla se formó a partir de algunas partes de los [[Reinos Plateados]] de [[Sela Tales]] y [[Valhav]][4], en un momento incierto tras el colapso de estos reinos, Tu Bayla se convirtió en una nación o pasó a ser considerada como una por otros pueblos.
 
+### Era de Soledad
 
-4 Notes. [[#Notes]] 
+A lo largo de los milenios, pocos pueblos fuera de ella pensaron en Tu Bayla, y apenas la tuvieron en cuenta. Se utilizaba principalmente como lugar de conflictos militares entre Azir y Jah Keved; o entre Azir y Alezkar, cuando el territorio de Jah Keved estaba en manos de Alezkar. Estos conflictos ocurrieron muchas veces a lo largo de la historia.[2]
 
+### Preámbulo de la Verdadera Desolación
 
-## Geography
-[[Ru Parat\|Ru Parat]] and [[Fu Namir\|Fu Namir]] are cities in the region. It borders [[Jah Keved\|Jah Keved]] to the east, the [[Reshi Sea\|Reshi Sea]] to the north, a mountain range to the south, and shares land borders with [[Yulay\|Yulay]] and [[Marabethia\|Marabethia]] to the west, as well as forming the eastern coast of the [[Purelake\|Purelake]]. It seems to have at least one river that runs into the Purelake and another that runs into the Reshi Sea, and may also claim some of the Reshi isles close to its coast. [[Urithiru\|Urithiru]] lays in the mountain ranges to the south of Tu Bayla.
+Tras la aparición de la [[Tormenta eterna\|tormenta eterna]], Tu Bayla sufrió una hambruna paralizante debido a que la tormenta destruyó las cosechas. Esto desestabilizó la región, agravado por el fin del comercio entre [[Azir]] y [[Jah Keved]]. Esto condujo finalmente al colapso del gobierno de Tu Bayla, y los señores de la guerra comenzaron a reclamar los suministros para sí mismos y los utilizaron como palanca para gobernar.[2] Muchas personas murieron a causa de la hambruna y el caos sociopolítico, incluidos muchos niños.[2]
 
-## History
-### Silver Kingdoms Epoch
-Tu Bayla was formed from parts of the [[Silver Kingdoms\|Silver Kingdoms]] of [[Sela Tales\|Sela Tales]] and [[Valhav\|Valhav]], at an unclear point after these kingdoms collapsed Tu Bayla became a nation or came to be considered a nation by other peoples.
+Poco después de la [[Batalla de la Explanada Thayleña]], la [[Coalición de monarcas\|coalición de monarcas]] contempla la posibilidad de invadir Tu Bayla para contrarrestar las posibles invasiones a Jah Keved, que amenazaban con dividir en dos el territorio de la coalición.[5]
 
-### Era of Solitude
-Over the millennia, peoples outside of it thought little of Tu Bayla. It was primarily used as a place for military conflicts between Azir and Jah Keved; or between Azir and Alethkar, when Jah Keved's territory was held by Alethkar. These conflicts happened many times across history.
+Tras el inicio de la [[Noche de las Penas]], el Lagopuro se desbordó e inundó partes de Tu Bayla.[6] Debido a la Noche de las Penas y al nacimiento de [[Represalia]], se les arrebató toda la luz tormentosa a la que tenían acceso, y la tormenta eterna se volvió incesante. Esto los mantuvo en un interminable estado nocturno, junto con el resto de Roshar (excepto Azir y Urithiru, según lo acordado entre Dalinar y Odium).*[Falta cita]*
 
-### Leadup to the True Desolation
-After the emergence of the [[Everstorm\|Everstorm]], Tu Bayla was struck by a crippling famine due to the storm destroying crops. This destabilized the region, furthered by the ending of trade between [[Azir\|Azir]] and [[Jah Keved\|Jah Keved]]. This ultimately led to the collapse of Tu Baylan government, and warlords began to claim supplies for themselves and used them as leverage to rule. Many people died from the famine and sociopolitical chaos, including many children.
-Once [[Iri\|Iri]] surrendered to [[Odium\|Odium]]’s forces, the nation moved to conquer much of the Purelake and its environs. The [[Fused\|Fused]] have stationed a few of their Regals in the area, though they are more concerned with their advancing troops than with the territory itself.
-Shortly after the [[Battle of Thaylen Field\|Battle of Thaylen Field]], the [[Coalition of monarchs\|coalition of monarchs]] contemplates invading Tu Bayla to counter possible invasions into Jah Keved, which threatened to split the coalition's territory in two.
-Following the start of the [[Night of Sorrows\|Night of Sorrows]], the Purelake flooded and inundated parts of Tu Bayla. Due to the Night of Sorrows and the birth of [[Retribution\|Retribution]], they were robbed of any Stormlight they had access to, and the Everstorm became unceasing. This kept them in an unending night-like state, along with the rest of Roshar (sans Azir and Urithiru, as per the arrangements made between Dalinar and Odium).
+## Cultura
 
-## Culture
-The people of Tu Bayla are ethnically similar to the Selay, with bronze skin and dark hair. They also speak a mix of Selay and local tribal languages. They are also described as being nomadic.
-They do not practice the division of food into masculine and feminine categories, instead allowing people to consume food seen by Vorins as being of either category, without judgement or social stigma. They generally subsist on fish from the Purelake and the Reshi Sea, along with wild vegetation. Each tribe employs interpreters who speak multiple tribal languages, Selay, and either Veden or a Bav dialect. Some tribes have superstitions about preserving fish from the Purelake, believing that fish must be eaten fresh; preserving excess for later is considered stealing.
-The Tu Baylan populace is organized into tribes, and as such it’s unknown if there is a true government. Due to this other people have a tendency to look down on them and deem them uncivilized.
-It is likely that they have individual names for the stars, as they often name their children after them.
-People in Tu Bayla keep a strain of domesticated minks as pets and hunting companions. This was a widespread practice around the time of the [[Night of Sorrows\|Night of Sorrows]].
+El pueblo de Tu Bayla se describe como nómada.[7]
 
-### Musical Culture
-The Tu Baylans possess a large variety of musical instruments and a complex musical culture. They had the greatest variety of musical instruments across all of Roshar. Furthermore, many Tu Baylans enjoyed singing. Taravangian describes the music they produce as beautiful.
+No practican la división de los alimentos en categorías masculinas y femeninas, sino que permiten que la gente consuma alimentos que los vorin consideran de cualquiera de las dos categorías, sin juicio ni estigma social.[8]
 
-### Naming Conventions
-They typically named girls after stars and boys after flowers.
+La población está organizada en tribus, por lo que se desconoce si existe un verdadero gobierno. Debido a esto, otros pueblos tienden a despreciarlos y considerarlos incivilizados.[7]
 
+Es probable que tengan nombres individuales para las estrellas, ya que a menudo nombran a sus hijos como ellas.[2]
 
+Los habitantes de Tu Bayla tienen una raza de visones domesticados como mascotas y compañeros de caza. Esta práctica estaba muy extendida en la época de la [[Noche de las Penas]].[2]
 
-https://coppermind.net/wiki/Tu_Bayla
+### Cultura musical
+
+Los habitantes poseen una gran variedad de instrumentos musicales y una compleja cultura musical. Poseían la mayor variedad de instrumentos musicales de todo Roshar. Además, muchos disfrutaban cantando.[2] Taravangian describe la música que producen como hermosa.
+
+### Convenciones de nombres
+
+Suelen poner nombres de estrellas a las niñas y de flores a los niños.

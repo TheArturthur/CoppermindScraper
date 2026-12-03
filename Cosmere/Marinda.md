@@ -1,11 +1,11 @@
-|**Marinda**|
+---
+url: "https://es.coppermind.net/wiki/Marinda"
+---
+|**Marinda **||
 |-|-|
-|**Groups**|[[Aspect\|Aspect]]|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
+|**Grupos **|[[Aspecto\|Aspectos]]|
+|**Mundo natal **|[[Tierra (Legión)]]|
 
-**Marinda** is one of [[Stephen Leeds\|Stephen Leeds']] [[Aspect\|aspects]].
-They are rather artistic, as shown when they draw floral pattens and a dragon during a [[White Room\|White Room]] session.
+**Marinda** is one of [[Stephen Leeds]]' aspects.[1]
 
-
-
-https://coppermind.net/wiki/Marinda
+They are rather artistic, as shown when they draw floral pattens and a dragon during a White Room session.[1]

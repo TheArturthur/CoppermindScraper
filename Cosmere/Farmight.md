@@ -1,9 +1,8 @@
-|**Farmight**|
+---
+url: "https://es.coppermind.net/wiki/Farmight"
+---
+|**Farmight **||
 |-|-|
-|**Type**|Spacecraft|
+|**Tipo **|Nave espacial|
 
-***Farmight*** is a minor command ship with [[Lord Haltep\|Lord Haltep]] as its captain.
-
-
-
-https://coppermind.net/wiki/Farmight
+***Farmight*** is a minor command ship with [[Lord Haltep]] as its captain.[1]

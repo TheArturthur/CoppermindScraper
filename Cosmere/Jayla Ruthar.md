@@ -1,27 +1,32 @@
-|**Jayla Ruthar**|
+---
+url: "https://es.coppermind.net/wiki/Jayla_Ruthar"
+aliases:
+  - "Jayla"
+---
+|**Jayla Ruthar **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Ruthar\|Ruthar]]|
-|**Children**|[[Relis\|Relis]], [[Ivanar Ruthar\|Ivanar]]|
-|**Relatives**|[[Elit\|Elit]] ()|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Familia **||
+|**Cónyuge **|[[Ruthar]]|
+|**Hijos **|[[Relis]], [[Ivanar Ruthar\|Ivanar]]|
+|**Parientes **|[[Elit]] (sobrino)|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*Your Majesty, I fear that our conversation this day has run in circles, and that nothing is being accomplished.*”
-\-Jayla Ruthar to King Elhokar Kholin[1]
+>“*Majestad, me temo que nuestra conversación de hoy ha girado en círculos y que no se ha conseguido nada. *”
+>\- Jayla Ruthar al rey Elhokar Kholin[1]
 
-Brightlady **Jayla Ruthar** is an [[Alethkar\|Alethi]] noblewoman on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
+La brillante señora **Jayla Ruthar** es una noble [[Alezkar\|alezi]] en [[Roshar]] durante la [[Era de la Soledad]].[1]
 
-## Appearance and Personality
-[[Jasnah Kholin\|Jasnah Kholin]] believes that Jayla and her husband are thieving and dangerous. They are usually political allies of [[Torol Sadeas\|Torol]] and [[Ialai Sadeas\|Ialai Sadeas]], who use them for their ambition.
+## Apariencia y personalidad
 
-## History
-At some point in her youth, Jayla wed Highprince [[Ruthar\|Ruthar]]; by 1145 she had given birth to their eldest son [[Relis Ruthar\|Relis]] and later had at least one more child, a son named [[Ivanar Ruthar\|Ivanar]]. She is the aunt of [[Elit Ruthar\|Elit Ruthar]].
-During the [[War of Reckoning\|War of Reckoning]], she lived on the [[Shattered Plains\|Shattered Plains]], presumably in the Ruthar warcamp. In late 1173, she attended a meeting in the [[Pinnacle\|Pinnacle]] with other members of the Alethi nobility to discuss the threat of the [[Assassin in White\|Assassin in White]].
-Jayla's fate during the [[True Desolation\|True Desolation]] is unclear. Highprince Ruthar moved to [[Urithiru\|Urithiru]] after the [[Battle of Narak\|Battle of Narak]]; he was later stripped of his title and exiled to [[Azimir\|Azimir]], and Relis became the new highprince. Jayla is not mentioned in connection with these events.
+[[Jasnah Kholin]] cree que Jayla y su marido son ladrones y peligrosos. Suelen ser aliados políticos de [[Torol Sadeas\|Torol]] e [[Ialai Sadeas]],[1][2] que los utilizan para su codicia.[3]
 
+## Historia
 
+En algún momento de su juventud, Jayla se casó con el alto príncipe [[Ruthar]];[1] para 1145 había dado a luz a su hijo mayor [[Relis Ruthar\|Relis]][4] y más tarde tuvo al menos un hijo más, un varón llamado [[Ivanar Ruthar\|Ivanar]].[5] Es la tía de [[Elit Ruthar]].[6]
 
-https://coppermind.net/wiki/Jayla_Ruthar
+Durante la [[Guerra de la Venganza]], vivió en las [[Llanuras Quebradas]], presumiblemente en el campamento de guerra de Ruthar. A finales de 1173, asistió a una reunión en el [[Pináculo (Roshar)\|Pináculo]] con otros miembros de la nobleza alezi para discutir la amenaza del [[Asesino de Blanco]].[1]
+
+El destino de Jayla durante la [[Verdadera Desolación]] no está claro. El alto príncipe Ruthar se trasladó a [[Urithiru]] tras la [[Batalla de Narak\|batalla de Narak]];[2] más tarde fue despojado de su título y exiliado a [[Azimir]], convirtiéndose Relis en el nuevo alto príncipe.[5][7] No se menciona a Jayla en relación con estos hechos.

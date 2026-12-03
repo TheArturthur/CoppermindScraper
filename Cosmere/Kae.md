@@ -1,45 +1,47 @@
-|**Kae**|
+---
+url: "https://es.coppermind.net/wiki/Kae"
+---
+|**Kae **||
 |-|-|
-||
-|**Nation**|[[Arelon\|Arelon]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Elantris-Kae_Map.jpg]]||
+|**Nación **|[[Arelon]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-The city of **Kae** was one of the four gate cities of [[Elantris (city)\|Elantris]], and becomes the capital city of [[Arelon\|Arelon]] after the [[Reod\|Reod]]. The people of Kae try to ignore Elantris and its curse as much as they can, while Kae itself lies in the shadow of Elantris and seems like an insignificant village compared to it.
+La ciudad de **Kae** era una de las cuatro ciudades puerta de [[Elantris (ciudad)\|Elantris]], y se convierte en la capital de [[Arelon]] tras el [[Reod]].[1] Los habitantes de Kae intentan ignorar Elantris y su maldición tanto como pueden mientras la propia Kae se encuentra a la sombra de Elantris y parece una aldea insignificante comparada con ella.[2]
 
-## Contents
+## Geografía y defensas
 
-1 Geography and Defenses. [[#Geography and Defenses]] 
-2 Economy and Politics. [[#Economy and Politics]] 
-3 History. [[#History]] 
-4 Notable Residents. [[#Notable Residents]] 
-5 Notes. [[#Notes]] 
+Al oeste de Kae se encuentra Elantris, mientras que las estribaciones de las [[Montañas Dathreki\|montañas Dathreki]] se encuentran al este.[1] El [[Río Aredel\|río Aredel]] rodea el extremo norte de la ciudad, pasa junto al palacio,[3] y finalmente se funde con el [[Mar de Fjorden\|mar de Fjorden]], que forma la bahía que presume de ser el mejor puerto de la costa norte arelena.[4]
 
+A pesar de la falta de fortificaciones de Kae, la ciudad sólo tiene un muro de piedra de metro y medio de altura alrededor de su frontera y una estructura muy dispersa y desorganizada, casi nunca ha sido atacada. Esto se debe al hecho de que las pequeñas bandas de ladrones se mantienen alejadas por las supersticiones que rodean a Elantris y las bandas de ladrones más grandes a menudo son sobornadas por los nobles para que se mantengan alejadas.[5] Después del [[Reod]] hay una fuerza total de unos 1000 soldados en Kae; si a ellos se añade la legión de lord [[Eondel]], hay algo menos de 1500 soldados.[6]
 
-## Geography and Defenses
-To Kae's west lies Elantris, while the foothills of the [[Dathreki Mountains\|Dathreki Mountains]] lie to the east. The [[Aredel River\|Aredel River]] runs around the northern edge of the city, past the palace, and ultimately merges with the [[Sea of Fjorden\|Sea of Fjorden]], which forms the bay that boasts the finest port on the northern Arelene coast.
-Despite Kae's lack of fortifications, the city having only a five foot high stone wall around its border and a very spread out and disorganised structure, it has almost never been attacked. This is due to the fact that small thieving bands are kept away by superstitions surrounding Elantris and larger thieving bands are often bribed by noblemen to stay away. After the [[Reod\|Reod]] there is a total force of around 1000 soldiers in Kae; if Lord [[Eondel\|Eondel's]] legion is added to those, there are just under 1500 soldiers.
+## Economía y política
 
-## Economy and Politics
-Post-Reod Kae is the seat of Arelon's aristocracy. Due to this, it does not reflect Arelon's economic hardship and merchants exist to cater to and support the pompous tastes of the nobility. It is described as a lush, well maintained city, with no beggars in sight. The absence of beggars is not due to the apparent wealth of Kae, but rather because King [[Iadon\|Iadon]] forbade beggars and if they were found, they were sent to the farms.
-At night, Kae is described as a sea of flickering lights, another sign of its wealth, and it is said to be one of the safest cities in [[Opelon\|Opelon]]. The houses in Kae are said to be separated and squat in their build, with streetlamps scattered through the city and a circle of lights running around its formal border.
-A few things around the city are reminiscent of the glory days of Elantris. Those include the sewer system, which used to supply every household in Kae with running water, and the perfectly circular wall surrounding the inner city, out of which Kae has spilled.
+La Kae posterior al Reod es la sede de la aristocracia de Arelon. Debido a esto, no refleja las penurias económicas de Arelon y los comerciantes existen para atender y apoyar los pomposos gustos de la nobleza. Se describe como una ciudad exuberante y bien cuidada, sin mendigos a la vista.[4] La ausencia de estos no se debe a la aparente riqueza de Kae, sino más bien a que el rey [[Iadon]] prohibía los mendigos y, si se les encontraba, se les enviaba a las granjas.[7]
 
-## History
-Kae was built at the same time as Elantris and the other gate cities, in the shape of a massive [[Aon\|Aon]] Rao. Elantrians and their human families lived in Elantris, and the gate cities were filled with other human citizens of Arelon. Elantrians formed the entirety of Arelon's government, and the rest of Arelon's populace was largely classless.
-When the Reod struck, Elantris and its citizens were reduced to shells of their former selves, and in the upheaval that followed the Merchants' Guild, as the only organized group that was not reliant on the Elantrians, seized control. Iadon was crowned king and Kae became the new capital of Arelon, while the other gate cities depopulated as Arelon morphed into an agricultural economy.
-Just before the [[Invasion of Arelon\|Invasion of Arelon]], Kae is described as a cold and lifeless, its economy weakened, then completely destroyed by the political uncertainty leading up to Duke [[Telrii\|Telrii's]] ascension to the throne. During the Invasion of Arelon, Kae was the main battleground,  with fires blazing through the city and [[Dakhor\|Dakhor]] monks slaughtering the population. After the invasion, Kae was almost completely destroyed.
+Por la noche, Kae se describe como un mar de luces parpadeantes, otro signo de su riqueza,[6] y se dice que es una de las ciudades más seguras de [[Opelon]].[8] Las casas de Kae están separadas y son de construcción baja,[9] con farolas diseminadas por la ciudad y un círculo de luces que rodea su frontera oficial.[7]
 
-## Notable Residents
-For a full list see, see :Category:Residents of Kae.
+Algunas cosas de la ciudad recuerdan a los días gloriosos de Elantris. Por ejemplo, el sistema de alcantarillado, que abastecía de agua corriente a todos los hogares de Kae,[8] y el muro perfectamente circular que rodea el centro de la ciudad, fuera del cual Kae se ha extendido.[7]
 
-[[Kiin\|Kiin]]
-[[Iadon\|Iadon]]
-[[Telrii\|Telrii]]
-[[Eshen\|Eshen]]
-[[Adien\|Adien]]
-[[Atara\|Atara]]
+## Historia
 
+Kae se construyó al mismo tiempo que Elantris y las demás ciudades puerta, con la forma de un enorme [[Aon\|aon]]. Rao. Los elantrinos y sus familias humanas vivían en Elantris, y las ciudades puerta estaban llenas de otros ciudadanos humanos de Arelon. Los elantrinos formaban la totalidad del gobierno de Arelon, y el resto de la población de Arelon carecía en gran medida de clases sociales.
 
+Con la llegada del Reod, Elantris y sus ciudadanos quedaron reducidos a un cascarón de lo que habían sido y, en la agitación que siguió, el Gremio de Comerciantes, el único grupo organizado que no dependía de los elantrinos, se hizo con el control. Iadon fue coronado rey y Kae se convirtió en la nueva capital de Arelon, mientras que las demás ciudades puerta se despoblaban a medida que Arelon se transformaba en una economía agrícola.
 
-https://coppermind.net/wiki/Kae
+Justo antes de la [[Invasión de Arelon\|invasión de Arelon]], Kae se describe como una ciudad fría y sin vida, con una economía debilitada y luego completamente destruida por la incertidumbre política que condujo a la ascensión al trono del duque [[Telrii]].[10] Durante la invasión, Kae fue el principal campo de batalla, con incendios que arrasaban la ciudad y monjes [[Dakhor\|dakhor]] masacrando a la población.[11] Tras la invasión, Kae fue destruida casi por completo.[12]
+
+## Residentes destacados
+
+- [[Kiin]]
+
+- [[Iadon]]
+
+- [[Telrii]]
+
+- [[Eshen]]
+
+- [[Adien]]
+
+- [[Atara]]

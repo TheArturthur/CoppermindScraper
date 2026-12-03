@@ -1,23 +1,28 @@
-|**Druffel**|
+---
+url: "https://es.coppermind.net/wiki/Druffel"
+---
+|**Druffel **||
 |-|-|
-|**Siblings**|[[Fatren\|Fatren]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hero of Ages\|The Hero of Ages]]*|
+|**Hermanos **|[[Fatren]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Héroe de las Eras]]*|
 
-**Druffel**, sometimes referred to as **Druff**, is a [[Skaa\|skaa]] from [[Vetitan\|Vetitan]] on [[Scadrial\|Scadrial]].
+**Druffel**, a veces llamado **Druff**, es un [[Skaa\|skaa]] de [[Vetitan]] en [[Scadrial]].[1]
 
-## Appearance and Personality
-Druffel was once an optimistic person who laughed a lot. After the [[Collapse\|Collapse]], he was initially willing to help defend Vetitan, but after several years of hardship and worry about [[Koloss\|koloss]] attacks, he became apathetic and fatalistic. He distrusts [[Noble\|nobles]].
+## Apariencia y Personalidad
 
-## History
-Druffel was born towards the end of the [[Final Empire\|Final Empire]]. As a skaa, he and his brother [[Fatren\|Fatren]] lived simple lives in the small farming and mining town of Vetitan. Druffel maintained a good attitude despite suffering poor working conditions in one of the Lord Ruler's mills.
-After the Collapse, Vetitan was abandoned by the nobility and members of the [[Steel Ministry\|Steel Ministry]]. Fatren took a leadership role among the skaa to try and hold the town together, and Druffel served as an advisor. Fatren discussed the challenges faced by the city with Druffel, including their struggle to grow crops in the [[/wiki/Scadrial#The World of Ash]] and [[Mists\|mists]] and the looming threat of nearby koloss armies. Druffel suggested that the townspeople should build a bulwark around the city to provide some protection.
-As the situation in the city became increasingly dire and it was obvious that they would not be able to defend themselves against the koloss, Druffel became detached and pessimistic, assuming that he could die any time. When [[Elend Venture\|Elend Venture]] arrived to the town, Druffel was wary, even drawing his sword on the emperor. Elend simply took it with [[Allomancy\|Allomancy]] and praised its quality before handing it back. Druffel was unimpressed by Elend's abilities and confident nature, and was highly skeptical of his plan to fight the koloss.
-Elend knew that he was undermining Fatren's leadership position, and allowed him to save face by pretending that Fatren had summoned him to the city. Fatren went along with the ruse, but the idea of his brother asking a noble for help shocked and disappointed Druffel, and he stalked away.
-Druffel was present during the evacuation of Vetitan after Elend and [[Vin\|Vin]] helped the townspeople successfully defeat the koloss. He was seen riding a horse into [[Demoux\|Demoux's]] camp.
+Druffel fue una vez una persona optimista que se reía mucho. Tras el [[Colapso]], en un inicio quería defender Vetitan, pero tras varios años de sufrimiento y temor por los ataques de los [[Koloss\|koloss]], se volvió apático y fatalista. Desconfía de los [[Noble\|nobles]].[1]
 
+## Historia
 
+Druffel nació hacia el final del [[Imperio Final]]. Como skaa, él y su hermano [[Fatren]] vivieron vidas sencilla en el pequeño pueblo minero y agrícola de Vetitan. Druffel mantuvo una buena actitud a pesar de sufrir condiciones laborales muy pobres en uno de los molinos del lord Legislador.[1]
 
-https://coppermind.net/wiki/Druffel
+Tras el Colapso, Vetitan fue abandonado por la nobleza y los miembros del [[Ministerio de Acero]]. Fatren tomó un papel de líder entre los skaa para tratar de mantener a la aldea unida y Druffel sirvió como consejero. Fatren discutió los cambios a los que se enfrentaba el pueblo con Druffel, incluyendo los problemas para hacer crecer los cultivos en la [[Scadrial\|ceniza]] y las [[Brumas\|brumas]] y la amenaza cercana de los ejércitos koloss de la zona. Druffel sugirió que los aldeanos deberían construir un muro defensivo.[1]
+
+A medida que la situación en el pueblo se volvía más terrible se hizo obvio que no serían capaces de defenderse contra los koloss, Druffel se apartó y se volvió más pesimista, asumiendo que podría morir cualquier día. Cuando [[Elend Venture]] llegó al pueblo, Druffel respondió con cautela, incluso desenvainando y blandiendo su espada contra el emperador. Elend simplemente la cogió con [[Alomancia\|alomancia]] y halagó su calidad antes de devolvérsela. Druffel no estaba impresionado por las habilidades de Elend y su naturaleza confiada y fue altamente escéptico con su plan de combatir los koloss.[1]
+
+Elend sabía que estaba minando la posición de liderazgo de Fatren y le permitió salvar las apariencias fingiendo que el propio Fatren lo había convocado a la ciudad. Fatren le siguió el juego, pero la idea de que su hermano hubiera pedido ayuda a un noble sorprendió y decepcionó a Druffel, que se alejó.[1]
+
+Druffel estaba presente durante la evacuación de Vetitan después de que Elend y [[Vin]] ayudasen a los aldeanos a derrotar a los koloss. Fue visto entrado a caballo al campamento de [[Demoux]].[2]

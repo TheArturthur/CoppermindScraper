@@ -1,12 +1,12 @@
-|**Gurish**|
+---
+url: "https://es.coppermind.net/wiki/Gurish"
+---
+|**Gurish **||
 |-|-|
-|**Type**|Horse|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Caballo|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Gurish** horses are a notable breed of horse on [[Sel\|Sel]].
-[[Zu (Sel)\|Zu]] owned a pure white Gurish horse.
+Los caballos **gurish** son una raza de caballos importante en [[Sel]].[1]
 
-
-
-https://coppermind.net/wiki/Gurish
+[[Zu (Sel)\|Zu]] poseía un caballo gurish blanco puro.

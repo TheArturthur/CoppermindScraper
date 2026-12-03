@@ -1,18 +1,18 @@
-|**Harth**|
+---
+url: "https://es.coppermind.net/wiki/Harth"
+---
+|**Harth **||
 |-|-|
-|**Profession**|Sword trainer|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Maestro de esgrima|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Harth** is a swordsman from [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. He was [[Dalinar Kholin\|Dalinar Kholin's]] first sword trainer.
-[[Dalinar's father\|Dalinar's father]] hired Harth to train a young Dalinar in swordsmanship. The Kholin family was not particularly powerful at the time, and had to settle for Harth even though he was young and not recognized as a true swordmaster. He came from "a few towns over" to train Dalinar. Dalinar believes that Harth had a reasonable level of skill for someone of his standing.
-[[Dalinar\|Dalinar]] tells [[Kadash\|Kadash]] a tale of Harth insisting that he tie his [[Takama\|takama]] in a specific way, the same way that Harth's master and his master's master had always demanded. Dalinar seeks out the originator of this rule, an old [[Ardent\|ardent]] in [[Kholinar\|Kholinar]], and realizes that he only tied it that way because he was so short. Dalinar uses this tale to argue that blindly following tradition does not make it worthy.
+**Harth** es un espadachín de [[Alezkar]] en [[Roshar]]. Fue el primer entrenador de esgrima de [[Dalinar Kholin]].[1]
+
+El [[Padre de Dalinar\|padre de Dalinar]] contrató a Harth para entrenar a un joven Dalinar en el manejo de la espada. La familia Kholin no era particularmente poderosa en ese momento, y tuvo que conformarse con Harth a pesar de que era joven y no reconocido como un verdadero maestro espadachín. Vino de "unos pueblos más allá" para entrenar a Dalinar.[1] Dalinar cree que Harth tenía un nivel de habilidad razonable para alguien de su categoría.[1]
+
+[[Dalinar]] le cuenta a [[Kadash]] la historia de Harth insistiendo en que ate su [[Takama\|takama]] de una forma específica, la misma que el maestro de Harth y el maestro de su maestro siempre habían exigido. Dalinar busca al creador de esta regla, un viejo [[Fervoroso\|fervoroso]] en [[Kholinar]], y se da cuenta de que sólo la ató así porque era muy bajito.[1] Dalinar utiliza este cuento para argumentar que seguir ciegamente la tradición no la hace digna.
 
 >“
-\-Tradition? Kadash, did I ever tell you about my first sword trainer?
-
-
-
-https://coppermind.net/wiki/Harth
+>\- ¿Tradición? Kadash, ¿te he hablado alguna vez de mi primer entrenador de esgrima?

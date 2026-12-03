@@ -1,19 +1,20 @@
-|**Disten**|
+---
+url: "https://es.coppermind.net/wiki/Disten"
+---
+|**Disten **||
 |-|-|
-|**Died**||
-|**Groups**|[[Camon's crew\|Camon's crew]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Fallecido **|[1]|
+|**Grupo **|[[Banda de Camon]]|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**Disten** is a member of [[Camon\|Camon's]] [[Camon's crew\|thieving crew]] in [[Luthadel\|Luthadel]] on [[Scadrial\|Scadrial]]. He serves as a head pointman for the crew. He is missing one hand, but is considered to have very keen senses.
+**Disten** es un miembro de la [[Banda de Camon\|banda de ladrones]] de [[Camon]] en la ciudad de [[Luthadel]] en [[Scadrial]].[2] Era uno de los principales rastreadores de la banda. Le falta una mano, pero tiene unos sentidos muy agudos.[2]
 
-## History
-After [[Kelsier\|Kelsier]] and [[Dockson\|Dockson]] intervened in the crew's attempt to scam the [[Steel Ministry\|Steel Ministry]], Disten expressed curiosity about what Kelsier had discussed with [[Vin\|Vin]]. Disten and a few other crew members then recounted various rumors about Kelsier's history to Vin, mixing fact with fiction.
-Disten was presumably killed when the Ministry discovered the crew's lair and slaughtered everyone inside.
+## Historia
 
+Después de que [[Kelsier]] y [[Dockson]] intervinieran en el intento de la banda de timar al [[Ministerio del Acero]], Disten mostró curiosidad por saber qué le Kelsier había dicho a [[Vin]]. Disten y otros miembros de la banda le contaron varios rumores sobre la historia de Kelsier a Vin, mezclando los hechos con la ficción.[2]
 
-
-https://coppermind.net/wiki/Disten
+Disten fue asesinado probablemente cuando el Ministerio descubrió la guarida de la banda y masacró a todos los que se encontraban en su interior.[1]

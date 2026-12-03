@@ -1,27 +1,34 @@
-|**Takama**|
+---
+url: "https://es.coppermind.net/wiki/Takama"
+---
+|**Takama **||
 |-|-|
-||
-|**Related to**|[[Vorinism\|Vorinism]]|
-|**Type**|Garment|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Vorinismo]]🐱︎|
+|**Tipo **|Prenda|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Takamas** are traditional warrior garments from [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]].
+Las **takamas** son prendas guerreras tradicionales de [[Alezkar]], en [[Roshar]].[1]
 
-  <<Sebarial\|Sebarial>> wearing a takama
-## Description
-A takama is a long, straight, calf-length skirt. They are usually loose-fitting and tied tightly with a long belt, typically in two knots with the ends hanging loosely. Takamas can be made from fine materials and it is not unusual to see them in a formal setting; they are sometimes golden in color. The takama has some similarities to both the pleated [[Vakama\|vakama]] and the shorter [[Ulatu\|ulatu]] from [[Jah Keved\|Jah Keved]].
-During the [[Heraldic Epochs\|Heraldic Epochs]], takamas were worn with wide girdles and no shirt; [[Vaiu\|Vaiu]], an [[Honorspren\|honorspren]] in [[Shadesmar\|Shadesmar]], favors a similar style. In [[Dalinar Kholin\|Dalinar Kholin's]] youth, it was common for soldiers to wear long uniform jackets over their takamas. In current-day Roshar, the skirt is traditionally worn with a light, loose-fitting overshirt and a cloth belt. The shirts are specifically designed to be worn with a takama.
+![[attachments/150px-Sebarial_takama.jpg|<<Sebarial\|Sebarial>> vistiendo una takama]] 
 
-  <<Roshone\|Roshone>> wearing a takama
-## History
-Takamas are ancient in origin, dating to at least the [[Heraldic Epochs\|Heraldic Epochs]]; Dalinar observed people wearing takamas of an older style during one of his [[Dalinar's visions\|visions]] of the time of [[Nohadon\|Nohadon]].
-Takamas were popular as warriors garb as recently as a generation prior to the [[War of Reckoning\|War of Reckoning]], but were rarely worn in modern Roshar. Kaladin, who grew up in rural Alethkar, first saw a takama when he was twelve or thirteen years old and was surprised at its resemblance to a woman's skirt.
-Dalinar often wore a takama in his youth and told [[Kadash\|Kadash]] a story about one of his swordmasters, [[Harth\|Harth]], teaching him to tie a takama in the "traditional" way, with the belt tied three times. He noticed that everyone else tied the belt twice, leaving the ends long and drooping. Dalinar sought out Harth's master to ask him about it, and realized that the master tied his belt three times not because of tradition, but because he was extremely short in stature and the long ends made him trip. Perhaps because of this embarrassment, Dalinar never liked wearing a takama, although he did wear them during his time as the Blackthorn.
-Most of the people seen wearing a takama in modern Roshar are members of the nobility or the military. They include [[Roshone\|Roshone]], [[Sebarial\|Sebarial]], and [[Elhokar\|Elhokar]]. [[Amaram\|Amaram]], a noted traditionalist, required his soldiers to wear a takama as part of their uniform. [[Aladar\|Aladar]] took to wearing a shorter, modern-cut uniform jacket over his takama and the style caught on with his officers. Some Alethi singers also took to wearing a Takama.
+## Descripción
 
+La takama es una falda larga y recta que llega hasta la pantorrilla.[2] Suelen ser holgadas y se atan fuertemente con un cinturón largo, normalmente en dos nudos con los extremos colgando sin apretar.[3][4] Las takamas pueden estar hechas de materiales nobles y no es raro verlas en un ambiente formal; a veces son de color dorado.[4][2] La takama tiene algunas similitudes tanto con la [[Vakama\|vakama]] plisada como con el [[Ulatu\|ulatu]] más corto de [[Jah Keved]].[5][6]
 
+Durante las [[Épocas Heráldicas]], las takamas se llevaban con fajas anchas y sin camisa;[7] [[Vaiu]], un [[Honorspren\|honorspren]] en [[Shadesmar]], prefiere un estilo similar.[8] En la juventud de [[Dalinar Kholin]], era habitual que los soldados llevasen largas chaquetas de uniforme sobre sus takamas.[9] En la Roshar actual, la falda se lleva tradicionalmente con una sobrecamisa ligera y holgada y un cinturón de tela. Las camisas están diseñadas específicamente para llevarlas con una takama.[10]
 
-https://coppermind.net/wiki/Takama
+![[attachments/150px-Roshone_portrait.jpg|<<Roshone\|Roshone>> vistiendo una takama]] 
+
+## Historia
+
+Las takamas son de origen antiguo, y datan al menos de las [[Épocas Heráldicas]]; Dalinar observó a personas que vestían takamas de un estilo más antiguo durante una de sus [[Visiones de Dalinar\|visiones]] de la época de [[Nohadon]].[7]
+
+Las Takamas eran populares como vestimenta de guerreros hasta una generación antes de la [[Guerra de la Venganza\|guerra de la Venganza]], pero rara vez se llevaban en la Roshar moderna.[2] Kaladin, que creció en la Alezkar rural, vio por primera vez una takama cuando tenía doce o trece años y le sorprendió su parecido con la falda de una mujer.[2]
+
+Dalinar llevaba a menudo una takama en su juventud y le contó a [[Kadash]] una historia sobre uno de sus maestros de esgrima, [[Harth]], que le enseñó a atarse una takama de la forma «tradicional», con el cinturón atado tres veces. Se dio cuenta de que todos los demás se ataban el cinturón dos veces, dejando los extremos largos y caídos. Dalinar buscó al maestro de Harth para preguntarle al respecto, y se dio cuenta de que el maestro se ataba el cinturón tres veces no por tradición, sino porque era extremadamente bajo de estatura y los extremos largos lo hacían tropezar.[10] Tal vez por esta vergüenza, a Dalinar nunca le gustó llevar takama,[9] aunque los usó durante su tiempo como Espina Negra.[6]
+
+La mayoría de las personas que llevan takama en la Roshar moderna son miembros de la nobleza o militares. Entre ellos figuran [[Roshone]],[2] [[Sebarial]],[1] y [[Elhokar]].[4] [[Amaram]], un destacado tradicionalista, exigía a sus soldados que llevasen una takama como parte de su uniforme.[11] [[Aladar]] empezó a llevar una chaqueta de uniforme más corta y de corte moderno sobre su takama[12] y el estilo caló entre sus oficiales.[13] Algunos cantores alezi también empezaron a llevar takama.[14]

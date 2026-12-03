@@ -1,14 +1,16 @@
-|**Pielle Fromed**|
+---
+url: "https://es.coppermind.net/wiki/Pielle_Fromed"
+---
+|**Pielle Fromed **||
 |-|-|
-|**Profession**|Politician|
-|**Residence**|[[Bilming\|Bilming]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Residencia **|[[Bilming]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Pielle Fromed** is the leader of the opposition in the [[Bilming\|Bilming]] Council on [[Scadrial\|Scadrial]]. He dresses professionally and is mostly bald with a few patches of hair.
-Besides being the opposition leader in Bilming, Pielle also filled the role of local advisor to the [[Elendel\|Elendel]] Senate before being kidnapped by the [[Set\|Set]] and kept in captivity along with certain other political dissidents. He was extremely grateful when [[Marasi Colms\|Marasi Colms]], [[Moonlight\|Moonlight]], and [[TwinSoul\|TwinSoul]] discovered the group in the caverns below Bilming, as the Set had been performing experiments with [[Hemalurgy\|Hemalurgy]] on the captives.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+**Pielle Fromed** es el líder de la oposición en el Consejo de [[Bilming]], en [[Scadrial]]. Se viste de manera elegante y tiene unos mechones de pelo en su cabeza, por lo demás calva.[1]
 
-
-https://coppermind.net/wiki/Pielle_Fromed
+Aparte de ser el líder de la oposición en Bilming, Pielle también cubre el puesto de consejero en el senado de [[Elendel]] antes de ser secuestrado por [[El Grupo\|el Grupo]] y ser mantenido en cautividad junto con otros políticos disidentes.[1] Se mostró extremadamente agradecido cuando [[Marasi Colms]], [[Luzdeluna]] y [[AlmaDoble]] los descubrieron en las cavernas bajo Bilming, allí donde el Grupo había estado realizando experimentos con la [[Hemalurgia\|hemalurgia]] en los cautivos.[2][1]

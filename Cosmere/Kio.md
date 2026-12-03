@@ -1,0 +1,13 @@
+---
+url: "https://es.coppermind.net/wiki/Kio"
+---
+|**Kio **||
+|-|-|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Desafiante (libro)\|Desafiante]]*|
+
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Desafiante (libro)\|Desafiante]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
+
+**Kio** es un oficial de la [[Supremacía]] que trabaja con [[Brade Shimabukuro]].[1]

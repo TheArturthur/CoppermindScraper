@@ -1,121 +1,146 @@
-|**Yolen**|
+---
+url: "https://es.coppermind.net/wiki/Yolen"
+aliases:
+  - "Estándar del Cosmere"
+---
+|**Yolen **||
 |-|-|
-|**[[Shard\|Shards]]**|None|
-|**[[Perpendicularity\|Perpendicularities]]**||
-|**[[Investiture\|Investitures]]**|[[Yolish Lightweaving\|Yolish Lightweaving]], [[Microkinesis\|Microkinesis]]|
-|**Surface Gravity**|1 cosmere standard |
-|**Radius**|1 cosmere standard |
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**[[Esquirla\|Esquirlas]] **|Ninguna[1]|
+|**[[Investidura\|Investiduras]] **|[[Tejer luz (Yolen)]], [[Microquinesis]]|
+|**Gravedad en superficie **|1 estándar del Cosmere  (por definición)[2]|
+|**Radio **|1 estándar del Cosmere  (por definición)[2]|
+|**Universo **|[[Cosmere]]|
 
->“*There is an original, shrouded and hidden somewhere in the cosmere. I've yet to find it, but I **have** found stories.*”
-\-Khriss[4]
+>“*Hay un mundo original, ofuscado y oculto en algún lugar del Cosmere. Todavía no sé dónde, pero he encontrado historias sobre él. *”
+>\- Khriss.[3]
 
+**Yolen** es un planeta en el [[Cosmere]] y del sistema de Yolen donde aparecieron por primera vez los humanos, y es donde ocurrió la [[Fragmentación de Adonalsium]].[4][5][6] Es el mundo natal de todos los recipientes de Esquirla originales, junto a [[Hoid]] y [[Escarcha]].[7][8] Los habitantes de Yolen se llaman “yoleños”.[9]
 
-**Yolen** is a planet in the [[Cosmere\|cosmere]] and  where humans first appeared, and where the [[Shattering of Adonalsium\|Shattering of Adonalsium]] happened. It's the homeworld of all the original [[Vessel\|Vessels]], along with [[Hoid\|Hoid]] and [[Frost\|Frost]]. The inhabitants of Yolen are called the Yolish.
+## Geografía y ecología
 
-## Contents
+Se sabe muy poco sobre la geografía de Yolen, aparte de que tiene algunas características inusuales.[10] Su gravedad y otras medidas son consideradas como **estándar en el Cosmere**, también llamado el **estándar galáctico**, por eruditos conscientes del [[Cosmere]] como [[Khriss]] y [[Nómada]].[2][11] Su ecología se divide en dos partes diferentes. Algunas partes son similares al [[Scadrial]] post-[[Catacendro]], con una flora y fauna parecida. Otras partes están cubiertas de **vida Fain**, un ecosistema invasivos.[2][12] Aunque el Fain tiene la forma de una flora corriente, las plantas y la tierra apoderadas por ella son de un color blanco como el hueso.[13] A pesar de que no tenga una [[Esquirla]] asociada, en Yolen existe algo parecido a una [[Perpendicularidad\|perpendicularidad]].[1]
 
-1 Geography and Ecology. [[#Geography and Ecology]] 
-2 Culture. [[#Culture]] 
+Yolen es el hogar de tres razas inteligentes: humanos, [[Dragón (Cosmere)\|dragones]] y [[Sho del\|sho del]].[14][13] Para el año 1174 de [[Roshar]] 1174, [[Escarcha]] es el único habitante conocido, y aunque hay más personas viviendo allí, la población de Yolen es bastante pequeña.[15][16] Si bien no todos los humanos se originaron en Yolen, fue el primer mundo en el que aparecieron.[17] Muchos idiomas que se utilizan actualmente en todo el [[Cosmere]] se derivan de los idiomas yoleños.[18][19]
 
-2. [[#Ethnicity and Language]] 
+Aproximadamente la mitad[20] de los árboles de Yolen, presumiblemente sobre todo en las zonas de caza, son de color blanco hueso.[13]
 
+Yolen tiene una astonomía extraña que sería imposible bajo las leyes de físicas ordinarias,[21] además de una «rareza» en el planeta que complica la discusión sobre su ubicación.[4]
 
-3 History. [[#History]] 
+Yolen está de alguna manera oculto e inaccesible en la época del [[Catacendro]]; cómo o por qué razón, es actualmente desconocido. La mayor parte de la información relativa a Yolen conocida entre los arcanistas y otros investigadores proviene de historias, más que de investigaciones in situ.[3]
 
-3. [[#The Shattering of Adonalsium]] 
+## Cultura
 
+Antes de que las Esquirlas empezaran a involucrarse con otros planetas, Yolen fue uno de los más avanzados, tecnológicamente hablando, en el Cosmere, habiendo alcanzado la Edad de Bronce.[22] No sabían lo que eran las estrellas, y muchos filósofos debatían largo y tendido sobre el tema.[13] No está claro qué ideas filosóficas tenían, pero se sabe que entendían de filosofía y que a menudo debatían sobre el tema.[13]
 
-4 Magic. [[#Magic]] 
+Al menos algunas culturas del planeta tenían una forma de economía y sabían fabricar alcohol.[13][23] Sin embargo, la forma que adoptó la economía o la moneda no está clara en la actualidad. La sociedad humana estaba dividida en incontables ciudades-estado,[24] mientras que la sociedad de los dragones desarrolló lo que se consideraba una gran civilización, y eran mucho más avanzados tecnológicamente que los humanos.[25]
 
-4. [[#Lightweaving]] 
-4. [[#Microkinesis]] 
+Yolen se ha quedado atrás tecnológicamente en comparación con muchos otros planetas del Cosmere. Esto se debe a ciertas cosas a las que tienen acceso.[22]
 
+En algunas partes de Yolen, los dragones eran adorados como dioses. Aquellos que no deseaban desempeñar el papel que se les había otorgado, como [[Koravellium Avast]], eran considerados herejes.*[Falta cita]*[26]
 
-5 Notable Yolish. [[#Notable Yolish]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+### Etnia e idioma
 
+Poco se sabe sobre los grupos étnicos o culturas de Yolen, excepto que tenía una gran diversidad de tonos de piel y rasgos.[27][28] Algunos grupos de Yolen tenían un tono de piel comparable al de los rosharianos [[Makabakam\|Makabaki]].[24] Se puede ver que varios pueblos de Yolen no poseen pliegues epicánticos.[27][29]
 
-## Geography and Ecology
-Very little is known about Yolish geography, other than that it has some unusual features. Its gravity and other measurements are considered the **cosmere standard** by [[Cosmere\|cosmere]]-aware scholars like [[Khriss\|Khriss]]. Its ecology is divided into two distinct parts. Parts of it are similar to post-[[Catacendre\|Catacendre]] [[Scadrial\|Scadrial]], with similar flora and fauna. Other parts are covered in **fainlife**, an invasive ecosystem. Although fain has the shape of ordinary flora, the plants and land overtaken by it are bone-white. There is something similar to a [[Perpendicularity\|perpendicularity]] on Yolen, despite the lack of a Shard.
-Yolen is home to three sapient races: humans, [[Dragon (cosmere)\|dragons]] and [[Sho Del\|Sho Del]]. By [[Roshar\|Rosharan]] year 1174, [[Frost\|Frost]] is the only known inhabitant, and though there are more people living there, the Yolish population is rather small. While not all humans originated from Yolen, it was the first world on which they've appeared. Many languages currently in use across the [[Cosmere\|cosmere]] are derived from Yolish ones.
-Approximately half of the trees on Yolen, presumably mainly in fain areas, are bone-white. Yolen’s sky is dominated by a feature known as the **greatstar of Yolen**, a glowing hole in the upper atmosphere. The dragons have an entire flying city up near the greatstar. In addition to this, the dragons have built **skyways**, likely some sort of road they use when flying. The Yolish skyways are described as ‘glittering’.
-Yolen has a strange astronomy that would be impossible under ordinary laws of physics, furthermore, there is a "weirdness" about the planet that makes discussion about location complicated.
-Yolen is somehow hidden and inaccessible by the time of the [[Catacendre\|Catacendre]]; how or for what reason, is currently unknown. Most information concerning Yolen known amongst arcanists and other researchers comes from stories, rather than on-site research.
+También se sabe que Yolen tiene al menos un idioma principal, que es el antepasado de varios idiomas en todo el Cosmere.[18][19][30] Otra lengua de Yolen a la que se ha hecho referencia es la "lengua de los dioses", de la que deriva la palabra microquinesis. Actualmente se desconocen más detalles sobre esta lengua o qué individuos la hablaban.[24]
 
-## Culture
-Before the Shards started getting involved with other planets, Yolen was one of the most technologically advanced planets in the cosmere, having reached the Bronze Age. They were not aware of what the stars were, and many philosophers would debate at length on the subject. What philosophical outlooks were present is unclear, but it is known that they possessed an understanding of philosophy and often had debates on the matter.
-At least some cultures on the planet had a form of economy and knew how to make alcohol. However, the form the economy or currency took is currently unclear. Human society was divided into myriad city-states, whilst dragon society developed what was deemed as a great civilization, and were far more technologically advanced than humans.
-Yolen has fallen behind technologically compared to many other planets in the cosmere. This is due to certain things that they can access and [[Shard\|Shardic]] influence.
-Within parts of Yolen, dragons were worshipped as gods. Dragons who did not wish to fulfill this role granted to them, such as [[Koravellium Avast\|Koravellium Avast]], were deemed heretical. Many dragons had large palaces; places filled with their priests and servants. Each of these palaces had an upper palace and a lower palace, the upper palace was large enough to house a dragon in their draconic form.
+## Historia
 
-### Ethnicity and Language
-Little is known about Yolish ethnic groups or cultures, except that it had a wide diversity of skin tones and features. Some groups on Yolen had a skin tone comparable to the Rosharan [[Makabakam\|Makabaki]] people. Various peoples from Yolen are seen to not possess epicanthic folds.
-Yolen is also known to have at least one major language, which is the ancestor to various languages across the cosmere. Another language from Yolen that has been referenced is the "language of the gods," from which the word Microkinesis is derived. Further details concerning this language, or what individuals spoke it, are currently unknown.
+Yolen es uno de los mundos habitados más antiguos del Cosmere, y el primero en el que han aparecido los humanos.[17] También es el mundo de [[Adonalsium]], la entidad que se cree que es la deidad creadora de Cosmere.[31] En algún momento, la vida Fain apareció o viajó allí y comenzó a extenderse, superando al paisaje original. Después de algún tiempo, los habitantes originales aprendieron a lidiar con eso y a retenerlo.[32] Yolen tenía dioses aparte de Adonalsium, la naturaleza de estos dioses es desconocida, sin embargo, se sabe que al menos algunos de ellos murieron.[33][34][35] Estos dioses son anteriores a los dragones, quienes a su vez son anteriores a la humanidad.[34]
 
-## History
-Yolen is one of the oldest inhabited worlds in the cosmere, and the first on which humans have appeared. It's also the world of [[Adonalsium\|Adonalsium]], the entity believed to be the cosmere's creator deity. Yolen had gods other than Adonalsium, the nature of these gods is unknown, however, at least some of them are known to have died. These gods predated the [[Dragon (cosmere)\|dragons]], who themselves predated humanity.
-Over time, humanity developed various city-states across Yolen. However, dragon society remained far more advanced than human society up to the eventual Shattering of Adonalsium, having developed what was considered to be, by [[Tanavast\|Tanavast]], a great civilization. Even millennia after the Shattering, dragons were considered to be the cosmere’s greatest creators, having built wonders such as the skyways and the city of [[Lar'Cal\|Lar'Cal]]. At some point in Yolen’s history, shortly before the Shattering, a rivalry began between the fain and the unfain.
-For some reason or another, various groups of humans decided to leave Yolen and travel across the cosmere, settling and forming societies across Yolen and on various planets. Though these human exclaves, for some reason or another, developed far slower than those that remained on Yolen, being left stuck using stone tools while Yolen advanced to making use of bronze and other metals.
-At several points in Yolen's history, [[Microkinesis\|Microkinesis]] was misused to explosive effect and resulting in disastrous consequences that are not fully understood, but likely caused massive devastation of the Yolish population due to atomic explosions set off by Microkinesis. Dragons also went to war with eachother, using mortals as their soldiers.
-People worldhopped to other planets on rare occasions over Yolen's history.
-At some point, a king within a city-state decided to have a test to prove his hypothesis that people of the lower class had equal capacity to learn and grow as those in high society. To prove this he took a child named [[Jerick\|Jerick]], the son of a lumberworker, and put him through various tests to prove his intellectual and social capacity. Hoid was involved in the third test, judging the creativity of a poem written by Jerick. However, Jerick went off to war and did not show up, thus losing the contest. The contest, in some way, led to a coup in which Jerick took part. During the coup he killed the barons of the city-state. The ultimate result of the coup is currently unknown.
+Con el tiempo, la humanidad desarrolló varias ciudades-estado por todo Yolen.[24] Sin embargo, la sociedad dragón permaneció mucho más avanzada que la humana hasta la Fragmentación de Adonalsium, habiendo desarrollado lo que fue considerado, por [[Tanavast]], una gran civilización.[25]
 
->“*I learned it many, many years ago from a man who didn't know who he was, Your Majesty. It was a distant place where two lands meet and gods have died. But that is unimportant.*”
-\-Hoid referencing Yolen while explaining his style of storytelling to Siri.[34]
+Por una razón u otra, varios grupos de humanos decidieron abandonar Yolen y viajar por el Cosmere, asentándose y formando sociedades por todo Yolen y en varios planetas.[22] Aunque estos exclaves humanos, por una razón u otra, se desarrollaron mucho más lentamente que los que permanecieron en Yolen, quedándose estancados en el uso de herramientas de piedra, mientras que Yolen avanzaba en el uso del bronce y otros metales.[22]
 
-### The Shattering of Adonalsium
-At some point, eighteen Yolish people, not all of whom were human, came together to kill Adonalsium for various reasons. The [[Shattering of Adonalsium\|Shattering of Adonalsium]], as it came to be known, dramatically altered the entire cosmere. All [[Investiture\|Investiture]] that once belonged to Adonalsium was divided between the sixteen [[Shard\|Shards]] created by its death, and the preexisting magic systems were altered in how they functioned.
-Following the Shattering, everyone present except [[Hoid\|Hoid]] and [[Frost\|Frost]] took up a Shard. Most Shards left Yolen to go their own separate ways. Many humans have also abandoned it, spreading across the cosmere. Over the following millennia, it has become hidden in some way, shrouded from prying eyes, making reaching and researching it extremely difficult. By the time of the [[True Desolation\|True Desolation]] on Roshar, its remaining population is small.
-Due to certain factors, technological advancement on Yolen after the Shattering progressed slowly, with other planets consistently surpassing it in technological advancement. For millennia, the dragons native to Yolen had kept the secret that it was the source of nearly all life in the cosmere and the origin of the Shards. However, a few decades before the discovery of the Drominad perpendicularity, that news was revealed quite dramatically. Afterwards, Yolen became a popular, although tightly regulated, tourist destination, with some people having to wait decades before they are allowed to visit.
+En varios momentos de la historia de Yolen, la [[Microquinesis\|microquinesis]] fue mal empleada, con efectos explosivos que resultaron en consecuencias desastrosas que no se comprenden del todo,[36] pero probablemente causó una devastación masiva de la población de Yolen debido a las explosiones atómicas desencadenadas por la [[Microquinesis\|microquinesis]].
 
-## Magic
-Yolen appears to have several magic systems, though only two are known.
+Durante su historia, ya había gente que saltaba a otros planetas, aunque era extremadamente raro.[37]
 
-### Lightweaving
-For more information, see [[Yolish Lightweaving\|Yolish Lightweaving]].
-Lightweaving is the cosmere's original illusion magic. It's capable of creating auditory and visual manifestations, either independent or attached to a host. It can produce disguises, as well as alter the appearance of other substances, like smoke. It's most similar to the [[Surge\|Surge]] of [[Illumination\|Illumination]] from [[Roshar\|Roshar]], albeit less restrictive, not requiring a [[Spren\|spren]] bond. Hoid learned this original form of Lightweaving on Yolen.
-The Shattering appears to have changed something in Lightweaving, as the original magic is only semi-functional.
+En algún momento, un rey de una ciudad-estado decidió hacer una prueba para demostrar su hipótesis de que las personas de clase baja tenían la misma capacidad de aprender y crecer que las de la alta sociedad. Para demostrarlo, cogió a un niño llamado [[Jerick]], hijo de un leñador, y lo sometió a varias pruebas para demostrar su capacidad intelectual y social. Hoid participó en la tercera prueba, juzgando la creatividad de un poema escrito por Jerick. Sin embargo, Jerick se fue a la guerra y no se presentó, por lo que perdió el concurso.[38][34] El concurso, de alguna manera, dio lugar a un golpe de estado en el que participó Jerick. Durante el golpe mató a los barones de la ciudad-estado. El resultado final del golpe es actualmente desconocido.[34]
 
-### Microkinesis
-For more information, see [[Microkinesis\|Microkinesis]].
-Microkinesis is a form of magic related to the manipulation of atomic particles, known as **[[Axi\|axi]]**, The power allows its users to observe atoms and interact with them directly. Axi can also be used to refer to the smallest theoretical division of matter.
-It can be used to set off atomic explosions, and this has happened several times in the past. Some Invested Arts, such as Stoneshaping, are based on Microkinesis, albiet with limitations placed upon them by the resident Shard.
+>“*Lo aprendí hace muchos muchos años, de un hombre que no sabía quién era, majestad. Fue en un lugar lejano donde se encuentran dos tierras y los dioses han muerto. Pero eso no tiene importancia.*”
+>\- Hoid referenciando a Yolen mientras explica a Siri su estilo narrativo.[33]
 
-## Notable Yolish
+### La Fragmentación de Adonalsium
 
-[[Hoid\|Hoid]]
-[[Frost\|Frost]]
-[[Xisisrefliel\|Xisisrefliel]]
-[[Jerick\|Jerick]]
-[[Illistandrista\|Illistandrista]]
-[[Leras\|Leras]] ([[Preservation\|Preservation]])
-[[Ati\|Ati]] ([[Ruin\|Ruin]])
-[[Tanavast\|Tanavast]] ([[Honor\|Honor]])
-[[Uli Da\|Uli Da]] ([[Ambition\|Ambition]])
-[[Edgli\|Edgli]] ([[Endowment\|Endowment]])
-[[Aona\|Aona]] ([[Devotion\|Devotion]])
-[[Skai\|Skai]] ([[Dominion\|Dominion]])
-[[Rayse\|Rayse]] ([[Odium\|Odium]])
-[[Bavadin\|Bavadin]] ([[Autonomy\|Autonomy]])
-[[Koravellium Avast\|Koravellium Avast]] ([[Cultivation\|Cultivation]])
-[[Chan Ko Sar\|Chan Ko Sar]] ([[Invention\|Invention]])
-[[Mercy\|Mercy's Vessel]]
-[[Whimsy\|Whimsy's Vessel]]
-[[Medelantorius\|Medelantorius]] ([[Valor\|Valor]])
-[[Virtuosity\|Virtuosity's Vessel]]
-[[Euridrius\|Euridrius]] ([[Reason\|Reason]])
+En algún momento, diecisieta personas de Yolen,[39][40][41] de los cuales no todos eran humanos,[7] se unieron para matar a Adonalsium por varias razones.[3] La [[Fragmentación de Adonalsium]], como llegó a ser conocida, dalteró dramáticamente todo el Cosmere. Toda la [[Investidura]] que una vez perteneció a Adonalsium se dividió entre las dieciséis [[Esquirla\|Esquirlas]] creadas por su muerte, y los sistemas de magia preexistentes se alteraron en su funcionamiento.[42][43]
 
-## Trivia
-[[Brandon Sanderson\|Brandon Sanderson]] named Yolen after , who wrote *Dragon's Blood*, one of the early fantasy books he read.
-The tree branch with writing on it from [[Iyatil\|Iyatil's]] collection comes from Yolen.
-The [[Shattered Plains\|Shattered Plains]], as well as the [[Bridge Four\|Bridge Four]] plot and the character of [[Lunamor\|Lunamor]], were originally on Yolen. Brandon moved them to [[Roshar\|Roshar]] upon seeing concept art made by [[Ben McSweeney\|Ben McSweeney]] for *[[The Way of Kings\|The Way of Kings]]*.
-There is a saying on Yolen: "May two worlds become one to you." This is not referring to [[Realms\|Realms]].
-While gods existed and died on Yolen prior to the Shattering, these gods were not Shards. Current information suggests these gods were dragons.
-Yolen is the setting of the unpublished novels *[[The Liar of Partinel\|The Liar of Partinel]]*, *[[The Lightweaver of Rens\|The Lightweaver of Rens]]* and *[[Dragonsteel Prime\|Dragonsteel Prime]]*. *[[Dragonsteel (series)\|Dragonsteel]]* proper, the prequel to the cosmere as a whole, will be set there.
-Yolen has Earth-like physical parameters, that is to say, its gravity and radius are comparable to Earth.
-In non-canon, trunked works the non-fain ecosystem was referred to as trunelife. This name has not yet been canonized.
+Después de la Fragmentación, todo el mundo presente excepto [[Hoid]] tomó una Esquirla.[40][44] La mayoría de las Esquirlas dejaron Yolen para ir por caminos separados.[45] Muchos humanos también abandonaron el planeta, extendiéndose por todo el Cosmere.[18] Durante los siguientes milenios, Yolen se ha ocultado de alguna manera, protegiéndose de miradas indiscretas, lo que dificulta enormemente su búsqueda e investigación.[3] Para el momento de la [[Verdadera Desolación]] en Roshar, su población restante es pequeña.[16]
 
+Debido a ciertos factores, el avance tecnológico en Yolen después de la Fragmentación progresó lentamente, con otros planetas superándolo constantemente en avance tecnológico.[22]
 
-https://coppermind.net/wiki/Yolen
+## Magia
+
+Yolen parece tener varios sistemas de magia, aunque solo se conocen dos.[46]
+
+### Tejer Luz
+
+Tejer Luz es la ilusión mágica original del Cosmere. Es capaz de crear manifestaciones auditivas y visuales, ya sean independientes o incorporadas a un usuario.[9] Puede producir disfraces, así como alterar la apariencia de otras sustancias, como el humo.[47][48] Es más similar a la [[Potencia]] de [[Iluminación]] de [[Roshar]], aunque menos restrictiva, ya que no requiere un vínculo con un [[Spren\|spren]].[49] Hoid aprendió esta forma original de tejido de luz en Yolen.[33]
+
+La Fragmentación parece haber cambiado algo en el tejido de luz, ya que la magia original es solo semi-funcional.[50]
+
+### Microquinesis
+
+La microquinesis es una forma de magia relacionada con la manipulación de partículas atómicas, conocidas como **[[Eje\|ejes]]**.[36][51] El poder permite a sus usuarios observar átomos e interactuar con ellos directamente.[52] Los ejes también se puede utilizar para referirse a la división teórica más pequeña de la materia.[51]
+
+Puede usarse para desencadenar explosiones atómicas, y esto ha ocurrido varias veces en el pasado. Algunas Artes Investidas, como la [[Escultura de piedra\|escultura de piedra]], se basan en la microquinesis, aunque con limitaciones impuestas por la Esquirla residente.[36]
+
+## Yoleños notables
+
+- [[Hoid]]
+
+- [[Escarcha]]
+
+- [[Xisisrefliel]]
+
+- [[Jerick]]
+
+- [[Leras]] ([[Conservación]])
+
+- [[Ati]] ([[Ruina]])
+
+- [[Tanavast]] ([[Honor]])
+
+- [[Uli Da]] ([[Ambición]])
+
+- [[Edgli]] ([[Dotación]])
+
+- [[Aona]] ([[Devoción]])
+
+- [[Skai]] ([[Dominio]])
+
+- [[Rayse]] ([[Odium]])
+
+- [[Bavadin]] ([[Autonomía]])
+
+- [[Koravellium Avast]] ([[Cultivación]])
+
+- [[Chan Ko Sar]] ([[Invención]])
+
+- [[Piedad\|Recipiente de Piedad]]
+
+- [[Capricho\|Recipiente de Capricho]]
+
+- [[Medelantorius]] ([[Valentía]])
+
+- [[Virtuosismo\|Recipiente de Virtuosismo]]
+
+- [[Euridrius]] ([[Raciocinio]])
+
+## Curiosidades
+
+- [[Brandon Sanderson]] nombró a Yolen en honor a Jane Yolen, autora de *Dragon's Blood*, uno de los primeros libros de fantasía que leyó.[53]
+
+- La rama del árbol escrita de la colección de [[Mraize]] proviene de Yolen.[54]
+
+- Las [[Llanuras Quebradas]], así como la trama del [[Puente Cuatro]] y el personaje de [[Lunamor]], estaban originalmente en Yolen. Brandon los trasladó a [[Roshar]] al ver el arte conceptual realizado por [[Ben McSweeney]] para *[[El camino de los reyes]]*.[55]
+
+- Hay un dicho en Yolen: "Que dos mundos se vuelvan uno para ti". Esto no se refiere a los [[Teoría Realmática\|Reinos]].[56]
+
+- Si bien hay dioses que existieron y murieron en Yolen antes de la Fragmentación, estos dioses no eran Esquirlas.[35] La información actual sugiere que estos dioses eran dragones.[26]
+
+- Yolen es el escenario de las novelas aún no publicadas *[[The Liar of Partinel]]*, *[[The Lightweaver of Rens]]* y *[[Dragonsteel Prime]]*.[57] *[[Dragonsteel (saga)\|Dragonsteel]]*, la precuela del Cosmere en su conjunto, transcurrirá en ese planeta.[58]
+
+- Yolen tiene parámetros físicos similares a los de la Tierra, es decir, su gravedad y radio son comparables a los de la Tierra.[59][60]
+
+- En obras no canon, proyectos truncados, el ecosistema no-fain fue referido como vida trune. Este nombre aún no ha sido canonizado.[61][62]

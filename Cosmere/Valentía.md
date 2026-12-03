@@ -1,33 +1,33 @@
-
-
-|**Valentía**|
+---
+url: "https://es.coppermind.net/wiki/Valentía"
+aliases:
+  - "Valor"
+---
+|**Valentía **||
 |-|-|
-|**Recipiente**|*Desconocido*|
-|**[[Lasca\|Lascas]]**|*Desconocidas*|
-|**[[Astilla\|Astillas]]**|*Desconocidas*|
-|**Estado**|Completa|
-|**Residencia**|*Desconocida*|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Recipiente **|[[Medelantorius]][1]|
+|**[[Lasca\|Lascas]] **|*Desconocidas*|
+|**[[Astilla\|Astillas]] **|*Desconocidas*|
+|**Estado **|Completa[2]|
+|**Residencia **|*Desconocida*|
+|**Universo **|[[Cosmere]]|
 
-**Valentía** es una [[Esquirla\|Esquirla]] de [[Adonalsium\|Adonalsium]] que no ha sido [[/wiki/Astilla#Formaci.C3.B3n]] y cuyo Recipiente es una mujer todavía desconocida.
+**Valentía** es una [[Esquirla]] de [[Adonalsium]] que no ha sido [[Astilla\|Astillada]] y cuyo Recipiente original es el dios [[Dragón (Cosmere)\|dragón]] [[Medelantorius]].[2][1]
 
 ## Historia
-Como todas las Esquirlas excepto [[Armon%C3%ADa\|Armonía]], Valentía fue creada en la [[Fragmentaci%C3%B3n\|Fragmentación]] de [[Adonalsium\|Adonalsium]], y recogida por un Recipiente desconocido. No se sabe qué hizo Valentía inmediatamente después de su Ascensión, ni dónde se asentó, si es que se asentó en algún sitio.
-En algún momento en torno a la [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]], por consejo de [[Hoid\|Hoid]], Armonía habló con Valentía sobre la amenaza que suponía [[Odium\|Odium]]; su conversación le dejó la impresión de que ella era razonable. Más tarde, a petición suya, animó a Hoid a que intentara acercarse de nuevo a ella, ya que consideraba que había pasado demasiado tiempo desde su última conversación.
+
+[[Tanavast]] la buscó durante el conflicto con [[Odium]] 3.000 años después de la Fragmentación, pero no pudo encontrarla. Sin embargo, no creía que la hubieran matado, ya que estaba seguro de que habría sentido su muerte.[1]
+
+Como [[Koravellium Avast]] puede ser la única Recipiente dragón en el momento de la [[Verdadera Desolación]],[3][4] Valentía puede ser una de las Esquirlas que ha cambiado de Recipiente.[5]
+
+Valentía ha tenido tratos con [[Dotación]],[6] y en algún momento le tendió la mano para recibir su ayuda en un asunto desconocido. Dotación había accedido sin acudir en persona al lugar donde se encontraba Valentía, manteniendo así el acuerdo de aislamiento de las Esquirlas.[7]
+
+En algún momento en torno a la [[Verdadera Desolación]], por consejo de [[Hoid]], Armonía habló con Valentía sobre la amenaza que suponía [[Odium]]; su conversación le dejó la impresión de que ella era razonable. Más tarde, a petición suya, animó a Hoid a que intentara acercarse de nuevo a ella, ya que consideraba que había pasado demasiado tiempo desde su última conversación.[8][2] A pesar de ello, Hoid fue aparentemente incapaz de localizar a Valentía por sí mismo, y cuando pidió a Dotación información sobre su localización, esta se negó a ayudar, alegando que Valentía no tenía interés en volver a hablar con Hoid.[9][10] En opinión de Dotación, tanto ella como Valentía son las únicas Esquirlas que aún mantienen cierto grado de aislamiento.[10]
+
+Tras su [[Ascensión]] a Odium, [[Taravangian]] tampoco pudo localizar a Valentía, descubriendo que ella y [[Raciocinio\|otra Esquirla]] habían desaparecido por completo de la interacción con las demás.[11]
+
+Tras su trabajo ayudando a [[Waxillium Ladrian]], Hoid pretendía encontrar a Valentía para ayudar al pueblo de Roshar a resistir a [[Represalia]].[12]
 
 ## Curiosidades
-La novela sin publicar, *[[Adamant\|Adamant]]*, incluye maldiciones como 'Valentía' en el mundo.
-## Notas
 
-> [!info] ¡Esta página está completa!Esta página contiene todo el conocimiento que tenemos sobre este tema en este momento.
-Windrunner (talk) 22:44, 18 May 2021 (UTC)
-|**El [[Cosmere\|Cosmere]]**|
-|-|-|
-|**[[Esquirla\|Esquirlas]]**|[[Ambici%C3%B3n\|Ambición]] · [[Armon%C3%ADa\|Armonía]] · [[Autonom%C3%ADa\|Autonomía]] · [[Capricho\|Capricho]] · [[Conservaci%C3%B3n\|Conservación]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Devoci%C3%B3n\|Devoción]] · [[Dominio\|Dominio]] · [[Dotaci%C3%B3n\|Dotación]] · [[Honor\|Honor]] · [[Invenci%C3%B3n\|Invención]] · [[Odium\|Odium]] · [[Piedad\|Piedad]] · [[Ruina\|Ruina]] ·  · [[Virtuosismo\|Virtuosismo]] · *[[Esquirla de Supervivencia\|Esquirla de Supervivencia]]*|
-|**[[Reino F%C3%ADsico\|Planetas]]**|[[Ashyn\|Ashyn]] · [[Bjendal\|Bjendal]] · [[Braize\|Braize]] · [[C%C3%A1ntico\|Cántico]] · [[Dhatri\|Dhatri]] · [[Komashi\|Komashi]] · [[Lumar\|Lumar]] · [[Mythos\|Mythos]] · [[Nalthis\|Nalthis]] · [[Obrodai\|Obrodai]] · [[Primero del Sol\|Primero del Sol]] · [[Roshar\|Roshar]] · [[Scadrial\|Scadrial]] · [[Sel\|Sel]] · [[Taldain\|Taldain]] · [[Treno\|Treno]] · [[UTol\|UTol]] · [[Vax\|Vax]] · [[Yolen\|Yolen]]|
-|**Términos**|[[Adonalsium\|Adonalsium]] · [[Fragmentaci%C3%B3n\|Fragmentación]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]] · [[Astilla\|Astilla]] · [[%C3%89ter\|Éter]] · [[Teor%C3%ADa Realm%C3%A1tica\|Teoría Realmática]] · [[Investidura\|Investidura]] · [[Arte Investida\|Arte Investida]] · [[Intenci%C3%B3n\|Intención]] · [[Conexi%C3%B3n\|Conexión]] · [[Identidad\|Identidad]] · [[Fortuna\|Fortuna]] · [[Redesp%C3%ADritu\|Redespíritu]] · [[Eje\|Eje]] · [[Perpendicularidad\|Perpendicularidad]] · Saltamundos · [[Lasca\|Lasca]] · [[Iniciaci%C3%B3n\|Iniciación]] · [[Resonancia\|Resonancia]]|
-|**Otros**|[[Hoid\|Hoid]] · [[Khrissalla\|Khriss]] · [[Cartas\|Cartas]] · [[Ire\|Ire]] · [[Sangre Espectral\|Sangre Espectral]] · [[Decimos%C3%A9ptima Esquirla\|Decimoséptima Esquirla]] · [[Luzdeplata\|Luzdeplata]]|
-
-
-
-https://es.coppermind.net/wiki/Valent%C3%ADa
+- La novela sin publicar, *[[Adamant]]*, incluye maldiciones como 'Valentía' en el mundo.[13]

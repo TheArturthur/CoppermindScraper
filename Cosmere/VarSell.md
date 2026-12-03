@@ -1,33 +1,28 @@
-|**VarSell**|
+---
+url: "https://es.coppermind.net/wiki/VarSell"
+---
+|**VarSell **||
 |-|-|
-|**Born**|Fifth Generation|
-|**Abilities**|[[Blessing of Potency\|Blessing of Potency]]|
-|**Species**|[[Kandra\|Kandra]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hero of Ages\|The Hero of Ages]]*|
+|**Nacido en **|Quinta generación|
+|**Capacidades **|[[Bendición de la Potencia]][1]|
+|**Especie **|[[Kandra]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Héroe de las Eras]]*|
 
-**VarSell** is a [[Kandra\|kandra]] of the Fifth Generation on [[Scadrial\|Scadrial]] during the [[Final Empire\|Final Empire]].
+**VarSell** es un [[Kandra\|kandra]] de la Quinta Generación en [[Scadrial]] durante el [[Imperio Final]].
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+VarSell es visto llevando un [[Cuerpo verdadero\|cuerpo verdadero]] de cuarzo en la [[Tierra Natal kandra]]. Mantiene su piel translúcida para que los huesos brillantes sean visibles.[1] Generalmente respeta las tradiciones kandra, incluyendo la estructura social que pone valor en la antigüedad.[1] Es hostil hacia TenSoon y muestra cierto temperamento, pero es capaz de controlarse.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-VarSell is seen wearing a quartz [[True Body\|True Body]] in the [[Kandra Homeland\|Kandra Homeland]]. He keeps his skin translucent so that the sparkling bones are visible. He generally respects kandra traditions, including the societal structure that places value on seniority. He is hostile towards TenSoon and exhibits a temper, but is able to restrain himself.
+VarSell tiene las habilidades típicas de cambio de forma de un kandra. Además, tiene clavos de [[Hierro\|hierro]] [[Hemalúrgico\|hemalúrgico]], conocidos como [[Bendición de la Potencia]] que le otorgan fuerza adicional; también es relativamente grande para un kandra.[1][2] No es tan hábil como TenSoon en la elaboración de un cuerpo de huesos que no ha digerido personalmente.[1] Usa su cuerpo verdadero de cuarzo por la belleza, en lugar de la practicidad.[1]
 
-## Attributes and Abilities
-For more information, see [[Kandra\|Kandra]].
-VarSell has the typical shapeshifting abilities of a kandra. In addition, he has [[Iron\|iron]] [[Hemalurgic\|Hemalurgic]] spikes known as the [[Blessing of Potency\|Blessing of Potency]] that grant him additional strength; he is also relatively large for a kandra. He is not as skilled as TenSoon in crafting a body from bones that he has not personally digested. His quartz True Body is worn for beauty, rather than practicality.
+## Historia
 
-## History
-VarSell was one of [[TenSoon\|TenSoon's]] captors when TenSoon was imprisoned prior to his Judgement. He was surprised at both the accuracy and speed of TenSoon's shapeshifting abilities after providing him with a random set of bones. When TenSoon insulted the Second Generation over how long it took them to form bodies, VarSell nearly slapped him, which TenSoon found ironic since he was also VarSell's superior. He and several other guards with the Blessing of Potency then walked behind TenSoon while escorting him to his Judgement; to avoid a show, they stuck to back corridors.
-On the orders of the Second Generation, VarSell returned TenSoon's wolfhound bones to at the end of the monthlong period between his Judgement and sentencing. He informed TenSoon that [[KanPaar\|KanPaar]] and the others of the Second Generation intended to break his bones as part of his punishment and that they did not want to waste human bones. He also laughed at the notion of a kandra wearing animal bones, and said that being forced to wear them will help the other kandra understand that TenSoon was not a "true" kandra.
+VarSell fue uno de los captores de [[TenSoon]] cuando este fue encarcelado antes de su Juicio. Se sorprendió tanto por la precisión como por la rapidez de las habilidades de cambio de forma de TenSoon después de proporcionarle un conjunto aleatorio de huesos. Cuando TenSoon insultó a la Segunda Generación por lo mucho que les llevó formar cuerpos, VarSell estuvo a punto de abofetearlo, lo cual TenSoon encontró irónico, ya que también era el superior de VarSell.[1] Él y varios guardias con la Bendición de la Potencia caminaron detrás de TenSoon mientras lo escoltaban hacia su Juicio; para evitar llamar la atención, se mantuvieron en pasillos traseros.[1]
 
-
-
-https://coppermind.net/wiki/VarSell
+Siguiendo las órdenes de la Segunda Generación, VarSell devolvió los huesos de perro lobo de TenSoon al final del período de un mes entre su Juicio y su sentencia.[2] Informó a TenSoon de que [[KanPaar]] 
+y los demás de la Segunda Generación tenían la intención de romperle los huesos como parte de su castigo y que no querían desperdiciar huesos humanos. También se rio de la idea de un kandra usando huesos de animales y dijo que ser obligado a usarlos ayudaría a los demás kandra a entender que TenSoon no era un kandra "verdadero".[3]

@@ -1,17 +1,14 @@
-|**Avena**|
+---
+url: "https://es.coppermind.net/wiki/Avena"
+---
+|**Avena **||
 |-|-|
-|**Profession**|Scholar|
-|**Era**|[[Heraldic Epochs\|Heraldic Epochs]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Erudito|
+|**Era **|[[Épocas Heráldicas]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Avena** is a historical scholar on [[Roshar\|Roshar]]. She presumably lived during the [[Heraldic Epochs\|Heraldic Epochs]]. She is mentioned in *[[Words of Radiance (in-world)\|Words of Radiance]]*, and may have been consulted about unusual events that were occurring ahead of the [[Recreance\|Recreance]].
+**Avena** es una erudita histórica de [[Roshar]]. Es de suponer que vivió durante las [[Épocas Heráldicas]]. Es mencionada en *[[Palabras radiantes (in-world)\|Palabras radiantes]]*, y es posible que se le consultara acerca de los acontecimientos inusuales que estaban ocurriendo antes de la [[Traición]].[1][2]
 
->“*Now, as the [[Windrunners\|Windrunners]] were thus engaged, arose the event which has hitherto been referenced: namely, that discovery of some wicked thing of eminence, though whether it be some rogueries among the Radiants' adherents or of some external origin, Avena would not suggest.*”
-\-Words of Radiance chapter 38, page 6[1]
-
-
-
-
-https://coppermind.net/wiki/Avena
+>“*Now, as the Windrunners were thus engaged, arose the event which has hitherto been referenced: namely, that discovery of some wicked thing of eminence, though whether it be some rogueries among the Radiants' adherents or of some external origin, Avena would not suggest. *”
+>\- Palabras radiantes capítulo 38, página 6[1]

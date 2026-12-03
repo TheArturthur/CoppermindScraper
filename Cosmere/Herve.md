@@ -1,15 +1,15 @@
-|**Herve**|
+---
+url: "https://es.coppermind.net/wiki/Herve"
+---
+|**Herve **||
 |-|-|
-|**Profession**|Footman|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Oficio **|Sirviente|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Herve** is a footman for [[Waxillium Ladrian\|Waxillium Ladrian]] on [[Scadrial\|Scadrial]].
-As an employee of [[House Ladrian\|House Ladrian]], he presumably lived in [[Elendel\|Elendel]]. He was part of the small group that traveled on the train to [[New Seran\|New Seran]]. Wax saw him struggling to load boxes prior to boarding at [[Steris\|Steris's]] request, which he later learned were filled with his house financial ledgers. Herve was meant to share a room on the train with [[Wayne\|Wayne]], who rejected this as he knew that Herve snored. Wayne instead climbed out the window onto the roof of the train, alarming Herve.
-During the attack on the train by the [[Nightstreet Gang\|Nightstreet Gang]], Herve was confused by Wax's instructions to hold on to something as their decoupled train car slowed, not realizing that it would soon be accelerating again through Wax's use of the [[Metallic Arts\|Metallic Arts]].
+**Herve** es un sirviente de [[Waxillium Ladrian]] en [[Scadrial]].
 
+Como empleado de la [[Casa Ladrian]], vivía presuntamente en [[Elendel]]. Fromaba parte del pequeño grupo que viajó en el tren a [[Nueva Seran]]. Wax lo vio teniendo dificultades para cargar unas cajas antes de subirse al tren a petición de [[Steris]], que más tarde descubriría que estaban llenas de los libros de finanzas de su casa.[1] Herve debía compartir habitación con [[Wayne]], pero este último se negó porque sabía que Herve roncaba. Wayne en cambio escaló por fuera de la ventana y se subió al techo del tren, asustando a Herve.[2]
 
-
-https://coppermind.net/wiki/Herve
+Durante el asalto al tren de la [[Banda de los Nocturnos]], Herve estaba cofuso por las instrucciones que daba Wax sobre agarrarse a algo mientras su vagón se ralentizaba, puesto que no se percató de que Wax emplearía las [[Artes metálicas\|artes metálicas]] para volver a acelerar el coche.[3]

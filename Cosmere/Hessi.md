@@ -1,20 +1,18 @@
-|**Hessi**|
+---
+url: "https://es.coppermind.net/wiki/Hessi"
+---
+|**Hessi **||
 |-|-|
-|**Profession**|Scholar|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Erudito|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Hessi** is a scholar and author on [[Roshar\|Roshar]]. She is the author of *[[Mythica\|Mythica]]*, a work which investigates historical information about the [[Unmade\|Unmade]] and explores their characteristics.
+**Hessi** es una erudita y autora en [[Roshar]]. Es autora de *[[Mítica]]*, una obra que investiga información histórica sobre los [[Deshecho\|Deshechos]] y explora sus características.[1]
 
-## History
-For more information, see [[Mythica\|Mythica]].
-Hessi was presumably alive on Roshar during the arrival of the [[Everstorm\|Everstorm]]; she was a contemporary of [[Jasnah Kholin\|Jasnah Kholin]] and [[Shallan Davar\|Shallan Davar]] mentioned that *Mythica* was a recent work. Shallan told [[Adolin\|Adolin]] and [[Kaladin\|Kaladin]] about some of Hessi's controversial hypotheses in the book, noting that *Mythica* was poorly received and was hard to find. Hessi herself knew that aspects of *Mythica* would be contentious, such as her assertions that the [[Unmade\|Unmade]] were still alive and that [[Moelach\|Moelach]] was responsible for [[Death Rattle\|Death Rattles]]. Subsequent events proved Hessi to be correct on a number of occasions, indicating that Hessi was a gifted researcher, as she was apparently able to meet the challenge of separating fact from fiction in the many tales and stories about the Unmade.
+## Historia
 
-## Trivia
-[[/wiki/Oathbringer/Epigraphs#Hessi.27s Mythica]] are used as the epigraphs for part four of *[[Oathbringer\|Oathbringer]]*.
+Hessi vivía presumiblemente en Roshar durante la llegada de la [[Tormenta eterna\|tormenta eterna]]; era contemporánea de [[Jasnah Kholin]].[2] y [[Shallan Davar]] mencionó que *Mítica* era una obra reciente.[1] Shallan habló a [[Adolin]] y [[Kaladin]] sobre algunas de las controvertidas hipótesis de Hessi en el libro, señalando que *Mítica* tuvo una mala acogida y era difícil de encontrar.[1] La propia Hessi sabía que algunos aspectos de *Mítica* serían polémicos, como sus afirmaciones de que los [[Deshecho\|Deshechos]] seguían vivos[3] y que [[Moelach]] era responsable de los [[Susurro de muerte\|susurros de muerte]].[4] Los acontecimientos posteriores dieron la razón a Hessi en varias ocasiones,[1] lo que indica que esta era una investigadora dotada, ya que al parecer era capaz de superar el reto de separar la realidad de la ficción en los numerosos cuentos e historias sobre los Deshechos.[5]
 
+## Curiosidades
 
-
-
-https://coppermind.net/wiki/Hessi
+- Selecciones de Mítica se utilizan como epígrafes de la cuarta parte de *[[Juramentada]]*.

@@ -1,14 +1,13 @@
-|**Mungam**|
+---
+url: "https://es.coppermind.net/wiki/Mungam"
+---
+|**Mungam **||
 |-|-|
-|**Profession**|[[Ardent\|Ardent]]|
-|**Residence**|[[Kharbranth\|Kharbranth]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|[[Fervoroso]]|
+|**Residencia **|[[Kharbranth]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Mungam** is an [[Ardent\|ardent]] in [[Kharbranth\|Kharbranth]] on [[Roshar\|Roshar]].
-She ran the hospital in Kharbranth where [[Shallan\|Shallan]] was treated after her trip to [[Shadesmar\|Shadesmar]]. She initially prohibited [[Kabsal\|Kabsal]] from visiting Shallan while she was recuperating. She eventually relented, but Kabsal—who referred to her as "Old Mungam"—still complained that she was a tyrant.
+**Mungam** es un [[Fervoroso\|fervoroso]] en [[Kharbranth]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Mungam
+Dirige el hospital de Kharbranth donde se trató a [[Shallan]] después de su viaje a [[Shadesmar]]. Al principio le prohibió a [[Kabsal]] que la visitara mientras esta se recuperaba. Al final, terminó cediendo pero Kabsal (que se refiere a él como "el Viejo Mungam") se quejó de que era un tirano.[1]

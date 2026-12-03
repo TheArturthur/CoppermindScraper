@@ -1,20 +1,26 @@
-|**Isasik Shulin**|
+---
+url: "https://es.coppermind.net/wiki/Isasik_Shulin"
+---
+|**Isasik Shulin **||
 |-|-|
-|**Profession**|[[Ardent\|Ardent]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|[[Fervoroso]][1]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Isasik Shulin** is the [[Alethi\|Alethi]] royal cartographer on [[Roshar\|Roshar]].
-He acted as the Royal High Cartographer to Kings [[Gavilar\|Gavilar]] and [[Elhokar\|Elhokar]] and likely Queen [[Jasnah Kholin\|Jasnah Kholin]]. In his capacity as royal cartographer he made smaller copies of the kings maps for Highprince [[Dalinar Kholin\|Dalinar Kholin]]
-It is possible he hails from the city of [[Shulin\|Shulin]].
-He was present on the [[Shattered Plains\|Shattered Plains]], and accompanied the trip to [[Narak\|Narak]] and onward to [[Urithiru\|Urithiru]].
-He couldn't join the expedition to [[Hearthstone\|Hearthstone]] on the *[[Fourth Bridge\|Fourth Bridge]]* as he was out mapping the eastern part of the [[Shattered Plains\|Shattered Plains]].
-He believes [[Shadesmar\|Shadesmar]] is incredible and tried to explain to [[Highprince\|Highprince]] [[Adolin Kholin\|Adolin Kholin]] why three times, but Adolin never understood.
+**Isasik Shulin** es el cartógrafo real [[Alezi\|alezi]] en [[Roshar]].[2]
 
-## Trivia
-He was named after [[Isaac Stewart\|Isaac Stewart]], one of the interior artists for [[The Way of Kings\|The Way of Kings]].
+Actuó como cartógrafo real de los reyes [[Gavilar]] y [[Elhokar]], y es probalble que también de la reina [[Jasnah Kholin]]. En su calidad de cartógrafo real hizo copias más pequeñas de los mapas de los reyes para el [[Alto príncipe\|alto príncipe]] [[Dalinar Kholin]].[2][3]
 
+Es posible que proceda de la ciudad de [[Shulin]].
 
-https://coppermind.net/wiki/Isasik_Shulin
+Estuvo presente en las [[Llanuras Quebradas]]. También iba en el viaje a [[Narak]] y hacia [[Urithiru]].[4][1]
+
+No pudo unirse a la expedición a [[Piedralar]] en el *[[Cuarto Puente]]* ya que se encontraba fuera cartografiando la parte oriental de las [[Llanuras Quebradas]].[3]
+
+Cree que [[Shadesmar]] es increíble e intentó explicarle al [[Alto príncipe\|alto príncipe]] [[Adolin Kholin]] el porqué tres veces, pero este nunca lo entendió.[5]
+
+## Curiosidades
+
+- Debe su nombre a [[Isaac Stewart]], uno de los artistas interiores de [[El camino de los reyes]].

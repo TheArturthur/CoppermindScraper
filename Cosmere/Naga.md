@@ -1,17 +1,15 @@
-|**Naga**|
+---
+url: "https://es.coppermind.net/wiki/Naga"
+---
+|**Naga **||
 |-|-|
-|**Abilities**|[[Cytonics\|Cytonics]], mimicry|
-|**Species**|[[Taynix\|Taynix]]|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[ReDawn (novella)\|ReDawn]]*|
+|**Capacidades **|[[Citónica (habilidad)\|Citónicas]], mimetismo|
+|**Especie **|[[Taynix]]|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[ReAlba (novella)\|ReAlba]]*|
 
-> [!warning] This page or section contains spoilers for *[[Blightfall (book)\|Blightfall]]*!This may include worldbuilding details or key plot elements from this book. If you don't want to see this information, consider using the Time Machine.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[ReAlba (novella)\|ReAlba]]* y *[[Perpetua]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-> [!info] This page or section needs to be updated with new information for *[[ReDawn (novella)\|ReDawn]]*, *[[Evershore (novella)\|Evershore]]*, and *[[Blightfall (book)\|Blightfall]]*!Be aware that in its current state, it may not include all additional content yet.
-
-**Naga** is a [[Taynix\|taynix]] found on [[Detritus\|Detritus]]. Naga is partners with Arturo.
-
-
-
-https://coppermind.net/wiki/Naga
+**Naga** es un [[Taynix\|taynix]] encontrado en [[Detritus]], cuyo compañero de vuelo es Arturo[1]

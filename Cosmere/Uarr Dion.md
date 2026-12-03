@@ -1,11 +1,10 @@
-|**Uarr Dion**|
+---
+url: "https://es.coppermind.net/wiki/Uarr_Dion"
+---
+|**Uarr Dion **||
 |-|-|
-|**Nation**|[[Yulay\|Yulay]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Yulay]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Uarr Dion** is a town in northeastern [[Yulay\|Yulay]] on [[Roshar\|Roshar]], located where a river flows into the [[Purelake\|Purelake]]. It is east of [[Domistar\|Domistar]] and west of [[Fu Namir\|Fu Namir]].
-
-
-
-https://coppermind.net/wiki/Uarr_Dion
+**Uarr Dion** es una ciudad en el noreste de [[Yulay]] en [[Roshar]], situada donde un río desemboca en el [[Lagopuro]]. Está al este de [[Domistar]] y al oeste de [[Fu Namir]].[1]

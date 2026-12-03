@@ -1,16 +1,17 @@
-|**Eonic**|
+---
+url: "https://es.coppermind.net/wiki/Eonic"
+---
+|**Eonic **||
 |-|-|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Capacidades **|[[Elantrino]]|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Eonic** is a blacksmith who lives in [[/wiki/Elantris (city)#New Elantris]] in [[Arelon\|Arelon]] on [[Sel\|Sel]].
-Eonic is one of the "incomplete" [[Elantrian\|Elantrians]] living in the crumbling city during the period after the [[Reod\|Reod]]. As an Elantrian, he is of [[Aonic\|Aonic]] descent, and his name is based on [[/wiki/Aon#Eon]].
-He is among the skilled workers enlisted by [[Raoden\|Raoden]] to help improve the quality of life in New Elantris, and is noted as one of the few Elantrians to remain committed to Raoden's plans after [[Sarene\|Sarene]] begins handing out food at the city gates. When Raoden asks Sarene for steel, she spitefully sends him thousands of bent nails, but he believes Eonic will find a use for them. It is not known if Eonic survived to see the restoration of Elantris and [[AonDor\|AonDor]].
+**Eonic** es un herrero que vive en [[Elantris (ciudad)\|Nueva Elantris]] en [[Arelon]] en [[Sel]].[1]
 
+Eonic es uno de los [[Elantrinos\|elantrinos]] "incompletos" que viven en la ciudad en ruinas durante el periodo posterior al [[Reod]]. Como elantrino, es descendiente [[Aónico\|aónico]], y su nombre se basa en el [[Aon\|aon Eon]].
 
-
-https://coppermind.net/wiki/Eonic
+Es uno de los trabajadores cualificados reclutados por [[Raoden]] para ayudar a mejorar la calidad de vida en Nueva Elantris, y se le considera uno de los pocos elantrinos que siguen comprometidos con los planes de Raoden después de que [[Sarene]] comience a repartir comida a las puertas de la ciudad.[2][1] Cuando Raoden le pide acero a Sarene, ella le envía con rencor miles de clavos doblados, pero él cree que Eonic les encontrará una utilidad.[1] No se sabe si Eonic sobrevivió para ver la restauración de Elantris y el AonDor.

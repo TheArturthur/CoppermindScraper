@@ -1,330 +1,339 @@
-|**Nale**|
+---
+url: "https://es.coppermind.net/wiki/Nale"
+aliases:
+  - "Nalan"
+  - "Nin"
+---
+|**Nale **||
 |-|-|
-||
-|**Family**|
-|**Relatives**|[[Makibak\|Makibak]] , Nale's sister|
-|**Abilities**|[[Cognitive Shadow\|Cognitive Shadow]], [[Order of Skybreakers\|Skybreaker]], [[Shardbearer\|Shardbearer]]|
-|**Bonded With**|[[121\|121]]|
-|**Titles**|[[Herald\|Herald]] of the [[Almighty\|Almighty]], Herald of Justice, Patron of the [[Skybreakers\|Skybreakers]], The Illuminator, The Judge|
-|**Aliases**|Nalan, Nin, Nin-son-God, Darkness, Nakku|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] |
-|**Homeworld**|[[Ashyn\|Ashyn]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Nale_Endsheet.png]]||
+|**Familia **||
+|**Parientes **|[[Makibak]] (tío), hermana de Nale|
+|**Capacidades **|[[Sombra cognitiva]], [[Orden de los Rompedores del Cielo\|Rompedor del Cielo]], [[Portador de esquirlada]]|
+|**Vinculado con **|[[121]]|
+|**Títulos **|[[Heraldo]] del [[Todopoderoso]], Heraldo de la Justicia, Patrón de los [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]], el Iluminador, el Juez|
+|**Apodos **|Nalan, Nin, Nin-hijo-Dios, Oscuridad, Nakku|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Rompedores del Cielo\|Rompedor del Cielo]])|
+|**Mundo natal **|[[Ashyn]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This article or section contains information from  adventure content.This information is canonical, but may change or shift during actual gameplay.
->“*Justice does not expire.*”
-\-Nale[1]
+>“*La justicia no expira. *”
+>\- Nale[1]
 
+**Nale**, también conocido como **Nalan'Elin**, **Nin**, o **Nakku**, es uno de los diez [[Heraldo\|Heraldos]] del [[Todopoderoso]] en [[Roshar]], que sirvió como protector de la humanidad contra las Desolaciones antes del [[Aharietiam]].[2][3][4] Tiene el título de Heraldo de la Justicia y Patrón de la [[Orden de los Rompedores del Cielo]], él también es un Rompedor del Cielo.[5][6]
 
-**Nale**, also known as **Nalan'Elin**, **Nin**, or **Nakku**, is one of the ten [[Herald\|Heralds]] of [[The Almighty\|The Almighty]] on [[Roshar\|Roshar]], who served as a protector of humanity against the Desolations prior to the [[Aharietiam\|Aharietiam]]. He's the Herald of Justice and the patron of the [[Order of Skybreakers\|Order of Skybreakers]], as well as a Skybreaker himself.
+## Apariencia y personalidad
 
-## Contents
+![[attachments/250px-Herald_of_Justice.jpg|]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+### Apariencia
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+Tiene la piel oscura, en ocasiones se menciona que tiene apariencia [[Makabak\|makabaki]] o, más específicamente, [[Azir\|azishiano]]. Lo más destacable de su apariencia es una marca blanca en su mejilla derecha, como una media luna creciente, algo único entre los [[Heraldo\|Heraldos]].[7][8] Normalmente lleva un uniforme de la guardia azishiana: un abrigo negro con una doble fila de botones de plata, un rígido cuello plateado que asoma por debajo y guantes largos con puños.[8][9] Sus ojos son descritos como brillantes, fríos y sin emoción.[8][10] El arte [[Roshar\|roshariano]] lo ha retratado tradicionalmente como calvo y, en concreto, se menciona que se afeita la cabeza.[11][12][13]
 
-1. [[#Past]] 
-1. [[#Present]] 
+Nale tiene una voz grave, en ocasiones también descrita como «sin emociones», y no se percibe sentimiento en sus palabras.[14][15] En este sentido, rara vez muestra emociones con su rostro y se ha señalado que incluso es capaz de mirar con ira sin fruncir el ceño.[16]
 
+### Personalidad
 
+#### Pasado
 
+>“*La ley no puede ser moral, pero vosotros sí podéis ser morales al crear leyes. Debéis proteger siempre a los más débiles, a aquellos de quien más fácil resulta aprovecharse. *”
+>\- Nale[13]
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+De joven, Nale en gran medida seguía las opiniones de su tío, [[Makibak]], incluso acompañándolo en su lucha contra los [[Cantor\|cantores]] cuando Makibak y sus «rebeldes» abandonaron Shinovar. [17] Sin embargo, al comienzo de las Desolaciones Nale ya se ha convertido en un líder por derecho propio.[17] Nale mantiene una buena relación con la facción de [[Jezrien]], a pesar de que aparentemente sus facciones son enemigas; esta relación se fortalece a medida que trabajan juntos. Tiende a expresarse de manera directa, aceptando las cosas como son y diciendo la verdad sin importar cómo se sientan los demás al respecto. Es bastante antisocial y prefiere abandonar conversaciones que no le interesan en lugar de quedarse por cortesía.[18] No obstante, no huye de sus responsabilidades y las asume de buena gana.[19] Cuando toma una decisión, se mantiene firme, incluso si debe discutir contra todos los demás Heraldos para defenderla.[20]
 
-2. [[#Powers of Honor]] 
-2. [[#Combat Skills]] 
-2. [[#Legal Knowledge]] 
-2. [[#Resources]] 
+Concede mucha importancia a los juramentos y las deudas. Al igual que muchos de los seguidores de Makibak emplea una particular «marca de deuda» para llevar una contabilidad de lo que debe y lo que le deben, y cumple las promesas implícitas en esas deudas sin importar las circunstancias.[20] Sin embargo, es difícil ganarse su confianza y aún más difícil mantenerla. Antes de participar en el Juramento, admite que ni siquiera confía en [[Honor]].[19] Por otro lado, está dispuesto a dar segundas oportunidades a quienes considera justos.[20]
 
+A pesar de su carácter distante, en aquella época Nale es plenamente capaz de sentir emoción y compasión. Es muy consciente de que la ley, por sí sola, es inflexible e inmoral y que corresponde a los legisladores asegurarse de que proteja a los débiles de los fuertes.[13] Cree en la necesidad de poner límites y controles sobre quienes ostentan el poder, ya que los reyes y reinas son incapaces de comprender del todo las dificultades de las clases bajas bajo su gobierno. Por ello, valora la presencia de personas que lo desafíen; pues reconoce que, como líder, no posee la experiencia necesaria para entender la vida del pueblo llano.[20] En la batalla, Nale es intrépido y siempre lucha en defensa de los débiles, sin importar a quién deba enfrentarse. Siempre presta atención a los olvidados y se asegura de que ellos también sean salvados.[21]
 
-3 History. [[#History]] 
+#### Presente
 
-3. [[#Early Life]] 
-3. [[#The Desolations]] 
-3. [[#Era of Solitude]] 
+![[attachments/200px-Nale_by_Caio_Santos.jpg|]] 
+>“*Nale es irritante. En realidad no sigue la ley. Cambia de percepciones, motivaciones y hasta de moral como quien cambia de esfera. Actúa como si estuviera hecho de hierro, pero, en el momento en que se le echa en cara una inconsistencia lógica, o cambia de tema o se marcha. *”
+>\- Kaladin[16]
 
-3. [[#The False Desolation]] 
-3. [[#The Hunt for Knights Radiant]] 
-3. [[#The Assassination of Gavilar Kholin]] 
-3. [[#Encounters with Lift]] 
+Gran parte de la empatía de Nale se ha desgastado, tanto por la tortura en [[Braize]] como por la locura que lo consume como Heraldo.[22] Con el tiempo, ha dejado de confiar en su propia mente y ha perdido la seguridad en su capacidad para tomar las decisiones correctas. Ha llegado a la conclusión de que una persona no puede vivir tomando decisiones en cada encrucijada de su vida.[23] Esto lo ha llevado a aferrarse a una imagen idealizada de «la ley» como algo sagrado y a dedicarse a ella sin importar lo contradictoria que pueda ser. Al mismo tiempo, es capaz de redefinir qué es la ley para él cuando esta se vuelve inconveniente, aunque no está claro si lo hace de manera consciente.[24][25]
 
+Empeorando aún más la situación están los [[Altospren\|altospren]] que fomentan su interpretación inflexible y literal de la ley, como con [[Ishar]] y sus delirios de divinidad.[26] A pesar del paso del tiempo Nale sigue confiando en Ishar y lo idolatra, creyendo cualquier cosa que este le diga hasta el punto del autoengaño, salvo en las circunstancias más extremas.[27] Por ello, puede ser convencido fácilmente de hasta cometer atrocidades si le aseguran que son actos legales.[15]
 
-3. [[#True Desolation]] 
+En sus mejores momentos, Nale es consciente de lo que ha perdido y puede sentirse horrorizado por su propio comportamiento; pero su estrategia de afrontamiento actual se impone de nuevo rápidamente.[27][28] Tiene múltiples racionalizaciones, muchas de ellas contradictorias entre sí; pero se niega a reconocer el conflicto entre ellas, cambiando de una a otra según lo que le resulte más conveniente en la conversación.[15] Se niega rotundamente a aceptar que las reglas a las que se ha entregado pueden ser contradictorias o falibles, incluso cuando se le presenta un razonamiento lógico que lo demuestra.[29]
 
-3. [[#Joining the Singers]] 
-3. [[#The Emuli Frontline]] 
-3. [[#The Shinovar Crusade]] 
-3. [[#Confronting Ishar and the New Oathpact]] 
+Nale está obsesionado con la ley y el orden, y hará todo lo posible para asegurarse de no romper ninguna ley del territorio en el que se encuentre.[22] Sin embargo, es capaz de manipular las normas en su favor, por ejemplo, nombrándose a sí mismo agente de la ley para justificar sus asesinatos o presionando a las autoridades locales para que cambien las reglas.[8][30] Aún así, sigue decidido a obedecer las normas y castiga incluso a sus propios subordinados si las infringen, sin importar si esto le perjudica.[8] Quizás por esto, [[Sangre Nocturna]] no lo considera malvado.[31]
 
+Siguiendo sus acciones, parece completamente carente de misericordia y ejecuta la pena máxima posible sin un atisbo de compasión o indulgencia, sin importar quién sea su víctima.[10] Respeta a aquellos que comparten su obediencia ciega y los intenta reclutar para ser Rompedores del Cielo.[9] Aunque entiende que las personas pueden fallar, espera estándares elevados de aquellos a quienes elige.[32] Sin embargo, no desprecia directamente a quienes discrepan con él; si su oponente presenta un buen razonamiento, con una base legal adecuada, lo aceptará sin pestañear y no guardará rencor por haber «perdido».[16] Sus expectativas sobre sus enemigos son tan altas como las que tiene para sus aliados, ya sea en un debate o en combate.[33]
 
+Nale siente un desprecio inherente por los [[Orden de los Corredores del Viento\|Corredores del Viento]]. Aunque reconoce que dan lo mejor de sí cuando son desafiados y protegen a otros, no soporta la inconsistencia en su criterio sobre qué reglas deben seguirse y cuáles pueden ignorarse, considerando su filosofía como directamente anarquista.[33][15][29] También tiene una opinión ambigua sobre los [[Cantor\|cantores]]. Por un lado, cree que son el gran enemigo y que no deben ganar; pero, al mismo tiempo, se pone de su lado en contra de la humanidad, convencido de que los cantores tienen el derecho legal de gobernar [[Roshar]]. Para él, estas dos ideas no son contradictorias.[34][22]
 
+Después de que [[Kaladin]] logre atravesar sus capas de racionalización y locura, Nale experimenta un profundo horror y arrepentimiento por lo que ha llegado a ser, sufriendo un fuerte colapso mental.[24] Tras esto se vuelve más apacible y mucho más útil, proporcionando información libremente a [[Szeth]] y Kaladin; e incluso intentando oponerse a Ishar.[35][36] Su estado mental mejora tras la ruptura de su conexión con Ishar, aunque siente terror ante la posibilidad de tener que regresar a [[Braize]].[37]
 
-4 Relationships. [[#Relationships]] 
+Nale parece tener problemas para percibir correctamente el paso del tiempo, mostrando sorpresa al descubrir que la comida que dejó hace décadas se ha echado a perder y creyendo que eventos ocurridos hace mil años sucedieron sólo hace unos pocos siglos.[6][35]
 
-4. [[#Other Heralds]] 
+## Atributos y habilidades
 
-4. [[#Jezrien]] 
-4. [[#Taln]] 
-4. [[#Ishar]] 
-4. [[#Kalak]] 
-4. [[#Chana]] 
+![[attachments/Herald_Glyph_Nalan.svg|<<Glifo\|Glifo>> de Nalan]] 
 
+### Poderes de Honor
 
-4. [[#Szeth]] 
-4. [[#Lift]] 
-4. [[#Ulim]] 
-4. [[#Kaladin]] 
-4. [[#121]] 
-4. [[#Family]] 
+>“*Os concederé el poder para resistiros a nuestro enemigo común, si así lo deseáis.*”
+>\- Honor[38]
 
+Mucho antes de convertirse en un [[Heraldo]], Nale recibió el dominio de las [[Potenciación\|Potencias]] directamente de [[Honor]].[38] No está claro el alcance exacto de esos poderes, aunque parece que no tenía una limitación en cuanto al número de Potencias que podía utilizar. Era capaz de usar [[Potenciación\|Transportación]], y tenía bastante habilidad a la hora de usarla, incluso hasta el punto de poder escuchar los tonos de Roshar.[29] Estos mismos poderes le otorgaron una vida extremadamente larga; aunque no era verdaderamente inmortal, vivió casi mil años con apenas signos de envejecimiento.[38][39]
 
-5 Culture. [[#Culture]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+Desde el [[Juramento]], Nale ha sido un [[Heraldo]] del [[Todopoderoso]]. Antes de la creación de [[Represalia]] y la posterior reestructuración del Juramento por parte de [[Viento]], cada vez que moría era enviado a [[Braize]] para ser torturado; podía regresar a [[Roshar]] cuando quisiera detener el dolor, aunque esto causaba una nueva [[Desolación]]. Con el nuevo Juramento, la mente de Nale queda atrapada en una visión en lugar de ser consciente de su propio cuerpo y alma, lo que le permite ignorar la tortura.[37]
 
+Nale es uno de los dos Heraldos, junto con [[Ishar]], que recuperó su [[Hoja de Honor\|hoja de Honor]] después del [[Aharietiam]]; por lo tanto, conserva la capacidad de usarla.[6][40] La hoja de Honor lo convierte en un [[Potenciación\|potenciador]], otorgándole el dominio sobre las [[Potenciación\|Potencias]] de [[División]] y [[Gravitación]].[8][22]
 
-## Appearance and Personality
- 
-For more images, see [[Nale/Gallery\|/Gallery]].
-### Appearance
-Nale is dark-skinned, and often described as looking [[Makabak\|Makabaki]], or more specifically [[Azish\|Azish]]. The most notable aspect of his appearance is a crescent-shaped mark on his right cheek -- something unique to him among the [[Herald\|Heralds]]. He's typically dressed in a uniform of an Azish constable: a black coat with a double row of silver buttons and a stiff silver collar poking up from beneath, as well as gloves with long collars of their own. His eyes are mentioned as looking glassy, unfeeling and cold. [[Rosharan\|Rosharan]] artwork typically portrays him as bald, and he does indeed shave his hair close to his scalp.
-Nale has a deep voice, though it is also noted to be "passionless", with no emotion put into his words. Similarly, he very rarely emotes with his face, and has even been noted to be able to glare without frowning.
+Además de sus poderes como Heraldo, Nale ha formado un [[Vínculo Nahel\|vínculo Nahel]] con el [[Altospren\|altospren]] [[121]], convirtiéndose en un [[Rompedor del Cielo]]. Es el único Rompedor del Cielo en siglos que ha alcanzado el Quinto Ideal. Este vínculo también le otorga acceso a una [[Hoja esquirlada\|hoja esquirlada]] viviente, lo que significa que posee dos hojas en total.[28][6] Su doble vínculo —con la hoja de Honor y el [[Spren\|spren]]— mejora ligeramente sus habilidades.[41] También tiene acceso a una [[Armadura esquirlada\|armadura esquirlada]] viviente, que puede invocar y retirar a voluntad en un instante, permitiéndole realizar ataques sorpresa con ella.[15] Aunque Nale ha tenido acceso a la [[Potenciación\|potenciación]] durante toda la [[Era de la Soledad]], parece evitar usarla en presencia de otros, probablemente para mantener un perfil bajo.[8] Esto cambia después de unirse a los [[Cantor\|cantores]], ya que no muestra reparos en usar Gravitación en combate.[13] Parece tener una «atracción» más fuerte sobre la [[Luz tormentosa\|luz tormentosa]] que los Caballeros Radiantes normales. Cuando la inhala, la absorbe antes de que cualquier otro Radiante pueda hacerlo.[24]
 
-### Personality
-#### Past
->“* The law cannot be moral... But you can be moral as you create laws. Ever must you protect the weakest, those most likely to be taken advantage of.*”
-\-Nale[13]
+Tras su duelo con [[Kaladin]] y su posterior colapso en el [[Monasterio del Rompedor del Cielo]] en [[Shinovar]], el spren de Nale lo abandona.[24] No están claras las implicaciones de esto para su estatus como Caballero Radiante, dado que [[121]] reaparece después de que el nuevo Juramento entra en vigor.[42]
 
+### Habilidades de combate
 
-As a younger man, Nale by and large defers to the opinions of his uncle, [[Makibak\|Makibak]], even following him against the [[Singer\|singers]] when Makibak and his "rebels" depart Shinovar. By the time the [[Desolation\|Desolations]] begin in the earnest, however, he has grown into a leader in his own right. Despite him and [[Jezrien\|Jezrien's]] factions being ostensibly enemies, he has a rapport with them, one that only grows as they work together. He tends to be straightforward in his speech, accepting things as they are and speaking the truth no matter how others feel about it. He's rather antisocial, and prefers to leave conversations that do not interest him rather than stick around. However, he does not flee from responsibility, and will take it on willingly. When he makes a decision, he stands by it, even if he must argue against all other Heralds about it.
-He places great importance on oaths and debts; like many of Makibak's people, he uses a special "ox debt" to signify what he owes to others and what is owed to him, and he will keep the promises implicit in those debts, regardless of circumstances. His trust, however, is difficult to earn and harder to keep; before swearing in the Oathpact, he admit that he distrusts even [[Honor\|Honor]]. On the other hand, he is willing to give people second chances, if he believes they are righteous.
-Despite his standoffishness, the Nale of those times is fully capable of emotion and compassion. He is highly aware that law is, by itself, inflexible and immoral, and that it falls on lawmakers to make sure that law protects the weak from the strong. He believes that there must be checks and balances placed on the people in power, as kings and queens are unable to fully comprehend the plight of the poor under their rulership. To this end, he appreciates having contrarians around, as he is well aware that as a leader, he does not have the necessary experience to understand the common folk. In battle, Nale is fearless, always standing in defense of the weak, no matter his opposition. He always pays attention to those that are forgotten, and ensures that they, too, are saved.
-
-#### Present
- >“*Nale is infuriating. He doesn't actually follow the law—he changes his perceptions, motivations, and even morals at the drop of a sphere. He acts like he’s made of iron, but the moment he’s confronted with a logical inconsistency, he either changes the conversation or walks away.*”
-\-Kaladin[16]
-
+>“*Es raro que deba utilizar las verdaderas habilidades de un Heraldo contra un mortal. No las... desplegamos a la ligera. *”
+>\- Nale[15]
 
-Much of Nale's empathy has been worn down, both by the torture in [[Braize\|Braize]] and by his encroaching madness as a Herald. Over time, Nale no longer trusts his own mind and has lost the confidence in his ability to make the right decisions. He has come to believe that one cannot live by making decisions at every juncture. This has led him to turn to an idealized image of "the law" as something sacred, and dedicate himself to it no matter how contradictory it may be; at the same time, he can change what the law is to him at when it becomes inconvenient, though it's unclear if he does so consciously.
-Making the matters worse are the [[Highspren\|highspren]], which encourage the unyielding, literalist interpretation of the law in him, alongside [[Ishar\|Ishar]] and his delusions of godhood. Despite the passage of time, Nale still trusts Ishar and thinks the world of him, believing anything that the man tells him to the point of self-delusion, in all but the most dire of circumstances. As such, he can be easily convinced to commit even atrocities if he is told it is lawful.
-In his better moments, Nale is aware of what he's lost, and can be horrified by his own behavior, but his current coping patterns quickly reassert themselves. He has multiple rationalizations, many of them self-contradictory, yet he refuses to acknowledge that they *are* in conflict with each other, simply switching from one to another as is most convenient to the current discussion. He absolutely refuses the idea that the rules he is devoted to can be contradictory or fallible, even when faced with a logical train of thought that proves so.
-Nale is obsessed with order and law, and will go to extreme lengths to ensure he doesn't break any laws of the land he's in. He is, however, capable of bending the rules to his advantage, such as by appointing himself a lawman to enable him to kill, or pressuring local authorities to change the law. This being said, Nale's still focused on obeying the rules, and will punish even his own underlings for breaking them, regardless of whether doing so is to his advantage. Perhaps because of this, [[Nightblood\|Nightblood]] wouldn't consider him to be evil.
-In his actions, he seems utterly devoid of mercy, and will execute the maximum penalty available to him without a shred of compassion or leniency, regardless of who his victim is. He respects those who share his own blind obedience, and will target them as recruits for the Skybreakers. While understanding that people are fallible, he expects higher standards from those he chooses. However, he does not inherently dislike those who disagree with him; if the opposing side has a good argument, with proper legal basis, he will accept it without a fuss, and will not hold a grudge over "losing". His expectations for his enemies are as high as his expectations for his allies, whether in debate or in combat.
-Nale harbors an inherent disdain for [[Windrunner\|Windrunners]]; although he acknowledges that they are at their best when goaded and protecting others, he also dislikes how spotty their definition of what rules can and can't be obeyed is, and considers their philosophy to be outright anarchist. He has similarly mixed opinions on the [[Singer\|singers]]; he believes they are the great enemy and mustn't win, yet by the same token sides with them against humanity, believing that singers have the legal precedent as the true rulers of [[Roshar\|Roshar]]. To his mind, these two facts are not contradictory.
-After [[Kaladin\|Kaladin]] manages to break through his layers of rationalizations and madness, Nale expresses horror and regret at what has become of him, going through a full-on mental breakdown. Afterwards, he grows somewhat more meek and far more helpful, freely providing information to [[Szeth\|Szeth]] and Kaladin, and even trying to oppose Ishar. His mental state improves after the connection between him and Ishar is severed, though he is terrified of the prospect of having to go back to [[Braize\|Braize]].
-Nale seems to have trouble correctly perceiving the passage of time, expressing surprise that food he'd left behind decades prior had gone bad, and believing that events of a millennium ago have only happened only a few centuries prior.
+Nale tiene más de cinco milenios de experiencia en combate, lo que lo convierte en uno de los luchadores más hábiles y mortales del planeta. Cuando lo desea, puede realizar hazañas sobrehumanas incluso sin la ayuda de luz tormentosa moviéndose, más rápido, reaccionando antes y golpeando más fuerte que cualquier otro mortal. Es capaz de moverse tan veloz que parece un borrón, y de destrozar una [[Armadura esquirlada\|armadura esquirlada]] con sus propias manos. Sin embargo, es reacio a usar toda su fuerza a menos que esté convencido de que su oponente es un luchador suficientemente competente.[15]
 
-## Attributes and Abilities
-  Nalan's <<Glyph\|glyph>>
-### Powers of Honor
->“*I will give you the power to resist our shared enemy, should you desire it.*”
-\-Honor[38]
+Nale posee dos espadas: su hoja de Honor y su hoja esquirlada; aunque no las empuña simultáneamente, sino que lucha sólo con una a la vez. No parece tener una preferencia clara por ninguna de las dos.[13][15] Es experto en el uso de su hoja esquirlada tanto con espada como con lanza. Su estilo de combate es desconocido para los guerreros modernos; aunque tiene ciertas similitudes con la [[Posturas Básicas\|pose del viento]], es más frenético.[15]
 
-Long before becoming a [[Herald\|Herald]], Nale has been bestowed command over the [[Surge\|Surges]] directly by [[Honor\|Honor]]. It's unclear what the exact scope of those powers was, though it seems he was not limited in how many Surges he could use; he was capable of [[Transportation\|Transportation]], and he was quite skilled in its usage even being able to hear the tones of Roshar. The same powers granted him an excessively long life -- though not truly immortal, he lived almost a thousand years while barely aging.
+Su larga historia de combate lo ha dejado prácticamente insensible al dolor de las heridas. Puede recibir una flecha en la cara y reaccionar con poco más que una leve molestia por haber sido interrumpido.[13]
 
-For a more in-depth description of general Heraldic powers, see [[/wiki/Herald#Abilities]].
-Since the swearing of the [[Oathpact\|Oathpact]], Nale has been a [[Herald\|Herald]] of the [[Almighty\|Almighty]]. Prior to the creation of [[Retribution\|Retribution]] and the subsequent reforging of the Oathpact by the [[Wind\|Wind]], every death would send him to [[Braize\|Braize]] to be tortured; he could return to [[Roshar\|Roshar]] when he wishes to stop the pain, although this causes another [[Desolation\|Desolation]]. Within the new Oathpact, however, Nale's mind is held within a vision rather than being aware of his own body and soul, allowing him to ignore the torture.
-Nale is one of the two Heralds, alongside [[Ishar\|Ishar]], to have recovered his [[Honorblade\|Honorblade]] after [[Aharietiam\|Aharietiam]]; as such, he retains the ability to use it. The Honorblade makes him a [[Surgebinder\|Surgebinder]], granting him powers over the [[Surge\|Surges]] of [[Division\|Division]] and [[Gravitation\|Gravitation]].
-Apart from his powers as a Herald, Nale has formed a [[Nahel bond\|Nahel bond]] with the [[Highspren\|highspren]] [[121\|121]], making him a Skybreaker. He's the only Skybreaker in centuries to have reached the Fifth Ideal. This bond also gives him access to a living [[Shardblade\|Shardblade]], meaning he has two Blades in total. His double bond -- with the Honorblade and the [[Spren\|spren]] -- slightly enhances his powers. He also has access to living [[Shardplate\|Shardplate]], which he can summon and recall at will in an instant, allowing him to perform surprise attacks with it. While Nale has had access to Surgebinding during the entire [[Era of Solitude\|Era of Solitude]], he seems to avoid using it in the presence of others, likely to keep a low profile. This changes after he joins the [[Singer\|singers]], and he seems to have no issues using Gravitation in combat. He appears to have a stronger "pull" on [[Stormlight\|Stormlight]] than regular Knights Radiant; when he breaths it in, it is pulled away from any Radiant attempting to do the same.
-Following his duel with [[Kaladin\|Kaladin]] and the subsequent breakdown at the [[Skybreaker monastery\|Skybreaker monastery]] in [[Shinovar\|Shinovar]], Nale's spren departs. It is unclear what, if anything, this means for his status as a Knight Radiant, given that [[121\|121]] reappears after the new Oathpact is put into effect.
+![[attachments/250px-Skybreakers_Purelake.jpeg|Nale y sus <<Rompedores del Cielo\|Rompedores del Cielo>>]] 
 
-### Combat Skills
->“*It is rare that I must use the true skills of a Herald against a mortal. We … do not deploy them frivolously.*”
-\-Nale[15]
+### Conocimiento de la ley
 
+Nale parece estar bien versado en leyes y sistemas legales de Roshar. Puede operar sin problemas en distintos estados, especialmente en el oeste de Roshar, y utilizar sus leyes en su beneficio.[8] Además, parece ser el experto en jurisprudencia entre los Heraldos. En tiempos antiguos, fue quien enseñó a los rosharianos a establecer un código legal justo e imparcial. Algunas de sus normas siguen vigentes en Roshar, siendo la más notable el derecho de circulación, que dispuso para evitar los abusos contra los más débiles.[13]
 
-Nale has over five millennia of combat experience, making him one of the most skilled, deadliest fighters on the planet. When he wishes to, he can perform superhuman feats even without the aid of Stormlight, moving faster, reacting quicker and hitting harder than any mortal man. He is capable of moving so quickly, he appears as a blur, and break apart Shardplate with his bare hands. However, he is reluctant to engage his full strength unless he is convinced that his opponent is a competent enough fighter.
-Nale has two swords, his Honorblade and his Shardblade, though he does not dual-wield them, instead fighting with only one at a time. He seems to have no clear preference for either Blade. He is proficient in using his Shardblade both as a sword and as a spear. His combat style is unfamiliar to modern warriors; while it bears some similarity to [[Windstance\|Windstance]], it is more frantic.
-His long history of combat has left him unfazed by wounds of pain; he can take an arrow to the face and react with little more than mild annoyance at being interrupted.
+### Recursos
 
-  Nale and his <<Skybreakers\|Skybreakers>>
-### Legal Knowledge
-Nale appears to be well-versed in Rosharan law and legal systems. He can seamlessly operate in various states, especially throughout Western Roshar, and use their laws to his advantage. Moreover, Nale appears to be the Heralds' expert in lawkeeping and lawmaking. In the ancient times, he was the one to teach Rosharans about establishing a fair and just legal code. Some of his rules are still in effect on Roshar, most notably the Right of Travel, which he prescribed to prevent the abuses of the weak.
+Nale es el líder de la Orden de los Rompedores del Cielo, con muchos de sus miembros jurando seguirlo directamente como su Tercer Ideal. Esto le proporciona una fuerza pequeña pero poderosa, dispuesta a obedecer cada una de sus órdenes. Los Rompedores del Cielo parecen ejecutar sus órdenes sin cuestionarlas, incluso cuando se vuelve contra la humanidad.[43] Algunos de ellos han alcanzado el Cuarto Ideal, mientras que otros son sólo aprendices, aunque todos parecen estar bien entrenados.[28]
 
-### Resources
-Nale is the head of the Order of Skybreakers, with many of its members sworn to follow him directly as their Third Ideal. This provides him with a small but powerful force willing to obey his every command. The Skybreakers seem to execute his commands unquestioningly, even when he turns against mankind. Some of them have sworn the Fourth Ideal, while others are merely squires, though all seem well-trained.
-Apart from the Skybreakers, Nale seems to have vast resources and connections. He has access to various rare items and creatures: he acquired a [[Larkin\|larkin]], has a [[Fabrial\|fabrial]] able to bring people back from the dead, and was even in possession of [[Nightblood\|Nightblood]] for a while, having obtained it through unknown means. He also has access to an unknown [[Seon\|seon]]. He keeps caches of food and supplies throughout the continent, though many of them are poorly-maintained.
-He is well-connected in Western Roshar. He can track the [[Order of Edgedancers\|Edgedancer]] [[Lift\|Lift]] over vast distances and easily get his hands on the attire of local lawkeepers, as well as necessary paperwork for him to join them. He's also fostered good relationships with most local governments, enough so that they're willing to grant him authority after he reveals himself and the Skybreakers to them. It's unknown how well he's embedded himself in the structures of Eastern Roshar, although he has acquired the authority to act as a lawkeeper in [[Alethkar\|Alethkar]] from King [[Gavilar Kholin\|Gavilar Kholin]].
+Además de los Rompedores del Cielo, Nale parece tener vastos recursos y conexiones. Tiene acceso a objetos y criaturas raras: adquirió un [[Larkin\|larkin]], posee un [[Fabrial\|fabrial]] capaz de resucitar personas y estuvo en posesión de [[Sangre Nocturna]] durante un tiempo, aunque se desconoce cómo la obtuvo.[8][9] También tiene acceso a un [[Seon\|seon]] desconocido.[44] Mantiene depósitos de alimentos y suministros en todo el continente, aunque muchos de ellos están mal mantenidos.[6][35]
 
-## History
- 
-### Early Life
->“*There is no person we would welcome more eagerly into this pact than you. You are the single most honorable man I have ever had the privilege of opposing.*”
-\-Jezrien to Nale[13]
+Está bien conectado en el oeste de Roshar. Puede rastrear a la [[Orden de los Danzantes del Filo\|Danzante del Filo]] [[Lift]] a través de grandes distancias y obtener fácilmente el atuendo de los agentes de la ley locales, así como la documentación necesaria para unirse a ellos.[8] También se ha labrado buenas relaciones con la mayoría de los gobiernos locales, hasta el punto de que están dispuestos a otorgarle autoridad una vez que él y los Rompedores del Cielo aparecen.[45] Se desconoce cómo de infiltrado está en las estructuras del este de Roshar, aunque ha adquirido la autoridad para actuar como agente de la ley en [[Alezkar]], concedida por el rey [[Gavilar Kholin]].[46]
 
+## Historia
 
-Nale was originally born on [[Ashyn\|Alaswha]], approximately nine hundred years before the calamity that forced humanity to flee the planet for [[Roshar\|Roshar]]. He was close with his uncle, [[Makibak\|Makibak]], and had a sister; no other relatives are known. Rather than being part of the main empire forged on Alaswha, the three of them lived far from it, across the planet's central sea.
-As a young man, Nale, along with his uncle, was among the emissaries sent by his nation to negotiate with the [[Rayse\|Rayse]]-backed empire. As the two were returning home, they were visited by [[Honor\|Honor]], who offered them the ability to use the [[Surge\|Surges]] to resist the empire's influence. Unfortunately, nine hundred years later the resulting conflict led to the destruction of Alaswha's ecosystem and atmosphere, and the death of Nale's sister.
-In the aftermath of the final battle, Makibak was approached by [[Jezrien\|Jezrien]], the king of one of the now-fallen empire's member states. Despite being enemies, Jezrien offered Makibak and his people a place among the evacuees fleeing for Roshar. As Makibak accepted, Nale went along with him, finding himself on the new planet. Unfortunately, within the span of fifty years, Makibak, Nale and their people found the confines of the territory designated for them by the [[Singer\|singers]] to be too restrictive, leading to the group departing the would-be [[Shinovar\|Shinovar]] and striking out across the mountains. This, in turn, led to rising tensions with Roshar's native population. Although Jezrien was opposed to this expansion, making him and Nale enemies once more, Nale felt that he was in Jezrien's debt; at some point, he offered him a special ox mark to signify a favor owed. Eventually, he would also become acquainted with [[Taln\|Taln]], though the exact circumstances of that meeting are unknown.
-Eventually, the war between singers and humans erupted. During the ensuing forty-three years of conflict, Nale would join Jezrien's side and act as a scout for their forces. However, due to his prior contributions, he was invited to participate in the Oathpact. Despite some initial misgivings, he agreed, and joined in the swearing of the oaths. When the time came to select the tenth member of the Oathpact, Nale was the one to suggest [[Taln\|Taln]], and argued in favour of the man, eventually convincing the others.
+![[attachments/250px-Nale_by_Marie_Seeberger.jpg|]] 
 
-### The Desolations
-Following the swearing of the [[Oathpact\|Oathpact]], Nale became a [[Herald\|Herald]], returning each time a Desolation broke out to help save people from the calamity. When the [[Surgebinder\|Surgebinders]] began appearing, Nale was initially reluctant to take them under his patronage, even though the nascent [[Skybreakers\|Skybreakers]] named him their master. Following some sort of the disturbance in the toparchy of [[Revv\|Revv]], however, he agreed to do so, becoming the last Herald to formally accept his [[Knights Radiant\|Knights Radiant]]. Despite this initial reluctance, he eventually ended up bonding a [[Highspren\|highspren]] of his own, [[121\|121]], and joining his own Radiant Order, becoming the only Herald to have done so. From then on out, 121 would follow him to [[Braize\|Braize]] upon his death.
-Some time after bonding 121, Nale would institute the [[Right of Travel\|Right of Travel]], which is still present in Rosharan laws as of the True Desolation.
-Like all other Heralds besides [[Taln\|Taln]], in time Nale grew too exhausted to keep participating in the Oathpact. He and the others left their [[Honorblade\|Honorblades]] behind and abandoned the Oathpact in an event later known as [[Aharietiam\|Aharietiam]], around four and a half thousand years before the [[True Desolation\|True Desolation]]. However, Nale eventually recovered his Blade.
+### Vida temprana
 
- 
-### Era of Solitude
-#### The False Desolation
-At some point shortly before the [[False Desolation\|False Desolation]], Nale returned from hiding to lead the [[Order of Skybreakers\|Order of Skybreakers]]. He informed them of the truth about humanity's origins, and how their control over the [[Surge\|Surges]] destroyed Alaswha. From them, this information spread, deepening the rifts between the Radiant Orders at the time; it would eventually be one of the reasons behind the [[Recreance\|Recreance]].
-At the end of the [[False Desolation\|False Desolation]] and shortly before the [[Recreance\|Recreance]], Nale and [[Kalak\|Kalak]] were both active participants in the conflict, witnessing the negotiations between humans and the [[Regal\|Regals]]. Though he seemingly was not present for the binding of [[Ba-Ado-Mishram\|Ba-Ado-Mishram]], he witnessed the mental damage the event did to the singers. While Kalak came to regret this event happening, Nale's opinion on it is unknown.
+>“*No hay persona a quien daríamos una bienvenida más calurosa a este pacto que tú. Eres el hombre más honorable al que he tenido el privilegio de oponerme. *”
+>\- Jezrien to Nale[13]
 
-#### The Hunt for Knights Radiant
->“*You might be right. The Desolation may still have arrived. However, I'd have killed you, and been correct to do so—for I believed it was the best course at the time, and was following what I’d been told.*”
-\-Nale to Kaladin[15]
+Nale nació en [[Ashyn\|Alaswha]], aproximadamente novecientos años antes del desastre que obligó a la humanidad a huir del planeta hacia [[Roshar]]. Tenía una relación cercana con su tío, [[Makibak]], y una hermana; no se conocen otros parientes.[38][47] No formaban parte del imperio principal forjado en Alaswha, los tres vivían lejos de este, al otro lado del mar central del planeta.[38]
 
+De joven, junto con su tío, formaba parte de los emisarios enviados por su nación para negociar con el imperio respaldado por [[Rayse]]. Mientras regresaban a casa, fueron visitados por [[Honor]], quien les ofreció la habilidad de usar las [[Potenciación\|Potencias]] para resistir la influencia del imperio.[38] Lamentablemente, novecientos años después el conflicto resultante llevó a la destrucción del ecosistema y la atmósfera de Alaswha, así como a la muerte de la hermana de Nale.[47]
 
-Approximately a thousand years before the [[True Desolation\|True Desolation]], Nale woke up one day and realized that he had harmed someone out of irritation. The incident scared the already-unstable man, leading him to believe that he could not be trusted with making his own choices. From then on out, Nale would be dedicated wholly to upholding the law, no matter how nonsensical or contradictory it was.
-It was around that time that Nale began to work on preventing another [[Desolation\|Desolation]] from happening. [[Ishar\|Ishar]] informed him that to do so, he would need to eliminate any nascent [[Surgebinder\|Surgebinder]] who was not part of Nale's own order of Skybreakers, whose bonds he had the capacity to permit and deny. By the time of the reunification of [[Alethkar\|Alethkar]], Nale was still hunting, having formed a methodology that agreed with his own sentiments: he would track down Surgebinders who had committed some kind of a crime, no matter how minor, and execute them under the pretense of punishment. Many [[Spren\|spren]] were aware of what he was doing, but were largely indifferent to it, seeing it as spren willing to bond getting what was coming to them.
-Nale would continue to command the Order of Skybreakers over the centuries, transforming them into a secret society as he led them across Roshar in his crusade to eliminate every Surgebinder not of their order. During that time, he still kept in contact with some of the other Heralds, notably [[Kalak\|Kalak]] and [[Chana\|Chana]]. Prior to Chana's marriage to [[Lin Davar\|Lin Davar]], Nale warned her that it would be a poor idea. Later, it was Nale who insisted to Chana that her daughter, a budding [[Order of Lightweavers\|Lightweaver]], would have to be eliminated, starting the chain of events that eventually led to the [[True Desolation\|True Desolation]].
+Tras la batalla final, Makibak fue abordado por [[Jezrien]], el rey de uno de los estados miembros del ahora caído imperio. A pesar de ser enemigos, Jezrien ofreció a Makibak y a su gente un lugar entre los evacuados que huían hacia Roshar. Makibak aceptó y Nale lo acompañó, encontrándose así en el nuevo planeta.[47] Sin embargo, en un lapso de cincuenta años, Makibak, Nale y su gente encontraron que los límites del territorio designado para ellos por los [[Cantor\|cantores]] eran demasiado restrictivos, lo que llevó al grupo a abandonar la que sería [[Shinovar]] y cruzar las montañas. Esto, a su vez, provocó tensiones crecientes con la población nativa de Roshar.[17] Aunque Jezrien se oponía a esta expansión, lo que lo convirtió nuevamente en enemigo de Nale, este sentía que le debía un favor a Jezrien. En algún momento, le ofreció una marca de deuda para simbolizar una deuda pendiente.[39] Con el tiempo, Nale también llegaría a conocer a [[Taln]], aunque las circunstancias exactas de ese encuentro son desconocidas.[20]
 
-#### The Assassination of Gavilar Kholin
->“*Tonight I found reason to have [Gavilar] killed, but it will take me months of planning to achieve the proper legality.*”
-\-Nale[46]
+Finalmente, estalló la guerra entre los cantores y la humanidad. Durante los cuarenta y tres años de conflicto que siguieron, Nale se unió al bando de Jezrien y actuó como explorador para sus fuerzas. Sin embargo, debido a sus contribuciones previas, fue invitado a participar en el Juramento. A pesar de ciertas dudas al principio, finalmente aceptó y se unió al juramento de los votos.[18][19] Cuando llegó el momento de seleccionar al décimo miembro del Juramento, Nale fue quien sugirió a [[Taln]] convenciendo finalmente a los demás con su discurso.[20]
 
+### Las Desolaciones
 
-Eventually, Nale got in contact with the [[Alethi\|Alethi]] king [[Gavilar Kholin\|Gavilar Kholin]] through [[Kalak\|Kalak]] and his [[Sons of Honor\|Sons of Honor]], which the king was a part of. While Nale participated in Gavilar's secret project, he didn't seem to have much patience for it. Regardless, he visited the man the night of his [[Assassination of Gavilar\|assassination]] in Tanat ? 1167.
-A few hours before the feast began, Nale stumbled upon [[Venli\|Venli]] and [[Ulim\|Ulim]] skulking around the [[Kholinar Palace\|Kholinar Palace]], and immediately recognized the latter. Silencing the [[Voidspren\|Voidspren]], he began questioning Venli about the number of returning Voidspren; however, she managed to trick him into believing that it was his own actions that had prompted a new Return. Incensed, and thinking that Gavilar's project caused the Voidspren to come back, Nale decided to try and prevent further catastrophe. He explained to Venli that there was a loophole in the treaty that would allow the listeners to attack the Alethi if they believed there was a conspiracy against them. He also pointed her towards [[Szeth\|Szeth]] and pardoned her for sneaking into the off-limits section of the palace before leaving in a huff.
-During the feast, Nale, once more accompanied by [[Kalak\|Kalak]], met with Gavilar to discuss the king's progress. When the Queen [[Navani Kholin\|Navani Kholin]] walked into the room to question Gavilar's absence from the feast, Nale took it as an opportunity to take his leave and dragged Kalak along, perhaps still furious with what Venli had told him. The same night, the two of them briefly spoke with [[Elhokar Kholin\|Elhokar Kholin]], then left the feasting hall and stumbled on [[Jasnah Kholin\|Jasnah Kholin]], whom Nale treated rather coldly before moving on.
+Tras el [[Juramento]], Nale se convirtió en un [[Heraldo]], regresando cada vez que estallaba una Desolación para ayudar a salvar a las personas de la devastación. Cuando los [[Potenciación\|potenciadores]] comenzaron a aparecer, Nale fue reacio al principio a tomarles bajo su protección, a pesar de que los recientes [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] lo nombraron su maestro. Sin embargo, después de algún tipo de disturbio en la toparquía de [[Revv]], aceptó hacerlo, convirtiéndose en el último Heraldo en aceptar formalmente a sus [[Caballeros Radiantes]].[5] A pesar de esta reticencia inicial, con el tiempo terminó vinculándose con un [[Altospren\|altospren]] propio, [[121]], y uniéndose a su propia Orden Radiante, siendo el único Heraldo en hacerlo.[6][13][48] Desde entonces, 121 lo seguiría a [[Braize]] tras su muerte.[34]
 
-  <<Lift\|Lift>> hugging Nale in the <<Everstorm\|Everstorm>>
-#### Encounters with Lift
-Following the feast, Nale continued his trail of murder, killing the [[Truthwatcher\|Truthwatcher]] [[Ym\|Ym]] for a forty-year-old crime. Afterwards, he focused his efforts on the [[Order of Edgedancers\|Edgedancer]] [[Lift\|Lift]], tracking her down all the way to the royal palace of [[Azimir\|Azimir]]. While he managed to catch her, and fill out the proper paperwork to have her killed, [[Gawx\|Gawx]] died in the process and Lift managed to heal the boy. This led to Gawx being pronounced the new [[Prime Aqasix\|Prime Aqasix]] and pardoning Lift, which in turn forced Nale to relent, as he had no excuse to kill her anymore.
-Nale briefly returned East for the [[Battle of Narak\|Battle of Narak]], where he caught and revived recently-killed [[Szeth\|Szeth]] in Ishishach 1173. He proceeded to recruit the [[Shin\|Shin]] and gave him [[Nightblood\|Nightblood]], which he had acquired at an unknown point in the past. Afterwards, he took Szeth with him back West on another hunt, this time to [[Yeddaw\|Yeddaw]], to track down yet another budding Surgebinder. In Jeses ? 1174 he successfully found the Truthwatcher [[Arshqqam\|Arshqqam]], but before he could kill her, Lift confronted him just as the [[Everstorm\|Everstorm]] was approaching. The combination of the storm and Lift's words managed to get through to Nale as he realized that his plan had failed, and that he had killed for nothing.
+Algún tiempo después de vincularse con 121, Nale instituyó el [[Vorinismo\|derecho de circulación]], que sigue vigente en las leyes de Roshar durante la Verdadera Desolación.[13][49]
 
-### True Desolation
-#### Joining the Singers
-Following the appearance of the Everstorm, Nale had a minor breakdown, leaving for parts unknown for several weeks before coming back for Szeth, dropping him off at the Skybreaker training grounds, then leaving again to seek Ishar's guidance. Whatever Ishar had told him worked well to calm Nale down, enough so that he was back to his confident self when he returned.
-At some point before leaving Ishar, he heard reports of a [[Dustbringer\|Dustbringer]] in , who had killed six [[Tukari\|Tukari]] soliders and three civillians. He obtained a signed writ from Ishar to conduct [[Vanzi\|Vanzi's]] trail. After arriving, a group of several strangers with a [[Raysium\|raysium]] knife tried to negotiate with Nale for the Dustbringer's life. It is unknown how the conversation went, or if Nale obtained the raysium knife or if Vanzi survived.
-He took all the Skybreakers with him south, to [[Marat\|Marat]]. There, he told them the truth of Aharietiam and the origins of the Desolations. Afterwards, they went further, to [[Thaylen City\|Thaylen City]], though only Nale and Szeth were present during the [[Battle of Thaylen Field\|Battle of Thaylen Field]] in Nanab ? 1174. As they watched, Nale informed Szeth that he intended for the Skybreakers to follow the singers, as they were the original owners of Roshar. However, he did not participate in the battle.
-Initially, Nale attempted to convince Szeth to do the same. When Szeth chose to follow [[Dalinar Kholin\|Dalinar Kholin]] instead, Nale had no hard feelings about it, and promised to return later to teach Szeth the [[Surge\|Surge]] of [[Division\|Division]]. He then departed, though it's uncertain where to.
+Como todos los demás Heraldos, excepto [[Taln]], con el tiempo Nale se agotó demasiado para seguir participando en el Juramento. Él y los otros dejaron atrás sus [[Hoja de Honor\|hojas de Honor]] y abandonaron el pacto en un evento que más tarde se conocería como [[Aharietiam]], aproximadamente cuatro mil quinientos años antes de la [[Verdadera Desolación]].[50][13] Sin embargo, con el tiempo Nale recuperó su hoja.[6][40]
 
-#### The Emuli Frontline
->“*How are you a Bondsmith? You should not exist, Blackthorn. Your cause is not righteous. You should be denied the true Surges of Honor.*”
-\-Nale to Dalinar[13]
+![[attachments/250px-Nale_by_Egilde_Art.jpg|]] 
 
+### Era de la Soledad
 
-A year into the [[True Desolation\|True Desolation]], in early 1175, Nale and his Skybreakers were sent to [[Emul\|Emul]] to fight on the side of the [[Voidbringers\|Voidbringers]]. During one particular battle, he approached the army leader, Dalinar, and tried to persuade him to submit to the law of the singers; however, before he could go too far into his speech, [[Cord\|Cord]] shot him in the face, to which he barely responded. After pulling the arrow out and healing his face, he descended to the deck of the floating platform the others were on.
-Nale approached Dalinar, incredulous that the man such as him would be made a [[Bondsmith\|Bondsmith]]. He tried to amend this and launched himself at Dalinar, but before he could attack, Dalinar, prompted by [[Stormfather\|Stormfather]], used his abilities on the Herald, and saw a number of visions from Nale's memory. Starting from Nale abandoning the [[Oathpact\|Oathpact]], they went back in time, showing Nale fighting dark forces while protecting a small child, Nale establishing the [[Vorin\|Vorin]] Right of Travel, Nale kneeling before a [[Highspren\|highspren]], and endless fighting he partook in. Last was the vision of Nale agreeing to join the Oathpact with [[Jezrien\|Jezrien]].
-When the visions ended, Nale, shocked at what had happened, backed away from Dalinar, revealing a line connecting the two -- the manifestation of the [[Oathpact\|Oathpact]]. Tearing the line, Nale quickly leaped out of the platform and fled, clearly terrified by Dalinar's feat.
+#### La Falsa Desolación
 
- 
-#### The Shinovar Crusade
->“*I hear you've been offering my disciple radical philosophy, Windrunner. I should like to hear it for myself.*”
-\-Nale to Kaladin[29]
+En algún momento poco antes de la [[Falsa Desolación]], Nale salió de su escondite para liderar la [[Orden de los Rompedores del Cielo]]. Informó a sus miembros sobre la verdad de los orígenes de la humanidad y cómo su control sobre las [[Potenciación\|Potencias]] había destruido Alaswha. Esta información se difundió, profundizando las divisiones entre las Órdenes Radiantes de la época, lo que se convertiría en una de las razones que llevaron a la [[Día de la Traición\|Traición]].[51]
 
+Al final de la [[Falsa Desolación]] y poco antes de la [[Día de la Traición\|Traición]], Nale y [[Kalak]] participaron activamente en el conflicto, presenciando las negociaciones entre la humanidad y los [[Regio\|Regios]].[52] Aunque aparentemente no estuvo presente en el sellado de [[Ba-Ado-Mishram]], fue testigo del daño mental que este evento causó a los cantores.[53] Mientras que Kalak llegó a lamentar que esto sucediera, la opinión de Nale al respecto es desconocida.[54]
 
-When Kaladin and [[Szeth\|Szeth]] departed for [[Shinovar\|Shinovar]] to resolve the mystery of its silence and carry out [[Cleansing of Shinovar\|Szeth's crusade]], Nale was initially absent; however, he would arrive upon learning that under Kaladin's influence, Szeth was straying from the path of a "true" Skybreaker. His arrival led Szeth to start behaving more cautiously, backtracking on the progress he had made with Kaladin. During the initial leg of their joint journey, Nale engaged Kaladin in a debate over the importance of law, and whether it needed to be upheld at all times -- a discussion left ultimately with no clear winner, though with Nale convinced that he had won.
-Nale oversaw Szeth's trial at the [[Lightweaver monastery\|Lightweaver monastery]]; he attempted to insist that rules were broken when Kaladin and Syl assisted, but relented without argument when Szeth pointed out that there were no rules to the trials. Kaladin later attempted to bond with Nale and help him, to little initial effect. As the two continued to argue about the importance of law, however, Kaladin managed to get Nale to talk about his early days as Herald, leading the beginnings of a mental breakthrough in the man. However, Nale would still oversee Szeth's next trial, the fight against [[Elid\|Elid]] at the [[Dustbringer monastery\|Dustbringer monastery]], where he explained that while he fights alongisde singers because that is what the law demands, he does not actually want them to win.
-When the time came to visit the [[Skybreaker monastery\|Skybreaker monastery]], Nale, as the bearer of the order's [[Honorblade\|Honorblade]], left ahead of time to prepare Szeth's trial. Rather than fight Szeth, he only demanded his obedience. When Szeth refused to do so without getting his answers first, Nale attempted to coerce him to accept, eventually attacking when it became obvious Szeth would not submit. However, rather than Szeth, he wound up fighting Kaladin, whom Szeth appointed as his champion. During the exchange of blows between the two, Kaladin and Nale started debating once more, slowly breaking through Nale's various rationalizations of his behavior. However, this was insufficient, and Nale defeated Kaladin, breaking his bones and destroying Kaladin's flute. However, thanks to Kaladin's earlier practice, the [[Wind\|Wind]] managed to play the melody back, distracting Nale enough for Kaladin to retell the tale of the *[[Wandersail\|Wandersail]]* and truly get through to Nale. Nale still attempted to resist, going as far as taking Szeth hostage. When Kaladin pointed out how abhorrent that was, Nale eventually broke down, admitting that he needed psychological help.
+#### La caza de Caballeros Radiantes
 
-#### Confronting Ishar and the New Oathpact
->“*I want to be better. I want to be that man, the one who stood against the law to defend those who deserved mercy. That is the only path to true justice.*”
-\-Nale[74]
+>“*Puede que tengas razón. Es posible que la Desolación hubiera llegado de todos modos. Sin embargo, te habría matado y hacerlo habría sido lo correcto, pues yo creía que era la mejor forma de actuar en el momento y actuaba a partir de lo que se me había dicho. *”
+>\- Nale to Kaladin[15]
 
+Aproximadamente mil años antes de la [[Verdadera Desolación]], Nale despertó un día y se dio cuenta de que había lastimado a alguien por simple irritación. Este incidente asustó al hombre, ya de por sí inestable, llevándolo a creer que no podía confiar en tomar sus propias decisiones. Desde entonces, Nale se dedicó únicamente a hacer cumplir la ley, sin importar lo absurda o contradictoria que fuera.[24]
 
-Following his breakdown at the end of his confrontation with [[Kaladin\|Kaladin]], [[Szeth\|Szeth]], and [[Syl\|Syl]], Nale revealed to them that the force possessing [[Shinovar\|Shinovar]] was [[Ishar\|Ishar]], rather than an [[Unmade\|Unmade]], and promised to assist them in confronting the other mad Herald. As the group travelled to the [[Bondsmith monastery\|Bondsmith monastery]], Nale explained Ishar's connection to the power of [[Odium\|Odium]] and told them that the monastery was located at the site of the [[Aharietiam\|Aharietiam]].
-After the group met with Ishar, the other Herald expressed disappointment with Nale, promising to replace him after initiating Szeth as a replacement for Jezrien. Despite being an Honorbearer, Nale did not participate in Szeth's final trial -- the group beatdown of the younger man. Instead, he stood off to the side, and attempted to assist Kaladin's attempts to reach Ishar and break him out of his madness. However, this attempt too ended in failure and eventually, Ishar returned the pain he'd been holding back from Nale to him. Nale collapsed, unable to bear the weight of all his actions amplified by the power of Odium. It was not until Kaladin used [[Nightblood\|Nightblood]] to sever the connections between Ishar and the others that Nale was able to stand up again.
-Following the confrontation with Ishar, and the resulting incident with Nightblood, Nale's connection to the other Herald -- and through him, to Odium -- was severed; however, it was at this point that [[Retribution\|Retribution]] was born, and began recalling the power of Honor, which would include the [[Cognitive Shadow\|Cognitive Shadows]] of the Heralds. Nale was ready to embrace the end, but then the [[Wind\|Wind]] asked him to reforge the Oathpact. Despite his initial terror at the thought, upon learning that torture would not be part of the new system, Nale agreed. He assisted Ishar with setting up the Honorblades, and when the time came, participated in swearing Kaladin in as the new tenth member of the Heralds. As such, when the new Oathpact came into effect, he disappeared along with the others.
+Fue en esa época cuando Nale empezó a trabajar en prevenir otra [[Desolación]]. [[Ishar]] le informó de que para lograrlo debía eliminar a cualquier [[Potenciación\|potenciador]] que naciese y que no perteneciese a su propia Orden de los Rompedores del Cielo, cuyos vínculos podía decidir si permitir o denegarlos.[6][15] En la época de la reunificación de [[Alezkar]], Nale seguía cazando, habiendo desarrollado una metodología que pretendía encajar con sus propios sentimientos: rastreaba a potenciadores que hubieran cometido algún tipo de crimen, por menor que fuese, y los ejecutaba bajo el pretexto de un castigo.[55] Muchos [[Spren\|spren]] estaban al tanto de lo que hacía, pero en su mayoría eran indiferentes, considerando que los spren dispuestos a vincularse obtenían lo que merecían.[56]
 
-## Relationships
-### Other Heralds
-  With the other <<Herald\|Heralds>> when they abandoned their <<Honorblade\|Honorblades>>
+Nale continuó liderando la Orden de los Rompedores del Cielo durante siglos, transformándolos en una sociedad secreta mientras los guiaba por Roshar en su cruzada para eliminar a todo potenciador que no perteneciera a su orden.[57] Durante ese tiempo, siguió en contacto con algunos Heraldos, sobretodo [[Kalak]] y [[Chana]]. Antes del matrimonio de Chana con [[Lin Davar]], Nale le advirtió que sería una mala idea.[58] Más tarde, fue Nale quien insistió a Chana en que su hija, una [[Orden de los Tejedores de Luz\|Tejedora de Luz]] en potencia, debía ser eliminada, iniciando la cadena de eventos que conduciría a la [[Verdadera Desolación]].[44]
+
+#### El asesinato de Gavilar Kholin
+
+>“*Esta noche he encontrado razones para su ejecución, pero tardaré meses en conseguir la legalidad adecuada. *”
+>\- Nale sobre Gavilar Kholin[46]
+
+Con el tiempo, Nale entró en contacto con el rey [[Alezkar\|alezi]] [[Gavilar Kholin]] a través de [[Kalak]] y sus [[Hijos de Honor]], de los cuales el rey formaba parte. Aunque Nale participó en el proyecto secreto de Gavilar, no parecía tener mucha paciencia con él. Aun así, visitó al rey la noche de su [[Asesinato de Gavilar\|asesinato]] en Tanat ? 1167.[59]
+
+Unas horas antes de que comenzase el banquete, Nale se topó con [[Venli]] y [[Ulim]] merodeando por el [[Palacio de Kholinar]], y reconoció de inmediato al segundo. Silenció al [[Vacíospren\|vacíospren]] y comenzó a interrogar a Venli sobre la cantidad de vacíospren que estaban regresando; sin embargo, ella logró engañarlo haciéndole creer que sus propias acciones eran las que habían provocado un nuevo Retorno. Enfurecido y pensando que el proyecto de Gavilar había causado el regreso de los vacíospren, Nale decidió intentar prevenir una catástrofe mayor. Explicó a Venli que había una laguna en el tratado que permite a los oyentes atacar a los alezi si creían que había una conspiración contra ellos. También la guio hacia [[Szeth]] y la dispensó por haberse infiltrado en la sección restringida del palacio antes de marcharse molesto.[46]
+
+Durante el banquete, Nale, una vez más acompañado por [[Kalak]], se reunió con Gavilar para debatir el progreso del rey. Cuando la reina [[Navani Kholin]] entró en la sala para preguntar por la ausencia de Gavilar en el banquete, Nale aprovechó la oportunidad para marcharse, arrastrando a Kalak con él, quizás aún furioso por lo que Venli le había dicho.[59] Esa misma noche, ambos conversaron brevemente con [[Elhokar Kholin]], luego salieron del salón del banquete y se toparon con [[Jasnah Kholin]], a quien Nale trató de manera bastante fría antes de seguir su camino.[60][61]
+
+![[attachments/200px-Hug_the_Darkness.png|<<Lift\|Lift>> abrazando a Nale en la <<Tormenta eterna\|tormenta eterna>>]] 
+
+#### Encuentros con Lift
+
+Después del banquete, Nale continuó con sus asesinatos, matando al [[Orden de los Vigilantes de la Verdad\|Vigilante de la Verdad]] [[Ym]] por un crimen cometido cuarenta años antes.[55][62] Tras ello, centró sus esfuerzos en la [[Orden de los Danzantes del Filo\|Danzante del Filo]] [[Lift]], rastreándola hasta el palacio real de [[Azimir]]. Logró capturarla y completar el papeleo necesario para que fuera ejecutada, [[Gawx]] murió en el proceso y Lift logró curar al chico. Esto llevó a que Gawx fuera proclamado nuevo [[Aqasix Supremo]] y se perdonara a Lift, lo que obligó a Nale a desistir, ya que no tenía más excusas para matarla.[8]
+
+Nale regresó brevemente al este para la [[Batalla de Narak\|batalla de Narak]], en la que capturó y revivió a [[Szeth]], que había sido recientemente asesinado, en Ishishach 1173.[63][9] Tras ello reclutó al [[Shin\|shin]] y le entregó a [[Sangre Nocturna]], la cual había adquirido en algún momento desconocido del pasado.[9] Luego llevó a Szeth de regreso al oeste en otra caza, esta vez a [[Yeddaw]], para rastrear a otro potenciador en ciernes.[64] En Jeses ? 1174, encontró con éxito a la Vigilante de la Verdad [[Arshqqam]], pero antes de que pudiera matarla, Lift se enfrentó a él justo cuando la [[Tormenta eterna\|tormenta eterna]] se acercaba. La combinación de la tormenta y las palabras de Lift lograron llegar a Nale, quien se dio cuenta de que su plan había fallado y de que había estado matando en vano.[27]
+
+### Verdadera Desolación
+
+#### Apoyo a los cantores
+
+Tras la aparición de la tormenta eterna, Nale tuvo una pequeña crisis y desapareció durante varias semanas antes de regresar por Szeth, dejarlo en el campo de entrenamiento de los Rompedores del Cielo y partir nuevamente en busca de la guía de Ishar.[28] Algo le dijo Ishar que funcionó para calmarlo, pues había recuperado su confianza cuando regresó.[65]
+
+Llevó a todos los Rompedores del Cielo con él al sur, hacia [[Marat]]. Allí, les reveló la verdad sobre el Aharietiam y los orígenes de las Desolaciones.[6] Después, fueron más allá, hasta [[Ciudad Thaylen]]; aunque sólo Nale y Szeth estuvieron presentes durante la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]] en Nanab ? 1174.[66][67] Mientras la observaban, Nale informó a Szeth de su intención de que los Rompedores del Cielo siguieran a los cantores, ya que estos eran los dueños originales de Roshar.[66] Sin embargo, no participó en la batalla.[23]
+
+Al principio, Nale intentó convencer a Szeth de hacer lo mismo.[43] Cuando Szeth eligió seguir a [[Dalinar Kholin]] en su lugar, Nale no se molestó y prometió regresar más tarde para enseñarle a Szeth la [[Potenciación\|Potencia]] de la [[División]]. Luego partió, aunque no está claro hacia dónde.[22]
+
+#### La primera línea emuli
+
+>“*¿Cómo puedes ser un Forjador de Vínculos? No deberías existir, Espina Negra. Tu causa no es recta. Deberían serte negadas las verdaderas Potencias de Honor. *”
+>\- Nale a Dalinar[13]
+
+Un año después del inicio de la [[Verdadera Desolación]], a principios de 1175, Nale y sus Rompedores del Cielo fueron enviados a [[Emul]] para luchar del lado de los [[Portadores del Vacío]]. Durante una batalla en particular, se acercó al líder del ejército, Dalinar, e intentó persuadirlo para que se sometiera a la ley de los cantores. Sin embargo, antes de que pudiera profundizar en su discurso, [[Cuerda]] le disparó en la cara, a lo que apenas reaccionó. Tras sacar la flecha y curarse el rostro, descendió a la plataforma flotante donde estaban los demás.[13]
+
+Nale se acercó a Dalinar, incrédulo de que un hombre como él hubiera sido convertido en un [[Forjador de Vínculos]]. Intentó corregir esto y se lanzó sobre Dalinar, pero antes de que pudiera atacarlo, incitado por el [[Padre Tormenta]], Dalinar utilizó sus habilidades sobre el Heraldo y vislumbró varias visiones de la memoria de Nale. Desde el abandono del Juramento por parte de Nale, las visiones retrocedieron en el tiempo, mostrando a Nale luchando contra fuerzas oscuras mientras protegía a un niño pequeño, estableciendo el derecho de circulación [[Vorinismo\|vorin]], arrodillándose ante un [[Altospren\|altospren]], y las interminables batallas en las que participó. La última visión fue Nale aceptando unirse al Juramento junto a [[Jezrien]].[13]
+
+Cuando las visiones terminaron, Nale, impactado por lo que había ocurrido, retrocedió, revelando una línea que lo conectaba con Dalinar; la manifestación del [[Juramento]]. Al romper la línea, Nale saltó rápidamente fuera de la plataforma y huyó, claramente aterrorizado por la hazaña de Dalinar.[13]
+
+![[attachments/250px-Nale_by_Esther_Schrader.jpg|]] 
+
+#### La cruzada en Shinovar
+
+>“*He oído que te estabas dedicando a impartirle una filosofía radical a mi discípulo, Corredor del Viento. Querría oírla por mí mismo. *”
+>\- Nale a Kaladin[29]
+
+Cuando Kaladin y [[Szeth]] partieron hacia [[Shinovar]] para resolver el misterio de su silencio y llevar a cabo la [[Purga de Shinovar\|cruzada de Szeth]], Nale estuvo inicialmente ausente; sin embargo, fue al enterarse de que, bajo la influencia de Kaladin, Szeth se estaba alejando del camino de un «verdadero» Rompedor del Cielo.[14] Su llegada hizo que Szeth empezara a comportarse con más cautela, retrocediendo en el progreso que había hecho con Kaladin. Durante la primera parte de su viaje conjunto, Nale debatió con Kaladin sobre la importancia de la ley y si esta debía cumplirse en todo momento; un debate que terminó sin un claro ganador, aunque Nale estaba convencido de que había ganado.[29]
+
+Nale supervisó la prueba de Szeth en el [[Monasterio de la Tejedora de Luz]]. Insistió en que se habían roto las reglas cuando Kaladin y Syl le ayudaron, pero abandonó cuando se quedó sin argumentos al señalar Szeth que no había reglas para las pruebas.[16] Más tarde, Kaladin intentó conectar con Nale y ayudarlo, con poco efecto al principio. Sin embargo, a medida que continuaban debatiendo sobre la importancia de la ley, Kaladin logró que Nale hablara sobre sus primeros días como Heraldo, lo que llevó a que su mente comenzara a abrirse.[68] En todo caso, Nale siguió supervisando la siguiente prueba de Szeth, la lucha contra [[Elid]] en el [[Monasterio de la Portadora del Polvo]], donde explicó que, aunque luchaba junto a los cantores porque así lo exigía la ley, en realidad no quería que ganaran.[34]
+
+Cuando llegó el momento de visitar el [[Monasterio del Rompedor del Cielo]]; Nale, como portador de la [[Hoja de Honor\|hoja de Honor]] de la orden, se adelantó para preparar la prueba de Szeth.[69] En lugar de luchar contra Szeth, sólo exigió su obediencia. Cuando Szeth se negó a hacerlo sin obtener respuestas primero, Nale intentó coaccionarlo para que aceptara, y acabó atacandolo cuando quedó claro que Szeth no se sometería. Sin embargo, terminó luchando contra Kaladin, a quien Szeth nombró como su campeón.[33] Durante el intercambio de golpes entre los dos, Kaladin y Nale comenzaron a debatir una vez más, rompiendo poco a poco los diversos razonamientos del comportamiento de Nale. En todo caso, fue insuficiente. Nale derrotó a Kaladin, rompiéndole los huesos y destruyendo su flauta.[15][24] Sin embargo, gracias a las prácticas anteriores de Kaladin, [[Viento]] logró reproducir la melodía, distrayendo a Nale lo suficiente para que Kaladin volviera a contar la historia del *[[Vela Errante]]* y realmente llegara al corazón de Nale. Nale siguió intentando resistirse, llegando incluso a tomar a Szeth como rehén. Pero, cuando Kaladin señaló lo aborrecible que era eso, Nale finalmente se derrumbó, admitiendo que necesitaba ayuda psicológica.[24]
+
+#### Confrontación con Ishar y el nuevo Juramento
+
+>“*Quiero mejorar. Quiero ser ese hombre, el que se alzó *contra* la ley para defender a quienes merecían piedad. Es el único camino que lleva a la justicia verdadera. *”
+>\- Nale[70]
+
+Tras su colapso al final de su enfrentamiento con [[Kaladin]], [[Szeth]] y [[Syl]], Nale les reveló que la fuerza que poseía [[Shinovar]] era [[Ishar]], y no un [[Deshecho]]. Prometió ayudarlos a confrontar al otro Heraldo enloquecido.[70] Mientras el grupo viajaba hacia el [[Monasterio del Forjador de Vínculos]], Nale explicó la conexión de Ishar con el poder de [[Odium]] y les dijo que el monasterio estaba ubicado en el lugar del [[Aharietiam]].[35]
+
+Cuando el grupo se encontró con Ishar, el Heraldo expresó su decepción con Nale, prometiendo reemplazarlo tras iniciar a Szeth como reemplazo de Jezrien. A pesar de ser un portador de Honor, Nale no participó en la prueba final de Szeth: la paliza grupal al hombre más joven.[71] En su lugar, se mantuvo al margen e intentó ayudar a Kaladin en sus esfuerzos por llegar a Ishar y sacarlo de su locura.[72][73] Sin embargo, este intento también fracasó y, finalmente, Ishar devolvió el dolor que había estado conteniendo de Nale. Este colapsó, incapaz de soportar el peso de todas sus acciones amplificado por el poder de Odium.[36][74] No fue hasta que Kaladin utilizó a [[Sangre Nocturna]] para cortar las conexiones entre Ishar y los demás que Nale pudo volver a levantarse.[75]
+
+Tras el enfrentamiento con Ishar y el incidente producido con Sangre Nocturna, la conexión de Nale con el otro Heraldo, y a través de él, con Odium, fue cortada. Sin embargo, fue en este momento cuando nació [[Represalia]] y comenzó a llamar al poder del Honor, que incluía las [[Sombra cognitiva\|sombras cognitivas]] de los Heraldos. Nale estaba listo para aceptar el final, pero entonces [[Viento]] le pidió que reforjara el Juramento. A pesar de su terror inicial ante la idea, al enterarse de que la tortura no sería parte del nuevo sistema, Nale aceptó. Ayudó a Ishar a preparar las hojas de Honor y, cuando llegó el momento, participó en el juramento de Kaladin como el nuevo décimo miembro de los Heraldos.[37] Como tal, cuando el nuevo Juramento entró en vigor, desapareció junto con los demás.[76]
+
+## Relaciones
+
+### Otros Heraldos
+
+![[attachments/371px-Ending_the_Oathpact_by_Katie_Payne.jpg|Con los otros <<Heraldo\|Heraldos>> cuando abandonaron sus <<Hoja de Honor\|hojas de Honor>>]] 
+
 #### Jezrien
->“*King of Heralds, and Herald of Kings. My enemy, then my dear friend.*”
-\-Nale on Jezrien[29]
 
+>“*Rey de los Heraldos y Heraldo de los Reyes. Mi enemigo, y luego mi querido amigo. *”
+>\- Nale sobre Jezrien[29]
 
-Back on Alaswha, it's Jezrien who finds Nale and [[Makibak\|Makibak]] and offers them and their people the opportunity to go with them to the relative safety of Roshar. After some generations, the two become enemies once more as Nale pushes to expand past Shinovar. Nevertheless, Nale still respects Jezrien deeply and believes he owes him a debt, represented by an ox mark. Jezrien, in turn, considers Nale the most honorable man he's ever known. Later, Jezrien frees Nale from his debt and encourages him to join the [[Oathpact\|Oathpact]]. The two maintain a sense of deep respect towards each other. Nale consideres him a dear friend, and believes working alongside him to be a great honor.
-After the [[Aharietiam\|Aharietiam]], Nale's respect for Jezrien erodes severely as their respective madnesses set in. By the time of the [[True Desolation\|True Desolation]], Nale considers him little more than a drooling idiot. Nevertheless, he is still stunned by his death whenever he thinks about it.
+De vuelta en Alaswha, es Jezrien quien encuentra a Nale y a [[Makibak]] y les ofrece a ellos y a su gente la oportunidad de ir con ellos a la relativa seguridad de Roshar.[47] Tras algunas generaciones, los dos se convierten en enemigos una vez más cuando Nale impulsa expandirse más allá de Shinovar. Sin embargo, Nale sigue respetando profundamente a Jezrien y cree que tiene una deuda con él, representada por una marca de deuda. Jezrien, a su vez, considera a Nale el hombre más honorable que ha conocido.[39] Más tarde, Jezrien libera a Nale de su deuda y lo anima a unirse al [[Juramento]]. Ambos mantienen un profundo respeto mutuo.[18] Nale lo considera un querido amigo y cree que trabajar junto a él es un gran honor.[29][13]
+
+Después del [[Aharietiam]], el respeto de Nale por Jezrien se erosiona gravemente a medida que sus respectivas locuras crecen. Para el tiempo de la [[Verdadera Desolación]], Nale lo considera poco más que un idiota.[8] Sin embargo, todavía se siente aturdido por su muerte.[24]
 
 #### Taln
->“*He deserves a second chance. It will be good for us to have someone who is not a king among us.*”
-\-Nale about Taln[20]
 
+>“*Merece una segunda oportunidad. Será bueno que tengamos a alguien que no sea rey entre nosotros. *”
+>\- Nale sobre Taln[20]
 
-Before becoming a Herald, Nale had apparently met and befriended Taln, enough so for the two to be cordial with one another and for Taln to be aware of Nale's distaste for [[Surgebinding\|Surgebinding]]. When the time comes to select the tenth Herald, Nale is the one to recommend Taln, and insists on it despite the wariness of others. He claims that Taln deserves a second chance after his attempt to assassinate [[Cultivation\|Cultivation]], and that it is necessary for their group to have both a contrarian and someone who represents the perspective of ordinary mortals. He is also the one to convince Taln to join, promising him that with his newfound power, Taln can help solve the problems he sees in the human society of the time.
-Though he leaves Taln along with the others at [[Aharietiam\|Aharietiam]], Nale apparently continues to have faith in him, believing that the man would never have broken. However, it is not until after his confrontation with [[Kaladin\|Kaladin]] that Nale acknowledges that he has betrayed Taln. He is both extremely guilty, and extremely impressed with Taln's perseverance.
+Antes de convertirse en un Heraldo, Nale supuestamente conoció y entabló amistad con Taln, lo suficiente como para que ambos se trataran con cordialidad y para que Taln conociera el desagrado de Nale por la [[Potenciación\|potenciación]]. Cuando llega el momento de seleccionar al décimo Heraldo, es Nale quien recomienda a Taln e insiste en ello a pesar de la cautela de los demás. Afirma que Taln merece una segunda oportunidad después de su intento de asesinar a [[Cultivación]]; y que es necesario que su grupo tenga tanto voces críticas como representantes de la perspectiva de los mortales comunes. También es quien convence a Taln de unirse, prometiéndole que, con su nuevo poder, podrá ayudar a resolver los problemas que ve en la sociedad humana de la época.[20]
+
+Aunque junto con los demás abandona a Taln en el [[Aharietiam]], aparentemente sigue teniendo fe en él; creyendo que el hombre nunca se habría quebrado.[46] Sin embargo, no es hasta después de su enfrentamiento con [[Kaladin]] que Nale reconoce que ha traicionado a Taln. Se siente extremadamente culpable y, al mismo tiempo, extremadamente impresionado por la perseverancia de Taln.[35]
 
 #### Ishar
->“*You are weak, Nale. I will replace you next.*”
-\-Ishar[75]
 
+>“*Eres débil, Nale. Serás el próximo a quien reemplace, [...]. *”
+>\- Ishar[71]
 
-Nale greatly respects [[Ishar\|Ishar]] and his opinions, considering the Herald of Luck to be the wisest above them. It was at Ishar's suggestion that Nale began his crusade against [[Surgebinder\|Surgebinders]], and when the [[Everstorm\|Everstorm]] comes, Nale goes to Ishar for comfort and advice. This respect extends somewhat to the [[Bondsmith\|Bondsmiths]] in general, as he has extremely high standards for what makes one worthy of the bond -- standards Ishar meets, but Dalinar doesn't. Even after waking up and realizing how wrong Ishar is, Nale remains respectful towards him.
-By contrast, Ishar, in throes of madness, considers Nale to be little more than a somewhat useful tool. Part of the reason he began his work on the Shin Honorbearers was his dissatisfaction with Nale's handling of the dissidents within the Skybreakers. He has no qualms about harming Nale, whether by threatening to replace him or by burdening him with an amplified, debilitating sense of guilt.
+Nale respeta enormemente a [[Ishar]] y sus opiniones, considerando al Heraldo de la Suerte como el más sabio de todos.[6] Fue por sugerencia de Ishar que Nale comenzó su cruzada contra los [[Potenciación\|potenciadores]] y, cuando llega la [[Tormenta eterna\|tormenta eterna]], Nale acude a Ishar en busca de consuelo y consejo.[15][6] Este respeto se extiende de alguna forma hacia los [[Orden de los Forjadores de Vínculos\|Forjadores de Vínculos]], ya que tiene estándares extremadamente altos para determinar quién es digno del vínculo; estándares que Ishar cumple, pero Dalinar no.[13] Incluso después de despertar y darse cuenta de lo equivocado que está Ishar, Nale le sigue teniendo respeto.
+
+Por el contrario, Ishar, en medio de su locura, considera a Nale poco más que una herramienta útil en cierta forma. Parte de la razón por la que comenzó su trabajo con los portadores de Honor shin fue su insatisfacción con la forma en la que Nale manejaba a los disidentes dentro de los Rompedores del Cielo.[70][36] No tiene reparos en hacer daño a Nale, ya sea amenazando con reemplazarlo o cargándolo con un sentido de culpa amplificado y debilitante.[72]
 
 #### Kalak
->“*You're worried about everything. (...) Shut up.*”
-\-Nale to Kalak[60]
 
+>“*Te preocupas por todo. [...] Cállate. *”
+>\- Nale a Kalak[60]
 
-There is no indication that Kalak and Nale are particularly close during the Desolations, although Nale does ask after him when the Heralds gather for the Aharietiam. Afterwards, however, Nale and Kalak do travel together a couple of times. They are both present for the [[False Desolation\|False Desolation]], where they bear witness to the failed parley between humans and [[Singers\|singers]] and the capture of [[Ba-Ado-Mishram\|Ba-Ado-Mishram]]. Nale also comes to [[Kholinar\|Kholinar]] on the night of the [[Assassination of Gavilar\|assassination of Gavilar]], seemingly at Kalak's urging, though he does not stay long.
-Nale has little patience for Kalak and his worries, and his perpetual paranoia and fear annoys him. When Kalak expresses his concerns about [[Shalash\|Shalash]], Nale dismisses him outright, and when Kalak tries to convince him that Gavilar's research is their ticket off the planet, Nale does not bother to feign interest.
+No hay muestras de que Kalak y Nale sean particularmente cercanos durante las Desolaciones, aunque Nale pregunta por él cuando los Heraldos se reúnen para el Aharietiam.[77] Sin embargo, después de esto, Nale y Kalak viajan juntos un par de veces. Ambos están presentes en la [[Falsa Desolación]], donde son testigos de la fallida negociación entre humanos y [[Cantor\|cantores]] y la captura de [[Ba-Ado-Mishram]].[53][52] Nale también llega a [[Kholinar]] la noche del [[Asesinato de Gavilar\|asesinato de Gavilar]], aparentemente por insistencia de Kalak, aunque no se queda mucho tiempo.[78]
+
+Nale tiene poca paciencia con Kalak y sus preocupaciones; su paranoia perpetua y su miedo lo irritan. Cuando Kalak expresa sus preocupaciones sobre [[Shalash]], Nale lo descarta de inmediato; y cuando Kalak intenta convencerlo de que la investigación de Gavilar es su forma para salir del planeta, Nale ni siquiera se molesta en fingir interés.[60][78]
 
 #### Chana
->“*You're being unreasonable. This entire *endeavor* of yours was unreasonable.*”
-\-Nale to Chana[44]
 
+>“*Chana, no estás siendo razonable. Todo este empeño tuyo ha sido muy poco razonable. *”
+>\- Nale [44]
 
-It appears that Nale and Chana have kept somewhat in touch following the Aharietiam; before Chana marries [[Lin Davar\|Lin Davar]], Nale warns her that this was a terrible idea. He is overall unimpressed with Chana's newfound commitment to married life, and does not consider it to be genuine. When it turns out that her own daughter has become a [[Surgebinder\|Surgebinder]], it is Nale who informs Chana that she must kill [[Shallan\|Shallan]], or he will have one of his [[Skybreaker\|Skybreakers]] do it. He has some degree of authority over her, as he phrases this as an order rather than a suggestion.
+Parece que Nale y Chana han mantenido algo de contacto después del Aharietiam; antes de que esta se case con [[Lin Davar]], Nale le advierte que es una terrible idea.[58] En general, no está impresionado con el nuevo compromiso de Chana con la vida matrimonial y no lo considera genuino.[44] Cuando la propia hija de Chana se convierte en [[Potenciación\|potenciadora]], es Nale quien informa a Chana de que debe matar a [[Shallan]], o él hará que uno de sus [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] lo haga. Tiene cierto grado de autoridad sobre ella, ya que plantea esto como una orden en lugar de una sugerencia.[44]
 
 ### Szeth
->“*Szeth-son-Neturo, I watched you keep your word with perfection. This is a thing lost to most people—it is the only genuine beauty in the world. I doubt I have ever found a man more worthy of the Skybreakers than you.*”
-\-Nale to Szeth[9]
 
+>“*Szeth-hijo-Neturo, te vi cumplir tu palabra con perfección. Esto es algo que la mayoría de la gente ha perdido: es la única belleza auténtica en el mundo. Dudo haber encontrado jamás un hombre más digno de los Rompedores del Cielo que tú. *”
+>\- Nale a Szeth[9]
 
-Nale is very impressed with Szeth's dedication to the law, calling him one of the people most deserving of joining the [[Skybreaker\|Skybreakers]]. He's been watching Szeth for a considerable period of time while the latter was [[Truthless\|Truthless]], having followed him since shortly prior to the [[Assassination of Gavilar\|assassination of Gavilar]] Kholin. He greatly respects Szeth's obedience to the [[Oathstone\|Oathstone]], enough so to revive him from death and entrust him with [[Nightblood\|Nightblood]].
-Even after recruiting Szeth, Nale seems to take a special interest in him above other candidates. He seems comfortable telling Szeth his life story and speaking to him in private about the true history of the world. He's also fairly indifferent and accepting of Szeth's opinions, despite them disagreeing with his own. Even when Szeth decides to side with the people opposing [[Singer\|singers]] -- and, by extension, against Nale -- the Herald respects it and remains friendly, even promising to teach him further.
-When Szeth appears to stray from the path of a Skybreaker, Nale returns to mentor him, and ensure he is not corrupted by [[Kaladin\|Kaladin's]] "radical philosophy". He argues relentlessly with Kaladin, hoping to keep his protege on the "right path". However, he still treats Szeth fairly, even when the man begins to defy him, so long as this defiance is within the rules. By contrast, Szeth begins to buckle under Nale's strict command as he starts to see his own value. Initially, this manifests as minor disagreements, and deliberately doing things in contrary ways. Eventually, he openly refuses to merely blindly follow Nale's commands unless he gets an explanation for them. This is what eventually gets Nale to attack him, although he remains respectful throughout, agreeing to Szeth selecting Kaladin as his champion.
-After the confrontation at the Skybreaker monastery, Nale refuses to harm Szeth, and refrains from participating in the beatdown that Ishar organizes as his "final test".
+Nale está muy impresionado con la dedicación de Szeth a la ley, considerándolo una de las personas más dignas de unirse a los Rompedores del Cielo. Ha estado observando a Szeth durante un período considerablemente largo de tiempo mientras este último era un [[Sinverdad]], siguiéndolo desde poco antes del [[Asesinato de Gavilar\|asesinato de Gavilar]] Kholin.[46] Respeta profundamente la obediencia de Szeth a la [[Piedra Jurada]], tanto como para revivirlo de la muerte y confiarle a [[Sangre Nocturna]].[9]
 
-  Lift hugging Nale in Yeddaw
+Incluso después de reclutar a Szeth, Nale parece tener un interés especial en este por encima de otros candidatos. Se siente cómodo contándole la historia de su vida y hablándole en privado sobre la verdadera historia del mundo.[6][22] También muestra indiferencia, aceptando las opiniones de Szeth, a pesar de que no coincidan con las suyas.[79] Incluso cuando Szeth decide ponerse del lado de las personas que se oponen a los [[Cantor\|cantores]] (y, por extensión, en contra de Nale), el Heraldo respeta su decisión y sigue siendo amistoso, incluso prometiéndole enseñarle más.[22]
+
+Cuando Szeth parece desviarse del camino de un Rompedor del Cielo, Nale regresa para ser su mentor y asegurarse de que no sea corrompido por la «filosofía radical» de [[Kaladin]].[14] Discute sin tregua con Kaladin, esperando mantener a su protegido en el «camino correcto».[29] Sin embargo, sigue tratando a Szeth de manera justa, incluso cuando el hombre comienza a desafiarlo, siempre que este desafío se mantenga dentro de las reglas.[16] Por el contrario, Szeth empieza a flaquear bajo el estricto mando de Nale a medida que comienza a ver su propio valor. Inicialmente, esto se manifiesta en desacuerdos menores y en hacer las cosas deliberadamente de manera contraria.[21] Con el tiempo, se niega abiertamente a seguir ciegamente las órdenes de Nale a menos que reciba una explicación. Esto es lo que finalmente lleva a Nale a atacarlo, aunque se mantiene respetuoso durante todo el tiempo, aceptando que Szeth elija a Kaladin como su campeón.[33]
+
+Tras el enfrentamiento en el Monasterio del Rompedor del Cielo, Nale se niega a dañar a Szeth y se abstiene de participar en la paliza que Ishar organiza como su «prueba final».[72]
+
+![[attachments/250px-Lift_Nale.jpg|Lift abrazando a Nale en Yeddaw]] 
+
 ### Lift
->“*Something about that child … always outside my reach, taunting me with who I used to be…*”
-\-Nale on Lift[72]
 
+>“*Hay algo en esa niña... siempre fuera de mi alcance, provocándome con la persona que era antes... *”
+>\- Nale sobre Lift[68]
 
-Nale has been hunting Lift relentlessly for a while by the time she arrives in [[Azimir\|Azimir]] and attempts to rob the [[Bronze Palace\|Bronze Palace]], enough so for her to recognize him right away. She nicknames him Darkness, and is initially terrified of him, though when his plans to kill her fail, he departs easily enough.
-Afterwards, Lift takes to hunting him herself, trying to stop him from killing more [[Surgebinder\|Surgebinders]], which eventually leads to the two having a confrontation in [[Yeddaw\|Yeddaw]]. Nale is initially rather glad that she came to be judged, and has every intention of killing her. However, she manages to talk him down and point out to him that a Desolation is starting again, which seems to temporarily return him to his senses. She even hugs him, although he departs shortly after.
-Although Nale soon returns to his usual law-obsessed self, the encounter with Lift sticks with him, and he reminesces about it occassionally. It appears that remembering Lift brings back his own, long-buried sense of true justice. He considers her to be the only person to have ever defeated him in single combat, albeit through unconventional means, and wishes to meet with her again, hoping she would help him remember what he used to be like.
+Nale ha estado cazando a Lift sin descanso durante un tiempo cuando ella llega a [[Azimir]] e intenta robar el [[Palacio de Bronce]], lo suficiente para que ella lo reconozca de inmediato. Ella lo apoda Oscuridad y al principio le tiene un miedo terrible, aunque cuando sus planes de matarla fallan, él se marcha con facilidad.[8]
+
+Posteriormente, Lift comienza a cazarlo a él, tratando de impedir que mate a más [[Potenciación\|potenciadores]], lo que lleva a que los dos tengan un enfrentamiento en [[Yeddaw]]. Nale inicialmente se alegra de que ella haya venido a ser juzgada y tiene toda la intención de acabar con ella. Sin embargo, ella logra calmarlo y señalarle que una Desolación está comenzando de nuevo, lo que parece devolverle temporalmente la cordura. Incluso lo abraza, aunque él se marcha poco después.[27]
+
+Aunque Nale pronto regresa a su habitual obsesión por la ley, el encuentro con Lift permanece en su memoria, y ocasionalmente lo recuerda. Parece que recordar a Lift trae de vuelta su propio y profundamente enterrado sentido de la verdadera justicia. La considera la única persona que lo ha derrotado en combate singular, aunque mediante medios no convencionales, y desea reunirse con ella nuevamente, esperando que lo ayude a recordar cómo solía ser.[68][15]
 
 ### Ulim
->“*We are not friends. You persist only because I cannot destroy spren.*”
-\-Nale to Ulim[46]
 
+>“*No somos amigos. Sigues existiendo solo porque no puedo destruir spren. *”
+>\- Nale a Ulim[46]
 
-Nale and [[Ulim\|Ulim]] are familiar with each other, and have interacted in the past enough for Nale to recognize the [[Voidspren\|Voidspren]] on sight. Nale despises him; he brushes away Ulim's attempts at small talk and tells him that if he had the capacity to kill Voidspren, Ulim would already be dead. In turn, despite being immune to anything Nale could throw at him, Ulim is terrified of him, and immediately falls silent when commanded. After realizing how badly time has ravaged his mind, Ulim notes that the Herald's condition is similar to that of the [[Fused\|Fused]], and revels in [[Venli\|Venli]] tricking him.
+Nale y Ulim se conocen y han interactuado en el pasado lo suficiente como para que Nale reconozca al [[Vacíospren\|vacíospren]] a primera vista. Nale lo desprecia; ignora los intentos de Ulim de mantener una conversación trivial y le dice que, si tuviera la capacidad de matar vacíospren, Ulim ya estaría muerto. A su vez, a pesar de ser inmune a cualquier cosa que Nale pudiera hacerle, Ulim le tiene miedo y se queda en silencio de inmediato cuando se lo ordena. Después de darse cuenta de lo que el tiempo ha deteriorado su mente, Ulim nota que la condición del Heraldo es similar a la de los [[Fusionado\|Fusionados]], y se regocija al ver cómo [[Venli]] lo engaña.[46]
 
 ### Kaladin
->“*The true goal of every revolutionary. To tear down, rip apart, and destroy. You have no philosophy to cherish, therefore you seek to ruin others', jealous that they have answers.*”
-\-Nale to Kaladin[29]
 
+>“*El verdadero objetivo de todo revolucionario. Derribar, destrozar y destruir. No posees filosofía alguna que apreciar, y en consecuencia buscar arruinar otras, envidiándoles que tengan respuestas. *”
+>\- Nale a Kaladin[29]
 
-Upon first meeting Kaladin, Nale is immediately hostile towards him, believing him to be corrupting Szeth. The two argue over what is law and whether one should follow it unquestioningly, with Nale in favour and Kaladin against, although Nale's madness and greater experience make him a difficult debate opponent. Kaladin, in turn, feels the obligation to help Nale in his newfound capacity as a therapist. However, he is resentful of the idea, and only attempts so because he feels like he has to, rather than because he wants to.
-Kaladin sees some progress when he manages to remind Nale of his past as a hero of the people, although his overeagerness causes Nale to withdraw again. Eventually, the two clash in the Skybreaker monastery, with Kaladin fighting on behalf of [[Szeth\|Szeth]] to prevent him from being forced to submit to Nale. Kaladin sees this as a way to help Szeth; Nale sees the fight as a way to free his protege from the [[Windrunner\|Windrunner's]] influence. Eventually, with the help of [[Wind\|Wind]], Kaladin manages to get through to Nale, not by fighting, but by retelling the story of the *[[Wandersail\|Wandersail]]*, reminding Nale of his past and showing him how far he'd fallen. Afterwards, Nale becomes more polite and friendly towards Kaladin.
+Al conocer por primera vez a Kaladin, Nale es inmediatamente hostil hacia él, creyendo que está corrompiendo a Szeth. Los dos discuten sobre qué es la ley y si uno debe seguirla sin cuestionarla, con Nale a favor y Kaladin en contra; aunque la locura de Nale y su mayor experiencia lo convierten en un oponente difícil en el debate.[29] Kaladin, a su vez, siente la obligación de ayudar a Nale en su recién adquirida habilidad como terapeuta. Sin embargo, le molesta la idea y solo lo intenta porque siente que debe hacerlo, más que porque realmente quiera.[21]
+
+Kaladin percibe cierto progreso cuando logra que Nale recuerde su pasado como héroe de la gente, aunque su excesivo entusiasmo hace que Nale lo rechace nuevamente.[68] Con el tiempo, los dos se enfrentan en el Monasterio del Rompedor del Cielo, con Kaladin luchando en nombre de [[Szeth]] para evitar que sea obligado a someterse a Nale. Kaladin ve esto como una forma de ayudar a Szeth; Nale ve la pelea como una forma de liberar a su protegido de la influencia del [[Corredor del Viento]].[33] Finalmente, con la ayuda de [[Viento]], Kaladin logra llegar a Nale, no luchando, sino contando la historia del *[[Vela Errante]]*, recordándole su pasado y mostrándole hasta qué punto ha caído.[24] Después de esto, Nale se vuelve más educado y amistoso con Kaladin.[37]
 
 ### 121
-[[121\|121]] is Nale's bonded spren, providing him with [[Skybreaker\|Skybreaker]] powers alongside his [[Honorblade\|Honorblade]]. The exact relation between them, and how the two have come to meet and bond, is unknown. However, 121 would always go to [[Braize\|Braize]] alongside Nale when the time came to seal them, and thus would presumably suffer from the same torture that was inflicted on Nale.
-When Nale breaks down in the Skybreaker monastery, 121 flees. When the new Oathpact is sealed, 121 appears within the vision with the other Heralds, suggesting the two remain bonded.
 
-### Family
-Nale is known to have had an uncle, [[Makibak\|Makibak]], and an unnamed sister. When young, he seems to respect Makibak as his senior, asking for his opinion and following in his footsteps, even going so far as opposing the singers as part of a "rebel" force. His relationship with his sister is unknown; she dies during the destruction of [[Ashyn\|Ashyn]] and he is devastated when he finds her corpse, screaming and cradling it.
+[[121]] es el spren vinculado a Nale, proporcionándole poderes de [[Rompedor del Cielo]] junto con su [[Hoja de Honor\|hoja de Honor]].[21] Se desconoce la relación exacta entre ellos y cómo llegaron a conocerse y vincularse. Sin embargo, 121 siempre acompañaba a Nale a [[Braize]] cuando llegaba el momento de sellarlos, y, por lo tanto, seguramente sufría la misma tortura que le infligían a Nale.[80]
 
-## Culture
- 
->“*Nin-son-God, Nale, Nakku, Nalan—this man had a hundred different names and was revered across all Roshar.*”
-\-Szeth[65]
+Cuando Nale colapsa en el Monasterio del Rompedor del Cielo, 121 huye.[24] Cuando el nuevo Juramento se sella, 121 aparece en la visión junto con los otros Heraldos, lo que sugiere que ambos siguen vinculados.[42]
 
+### Familia
 
-As a [[Herald\|Herald]], Nale is significant in a number of Rosharan cultures. In [[Vorinism\|Vorinism]], he's called **Nalan**, and is associated with the number 2 (or Nan), the [[Ten Essences\|Essence]] of Vapor, and the attributes Just and Confident. People often swear by Nalan's hand, or say "Nalan send..." to express hope. More crudely, an expression "Nale's nuts" is sometimes used. On the whole, however, he does not feature in [[Vorin\|Vorin]] sayings particularly often; he's certainly less present there than [[Kalak\|Kalak]].
-In [[Shinovar\|Shinovar]], he's revered as **Nin-son-God**, and believed to be a founder of humanity. Like all Heralds, he has his own monastery, near the country's eastern border. The [[Azish\|Azish]] know him as **Nakku the Judge**. He's also ascribed the title of the Illuminator, and is said to wield the [[Sword of Retribution\|Sword of Retribution]]. He is mentioned as having a hundred other names across the world, among them the Herald of Justice.
+Se sabe que Nale tenía un tío, [[Makibak]], y una hermana cuyo nombre no se menciona.[47] De joven, parece respetar a Makibak como su mayor, preguntando su opinión y siguiendo sus pasos, llegando incluso a oponerse a los cantores como parte de una fuerza «rebelde».[38][17] Su relación con su hermana es desconocida; esta muere durante la destrucción de [[Ashyn]] y él queda devastado al encontrar su cadáver, gritando y acunándolo.[47]
 
-## Trivia
-Nale's portrait used in the chapter arches is called the Judge by the [[Dragonsteel Entertainment\|Dragonsteel Entertainment]] staff.
+## Cultura
 
+![[attachments/Nale.jpg|]] 
 
-https://coppermind.net/wiki/Nale
+>“*Nin-hijo-Dios, Nale, Nakku, Nalan... Ese hombre tenía un centenar de nombres diferentes y era reverenciado a lo largo de todo Roshar. *”
+>\- Szeth[65]
+
+Como Heraldo, Nale es significativo en varias culturas de Roshar. En el [[Vorinismo\|vorinismo]], es llamado **Nalan** y está asociado con el número 2 (o Nan), la [[Diez Esencias\|Esencia]] de Vapor y los atributos de Justicia y Confianza.[81] La gente suele jurar por la mano de Nalan o decir «que Nalan envíe...» para expresar esperanza.[82][9] De manera más vulgar, a veces se usa la expresión «por las pelotas de Nale».[83] Sin embargo, en general, no aparece con frecuencia en los dichos [[Vorin\|vorin]]; está mucho menos presente que [[Kalak]].
+
+En [[Shinovar]], es venerado como **Nin-hijo-Dios** y se cree que es un fundador de la humanidad.[65] Como todos los Heraldos, tiene su propio monasterio, cerca de la frontera oriental del país.[33] Los [[Azishiano\|azishianos]] lo conocen como **Nakku el Juez**.[84] También se le atribuye el título de Iluminador y se dice que empuña la [[Espada de la venganza\|espada de la venganza]].[9][85] Se menciona que tiene un centenar de otros nombres en todo el mundo, entre ellos el Heraldo de la Justicia.[65]
+
+## Curiosidades
+
+- El retrato de Nale que se usa en los arcos de los capítulos es conocido como el Juez por el equipo de [[Dragonsteel Entertainment]].[86]

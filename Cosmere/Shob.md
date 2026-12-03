@@ -1,42 +1,41 @@
-|**Shob**|
+---
+url: "https://es.coppermind.net/wiki/Shob"
+---
+|**Shob **||
 |-|-|
-|**Abilities**|[[Order of Lightweavers\|Lightweaver]]|
-|**Profession**|Soldier|
-|**Religion**|[[Vorin\|Vorin]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] , [[Unseen Court\|Unseen Court]], Sadeas army |
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Orden de los Tejedores de Luz\|Tejedor de Luz]][1]|
+|**Oficio **|Soldado|
+|**Religión **|[[Vorinismo]]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Tejedores de Luz\|Tejedores de Luz]]), [[La Corte Inadvertida]]🐱︎, Ejército de Sadeas (anteriormente)|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
->“*With the way justice plays out in this world, I can guarantee you'll outlive the rest of us.*”
-\-Vathah to Shob[2]
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+>“*Tal y como funciona la justicia en este mundo, te garantizo que nos sobrevivirás a todos. *”
+>\- Vathah a Shob[2]
 
-**Shob** is a former soldier and deserter on [[Roshar\|Roshar]]. He is a member of [[Vathah\|Vathah's]] group that is loyal to [[Shallan Davar\|Shallan Davar]].
+**Shob** es un antiguo soldado y desertor en [[Roshar]]. Es miembro del grupo de [[Vathah]] que son leales a [[Shallan Davar]].[3][2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Shob es bastante hablador. Es hipocondríaco y a menudo afirma que se está muriendo;[3] también afirma que se está convirtiendo en un [[Portador del Vacío]], basándose en un sarpullido inexistente en su brazo.[2] Es presumiblemente de fe [[Vorin\|vorin]], ya que lleva una [[Glifoguarda\|glifoguarda]] envuelta alrededor del «sarpullido». Es grosero, e [[Ishnah]] siente repulsión cuando habla de sus granos y se hurga la nariz delante de ella.[2]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Shob is rather talkative. He is a hypochondriac and often claims that he is dying; he also claims to be turning into a [[Voidbringer\|Voidbringer]], based on a nonexistent rash on his arm. He is presumably of the [[Vorin\|Vorin]] faith, as he wears a [[Glyphward\|glyphward]] wrapped around the "rash". He is uncouth, and [[Ishnah\|Ishnah]] is repelled when he discusses his boils and picks his nose in front of her.
+Habla con lo que parece ser un acento [[Bav\|bav]],[fn 1] aunque algunas frases le salen con una entonación más neutra.[2]
 
-## Attributes and Abilities
-He speaks in what seems to be a [[Bav\|Bav]] accent, though some sentences come out with a more neutral intonation.
-He enjoys playing cards and other games with his friends, including Vathah, [[Gaz\|Gaz]], and [[Red (Roshar)\|Red]]. He is skilled at [[Pieces\|pieces]], and enjoys the game even if it is being played for [[Ends\|ends]].
+Le gusta jugar a las cartas y a otros juegos con sus amigos, como Vathah, [[Gaz]] y [[Rojo (Roshar)\|Rojo]].[3] Es hábil con las [[Piezas\|piezas]], y disfruta del juego aunque se esté jugando con [[Ends\|ends]].[2]
 
-## History
-Shob's past is mysterious, but he likely hails from [[Bavland\|Bavland]], based on his accent. He has at least two brothers. Towards the end of the [[War of Reckoning\|War of Reckoning]], he fought for an [[Alethi\|Alethi]] army on the [[Shattered Plains\|Shattered Plains]] (presumably that of [[Torol Sadeas\|Torol Sadeas]]), but he deserted the army for unknown reasons, becoming a fugitive. He joined a band of other deserters led by [[Vathah\|Vathah]] that roamed the [[Frostlands\|Frostlands]] stealing food from travelers, trying to stay alive and forget their pasts. In late 1173, the group intended to attack [[Tvlakv\|Tvlakv]] and [[Macob\|Macob's]] caravans, but [[Shallan Davar\|Shallan Davar]] intervened and convinced them to instead defend the caravans against another group of bandits.
-As part of Vathah's group, Shob accompanied Shallan to the Shattered Plains. His past crimes were pardoned and he was housed in the [[Sebarial\|Sebarial]] warcamp. He presumably participated in the [[Battle of Narak\|Battle of Narak]] and the move to [[Urithiru\|Urithiru]]. In Urithiru, Shob was one of twelve former deserters (of the original group of around twenty-five) that was still alive and loyal to Shallan. He remained employed as one of Shallan's guards, although she rarely had anything for them to do.
-Unlike his friends Red, Gaz, and Vathah, Shob was not chosen to train in spycraft with Ishnah. Most of the former deserters became [[Order of Lightweavers\|Lightweaver]] squires and members of the [[Unseen Court\|Unseen Court]], but it is not clear if Shob was among them.
+## Historia
 
+El pasado de Shob es un misterio, pero es probable que proceda de [[Bavlandia]], a juzgar por su acento. Tiene al menos dos hermanos.[2] Hacia el final de la [[Guerra de la Venganza\|guerra de la Venganza]], luchó para un ejército [[Alezi\|alezi]] en las [[Llanuras Quebradas]] (presumiblemente el de [[Torol Sadeas]]), pero desertó del ejército por razones desconocidas, convirtiéndose en fugitivo.[6] Se unió a una banda de otros desertores liderados por [[Vathah]] que vagaban por las [[Tierras Heladas]] robando comida a los viajeros, intentando mantenerse con vida y olvidar el pasado.[7][8] A finales de 1173, el grupo pretendía atacar las caravanas de [[Tvlakv]] y [[Macob]], pero [[Shallan Davar]] intervino y los convenció para que, en su lugar, defendieran las caravanas contra otro grupo de bandidos.[7]
 
+Como parte del grupo de Vathah, Shob acompañó a Shallan a las Llanuras Quebradas. Sus crímenes pasados fueron perdonados[9] y fue alojado en el campamento de guerra de [[Sebarial]].[10] Presumiblemente participó en la [[Batalla de Narak\|batalla de Narak]] y en el traslado a [[Urithiru]]. En Urithiru, Shob era uno de los doce antiguos desertores (del grupo original de unos veinticinco)[7] que seguía vivo y leal a Shallan.[3] Siguió empleado como uno de los guardias de Shallan, aunque ella rara vez tenía trabajo para ellos.[11]
 
-https://coppermind.net/wiki/Shob
+A diferencia de sus amigos Rojo, Gaz y Vathah, Shob no fue elegido para entrenarse en espionaje con Ishnah.[12] La mayoría de los antiguos desertores se convirtieron en escuderos de los [[Orden de los Tejedores de Luz\|Tejedores de Luz]] y miembros de [[La Corte Inadvertida\|la Corte Inadvertida]],[13] pero no está claro si Shob estaba entre ellos.

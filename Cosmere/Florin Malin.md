@@ -1,16 +1,15 @@
-|**Florin Malin**|
+---
+url: "https://es.coppermind.net/wiki/Florin_Malin"
+---
+|**Florin Malin **||
 |-|-|
-|**Died**|c. 342 [[Catacendre\|PC]]|
-|**Profession**|Minister of Science and Technology|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Fallecido **|c. 342 [[Catacendro\|PC]][1]|
+|**Oficio **|Ministro de Ciencia y Tecnología|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Dr. **Florin Malin** is a former government official in the [[Elendel Basin\|Elendel Basin]] on [[Scadrial\|Scadrial]].
+El doctor **Florin Malin** es un antiguo funcionario del gobierno de la [[Cuenca de Elendel]] en [[Scadrial]].[1]
 
-## History
-Malin was the Minister of Science and Technology of the Basin. He worked with the mayor of [[Bilming\|Bilming]], Lord [[Bastien Severington\|Bastien Severington]], to develop warships known as "[[Pewternaut\|Pewternauts]]" with armored hulls and gun turrets. By the time Severington unveiled the new ships in 342 [[Catacendre\|PC]], Malin had died under unknown circumstances.
+## Historia
 
-
-
-https://coppermind.net/wiki/Florin_Malin
+Malin era el Ministro de Ciencia y Tecnología de la Cuenca. Trabajó con el alcalde de [[Bilming]], lord [[Bastien Severington]], para desarrollar unas naves de guerra conocidas como "[[Peltrenautas]]", con cascos blindados y torretas. Cuando Severington presentó las nuevas naves en 342 [[Catacendro\|PC]], Malin había muerto en circunstancias desconocidas.[1]

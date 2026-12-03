@@ -1,93 +1,109 @@
-|**High Empire**|
+---
+url: "https://es.coppermind.net/wiki/High_Empire"
+---
+|**High Empire **||
 |-|-|
-|**Capital**|Imperial Homeworld|
-|**Ruled by**|[[High Emperor\|High Emperor]]|
+|**Capital **|Imperial Homeworld|
+|**Gobernado por **|[[High Emperor]]|
 
-The **High Empire** is the region of space presided over by the [[High Emperor\|High Emperor]].
-
-## Contents
-
-1 Politics. [[#Politics]] 
-
-1. [[#Spacial States]] 
-
-
-2 Military. [[#Military]] 
-
-2. [[#Notable Military Vessels]] 
-2. [[#Named Military Leaders]] 
-2. [[#Other]] 
-
-
-3 Sectors and Planets. [[#Sectors and Planets]] 
-
-3. [[#Inner Imperial Space]] 
-3. [[#Reaches]] 
-3. [[#Known sectors of space and planetary systems in the spacial region of the High Empire]] 
-
-
-4 Notes. [[#Notes]] 
-
+The **High Empire** is the region of space presided over by the [[High Emperor]].[1]
 
 ## Politics
+
 ### Spacial States
-The **High Empire** currently exists as two distinct regions of space known as "Inner Imperial Space" and the "." Prior to the events of the [[Reunification War\|Reunification War]], the  existed in a rebellious, almost pirate-like state. Inconsistent raiding of planets within Inner Imperial Space was frequent enough to demand the [[High Emperor\|High Emperor]] take action and declare that these planets should be conquered. Though which specific planets this included is not known at this time. Eventually, [[Varion Crestmar\|Varion]] went on to perform a complete conquest of the . This plan of Varion's was against the Emperor's wishes.
+
+The **High Empire** currently exists as two distinct regions of space known as "Inner Imperial Space" and the "Reaches." Prior to the events of the [[Reunification War]], the Reaches existed in a rebellious, almost pirate-like state. Inconsistent raiding of planets within Inner Imperial Space was frequent enough to demand the [[High Emperor]] take action and declare that these planets should be conquered. Though which specific planets this included is not known at this time. Eventually, [[Varion Crestmar\|Varion]] went on to perform a complete conquest of the Reaches. This plan of Varion's was against the Emperor's wishes.[1]
 
 ## Military
-The High Empire retains a sizable assemblage of forces, containing multiple fleets. Each fleet is generally led by a flagship, then followed by a number of cruisers, longships, and finally accompanied by a number of fighter squadrons. In addition to the High Empire, the planet [[Utaries\|Utaries]] maintained a sizable retinue of ships, lending to their capability of marshaling other planets to their cause. Other planetary systems throughout Inner Imperial Space and the Reaches have their own military forces, though the specifics of these forces is not known at this time.
+
+The High Empire retains a sizable assemblage of forces, containing multiple fleets. Each fleet is generally led by a flagship, then followed by a number of cruisers, longships, and finally accompanied by a number of fighter squadrons. In addition to the High Empire, the planet [[Utaries]] maintained a sizable retinue of ships, lending to their capability of marshaling other planets to their cause. Other planetary systems throughout Inner Imperial Space and the Reaches have their own military forces, though the specifics of these forces is not known at this time.[1]
 
 ### Notable Military Vessels
-[[Voidhawk\|Voidhawk]] - A small longship and the flagship of [[Varion Crestmar\|Varion]]
-[[Stormwind\|Stormwind]] - A powerful capitol ship under the command of [[Kern\|Admiral Kern]]
-[[Perpetual\|Perpetual]] - A minor command ship in the Stormwind fleet under the command of [[Dennison Crestmar\|Dennison]]
-Windless - A Gunship
-Darkstring
-Farmight
-Fanell
 
+- [[Voidhawk]] - A small longship and the flagship of [[Varion Crestmar\|Varion]]
+
+- [[Stormwind]] - A powerful capitol ship under the command of [[Kern\|Admiral Kern]]
+
+- [[Perpetual]] - A minor command ship in the Stormwind fleet under the command of [[Dennison Crestmar\|Dennison]]
+
+- Windless - A Gunship
+
+- Darkstring
+
+- Farmight
+
+- Fanell
+
+[1]
 
 ### Named Military Leaders
 
-[[Varion Crestmar\|Varion Crestmar]]
-[[Dennison Crestmar\|Dennison Crestmar]]
-[[Sennion Crestmar\|Sennion Crestmar]]
-[[Kern\|Admiral Kern]]
-Admiral Brakah
-Admiral Terarn
-Lord Canton
-Taurtan
-### Other
-[[Charisa of Utaries\|Charisa of Utaries]]
+High Empire
 
+- [[Varion Crestmar]]
+
+- [[Dennison Crestmar]]
+
+- [[Sennion Crestmar]]
+
+- [[Kern\|Admiral Kern]]
+
+- Admiral Brakah
+
+- Admiral Terarn
+
+- Lord Canton
+
+- Taurtan
+
+### Other
+
+- [[Charisa of Utaries]]
+
+[1]
 
 ## Sectors and Planets
+
 ### Inner Imperial Space
-Outside of *New Seele*, *Highwall* and *Tightendown Prime*, it is currently unclear which planets reside within **Inner Imperial Space**, however; the Imperial Homeworld is located in this region. The [[Imperial Homeworld\|Imperial Homeworld]] itself contains significant points of interest, such as the [[Officer's Walk\|Officer's Walk]] and the [[Point\|Point]].
+
+Outside of *New Seele*, *Highwall* and *Tightendown Prime*, it is currently unclear which planets reside within **Inner Imperial Space**, however; the Imperial Homeworld is located in this region. The [[Imperial Homeworld]] itself contains significant points of interest, such as the [[Officer's Walk]] and the [[Point]].[1]
 
 ### Reaches
-The **Reaches** are a region of space a considerable distance away from Inner Imperial Space. Travel across Imperial space to the reaches can take anywhere from 3+ days, and for quickness in travel, is often achieved by way of speeder. Notable systems in the Reaches are the [[Utaries\|Utaries]], [[Seapress\|Seapress]] and [[Farnight\|Farnight]], among others.
+
+The **Reaches** are a region of space a considerable distance away from Inner Imperial Space. Travel across Imperial space to the reaches can take anywhere from 3+ days, and for quickness in travel, is often achieved by way of speeder. Notable systems in the Reaches are the [[Utaries]], [[Seapress]] and [[Farnight]], among others.[1]
 
 ### Known sectors of space and planetary systems in the spacial region of the High Empire
 
-Inner Imperial Space
-Reaches
+Spacial sectors
 
+- Inner Imperial Space
 
+- Reaches
 
-[[Kress\|Kress]]
-[[Utaries\|Utaries]]
-[[Farnight\|Farnight]]
-[[Seapress\|Seapress]]
+Planetary systems
 
-[[New Rofelos\|New Rofelos]]
-[[Falna\|Falna]]
-[[Tightendow Prime\|Tightendow Prime]]
-[[New Seele\|New Seele]]
-[[Highwall\|Highwall]]
-[[Gammot\|Gammot]]
-[[Gallosect IV\|Gallosect IV]]
+- [[Kress]]
 
+- [[Utaries]]
 
+- [[Farnight]]
 
+- [[Seapress]]
 
-https://coppermind.net/wiki/High_Empire
+- Marcus Seven
+
+- [[New Rofelos]]
+
+- [[Falna]]
+
+- [[Tightendow Prime]]
+
+- [[New Seele]]
+
+- [[Highwall]]
+
+- [[Gammot]]
+
+- [[Gallosect IV]]
+
+[1]

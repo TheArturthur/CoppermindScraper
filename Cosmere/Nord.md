@@ -1,14 +1,15 @@
-|**Nord**|
+---
+url: "https://es.coppermind.net/wiki/Nord"
+---
+|**Nord **||
 |-|-|
-|**Profession**|DDF pilots|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Piloto de la FDD|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Escuadrón]]*|
 
-Callsign **Nord** is a member of [[Nightmare Flight\|Nightmare Flight]] along with [[Nose\|Nose]], [[Bog\|Bog]], [[Sushi\|Sushi]], [[Jager\|Jager]], and [[Tunestone\|Tunestone]].
-As part of their training, Skyward Flight were paired with Nightmare Flight for a routine debris tagging mission, during which they are attacked by the [[Varvax\|Krell]]. Nord, and flightmate Sushi, were assigned to accompany [[Jorgen\|Jorgen]] during the tagging exercise.
-Later, Nightmare Flight participated in the [[Second Battle of Alta\|Second Battle of Alta]].
+El identificador **Nord** es miembro del Escuadrón Pesadilla junto con [[Napia]], [[Lodazal]], [[Sushi]], [[Jager]] y [[Afinadora]].[1][2]
 
+Como parte de su entrenamiento, el Escuadrón Cielo fue emparejado con el Escuadrón Pesadilla para una misión rutinaria de etiquetado de escombros, durante la cual son atacados por los [[Varvax\|krell]]. Nord, y su compañera de vuelo Sushi, fueron asignados para acompañar a [[Jorgen]] durante el ejercicio de etiquetado.[1]
 
-
-https://coppermind.net/wiki/Nord
+Más tarde, el Escuadrón Pesadilla participó en la [[Segunda Batalla de Alta]].[3]

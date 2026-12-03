@@ -1,11 +1,10 @@
-|**Wyllion**|
+---
+url: "https://es.coppermind.net/wiki/Wyllion"
+---
+|**Wyllion **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Wyllion** is a city in the northwestern portion of the [[Elendel Basin\|Elendel Basin]] on [[Scadrial\|Scadrial]]. It is north of the [[Sea of Yomend\|Sea of Yomend]] and southeast of [[Mycondwel\|Mycondwel]].
-
-
-
-https://coppermind.net/wiki/Wyllion
+**Wyllion** es una ciduad en la zona noroeste de la [[Cuenca de Elendel]].[1] Está al norte del [[Mar de Yomend\|mar de Yomend]] y al sureste de [[Mycondwel]].

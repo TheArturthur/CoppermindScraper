@@ -1,43 +1,47 @@
-|**Kezare**|
+---
+url: "https://es.coppermind.net/wiki/Kezare"
+aliases:
+  - "Lonzare"
+---
+|**Kezare **||
 |-|-|
-||
-|**Region**|[[Dayside\|Dayside]]|
-|**Nation**|[[Lossand\|Lossand]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-> [!info] This page or section needs to be updated with new information for *[[White Sand\|White Sand]]*!Be aware that in its current state, it may not include all additional content yet.
+|![[attachments/200px-Kezare_by_Geoff_Shupe.jpg]]||
+|**Región **|[[Lado Diurno]]🐱︎|
+|**Nación **|[[Lossand]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Kezare** is the capital city of [[Lossand\|Lossand]], one of the more prominent countries on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Arena Blanca]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Kezare** es la capital de [[Lossand]], uno de los países más destacados del [[Lado Diurno]] de [[Taldain]].
 
-1 Geography. [[#Geography]] 
-2 Landmarks. [[#Landmarks]] 
-3 Politics. [[#Politics]] 
-4 Notable Residents. [[#Notable Residents]] 
-5 Notes. [[#Notes]] 
+## Geografía
 
+Kezare se encuentra en el lado sur de la rueda que es el continente del Lado Diurno, más o menos a medio camino entre el centro y la costa. Está a orillas del [[Río Ry'DoAli\|río Ry'DoAli]].[1]
 
-## Geography
-Kezare sits on the southern side of the wheel that is the Dayside continent, about halfway between the center and the coast. It is on the banks of the [[Ry'DoAli River\|Ry'DoAli River]].
+## Lugares embremáticos
 
-## Landmarks
-The city consists of permanent structure,s many of which were constructed with the help of the sand masters.
+La ciudad consta de edificios permanentes, muchos de los cuales se construyeron con la ayuda de los maestros de la arena.[2]
 
-**The Diem** - The [[Diem\|Diem]] is the building which houses the [[Sand mastery\|sand masters]] and also serves as headquarters for the [[/wiki/Lossand#Politics]] whose name it shares. The building was carved from a single block of white sandstone and
-**The Hall of Judgement** - The [[Hall of Judgement\|Hall of Judgement]] is the headquarters of the Profession whose name it shares. The Taisha meeting chambers are inside the Hall of Judgement.
-**The Tower** - The [[Tower (Taldain)\|Tower]] is the headquarters of the Profession whose name it shares. It houses the soldiers of Lossand and is the dwelling of the [[Lord General\|Lord General]].
-**Lonzare** - Lonzare is the city's [[Darksider\|Darksider]] quarter.
-## Politics
-For more information, see [[/wiki/Lossand#Politics]].
-Like the rest of Lossand, Kezare is ruled by the [[Taishin\|Taishin]] and is policed by the [[Trackt\|Trackts]]. Most of the Taishin live in Kezare.
+- **El Diem** - El [[Diem]] es el edificio que alberga a los [[Maestría de la arena\|maestros de la arena]] y también sirve de sede al [[Lossand\|Oficio]] cuyo nombre comparte. El edificio fue tallado en un único bloque de arenisca blanca.
 
-## Notable Residents
-For a list of all known residents see, see here.
-[[Kenton\|Kenton]]
-[[Heelis\|Heelis]]
-[[Delius\|Delius]]
-[[Ais\|Ais]]
+- **La Sala del Juicio** - La [[Sala del Juicio]] es la sede del Oficio cuyo nombre comparte. Las cámaras de reunión de los Taisha están dentro de la Sala del Juicio.[3]
 
+- **La Torre** - La [[Torre (Taldain)\|Torre]] es el cuartel general del Oficio cuyo nombre comparte. Alberga a los soldados de Lossand y es la morada del [[Lord general\|lord general]].
 
-https://coppermind.net/wiki/Kezare
+- **Lonzare** - Lonzare es el barrio [[Oscurense\|oscurense]] de la ciudad.[2]
+
+## Política
+
+Como el resto de Lossand, Kezare está gobernada por los [[Taishin]] y vigilada por los [[Trackt\|trackt]]. La mayoría de los Taishin viven en Kezare.[4]
+
+## Residentes destacados
+
+- [[Kenton]]
+
+- [[Heelis]]
+
+- [[Delius]]
+
+- [[Ais]]

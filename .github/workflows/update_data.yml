@@ -1,9 +1,9 @@
 name: Update Obsidian pages
 
-on: 
+# Manual only: since 2026-12-02 Coppermind answers GitHub runners with a
+# Cloudflare challenge, so the crawl runs locally through FlareSolverr.
+on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 0 * * *'
 
 jobs:
   build:

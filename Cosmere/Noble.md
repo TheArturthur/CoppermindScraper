@@ -1,65 +1,75 @@
-|**Noble**|
+---
+url: "https://es.coppermind.net/wiki/Noble"
+---
+|**Noble **||
 |-|-|
-|**Related to**|[[Final Empire\|Final Empire]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Imperio Final]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
-The **nobles** are a race of humans on [[Scadrial\|Scadrial]].
+Los **nobles** son una raza de humanos en [[Scadrial]].[1]
 
-## Contents
+## Origen y rasgos
 
-1 Origin and Traits. [[#Origin and Traits]] 
-2 Culture. [[#Culture]] 
+Cuando [[Rashek]] tenía el poder del [[Pozo de la Ascensión]], alteró la biología de todos los humanos para que fueran capaces de sobrevivir en un mundo de ceniza. Al mismo tiempo, también dividió a la población en dos grupos, los nobles y los [[Skaa\|skaa]], con rasgos fisiológicos diferentes. Como resultado, en los tiempos poco posteriores a la [[Ascensión del lord Legislador]], los nobles eran menos fértiles que los skaa, pero también eran generalmente más altos, más fuertes y más inteligentes. Sin embargo, estos cambios fueron leves y, en su mayoría, habían desaparecido como resultado del mestizaje en la época del [[Colapso]].[1] Después de su Ascensión, Rashek también dio perlas de [[Lerasium\|lerasium]] a los nobles originales, [2] por lo que sólo aquellos con un antepasado noble podían convertirse en [[Alomante\|alomantes]].[3]
 
-2. [[#Great Houses]] 
-2. [[#Keeps]] 
-2. [[#Balls]] 
-2. [[#Minor Noble Houses]] 
+Dado que los nueve alomantes originales ya eran reyes en el [[Scadrial clásico]],[2][4] parece que las personas que Rashek convirtió en nobles eran principalmente de alto nivel social incluso antes de su Ascensión.
 
+## Cultura
 
-3 Notes. [[#Notes]] 
+La vida de los nobles está plagada de secretos y conspiraciones. Casi todos los nobles se mueven por ganar dinero, poder o prestigio social.
 
+Todos los nobles están divididos entre diferentes Casas. Cada una tiene su propia agenda y trabaja para su propia prosperidad. Tienen enemigos de forma individual y aliados políticos. Generalmente, el liderazgo de una Casa se hereda.
 
-## Origin and Traits
-When [[Rashek\|Rashek]] held the power of the [[Well of Ascension\|Well of Ascension]], he altered the biology of all humans so that they would be able to survive in a world of ash. At the same time, he also divided the population into two groups—the nobles and the [[Skaa\|skaa]]—with different physiological traits. As a result, in the times shortly after the [[Ascension of the Lord Ruler\|Ascension of the Lord Ruler]], the nobles were less fertile than the skaa, but were also generally taller, stronger, and more intelligent. These changes were slight, however, and had mostly disappeared as a result of interbreeding by the time of the [[Collapse\|Collapse]]. Regardless, there are differences in the skin tones of the nobility. Pink and tan shades are most common in the [[Central Dominance\|Central Dominance]], while warm brown complexions are found in some Outer Dominances, and Eastern people more often have pale skin and blond hair. After his Ascension, Rashek also gave beads of [[Lerasium\|lerasium]] to the original nobles, which is why only those with a noble ancestor could become [[Allomancer\|Allomancers]].
-Since the nine original Allomancers were already kings in [[Classical Scadrial\|Classical Scadrial]], it appears that the people Rashek turned into nobles were primarily of high social status even before his Ascension.
+Cada Casa tiene diferentes niveles de poder, una jerarquía social. Utilizan a los [[Ministerio del Acero\|obligadores]] como medio para demostrar que son dignos de confianza, incluso para asuntos sin importancia, como una reunión con amigos.
 
-## Culture
-  A burning noble keep
-The life of the nobles is rife with secrecy and plotting. Almost all nobles are driven by gaining money, power, or social prestige.
-All nobles are divided among different Houses. Each house has its own agenda and works towards its own betterment. Each house individually has its own political enemies and allies. Generally, leadership of a house is inherited.
-Each house has different levels of power, a social hierarchy. They use [[Steel Ministry\|Obligators]] as a means to prove they are trustworthy, for even unimportant matters, such as a meeting with friends. Nobles from the [[Eastern Dominance\|Eastern Dominance]] wear white on formal occasions, as they consider the absence of ash to be the pinnacle of propriety. Nobles from this dominance speak to skaa as little as possible, distancing themselves from their ancestors who, in some cases, worked together with rebel skaa. To reduce the need for complex communication, nobles clap their hands together or pound the ground with their dueling canes in designated patterns, thus conveying common instructions. Due to this tradition, the nobles of this dominance considered it rude to clap in polite company. The nobility often regard skaa knickknacks, such as small [[Sunwraith\|sunwraith]] guardian effigies, with disdain and incredulity, but some find them charming. After the Catacendre, there are just over a hundred noble houses represented in the Elendel senate.
+### Grandes Casas
 
-### Great Houses
->“*Interspersed throughout the city were a dozen or so monolithic keeps. Intricate, with rows of spearlike spires or deep archways, these were the homes of the high nobility. In fact, they were the mark of a high noble family: Any family who could afford to build a keep and maintain a high-profile presence in Luthadel was considered to be a Great House.*”
-\--The Final Empire[9] 
+>“*Repartidas por toda la ciudad había una docena aproximada de fortalezas monolíticas. Intrincadas, con hileras de agujas como lanzas o profundas arcadas, constituían los hogares de la alta nobleza. De hecho, eran el sello de una familia de la alta nobleza: cualquier familia que pudiera permitirse construir una fortaleza y mantener una presencia llamativa en Luthadel era considerada una Gran Casa. *”
+>\- El Imperio Final[5]
 
-The Great Houses are the most prominent noble families in the Final Empire, notable for their ability to build a keep and maintain a high-profile presence in Luthadel.  This is made difficult by the Lord Ruler's keep tax. There is nothing more embarassing to the aristocracy than a Great House that is unable to maintain itself. Nobles from the Central Dominance who didn’t belong to a Great House either served them or sought to join their illustrious ranks. Most Great Houses had primary financial avenues, but all possessed diverse portfolios of assets and business dealings. Most Great Houses from the Northern Dominance treated the skaa they ruled with extreme cruelty.
-The Great Houses control imperial trade and enslave the greatest majority of the skaa. Country nobility resent the Great Houses for their control of the canal systems.
-The Great Houses get to buy a monthly stipend of atium, one of the main ways that the Lord Ruler controls them. Nearly all Mistborn are members of the Great Houses, or hail from lesser houses in [[Luthadel\|Luthadel]]. The Great Houses take Mistborn attacks very seriously, and have an unspoken agreement not to use Mistborn to assassinate each other. The Great Houses track Allomantic bloodlines carefully, prizing any opportunity to increase their house’s potential for Mistborn.
-A major house war between the Great Houses tends to happen every couple of centuries or so. House Wars are primarily political.  The last House War was devastating.
-When Vin starts infiltrating the nobility, the ten Great Houses, in order of power, are: [[House Venture\|House Venture]], [[House Hasting\|House Hasting]], [[House Elariel\|House Elariel]], [[House Tekiel\|House Tekiel]], [[House Lekal\|House Lekal]], [[House Erikeller\|House Erikeller]], [[House Erikell\|House Erikell]], [[House Haught\|House Haught]], [[House Urbain\|House Urbain]], and [[House Buvidas\|House Buvidas]]. Breeze describes the current high noblemen to be "a careful discriminating group." After the Catacendre, there are sixteen Great Houses in Elendel, together owning about a third of the city and most large businesses.
+Las Grandes Casas son las familias nobles más prominentes del Imperio Final, destacando por su capacidad para construir una Fortaleza y mantener una presencia de alto nivel en Luthadel.[5]  Esto se ve entorpecido por el impuesto a las fortalezas del lord Legislador.[6] No hay nada más vergonzoso para la aristocracia que una Gran Casa que no es capaz de mantenerse a sí misma.[7]
 
-### Keeps
-[[Keep Venture\|Keep Venture]]
-[[Keep Hasting\|Keep Hasting]]
-[[Keep Elariel\|Keep Elariel]]
-[[Keep Lekal\|Keep Lekal]]
-[[Keep Orielle\|Keep Orielle]]
-### Balls
-The inner-city nobility, particularly those in [[Luthadel\|Luthadel]], hold a nightly circuit of balls in their Keeps. [[Vin\|Vin]] attends a number of balls under the guise of [[Valette Renoux\|Valette Renoux]] in order to spy on the nobility and spread some rumor and intrigue.
-Her first ball is at [[Keep Venture\|Keep Venture]], where she meets [[Elend Venture\|Elend Venture]]. She also spots her father, Lord Prelan [[Tevidian Tekiel\|Tevidian Tekiel]].
-About a month later, [[Keep Elariel\|Keep Elariel]] holds a ball at which Valette danced for the first time.
+Las Grandes Casas controlan el comercio imperial y esclavizan a la mayor parte de los skaa.[8] La nobleza del país está resentida con las Grandes Casas por su control de los sistemas de canales.[9]
 
-### Minor Noble Houses
-Outside of the ten Great Houses, there are countless minor houses, some of which eventually became major players during the Collapse. 
+Las Grandes Casas consiguen comprar un estipendio mensual de atium, una de las principales formas en que el lord Legislador las controla.[10]  Casi todos los nacidos de la bruma son miembros de las Grandes Casas.[11] Estas se toman muy en serio los ataques de los nacidos de la bruma, y tienen un acuerdo tácito de no utilizarlos para asesinarse entre ellos.[8]
 
-[[House Cett\|House Cett]]
-[[House Aime\|House Aime]]
-[[House Conrad\|House Conrad]]
-[[House Geffenry\|House Geffenry]]
-[[House Teniert\|House Teniert]]
-[[House Izenry\|House Izenry]]
+Una gran guerra de casas entre las Grandes Casas suele ocurrir cada dos siglos aproximadamente.[8] Son principalmente políticas[6] y la última de ellas fue devastadora.[8]
 
+Cuando Vin comienza a infiltrarse en la nobleza, las diez Grandes Casas, por orden de poder, son: [[Casa Venture]], [[Casa Hasting]], [[Casa Elariel]], [[Casa Tekiel]], [[Casa Lekal]], [[Casa Erikeller]], [[Casa Erikell]], [[Casa Haught]], [[Casa Urbain]] y [[Casa Buvidas]].[12] Brisa describe a los actuales altos nobles como "un grupo cuidadosamente discriminatorio". [8]
 
-https://coppermind.net/wiki/Noble
+### Fortalezas
+
+- [[Mansión Venture]][13]
+
+- [[Torreón Hasting]][9]
+
+- [[Fortaleza Elariel]][14]
+
+- [[Fortaleza Lekal]][7]
+
+- [[Fortaleza Orielle]][15]
+
+### Bailes
+
+La nobleza del interior de la ciudad, especialmente la de [[Luthadel]], celebra un recorrido nocturno de bailes en sus Fortalezas. [[Vin]] asiste a varios bailes bajo la apariencia de [[Valette Renoux]] para espiar a la nobleza y difundir algunos rumores e intrigas.[8]
+
+Su primer baile es en [[Mansión Venture]], donde conoce a [[Elend Venture]].[16] También ve a su padre, el lord prelado [[Tevidian Tekiel]].[10]
+
+Aproximadamente un mes después, la [[Fortaleza Elariel]] celebra un baile en el que Valette bailó por primera vez.[14]
+
+### Casas nobles menores
+
+Aparte de las diez Grandes Casas, existen innumerables casas menores, algunas de las cuales se convirtieron con el tiempo en actores principales durante el Colapso.
+
+- [[Casa Cett]]
+
+- [[Casa Aime]]
+
+- [[Casa Conrad]]
+
+- [[Casa Geffenry]]
+
+- [[Casa Teniert]]
+
+- [[Casa Izenry]]

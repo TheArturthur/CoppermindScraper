@@ -1,145 +1,147 @@
-|**Wan ShaiLu**|
+---
+url: "https://es.coppermind.net/wiki/Wan_ShaiLu"
+aliases:
+  - "Luzdeluna"
+  - "Shai"
+  - "Shaizan"
+---
+|**Wan ShaiLu **||
 |-|-|
-||
-|**Abilities**|[[Forger\|Forger]], [[Worldhopper\|Worldhopper]]|
-|**Aliases**|Shaizan, Moonlight, Kim, Shay-I|
-|**Groups**|[[Ghostbloods\|Ghostbloods]]|
-|**Nationality**|[[MaiPon\|MaiPon]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Emperor's Soul\|The Emperor's Soul]]*|
+|![[attachments/200px-Shai_by_Shuravf.jpg]]||
+|**Capacidades **|[[Falsificador]]a, [[Saltamundos]]|
+|**Apodos **|Shaizan,[1] Luzdeluna, Kim,[2] Shei-ai[3]|
+|**Grupo **|[[Los Sangre Espectral]]🐱︎|
+|**Nacionalidad **|[[De MaiPon\|de MaiPon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El alma del emperador]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Lost Metal\|The Lost Metal]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Wan ShaiLu**, known as **Shai**, is a [[MaiPon\|MaiPon]] woman from [[Sel\|Sel]]. She has a reputation throughout the [[Rose Empire\|Rose Empire]] as being one of the best [[Forger\|Forgers]] alive. She was imprisoned in her homeland, but escapes after restoring [[Ashravan\|Ashravan's]] health. She becomes a [[Worldhopper\|worldhopper]] and leaves Sel, and is unable to return.
+**Wan ShaiLu**, conocida como **Shai**, es una mujer [[MaiPon]] de [[Sel]]. Tiene fama en todo el [[Imperio Rosa]] de ser una de las mejores [[Falsificación\|falsificadoras]] vivas.[4] Fue encarcelada en su tierra natal, pero escapa después de restaurar la salud de [[Ashravan]].[1] Se convierte en una [[Saltamundos\|saltamundos]] y abandona Sel, a donde es incapaz de regresar.[5]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+![[attachments/200px-TES_Shai.jpg|]] 
 
-1. [[#Elantrian]] 
+Shai es de baja estatura, como el resto de los MaiPon. Tiene el pelo negro, liso y largo.[6][7] Lleva gafas debido a su mala vista.[6] Se da a entender que tiene pliegues epicánticos y pómulos prominentes.[7] Tiene los brazos llenos de cortes superficiales producidos por el [[Sellado de sangre\|sellador de sangre]] [[Dedos de Hierba]], que necesita su sangre para mantenerla prisionera.[8] Su voz es más grave que la de una mujer, y utiliza la expresión «¡Noches!» como una palabrota.[7]
 
+Le encantan la emoción, el éxito y el prodigio de la falsificación. Sin embargo, a veces se siente tentada por una vida sencilla en la que no tenga que esconderse ni mentir.[9] Cita constantemente a su **Tío Won** y a su **Tía Sol**, aunque en realidad no existen. Son productos de su imaginación creados para una de sus Marcas de Esencia.[9] Cree que sus falsificaciones son obras de arte y se enfada cuando se la contradice al respecto.[10]
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+Adora al [[Dios Desconocido]].[6] Siente un profundo odio hacia [[Autonomía]] y, por extensión, hacia [[Bavadin]] debido a sus ideales y acciones. Este odio es tal que a veces puede nublar su juicio.[7]
 
-2. [[#Essence Marks]] 
-2. [[#Universal Stamps]] 
+### Elantrina
 
+Como elantrina, tiene una opinión muy elevada de sí misma y se ve como una divinidad digna de alabanzas y ofrendas. En esta forma, tiene la piel brillante de un elantrino y lleva el pelo recogido en un moño.[11]
 
-3 History. [[#History]] 
+## Atributos y habilidades
 
-3. [[#Infiltration of the Rose Palace]] 
-3. [[#The Emperor.27s Soul]] 
-3. [[#Resistance against Trell]] 
+Shai es una artista de gran talento,[4] pero generalmente utiliza su habilidad para hacer falsificaciones de cuadros. Lee muy bien a las personas y es una maestra de la manipulación.[12] Controla bien sus emociones. Es una gran conocedora de la historia del arte y comprende muy bien la [[Teoría Realmática]].[13]
 
+Shai es una de las mejores [[Falsificación\|faslificadoras]] que han existido, sobre todo en [[Falsificación\|forjado de almas]]. La [[Falsificación\|falsificación de la carne]] es una de las pocas ramas de la falsificación que no ha estudiado en profundidad, porque equivocarse al hacer una suele significar la muerte del sujeto.[6]
 
-4 Relationships. [[#Relationships]] 
+### Marcas de Esencia
 
-4. [[#Bavadin]] 
-4. [[#Kelsier]] 
-4. [[#Marasi]] 
-4. [[#Prasanva]] 
-4. [[#Gaotona]] 
-4. [[#Hoid]] 
-4. [[#Kaise]] 
+Durante su encarcelamiento en la [[Sede Imperial]], Shai tenía cinco [[Marca de Esencia\|Marcas de Esencia]] que tardó más de ocho años en crear.[9] Durante su estancia en Scadrial, ha creado al menos una más.[11]
 
+En las décadas o siglos transcurridos entre su huida del Imperio Rosa y su trabajo contra el Grupo junto a Marasi, adquirió mucha destreza en el uso de las Marcas de Esencia. Ahora es capaz de crear unas que duran mucho más que el día escaso[14][1] que duraban las antiguas, tanto que cree que podrían ser permanentes, incluso sin reaplicación periódica.[11][15][16] Por consiguiente, elude, por medios desconocidos, las limitaciones impuestas por la Identidad cambiante de los seres sensibles.[14] Éstas no son necesariamente permanentes, y podrían desaparecer algún día.[16]
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+![[attachments/250px-Shai_by_Connor_Chamberlain.jpg|]] 
 
+Shaizan
+Shaizan, traducido Shai del Puño,[9] es una guerrera extremadamente hábil que pasó los últimos quince años entre el pueblo [[Teullu]], que la adoptó y la formó en sus artes marciales. También le dieron el nombre de Shaizan. Acceder al entrenamiento de los Teullu fue muy difícil. Shaizan estuvo a punto de morir una docena de veces mientras entrenaba. Tiene un cuerpo delgado y duro, el pelo corto y una cicatriz que se extiende desde la nariz hasta la mejilla derecha. A diferencia de Shai, no necesita gafas. No sabe crear [[Sello de alma\|sellos de alma]] y no tiene inclinaciones eruditas. Tampoco tiene paciencia para las ocurrencias ni las burlas. Es una criatura instintiva y le encantan los retos. Shai tardó dos años en crear esta Marca de Esencia.[1]
 
-## Appearance and Personality
- 
-For more images, see [[Wan ShaiLu/Gallery\|/Gallery]].
-Shai is small of stature like the rest of the MaiPon people. She has black hair that lays straight and long. She wears spectacles because of her bad eyesight. She is implied to have epicanthic folds, and has prominent cheekbones. Her arms are layered with shallow cuts from the [[Bloodsealing\|Bloodsealer]] [[Weedfingers\|Weedfingers]], who needs her blood to keep her imprisoned. Her voice is on the deeper end for a woman, and she uses the expression "Nights!" as an expletive.
-She loves the thrill, the accomplishment and the wonder of Forgery. However, at times, she is tempted by a simple life where she doesn't have to hide or lie. She constantly quotes her **Uncle Won** and **Aunt Sol** although they don't really exist. They are figments of her imagination created for one of her Essence Marks. She believes her Forgeries are works of art and she gets angry when contradicted on that.
-She worships the [[Unknown God\|Unknown God]]. She holds a deep hatred for [[Autonomy\|Autonomy]], and by extension [[Bavadin\|Bavadin]], due to her ideals and actions. This hatred is enough that it can sometimes cloud her judgement.
+La Erudita
+Utilizando esta Marca de Esencia, puede hablar una docena de lenguas, desde [[Fen (idioma)\|Fen]] hasta [[Mulla'dil]] y también algunas de [[Opelon]]. Conoce decenas de culturas y cómo moverse en ellas. Conoce la ciencia, las matemáticas y muchas de las principales facciones políticas del mundo.[9]
 
-### Elantrian
-As an Elantrian, she has a very high opinion of herself, seeing herself as a divinity worthy of praise and offerings. In this form, she has the glowing skin of an Elantrian and wears her hair up in a bun.
+La Mendiga
+Con esta Marca de Esencia, conoce los caminos de las calles y sabe cómo sobrevivir en los bajos fondos de una ciudad. Es una cerrajera incomparable y tiene años de experiencia como contorsionista. Está demacrada, con pérdidas de pelo y la piel llena de cicatrices.[9] A Shai le resulta incómodo pensar como una mendiga.[17]
 
-## Attributes and Abilities
-Shai is a very talented artist, but generally uses her ability to make forgeries of paintings. She reads people very well and is a master manipulator. She has good control of her emotions. She is very knowledgeable in art history and has a very good understanding of [[Realmatic Theory\|Realmatic Theory]].
-Shai is one of the best [[Forgery\|Forgers]] ever to live, especially in [[/wiki/Forgery#Soul Forging]]. [[/wiki/Forgery#Resealing]] is one of the few branches of Forgery she hasn't studied in depth because getting a Flesh Forgery wrong usually means the subject dying.
+La Superviviente
+Esta Marca de Esencia le confiere agudas habilidades como leñadora y cazadora, así como muchas otras útiles para sobrevivir en la naturaleza.[9]
 
-### Essence Marks
-During her imprisonment in the [[Imperial Seat\|Imperial Seat]], Shai had five [[Essence Mark\|Essence Marks]], which took her over eight years to create. As of her time on Scadrial, she has created at least one more.
-In the decades to centuries between her escape from the Rose Empire, and her work against the Set alongside Marasi, she gained a lot of skill in her use of Essence Marks. She is now able to create Essence Marks that last far longer than the mere day that her old ones last for, enough so that she believes they could be potentially permanent, even without hemerine reapplication. Therefore bypassing, through unknown means, the limitations posed by the shifting Identity of sentient beings. These are not necessarily permanent, and might wear off some day.
+La Escapatoria
+Sabe cocinar, trabajar en el campo y coser. Visitó a un curandero y le dio un remedio, que en realidad es el sello del alma de esta Marca de Esencia, para una enfermedad. Cree que morirá si no se aplica el sello todas las mañanas. Su tía Sol y su tío Won le enviarán cartas, cientos de las cuales Shai ya ha escrito y entregará a un servicio de mensajería antes de utilizar el sello del alma. Le da miedo viajar, pues cree que un viaje para visitar a sus parientes es demasiado peligroso. A diferencia de las otras Marcas de Esencia de Shai, ésta no sabe que es una falsificadora. Es la salida de Shai hacia una vida más sencilla. La Marca reescribe sus años como falsificadora y elimina todo conocimiento de falsificación de su mente.[9] Más tarde, Shai promete añadir a Gaotona como «un abuelo bondadoso... al que respetaba mucho» a la Marca de la Esencia.[1]
 
- 
+Elantrina
+Esta Marca de Esencia cambia su pasado, de modo que sus padres se trasladaron a [[Arelon]] antes de que ella naciera, lo que la convierte en [[Elantrino\|elantrina]]. Se refiere a sí misma como Shai (pronunciado Shei-ai, como en aónico), bendita de la shei-oh (la [[Shaod]]). Considera peligrosa esta Marca de Esencia, ya que podría hacerse permanente.[11][3]
 
+### Sellos universales
 
+Shai lleva dos sellos de alma diseñados para funcionar en cualquier objeto durante un tiempo limitado. Uno crea una puerta y el otro repara objetos rotos.[18] Esto sigue estando limitado por la viabilidad de una falsificación, hasta cierto punto. Si una falsificación con un sello universal es completamente inviable, el sello no se fijaría correctamente.
 
+## Historia
 
+Shai empezó a interesarse por ser falsificadora cuando tenía ocho años.[9]
 
+[[Han ShuXen]], un viejo pintor que había sido tutor de Shai de niña, le pidió que destruyera su obra maestra *[[Lirio del estanque del manantial]]*. ShuXen odiaba al Imperio Rosa y no quería que su cuadro, que había pintado para una mujer a la que una vez amó, cayera en sus manos. Ayudó a Shai a crear una falsificación.[9]
 
+Shai consiguió destruir el cuadro original en el despacho de la árbitro [[Frava]], cerca de la [[Galería Imperial]], lo sustituyó por una falsificación y colocó otra de menor calidad en su habitación para ocultar el robo.[14] Con la ayuda del [[Bufón imperial\|bufón imperial]], también irrumpió en la Galería Imperial del [[Palacio Rosa]] haciéndose pasar por una noble para robar el [[Cetro Lunar]]. Sin embargo, el bufón la traicionó. Robó la copia del Cetro Lunar de Shai, la cambió por el original y escapó tras delatar a Shai ante los guardias de palacio. Shai fue capturada y sentenciada a ejecución pública por robo.[6]
 
+![[attachments/495px-TES_-_Shai_and_Gaotona_by_Johanna_Rupprecht.jpg|<<Gaotona\|Gaotona>> y Shai]] 
 
+### El alma del emperador
 
+Un día antes de su ejecución, el consejo de cinco árbitros le pide que falsifique un alma a cambio de su libertad. Al principio, Shai no cree que sea posible crear un sello de alma para el alma de toda una persona en los cien días que le dan, pero acepta su oferta con la esperanza de que le dé tiempo a escapar. La llevan ante el emperador [[Ashravan]] y le cuentan que recibió un virote de ballesta en la cabeza de unos asesinos enviados por la [[Facción Gloria]] y que, a pesar de que los cirujanos [[Resellar\|resellaron]] la herida, se encuentra en estado vegetativo. Le dicen que sustituya el alma del emperador utilizando la [[Falsificación\|falsificación]].[6]
 
+Le dan una habitación apenas mejor que una celda que, con el tiempo, transforma en la mejor habitación de todo el palacio gracias a la falsificación.[9] Recibe sus herramientas de falsificadora, excepto sus Marcas de Esencia. [[Gaotona]] se ofrece voluntario para ser su sujeto de pruebas con los sellos de alma que crea para el emperador Ashravan.[14] Los árbitros contratan a un [[Sellador de sangre\|sellador de sangre]] para asegurarse de su cooperación.[10] A medida que trabajan juntos, Gaotona y Shai se cogen cariño y con el tiempo se hacen amigos. Shai empieza a recopilar información sobre la personalidad y la memoria de Ashravan para utilizarla en el sello del alma.[8]
 
+Shai llegó a la conclusión de que los árbitros planeaban matarla, aunque cumpliera su acuerdo, un poco antes de que terminara el sello del alma y hacer que otro falsificador terminara su trabajo. Empezó a aderezar sus notas con subtextos sobre lo arduo de la tarea para disuadir al otro falsificador.[19] Todos los árbitros, excepto Gaotona, propusieron que creara una puerta trasera al alma del emperador que le permitiera ser controlado por los árbitros. Shai les siguió el juego, pero con el tiempo se abstuvo de hacerlo, incluso por sí misma.[20]
 
+A medida que pasaban los cien días, Shai sentía la tentación constante de escapar, pero la impulsaba el desafío de la tarea.[9] En el día noventa y siete, justo antes de terminar el sello del alma, pone en marcha su plan para superar al sellador de sangre. Al día siguiente, el capitán [[Zu (Sel)\|Zu]] intenta matarla, una maniobra que ella esperaba de los guardias y que consiguió eludir falsificando trampas en su habitación. Escapó y se dirigió a los aposentos de Ashravan, desesperada por ver si había conseguido falsificar un alma de la nada. Cuando lo consiguió, Gaotona le devolvió sus Marcas de Esencia y ella las utilizó para escapar del palacio.[1] Más tarde se descubrió que no había vuelto a forjar el alma de Ashravan exactamente como era, sino que había introducido pequeños cambios, empujándole por el camino de ser un gobernante mejor.[17]
 
+Tras escapar, Shai planea localizar al bufón imperial que la traicionó,[17] tarea que finalmente consigue.[7][21]
 
+### Resistencia contra Trell
 
+![[attachments/300px-Moonlight_by_Caio_Santos.png|Convirtiéndose en una elantrina]] 
+En algún momento tras su liberación del Imperio Rosa, se convirtió en miembro de los Sangre Espectral y trabajó en [[Scadrial]] para resistir la amenaza inminente de [[Trell (trellismo)\|Trell]], operando bajo el nombre en clave de Luzdeluna.[22]
 
+Seis años después de la primera interacción entre la Cuenca de Elendel y los scadrianos del sur, encontró a [[Marasi Colms]] en una serie de cavernas subterráneas, desbaratando una operación de contrabando del [[El Grupo\|Grupo]]. Le entregó en secreto una carta en la que le informaba de que los Sangre Espectral la observaban y estaban impresionados por sus logros.[23]
 
+Varios días después, se reunió con Marasi, actuando como su chófer en una operación encubierta sobre el contrabando del Grupo en [[Bilming]]. Presentándose como miembro de los Sangre Espectral con el nombre en clave de Luzdeluna, explicó a Marasi la naturaleza de Trell y [[Autonomía]].[7]
 
-### Universal Stamps
-Shai carries two soulstamps that are designed to work on any object for a limited time. One creates a doorway, and the other repairs broken objects. This is still limited by the feasibility of a Forgery, to a degree. If a Forgery with a Universal Stamp is completely infeasible, the stamp would not properly take.
+Shai ayudó a Marasi, [[Wax]] y [[Wayne]] en su investigación y persecución del Grupo hasta que fue descubierta por [[Telsin]], entonces Avatar de Autonomía.[24][25] Cuando el grupo se separó, Shai fue engañada por Marasi para que la llevara de vuelta al escondite de los Sangre Espectral en Bilming, algo que Marasi creía que podía haber sido su intención a pesar de todo.[22] Shai presentó a Marasi al pequeño grupo de Sangre Espectral scadrianos (incluido Kelsier mediante un seon), que creían que Shai había aceptado a Marasi como aprendiz.[26][27]
 
-## History
-  Shai attempts to recreate the soul of the Emperor Ashravan
-Shai first started inquiring about being a Forger when she was eight years old. As an apprentice, she received training in a variety of mundane forgeries such as art and writing; she also learned information useful in Forgery, such as how to identify different types of stone. Her first trainer in Forgery was [[Tao\|Tao]], who taught her the value of respecting people even as you manipulated their perceptions. She noted that apprentice Forgers spend much of their time learning about human nature before they are even allowed to touch soulstone. She also had other mentors, and she learned the finer mechanics of creating and applying soulstamps. Her training was performed "half in secret", as is typical in MaiPon.
-Over time, she created five different [[Essence Mark\|Essence Marks]]. Each of these marks took years to create and were essentially irreplaceable. For example, as part of the creation of one of the Essence Marks, Shai spent a year training with the insular [[Teullu\|Teullu]] people, a training so intense that she nearly died on many occasions.
+Investigando un poco, Shai, los Sangre Espectral y Marasi descubrieron una entrada a las [[Peregrino\|cavernas]] subterráneas del Grupo. Llevó consigo a AlmaDoble para infiltrarse en el complejo, y (a petición de Kelsier) tres grandes frascos de Dor purificado, que Shai contempló con asombro.[27]
 
-### Infiltration of the Rose Palace
-[[Han ShuXen\|Han ShuXen]], an old painter who had tutored Shai as a child, asked her to destroy his masterpiece *[[Lily of the Spring Pond\|Lily of the Spring Pond]]*. ShuXen hated the Rose Empire and didn't want his painting, which he had painted for a woman he once loved, in their hands. He helped Shai create a counterfeit.
-Shai managed to destroy the original painting in the Arbiter [[Frava\|Frava's]] office near the [[Imperial Gallery\|Imperial Gallery]], replacing it with a fake and planting another lower-quality counterfeit in her room in order to hide the theft. With the help of the [[Imperial Fool\|Imperial Fool]], she also broke into the [[Rose Palace\|Rose Palace's]] Imperial Gallery by impersonating a noblewoman to steal the [[Moon Scepter\|Moon Scepter]]. However, the Fool betrayed her. He stole Shai's copy of the Moon Scepter, swapped it for the original, then escaped after giving Shai up to the palace guards. Shai was captured and sentenced to public execution for theft.
+Se vio obligada a utilizar un sello para cambiar su pasado y convertirse en elantrina, cambiando también su personalidad y dotándola de las habilidades de un elantrino. Utilizó el [[AonDor]] para crear una ilusión de Marasi, lo que le permitió escapar.[11] Tras esto, desapareció y los Sangre Espectral organizaron una misión para buscarla.[15]
 
-  <<Gaotona\|Gaotona>> and Shai
-### The Emperor's Soul
-A day before her execution, she was asked by the council of five arbiters to Forge a soul in exchange for her freedom. Shai didn't think it was possible to create a soulstamp for an entire person's soul in the hundred days they gave her, but she accepted their offer in the hope that it would give her time to escape. She was taken before the Emperor [[Ashravan\|Ashravan]] and told that he took a crossbow bolt in the head from assassins sent by the [[Glory Faction\|Glory Faction]] and despite surgeons [[Resealing\|resealing]] the wound, he is in a vegetative state. She was told to replace the emperor's soul with a [[Forgery\|Forgery]].
-She was given a room barely better than a cell which, over time, she transformed into the finest room in the whole palace with Forgery. She received her Forgery tools except for her Essence Marks. [[Gaotona\|Gaotona]] volunteered to be her test subject for the soulstamps she created for Emperor Ashravan. The arbiters hired a [[Bloodsealer\|Bloodsealer]] to make sure of her cooperation. As they work edtogether, Gaotona and Shai grew fond of each other and eventually became friends. Shai started to collect information on Ashravan's personality and memory to use for the soulstamp.
-Shai concluded that the other arbiters were planning to kill her before the soulstamp was done and have another Forger finish her work. She started lacing her notes with subtext about the arduousness of the task to deter the other Forger, [[Nyen\|Nyen]]. All the arbiters except Gaotona proposed that she create a backdoor to the emperor's soul that would allow him to be controlled by the arbiters. Shai played along but eventually refrained from doing it, even for herself.
-As her hundred days passed, Shai was constantly tempted to escape but was driven by the challenge of the task. On day ninety-seven, just before she finished the soulstamp, she enacted her plan to get past the Bloodsealer. The next day, Captain [[Zu (Sel)\|Zu]] tried to kill her, a move she had expected from some of the guards and managed to evade by Forging traps into her room. She escaped and made her way to Ashravan's chambers, desperate to see if she had managed to Forge a soul from nothing. When it succeeded, Gaotona gave her back her Essence Marks and she used them to escape the palace. It later turned out that she didn't reForge Ashravan's soul exactly the way it was and made small changes, nudging him on the path to being a better ruler.
-After she escaped, Shai planned to track down the Imperial Fool who betrayed her. She eventually tracked him down, and they kept an eye on each other for a long time.
+## Relaciones
 
-### Resistance against Trell
-  Turning into an Elantrian
-At some point after her release from the Rose Empire, she became a member of the Ghostbloods and worked on [[Scadrial\|Scadrial]] in order to resist the oncoming threat of [[Trell (Trellism)\|Trell]], working under the codename of Moonlight.
-Six years after the first interaction between the Elendel Basin and the Southern Scadrians, she found [[Marasi Colms\|Marasi Colms]] in a series of underground caverns, crashing a [[Set\|Set]] smuggling operation. She secretly gave her a letter, informing her that the Ghostbloods were watching her and were impressed by her accomplishments.
-Several days later, she met with Marasi, acting as her driver for a sting operation on the Set smuggling operation in [[Bilming\|Bilming]]. Introducing herself as a member of the Ghostbloods using the code name Moonlight, she explained to Marasi the nature of Trell and [[Autonomy\|Autonomy]].
-Shai assisted Marasi, [[Wax\|Wax]], and [[Wayne\|Wayne]] in their investigation and pursuit of the Set until being discovered by [[Telsin\|Telsin]], then an avatar of Autonomy. When the group separated, Shai was tricked by Marasi into bringing her back to the Ghostblood hideout in Bilming, which Marasi believed may have been her intention regardless. Shai introduced Marasi to the small crew of Scadrian Ghostbloods—including to Kelsier, via Seon—who believed that Shai had taken on Marasi as her apprentice.
-With some research, Shai, the Ghostbloods, and Marasi discovered an entrance to the Set's underground [[Wayfarer\|caverns]]. She took TwinSoul with them to infiltrate the complex, and—at Kelsier's request—three large jars of purified Dor, which Shai looked upon with awe.
-She was forced to use a Stamp to change her past and turn herself into an Elantrian, also changing her personality and giving her the abilities of an Elantrian. She used [[AonDor\|AonDor]] in order to create an illusion of Marasi, letting her escape. Following this, she vanished and the Ghostbloods sent out a mission to look for her.
-
-## Relationships
 ### Bavadin
-She holds a deep hatred for Bavadin, fundamentally disagreeing with her ideals and actions. They have met before at an unknown point.
+
+Siente un profundo odio por Bavadin, ya que no está de acuerdo con sus ideales y acciones.[7] Se han encontrado antes en un punto desconocido.[24]
 
 ### Kelsier
-Kelsier is her mentor, and she holds a deep respect for him.
+
+Kelsier es su mentor, y le tiene un profundo respeto.*[expandir]*
 
 ### Marasi
-She has a great interest in Marasi, and was the one who brought her into the Ghostblood's fold.
+
+Tiene un gran interés por Marasi, y fue quien la introdujo en el redil de los Sangre Espectral.[7]
 
 ### Prasanva
-She works with Prasanva in Bilming. She is willing to try to help him get back to his homeworld, but he rejects her offer, stating that it is too dangerous.
+
+Trabaja con Prasanva en Bilming.[26] Está dispuesta a intentar ayudarle a volver a su mundo natal, pero él rechaza su oferta, afirmando que es demasiado peligroso.[18]*[expandir]*
 
 ### Gaotona
-Gaotona held a strong dislike for Shai, seeing her forgery as an abomination, and felt that she was wasting her immense talent. But over time, she managed to change his view on art, and make him grow a fondness for her, making him wish to save her from execution, even if he didn't feel as if he was on her side.
+
+Gaotona sentía una gran aversión por Shai, pues veía su falsificación como una abominación, y pensaba que desperdiciaba su inmenso talento.[14] Pero con el tiempo, consiguió cambiar su visión del arte y hacer que se encariñara con ella, logrando que deseara salvarla de la ejecución aunque no se sintiera de su parte.*[expandir]*
 
 ### Hoid
-She despises Hoid for deceiving her and running away with the Moon Scepter, replacing it with her forgery. After escaping from the Rose Empire, she began to hunt after him to enact her revenge, an act that she eventually succeeded at. Their current relationship is unclear, but she does wonder to herself if she was keeping watch over him, or he over her, but she knows that they are in reality just keeping watch over the same third parties.
+
+Desprecia a Hoid por engañarla y huir con el Cetro Lunar, sustituyéndolo por su falsificación.[6] Tras escapar del Imperio Rosa, empezó a perseguirle para vengarse, acto que consiguió con el tiempo.[7][21] Su relación actual no está clara, pero se pregunta si ella le vigilaba a él o él a ella; sabe que en realidad sólo vigilan a los mismos terceros.[7]
 
 ### Kaise
-She works with Kaise in Bilming.
 
-## Trivia
-In one of *[[The Emperor's Soul\|The Emperor's Soul]]* deleted scenes, [[Hoid\|Hoid]] visits her in prison and discusses the [[Moon Scepter\|thing]] she stole and how he stole it first.
-She will probably have a role, or at least a cameo, in future *Elantris* books.
-If she had joined the [[Knights Radiant\|Knights Radiant]], she would most likely have been in the [[Order of Edgedancers\|Order of Edgedancers]].
+Trabaja con Kaise en Bilming.[26]*[expandir]*
 
+## Curiosidades
 
-https://coppermind.net/wiki/Wan_ShaiLu
+- En una de las escenas eliminadas de *[[El alma del emperador]]*, [[Hoid]] la visita en prisión y habla de la [[Cetro Lunar\|cosa]] que ella robó y de cómo él lo robó primero.[28]
+
+- Probablemente tendrá un papel, o al menos un cameo, en futuros libros de *Elantris*.[29]
+
+- Si se hubiera unido a los [[Caballeros Radiantes]], lo más probable es que hubiera pertenecido a la [[Orden de los Danzantes del Filo]].[30]

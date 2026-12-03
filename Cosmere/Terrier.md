@@ -1,18 +1,16 @@
-|**Terrier**|
+---
+url: "https://es.coppermind.net/wiki/Terrier"
+---
+|**Terrier **||
 |-|-|
-|**Profession**|DDF pilots|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Piloto de la FDD|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Escuadrón]]*|
 
->“*What in the North Star’s light is happening here?*”
-\-Terrier to Spensa[1]
+>“*Por la luz de la Estrella Polar, ¿qué está pasando aquí? *”
+>\- Terrier a Spensa[1]
 
+Identificador **Terrier** es el líder del [[Escuadrón Contracorriente]]. Hay otros cinco miembros en su escuadrón.[1] Jura por la Estrella Polar.[1]
 
-Callsign **Terrier** is the flight leader of [[Riptide Flight\|Riptide Flight]]. There are five other members in his flight. He swears by the North Star.
-He participated in the battle to defend [[Alta\|Alta]] base. On [[Spensa\|Spensa's]] command, Terrier and his flight engaging with the black [[Varvax\|Krell]] fighter ships that defended the [[Lifebuster\|lifebuster]]. [[Arturo Mendez\|Arturo]] and [[Nedd Strong\|Nedd]] fought alongside Riptide flight during this fight. He ordered the [[DDF\|DDF]] ships away from the Krell bomber when the lifebuster was dropped.
-
-
-
-
-https://coppermind.net/wiki/Terrier
+Participó en la batalla para defender la [[Base Alta]]. A las órdenes de [[Spensa]], Terrier y su escuadrón se enfrentaron a las naves de combate negras [[Varvax\|krell]] que defendían la [[Aniquiladora\|aniquiladora]]. [[Arturo Méndez\|Arturo]] y [[Nedd Strong\|Nedd]] lucharon junto al Escuadrón Contracorriente durante este combate. Ordenó a las naves [[FDD]] alejarse del bombardero krell cuando se lanzó la aniquiladora.[1]

@@ -1,14 +1,14 @@
-|**Aya**|
+---
+url: "https://es.coppermind.net/wiki/Aya"
+---
+|**Aya **||
 |-|-|
-|**Species**|[[Kitsen\|Kitsen]]|
-|**Homeworld**|[[Evershore (planet)\|Evershore]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Starsight\|Starsight]]*|
+|**Especie **|[[Kitsen]]|
+|**Mundo natal **|[[Orilla Perpetua(planeta)\|Orilla Perpetua]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Estelar]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Evershore (novella)\|Evershore]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Perpetua]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Aya** is a [[Kitsen\|kitsen]] gunner on the [[Gaualako-An\|Gaualako-An]], the flagship of Captain [[Hesho\|Hesho]]. On the day [[Spensa Nightshade\|Spensa Nightshade]] sneaks her surveillance drone into the engineering room of the *[[Weights and Measures\|Weights and Measures]]*, she tells a story about the time she caught a glimpse of the [[Ved (Skyward)\|high minister]] of the [[Superiority\|Superiority]] at [[Starsight (station)\|Starsight]] and is interrupted when Spensa's drone trips an alarm.
-
-
-
-https://coppermind.net/wiki/Aya
+**Aya** es una artillera [[Kitsen\|kitsen]] en el [[Gaualako-An]], el buque insignia del capitán [[Hesho]]. El día que [[Spensa Nightshade]] cuela su dron de vigilancia en la sala de ingeniería de [[Pesos y Medidas]], cuenta una historia sobre la vez que vislumbró a la [[Ved (Escuadrón)\|Alta Ministra]] de la [[Supremacía]] en [[Visión Estelar]] y es interrumpida cuando el dron hace saltar una alarma.[1]

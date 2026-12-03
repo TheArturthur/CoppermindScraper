@@ -1,14 +1,16 @@
-|**HaiKo**|
+---
+url: "https://es.coppermind.net/wiki/HaiKo"
+---
+|**HaiKo **||
 |-|-|
-|**Nation**|[[JinDo\|JinDo]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[JinDo]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**HaiKo** is a city in [[JinDo\|JinDo]] on [[Sel\|Sel]]. It is located in the northeast corner of JinDo, situated on a river and at the foot of a mountain range. It is on the eastern border with [[Fjorden\|Fjorden]] and near the northern border with [[Duladel\|Duladel]]. It is the only city marked on known maps of JinDo.
-The city has a namesake dish cooked using lots of grease, as is common for JinDo food. [[Kiin\|Kiin]] learned how to make the dish from a traveling merchant. Kiin's version contains shrimp, and [[Lukel\|Lukel]] and [[Sarene\|Sarene]] find it delicious.
+**HaiKo** es una ciudad de [[JinDo]] en [[Sel]]. Se encuentra en el extremo noreste de JinDo, situada a orillas de un río y al pie de una cordillera. Está en la frontera este con [[Fjorden]] y cerca de la frontera norte con [[Duladel]].[1] Es la única ciudad señalada en los mapas conocidos de JinDo.
 
-## Trivia
-In early editions of *[[Elantris (book)\|Elantris]]*, a map of Arelon was published depicting HaiKo in the south of JinDo. However, new maps were added in the tenth anniversary edition that superseded the original maps.
+La ciudad tiene un plato homónimo cocinado con mucha grasa, como es habitual en la comida de JinDo.[2] [[Kiin]] aprendió a preparar el plato de un mercader viajero.[2] La versión de Kiin contiene gambas, y [[Lukel]] y [[Sarene]] lo encuentran delicioso.[2]
 
+## Curiosidades
 
-https://coppermind.net/wiki/HaiKo
+- En las primeras ediciones de *[[Elantris (libro)\|Elantris]]*, se publicó un mapa de Arelon en el que aparecía HaiKo en el sur de JinDo.[3] Sin embargo, en la edición del décimo aniversario se añadieron nuevos mapas que sustituyeron a los originales.

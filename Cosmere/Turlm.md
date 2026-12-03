@@ -1,31 +1,25 @@
-|**Turlm**|
+---
+url: "https://es.coppermind.net/wiki/Turlm"
+---
+|**Turlm **||
 |-|-|
-|**Profession**|Sailor|
-|**Residence**|[[Thaylen City\|Thaylen City]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\|Dawnshard]]*|
+|**Oficio **|Marinero|
+|**Residencia **|[[Ciudad Thaylen]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Esquirla del Amanecer (novella)\|Esquirla del Amanecer]]*|
 
-**Turlm** is a [[Thaylen\|Thaylen]] sailor and a member of the crew of the *[[Wandersail (1174 ship)\|Wandersail]]*.
+**Turlm** es un marinero [[Thayleño\|thayleño]] y miembro de la tripulación del *[[Vela Errante (barco año 1174)\|Vela Errante]]*.[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Turlm tiene una personalidad amable y siempre comparte su bebida. [[Lopen]] lo considera un amigo, a pesar de su tendencia a comer con la boca abierta.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Turlm has a genial personality and always shares his booze. [[Lopen\|Lopen]] considers him a friend, despite his tendency to eat with his mouth open.
+Es originario de [[Ciudad Thaylen]], donde tiene seis hijas. Es un marinero competente.[1]
 
-## Attributes and Abilities
-He hails from [[Thaylen City\|Thaylen City]], and is a father to six daughters there. He is a competent sailor.
+## Historia
 
-## History
-Turlm was a member of the [[Expedition to Akinah\|expedition to Akinah]]. As the *Wandersail* neared Akinah and breached the [[/wiki/Akinah#Protection Storm]], he was swept overboard by an unexpected wave that washed over the deck. He was quickly saved by Lopen and [[Rua\|Rua]], and was amazed and very grateful. [[Fimkn\|Fimkn]] then sent him belowdecks for the remainder of the passage through the storm.
-
-
-
-https://coppermind.net/wiki/Turlm
+Turlm fue miembro de la [[Expedición a Akinah\|expedición a Akinah]]. Cuando el *Vela Errante* se acercó a Akinah y atravesó la [[Akinah\|tormenta que rodea la isla]], fue arrastrado por la borda por una ola inesperada que barrió la cubierta. Fue salvado rápidamente por Lopen y [[Rua]], y quedó asombrado y muy agradecido. [[Fimkn]] lo envió bajo cubierta durante el resto de la travesía a través de la tormenta.[1]

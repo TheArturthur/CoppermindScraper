@@ -1,92 +1,70 @@
-|**Rira**|
+---
+url: "https://es.coppermind.net/wiki/Rira_(país)"
+aliases:
+  - "De Rira"
+  - "Rira (country)"
+---
+|**Rira **||
 |-|-|
-||
-|**Mundo**|[[Roshar\|Roshar]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Rira_locator.png]]||
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-This article is about a nation on Roshar. Para the slumlord of Hallandren, ver .
-**Rira** is a kingdom in northwestern [[Roshar\|Roshar]], bordering [[Iri\|Iri]] and [[Babatharnam\|Babatharnam]]. Formerly a part of the [[Silver Kingdoms\|Silver Kingdom]] of Iri, the people of Rira have a distinct appearance, with blond hair and light skin. Their culture is also unique, and incorporates certain aspects of both Iriali and [[Vorin\|Vorin]] tradition.
+**Rira** es un reino del noroeste de [[Roshar]], fronterizo con [[Iri]] y [[Babazarnam]].[1] Los habitantes de Rira, que antiguamente formaban parte del [[Reino Plateado]] de Iri, tienen un aspecto inconfundible, con el pelo rubio y la piel clara.[2] Su cultura también es única e incorpora ciertos aspectos tanto de la tradición Iriali como de la [[Vorin\|vorin]].[3]
 
-## Sumario
+## Geografía y ecología
 
-1 Geography and Ecology. [[#Geography and Ecology]] 
+Rira se encuentra en el noroeste de Roshar, una zona cálida del continente.[4] Rira limita principalmente con [[Babazarnam]] al sur; también tiene una frontera muy pequeña con las [[Montañas Brumosas]]. Al oeste, un gran lago separa Rira de Iri, con fronteras terrestres al norte y al sur del lago. La parte noreste de Rira es montañosa y está rodeada por el [[Mar Reshi\|mar Reshi]].[1]
 
-1. [[#Notable Locations]] 
+### Lugares destacados
 
+Rira contiene una zona conocida como los «bosques hundidos».[3] También controla la isla que contiene la ciudad de [[Kurth]].[1] [[Rianal]], lugar de nacimiento de [[Drehy]], está al oeste;[5] basándonos en el pelo rubio de Drehy, puede que se encuentre en Rira, pero no aparece en los mapas disponibles.
 
-2 History. [[#History]] 
-3 Politics. [[#Politics]] 
-4 Culture. [[#Culture]] 
+## Historia
 
-4. [[#Peoples]] 
-4. [[#Religion]] 
-4. [[#Language]] 
+En la época de los [[Reinos Plateados]], casi todo el territorio de Rira formaba parte de [[Iri]], y los extremos meridionales forman parte de [[Sela Tales]]. En algún momento, los riranos que ocupaban la parte oriental de Iri formaron su propia nación. Rira también tomó el control de una pequeña isla cercana a su costa que contenía la ciudad de Kurth, anteriormente en poder del Reino Plateado de [[Rishir]].En algún momento se expandieron desde el territorio de Iri de las Época Heráldica, para tomar tierras que antes formaban parte del noroeste de Sela Tales.[6][1]
 
+Iri siguió reclamando a Rira como estado vasallo, pero esta reclamación fue rebatida y Rira fue reconocida como reino soberano por otras naciones.[7]
 
-5 Notes. [[#Notes]] 
+>“*Moldeadores de almas. No los tenemos en Rira ni en Iri. Fascinante, fascinante... Y cuántas esquirlas hay aquí. Es posible que la mitad de hojas y armaduras del mundo entero, todas ellas en los reinos vorin. Los mismísimos Heraldos os favorecen.*”
+>\- Toh[8]
 
+A finales de la [[Era de la Soledad]], Rira no era una potencia militar y no poseía [[Moldear almas\|moldeadores de almas]].[7][8] Tenía al menos un conjunto de [[Armadura esquirlada\|armadura esquirlada]], que pertenecía a una adolescente llamada [[Evi]].[9] Evi y su hermano [[Toh]] "robaron" la armadura esquirlada sacándola de Rira; utilizaron la misma como moneda de cambio para conseguir asilo en [[Alezkar]] y convencer a [[Dalinar Kholin]] de que se casase con Evi.[8][10] Los demás riranos se enfurecieron por la apropiación de la armadura y los exiliaron.[3] Toh estaba muy preocupado por las represalias; él y Evi buscaron intencionadamente a los alezi en busca de protección a través de su poderío militar.[8][9]
 
-## Geography and Ecology
-Rira is located in northwest Roshar, a warm area of the continent. Rira primarily borders [[Babatharnam\|Babatharnam]] to the south; it also has a very small border with the [[Misted Mountains\|Misted Mountains]]. To the west, a large lake separates Rira from Iri, with land borders to the north and south of the lake. The northeastern portion of Rira is mountainous and surrounded by the [[Reshi Sea\|Reshi Sea]].
+Durante la [[Verdadera Desolación]], el gobierno de Rira no respondió a las propuestas de Dalinar de formar una alianza para luchar contra los [[Portadores del Vacío]].[11] La monarquía de Iri afirmaba hablar en nombre de Rira; consideraban a Dalinar un ladrón debido a la historia de la armadura esquirlada de Evi, a pesar de que los iriali podrían no haber tenido una reclamación válida sobre esta. De hecho, Dalinar se planteó dar a los iriali la armadura, que ahora lleva [[Adolin]], si eso les atraía a su bando, pero las conversaciones se interrumpieron rápidamente.[7][11]
 
-### Notable Locations
-Rira contains an area known as the "sunken forests". It also controls the island that contains the city of [[Kurth\|Kurth]]. [[Rianal\|Rianal]], [[Drehy\|Drehy]]'s birthplace, is in the west; based on Drehy's blond hair, it may be located in Rira, but it does not appear on available maps.
+A medida que avanzaba la guerra, los iriali invadieron Rira y reclamaron su territorio.[12] Rira se incorporó entonces a la zona de influencia de [[Odium]] en el noroeste de Roshar y sus ejércitos lucharon contra la coalición de Dalinar.[13][14]
 
-## History
-In the [[Silver Kingdoms\|Silver Kingdoms]] era, almost all of Rira's territory was a part of [[Iri\|Iri]]. At some point, the Riran people that occupied the eastern portion of Iri formed their own nation. Rira also took control of a small island near its coast that contained the city of Kurth, previously held by the Silver Kingdom of [[Rishir\|Rishir]].
-Iri continued to claim Rira as a vassal state, but this claim was disputed, and Rira was recognized as a sovereign kingdom by other nations.
+## Política
 
->“*Soulcasters. We have not these things in Rira or Iri. Fascinating, fascinating ... And so many Shards here. Perhaps half the world's wealth of Blades and Plates, all contained in Vorin kingdoms. The Heralds themselves favor you.*”
-\-Toh[8]
+Se habla de Rira como de un «reino»,[7] lo que implica que tiene algún tipo de monarquía, pero se desconoce la estructura de su gobierno. Aunque la reivindicación de Iri sobre Rira como estado vasallo es discutida, se cree que Iri ejerce una influencia significativa sobre Rira, al menos desde el punto de vista diplomático.[15][7] Como Rira e Iri carecen de moldeadores de almas y esquirlas, no se las considera una amenaza en el este.[8]
 
-By the end of the [[Era of Solitude\|Era of Solitude]], Rira was not a military power and it did not possess [[Soulcasting\|Soulcasters]]. It did have at least one set of [[Shardplate\|Shardplate]], which belonged to a teenager named [[Evi\|Evi]]. Evi and her brother [[Toh\|Toh]] "stole" the Shardplate by taking it out of Rira; they used the Plate as a bargaining chip to gain asylum in [[Alethkar\|Alethkar]] and convince [[Dalinar Kholin\|Dalinar Kholin]] to marry Evi. The other Rirans were enraged that the Plate had been taken, and exiled Toh and Evi. Toh was very worried about retribution; he and Evi intentionally sought out the Alethi seeking protection through their military might.
-During the [[True Desolation\|True Desolation]], the Riran government did not respond to Dalinar's overtures to form an alliance to fight the [[Voidbringer\|Voidbringers]]. The monarchy of Iri claimed to speak for Rira; they considered Dalinar a thief due to the history of Evi's Shardplate, despite the fact that the Iriali may not have had a valid claim to the Plate. Dalinar actually considered giving the Iriali the Plate, now worn by [[Adolin\|Adolin]], if it would bring them to his side, but the talks quickly broke off.
-As the war progressed, the Iriali invaded Rira and reclaimed its territory. Rira was then incorporated into [[Odium\|Odium]]'s stronghold in northwestern Roshar, and their armies fought against Dalinar's coalition.
+Rira se convierte en un lugar estratégicamente importante durante la [[Verdadera Desolación]] debido a la [[Puerta Jurada]] situada en Kurth. Debido a que Rira se encuentra en lo más profundo del territorio controlado por Odium, la coalición de Dalinar no ha intentado capturar esta ciudad.[16][14]
 
-## Politics
-Rira is referred to as a "kingdom", implying that it has a monarchy of some kind, but the structure of their government is not known. Even though Iri's claim on Rira as a vassal state is disputed, Iri is thought to have significant sway over Rira, at least from a diplomatic standpoint. Because Rira and Iri lack Soulcasters and Shards, they are not thought of as a threat in the east.
-Rira becomes a strategically significant location during the [[True Desolation\|True Desolation]] because of the [[Oathgate\|Oathgate]] located in Kurth. Because Rira is deep in the territory controlled by Odium, Dalinar's coalition has not made an attempt to capture Kurth.
+## Cultura
 
-## Culture
-### Peoples
->“*[Zu] had bronze skin that seemed metallic to Adolin, and her hair wasn't like his own blond—it was too golden. Though his mother had been from Rira, near Iri, the two peoples were distinct.*”
-\-Adolin's thoughts on Zu's appearance[17]
+### Gentes
 
+>“*[Zu] tenía una piel broncínea que a Adolin le dio una impresión metálica, y su pelo rubio no era como el del propio Adolin, sino muy dorado. Aunque la madre de Adolin procedía de Rira, cerca de Iri, eran dos pueblos distintos. *”
+>\- Pensamientos de Adolin sobre la apariencia de Zu[17]
 
-Riran people superficially share some physical traits with the Iriali. They are tall, and have light skin and blond hair. However, Rirans do not have the Iriali trait of a metallic tinge to their skin and hair. Rirans have a mixed ancestry and there are genetic differences between the two peoples. Adolin and [[Renarin\|Renarin]], who are half Riran, have different amounts of blond hair mixed in with the black hair from their Alethi father.
-[[Ialai Sadeas\|Ialai Sadeas]] claimed that Rirans and Iriali wear very little clothing, similar to the [[Reshi\|Reshi]], although she may have been exaggerating in order to tempt Dalinar. Evi does wear a "filmy" dress when she first meets the Alethi, and is not used to covering her [[Safehand\|safehand]]. Their attitude towards sex and affection is less conservative than the Vorin nations of the east; some Alethi blame Adolin's flirtatious nature on his Riran heritage.
+Los habitantes de Rira comparten superficialmente algunos rasgos físicos con los iriali. Son altos, de piel clara y pelo rubio.[8][18][2] Sin embargo, los riranos no tienen el rasgo irali de un tinte metálico en la piel y el pelo.[17] Los riranos tienen una ascendencia mixta,[19] probablemente con los iriali, aunque existen diferencias genéticas entre ambos pueblos.[2][17] Adolin y [[Renarin]], que son mitad riranos, tienen diferentes cantidades de pelo rubio mezclado con el pelo negro de su padre alezi.[20][21]
 
-### Religion
-Rira seems to be ideologically and religiously distinct from both the Iriali and the [[Vorin\|Vorin]] nations to the east. Some Rirans have a belief system that incorporates parts of each of these religions, while others feel that neither doctrine applies to their people.
-Evi believes in the Iri concept of the  but also seems to worship the [[Herald\|Heralds]]. However, she uses unique names for the Heralds such as [[Yaysi\|Yaysi]] and [[Kellai\|Kellai]], and she does not pray to the . She burns [[Glyphward\|glyphwards]], but she is careful to use fragrant paper that also serves as incense. She also refers to an unknown entity named [[Shishi (Roshar)\|Shishi]].
-Rirans have superstitions surrounding bad memories being stored in their skin, requiring one to rub them off with a stone once a month.
+[[Ialai Sadeas]] afirmaba que los riranos y los irali llevaban muy poca ropa, similar a la de los [[Reshi]], aunque puede que estuviera exagerando para tentar a Dalinar. Evi lleva un vestido «vaporoso» cuando conoce a los alezi, y no acostumbra a cubrirse la [[Mano segura\|mano segura]].[8] Su actitud hacia el sexo y el afecto es menos conservadora que la de las naciones vorin del este; algunos alezi achacan la naturaleza coqueta de Adolin a su herencia rirana.[22]
 
-### Language
->“*Viim cachi eko!*”
-\-Evi Kholin[3]
+### Religión
 
+Rira parece ser ideológica y religiosamente distinta de las naciones irali y [[Vorin\|vorin]] del este. Algunos riranos tienen un sistema de creencias que incorpora partes de cada una de estas religiones, mientras que otros consideran que ninguna de las dos doctrinas se aplica a su pueblo.[9][3]
 
-Rira has its own language that is linguistically related to the Iri and Reshi languages. The "Re" in Renarin's name comes from the Riran language, although it has no specific meaning.
-Toh and Evi speak Alethi with a thick accent, lengthening their "oh" and "ah" sounds. Riran idioms do not translate well into Alethi.
+Evi cree en el concepto de Iri del Uno, pero también parece adorar a los [[Heraldo\|Heraldos]].[23]La fe rirana se refiere a los Heraldos [[Jezrien]] y [[Kalak]] como [[Yaysi]] y [[Kellai]], y no reza al [[Todopoderoso]]. Quema [[Glifoguarda\|glifoguardas]], pero tiene cuidado de utilizar papel perfumado que también sirve de incienso.[9][24] También menciona a una entidad desconocida llamada [[Shishi (Roshar)\|Shishi]].[23]
 
-## Notes
+Los riranos tienen supersticiones en torno a los malos recuerdos que se almacenan en su piel y que obligan a frotarlos con una piedra una vez al mes.[24]
 
-> [!info] ¡Esta página está completa!Esta página contiene todo el conocimiento que tenemos sobre este tema en este momento.
-Big Smooth (talk) 16:26, 25 June 2021 (UTC)
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
+### Idioma
 
+>“*Viim cachi eko! *”
+>\- Evi Kholin[3]
 
+Rira tiene su propia lengua, emparentada lingüísticamente con las lenguas iri y reshi.[25] El "Re" del nombre de Renarin procede de la lengua rirana, aunque no tiene un significado concreto.[26]
 
-https://es.coppermind.net/wiki/Rira_(pa%C3%ADs)
+Toh y Evi hablan alezi con un marcado acento, alargando los sonidos "oh" y "ah".[8] Las frases hechas del rirano no se traducen bien al alezi.[23]

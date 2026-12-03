@@ -1,70 +1,65 @@
-|**Kmakl**|
+---
+url: "https://es.coppermind.net/wiki/Kmakl"
+---
+|**Kmakl **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Fen Rnamdi\|Fen Rnamdi]]|
-|**Children**|[[Kdralk\|Kdralk]]|
-|**Titles**|Prince consort of [[Thaylenah\|Thaylenah]], Admiral of the Thaylen navy|
-|**Religion**|[[Vorin\|Vorinism]], [[Passions\|Passions]]|
-|**Residence**|[[Thaylen City\|Thaylen City]]|
-|**Ethnicity**|[[Thaylen\|Thaylen]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Familia **||
+|**Cónyuge **|[[Fen Rnamdi]]|
+|**Hijos **|[[Kdralk]]|
+|**Títulos **|Príncipe consorte de [[Thaylenah]], almirante de la marina thayleña|
+|**Religión **|[[Vorin\|Vorinismo]], las [[Pasiones]]|
+|**Residencia **|[[Ciudad Thaylen]]|
+|**Etnia **|[[De Thaylenah\|de Thaylenah]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Kmakl** is Queen [[Fen\|Fen's]] husband and the prince consort of [[Thaylenah\|Thaylenah]] on [[Roshar\|Roshar]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Kmakl** es el marido de la reina [[Fen]] y el principe consorte de [[Thaylenah]] en [[Roshar]].[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+## Apariencia y Personalidad
 
-2. [[#Battle of Thaylen Field.2C 1174]] 
-2. [[#True Desolation]] 
+>“*Por Kalak, las tormentas y las Pasiones. ¿Qué es eso? *”
+>\- Kmakl, viendo la niebla roja de Nergaoul[2]
 
+Está envejecido y tiene unos bigotes caídos que hacen juego con sus largas cejas thayleñas.[1] Lleva chaleco y gorra.[1] Se le describe como «un hombre de la armada»,[3] y tiene el rango de almirante en la marina thayleña.[3] No es [[Portador de esquirlada\|portador de esquirlada]] y no lleva espada. Dalinar señala que esto sería inusual para alguien del rango de Kmakl en [[Alezkar]].[4]
 
-3 Relationships. [[#Relationships]] 
+Se encuentra entre los estrategas navales más habilidosos de la [[Coalición de monarcas\|coalición de monarcas]].[5] Es inteligente, optimista y valiente, y parece estar en forma físicamente para su edad.[6][2] Respeta la tradición y las políticas establecidas, pero está dispuesto a aceptar la inovación.[3][7] Es un hombre amigable, aunque de broma se refiere a sí mismo como un «viejo marinero gruñón».[3]
 
-3. [[#Queen Fen]] 
-3. [[#Dalinar and Navani Kholin]] 
+Como muchos thayleños, Kmakl parece tener afinidad tanto con el [[Vorin\|vorinismo]] como con las [[Pasiones]].[2]
 
+## Historia
 
-4 Notes. [[#Notes]] 
+Kmakl estaba presente cuando [[Dalinar Kholin]] llegó a [[Ciudad Thaylen]] para evaluar los daños causados por la [[Tormenta eterna\|tormenta eterna]].[4] Fue atendido por varios escribas y les ordenó que anotaran partes importantes de la conversación de Fen con Dalinar para el registro oficial.[4]
 
+Él y Fen asistieron a una reunión de la coalición de monarcas de Dalinar en [[Urithiru]], y Kmakl pareció satisfecho con la sugerencia de [[Navani]] de que los thayleños supervisaran el comercio y los suministros.[8]
 
-## Appearance and Personality
->“*By Kelek, storms, and Passions alike, what is that?*”
-\-Kmakl, seeing the red mist of Nergaoul[2]
+### Batalla de la Explanada Thayleña, 1174
 
+Mientras se desarrollaba la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], Kmakl, Fen y Navani Kholin inspeccionaban el campo de batalla desde las murallas de la ciudad.[6] Kmakl creía que la coalición podría defender con éxito la ciudad hasta que un [[Tronador\|tronador]] apareció en las cercanías, sacudiendo el suelo y dañando gravemente la muralla.[6] Kmakl sufrió un corte en el cuero cabelludo, pero él y Fen pudieron escapar por una escalera hasta un pequeño puesto de guardia.[9] Aun así, fueron apresados por soldados de la [[Principado Sadeas\|casa Sadeas]] bajo la influencia de [[Nergaoul\|la Emoción]].[10] Fueron atados y amordazados[10] y los soldados se dispusieron a matar a Kmakl, ya que [[Amaram]] sólo se preocuparía por las reinas.[2] Kmakl intentó afrontar su muerte con dignidad, pero los soldados continuaron zarandeándolo hasta que Navani pudo incapacitarlos con su [[Dolorial\|dolorial]].[2]
 
-He is aging, and has drooping mustaches that match his long Thaylen eyebrows. He wears a vest and a cap. He is described as "a navy man", and holds the rank of Admiral in the Thaylen navy. He is not a [[Shardbearer\|Shardbearer]] and does not carry a sword; Dalinar notes that this would be unusual for someone of Kmakl's rank in [[Alethkar\|Alethkar]].
-He is among the most skilled naval tacticians in the [[Coalition of monarchs\|coalition of monarchs]]. He is intelligent, optimistic, and courageous, and seems to be physically fit given his age. He honors tradition and established policies, but he is willing to embrace innovation. He is an amiable man, although he jokingly refers to himself as a "grouchy old sailor".
-Like many Thaylens, Kmakl seems to have an affinity for both [[Vorin\|Vorinism]] and the [[Passions\|Passions]].
+Posteriormente, Kmakl y Fen fueron testigos de la aparición de [[Nergaoul]] en el campo de batalla,[2] Dalinar invocando la [[Perpendicularidad de Honor]],[11] Jasnah [[Moldear almas\|moldeando]] una nueva sección de una de las murallas de la ciudad,[11] y su hijo [[Kdralk]] intentando recuperar una [[Hoja esquirlada\|hoja esquirlada]].[11] Kmakl pensó que la nueva muralla mantendría a raya a las fuerzas de [[Odium]] hasta que vio la gran cantidad de [[Cantor\|cantores]] que estaban preparados para atacar, impulsados por la Emoción.[11]
 
-## History
-Kmakl was present when [[Dalinar Kholin\|Dalinar Kholin]] arrived in [[Thaylen City\|Thaylen City]] to assess the damage from the [[Everstorm\|Everstorm]]. He was attended by several scribes and instructed them to write down important bits of Fen's conversation with Dalinar for the official record.
-He and Fen attended a meeting of Dalinar's coalition of monarchs in [[Urithiru\|Urithiru]], and Kmakl seemed satisfied with [[Navani\|Navani's]] suggestion that the Thaylens oversee trade and supplies.
+### Verdadera Desolación
 
-### Battle of Thaylen Field, 1174
-As the [[Battle of Thaylen Field\|Battle of Thaylen Field]] unfolded, Kmakl, Fen, and Navani Kholin surveyed the battlefield from the city walls. Kmakl believed that the coalition might successfully defend the city until a [[Thunderclast\|thunderclast]] appeared nearby, shaking the ground and severely damaging the wall. Kmakl suffered a cut to his scalp, but he and Fen were able to escape down a staircase to a guard chamber. However, they were seized by soldiers from [[Sadeas princedom\|House Sadeas]] under the influence of the [[Thrill\|Thrill]]. They were bound and gagged and the soldiers moved to kill Kmakl, since [[Amaram\|Amaram]] would only care about the queens. Kmakl tried to face his death with dignity, but the soldiers continued to manhandle him until Navani was able to incapacitate them with her [[Painrial\|painrial]].
-Kmakl and Fen subsequently witnessed [[Nergaoul\|Nergaoul's]] appearance on the battlefield, Dalinar summoning [[Honor's Perpendicularity\|Honor's Perpendicularity]], Jasnah [[Soulcast\|Soulcasting]] a new section of one of the city's walls, and their son [[Kdralk\|Kdralk]] attempting to recover a [[Shardblade\|Shardblade]]. Kmakl thought the new wall would hold off [[Odium\|Odium's]] forces until he saw the sheer number of [[Singer\|singers]] that were prepared to attack, driven by the Thrill.
-
-### True Desolation
-Although [[Odium\|Odium's]] forces stole a number of ships from Thaylenah, the country retained a fleet large enough to win a decisive naval victory in late 1174, giving them control of most of Roshar's southern seas.
+Aunque las fuerzas de [[Odium]] robaron numerosos barcos de Thaylenah, el país conservó una flota lo suficientemente grande como para obtener una victoria naval decisiva a finales de 1174, lo que les aseguró el control de la mayoría de los mares del sur de Roshar.[12]
 
 >“*I can't decide if I’m glad to be old enough to wish my world a fond farewell, or if I envy the young lads who get to explore this new world.*”
-\-Kmakl reflecting on fabrial technology potentially making ships obsolete[3]
+>\- Kmakl reflexionando sobre cómo la tecnología de fabriales podría dejar obsoletos los barcos[3]
 
-In early 1175, Navani invited Kmakl aboard the *[[Fourth Bridge\|Fourth Bridge]]* for its mission to evacuate [[Hearthstone\|Hearthstone]]. He was fascinated by the airship and considered it to be fast given its size. However, he felt sadness regarding its existence because he believed that it was a sign that naval forces would become obsolete. By this time, Kmakl was part of Dalinar's military leadership of the coalition of monarchs, and he believed a large fleet of the airships would be an incredibly powerful weapon for both direct assaults and troop support if they could be protected from enemy [[Surgebinder\|Surgebinders]].
-Kmakl joined the coalition's forces in [[Emul\|Emul]] during the planning for their military offensive. Two days after King [[Taravangian\|Taravangian]] betrayed the coalition, Kmakl informed them during a military meeting that the Thaylen navy had locked the Veden ships into their ports. He believed the blockade would be effective unless the enemy committed a large number of [[Fused\|Fused]] or [[Skybreakers\|Skybreakers]] to try and break through.
+A principios de 1175, Navani invitó a Kmakl a bordo del *[[Cuarto Puente]]* durante su misión de evacuación de [[Piedralar]].[3] Él se mostró fascinado por la aeronave y lo consideró rápido dado su tamaño.[7] Sin embargo, también le entristeció su existencia porque lo veía como una señal de que las fuerzas navales se estaban volviendo obsoletas.[3] Para este momento, Kmakl formaba parte del liderazgo militar de la coalición de monarcas de Dalinar y creía que una gran flota de aeronaves constituiría un arma increíblemente poderosa, tanto para asaltos directos como para apoyo a las tropas, si se podían proteger de [[Potenciador\|potenciadores]] enemigos.[3][13][7]
 
-## Relationships
-### Queen Fen
-Fen remarks that Kmakl was particularly smitten during their first days courting. He is often by the queen's side and sometimes acts as an informal advisor, but he does not interfere with her duties as monarch, ensuring that she has final say on all decisions.
+Kmakl se unió en [[Emul]] a las fuerzas de la coalición durante la planificación de su ofensiva militar. Dos días después de que el rey [[Taravangian]] traicionara a la coalición, Kmakl los informó durante una reunión militar de que la marina thayleña tenía bloqueados a los barcos veden en sus puertos. Creía que el bloqueo sería efectivo a menos que el enemigo dedicara un gran número de [[Fusionado\|Fusionados]] o [[Rompedores del Cielo]] a intentar atravesarlo.[5]
 
-### Dalinar and Navani Kholin
-Both Navani and Dalinar are fond of Kmakl. Dalinar sometimes gets annoyed by the fact that bureaucracy slows Kmakl and Fen's decision-making.
+## Relaciones
 
+### Reina Fen
 
+Fen destaca que Kmakl se mostraba particularmente enamorado de ella durante sus primeros días de cortejo.[7] Está a menudo al lado de la reina y a veces actúa como consejero informal,[8] pero no interfiere en sus deberes como monarca, asegurándose de que ella tenga la última palabra en todas las decisiones.[4][5]
 
-https://coppermind.net/wiki/Kmakl
+### Dalinar y Navani Kholin
+
+Tanto Navani como Dalinar aprecian a Kmakl.[3][7] A veces, a Dalinarle molesta cómo la burocracia tiende a ralentizar la toma de decisiones de Kmakl y Fen.[5]

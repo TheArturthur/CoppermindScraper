@@ -1,195 +1,197 @@
-|**Shinovar**|
+---
+url: "https://es.coppermind.net/wiki/Shinovar"
+aliases:
+  - "De Shinovar"
+  - "Shin"
+---
+|**Shinovar **||
 |-|-|
-||
-|**Ethnicity**|Shin|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Shinovar_locator.png]]||
+|**Etnia **|Shin|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*The world is changing outside, but the Shin seem determined to remain the same. *”
-\-Vstim to Rysn about the Shin[1]
+>“*El mundo cambia, pero los shin parecen decididos a seguir igual. *”
+>\- Vstim a Rysn sobre los shin[1]
 
+**Shinovar** es una nación situada al oeste del continente de [[Roshar]].[2] Debido a las [[Montañas Brumosas\|montañas]] que lo separan del resto del continente, Shinovar es diferente tanto ecológica como culturalmente del resto de Roshar. Los nativos de Shinovar son conocidos como los **shin**.
 
-**Shinovar** is a nation on the western mainland of [[Roshar\|Roshar]]. Due to the [[Misted Mountains\|mountains]] separating it from the rest of the continent, Shinovar is distinct both ecologically and culturally from the rest of Roshar. Shinovar natives are known as the **Shin**.
+## Etimología
 
-## Contents
+El nombre de *Shinovar* probablemente provenga del Reino Plateado *Shin Kak Nish*, derivado a su vez de [[Ashyn]].[3]
 
-1 Etymology. [[#Etymology]] 
-2 Geography and Ecology. [[#Geography and Ecology]] 
-3 History. [[#History]] 
+## Geografía y Ecología
 
-3. [[#Pre-Expulsion]] 
-3. [[#Heraldic Epochs]] 
+![[attachments/250px-Farmer_by_Adam_J_Marin.png|Tierras de cultivo en Shinovar]] 
 
-3. [[#Human Arrival]] 
-3. [[#The Silver Kingdoms]] 
+>“*Todo el paisaje causaba una extraña impresión, como si estuviera muerto. Nada se movía.  *”
+>\- Opinión de Rysn sobre Shinovar[1]
 
+![[attachments/250px-Map_of_Shin_Monasteries.jpg|Mapa de Shinovar, centrado en la ubicación de los monasterios shin]] 
+Situada en el lado oeste del continente de Roshar, Shinovar está rodeada por el este por las [[Montañas Brumosas]] y por el oeste por una cordillera sin nombre conocido. Múltiples ríos atraviesan Shinovar desde las masas de agua tanto al norte como al sur. Las Montañas Brumosas evitan que Shinovar colinde con cualquier otra nación.[2] Las montañas también protegen Shinovar de la peor parte de las [[Alta tormenta\|altas tormentas]], haciendo que sufra altas tormentas mucho más leves que el resto de Roshar. Las tormentas ordinarias también ocurren en Shinovar, especialmente durante el verano, y puede ser difícil diferenciar entre las dos basándose en su fuerza.[4] Aún así, las altas tormentas recargan las gemas con la misma cantidad de [[Luz tormentosa\|luz tormentosa]] a pesar de su menor fuerza.[5] Los [[Spren\|spren]] raramente se manifiestan en Shinovar, aunque no tiene relación con la fuerza de la alta tormenta.[6]
 
-3. [[#Era of Solitude]] 
+Shinovar tiene una ecología tremendamente diferente del resto del planeta, ya que la fauna y la flora de allí no tiene la necesidad de adaptación para sobrevivir a las altas tormentas, y, de hecho, no podrían sobrevivir fuera de Shinovar.[7] Gran parte de la ecología está basada en las plantas y animales traídos por los refugiados de [[Ashyn]].[8] El terreno en Shinovar está cubierto por una capa de tierra, haciendo que el suelo se sienta esponjoso para los extranjeros. Todo el terreno está cubierto por una capa gruesa de hierba que no se mueve ni reacciona ante movimientos. Los árboles que puntean el paisaje son rectos hacia arriba con hojas que no se retiran dentro del tronco.[1] Las plantas que se sabe que se cosechan en Shinovar incluyen trigo,[9] fresas,[7] y uvas.[10] Los animales que viven en Shinovar incluyen [[Pollo\|pollos]] y caballos. Los caballos son tanto domesticados como salvajes.[11] A los extranjeros no se les permite acceder a las tierras de cultivo.[12]
 
-3. [[#Ishar and Shinovar]] 
-3. [[#Shin Invasions]] 
-3. [[#Lead-up to the Everstorm]] 
+Los edificios hechos de arcilla y tierra parecen ser comunes en Shinovar, ya que recuerdan a [[Szeth]] a su hogar en el [[Valle de la Verdad]]. Esto está motivado por la creencia shin de que la piedra es sagrada y no se puede usar como material para edificar.[11] Las debilitadas altas tormentas seguramente hagan esta manera de edificar viable cuando no lo sería en otras partes de Roshar. Shinovar contiene una [[Puerta Jurada]] en algún lugar dentro del país, aunque su localización exacta es desconocida.[13]
 
+## Historia
 
-3. [[#Lead-up to the True Desolation]] 
+### Previo a la expulsión
 
-3. [[#Cleansing of Shinovar]] 
+Se sabe poco del estado de Shinovar antes de la llegada de los humanos, excepto que la relación de los [[Cantor\|cantores]] con esa tierra bastó para que decidieran dejársela a la humanidad a su llegada.[8] La ecología era muy distinta en esta era, sin la flora y la fauna de Ashyn establecidas aún. Estaba cubierto de tierra, como en la actualidad, pero no tenía hierba.[14]
 
+### Épocas Heráldicas
 
-3. [[#Night of Sorrows]] 
+#### Llegada de los humanos
 
+Cuando los humanos llegaron a Roshar desde [[Ashyn]], tras dejarla inhabitable para la vida humana alrededor de siete mil cien años antes de la [[Noche de las Penas]],[15] llegaron a la zona que se conocería como Shinovar.[14] Tras su llegada, los [[Cantor\|cantores]] les dieron la tierra para que se establecieran en ella, bajo las órdenes de Honor y Cultivación.*[Falta cita]* Como estaba escudada de las altas tormentas, los humanos fueron capaces de cultivar las plantas y mantener los animales que habían traído consigo, lo cual se transformó en un aspecto definitorio de la ecología shin.
 
-4 Politics. [[#Politics]] 
-5 Culture. [[#Culture]] 
+Con el tiempo, la humanidad empezó a sentirse insatisfecha con el territorio que se les había cedido y decidió expandirlo violentamente, dando inicio a lo que se conoció como la Primera Desolación.[8]
 
-5. [[#Peoples]] 
-5. [[#Class Structure]] 
+#### Los Reinos Plateados
 
-5. [[#Warriors]] 
-5. [[#Truthless]] 
+  Mapa de los Reinos Plateados
 
+Shinovar fue fundada como [[Shin Kak Nish]] en la Época de los [[Reinos Plateados]].[16]
 
-5. [[#Religion]] 
-5. [[#Economy]] 
-5. [[#Language]] 
-5. [[#Food]] 
+Debido a las Desolaciones, constantemente retrocedían a niveles tecnológicos primitivos, muchas veces hasta el punto de tener que emplear herramientas de piedra. No obstante, avanzaban de nuevo con la ayuda de los Heraldos cuando estos regresaban; a menudo les ayudaban a entrar en la edad de bronce y recibían ayuda de [[Kalak]] y sus [[Escultores de Voluntad]].[17][18][19]
 
+[[Nohadon]] reivindicó haber estado en una guerra cerca de la frontera Shin.[20] Shinovar parece haber sido menos aislacionista durante este periodo, ya que tenían una [[Puerta Jurada]] y gente shin entre los [[Caballeros Radiantes]].*[Falta cita]*
 
-6 Notable Shin. [[#Notable Shin]] 
-7 Trivia. [[#Trivia]] 
-8 Notes. [[#Notes]] 
+### Era de la Soledad
 
+Después de la [[Última Desolación]], cuatro mil quinientos años antes de la Noche de las Penas,[21] los shin tomaron control de las [[Hoja de Honor\|Hojas de Honor]] y las llevaron a Shinovar (salvo la hoja de [[Taln]], que estaba con él en [[Braize]]).[9] Debido a esta historia, se consideran a sí mismos como los únicos que se acuerdan de la verdad acerca de la historia de Roshar, aunque lo que recuerdan podría no ser del todo exacto.[22] [[Nale]] volvió y recuperó la suya en algún momento sin informar a los líderes shin.[9] Algunos miembros de los shin usan y entrenan con las Hojas de Honor y las [[Potencia\|potencias]].[23]
 
-## Etymology
-*Shinovar* is likely derived from the Silver Kingdom *Shin Kak Nish*, which is derived from [[Ashyn\|Ashyn]].
+#### Ishar y Shinovar
 
-## Geography and Ecology
-  A farmland in Shinovar
->“*The entire landscape had an eerie feel to it, as if it were dead. Nothing moved. *”
-\-Rysn's opinion of Shinovar[1]
+Unos mil años antes de la Noche de las Penas, Ishar absorbió parte del [[Pozo de Control]] y Conectó profundamente con la tierra de Shinovar.[24][25][26] Llegó a tener una fuerte influencia en la religión y la política shin.[25]*[Falta cita]**[expandir]*
 
+Utilizó al pueblo, con su acceso a las Hojas de Honor, como una forma de encontrar con el tiempo [[Heraldo\|Heraldos]] de reemplazo. Sin embargo, no pudo encontrar a nadie que satisficiera sus expectativas de sustitución.[25]
 
-  A map of Shinovar, focused on depicting the locations of the Shin monastaries
-Lying on the western side of continental Roshar, Shinovar is bordered to the east by the [[Misted Mountains\|Misted Mountains]] and to the west by an unnamed mountain range. Multiple rivers flow through Shinovar from the bodies of water to both the north and the south. The Misted Mountains prevent Shinovar from bordering any other nations. The mountains also protect Shinovar from the worst of the [[Highstorm\|highstorms]], so Shinovar experiences far more mild highstorms than the rest of Roshar. Regular storms also occur in Shinovar, particularly during the summer, and it can be difficult to tell the two apart based on strength. The highstorm still recharges gems with the same amount of [[Stormlight\|Stormlight]] despite its lower strength. [[Spren\|Spren]] rarely manifest in Shinovar, though that is unrelated to highstorm strength.
-Shinovar has a vastly different ecology from the rest of the planet, as the flora and fauna there have not the need of adapting to survival in the highstorms, and in fact, cannot survive outside of Shinovar. Much of the ecology there is based on the plants and animals brought to Roshar by the [[Ashyn\|Ashyn]] refugees. The ground in Shinovar is coated with a layer of soil, making the ground feel springy to outsiders. The entire land is coated with a thick layer of grass that does not move or react to movement. The trees dotting the landscape are straight upward with leaves that do not withdraw into the trunk. Plants that are known to be farmed in Shinovar include wheat, strawberries, and grapes. Animals that live in Shinovar include [[Chicken\|chickens]], goats and horses. Horses are both domesticated and wild.  Foreigners aren’t allowed on farmland.
-Buildings made of clay and earth seem to be common in Shinovar, as they remind [[Szeth\|Szeth]] of his home in the [[Valley of Truth\|Valley of Truth]]. This is motivated by the Shin's beliefs that stone is sacred and cannot be used as a building material. The weakened highstorms likely make this form of building viable when it would not be in other parts of Roshar. Shinovar contains an [[Oathgate\|Oathgate]] somewhere inside the country, though its exact location is not known.
+#### Invasiones shin
 
-## History
-### Pre-Expulsion
-Little is known about the state of Shinovar before human arrival, except that [[Singer\|Singer]] relationship with the land was as such that it was the land they decided to grant to humanity upon their arrival. The ecology was very different during this era, not yet introduced to Ashynite flora and fauna. It was covered in soil, much like in the modern day, it, however, had no grass growing within the soil.
+Durante la [[Era de la Soledad]], los shin intentaron varias veces conquistar Roshar, pero no lo consiguieron.[27] Utilizaban hojas de Honor, potencias,[28] y caballería, que era increíblemente rara en el resto del continente. Las leyendas hablan de grandes grupos de hombres a caballo portando lanzas.[29] [[Shubreth-hijo-Mashalan]] fue probablemente un líder durante una de las invasiones.[30]
 
-### Heraldic Epochs
-#### Human Arrival
-When humans first arrived on Roshar from [[Ashyn\|Ashyn]] after leaving it inhospitable to human life, around seven thousand one hundred years before the [[Night of Sorrows\|Night of Sorrows]], they arrived in the area that would come to be known as Shinovar. Following their arrival, the [[Singer\|singers]] gave them the land to settle in, under the commands of Honor and Cultivation. Because it is sheltered from highstorms, humans were able to grow the plants and animals they had brought with them there, and these became a defining aspect of the Shin ecology. 
-Over time, humanity grew dissatisfied with the territory they were granted, and chose to violently expand it, which begun what came to be known as the First Desolation.
+#### Preámbulo a la tormenta eterna
 
-#### The Silver Kingdoms
-  Map of the Silver Kingdoms
-For more information, see [[Shin Kak Nish\|Shin Kak Nish]].
-Shinovar was founded as [[Shin Kak Nish\|Shin Kak Nish]] in the [[Silver Kingdoms\|Silver Kingdoms]] Epoch.
-Due to the Desolations, they were constantly returned back to primitive technological levels, often to the point to making use of stone tools. Though they advanced each time with the help of the Heralds whenever they returned, often helping them to enter into the bronze age, often receiving this assistance from [[Kalak\|Kalak]] and his [[Willshapers\|Willshapers]].
-[[Nohadon\|Nohadon]] claimed to have been in a war near the Shin border. Shinovar seems to have been less isolationist during this period, as they had a working [[Oathgate\|Oathgate]] and Shin people among the [[Knights Radiant\|Knights Radiant]].
+Antes de la llegada de la tormenta eterna, la costa shin era atacada repetidamente por asaltantes de [[Steen]].[31] Los ataques eran tan frecuentes que los monasterios construidos cerca de la costa se desarrollaron para defenderse de las incursiones costeras.*[expandir]*[32]
 
-### Era of Solitude
-After the [[Last Desolation\|Last Desolation]], four thousand five hundred years before the Night of Sorrows, the Shin took control of the [[Honorblade\|Honorblades]] and brought them to Shinovar (save for [[Taln\|Taln's]] Blade, as it was with him on [[Braize\|Braize]]). Because of this history, they consider themselves the only ones who remember the truth about Rosharan history, though what they remember might not be entirely accurate. [[Nale\|Nale]] came back and retrieved his at some point without informing the Shin leaders. Members of the Shin use and train with the Honorblades and [[Surge\|surges]].
+Aproximadamente ocho años antes de la [[Verdadera Desolación]], [[Szeth]] anunció que los [[Portadores del Vacío]] estaban retornando.[33] Los líderes shin le dijeron que esto era falso, lo hicieron [[Sinverdad]], y lo exiliaron, llevándose la Hoja de Honor de [[Jezrien]] consigo.[34][35] Fue intercambiado a [[Vstim]], un mercader [[Thayleño\|thayleño]] que a menudo comerciaba con éxito con los shin, y exiliado de Shinovar.[1]
 
-#### Ishar and Shinovar
-Around one thousand years before the Night of Sorrows, Ishar absorbed part of the [[Well of Control\|Well of Control]] and Connected deeply with the land of Shinovar. He came to have a heavy influence on Shin religion and politics.
-He used the people, with their access to the Honorblades, as a way to eventually find replacement [[Herald\|Heralds]]. However, he was unable to find anyone who satisfied his expectations for a replacement.
+### Preparativos de la Verdadera Desolación
 
-#### Shin Invasions
-Early in the [[Era of Solitude\|Era of Solitude]], the Shin tried multiple times to invade into the rest of Roshar. They used Honorblades, Surges, and cavalry, which was incredibly rare in the rest of the continent. Legends speak of large groups of men on horseback carrying spears. [[Shubreth-son-Mashalan\|Shubreth-son-Mashalan]] was likely a leader during one of the invasions.
+Después de que la [[Tormenta eterna\|tormenta eterna]] cayera por primera vez, los shin mandaron advertencias a otro países, incluyendo [[Tashikk]], para prepararlos.[36]
 
-#### Lead-up to the Everstorm
-Before the arrival of the Everstorm, the Shin coast was repeatedly attacked by [[Steen\|Steen]] raiders. The raids happened frequently enough that the monastaries built near the coastline were developed for the purposes of defending against coastal incursions.
-Approximately eight years before the [[True Desolation\|True Desolation]], [[Szeth\|Szeth]] announced that the [[Voidbringers\|Voidbringers]] were returning. He was told by the Shin leaders that this was false, made [[Truthless\|Truthless]], and exiled, taking [[Jezrien\|Jezrien's]] Honorblade with him. He was traded to [[Vstim\|Vstim]], a [[Thaylen\|Thaylen]] merchant who often traded successfully with the Shin, and exiled from Shinovar.
+[[Dalinar]] los contactó a través de un mercader thayleño pidiendo que cooperasen con su planeada coalición.[37] Los shin eran considerados aliados particularmente importantes de conseguir porque controlaban la Puerta Jurada más occidental del continente de Roshar.[38] Cuando recibieron este mensaje, los shin declinaron la unión, mandando de vuelta nada más que una felicitación a Dalinar.[39] No solo no se unieron a la coalición, si no que tampoco se unieron a [[Odium]] y fueron considerados no alineados con ningún bando al terminar la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]].[40]
 
-### Lead-up to the True Desolation
-After the [[Everstorm\|Everstorm]] hit the first time, the Shin sent warnings to other countries, including [[Tashikk\|Tashikk]], to prepare them. After learning of Talmut’s return, they sent a contingent of Stone Shamans to retrieve the man’s [[Honorblade\|Honorblade]].
-[[Dalinar\|Dalinar]] sent word to them through a Thaylen merchant asking them to cooperate with his planned coalition. The Shin were considered particularly important allies to gain because they controlled the westernmost Oathgate on continental Roshar. When they received his message, the Shin declined to join, sending back only a congratulations to Dalinar. While the Shin did not join the coalition, they also did not join [[Odium\|Odium]] and were considered uncommitted by the end of the [[Battle of Thaylen Field\|Battle of Thaylen Field]].
-At some point after the start of the True Desolation, various Unmade settled in Shinovar and the Shin made gods of them. [[Ishar\|Ishar]] claims that he saved the Shin from the Unmade, but the veracity of this statement is unknown.
+En algún momento tras el inicio de la Verdadera Desolación, varios Deshechos se asentaron en Shinovar y los shin los convirtieron en dioses.[41][42] [[Ishar]] afirma que salvó a los shin de los Deshechos, pero se desconoce la veracidad de esta afirmación.[41][42]
 
-#### Cleansing of Shinovar
-For more information, see [[Cleansing of Shinovar\|Cleansing of Shinovar]].
-In 1175, Kaladin and Szeth went to Shinovar. Their goals included potentially recruiting or getting information from [[Ishar\|Ishar]], cleansing the land of Unmade influence, and overthrowing the corrupt Shin leadership. Ishar challenged Szeth to complete a pilgrimage, which Szeth and Kaladin attempted to do. They were eventually told after fighting [[Nale\|Nale]] that the presence they believed to be an Unmade was actually Ishar himself, who they fought at the final monastery on the tenth day. This fight led to both Szeth and Kaladin swearing the Fifth Ideal, and the reforging of the [[Oathpact\|Oathpact]].
+#### Purga de Shinovar
 
+En 1175, Kaladin y Szeth fueron a Shinovar. Sus objetivos incluían reclutar o conseguir información de [[Ishar]], limpiar la tierra de la influencia de los Deshechos y derrocar a los corruptos líderes shin. Ishar desafió a Szeth a completar una peregrinación, lo que ambos intentaron hacer. Con el tiempo, tras luchar contra [[Nale]], se les dijo que la presencia que creían que era un Deshecho era en realidad el propio Ishar, a quien combatieron en el último monasterio el décimo día. Esta lucha llevó a Szeth y Kaladin a jurar el Quinto Ideal y a rehacer el [[Juramento]].
 
-### Night of Sorrows
-For more information, see [[Night of Sorrows\|Night of Sorrows]].
-On Palahanah 1175, Shinovar was covered by an eternal Everstorm in an event known as the Night of Sorrows.
+*[expandir]*
 
-## Politics
-The way Shinovar is governed does not seem to be well known outside of Shinovar, even to other monarchs like [[Taravangian\|Taravangian]]. When it comes to foreign policy, the Shin tend to be isolationist, declining to join Dalinar's coalition of countries when the Everstorm hit. This policy is due to their xenophobic nature. The Shin view the other peoples of Roshar as barbarians, calling them "stonewalkers" and characterizing them in terms of the raiders who occasionally terrorize Shin villages along the coast. The Shin believe it is terrible that warfare is so openly practiced in the east, believing their method of separating the unholy soldiers to be superior. They also believe themselves to be superior because of the sacred Truth the Heralds conferred upon them long ago: that the Desolations would begin anew at some point in the future. In turn, other countries tend to view the Shin as barbarians.
-Shinovar has a distinct governance style. The ten Monasteries of Truth are the seats of its government, with the Stone Shamans and in particular the Honorbearers playing a large role in making decisions across the country. In particular, they are responsible for declaring someone Truthless and dispensing an Oathstone, as well as selecting the acolytes who will eventually become the next generation of Honorbearers. They also involve themselves in more mundane matters, such as overseeing the management of the soldier's camps attached to each monastery and helping decide what is to be done with unsuitable soldiers. Each monastery also has a Farmer, who is responsible for much of the day-to-day governance of the surrounding area, and a Cook, who ensure that no one goes hungry, and a General, who is responsible for a part of the Shin military.
-These roles are different than many ruling positions on Roshar, in that the rulers holding them perform the dirty work of farming, cooking, etc. in addition to making decisions. Cities that are big enough to warrant additional bureaucracy also have their own appointed mayor and one or more elected ministers (e.g. of finance). The position of Bondsmith Honorbearer is unique in being passed down through civil tradition, while the other Blades are passed down through religious means. The Bondsmith Honorbearer is the grand senator of all of Shinovar, and holds great authority.
-[[Szeth\|Szeth]] views the leaders of Shinovar as corrupt for falsely making him [[Truthless\|Truthless]].
+### Noche de las Penas
 
-## Culture
-### Peoples
-The Shin, natives of Shinovar, have round faces and are one of few ethnicities on Roshar whose eyes lack . These features give them a wide-eyed look that, to outsiders, makes them appear to resemble young children. Many Shin also have lighter skin than people in other parts of Roshar and are often described as pale, however, they still possess a wide variety of skin tones, with darker tones being common amongst them. The average Shin is shorter than the average [[Alethi\|Alethi]] and most other humans on Roshar. Their distinctive features are the result of them being xenophobic and not intermixing with other races very much. The Herald Ishar appears Shin.
-The Shin have a distinct naming scheme, seemingly unique to their culture. A person is identified first by their given name, then as either son, daughter, or child, and finally their parent -- usually the father for men, and mother for women, though it can be the parent they feel closest to. As such, a Shin would have a name like [[Thresh-son-Esan\|Thresh-son-Esan]] (Thresh, son of Esan) or [[Ali-daughter-Hasweth\|Ali-daughter-Hasweth]] (Ali, daughter of Hasweth). In extraordinary circumstances, one can use the name of their grandparent instead, so as to avoid dishonoring their parent. One example of such a case is [[Szeth\|Szeth]]-son-son-[[Vallano\|Vallano]], meaning "Szeth, son of the son of Vallano". The same pattern is applied to the names of [[Herald\|Heralds]] in the Shin culture, with [[Honor\|Honor]] being considered their parent -- [[Nale\|Nale]] is known as Nin-son-God.
+El Palahanah 1175, Shinovar fue cubierto por una tormenta eterna en un evento conocido como la Noche de las Penas.*[expandir]*
 
-### Class Structure
-Shin citizens divide themselves into "those who add" and "those who subtract," forming a social hierarchy based on contributions to the welfare of others. These
-roles are signaled by the splashes of color that people with different occupations are allowed to wear.
-High on the social ladder in Shinovar are the farmers, who add to the land by growing plants and are as such considered holy. Each farmer is given the title **he who adds** and is referred to as such by other Shin. Farmers spend their days either working their fields or exercising their power to oversee negotiations, during which they wear fine, multicolored robes that tie in the front. The robes seem designed for horseback riding, as the robes reach almost to the ground from horseback. Farmers are able to own and trade warriors by way of stones similar to [[Oathstone\|Oathstones]]. Because of their holy nature, outsiders are not allowed to visit farming villages or farmland.
-Other people who contribute to society—such as shepherds, musicians, and dancers—wear simpler clothes but can adorn them with a single bright garment, such as a sash or bandana. Meanwhile, merchants and traders are expected to choose splashes that aren’t too ostentatious. These customs vary by region and are different in cities and rural areas.
+## Política
 
-#### Warriors
->“*Here, warriors are the lowliest of men—kind of like slaves.*”
-\-Vstim to Rysn on Shin culture
+La forma de gobierno de Shinovar no parece ser bien conocida fuera de la nación, incluso para otros monarcas como [[Taravangian]].[39] Con respecto a la política exterior, los shin tienden a ser aislacionistas, rechazando unirse a la coalición de países de Dalinar cuando la tormenta eterna golpeó.[39][40] Esta política se debe a su naturaleza xenófoba.[43] Los shin ven a los otros pueblos de Roshar como bárbaros, los llaman «caminapiedras» y los caracterizan como los asaltantes que ocasionalmente aterrorizan las aldeas shin a lo largo de la costa.[44] Creen que es terrible que la guerra se practique tan abiertamente en el este, y creen que su método de separar a los soldados impíos es mejor. También se creen superiores debido a la Verdad sagrada que los Heraldos les confirieron hace mucho tiempo: que las Desolaciones comenzarían de nuevo en algún momento en el futuro.[45] A su vez, otros países tienden a ver a los shin como bárbaros.[39][40]
 
-Warriors are all viewed extremely poorly in Shin culture. To a Shin, since warriors exist only to destroy, they are far below the farmers and craftsmen who live to create, and even merchants, who trade in other's goods. All warriors are required to obey totally the person who holds their stone, voluntarily subjecting themselves into a state not unlike slavery. While a Shin warrior is able to distinguish his stone, it does not appear to be remarkable in any other way--their subjugation appears to be entirely voluntary. As a rule, Shin warriors cannot be given to outsiders, and the rules regarding the trading of warriors inside Shinovar are unknown. What is known, however, is that any person who picks up a weapon is required to take a stone and live the rest of their life as a warrior. Warriors are recognizable by the simple brown clothing they wear. Shin warriors function as light infantry, and they are all trained beside Stone Shaman acolytes in the art of the sword and in [[Kammar\|kammar]].
-The Shin religion accepts that "those who subtract" are a necessary evil of any society, and each monastery commands a force of soldiers. The Farmer and General in each community can assign those soldiers as needed, most frequently to defend homesteads from foreign raiders.
+Shinovar tiene un estilo de gobierno distinto. Los diez Monasterios de la Verdad son la sede de su gobierno, y los chamanes de piedra y, en particular, los portadores de Honor desempeñan un papel importante en la toma de decisiones en todo el país.[46][47] En particular, son responsables de declarar a alguien Sinverdad y de entregarle una piedra jurada,[46][48][49][11] así como seleccionar a los acólitos que con el tiempo se convertirán en la próxima generación de portadores del Honor. También se involucran en asuntos más mundanos, como supervisar la gestión de los campamentos de soldados adjuntos a cada monasterio y ayudar a decidir qué se debe hacer con los soldados inadecuados. Cada monasterio también tiene un granjero,[50][51][46] que es responsable de gran parte de la gestión diaria de los alrededores,[52][50][31][47] un cocinero,[53] que se asegura de que nadie pase hambre, y un general, que es responsable de una parte del ejército shin.[54]
 
-#### Truthless
-Only the [[Truthless\|Truthless]] are considered lower than warriors in the Shin culture. At present, there is only one Shin Truthless, and there are not likely to be more in the foreseeable future. Truthless are exiled from Shinovar, and required to live the life of a Shin warrior outside of Shinovar. They are required to have a master, but are not allowed to seek or avoid a particular master, freely sharing information about their servitude to any who asks (assuming that a current master has not given contradictory orders). The precise nature of the offense that makes one Truthless is unknown.
+Estos roles son diferentes a muchos puestos de gobierno en Roshar, en el sentido de que los gobernantes que los ocupan realizan el trabajo sucio de la agricultura, la cocina, etc., además de tomar decisiones.[53] Las ciudades que son lo suficientemente grandes como para justificar una burocracia adicional también tienen su propio alcalde y uno o más ministros (por ejemplo, de finanzas).[47][51][55] El puesto de portador de Honor del Forjador de Vínculos es único, ya que se transmite a través de la tradición civil, mientras que las otras espadas se transmiten a través de medios religiosos.[56] El portador de Honor del Forjador de Vínculos es el gran senador de todo Shinovar y tiene una gran autoridad.[57]
 
-### Religion
-For more information, see [[Stone Shamanism\|Stone Shamanism]].
-The Shin follow [[Stone Shamanism\|Stone Shamanism]]. They believe stone to be sacred and that their soul is given to the stones upon their death, where they continue to exist. They consider walking upon stones to be a heresy, and derogatorily refer to those who do as Stonewalkers. The stones of [[Urithiru\|Urithiru]] are the one exception to this, as Urithiru is a holy site. Similarly, mining in stone is considered to be a heresy. Because of this, metal is very valuable in Shin territory, with the Shin preferring [[Soulcast\|Soulcast]] metal above mined metal because of the inherent blasphemy in obtaining the latter. Shin won't trade for fabrials apparently for religious reasons.
-They consider mountains, and likely other geographical features, to have something referred to as a spirit-soul.
-They called the period of darkest night between the first two moons the "hateful hour" and believed it was the only time their gods didn't keep watch over them. Farm villages and farmland are considered holy, with outsiders not being allowed to visit them.
+[[Szeth]] considera que los líderes de Shinovar están corruptos por haberlo convertido en [[Sinverdad]] falsamente.[49]
 
-### Economy
->“*Never try to cheat the Shin. Be forthright, tell them the truth, and—if anything—undervalue your goods. They will love you for it. And they’ll pay you for it too.*”
-\-Vstim's lesson to Rysn[1]
+## Cultura
 
+### Habitantes
 
-When it comes to trading, and as a result of their humble nature, haggling with the Shin usually involves both parties devaluing their wares to the other, until an agreement can be reached. The Shin value and reward honesty in negotiations. This unique attitude towards trading means it can be difficult for merchants to understand how to get a good deal from them. [[Vstim\|Vstim]] is one of the few [[Thaylen\|Thaylen]] merchants to understand them, so he often gets good deals. Shin are known for raising and trading [[Chicken\|chickens]], an animal unique to this region of Roshar. They also commonly trade horses, cloth, and dried meats. They are famed for their horses, and many varieties of fruit, such as strawberries, can only grow in the soil of Shinovar. At least one Shin trader has visited Urithiru since the beginning of the [[True Desolation\|True Desolation]].
-The Shin also operate mines where soldiers and criminals work. However, they often use Soulcast metal to make tools and weapons, as it doesn’t require the butchery of stone. The Elsecaller and Lightweaver monasteries produce a small supply of Soulcast metal, but merchants are eager to find other sources from abroad. Soulcast metal is the best currency to use when trading in Shinovar; the Shin consider the Stormlight in gems to be holy, and thus gems are unsuitable for common use as currency or light sources. Within the country itself, coins minted from [[Greatshell\|greatshell]] carapace are used as currency.
+Los shin, nativos de Shinovar, tienen caras redondeadas y son unas de las pocas etnias en Roshar a cuyos ojos les falta el pliegue epicántico. Estos rasgos les otorgan una mirada con los ojos muy abiertos que, según los extranjeros, les hace parecer niños pequeños.[58] Muchos shin también tienen la piel más clara que la gente de otras partes de Roshar y a menudo son descritos como pálidos,[59] sin embargo, aún poseen una amplia variedad de tonos de piel, siendo los tonos más oscuros comunes entre ellos.[53] El shin promedio es más bajo que el [[Alezi\|alezi]] promedio.[60] Sus rasgos distintivos son el resultado de su xenofobia y no entremezclarse mucho con otras razas.[43] El Heraldo Ishar parece shin.[61]
 
-### Language
->“*Tan balo ken tala,*”
-\-A presumably Shin greeting Vstim gives Thresh-son-Esan[1]
+Los shin tienen un esquema de nombres distintivo, aparentemente único de su cultura. Una persona se identifica primero por su nombre de pila, luego como hijo, hija o hije, y finalmente por su progenitor (generalmente el padre en el caso de los hombres y la madre en el de las mujeres, aunque puede ser el progenitor con el que sientan mayor cercanía).[11][62][12] Así, un shin tendría un nombre como [[Thresh-hijo-Esan]] (Thresh, hijo de Esan) o [[Ali-hija-Hasweth]] (Ali, hija de Hasweth). En circunstancias extraordinarias, se puede usar el nombre del abuelo o abuela, para así evitar deshonrar a su padre o madre. Un ejemplo de este caso es [[Szeth]]-hijo-hijo-[[Vallano]], significando «Szeth, hijo del hijo de Vallano».[11] El mismo patrón se aplica a los nombres de los [[Heraldo\|Heraldos]] en la cultura shin, siendo [[Honor]] considerado como el padre; [[Nale]] es conocido como Nin-hijo-Dios.[48]
 
+### Estructura de Clases
 
-The Shin have their own language, which is part of the Dawnate family derived long ago from the [[Dawnchant\|Dawnchant]]. It shares grammar with other languages in the Dawnate family, like [[Listener\|listener]] and [[Horneater\|Horneater]], but the vocabulary is vastly different because of how long ago the languages diverged. Unlike languages spoken in the east, the Shin have multiple words for different kinds of [[Chicken\|chickens]]. The Shin also don’t ascribe volition to plants, in contrast with peoples in eastern [[Roshar\|Roshar]]. The Shin language does not lend itself to simplifying words as well as the [[Vorin\|Vorin]] language family. There is at least one written form of language, the warrior's script.
+Los shin tienen una estructura social extremadamente estricta basada en las profesiones. Arriba de la escala social en Shinovar están los granjeros, quienes contribuyen a la tierra haciendo crecer plantras y son así considerados sagrados. Cada granjero recibe el título de **el que suma** y es referido de esta manera por los otros shin. Los granjeros ocupan su día trabajando en sus campos o ejercitando su poder para supervisar negociaciones, durante las cuales visten túnicas elegantes y multicolor que se atan al frente. Estas túnicas parecen diseñadas para montar a caballo, ya que casi alcanzan el suelo desde el lomo del caballo. Los granjeros pueden poseer e intercambiar guerreros por medio de pidras similares a  [[Piedra Jurada\|Piedras Juradas]].[63] Debido a su naturaleza sagrada, los extranjeros no tienen permitido visitar aldeas de granjas o tierras de cultivo.[1]
 
-### Food
-Meat is not commonly eaten by those who add. However, it is frequently eaten by those who subtract, such as warriors. They consume a variety of vegetables, along with bread and soda biscuits.
-When [[Dalinar\|Dalinar]] tried Shin bread, he was unimpressed until he was told that he had supplemented it with an unflattering meal. He later tried a simple buttered toast and found it more enjoyable.
-They use onions, garlic, and other spices to add flavor to food. These are often crushed and mixed together with a clay mortar and pestle.
-Misir wat is a popular food in Shinovar, it is a thick paste made from red lentils.
-They drink wine, and make it out of grapes, unlike the rest of Roshar.
+Otras personas que contribuyen a la sociedad, como pastores, músicos y bailarines, visten ropas más sencillas, aunque pueden adornarlas con una única prenda llamativa, como una faja o un pañuelo. Por su parte, se espera que los mercaderes y comerciantes elijan toques de color que no resulten demasiado ostentosos. Estas costumbres varían según la región y difieren entre las ciudades y las zonas rurales.[12][1]
 
-## Notable Shin
-For more people from Shinovar, see :Category: Shin.
-[[Szeth\|Szeth]]
-[[Thresh\|Thresh-son-Esan]]
-[[Neturo-son-Vallano\|Neturo-son-Vallano]]
-[[Shauka\|Shauka-daughter-Hasweth]]
-[[Ali\|Ali-daughter-Hasweth]]
-[[Shubreth\|Shubreth-son-Mashalan]]
-[[Pozen-son-Nash\|Pozen-son-Nash]]
-[[Sivi-daughter-Sivi\|Sivi-daughter-Sivi]]
-## Trivia
-The Shin people are the only Rosharans that would look Caucasian, with more recent information, this likely refers to the paler Shin individuals.
-The Shin people are the only group on Roshar who make wine out of grapes.
-Cats at one point lived in Shinovar.
-In [[The Way of Kings Prime\|The Way of Kings Prime]], Shinovar was named Shinavar, and was known as [[Silnasen\|Silnasen]] during the Epoch Kingdoms period. Eventually, Silnasen was made into a city-state in Jah Keved and the modern country was renamed to Shinovar.
+#### Guerreros
 
+>“*Aquí, los guerreros son los más bajos de entre los hombres: es como una vida de esclavos.*”
+>\- Vstim a Rysn sobre la cultura shin
 
-https://coppermind.net/wiki/Shinovar
+Los guerreros son vistos extremadamente mal en la cultura shin. Para un shin, como los guerreros solo existen para destruir, estos están muy por debajo de los granjeros y artesanos que viven para crear, e incluso mercaderes, que comercian con bienes ajenos. Se requiere que todos los guerreros obedezcan completamente a la persona que posee su piedra, sometiéndose a sí mismos voluntariamente a un estado no diferente a la esclavitud. Aunque un guerrero shin es capaz de distinguir su piedra, no parece que esta sea notable de ninguna otra manera; su subyugación parece ser completamente voluntaria. Como regla, los guerreros shin no pueden ser otorgados a extranjeros, y las reglas que conciernen al comercio de guerreros dentro de Shinovar son desconocidas. Sin embargo, se sabe que a cualquier persona que coja un arma se le exige tomar una piedra y vivir el resto de su vida como un guerrero. Los guerreros con distinguibles por las simples prendas marrones que visten.[1] Los guerreros shin actúan como infantería ligera, y todos ellos reciben entrenamiento en el arte de la espada y en el arte marcial del [[Kammar\|kammar]].[54]
+
+#### Sinverdad
+
+Solo los [[Sinverdad]] son peor considerados que los guerreros en la cultura shin. En el presente, solo hay un Sinverdad shin, y no parece que vaya a haber más en el futuro próximo. Los Sinverdad son exiliados de Shinovar, y obligados a vivir la vida de un guerrero shin fuera de la nación. Se les exige tener un maestro, pero no pueden buscar o evitar un maestro en concreto, compartiendo libremente información sobre su servitud a cualquiera que pregunte (asumiendo que el maestro actual no haya dado órdenes contrarias). La naturaleza exacta de la ofensa que convierte a uno en Sinverdad es desconocida.
+
+### Religión
+
+Los shin siguen el [[Chamanismo de la piedra\|chamanismo de la piedra]]. Creen que la piedra es sagrada y que su alma es otorgada a las piedras a su muerte, donde ellos seguirían existiendo.[11] Consideran una herejía caminar sobre piedra, y se refieren a aquellos que lo hacen, despectivamente, como *caminapiedras*. Las piedras de [[Urithiru]] son la única excepción a esto, ya que es un sitio sagrado.[33] De manera similar, la minería en piedra se considera una herejía. Por esto, el metal es muy valioso en el territorio shin, prefiriendo metal [[Moldear almas\|moldeado]] antes que metal minado por su blasfemia inherente al conseguirlo. Los shin no comercian por fabriales aparentemente por motivos religiosos.[1]
+
+Consideran que las montañas, y probablemente otros accidentes geográficos, tienen algo que se conoce como alma espiritual.[33]
+
+Llaman al momento más oscuro de la noche, entre las dos primeras lunas, la «hora odiosa»  y creen que es el único momento en el que los dioses no vigilan a los hombres.[11] Las aldeas de granjas y tierras de cultivo son consideradas sagradas, y los extranjeros tienen prohibido visitarlas.[1]
+
+### Economía
+
+>“*Nunca intentes engañar a los shin. Sé sincera, diles la verdad y —si acaso— rebaja el valor de tus artículos. Te amarán por eso. Y te pagarán por eso también. *”
+>\- Lección de Vstim a Rysn[1]
+
+En lo que respecta al comercio, y como resultado de su naturaleza humilde, el regateo con los shin suele implicar que ambas partes devalúen sus mercancías ante la otra, hasta llegar a un acuerdo. Los shin valoran y premian la honestidad en las negociaciones. Esta actitud única hacia el comercio significa que entender cómo conseguir un buen acuerdo con ellos puede ser complicado para los mercaderes. [[Vstim]] es uno de los pocos mercaderes [[Thayleño\|thayleños]] que los entiende, obteniendo normalmente buenos tratos. Los shin son conocidos por criar y comerciar [[Pollo\|pollos]], un animal único de esta región de Roshar. También comercian frecuentemente con caballos, tela, y carnes curadas.[1] Son famosos por sus caballos, y muchas variedades de fruta, como fresas, solo pueden crecer en el suelo de Shinovar.[7]
+
+Los shin también administran minas donde trabajan soldados y criminales. Sin embargo, suelen utilizar metal transformado mediante moldeado de almas para fabricar herramientas y armas, ya que este no requiere picar piedra. Los monasterios de la Nominadora de lo Otro y de la Tejedora de Luz producen una pequeña cantidad de este metal, pero los comerciantes buscan con ansia otras fuentes en el extranjero. El metal obtenido por moldeado de almas es la mejor moneda para comerciar en Shinovar; los shin consideran que la luz tormentosa contenida en las gemas es sagrada, por lo que estas resultan inadecuadas tanto como moneda de uso común como para servir de fuentes de luz.[12] Dentro del propio país, se emplean como moneda las monedas acuñadas a partir del caparazón de [[Grancaparazón\|grancaparazones]].[64]
+
+### Idioma
+
+>“*Tan balo ken tala, *”
+>\- Un saludo presumiblemente shin que Vstim hace a Thresh-hijo-Esan[1]
+
+Los shin tienen su propio idioma, el cual es parte de la familia Alborea derivada hace mucho del [[Canto del alba]]. Comparte gramática con otros idiomas en la familia Alborea, como el [[Oyente\|oyente]] y el [[Comecuernos\|comecuernos]], pero el vocabulario es vastamente diferente debido al mucho tiempo que hace de su divergencia.[65] A diferencia de los idiomas hablados en el este, los shin tienen múltiples palabras para diferentes tipos de [[Pollo\|pollos]].[66] Los shin tampoco atribuyen voluntad a las plantas, en contraste con los pueblos del este de [[Roshar]].[67] El idioma shin no se presta a simplificar palabras tan bien como la familia lingüística [[Vorin\|vorin]].[10] Hay al menos una forma escrita del idioma, la lengua de los guerreros.[11]
+
+### Comida
+
+La carne no es consumida habitualmente por los que suman.[68] Sin embargo, la comen con frecuencia los que restan, como los guerreros.[47] Consumen una variedad de verduras, junto con pan y panecillos crujientes.[53]
+
+Utilizan cebollas, ajos y otras especias para dar sabor a la comida. Suelen machacarlas y mezclarlas con un mortero de arcilla.[53]
+
+El misir wat es una comida popular en Shinovar, una pasta espesa hecha de lentejas rojas.[53]
+
+Beben vino, y lo hacen de uvas, a diferencia del resto de Roshar.[69]
+
+## Shin destacados
+
+- [[Szeth]]
+
+- [[Thresh\|Thresh-hijo-Esan]]
+
+- [[Neturo\|Neturo-hijo-Vallano]]
+
+- [[Shauka\|Shauka-hija-Hasweth]]
+
+- [[Ali\|Ali-hija-Hasweth]]
+
+- [[Shubreth\|Shubreth-hijo-Mashalan]]
+
+- [[Pozen-hijo-Nash]]
+
+- [[Sivi-hija-Sivi]]
+
+## Curiosidades
+
+- Los shin serían los únicos rosharianos que parecen caucásicos,[70] aunque con información más reciente, es probable que se refiera a los individuos shin más pálidos.[53]
+
+- La gente shin es el único grupo en Roshar que hace vino a partir de uvas.[69]
+
+- Los gatos vivieron en Shinovar en algún momento.[71]
+
+- En el borrador original de *[[El camino de los reyes]]*, Shinovar se llamaba Shinavar y se lo conocía como [[Silnasen]] durante el periodo de los reinos de Época. Al final, Silnasen pasó a ser una ciudad-estado en Jah Keved y el reino moderno se llamó Shinovar.[72]

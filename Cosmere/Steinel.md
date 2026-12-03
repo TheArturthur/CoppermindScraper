@@ -1,11 +1,10 @@
-|**Steinel**|
+---
+url: "https://es.coppermind.net/wiki/Steinel"
+---
+|**Steinel **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Steinel** is a city in the [[Elendel Basin\|Elendel Basin]]. It is due east of [[Elendel\|Elendel]], along the [[Irongate River\|Irongate River]]. Steinel is overseen by either the most powerful local noble family or the most powerful religious body.
-
-
-
-https://coppermind.net/wiki/Steinel
+**Steinel** es una ciudad de la [[Cuenca de Elendel]].[1] Está al este de [[Elendel]], sobre el [[Río Puerta de Hierro\|río Puerta de Hierro]].

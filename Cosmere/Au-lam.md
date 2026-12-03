@@ -1,13 +1,12 @@
-|**Au-lam**|
+---
+url: "https://es.coppermind.net/wiki/Au-lam"
+---
+|**Au-lam **||
 |-|-|
-|**Nationality**|[[Natan\|Natan]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Nacionalidad **|[[De Natan\|de Natan]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Au-lam** is a man who lives in a small port village on the eastern edge of [[Roshar\|Roshar]] that contains the lighthouse [[Defiance\|Defiance]]. The village is in an area that used to be part of the kingdom of [[Natanatan\|Natanatan]], and Au-lam is ethnically [[Natan\|Natan]].
-He lost his barn when the [[Everstorm\|Everstorm]] hit the village. [[Puuli\|Puuli]] helped him clean up and took some of the destroyed boards to use as fuel for the lighthouse.
+**Au-lam** es un hombre que vive en un pequeño pueblo costero en el extremo oriental de [[Roshar]] en el que se encuentra el faro [[Desafío]]. El pueblo está en una zona que formaba parte del reino de [[Natanatan]] y Au-lam es étnicamente [[Natan\|natano]].[1]
 
-
-
-https://coppermind.net/wiki/Au-lam
+Perdió su granero cuando la [[Tormenta eterna\|tormenta eterna]] llegó al pueblo. [[Puuli]] lo ayudó a limpiar y se llevó algunas de las tablas destrozadas para usarlas como combustible en el faro.[1]

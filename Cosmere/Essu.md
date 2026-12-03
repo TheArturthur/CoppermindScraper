@@ -1,40 +1,37 @@
-|**Essu**|
+---
+url: "https://es.coppermind.net/wiki/Essu"
+---
+|**Essu **||
 |-|-|
-|**Parents**|[[Raboniel\|Raboniel]]|
-|**Died**|Vev 1175|
-|**Abilities**|[[Fused\|Fused]] |
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Padres **|[[Rabeniel]]|
+|**Fallecido **|Vev 1175[1]|
+|**Capacidades **|[[Fusionado]] ([[Fannahn-im]])|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*That was another theory of mine that was disproven. Long ago. That a mother and daughter, working together, might help one another retain their sanity.*”
-\-Raboniel[2]
+>“*Esa fue otra hipótesis mía que se refutó. Hace mucho tiempo. La de que una madre y una hija sirviendo juntas podrían ayudarse entre ellas a conservar la cordura. *”
+>\- Raboniel[2]
 
+**Essu** es una [[Fusionado\|Fusionada]] loca en [[Roshar]].[1] Es la hija de [[Rabeniel]].[2]
 
-**Essu** is an insane [[Fused\|Fused]] on [[Roshar\|Roshar]]. She is [[Raboniel\|Raboniel's]] daughter.
+## Apariencia y personalidad
 
-## Contents
+Essu es alta, con un rostro alargado y cabello rojo-anaranjado recogido en un moño alto. Durante la invasión de los cantores a [[Urithiru]], lleva un cuerpo de mujeren. Su piel es veteada, blanca y roja, y tiene un patrón similar al de su madre.[3][2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Essu sufre de un grave deterioro cognitivo, ya que su mente ha sido quebrantada por el interminable ciclo de muerte y renacimiento que los Fusionados experimentan durante las [[Desolación\|Desolaciones]]. Su cabeza se balancea de un lado a otro y a menudo está con la mirada perdida o se ríe sola;[3] es una de las Fusionadas más desquiciados que [[Navani Kholin]] se ha encontrado.[2] No tiene ninguna discapacidad física, pero tiende a babear; tiene un asistente que lo limpia por ella.[1] Essu a menudo sigue e incluso imita a su madre, Rabeniel.[1] Es capaz de hablar y a veces pregunta por su madre, pero no la reconoce.[2] De alguna manera conoce una melodía que suele ser cantada por humanos en tabernas, y puede tararearla.[4]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Essu is tall, with a long face and red-orange hair worn in a top knot. During the singer invasion of [[Urithiru\|Urithiru]], she wears a femalen body. Her skin is marbled white and red, and has a pattern similar to that of her mother's.
-Essu suffers from severe cognitive impairment, as her mind has been broken by the unending cycle of death and rebirth that the Fused experienced during the [[Desolation\|Desolations]]. Her head flops from side to side, and she often stares off glassy-eyed or giggles to herself; she is one of the most unhinged Fused that [[Navani Kholin\|Navani Kholin]] had ever encountered. She does not have any physical impairments, but she has a tendency to drool; she has an attendant who dabs it away for her. Essu often follows and even mimics her mother, [[Raboniel\|Raboniel]]. She is capable of speaking and sometimes asks for her mother, but she does not recognize her. She somehow knows a tune usually sung by humans in taverns, and is able to hum it.
+Aunque Essu está trastornada, conserva los poderes inherentes de una [[Fusionado\|Fusionada]]. Es capaz de poseer un nuevo cuerpo de [[Cantor\|cantor]] durante la [[Verdadera Desolación]], y no puede ser asesinada de manera convencional.[1] [[Navani]] cree que Essu es el mismo tipo de Fusionada que Rabeniel, una *[[Fannahn-im\|fannahn-im]]*.[3]
 
-## Attributes and Abilities
-Although Essu is insane, she retains the inherent powers of a [[Fused\|Fused]]. She is able to possess a new [[Singer\|singer]] body during the [[True Desolation\|True Desolation]], and she cannot be killed by normal means. [[Navani\|Navani]] believes that Essu is the same brand of Fused as [[Raboniel\|Raboniel]], a *[[Fannahn-im\|fannahn-im]]*.
+## Historia
 
-## History
-At some point during the [[Heraldic Epochs\|Heraldic Epochs]] when [[Fused\|Fused]] were regularly killed and reborn, Essu went insane. Her mother, [[Raboniel\|Raboniel]], had hoped that a mother and daughter serving together would preserve their sanity, but was proven incorrect. After the [[Last Desolation\|Last Desolation]], she was trapped on [[Braize\|Braize]] for millenia with the rest of the Fused, and finally returned to [[Roshar\|Roshar]] during the [[True Desolation\|True Desolation]]. A singer family "donated" a body for her to use.
-On Roshar, Essu was in the care of her mother and joined her when she led the singer invasion of [[Urithiru\|Urithiru]]. After Raboniel captured [[Navani\|Navani]] and put her to work researching [[Lights\|Lights]], Essu was often in the room. She did not pose a danger to Navani, who was mostly confused by her presence. Raboniel later revealed to Navani that Essu was her daughter.
-Essu suffered minor injuries when Raboniel caused an explosion by attempting to mix [[Voidlight\|Voidlight]] and [[Anti-Voidlight\|Anti-Voidlight]] using a [[Raysium\|raysium]] dagger. Essu did not seem to notice the explosion. Raboniel immediately constructed another dagger and used Anti-Voidlight to permanently kill Essu; her death was quick, but painful. As Raboniel wept over Essu's corpse, Navani realized that one of Raboniel's primary motivations for her research was to discover a way to free her daughter from the endless cycle of rebirth. Raboniel confirmed that Essu was permanently gone, having consulted with the souls on [[Braize\|Braize]].
-After her death, Essu's body was burned and the ashes were returned to the family of the singer that she inhabited.
+En algún momento durante las [[Épocas Heráldicas]] cuando los [[Fusionado\|Fusionados]] eran asesinados y renacían regularmente, Essu enloqueció. Su madre, [[Rabeniel]], habían esperado que sirviendo juntas madre e hija preservarían su cordura, pero se demostró que estaban equivocadas.[2] Tras la [[Última Desolación]], estuvo atrapada en [[Braize]] durante milenios con el resto de Fusionados, regresando finalmente a [[Roshar]] durante la [[Verdadera Desolación]]. Una familia de cantores "donó" un cuerpo para que ella lo usase.[1]
 
+En Roshar, Essu estaba bajo el cuidado de su madre y se unió a ella cuando lideró la invasión de los cantores a [[Urithiru]]. Después de que Rabeniel capturase a [[Navani]] y la pusiese a trabajar investigando las [[Luces\|luces]], Essu estaba a menudo en la habitación. No representaba un peligro para Navani, quien mayormente estaba confundida por su presencia.[3][5] Rabeniel más tarde reveló a Navani que Essu era su hija.[2]
 
+Essu sufrió lesiones leves cuando Rabeniel causó una explosión al intentar mezclar [[Luz del vacío\|luz del vacío]] y [[Antiluz del vacío\|antiluz del vacío]] usando una daga de [[Raysio\|raysio]]. Essu no pareció notar la explosión. Rabeniel construyó inmediatamente otra daga y utilizó la antiluz del vacío para matar a Essu de manera permanente; su muerte fue rápida, pero dolorosa. Mientras Rabeniel lloraba sobre el cadáver de Essu, Navani se dio cuenta de que una de las motivaciones principales de Rabeniel para su investigación era descubrir una forma de liberar a su hija del interminable ciclo de renacimiento.[1][6] Rabeniel confirmó que Essu se había ido permanentemente, consultando con las almas en [[Braize]].[1][7]
 
-https://coppermind.net/wiki/Essu
+Después de su muerte, el cuerpo de Essu fue quemado y las cenizas fueron devueltas a la familia de la cantora cuyo cuerpo ella habitaba.[1]

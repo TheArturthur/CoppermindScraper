@@ -1,26 +1,26 @@
-|**Tiqqa**|
+---
+url: "https://es.coppermind.net/wiki/Tiqqa"
+---
+|**Tiqqa **||
 |-|-|
-|**Died**|1174, killed by [[Nale\|Nale]]|
-|**Residence**|[[Yeddaw\|Yeddaw]]|
-|**Nationality**|[[Tashikki\|Tashikki]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Edgedancer (novella)\|Edgedancer]]*|
+|**Fallecido **|Asesinada por [[Nale]] en el 1174|
+|**Residencia **|[[Yeddaw]]|
+|**Nacionalidad **|[[De Tashikk\|de Tashikk]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Danzante del Filo (novella)\|Danzante del Filo]]*|
 
-**Tiqqa** is an urchin girl in [[Yeddaw\|Yeddaw]] on [[Roshar\|Roshar]].
+**Tiqqa** es una chica granuja de [[Yeddaw]], en [[Roshar]].
 
-## Appearance and Personality
-She is around fifteen years old, and her name implies that she is native to [[Tashikk\|Tashikk]]. She is well-known to other urchins, who place bets on how long it will take her to escape when someone notices her stealing.
+## Apariencia y personalidad
 
-## History
-She was at a street market in Yeddaw when [[Lift\|Lift]] was following [[Nale\|Nale]], and she stole a basket of fruit from a stall. She was noticed by the shopkeeper and unfortunately ran directly towards Nale, who easily apprehended her. She panicked and drew a small knife, but Nale easily disarmed her and then immediately executed her in full public view by ramming his [[Shardblade\|Shardblade]] through her chest. The shopkeeper and other onlookers were horrified, but Nale explained that death was the prescribed punishment for assaulting an officer with a bladed weapon, and that any lesser penalty would have led to future crime.
+Tiene alrededor de quince años, y su nombre sugiere que es originaria de [[Tashikk]].[1][2] Es conocida entre el resto de jóvenes granujas, quienes apuestan sobre cuánto tardará en escapar cuando alguien la pille robando.[1]
 
->“*Her name was Tiqqa. I will remember you, Tiqqa. Because few others will.*”
-\-Lift's thoughts after witnessing Tiqqa's execution[1]
+## Historia
 
+Tiqqa se encontraba en un mercadillo en Yeddaw mientras [[Lift]] estaba siguiendo a [[Nale]]; allí, robó una cesta de fruta de un puesto. El dependiente la pilló y, desafortunadamente, fue directa hacia Nale, que la atrapó con facilidad. Entró en pánico y sacó un pequeño cuchillo, pero Nale no tardó en desarmarla e inmediatamente la ejecutó a la vista de todo el mundo al hundir su [[Hoja esquirlada\|hoja esquirlada]] en el pecho de la chica.[1] El dependiente y otros testigos se quedaron horrorizados, pero Nale les explicó que la muerte era la pena prescrita por agredir a un agente con un arma afilada y que cualquier pena menor habría dado lugar a un crimen futuro.[1]
 
-After Nale left, Lift attempted to use her [[Surgebinding\|Surgebinding]] abilities to heal Tiqqa and briefly thought it was working. A luminous figure appeared around Tiqqa, but it began vibrating and disappeared, and she could not be revived. [[Wyndle\|Wyndle]] told Lift that Tiqqa had been dead for too long for Lift to help her, and that Shardblade wounds were particularly difficult to heal unless they were attended to immediately by a powerful Surgebinder. Lift said she would remember Tiqqa, and angrily resumed her pursuit of Nale.
+>“*Se llamaba Tiqqa. Yo te recordaré, Tiqqa, porque pocos más van a hacerlo. *”
+>\- Los pensamientos de Lift tras presenciar la ejecución de Tiqqa[1]
 
-
-
-https://coppermind.net/wiki/Tiqqa
+Después de que Nale se marchara, Lift intentó emplear sus habilidades como [[Potenciación\|potenciadora]] para curar a Tiqqa y por un momento pensó que estaba funcionando. Una figura luminosa apareció en torno a Tiqqa, pero empezó a vibrar y desapareció, y no pudo ser revivida. [[Wyndle]] le dijo a Lift que Tiqqa había estado demasiado tiempo muerta para que Lift pudiera ayudarla y que las heridas de hoja esquirlada eran particularmente difíciles de curar a menos que un potenciador con suficiente poder se ocupara de ellas de manera inmediata.[1] Lift dijo que recordaría a Tiqqa y, furiosa, retomó la persecución de Nale.[1]

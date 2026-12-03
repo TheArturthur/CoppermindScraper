@@ -1,16 +1,17 @@
-|**Vardinar**|
+---
+url: "https://es.coppermind.net/wiki/Vardinar"
+---
+|**Vardinar **||
 |-|-|
-|**Groups**|[[Kholinar Wall Guard\|Kholinar Wall Guard]]|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Grupo **|[[Guardia de la Muralla de Kholinar]]🐱︎|
+|**Residencia **|[[Kholinar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Vardinar** is a member of the [[Kholinar Wall Guard\|Kholinar Wall Guard]] in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]].
-Vardinar came to know [[Kaladin\|Kaladin]] as a fellow soldier when Kaladin was investigating [[Azure\|Azure's]] activities during the [[Siege of Kholinar\|Siege of Kholinar]]. Vardinar is not mentioned as part of [[Noro\|Noro's]] squad, but he may have been in the same platoon, since Kaladin knows him by name.
-Kaladin tasked him with taking command of two squads from the Eighth Platoon to defend against the [[Fused\|Fused]] during the Battle of [[Kholinar Palace\|Kholinar Palace]]. Vardinar led the squads to one of the palace's towers to try and use archery against the Fused. Kaladin soon noted that the Fused must have "swept" the tower using [[Lashing\|Lashings]], as injured or dead men were falling to the wall below. It is not known if Vardinar was among the few survivors of the battle.
+**Vardinar** es un miembro de la [[Guardia de la Muralla de Kholinar]] en [[Alezkar]] en [[Roshar]].[1]
 
+Vardinar conoció a [[Kaladin]] como soldado compañero cuando Kaladin investigaba las actividades de [[Celeste]] durante el [[Asedio a Kholinar\|asedio a Kholinar]]. No se menciona a Vardinar como parte del escuadrón de [[Noro]], pero podrían haber estado en el mismo pelotón, puesto que Kaladin lo conoce por su nombre.[1]
 
-
-https://coppermind.net/wiki/Vardinar
+Kaladin le encargó comandar dos escuadrones del Octavo Pelotón para la defensa contra los [[Fusionado\|Fusionados]] durante la batalla del [[Palacio de Kholinar\|palacio de Kholinar]]. Vardinar dirigió a los escuadrones a una de las torres del palacio para intentar usar arqueros contra los Fusionados. Kaladin se percató rápidamente de que los Fusionados debían de haber "limpiado" la torre empleando [[Enlace\|enlaces]], ya que hombres lesionados o muertos estaban cayendo a la muralla de debajo.[1] No se sabe si Vardinar estaba entre los pocos supervivientes de la batalla.

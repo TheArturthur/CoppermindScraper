@@ -1,18 +1,18 @@
-|**Avado**|
+---
+url: "https://es.coppermind.net/wiki/Avado"
+---
+|**Avado **||
 |-|-|
-|**Profession**|Merchant|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Mercader|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Avado** is a non-Alethi merchant on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
+**Avado** es un mercader no alezi de [[Roshar]] durante la [[Era de la Soledad]].[1]
 
-## Appearance and Personality
-Nothing is known of Avado's appearance. He is a clever man and a skilled enough merchant to anticipate potential changes in the trade markets due to the assassination of the king. He is also a kind man, friendly enough to inquire after strangers standing by the side of the road.
+## Apariencia y personalidad
 
-## History
-Shortly after King [[Gavilar Kholin\|Gavilar Kholin's]] assassination by [[Szeth\|Szeth]], Avado realized that the [[Alethi\|Alethi]] might mistreat foreigners. He decided to leave Alethkar for a friendlier trade environment in [[Jah Keved\|Jah Keved]]. Avado noticed Szeth standing by the side of the road, having retrieved his Oathstone where the [[Parshendi\|Parshendi]] had discarded it, and inquired about the [[Shin\|Shin]] man. Szeth was then forced to explain his nature as [[Truthless\|Truthless]] and give the Oathstone to Avado. The two traveled together to Jah Keved, Avado unaware that he was harboring the king's assassin.
+No se conoce nada de la apariencia de Avado. Es un hombre listo y un mercader lo bastante competente como para anticipar cambios en los mercados debido al asesinato del rey.[1] También es un hombre amable, lo bastante amistoso como para preocuparse por extraños en el borde del camino.
 
+## Historia
 
-
-https://coppermind.net/wiki/Avado
+Poco después del asesinato del rey [[Gavilar Kholin]] perpetrado por [[Szeth]], Avado se dio cuenta de que los [[Alezi\|alezi]] podrían tratar mal a lo foráneos.[1] Decidió salir de Alezkar por lugares donde el comercio fuese más amistosos como [[Jah Keved]]. Avado se dio cuenta de que Szeth estaba en el borde de la carretera, habiendo recuperado su Piedra Jurada de donde los [[Parshendi\|parshendi]] se deshicieron de ella, y se preocupó por el hombre [[Shin\|shin]]. Szeth  fue entonces forzado a explicar su naturaleza de [[Sinverdad]] y darle la Piedra Jurada a Avado. Ambos viajaron a Jah Keved, sin que Avado supiera que llevaba al asesino del rey.

@@ -1,12 +1,11 @@
-|**Kessi**|
+---
+url: "https://es.coppermind.net/wiki/Kessi"
+---
+|**Kessi **||
 |-|-|
-|**Abilities**|[[/wiki/Brass#Allomantic Use]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Capacidades **|[[Latón\|Aplacador]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Kessi** is a woman kidnapped by the [[Set\|Set]] on [[Scadrial\|Scadrial]]. She was a [[Brass\|brass]] [[Misting\|Misting]] (aka a [[Soother\|Soother]]). She was kidnapped as part of the operation codenamed as the [[Community\|Community]] and lived in [[Wayfarer\|Wayfarer]] for five years. She helped [[Marasi\|Marasi]] drain [[Autonomy\|Autonomy]]’s [[Perpendicularity\|perpendicularity]] after which she left Wayfarer with Marasi.
-
-
-
-https://coppermind.net/wiki/Kessi
+**Kessi** es una mujer secuestrada por [[El Grupo\|el Grupo]] en [[Scadrial]]. Era una [[Brumoso\|brumosa]] de [[Latón\|latón]] (también denominada [[Aplacador\|aplacadora]]).[1] Fue secuestrada como parte de una operación llamada en código como [[La Comunidad\|la Comunidad]] y vivió en [[Peregrino]] durante cinco años. Ayudó a [[Marasi]] a drenar la [[Perpendicularidad\|perpendicularidad]] de [[Autonomía]] tras lo cual abandonó la Comunidad con Marasi.[1][2][3]

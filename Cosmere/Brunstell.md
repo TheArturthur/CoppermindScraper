@@ -1,26 +1,31 @@
-|**Brunstell**|
+---
+url: "https://es.coppermind.net/wiki/Brunstell"
+---
+|**Brunstell **||
 |-|-|
-|**Type**|Airship|
-|**Creators**|[[Southern Scadrian\|Southern Scadrians]]|
-|**Captain**|[[Jordis\|Jordis]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Dirigible|
+|**Creadores **|[[Scadriano del sur\|Scadrianos del sur]]|
+|**Capitán **|[[Jordis]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“* This ship is filled with enigmas.*”
-\- Professor Irich[1]
+>“* Esta nave está repleta de enigmas. *”
+>\- El profesor Irich[1]
 
+La ***Brunstell*** es una nave [[Malwish\|malwish]] [[Scadriano del sur\|scadriana del sur]] capitaneada por [[Jordis]]. Está hecha de madera y tiene tres pisos.[2] Su parte superior es amplia y lisa, y sus regalas asemejan el remate almenado de las murallas de un fortín o una torre antigua.[3] Su apariencia es similar a la de un barco pero con alas. Sus pasillos tienen intrincados diseños y decoraciones en las pareces y techos. Es probable que obtenga su energía gracias a la tecnología [[Alomancia\|alomántica]] del sur de Scadrial. Tiene un bote salvavidas llamado *[[Wilg]]* que también funciona gracias a la alomancia.
 
-***Brunstell*** is a [[Malwish\|Malwish]] [[Southern Scadrian\|Southern Scadrian]] airship captained by [[Jordis\|Jordis]]. It is constructed of wood and is three stories tall. It has a broad, flat top with crenelated edges, like a castle's battlement. It is similar in appearance to a boat, but with wings. The hallways have intricate designs and decorations on the walls and ceilings. It is likely powered by Southern Scadrian [[Allomancy\|allomantic]] technology. It has an allomancy powered life boat called the *[[Wilg\|Wilg]]*. 
+## Historia
 
-## History
-The *Brunstell* set off from Southern Scadrial on a mission to find the [[Sovereign's temple\|Sovereign's temple]] and the [[Bands of Mourning\|Bands of Mourning]]. Its crew had around one hundred members who refer to the ship as male. A storm caused it to crash in the [[Elendel Basin\|Elendel Basin]] town of [[Dulsing\|Dulsing]] where its surviving crew were captured by the [[Set\|Set]]. A large walled compound was build around the crashed ship. Professor [[Irich\|Irich]] is studying the vessel in an attempt to understand its technology.
-Professor Irich told visiting scientists Lady [[Stansi\|Stansi]] and Lord [[Stanoux\|Stanoux]] that the vessel has sophisticated plumbing. There are rooms whose purpose is a total mystery; a room with black hoods hanging from the ceiling, and another with what appear to be musical instruments which make no sound. There are restrooms for male and female genders, but also a third version with an unknown symbol.
-In an attempt to interrogate the surviving crew, Irich had the members tortured and killed. More than half of the crew were killed in the crash and following imprisonment. [[Allik Neverfar\|Allik Neverfar]] survived and escaped aboard *Wilg* when he was rescued by [[Marasi Colms\|Marasi Colms]].
+La *Brunstell* parte del sur de Scadrial con el objetivo de encontrar el [[Templo del Soberano]] y los [[Brazales de Duelo]]. Su tripulación consta de unos cien miembros que se refieren a la nave en masculino.[4] Una tormenta hace que se estrelle en [[Dulsing]], en la [[Cuenca de Elendel]], donde sus miembros son capturados por [[El Grupo\|el Grupo]]. Éstos construyen un complejo amurallado alrededor de la nave naufragada. El profesor [[Irich]] estudia la nave para intentar comprender su tecnología.
 
-## Crew
-[[Jordis\|Jordis]] - captain
-[[Allik Neverfar\|Allik Neverfar]]
-[[Svel\|Svel]]
+El profesor Irich informa a lady [[Stansi]] y lord [[Stanoux]], científicos visitantes, de que la nave tiene un sofisticado sistema de tuberías. Hay habitaciones cuyo propósito es todo un misterio: una habitación con capuchas negras colgando del techo y otra con lo que parecen ser instrumentos musicales que no hacen ningún sonido. Hay baños para hombres y mujeres, pero también para un tercer género con un símbolo desconocido.[1]
 
+Intentando interrogar a la tripulación superviviente, Irich hace que sus miembros sean torturados y asesinados. Más de la mitad de la tripulación muere entre el naufragio y en prisión.[5] [[Allik Nuncalejos]] sobrevive y escapa a bordo de *Wilg*, momento en que es rescatado por [[Marasi Colms]].
 
-https://coppermind.net/wiki/Brunstell
+## Tripulación
+
+- [[Jordis]] - capitán
+
+- [[Allik Nuncalejos]]
+
+- [[Svel]][6]

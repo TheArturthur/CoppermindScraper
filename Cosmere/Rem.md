@@ -1,18 +1,18 @@
-|**Rem**|
+---
+url: "https://es.coppermind.net/wiki/Rem"
+---
+|**Rem **||
 |-|-|
-|**Spouse**|[[Ned\|Ned]]|
-|**Died**||
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Cónyuge **|[[Ned]]|
+|**Fallecido **|[1]|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Rem** is a woman who lives in [[Urithiru\|Urithiru]] on [[Roshar\|Roshar]]. She previously lived in Highprince [[Torol Sadeas\|Torol Sadeas's]] warcamp at the [[Shattered Plains\|Shattered Plains]]. She is killed by her husband [[Ned\|Ned]] outside of [[All's Alley\|All's Alley]].
+**Rem** es una mujer que vive en [[Urithiru]] en [[Roshar]]. Anteriormente, vivía en el campamento de guerra del alto príncipe [[Torol Sadeas]] en las [[Llanuras Quebradas]].[1] Fue asesinada por su marido [[Ned]] fuera del [[Callejón de Todos]].[1]
 
-## History
-Rem followed her husband Ned to the [[Shattered Plains\|Shattered Plains]], and then to Urithiru. Shortly following their arrival in Urithiru, Rem was strangled by a drunken Ned after she attempted to get him to leave All's Alley. During the attack, Ned scraped Rem's face with the ring that he was wearing. The next day, one of the barmaids at All's Alley was also killed in the exact same way. The hired thugs who protected the bar knew both Rem and Ned, and were unsurprised when Rem was killed. [[Betha\|Betha]], one of the thugs, had planned to leave any actions against Ned to [[Aladar\|Aladar's]] police force, however, after the death of the barmaid, the thugs took matters into their own hands and killed him.
-[[Shallan\|Shallan]] learned of Rem's death from Betha while investigating murders that might be related to Sadeas's death. She later realized that the barmaid had been killed by the [[Unmade\|Unmade]] [[Re-Shephir\|Re-Shephir]], who had copied the initial murder of Rem.
+## Historia
 
+Rem siguió a su marido Ned a las [[Llanuras Quebradas]], y después a Urithiru. Poco después de su llegada a Urithiru, Rem fue estrangulada por un Ned borracho después de que intentara llevárselo a rastras del bar. Durante el ataque, Ned le arañó la cara a Rem con el anillo que llevaba. Al día siguiente, una de las camareras del Callejón de Todos fue asesinada de la misma forma. Los matones contratados que protegían el bar conocía tanto a Rem como a Ned, y no se sorprendieron cuando Rem fue asesinada.. [[Betha]], una de los matones, tenía planeado dejar cualquier acción contra Ned a la fuerza policial de [[Aladar]]; sin embargo, tras la muerte de la camarera, los matones se encargaron ellos mismos y mataron a Ned.[1]
 
-
-https://coppermind.net/wiki/Rem
+[[Shallan]] se enteró de la muerte de Rem a través de Betha mientras investigaba los asesinatos que podían tener relación con la muerte de Sadeas. Más tarde se percataría de que la camarera había sido asesinada por la [[Deshecho\|Deshecha]] [[Re-Shephir]], copiando el asesinato de Rem.[2]

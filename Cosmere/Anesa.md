@@ -1,13 +1,12 @@
-|**Anesa**|
+---
+url: "https://es.coppermind.net/wiki/Anesa"
+---
+|**Anesa **||
 |-|-|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Anesa** is a [[Lighteyed\|lighteyed]] attendant of [[Navani Kholin\|Navani Kholin's]] in [[Urithiru\|Urithiru]] on [[Roshar\|Roshar]].
-On the day the [[Coalition of monarchs\|coalition's]] army leaves Urithiru for [[Azir\|Azir]] and eventually [[Emul\|Emul]], Anesa goes over several reports on the state of the city with Navani on the way to the atrium. There, Anesa accompanies Navani as she inspects a hidden room that one of her scholars discovered and to which a [[Stoneward\|Stoneward]] has recently created access. Though Navani has no answer for her regarding why the room would be sealed off, [[Falilar\|Falilar]] promises to investigate the gemstone hidden in the stone of the doorway to see if it is a [[Fabrial\|fabrial]] of some sort.
+**Anesa** es una ayudante [[Ojos claros\|ojos claros]] de [[Navani Kholin]] en [[Urithiru]], [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Anesa
+En el día en el que el ejercito de la [[Coalición de monarcas\|coalición]] parte de Urithiru hacia [[Azir]], para llegar a [[Emul]], repasa varios informes sobre el estado de la ciudad con Navani de camino al atrio. Allí, Anesa acompaña a Navani mientras inspecciona una habitación oculta que una de sus eruditas ha descubierto y que recientemente un [[Custodio de la Piedra]] ha abierto su acceso. Aunque Navani no tiene una respuesta para ella respecto a por qué la habitación estaría sellada, [[Falilar]] promete investigar la gema incrustada en la piedra de la puerta para descubrir si se trata de algún tipo de [[Fabrial\|fabrial]].[1]

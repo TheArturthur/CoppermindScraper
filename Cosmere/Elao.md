@@ -1,15 +1,13 @@
-|**Elao**|
+---
+url: "https://es.coppermind.net/wiki/Elao"
+---
+|**Elao **||
 |-|-|
-|**Religion**|[[Shu-Korath\|Shu-Korath]]|
-|**Residence**|[[Kae\|Kae]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Elao** is an [[Arelene\|Arelene]] servant in King [[Iadon\|Iadon's]] palace on [[Sel\|Sel]]. She is an old woman. Her name is based on [[/wiki/Aon#Ela]], meaning focus or center.
-She brought [[Raoden\|Raoden]] fruit on the morning when the [[Shaod\|Shaod]] took him, and was the first to see Raoden in this form. Upon seeing Raoden, she swore to [[Domi\|Domi]], trembled, and grabbed the [[Korathi\|Korathi]] pendant she wore. She then hastily ran away.
+**Elao**, una mujer anciana, es una sirvienta que trabaja en el palacio de [[Arelon]] en [[Sel]].[1]
 
-
-
-https://coppermind.net/wiki/Elao
+Fue ella quien le llevó fruta a [[Raoden]] la mañana en la que la [[Shaod]] le tomó, y fue la primera en ver a Raoden de esta manera.[1] Nada más verlo, juró en el nombre de Domi, tembló y aferró el colgante [[Korathi\|korathi]] que llevaba puesto.

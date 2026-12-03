@@ -1,16 +1,15 @@
-|**Varas**|
+---
+url: "https://es.coppermind.net/wiki/Varas"
+---
+|**Varas **||
 |-|-|
-|**Relatives**|[[Taravangian\|Taravangian]]|
-|**Profession**|Scholar in the [[Palanaeum\|Palanaeum]]|
-|**Residence**|[[Kharbranth\|Kharbranth]]|
-|**Nationality**|[[Kharbranthian\|Kharbranthian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Parientes **|[[Taravangian]]|
+|**Oficio **|Erudito en el [[Palaneo]]|
+|**Residencia **|[[Kharbranth]]|
+|**Nacionalidad **|[[De Kharbranth\|de Kharbranth]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Varas** is the assistant chief of collections in the [[Palanaeum\|Palanaeum]].
-He is a distant cousin of king [[Taravangian\|Taravangian]], and showed the king a drawing of [[Shallan\|Shallan's]].
+**Varas** es el ayudante jefe de las colecciones en el [[Palaneo]].[1]
 
-
-
-https://coppermind.net/wiki/Varas
+Es primo lejano del rey [[Taravangian]], al que le mostró un dibujo de [[Shallan]].

@@ -1,12 +1,15 @@
-|**Yeong-Gwang**|
+---
+url: "https://es.coppermind.net/wiki/Yeong-Gwang"
+aliases:
+  - "Yeongiano"
+---
+|**Yeong-Gwang **||
 |-|-|
-|**Type**|Spacecraft|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|**Tipo **|Nave espacial|
+|**Universo **|[[Citoverso]]|
 
-The ***Yeong-Gwang*** was a ship in the old fleet which carried humanity to [[Detritus\|Detritus]].
-The residents and descendants are known as **Yeongian**, and are mostly ethnically Chinese or Korean.
-After landing, they formed a clan and used their hydroponics knowledge to become underground farmers in a cavern close to Igneous. The food grown by this clan is of high value and is only available to those who have multiple achievement or industry merits. [[Bim\|Bim]] is from that clan.
+El ***Yeong-Gwang*** era una nave de la antigua flota que llevaba a la humanidad a [[Detritus]].
 
+Los residentes y descendientes son conocidos como **yeongianos**, y en su mayoría son de etnia china o coreana.[1]
 
-
-https://coppermind.net/wiki/Yeong-Gwang
+Tras aterrizar, formaron un clan y utilizaron sus conocimientos de hidroponía para convertirse en agricultores subterráneos en una caverna cercana a Ígnea. Los alimentos cultivados por este clan son de alto valor y sólo están disponibles para aquellos que tienen múltiples méritos de logros o de la industria. [[Bim]] es de ese clan.[1]

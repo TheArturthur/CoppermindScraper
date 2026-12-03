@@ -1,117 +1,102 @@
-|**Cladent**|
+---
+url: "https://es.coppermind.net/wiki/Cladent"
+aliases:
+  - "Clubs"
+---
+|**Cladent **||
 |-|-|
-||
-|**Family**|
-|**Siblings**|[[Margel\|Margel]]|
-|**Relatives**|[[Spook\|Spook]]|
-|**Died**|1024 [[Final Empire\|FE]]|
-|**Abilities**|[[/wiki/Copper#Allomantic Use]]|
-|**Aliases**|Clubs, Uncle Crusty|
-|**Groups**|[[Kelsier's crew\|Kelsier's crew]], Venture army, [[Preservers\|Preservers]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|![[attachments/200px-Clubs_with_Pipe_by_Ydunn_Lopez.jpeg]]||
+|**Familia **||
+|**Hermanos **|[[Margel]]|
+|**Parientes **|[[Fantasma]]|
+|**Fallecido **|1024 [[Imperio Final\|IF]]|
+|**Capacidades **|[[Cobre\|Ahumador]]|
+|**Apodos **|Clubs, tío Cascarrabias[1]|
+|**Grupo **|[[Banda de Kelsier]]🐱︎, Ejército de Venture, [[Preservadores]]🐱︎|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)]]*|
 
->“*The Lord Ruler is going to get me sooner or later. At least this way I get to spit in his face as I go. Overthrowing the Final Empire? It’s got style.*”
-\-Clubs to Dockson[2]
+>“*El [[Lord Legislador\|lord Legislador]] me encontrará también a mí tarde o temprano. Al menos de esta forma podré escupirle a la cara. Derrocar al Imperio Final... Tiene estilo. *”
+>\- Clubs a Dockson.[2]
 
+**Cladent** [3] es un [[Skaa\|skaa]] [[Brumoso\|brumoso]] de [[Cobre\|cobre]] (también denominado [[Ahumador\|ahumador]]) del [[Imperio Final]] en [[Scadrial]].[4] Es miembro de la banda de Kelsier y se le conoce con el apodo de **Clubs**.
 
-**Cladent** is a [[Skaa\|skaa]] [[Copper\|copper]] [[Misting\|Misting]] (aka a [[Smoker\|Smoker]]) from the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]]. He is a member of [[Kelsier\|Kelsier's]] thieving crew and goes by the nickname **Clubs**.
+## Apariencia y personalidad
 
-## Contents
+>“*Y no me sonrías. Lo odio. *”
+>\- Clubs a Kelsier.[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+![[attachments/230px-Clubs_portrait.png|]] 
+Clubs es, por lo general, un individuo huraño que suele mostrar un comportamiento sombrío y pesimista. Tiene un rostro enjuto que a menudo se compara con un trozo de madera nudosa. Al encontrarse por primera vez con otros, puede parecer hostil y desconfiado. Aunque parece mayor que Brisa, sigue estando en buena forma física. A pesar de ello, camina cojeando. El origen es una larga cicatriz retorcida que le recorre la pantorrilla y el muslo, que recibió durante una refriega mientras estaba al servicio del [[Lord Legislador\|lord Legislador]][5][6]. Por lo general, ve a los que le rodean con desaprobación, pero es considerado leal y digno de confianza por [[Kelsier]]. Desconfía ferozmente de los [[Aplacador\|aplacadores]] y de los [[Encendedor\|encendedores]] debido a su capacidad para manipular las emociones de la gente. Aunque es inmune a su [[Alomancia\|alomancia]], sigue viendo a ambos brumosos como manipuladores. Sin embargo, más tarde llega a disfrutar de la compañía de [[Brisa]], hasta el punto de beber con él todas las noches.[7]
 
-2. [[#Allomancy]] 
-2. [[#Military Prowess]] 
+Para los que le conocen bien, Clubs es un hombre de rara comprensión y humor.[8] Cuando sonríe, tiene una mirada decididamente retorcida. [2]
 
+## Atributos y habilidades
 
-3 History. [[#History]] 
+### Alomancia
 
-3. [[#Early Life]] 
-3. [[#The Skaa Rebellion]] 
+![[attachments/230px-MB-Deckbuilder_Card_-_Coppercloud_by_Artur_Mosca.jpg|*Coppercloud*, con <<Kelsier\|Kelsier>> y <<Mare\|Mare>>]] 
+Al ser un [[Brumoso\|brumoso]], Clubs sólo es capaz de quemar uno de los metales alománticos. [[Romper\|Rompió]] durante su estancia en el ejército del [[Lord Legislador\|lord Legislador]], en su último combate, en el que fue herido y luego despedido.[9] Después de Romper, Clubs descubrió que era capaz de quemar cobre. Como [[Ahumador\|ahumador]], puede crear una nube de cobre a su alrededor que bloquea el sentido del [[Bronce\|bronce]] de los [[Buscador\|buscadores]] y [[Alomancia\|nacidos de la bruma]]. Esta habilidad se extiende más allá de él mismo, y permite que otros utilicen la alomancia cerca de él, sin ser descubiertos. Quemar cobre también le hace inmune a cualquier alomancia emocional.[10]
 
-3. [[#Kelsier.27s Crew]] 
-3. [[#The Skaa Riots and the Death of the Lord Ruler]] 
-3. [[#The Battle of Luthadel]] 
+### Proezas militares
 
+Durante casi un año, Clubs actúa como general de las fuerzas militares de [[Elend]], y es el miembro del equipo de [[Kelsier]] elegido para dirigir el asalto al palacio del lord Legislador.[1][6] Clubs adquirió esta destreza militar y liderazgo durante su estancia en el ejército del lord Legislador como oficial. No está claro cuántos soldados dirigió durante su época, ni cuánto tiempo sirvió allí, pero tiene una gran habilidad para liderar grandes grupos de combatientes.*[Falta cita]*
 
+Durante su servicio en el ejército del lord Legislador, nunca pierde una batalla, aunque eso se debe a que cuenta con [[Koloss\|koloss]] de su lado.*[Falta cita]*
 
+## Historia
 
-4 Relationships. [[#Relationships]] 
+### Historia temprana
 
-4. [[#Spook]] 
-4. [[#Breeze]] 
-4. [[#Sazed]] 
+Antes de unirse a la [[Banda de Kelsier\|banda de Kelsier]] Clubs trabajaba como maestro carpintero y era un mercader skaa en Luthadel. Su taller de carpintería, que también funcionaba como base de operaciones y escondite de la banda de Kelsier, era conocido como una destacada tienda de artesanía skaa.[3] Antes de esto, Cladent trabajó como soldado en el ejército del lord Legislador con cierto nivel de mando. Durante el tiempo que luchó en el sureste, se [[Romper\|Rompió]], convirtiéndose en un [[Ahumador\|ahumador]].[11][9] Tras ser herido y dado de alta, Clubs se unió a los bajos fondos. Una vez que abrió su tienda, empleó a varios aprendices de carpinteros.[12] "Adoptó" a su sobrino, [[Fantasma]], después de que éste Rompiera y empezara a mostrar signos de poder utilizar la alomancia. Intercambió con el padre de Fantasma una bolsa de monedas a cambio de no matarlo, y luego lo llevó de vuelta a Luthadel.[13]
 
+### La revuelta
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+#### La banda de kelsier
 
+![[attachments/230px-Clubs_with_hat_by_Marie_Seeberger.jpg|]] 
+Una vez que la banda de Kelsier utilizó la tienda de Clubs como base secreta de operaciones en Luthadel, se le encargó que mantuviera una [[Nube de cobre\|nube de cobre]] alrededor de su tienda para proteger a los que estaban dentro de los [[Buscador\|buscadores]] curiosos. También sirvió de anfitrión para la banda, ofreciéndoles un lugar para dormir, comer y bañarse cuando lo necesitan. Aunque era esencial para el grupo, Clubs rara vez salía de la tienda, ya que era el principal ahumador de la banda, aunque también empleó a muchos ayudantes de carpintería que también son ahumadores.[14]
 
-## Appearance and Personality
->“*And don't smile at me...I hate that.*”
-\-Clubs to Kelsier[2]
+#### Los disturbios skaa y la muerte del lord Legislador
 
+Después de que Kelsier fuera asesinado y los skaa empiecen a amotinarse y a luchar en su nombre, [[OreSeur\|Renoux]] revela que Clubs fue el miembro de la banda elegido por Kelsier para dirigir a los skaa en su ataque directo a Kredik Shaw.[6] Tras la derrota del [[Lord Legislador\|lord Legislador]], Elend nombró a Clubs general de sus ejércitos.[1]
 
- 
-Clubs is generally a surly individual who often displays a grim and pessimistic demeanor. He has a gnarled face that's often compared to a piece of knotted wood. Upon first meeting others, he can come across as hostile and untrusting. Although he appears to be older than [[Breeze\|Breeze]], he is still physically fit. In spite of this, he walks with a limping gait, the source of which is a long twisting scar that runs up his calf and thigh, which he received during a skirmish while in the employ of the [[Lord Ruler\|Lord Ruler]] He generally regards those around him with disapproval, but viewed as loyal and trustworthy by [[Kelsier\|Kelsier]]. He fiercely distrusts [[Soother\|Soothers]] and [[Rioter\|Rioters]] due to their ability to manipulate people's emotions. Even though he is immune to their [[Allomancy\|Allomancy]], he still sees both types of Mistings as manipulative. However, he later comes to enjoy being around [[Breeze\|Breeze]], to the point of drinking with him every night.
-To those that know him very well, Clubs is a man of rare understanding and humor. When he smiles, it has a decidedly twisted look on his face. 
+Clubs no tenía fama de ser un hombre religioso, por lo que no le gustaba que el capitán [[Demoux]] predicara sobre la [[Iglesia del Superviviente]] a sus tropas.[15]
 
-## Attributes and Abilities
-### Allomancy
-  *Coppercloud*, with <<Kelsier\|Kelsier>> and <<Mare\|Mare>>
-Being a [[Misting\|Misting]], Clubs is only capable of burning one of the Allomantic metals. He [[Snapping\|Snapped]] during his time in the [[Lord Ruler\|Lord Ruler's]] army, in his last fight, where he was wounded and then discharged. After Snapping, Clubs discovered he was capable of burning copper. As a [[Smoker\|Smoker]], Clubs is able to create a coppercloud around him that blocks the [[Bronze\|bronze]] sense of [[Seeker\|Seekers]] and [[Allomancy\|Mistborn]]. This ability extends beyond himself, and allows others to use Allomancy near him, without being discovered. Burning copper will also make him immune to any emotional Allomancy.
+Más tarde, Clubs llegó a entablar amistad con Brisa. Los dos pasaban a menudo por las noches conversando y bebiendo en la Fortaleza Venture.
 
-### Military Prowess
-For nearly a year, Clubs acts as the general for [[Elend\|Elend's]] military forces, and he is [[Kelsier\|Kelsier's]] chosen team member to lead the assault against the Lord Ruler's palace. Clubs gained his military prowess and leadership skills during his time in the Lord Ruler's army as an officer. It is unclear how many soldiers he led during his time, or how long he served there, but he has quite the knack for leading large groups of fighters.
-During his service in the Lord Ruler's army, he never loses a battle, though that is due to his having [[Koloss\|koloss]] on his side.
+#### La batalla de Luthadel
 
-## History
-### Early Life
-Prior to joining [[Kelsier's crew\|Kelsier's crew]] Clubs worked as a master carpenter and was a skaa merchant in Luthadel. His woodworking shop, which also operated as a base of operations and hideout for Kelsier's crew, was known as a prominent skaa craftsman's shop. Before this, Cladent worked as a soldier in the [[Lord Ruler\|Lord Ruler]]’s army with some level command. During his time fighting in the southeast, he Snapped, becoming a Smoker. After being injured and discharged, Clubs joined the underground. Once he opened up his shop, he employed several apprentice carpenters. He "adopted" his nephew, [[Spook\|Spook]], after the latter Snapped and started showing signs of being able to use Allomancy. He traded Spook's father a bag of coins in exchange for not killing him, and then took him back to Luthadel.
+Antes de la [[Batalla de Luthadel]], [[Sazed]] intentó enseñarle la religión de los [[Dadradah]], que se centra en el arte y la artesanía. Sazed comentó que el cuidado que Clubs dedicaba a su carpintería demostraba que su verdadera pasión era el arte, no la guerra. Como muestra de la fe de los Dadradah, le dió a Clubs un pequeño disco de madera tallado con la imagen de un pincel.[16] Durante la batalla propiamente dicha, Clubs acabó luchando en la puerta de Cinc con Brisa cerca.[8]
 
-### The Skaa Rebellion
-#### Kelsier's Crew
- 
-Once Kelsier's crew used Club's shop as a secret base of operations in Luthadel, he was tasked with maintaining a [[Coppercloud\|coppercloud]] around his shop to protect those inside from prying [[Seeker\|Seekers]]. He also served as host for the crew, offering them a place to sleep, eat, and bathe as needed. While essential to the crew, Clubs rarely left the shop as he was the crew's primary Smoker, though he also employed many assistant carpenters who were also Smokers.
+Murió durante la batalla de Luthadel, asesinado por un koloss mientras salvaba a Brisa.[17] Más tarde, Sazed encontró el disco de madera que dio a Clubs atado al cadáver del hombre.[18]
 
-#### The Skaa Riots and the Death of the Lord Ruler
-After Kelsier was killed and the skaa begin to riot and fight back in his name, it [[OreSeur\|Renoux]] revealed that Clubs was Kelsier's chosen crew member to lead the skaa in their direct attack on Kredik Shaw. After the [[Lord Ruler\|Lord Ruler]] was defeated, Elend appointed Clubs as the general of his armies.
-Clubs was not known to be a religious man, and so he disliked Captain [[Demoux\|Demoux]] preaching the [[Church of the Survivor\|Church of the Survivor]] to his troops.
-Clubs later came to befriend Breeze. The two often spent time in the evenings conversing and drinking at Keep Venture.
+## Relaciones
 
-#### The Battle of Luthadel
-Before the [[Battle of Luthadel\|Battle of Luthadel]], [[Sazed\|Sazed]] tried to teach him about the religion of [[Dadradah\|Dadradah]], which focused on art and craftsmanship. Sazed remarked that the care that Clubs devoted to his carpentry showed his true passion to be art, not warfare. As a token of the Dadradah faith, he gave Clubs a small wooden disk carved with the image of a brush. During the battle itself, Clubs ended up fighting at Zinc Gate with Breeze nearby.
-He died during the Battle of Luthadel, killed by a koloss while saving Breeze. Later on, Sazed found the wooden disk that he gave Clubs tied to the man's corpse.
+### Fantasma
 
-## Relationships
-### Spook
->“*I just wanted to show you what real carpenters are up to, old man.*”
-\-Spook[1]
+>“*Quería enseñarte lo que hacen los carpinteros de verdad, viejo. *”
+>\- Fantasma.[1]
 
+Fantasma pasó la mayor parte de su vida con Clubs. Al ser rescatado por él cuando era pequeño, Clubs era una figura paterna para Fantasma.[19] Tenían una relación peculiar y, una vez que Fantasma ganó confianza y empezó a dejar de ser un niño torpe, a menudo se refería a Clubs como "tío Cascarrabias".[1] Fantasma trabajaba a menudo como recadero de Clubs en su carpintería y, en general, le gustaba estar cerca de él.[2] Antes de la [[Batalla de Luthadel]] Clubs envió a Fantasma con Vin y Elend a buscar el [[Pozo de la Ascensión]] en el norte. Clubs sabía, cuando envió a Fantasma con Elend y Vin, que no volvería a verle, que le estaba diciendo "adiós". [20]
 
-Spook spent the majority of his life with Clubs. Being rescued by Clubs as a small child, Clubs was a father figure to Spook. They had a peculiar relationship and once Spook gained confidence and began to grow out of his awkward boyish nature, he would often refer to Clubs as "Uncle Crusty." Spook often worked as an errand boy for Clubs at his carpentry shop and generally liked to be close to him. Before the [[Battle of Luthadel\|Battle of Luthadel]] Clubs sent Spook away with Vin and Elend to find the [[Well of Ascension\|Well of Ascension]] in the north. Clubs knew when he sent Spook with Elend and Vin, that he would never see him again, that he was saying "goodbye."
+### Brisa
 
-### Breeze
->“*You're not as bad as most.*”
-\-Clubs talking to Breeze about Soothers[7]
+>“*No eres tan malo como la mayoría. *”
+>\- Clubs hablando con Brisa sobre los aplacadores.[7]
 
-
-Clubs has a special relationship with Breeze, and one that had developed over time. Initially, Clubs did not like Breeze at all, and felt that he could not trust him. Feeling that Breeze was especially skilled at manipulating people. Their relationship grew, however, to the point where they began meeting together every night to share a drink and each other's company.  During the Battle of Luthadel, Clubs saves Breeze from death by pushing him out of the way of a koloss's sword, which results in Clubs's death by nearly being cut in two.
+Clubs tiene una relación especial con Brisa, que se ha desarrollado con el tiempo. Al principio, a Clubs no le gustaba nada Brisa, y sentía que no podía confiar en él. Pensaba que era especialmente hábil para manipular a la gente.[2] Sin embargo, su relación creció hasta el punto de que empezaron a reunirse todas las noches para compartir una bebida y la compañía del otro.[7] Durante la Batalla de Luthadel, Clubs salva a Brisa de una muerte segura empujándolo fuera del alcance de la espada de un koloss, lo que provoca la muerte de Clubs al quedar casi cortado en dos.[17]
 
 ### Sazed
->“*You must live as a soldier . . . But you can still dream like an artist. Here. I had this made for you. It is a symbol of the Dadradah faith. To its people, being an artist was a higher calling, even, than being a priest.*”
-\-Sazed to Clubs[16]
 
+>“*Debes vivir como un soldado. Pero puedes seguir soñando como un artista. Toma. Hice esto para ti. Es un símbolo de la fe Dadradah. Para su pueblo, la llamada del arte era aún más elevada que la del sacerdocio. *”
+>\- Sazed a Clubs.[16]
 
-Initially Clubs and Sazed did not have much interaction; however, as time went on they began to spend more and more time together. During one of their final interactions before the Battle of Luthadel, Sazed suggests a religion for Clubs. He mentions that after a conversation about situational morality, he thought of the religion of Dadradah. Initially Clubs was not interested in hearing about the religion at all, but Sazed noted that the followers of Dadradah were artists, and that they believed that art drew one closer to God. Upon hearing this information, Clubs was more inclined to listen. Sazed noticed the care and skill that Clubs put into his woodworking in his shop, before the fall of the Lord Ruler. Sazed had a wooden disk of the symbol for the Dadradah faith made for Clubs, which Sazed later found clutched in his hand after he had been killed by the koloss.
+Al principio, Clubs y Sazed no se relacionaban mucho, pero con el paso del tiempo empezaron a pasar cada vez más tiempo juntos. Durante una de sus últimas interacciones antes de la batalla de Luthadel, Sazed sugiere una religión para Clubs. Menciona que, tras una conversación sobre la moral de la situación, pensó en la religión de Dadradah. En un principio, Clubs no estaba interesado en conocer la religión, pero Sazed señaló que sus seguidores eran artistas y que creían que el arte les acercaba a Dios. Al oír esta información, Clubs se sintió más inclinado a escuchar. Sazed se fijó en el cuidado y la habilidad que Clubs ponía en el trabajo con la madera en su taller, antes de la caída del lord Legislador. Sazed mandó hacer un disco de madera con el símbolo de la fe Dadradah para Clubs, que más tarde Sazed encontró agarrado en su mano después de haber sido asesinado por los Koloss.
 
-## Trivia
-Clubs was originally going to be the team's [[Seeker\|Seeker]], with [[Marsh\|Marsh]] being the team's Smoker. They were swapped before Brandon started writing The Final Empire.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Cladent
+- Clubs iba a ser originalmente el [[Buscador\|buscador]] del equipo, y [[Marsh]] el ahumador. Se intercambiaron antes de que Brandon empezara a escribir *Nacidos de la bruma*.[21][22]

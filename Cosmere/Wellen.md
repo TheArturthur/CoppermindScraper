@@ -1,24 +1,29 @@
-|**Wellen**|
+---
+url: "https://es.coppermind.net/wiki/Wellen"
+---
+|**Wellen **||
 |-|-|
-|**Descendants**|[[Wellid\|Wellid]]|
-|**Profession**|Soldier|
-|**Groups**|[[Ashweather Cett\|Ashweather Cett's]] army , Venture army, [[Originators\|Originators]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Descendientes **|[[Wellid]][1]|
+|**Oficio **|Soldado|
+|**Grupo **|Ejército de [[Ashweather Cett]] (anterior), Ejército de Venture, [[Originadores]]🐱︎|
+|**Etnia **|[[Skaa]][2]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Wellen**, also known as **Wells**, is a soldier on [[Scadrial\|Scadrial]].
-He was a member of [[Ashweather Cett\|Ashweather Cett's]] army that attacked [[Luthadel\|Luthadel]]. He was on *mist duty* with [[Jarloux\|Jarloux]] when [[Vin\|Vin]] and [[Zane Venture\|Zane Venture]] attacked [[/wiki/House Hasting#Keep]]. He was the sole survivor of his squad of forty men.
-After Cett swore allegiance to Emperor [[Elend Venture\|Elend Venture]], he was reemployed as a guard in Luthadel. He and [[Rittle\|Rittle]] met with [[TenSoon\|TenSoon]] playing [[Kelsier\|Kelsier]], and told him of the madness afflicting King [[Ferson Penrod\|Ferson Penrod]]. When TenSoon asks after the whereabouts of Elend and Vin, Wellen instead relays the location of Lord [[Breeze\|Breeze]], in [[Urteau\|Urteau]]. TenSoon leaves them with the advice to find shelter from the mists in the [[Arguois caverns\|Arguois caverns]]. 
-Elend questions him and Rittle in the refugee camp after having led the people out of Luthadel.
-Wellen survives the [[Catacendre\|Catacendre]] and has children.
+**Wellen**, También conocido como **Wells**,[3] es un soldado de [[Scadrial]].
 
-## Personality
-Wellen is superstitious of the mists, though he keeps his opinions to himself while on mist duty to avoid ridicule from the other guards.
+Era miembro del ejército de [[Ashweather Cett]] que atacó [[Luthadel]].[2] Estaba haciendo el *deber de la bruma* con [[Jarloux]] cuando [[Vin]] y [[Zane Venture]] atacaron la [[Casa Hasting\|Fortaleza Hasting]]. Fue el único superviviente de su escuadrón de cuarenta hombres.[2]
 
-## Trivia
-Wellen is based on [[Dan Wells\|Dan Wells]], a friend of Brandon's who is also an author.
+Después de que Cett jurase lealtad al emperador [[Elend Venture]], lo volvieron a reclutar como guardia en Luthadel.[4] Él y [[Rittle]] se encontraron con [[TenSoon]] interpretando a [[Kelsier]], y le hablaron sobre la locura que afligía al rey [[Ferson Penrod]]. Cuando TenSoon pregunta por el paradero de [[Elend]] y [[Vin]], Wellen en cambio menciona la ubicación de lord [[Brisa]], en [[Urteau]]. TenSoon los deja aconsejándoles que encuentren refugio de las brumas en las [[Cuevas de Arguois\|cuevas de Arguois]].[5] 
+Elend lo interroga a él y a Rittle en el campamento de refugiados después de haber guiado a la gente fuera de Luthadel.[6]
 
+Wellen sobrevive al [[Catacendro]] y tiene descendencia.[1]
 
-https://coppermind.net/wiki/Wellen
+## Personalidad
+
+Wellen es supersticioso con las brumas, aunque guarda sus opiniones para sí mismo mientras está de guardia en el deber de la bruma para evitar burlas de los demás guardias.[7]
+
+## Curiosidades
+
+- Wellen está basado en [[Dan Wells]], un amigo de Brandon que también es autor.[4]

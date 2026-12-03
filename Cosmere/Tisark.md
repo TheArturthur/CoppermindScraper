@@ -1,11 +1,11 @@
-|**Tisark**|
+---
+url: "https://es.coppermind.net/wiki/Tisark"
+---
+|**Tisark **||
 |-|-|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-The **Tisark** seems to be a group of [[Odium\|Odium's]] followers sent to secure the [[Thaylen City\|Thaylen City]] [[Oathgate\|Oathgate]] during the [[Battle of Thaylen Field\|Battle of Thaylen Field]] on [[Roshar\|Roshar]].
-[[Renarin\|Renarin]] later sees a group of [[Fused\|Fused]] holding the Oathgate; it is possible that Tisark is the name for a particular faction of the Fused.
+Los **Tisark** parecen ser un grupo de seguidores de [[Odium]] enviados para asegurar la [[Puerta Jurada]] de [[Ciudad Thaylen]] durante la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Tisark
+Más tarde, [[Renarin]] ve a un grupo de [[Fusionado\|Fusionados]] reteniendo la Puerta Jurada; es posible que *Tisark* sea el nombre de una facción concreta de los Fusionados.[2]

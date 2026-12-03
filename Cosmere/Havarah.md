@@ -1,18 +1,19 @@
-|**Havarah**|
+---
+url: "https://es.coppermind.net/wiki/Havarah"
+---
+|**Havarah **||
 |-|-|
-|**Profession**|Bridgelord in Kholin army|
-|**Groups**|Kholin army|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Ethnicity**|[[Herdazian\|Herdazian]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Jefe de los puentes en Ejército de Kholin|
+|**Grupo **|Ejército de Kholin|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Etnia **|[[De Herdaz\|de Herdaz]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Havarah** is Highprince [[Dalinar Kholin\|Dalinar Kholin's]] bridgelord on the [[Shattered Plains\|Shattered Plains]] of [[Roshar\|Roshar]].
-As bridgelord, Havarah was responsible for the big [[Chull\|chull]]-drawn bridges used by Dalinar during chasm runs against the [[Parshendi\|Parshendi]].
-Havarah is a short man who has some [[Herdazian\|Herdazian]] ancestry, which is shown by his dark, crystalline fingernails. However, he does not wear a [[Sparkflicker\|sparkflicker]].
+**Havarah** es el jefe de los puentes del alto príncipe [[Dalinar Kholin]] en las [[Llanuras Quebradas]] de [[Roshar]].[1]
 
+Como jefe de los puentes, Havarah fue el responsable de los grandes puentes tirados por [[Chull\|chull]] que utilizó Dalinar durante las carreras por los abismos contra los [[Parshendi\|parshendi]].[1]
 
-
-https://coppermind.net/wiki/Havarah
+Havarah es un hombre bajo que tiene cierta ascendencia [[Herdaz\|herdaziana]], lo que se demuestra por sus uñas oscuras y cristalinas.[1] Sin embargo, no lleva [[Chispero\|chispero]].

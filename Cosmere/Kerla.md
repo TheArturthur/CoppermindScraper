@@ -1,17 +1,20 @@
-|**Kerla**|
+---
+url: "https://es.coppermind.net/wiki/Kerla"
+---
+|**Kerla **||
 |-|-|
-||
-|**Region**|[[Dayside\|Dayside]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Kerla_Excerpt.jpg]]||
+|**Región **|[[Lado Diurno]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“*A wind moans through crevices in the stone and sends fine grains of bone-white sand tumbling. There's only one place in the dune-covered expanse of the Kerla that such rock protusions exist. Here, beside Mount KraeDa, where the unmoving sun watches straight overhead. . . *”
-\-Kenton[1]
+>“*El viento gime al cruzar las grietas de la piedra y hace caer finos granos de arena, blanca como el hueso. Solo hay un lugar en la extensión cubierta de dunas del Kerla donde emergen estas protuberancias rocosas.  Aquí, junto al monte KraeDa, donde el inmóvil sol observa desde lo más alto…  *”
+>\- Kenton[1]
 
-The **Kerla** is any region of desert on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]] where sand is moderately deep, [[Dorim vine\|dorim vines]] are close to the surface, and both flora and fauna are plentiful under the sand; but sandlings cannot grow to dangerous sizes because both the sand depth and dorim vines limit their growth. Most of [[Kerzta\|Kerzta]] is considered Kerla, along with regions to the north of [[Lossand\|Lossand]], and around Mount [[KraeDa\|KraeDa]]. The Kerla is not considered a desert by Daysiders since dorim vines are found there.
-The [[Mastrell's Path\|Mastrell's Path]] is found in the Kerla at the southwest base of Mount KraeDa. This region of the Kerla is separated from the [[Rim Kingdoms\|Rim Kingdoms]] of [[Tallon\|Tallon]],  [[Seevis\|Seevis]], and [[Denka\|Denka]] by a mountain range east of the Mount KraeDa Kerla.
-The [[Diem\|Diem]] of the [[Sand mastery\|Sand Masters]] meets in the Kerla near Mount KraeDa for training and other ceremonies. During an advancement ceremony on the Kerla, they were betrayed and many members of the Diem were massacred by [[Kerzta\|Kerztians]].
+El **Kerla** es cualquier región de desierto en el [[Lado Diurno]] de [[Taldain]] donde la arena es moderadamente profunda, las [[Parra dorim\|parras dorim]] están cerca de la superficie, y tanto la flora como la fauna son abundantes bajo la arena; pero los cavadizos no pueden crecer hasta tamaños peligrosos porque tanto la profundidad de la arena como las parras dorim limitan su crecimiento.[2] La mayor parte de [[Kerzta]] se considera Kerla, junto con las regiones al norte de [[Lossand]], y alrededor del monte [[KraeDa]].[3] Kerla no es considerada un desierto por los diurnenses ya que allí se encuentran parras dorim.[4]
 
+La [[Senda del Mastrell]] se encuentra en la Kerla, en la base suroeste del monte KraeDa.[2] Esta región del Kerla está separada de los [[Reinos Limítrofes]] de [[Tallon]], [[Seevis]], y [[Denka]] por una cordillera al este del Monte KraeDa Kerla.[5]
 
+El [[Diem]] de los [[Maestría de la arena\|maestros de la arena]] se reúne en el Kerla cerca del monte KraeDa para formar y celebrar otras ceremonias. Durante una Ceremonia de la Ascensión en el Kerla, fueron traicionados y muchos miembros del Diem fueron masacrados por [[Kerzta\|kerztianos]].[6]
 
-https://coppermind.net/wiki/Kerla
+## Notas del traductor

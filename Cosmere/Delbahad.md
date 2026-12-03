@@ -1,13 +1,13 @@
-|**Delbahad**|
+---
+url: "https://es.coppermind.net/wiki/Delbahad"
+---
+|**Delbahad **||
 |-|-|
-|**Related to**|[[Rose Empire\|Rose Empire]]|
-|**Type**|Holiday|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[Imperio Rosa]]|
+|**Tipo **|Festividad|
+|**Mundo de origen **|[[Sel]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Delbahad** is a holiday in the [[Rose Empire\|Rose Empire]].
-By the reign of Emperor [[Ashravan\|Ashravan]], the celebration of Delbahad had stopped. While [[Wan ShaiLu\|Shai]] was [[Forgery\|Forging]] a new soul for Ashravan, the [[Heritage Faction\|Heritage Faction]] reinstituted the celebration of Delbahad hoping to sway public opinion in their favor. Shai thought this was foolish; if she failed to Forge a soul for Ashravan, the arbiters of the factions would select the new emperor, not the people.
+**Delbahad** es una festividad en el [[Imperio Rosa]].[1]
 
-
-
-https://coppermind.net/wiki/Delbahad
+Para cuando empieza el reinado del emperador [[Ashravan]], la celebración de Delbahad había cesado. Mientras [[Wan ShaiLu\|Shai]] estaba [[Falsificar\|falsificando]] una nueva alma para Ashravan, la [[Facción de la Herencia]] reinstauró la celebración de Delbahad con la esperanza de influir en la opinión pública a su favor. Shai pensó que era una tontería; si no conseguía falsificar un alma para Ashravan, serían los árbitros de las facciones quienes elegirían al nuevo emperador, no el pueblo.[1]

@@ -1,39 +1,35 @@
-|**Rine**|
+---
+url: "https://es.coppermind.net/wiki/Rine"
+---
+|**Rine **||
 |-|-|
-|**Abilities**|[[Fused\|Fused]] |
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Fusionado]] ([[Shanay-im]])|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-For the Alethi highlord, see [[Rine Hatham\|Rine Hatham]].
->“*We must exterminate them. Our people will never be safe on this world as long as the humans exist.*”
-\-Rine[1]
+>“*Debemos exterminarlos. Nuestro pueblo nunca estará a salvo mientras existan los humanos. *”
+>\- Rine[1]
 
+**Rine** es un [[Fusionado]] *[[Shanay-im\|shanay-im]]* en [[Roshar]]. Interactúa con [[Venli]] en varias ocasiones.[1]
 
-**Rine** is a *[[Shanay-im\|shanay-im]]* [[Fused\|Fused]] on [[Roshar\|Roshar]]. He interacts with [[Venli\|Venli]] on several occasions.
+## Apariencia y personalidad
 
-## Contents
+Rine es uno de los pocos [[Fusionado\|Fusionados]] que siguen cuerdos. Durante la [[Verdadera Desolación]], posee el cuerpo de un [[Cantor\|cantor]] de estatura elevada. Como uno de los *[[Shanay-im\|shanay-im]]*, viste una larga capa y no camina por el suelo, prefiriendo [[Gravitación\|alzarse]] unos metros por encima de él.[1][2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Ciertas tradiciones de los [[Oyentes\|oyentes]] parecen desconcertarlo, como sus tabúes respecto a los cadáveres y su reticencia a hablar de [[Gema corazón\|gemas corazón]]. A veces se muestra despectivo con [[Venli]], aunque acepta mejor sus palabras cuando habla con respeto y utiliza la lengua antigua.[1] Como otros Fusionados, habla y tararea a los [[Ritmo\|Ritmos de Odium]], aunque es uno de los pocos que utiliza el Ritmo de la Retirada, más tranquilo.[2]
 
+Rine recuerda las antiguas Desolaciones y la conmoción entre los Fusionados cuando se dieron cuenta de la existencia y la fuerza del vínculo [[Nahel]] entre [[Spren\|spren]] y humanos. En opinión de Rine, es más importante vigilar de cerca a los esclavos humanos que explotarlos como trabajadores; teme que surjan [[Potenciador\|potenciadores]] entre ellos.[1]
 
-## Appearance and Personality
-Rine is one of the few [[Fused\|Fused]] who are still sane. During the [[True Desolation\|True Desolation]], he possesses the body of a tall [[Singer\|singer]]. As one of the *[[Shanay-im\|shanay-im]]*, he wears a long cloak and does not walk on the ground, preferring to [[Gravitation\|hover]] a few feet above it.
-Certain [[Listener\|listener]] traditions seem to baffle him, such as their taboos regarding dead bodies and their reluctance to talk about [[Gemheart\|gemhearts]]. He is sometimes dismissive of [[Venli\|Venli]], although he more readily accepts her words when she speaks respectfully and uses the ancient tongue. Like other Fused, he speaks and hums to [[/wiki/Rhythm#Odium.27s Rhythms]], although he is one of the few to use the calmer Rhythm of Withdrawal.
-Rine remembers the ancient Desolations and the shock among the Fused when they realized the existence and the strength of the [[Nahel bond\|Nahel bond]] between [[Spren\|spren]] and humans. In Rine's opinion, it is more important to keep a close watch on human slaves than to exploit them as workers; he fears that [[Surgebinder\|Surgebinders]] might arise among them.
+## Atributos y habilidades
 
-## Attributes and Abilities
-Rine is a [[Cognitive Shadow\|Cognitive Shadow]] that serves [[Odium\|Odium]]. Like all Fused, he is able to travel from [[Braize\|Braize]] to Roshar and possess the body of a singer during a [[Desolation\|Desolation]]. He is able to use [[Voidlight\|Voidlight]] and manipulate the [[Surge\|Surge]] of [[Gravitation\|Gravitation]].
-He seems to rank relatively highly among the Fused, likely due to his sanity. He led the team that traveled through [[Alethkar\|Alethkar]] proselytizing singers, and typically conferred with a town's [[Spren\|spren]] right before they moved from one town to another.
+Rine es una [[Sombra Cognitiva]] que sirve a [[Odium]]. Como todos los Fusionados, es capaz de viajar de [[Braize]] a Roshar y poseer el cuerpo de un cantor durante una [[Desolación]]. Es capaz de utilizar [[Luz del vacío\|luz del vacío]] y manipular la [[Potencia\|potencia]] de [[Gravitación]].[1]
 
-## History
-Rine guided Venli in her preachings to the newly awakened Alethi [[Parshmen\|parshmen]]. At first they visited small villages, but after this practice they moved on to [[Kholinar\|Kholinar]]. Rine personally helped fly Venli to the new location. In Kholinar, the true labor began, with Venli giving many presentations each day. When Venli compared the newly awakened parshmen to babes, Rine compared her to a toddler.
-After Rine and Venli had been in Kholinar for some time, they joined the fleet that was preparing for the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. Rine offered Venli the opportunity to refresh herself in the cabin of their ship, but Venli asked him why they needed such a large fleet when they had the Fused. Rine answered that the most skilled Fused had yet to awaken and even if they did, they would not fight alone. He became philosophical on the subject, and said that once the humans had been defeated, the Fused would hand over Roshar to the singers and finally get to rest.
+Parece tener un rango relativamente alto entre los Fusionados, probablemente debido a su cordura. Dirigía el equipo que viajaba por [[Alezkar]] haciendo propaganda entre los cantores y, por lo general, se reunía con los [[Spren\|spren]] de un pueblo justo antes de trasladarse a otro.[1]
 
+## Historia
 
+Rine guió a Venli en sus sermones a los [[Parshmenio\|parshmenios]] alezi recién despertados. Al principio visitaban pequeñas aldeas, pero después de esta práctica se trasladaron a [[Kholinar]]. Rine ayudó personalmente a Venli a volar hasta la nueva ubicación.[3] En Kholinar comenzó el verdadero trabajo, con muchas presentaciones diarias de Venli.[4] Cuando Venli comparó a los parshmenios recién despertados con bebés, Rine la comparó con un niño pequeño.[1]
 
-https://coppermind.net/wiki/Rine
+Cuando Rine y Venli llevaban un tiempo en Kholinar,[4] se unieron a la flota que se preparaba para la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]].[2] Rine ofreció a Venli la oportunidad de refrescarse en el camarote de su nave, pero Venli le preguntó por qué necesitaban una flota tan grande cuando tenían a los Fusionados. Rine respondió que los Fusionados más hábiles aún no habían despertado y que, aunque lo hiciesen, no lucharían solos. Se puso filosófico sobre el tema y dijo que, una vez derrotados los humanos, los Fusionados entregarían Roshar a los cantores y por fin podrían descansar.[2]

@@ -1,35 +1,33 @@
-|**Yulay**|
+---
+url: "https://es.coppermind.net/wiki/Yulay"
+---
+|**Yulay **||
 |-|-|
-||
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Yulay_locator.png]]||
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Yulay** is a nation located near the [[Purelake\|Purelake]] on [[Roshar\|Roshar]].
+**Yulay** es una nación en [[Roshar]].
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 History. [[#History]] 
-3 Culture. [[#Culture]] 
-4 Notes. [[#Notes]] 
+El territorio de Yulay consiste principalmente en una estrecha franja de tierra entre la orilla sur del [[Lagopuro]] y varias zonas montañosas. Limita al este con [[Tu Bayla]] y al oeste con [[Babatharnam]]. La frontera sur con [[Azir]] está definida en su mayor parte por montañas, a excepción de un gran paso,[1] que tiene las ciudades de [[Benru]] y [[Berqq]] en la frontera.[2]
 
+Otras poblaciones destacadas de Yulay son [[Yian Dion]], [[Domistar]] y [[Uarr Dion]], todas ellas a orillas del Lagopuro.[2] Muchos ríos de nombre desconocido fluyen a través de Yulay y desembocan en el Lagopuro.
 
-## Geography
-Yulay's territory primarily consists of a narrow strip of land between the southern shore of the [[Purelake\|Purelake]] and several mountainous areas. It borders [[Tu Bayla\|Tu Bayla]] to the east and [[Babatharnam\|Babatharnam]] to the west. The southern border with [[Azir\|Azir]] is mostly defined by mountains, with the exception of one large pass, which has the towns of [[Benru\|Benru]] and [[Berqq\|Berqq]] at the border. These two towns are under Yulay’s administration, and serve as the hub of Yulay’s trade with Azir.
-Other notable locations in Yulay are [[Yian Dion\|Yian Dion]], [[Domistar\|Domistar]], and [[Uarr Dion\|Uarr Dion]], all of which are on the shores of the Purelake. Many unnamed rivers flow through Yulay and end in the Purelake.
+## Historia
 
-## History
-During the [[Silver Kingdoms\|Silver Kingdoms]] era, Yulay was part of [[Sela Tales\|Sela Tales]]. After Sela Tales collapsed Yulay became an independent nation.
-At some point after the [[Recreance\|Recreance]] people in Yulay began talking about the [[Knights Radiant\|Knights Radiant]] and hoping they would return.
-[[Sigzil\|Sigzil]] told stories about Yulay and other Selay areas to [[Bridge Four\|Bridge Four]].
-Once [[Iri\|Iri]] surrendered to [[Odium\|Odium]]’s forces, the nation moved to conquer much of the Purelake and its environs. The [[Fused\|Fused]] have stationed a few of their Regals in the area near Yulay, though they are more concerned with their advancing troops than with the territory itself.
+Durante la época de los [[Reinos Plateados]], Yulay formó parte de [[Sela Tales]].[3] Tras el colapso de Sela Tales, Yulay se convirtió en una nación independiente.
 
-## Culture
-The people from Yulay are [[Selay\|Selay]] and as such they likely have the skin ripples Selay people have. As Selay, they also have bronze skin and dark hair. It can also be assumed that they speak a mix of Selay and the local tribal languages. It’s possible they have shards as the Selay are known to have multiple sets.
-The people of Yulay were once concerned Azir would try to invade them to gain access to the Purelake, but they’ve since become confident the Azish Empire has no interest in doing so. The people of Yulay prize the traits of hopefulness and patience. They’ve long believed the Knights Radiant would return.
+En algún momento después de la [[Traición]] la gente de Yulay empezó a hablar de los [[Caballeros Radiantes]] y a esperar que volviesen.[4]
 
+[[Sigzil]] contó historias sobre Yulay y otras zonas de Selay al [[Puente Cuatro]].[4]
 
+Durante la [[Verdadera Desolación]] Yulay fue atacada y conquistada por una combinación de [[Iri\|irialis]] y [[Cantores\|cantores]].
 
-https://coppermind.net/wiki/Yulay
+## Cultura
+
+La gente de Yulay son [[Selay\|selay]] y como tal es probable que tengan las ondulaciones en la piel que tienen los selay. Es posible que tengan esquirladas ya que los selay son conocidos por tener múltiples conjuntos.

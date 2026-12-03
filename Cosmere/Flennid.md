@@ -1,35 +1,31 @@
-|**Flennid**|
+---
+url: "https://es.coppermind.net/wiki/Flennid"
+---
+|**Flennid **||
 |-|-|
-|**Profession**|Soldier|
-|**Ethnicity**|[[Darksider\|Darksider]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Oficio **|Soldado|
+|**Etnia **|[[Del Lado Oscuro\|del Lado Oscuro]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-**Flennid** is an [[Elis\|Elisian]] nobleman officer who traveled with Duchess [[Khrissalla\|Khrissalla's]] expedition to [[Dayside\|Dayside]], along with Captain [[Deral\|Deral]] and his unnamed lieutenant, Private [[Torth\|Torth]] and another unnamed soldier. His fate is unknown.
+**Flennid** es un oficial de la nobleza [[Elis\|elisana]] que viajó con la expedición de la duquesa [[Khrissalla]] al [[Lado Diurno]], junto con el capitán [[Deral]] y su teniente sin nombre, el soldado [[Torth]] y otro soldado del que no sabemos el nombre.[1][2] Se desconoce su destino.
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Flennid es un pesimista huraño. Lleva el sombrero tricornio de los militares elisanos y la chaqueta granate de un oficial, con franjas doradas en el cuello, los ribetes, las mangas y las hombreras. Lleva pantalones caqui y botas marrones hasta la pantorrilla.[1][3]
 
+## Historia
 
-## Appearance and Personality
-Flennid is a sullen pessimist. He wears tricorne hat of the Elisian military and the maroon jacket of an Elisian officer; with gold stripes on the collar, trim, sleeves, and epaulettes. His pants are khaki and paired with brown calf-length boots.
+En la cubierta de la nave tras pasar por la [[Océano Limítrofe\|Tormenta Limítrofe]], el profesor [[Cynder]] observa que Flennid revisa su arma de fuego abiertamente. Cuando [[Baon]] le reprende por haber recibido la orden de mantener su pistola oculta, Flennid responde que no importaría porque los [[Lado Diurno\|diurnienses]] no reconocerían lo que son las pistolas. Con el tiempo cumplió, aunque su resentimiento era evidente. Cuando llegan al puerto [[Kerzta\|kerztiano]] de [[Dosha-Har'Ken]], Flennid y Torth desembarcan, dejando al tercer soldado en el barco para ayudar a descargar su equipaje mientras el soldado Torth vigila los suministros descargados. Flennid acompaña entonces a Khriss en la búsqueda de un mercader para procurarse otras necesidades. Estaba con ellos cuando se encontraron con el [[A'kar]] dando un discurso en la plaza del mercado. [1]
 
-## History
-On deck of the ship after passing through the [[Border Ocean\|Terminal Storm]], Professor [[Cynder\|Cynder]] notices Flennid checking his firearm openly. When [[Baon\|Baon]] admonishes him that he was ordered to keep his pistol hidden, Flennid replied that it would not matter because [[Dayside\|Daysiders]] would not recognize what pistols were. He eventually complied, though his resentment was plain. When they arrive in the [[Kerztian\|Kerztian]] port of [[Dosha-Har'Ken\|Dosha-Har'Ken]], Flennid and Torth disembark, leaving the third soldier on the ship to assist in offloading their luggage while Private Torth guards the offloaded supplies. Flennid then accompanies Khriss in searching out a merchant to procure other necessities. He was with them when they encountered the [[A'kar\|A'kar]] giving a speech in the market square.
+>“*Que no te oiga Flennid Se muere de ganas de pegarse con ellos.*”
+>\- Khriss, sobre Flennid, cerca de Esh'Ker'Losh[3]
 
->“*Don't let Flennid hear you. He's ready to fight them for no reason at all.*”
-\-Khriss, about Flennid, near Esh'Ker'Losh[3]
+Mientras viaja por el Kerla, cerca de [[Esh'Ker'Losh]], Flennid se queda mirando agresivamente a los kerztianos armados que les ven pasar y advierte al soldado Torth que esté atento a los problemas de los [[DaiKeen\|guerreros]] con los que se cruzan. La duquesa Khrissalla observa cómo parece ansioso por luchar.[3]
 
-While travelling the Kerla, near [[Esh'Ker'Losh\|Esh'Ker'Losh]], Flennid aggressively stares at the armed Kerztians watching them pass by and warns Private Torth to watch for trouble from the [[DaiKeen\|warriors]] they pass. Duchess Khrissalla notes how he seems eager to fight.
-Upon arriving at the [[Diem\|Diem's]] tents near Mount KraeDa, Flennid and Torth ride ahead because of the possibility of finding water—instead they discovered the massacre of the [[Diem\|sand masters]]. When Torth showed [[Daazk\|Daazk]] one of the sashes, Daazk panicked and fled, shouting the Kerztian word for [[Sand mastery\|sand masters]]—Ry'Kensha. Flennid, not understanding the situation, thought he was yelling to summon an ambush and shot him in the back as he rode away. Baon confronts him about killing their guide, relieves him of his firearm, and orders them to recover Daazk's body to bring back to the tents. While Khriss and Baon are in the tent inventorying supplies, Flennid and Torth stole the [[Tonk\|tonk]] that carried the party's water and food, then fled back in the direction of the port.
+Al llegar a las tiendas del [[Diem]] cerca del monte KraeDa, Flennid y Torth cabalgan por delante ante la posibilidad de encontrar agua, pero en su lugar descubren la masacre de los [[Diem\|maestros de la arena]]. Cuando Torth mostró a [[Daazk]] uno de los fajines, Daazk entró en pánico y huyó, gritando la palabra kerztiana para los [[Maestría de la arena\|maestros de la arena]], Ry'Kensha. Flennid, sin entender la situación, pensó que estaba gritando para invocar una emboscada y le disparó por la espalda mientras se alejaba cabalgando. Baon se enfrenta a él por haber matado a su guía, le quita el arma y les ordena recuperar el cuerpo de Daazk para llevarlo a las tiendas. Mientras Khriss y Baon están en la tienda haciendo inventario de los suministros, Flennid y Torth roban el [[Tonk\|tonk]] que transportaba el agua y la comida del grupo, y luego huyen en dirección al puerto.[4]
 
-## Trivia
-In [[White Sand (prose)\|White Sand prose]] version it is explicitly stated that all Elisian officers are noblemen (usually third sons or lower) and part of Flennid's attitude is due to resentment at being made to follow a mercenary named to Captain for the expedition. The Graphic Novel is consistent with this, but it is not explicitly stated.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Flennid
+- En la versión [[Arena Blanca (prosa)\|en prosa]] se dice explícitamente que todos los oficiales elisanos son nobles (normalmente hijos terceros o menores) y parte de la actitud de Flennid se debe al resentimiento por haber sido obligado a seguir a un mercenario nombrado capitán de la expedición. La novela gráfica es coherente con esto, pero no se dice explícitamente.

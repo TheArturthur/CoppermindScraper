@@ -1,19 +1,20 @@
-|**Kwashim**|
+---
+url: "https://es.coppermind.net/wiki/Kwashim"
+---
+|**Kwashim **||
 |-|-|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Residencia **|[[Elendel]]|
+|**Etnia **|[[De Terris\|de Terris]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Brazales de Duelo]]*|
 
-**Kwashim** is a [[Terris\|Terris]] girl from [[Scadrial\|Scadrial]]. She was a teenage student in [[The Village\|The Village]] at the same time as [[Wax\|Wax]] and [[Telsin Ladrian\|Telsin Ladrian]].
+**Kwashim** es una chica de [[Terris]] en [[Scadrial]]. Era una adolescente estudiante en [[La Aldea\|la Aldea]] al mismo tiempo que [[Wax]] y [[Telsin Ladrian]].[1]
 
-## Appearance and Personality
-She is dark-skinned and slender. She is rebellious and does not seem to take her studies seriously. She has gone into the city many times to drink.
+## Apariencia y personalidad
 
-## History
-Around the year 314 [[Catacendre\|PC]], Kwashim, [[Forch\|Forch]], and [[Idashwy\|Idashwy]] shirked a meditation assignment and waited in the forest for Telsin, intending to sneak out of The Village and go drinking in a different part of [[Elendel\|Elendel]]. Wax followed Telsin into the forest, and Kwashim was disappointed to see him. She thought of Wax as a teacher's pet, and she was worried that he would give them away. The group spied on the [[Synod\|Synod]], and Kwashim seemed to delight in Wax's nervousness. When the group confirmed that [[Vwafendal\|Vwafendal]] was preoccupied with an emergency, Kwashim thought that it would be easy to sneak out of the [[Elendel\|Tin Gate]]. Kwashim left with Forch and Telsin, but Wax did not join them; he returned to see what was happening with Vwafendal.
+Ella tiene la piel oscura y es delgada. Es rebelde y parece que no se toma en serio sus estudios. Ha ido a la ciudad muchas veces a beber.[1]
 
+## Historia
 
-
-https://coppermind.net/wiki/Kwashim
+Sobre el año 314 [[Catacendro\|PC]], Kwashim, [[Forch]], y [[Idashwy]] se saltaron una clase de meditación y esperaron en el bosque a Telsin, intentando escaparse de la Aldea y salir a beber a otra parte de [[Elendel]]. Wax siguió a Telsin al bosque, y Kwashim se molestó al verlo. Ella pensaba que Wax era el pelota del profesor, y estaba preocupada de que se chivase. El grupo espió al [[Sínodo]], y Kwashim parecía disfrutar con el nerviosismo de Wax. Cuando el grupo confirmó que [[Vwafendal]] estaba preocupada por una urgencia, Kwashim pensó que sería fácil salir por la [[Elendel\|Puerta de Estaño]] sin ser detectados. Kwashim se fue con Forch y Telsin, pero Wax no se unió a ellos; regresó para ver qué estaba pasando con Vwafendal.[1]

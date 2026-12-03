@@ -1,13 +1,13 @@
-|**Rousseau's**|
+---
+url: "https://es.coppermind.net/wiki/Rousseau's"
+---
+|**Rousseau's **||
 |-|-|
-|**Usage**|Retail|
-|**City**|[[Elendel\|Elendel]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Uso **|Minorista|
+|**Ciudad **|[[Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Rousseau's** is a retailer which sells shoes on Yomen Street in the Third Octant of [[Elendel\|Elendel]].
-A servant at [[Lady ZoBell's party\|Lady ZoBell's party]] is questioned by [[Wayne\|Wayne]] after the fact, and he asks her where she purchased her shoes, and she got them at Rousseau's.
+**Rousseau's** es un comercio minorista que vende zapatos en la calle Yomen en el Tercer Octante de [[Elendel]].
 
-
-
-https://coppermind.net/wiki/Rousseau%27s
+Una sirviente de la [[Fiesta de lady ZoBell\|fiesta de lady ZoBell]] es preguntada por [[Wayne]] después de lo ocurrido, le pregunta dónde compró los zapatos, y le contesta que los había conseguido en Rousseau's.[1]

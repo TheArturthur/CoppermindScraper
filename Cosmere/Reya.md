@@ -1,18 +1,18 @@
-|**Reya**|
+---
+url: "https://es.coppermind.net/wiki/Reya"
+---
+|**Reya **||
 |-|-|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*The sun hadn't quite set, but in the darkening sky, stars had begun to appear around [[Taln's Scar\|Taln's Scar]]. The Tear hung just above the horizon, a star much brighter than the others, named for the single tear Reya was said to have shed.*”
-\-Kaladin's thoughts on the Rosharan sky[1]
+>“*El sol no se había puesto del todo, pero en el cielo cada vez más oscuro habían empezado a asomar las estrellas alrededor de la Cicatriz de Taln. La Lágrima flotaba justo sobre el horizonte, una estrella mucho más brillante que las demás, llamada así por la única lágrima que decían que había derramado Reya *”
+>\- Palabras Radiantes, capítulo treinta y uno[1]
 
+**Reya** es una mujer de la mitología [[Roshar\|roshariana]].
 
-**Reya** is a woman from [[Roshar\|Rosharan]] mythology.
-She is said to have shed a single tear, which is the namesake for the [[Tear\|Tear]], a star much brighter than the others.
+Se dice que tan solo ha derramado una lágrima, de donde adquiere su nombre la [[Lágrima]], una estrella mucho más brillante que las demás.[1]
 
-## Trivia
-According to [[Peter Ahlstrom\|Peter Ahlstrom]], Reya is someone important.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Reya
+De acuerdo con [[Peter Ahlstrom]], Reya es alguien importante.[2]

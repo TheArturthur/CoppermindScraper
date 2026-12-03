@@ -1,76 +1,73 @@
-|**Espinablanca**|
+---
+url: "https://es.coppermind.net/wiki/Espinablanca"
+---
+|**Espinablanca **||
 |-|-|
-||
-|**Nativo de**|[[Alethkar\|Alethkar]]|
-|**Mundo de origen**|[[Roshar\|Roshar]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Whitespine_by_Amanda_Diaz.jpg]]||
+|**Nativo de **|[[Alezkar]], [[Llanuras Quebradas]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Juramentada\|Juramentada]]* y *[[El ritmo de la guerra\|El ritmo de la guerra]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+>“*La cara cuadrada mostraba unas mandíbulas afiladas (como dientes, pero de algún modo más feroz) y un par de largos colmillos como dientes que salían de la mandíbula superior. Las afiladas púas que corrían desde la cabeza hasta la sinuosa espalda, junto con sus poderosas patas, eran indicativos de qué era esta bestia. *”
+>\- Shallan Davar[1]
 
-**Whitespines** are dangerous  that live on [[Roshar\|Roshar]].
+Los **espinablancas** son superdepredadores que viven en [[Roshar]]. Son animales grandes y acorazados que poseen unas púas, mandíbulas y colmillos afilados.[2]  Son rápidos y fuertes, además de contar con varias ventajas evolutivas que les permiten emplear técnicas de caza avanzadas.[3] Los espinablancas son capaces de matar a múltiples humanos a la vez, incluso si van armados.[4] Se encuentran entre las criaturas más mortíferas del [[Cosmere]].[5]
 
-## Sumario
+## Apariencia y anatomía
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
-2 Ecology. [[#Ecology]] 
-3 History. [[#History]] 
-4 Cultural References. [[#Cultural References]] 
+![[attachments/334px-Whitespine.jpeg|]] 
 
-4. [[#Idioms]] 
+Los espinablancas son simétricos bilateralmente y de tamaño comparable al de los caballos. Tienen el lomo acorazado, dos poderosas patas y una apariencia reptiliana. La espina a la que deben su nombre es una distintiva hilera de grandes y duras púas blancas que corren desde la cabeza hasta la espalda, junto con otros conjuntos de púas más pequeñas presentes en otras partes de su cuerpo.[6][1] Son esencialmente bípedos, aunque también disponen de cuatro patas o «brazos» más pequeños en la parte delantera de su cuerpo, los cuales tienen garras largas y rectas. Las patas traseras tienen garras cortas y ganchudas, junto con pequeñas garras vestigiales en la parte trasera de las patas.[2][7]
 
+Cuentan con unos largos colmillos blancos que utilizan para empalar a sus presas. Los colmillos se pueden desprender y permanecer alojados en estas, causando graves daños.[4] Tienen un conjunto secundario de colmillos bajo los principales y unas grandes y afiladas mandíbulas.[1][2]
 
-5 Notes. [[#Notes]] 
+Su caparazón es liso y regular, aunque se puede agrietar y tornarse rugoso si está muy seco.[7] En el caparazón se acumula una sustancia cristalina de base mineral que es soluble en agua cuando se está formando. Si el cristal se hace lo suficientemente grueso, el animal entrará en un estado latente para conservar energía.[1] Esto hace que las [[Alta tormenta\|altas tormentas]] sean un mecanismo natural para mantener a los espinablancas activos en la naturaleza.[7] Cuando están mojados su olor es bastante desagradable.[8]
 
+Sus ojos son pequeños y están incrustados en sus caras cuadradas, indicando que su visión periférica es mejor que su visión a larga distancia,[2] que se considera muy limitada.[9] Tienen una nariz plana y angulosa que les permite olfatear y estornudar, además de una gran cavidad nasal, lo que les da un fuerte sentido del olfato, en el que confían para cazar.[6][8][2]
 
-## Appearance and Anatomy
- 
-Para more images, ver .
-The eponymous spine is a row of spikes that runs from the head along the back of a whitespine. They are as large as horses, with a carapaced back, powerful legs, and a reptilian appearance. They have long white tusks that are used for impalement which can break off and remain lodged in their prey, causing severe damage.
-Whitespines have claws, including a set of vestigial claws behind their primary legs, and they smell quite unpleasant, especially when wet. They also have a nose of some sort that allows them to sniff and sneeze.
-They are able to enter a dormant state, most likely to hibernate, during which they appear to become coated in a thick, hard crystal-like substance that takes time to accumulate. Water washes away the crystal coating in its early stages of forming, which would make it difficult for a whitespine to undergo this metamorphosis during a [[Highstorm\|highstorm]].
+## Ecología y comportamiento
 
-## Ecology
-Whitespines live in packs in dens that are often strewn with the bones of the creatures they have killed. Sometimes they will live near roadways to pick off travelers as prey. They hide near the carcass of their recent kill after consuming its meat, then hunt the scavengers that are attracted to the carcass. Whitespines are native to [[Alethkar\|Alethkar]] and possibly other areas. They are "nastier" than [[Chasmfiend\|chasmfiends]].
-Whitespines sometimes hunt hogs which are known to frantically flee in terror.
+Se sabe que los espinablancas habitan en [[Alezkar]].[4] También pueden vivir en otras partes de Roshar ya que algunos individuos de [[Herdaz]], [[Jah Keved]] y [[Azir]] hacen referencia a estos.[10][11][12] Viven en manadas dentro de guaridas o madrigueras que suelen estar cubiertas con los huesos de las criaturas a las que han matado.[6][13] Que residan en guaridas sugiere que tienen alguna clase de estructura social y, según parece, cooperan a la hora de cazar.[6][4] Son parientes lejanos de los [[Sabueso-hacha\|sabuesos-hacha]] y tienen algunas similitudes superficiales con los [[Abismoide\|abismoides]], que son mucho más grandes, si bien los espinablancas cuentan con diferencias evolutivas muy notables.[14][15] Se les considera «más peligrosos» que los abismoides.[5]
 
-## History
- 
-Whitespines are often hunted by [[Lighteyes\|lighteyes]] and their [[Darkeyes\|darkeyed]] attendants, especially if the whitespines have been killing humans.
-Brightlord [[Roshone\|Roshone]] and his son [[Rillir\|Rillir]], along with [[Alds\|Alds]] and [[Milp\|Milp]] go hunting for a whitespine that has been attacking travelers. They are attacked by the whitespine; Rillir is killed, and likely Alds and Milp as well. Roshone survives the attack, but loses his leg.
+Sus presas habituales son una variedad de animales más pequeños, entre ellos los visones, los sabuesos-hacha y los cerdos.[11][16][17] No son «quisquillosos» y se alimentan de cualquier presa que esté disponible.[3] Usualmente, los animales más pequeños huyen aterrorizados de los espinablancas.[11][17] Son muy rápidos gracias a sus poderosas patas y cuentan con una gran capacidad de salto.[18][19] Son cazadores oportunistas y se sabe que incluso llegan a cazar viajeros humanos como presa en los caminos que hay cerca de sus guaridas.[6] Incluso pueden llegar a esconderse cerca de los restos de una víctima reciente tras consumir su carne y a continuación atacar a los carroñeros que se ven atraídos por el cadáver.[3]
 
-## Cultural References
- [[Amaram\|Amaram's]]  is in the shape of a whitespine with raised tusks, made up of the [[Glyphs\|glyphs]] merem and khakh.
+### Relación con los humanos
 
-### Idioms
->“*A little like the mink wandering into the whitespine’s den and asking when dinner is...*”
-\-[13]
+>“*Es uno de los peligros que tiene cazarlos [a los espinablancas]... supones que vas tras la pista del animal, pero podría estar acechando muy cerca. *”
+>\- Adolin Kholin[3]
 
+En ocasiones, los espinablancas atacan a los humanos, aunque no parece ser un incidente demasiado común, y puede ser un problema que afecta más a las áreas rurales.[4] Los [[Ojos claros\|ojos claros]] y sus asistentes [[Ojos oscuros\|ojos oscuros]] suelen darles caza.[4][3] Los humanos pueden emplear lanzas y tratar de arrinconar a los animales para matarlos.[20] Estas cacerías son extremadamente peligrosas, dado que los espinablancas son capaces de acechar y emboscar a los cazadores; entre los posibles riesgos están las heridas o la muerte.[4][1][3] Al menos algunos cantores también se dedicaban a cazar espinablancas de una manera similar a los humanos.[21]
 
->“*The interior bristled with spears. Like the proverbial whitespine’s den.*”
-\-[14]
+![[attachments/417px-Whitespine_by_Marianne_Eie.jpg|]] 
+Cuando los colmillos de los espinablancas se desprenden, con el tiempo se tornan blancos de manera natural, resultando en una apariencia lisa y pulida.[2] El marfil de espinablanca se valora como un trofeo y los artesanos pueden realizar grabados o tallados en el mismo; la empuñadura de un cuchillo que una vez fue el favorito de [[Dalinar Kholin]] era de marfil de espinablanca.[22] [[Mraize]] tiene un colmillo en su «sala de trofeos» que Shallan cree que pertenece a un espinablanca.[23]
 
+Los eruditos se interesan por los espinablancas debido a su tamaño y a su comportamiento dinámico.[24] Son presumiblemente difíciles de capturar con vida, puesto que muchos rosharianos nunca han visto uno en persona y los especímenes en cautiverio suelen atraer a una gran cantidad de público.[1] Sin embargo, no viven bien en cautividad y en cambio se vuelven confusos y letárgicos.[25]
 
->“*scattered like hogs before a white spine*”
-\-[10]
+#### Referencias culturales
 
+>“*Como un niño que cae en el cubil de un espinablanca. «Aprende rápido o serás el almuerzo». *”
+>\- Kaladin Bendito por la Tormenta[26]
 
-## Notes
+A menudo se menciona a los espinablancas en los modismos alezi, normalmente haciendo referencia a su temible apariencia y a su naturaleza peligrosa e impredecible.[16][23][18]
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
+El [[Glifopar\|glifopar]] del [[Brillante señor\|brillante señor]] [[Amaram]] tiene la forma de un espinablanca con los colmillos alzados y está compuesto por los [[Glifos\|glifos]] «merem» y «khakh».[27]
 
+### Relación con los oyentes
 
+Los espinablanca parecen vivir cerca de las Llanuras Quebradas, ya que [[Eshonai]] parece conocerlos.[19]
 
-https://es.coppermind.net/wiki/Espinablanca
+## Historia
+
+Antes de su evolución a los modernos espinablancas, existían como una especie hexapodal de nombre desconocido que más tarde evolucionó a sabuesos-hacha y espinablanca. A medida que evolucionaron, sus cuatro patas frontales se volvieron vestigiales.[28] Sus antepasados fueron probablemente creados por [[Adonalsium]].[29][30]
+
+En torno a Tanat del 1168, el brillante señor [[Roshone]] y su hijo [[Rillir]], acompañados por algunos conciudadanos incluyendo a [[Alds]] y [[Milp]], salieron a cazar un espinablanca que había estado atacando viajeros cerca de [[Piedralar]].[6][4] Sin embargo, fueron emboscados por al menos un espinablanca y tanto Rillir como Roshone fueron heridos de gravedad. Les trajeron de vuelta al pueblo, donde [[Lirin]] y [[Kaladin]] intentaron atender sus heridas. Rillir había perdido un ojo debido a un tajo que tenía en la cara, su pierna derecha estaba prácticamente cercenada y tenía una enorme perforación causada por un cuerno en el abdomen; Lirin se dio cuenta rápidamente de que no podían salvar a Rillir debido a la pérdida de sangre y a la gravedad de sus heridas, tras lo que murió en la mesa de operaciones.[4] Roshone sobrevivió al ataque a duras penas, pero perdió parte de su pierna derecha debido a una herida de cuerno.[31][32] Alds y Milp también fueron heridos en el ataque, pero Roshone los abandonó en su esfuerzo por llevar a Rillir de vuelta a Piedralar lo más rápido posible. Se los dio por muertos.[4]
+
+Otros ojos claros alezi, incluyendo a [[Adolin]] y a Dalinar, insinúan que han participado en cacerías de espinablancas.[1][19] Adolin afirma que ha «visto lo que le pueden hacer a un hombre».[1]
+
+## Curiosidades
+
+- Los espinablancas no están formados por [[Insomne\|hordinos]].[33]
+
+- [[Ben McSweeney]], uno de los ilustradores de *[[El archivo de las tormentas]]*, comentó que el proceso de diseño del espinablanca fue bastante complicado. Parte del desafío consistía en hacer que fuese congruente con el resto de la fauna roshariana, pero con un aspecto más predatorio y menos «crustáceo» que fuese distinto tanto de los sabuesos-hacha como de los abismoides.[7] Ben experimentó con numerosas iteraciones del diseño antes de dar con uno que le pareciera «correcto» a Brandon, tomando inspiración de depredadores reales como los leones, los tiburones y los velociraptores.[14] No obstante, Ben todavía no estaba satisfecho con la anatomía; descartó varios elementos y rediseñó a la criatura unas pocas semanas antes de la fecha límite para entregar el arte que aparecería en *[[Palabras radiantes]]*.[34][7] Estaba mucho más satisfecho con el resultado final y señaló que era digno de volverse canon, aunque aún ve margen de mejora.[35][14]
+
+- [[Isaac Stewart]] entrevistó a Ben sobre el proceso de diseño del espinablanca y publicó un artículo sobre esto en la web de Brandon, incluyendo arte conceptual y *feedback* de Brandon.[14]

@@ -1,18 +1,17 @@
-|**Redd**|
+---
+url: "https://es.coppermind.net/wiki/Redd"
+---
+|**Redd **||
 |-|-|
-|**Died**|~1018 [[Final Empire\|FE]]|
-|**Abilities**|[[/wiki/Copper#Allomantic Use]]|
-|**Groups**|[[Kelsier's crew\|Kelsier's crew]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Final Empire\|The Final Empire]]*|
+|**Fallecido **|~1018 [[Imperio Final\|IF]]|
+|**Capacidades **|[[Cobre\|Ahumador]]|
+|**Grupo **|[[Banda de Kelsier]]🐱︎|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-For similarly-named characters, see [[Red\|Red]].
-**Redd** was a [[Skaa\|skaa]] [[Copper\|copper]] [[Misting\|Misting]] (aka a [[Smoker\|Smoker]]) in the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]].
-He was a member of [[Kelsier's crew\|Kelsier's crew]], and was part of the first team that infiltrated [[Kredik Shaw\|Kredik Shaw]], as he could hide [[Mare\|Mare's]] use of [[Tin\|tin]] [[Allomancy\|Allomancy]]. Upon reaching the inner chambers of the palace, he was killed immediately by [[Steel Inquisitors\|Steel Inquisitors]] who knew that the team was coming.
-Kelsier didn't believe that Redd could have betrayed him, as he had been informed of the infiltration attempt at the last minute, and instead blamed [[Mare\|Mare]]. [[Vin\|Vin]] suggested that someone may have pierced Redd's coppercloud, and proceeded to demonstrate that this was possible, proving that there may not have been a traitor among Kelsier's crew.
+**Redd** era un [[Skaa\|skaa]] [[Brumoso\|brumoso]] de [[Cobre\|cobre]] (también conocido como [[Ahumador\|ahumador]]) en el [[Imperio Final]], en [[Scadrial]].
 
+Era miembro de la [[Banda de Kelsier\|banda de Kelsier]], y fue parte del primer equipo que se infiltró en [[Kredik Shaw]], ya que podía ocultar el uso de la [[Alomancia\|alomancia]] de [[Estaño\|estaño]] de [[Mare]]. Al llegar a las cámaras internas del palacio, fue asesinado inmediatamente por [[Inquisidor de acero\|inquisidores de acero]] que sabían de la llegada del equipo.[1][2]
 
-
-https://coppermind.net/wiki/Redd
+Kelsier no creía que Redd pudiese haberlo traicionado, ya que había sido informado del intento de infiltración en el último minuto, y en su lugar culpó a [[Mare]]. [[Vin]] sugirió que alguien podría haber penetrado la nube de cobre de Redd, y procedió a demostrar que esto era posible, demostrando que podría no haber habido un traidor entre la banda de Kelsier.[2]

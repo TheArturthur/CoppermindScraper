@@ -1,140 +1,128 @@
-|**Tukar**|
+---
+url: "https://es.coppermind.net/wiki/Tukar"
+aliases:
+  - "Tukari"
+---
+|**Tukar **||
 |-|-|
-||
-|**Ethnicity**|Tukari|
-|**Ruled by**|[[Tezim\|Tezim]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Tukar_locator.png]]||
+|**Etnia **|Tukari|
+|**Gobernado por **|[[Tezim]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
->“*The judgment of the final storm has come to destroy all men, and only his path will lead to deliverance.*”
-\-Tezim, god-priest of Tukar[1]
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+>“*El juicio de la tormenta final ha llegado para destruir a toda la humanidad, y solo seguir su camino llevará a la salvación. *”
+>\- Tezim, dios-sacerdote de Tukar[1]
 
-**Tukar** is a kingdom on [[Roshar\|Roshar]]. It is bordered by [[Emul\|Emul]] to the north and [[Marat\|Marat]] to the west. The people of Tukar are called the Tukari. Tukar is ruled by god-priest Tezim, who is actually the [[Herald\|Herald]] [[Ishar\|Ishar]] in disguise.
+**Tukar** es un reino de [[Roshar]]. Limita al norte con [[Emul]] y al oeste con [[Marat]]. El pueblo de Tukar son los tukari.[2]
 
-## Contents
+Tukar está gobernada por el dios-sacerdote Tezim, que en realidad es el [[Heraldo]] [[Ishar]] encubierto.[3]
 
-1 Etymology. [[#Etymology]] 
-2 Geography. [[#Geography]] 
-3 History. [[#History]] 
+## Etimología
 
-3. [[#The Heraldic Epochs]] 
-3. [[#The Era of Solitude]] 
+Tukar deriva de Tuk, nombre local del Heraldo [[Talenel]].[4]
 
-3. [[#Rise of Tezim and the Eighty.27s War]] 
+## Geografía
 
+Tukar se encuentra en el suroeste de Roshar, en la costa de las [[Profundidades Meridionales]] y el [[Mar de Aimia\|mar de Aimia]], en la región geográfica de [[Makabak]]. Tiene frontera al norte con [[Emul]] y al oeste con [[Marat]], ambas delimitadas por ríos. La cadena de islas que va de Tukar a Aimia está posiblemente bajo control tukari.[5] Se desconoce el clima general del país. Es probable que sea caluroso y seco, como el resto de Makabak.
 
-3. [[#The True Desolation]] 
+Tukar cuenta con varios asentamientos, como [[Torriqqam]] y [[Khathazan]]. A lo largo de las Profundidades Meridionales, también se encuentran las ciudades de [[Riqu Mar]] y [[Linder Mar]].[6] [[Agua Helada]], situada en una de las islas de la costa, puede pertenecer a ella. [[Sesemalex Dar]], la capital de Emul, está situada en la frontera occidental de Tukar, y los tukari la han reclamado durante generaciones.[5][2] Debido a esta reivindicación de la propiedad, existe un fuerte sentimiento de irredentismo antiemuli en los corazones de la población, lo que ha provocado numerosos conflictos distintos por la ciudad a lo largo de los siglos.[2]
 
-3. [[#The Emuli Offensive]] 
-3. [[#The Final Ten Days]] 
+Tukar tiene una superficie de unos 702 000 km2.[7]
 
+## Historia
 
+>“*La guerra entre Emul y Tukar estaba caldeándose. De acuerdo, la gente siempre estaba diciendo lo mismo, pero las cosas de verdad habían cambiado en los últimos años. *”
+>\- Hauka[8]
 
+### Épocas Heráldicas
 
-4 Culture. [[#Culture]] 
+Durante la época de los [[Reinos Plateados]], Tukar formaba parte de [[Makabakam]].[9] En algún momento, Makabakam se dividió en estados más pequeños, siendo Tukar uno de ellos.[5]
 
-4. [[#People]] 
-4. [[#Fashion]] 
-4. [[#Calendar]] 
+### Era de la Soledad
 
+Cuando comenzó a formarse el [[Azir\|Imperio azishiano]], Tukar podría haberse unido a ellos, aunque su estatus dentro de la coalición, si es que forma parte de ella, es complejo.[10][11]
 
-5 Politics. [[#Politics]] 
+Las naciones de Tukar y Emul han estado en conflicto intermitente durante siglos, siendo el principal punto de disputa la ciudad de [[Sesemalex Dar]]. Esto se hizo debido a una combinación del valor religioso que ambas partes atribuyen a Sesemalex Dar, y a su eficacia y valor como ciudad portuaria.[12][13]
 
-5. [[#Government and Religion]] 
-5. [[#International relations]] 
-5. [[#Economy]] 
-5. [[#Military]] 
+#### El ascenso de Tezim y la Guerra de los Ochenta
 
-5. [[#Equipment and Fabrials]] 
-5. [[#Military tactics]] 
+Sobre 1167, Ishar ascendió al poder como dios-sacerdote de Tukar. Como líder, comenzó a dirigir un nuevo conflicto contra Emul por el control de Sesemalex Dar, conocido como [[La Guerra de los Ochenta\|la Guerra de los Ochenta]]. Poco antes de la [[Tormenta eterna\|tormenta eterna]], en 1173, la lucha se volvió más feroz.[8] Al mismo tiempo, las tensiones con [[Marat]] empezaron a aumentar, lo que llevó a algunos a teorizar que pronto podrían dirigir su agresión hacia ellos.[1][14]
 
+### Verdadera Desolación
 
+![[attachments/250px-Mapa-Makabak-Oriental.png|Mapa de la guerra en Emul]] 
+Cuando comenzó la Verdadera Desolación, [[Dalinar Kholin]] envió mensajes tanto a Emul como a Tukar, con la esperanza de que al menos uno de ellos se uniese a su alianza.[15] Tukar se negó en redondo, exigiendo el dios-sacerdote que, como «aspecto del [[Todopoderoso]]», fuese él quien estuviese a cargo de [[Urithiru]] y los [[Caballeros Radiantes]], éstos se negaron rápidamente a someterse a sus exigencias.[1]
 
+Durante la Desolación, comenzaron a aparecer [[Vaciospren\|vaciospren]] en [[Shadesmar]] en la región equivalente a Tukar.[16] No obstante, durante la [[Batalla de la Explanada Thayleña]], el país sigue considerándose neutral en el conflicto.[17]
 
-6 Settlements. [[#Settlements]] 
-7 Trivia. [[#Trivia]] 
-8 Notes. [[#Notes]] 
+#### La ofensiva emuli
 
+Desempeñaron un papel importante en la ofensiva emuli en 1175, luchando contra las fuerzas alezi y azishiana y la [[Coalición de monarcas\|coalición de monarcas]] que intentaban expulsar a los Fusionados que ocupaban Emul.*[Falta cita]* Principalmente establecieron sus ejércitos en el noreste de Tukar, alrededor de la [[Cuenca del Drunmu\|cuenca del Drunmu]].[6][18]*[expandir]*
 
-## Etymology
-Tukar is derived from Tuk, the local name for the Herald [[Talenel\|Talenel]].
+#### Los últimos diez días
 
-## Geography
-Tukar lies in south-western Roshar, on the coast of the [[Southern Depths\|Southern Depths]] and the [[Aimian Sea\|Aimian Sea]], in the geographical region of [[Makabak\|Makabak]]. It borders [[Emul\|Emul]] to the north and [[Marat\|Marat]] to the west, both on rivers. The island chain leading from Tukar to Aimia are possibly under Tukari control. Tukar is the coldest Makabaki nation.
-Tukar has several settlements, such as [[Torriqqam\|Torriqqam]] and [[Khathazan\|Khathazan]]. Along the Southern Depths, there are also the towns of [[Riqu Mar\|Riqu Mar]] and [[Linder Mar\|Linder Mar]]. [[Icewater\|Icewater]], located on one of the islands off the coast, may belong to it. [[Sesemalex Dar\|Sesemalex Dar]], the capital of Emul, is located on the western border of Tukar, and the Tukari have laid claim to it for generations. Due to their claim of ownership, there is a strong sense of anti-Emuli irredentism in the hearts of the people, which has led to many separate conflicts over the city across the centuries.
-Tukar has an area of around 702,000 km.
+Después de que Ishar se marchara a [[Shinovar]] para preparar a Szeth para sustituir a [[Jezrien]] como Heraldo, [[Odium]] pudo influir en Tukar, aunque aún se desconoce hasta qué punto.[19]
 
-## History
->“*The war between Emul and Tukar was heating up. Granted, everyone was always saying that. But things **had** changed over the last few years.*”
-\-Hauka[9]
+## Política y cultura
 
+![[attachments/250px-Ishar_Endsheet.jpg|<<Tezim\|Tezim>>, el dios-sacerdote de Tukar]] 
+Los habitantes de Tukar suelen tener la piel morena y el pelo negro. Sus ropas tienen colores similares a los motivos azishianos. La tela es más gruesa y basta que la de los azishianos. Sus trajes también son más envolventes que estos y tienen flecos trenzados que cuelgan de la cintura. Este estilo es común en el sureste de Makabak.[20]
 
-### The Heraldic Epochs
-During the [[Silver Kingdoms\|Silver Kingdoms]] era, Tukar was part of [[Makabakam\|Makabakam]]. At some point, Makabakam splintered into smaller states, with Tukar being one of them.
+Los tukari llevan brazaletes de colores, Dalinar cree que tienen un significado religioso, aunque no está seguro.[4] Al menos algunos de estos brazaletes están hechos de tela, también pueden tener algo escrito.[21]
 
-### The Era of Solitude
-When the [[Azir\|Azish Empire]] began to form, Tukar might have joined them, although their status within the coalition, if it even is part of the coalition, is complex.
-The nations of Tukar and Emul have been in the state of on-and-off conflict for centuries, with the main point of contention being the city of [[Sesemalex Dar\|Sesemalex Dar]]. This was done due to a combination of the religious value ascribed to Sesemalex Dar by both sides, and due to its effectiveness and value as a port city.
+Los tukari son famosos en Roshar por sus mercenarios, sus perfumes y sus joyas.[4] Hay muchos pastores en Tukar.[18]
 
-#### Rise of Tezim and the Eighty's War
-Around 1167, Ishar rose to power as the God-Priest of Tukar. As the leader, he began to lead a new conflict against Emul for control of Sesemalex Dar, known as the [[Eighty's War\|Eighty's War]]. Shortly before the [[Everstorm\|Everstorm]], in 1173, the fighting grew in ferocity. At the same time, tensions with [[Marat\|Marat]] began to rise, leading some to theorize that they may quickly turn their aggression to them instead.
+### Gobierno y religión
 
-### The True Desolation
-  Map of the war in Emul
-When the True Desolation began, [[Dalinar Kholin\|Dalinar Kholin]] sent messages to both Emul and Tukar, hoping that at least one of them would join his alliance. Tukar outright refused, with the god-priest demanding that, as an "aspect of the [[Almighty\|Almighty]]", he should be the one in charge of [[Urithiru\|Urithiru]] and the [[Knights Radiant\|Knights Radiant]], they quickly refused to submit to his demands.
-During the Desolation, [[Voidspren\|voidspren]] began appearing in [[Shadesmar\|Shadesmar]] in the region equivalent to Tukar. Nonetheless, by the [[Battle of Thaylen Field\|Battle of Thaylen Field]], the country is still considered to be neutral in the conflict.
+Tukar es una teocracia, y su actual líder espiritual y político, Tezim, recibe alternativamente los títulos de dios-sacerdote, dios-rey y sacerdote-rey.[8][3][10] Los tukari también viven en clanes.[21]
 
-#### The Emuli Offensive
-They played a major role in the Emuli Offensive in 1175, fighting against Alethi and Azish forces and the [[Coalition of monarchs\|Coalition of monarchs]] who were attempting to push the occupying Fused out of Emul. They primarily set up their armies in northeastern Tukar, around the [[Drunmu Basin\|Drunmu Basin]].
+A diferencia de otros estados makabaki, que consideran dioses a los [[Heraldos]], los tukari adoran al [[Todopoderoso]], al igual que las naciones orientales. Tezim también es venerado como una figura semidivina y considerado un aspecto de dios.[22] Otros títulos que se le atribuyen son «último y primer hombre», «Heraldo de Heraldos» y «portador del [[Juramento]]».[1] En realidad, Tezim es el Heraldo medio demente [[Ishar]].[3] Aunque el tukari medio probablemente no conozca su verdadera identidad, existen numerosos rumores sobre él fuera del país.[8]
 
-#### The Final Ten Days
-After Ishar left to [[Shinovar\|Shinovar]] to prepare Szeth to replace [[Jezrien\|Jezrien]] as a Herald, [[Odium\|Odium]] was able to influence Tukar, though to what extent is still unknown.
+Se desconoce por qué los tukari lo aceptaron como su dios-rey tan rápidamente, y por qué aceptaron a un extranjero en ese cargo, pero hay una razón por la que lo hicieron.[23]
 
-## Culture
-### People
-The people of Tukar are typically brown-skinned and have black hair. Tukari people tend to be emotionally reactive, for better and worse. Refusing to show one’s emotions is seen as a sign of disrespect and insincerity. They fight fiercely and pursue their beliefs with reckless abandon. For this, outsiders regard the Tukari as brazen and volatile. Many Tukari live as herdsmen.
+### Economía
 
-### Fashion
-Tukar is the coldest Makabaki nation, and people living there favor enveloping garments made of thick, coarse fabric. Tukari humans craft necklaces and bracelets in ringed, chain-like patterns that represent bonds, a symbol of their god-priest. At least some of these accessories are made from cloth, and have certain colors on them. They may also have writing on them. Their clothes have colours similar to Azish patterns. Their outfits also have braided tassels that hang low from the waist. This style is common in southeastern Makabak.
+Es una nación importante en lo que respecta al acceso al mar meridional, lo que le confiere grandes ventajas económicas y militares sobre otras naciones.[24]
 
-### Calendar
-They make use of a different calendar than the Vorin calendar. Little is known about it except that the Vorin year 1168 is considered to be in the eighties in the Tukari calendar, although the exact year is unknown.
+### Ejército
 
-## Politics
-  <<Tezim\|Tezim>>, the god-priest of Tukar
-### Government and Religion
-Tukar is a theocracy, with their current spiritual and political leader, Tezim, being alternately titled the god-priest, god-king, and priest-king. The Tukari people also live in clans.
-Unlike other Makabaki states, which consider [[Herald\|Heralds]] to be gods, the Tukari worship the [[Almighty\|Almighty]], much like the eastern nations. Tezim is likewise revered as a semi-divine figure, and considered an aspect of god. Other titles ascribed to him are "first and last man", "Herald of Heralds" and "bearer of the [[Oathpact\|Oathpact]]". In reality, Tezim is the half-mad Herald [[Ishar\|Ishar]]. Though the average Tukari likely do not know of his true identity, there are numerous rumors concerning him outside of the country.
-It is unknown why the Tukari accepted him as their God-King so quickly, and why they accepted a foreigner into that position, but there is a reason that they did so.
+Los tukari son muy militaristas. Tukar posee numerosos [[Moldeador de almas\|moldeadores de almas]], a los que ha dado un buen uso en la Guerra de los Ochenta.[25] No se sabe si tienen [[Hoja esquirlada\|hojas esquirladas]] o [[Armadura esquirlada\|armaduras esquirladas]], aunque su ejército se considera muy capaz.[1]
 
-### International relations
->“*I'd rather have the Emuli anyway. Their soldiers might be less capable, but they’re also… well, **not crazy**.*”
-\-Navani[1]
+Los soldados tukari del ejército de Tezim no visten uniformes, sino pieles de combate de cerdo con corazas curtidas pintadas de azul oscuro. La mayoría van armados con lanzas, aunque algunos llevan espadas de acero.[18]
 
+El ejército tukari tiene una gran movilidad con [[Ishar]] siendo capaz de invocar [[Perpendicularidad\|perpendicularidades]], permitiéndole a él y a sus ejércitos entrar y salir de [[Shadesmar]].
 
-Technically, Tukar appears to be part of the greater [[Azir\|Azish Empire]], and the [[Prime Aqasix\|Prime Aqasix]] seems to have the capacity to summon the god-priest to [[Azimir\|Azimir]] whenever they wish. However, for generations now Tukar has been at war with [[Emul\|Emul]], another Azish member state, putting the Prime's ability to control it in question. The conflict is centered around the city of [[Sesemalex Dar\|Sesemalex Dar]], considered holy by both the Emuli and the Tukari. While the Emuli consider it their ancestral homeland, the Tukari motivations for the conflict are unknown. In the East, there is some confusion over whether the conflict is purely religious or economical, as Sesemalex Dar is an excellent port.
-Tukari in general are considered volatile and crazy by the outsiders, with the [[Alethi\|Alethi]] relieved at not having to ally with them, and [[Szeth\|Szeth]] speculating that they might suddenly abandon their crusade against Emul and go to war with [[Marat\|Marat]]. The main way of communicating with them diplomatically is through their scribes, with the god-priest himself rarely, if ever, speaking in person.
+Su acceso al mar meridional les otorga una gran ventaja militar sobre otras naciones.[24]
 
-### Economy
-It is a major nation in regards to access to the Southern Sea, giving it major economic and military advantages over other nations. Tukar is known for exporting perfume, jewelry, and skilled mercenaries.
+### Relaciones internacionales
 
-### Military
-#### Equipment and Fabrials
-The Tukari are highly militaristic. The Tukari Soldiers in Tezim’s army don’t wear proper uniforms, they are seen wearing hogshide battle leathers with hardened cuirasses painted a dark blue. Most of them are armed with spears, though some of them have steel swords. Tukar itself has numerous [[Soulcaster\|Soulcasters]], which it has put to good use in Eighty's War. It is not known if they have any [[Shardblade\|Shardblades]] or [[Shardplate\|Shardplate]], though their military is considered highly capable.
+>“*De todas formas, preferiría tener a los emuli. Sus soldados serán menos capaces, pero también son... bueno, menos locos. *”
+>\- Navani[1]
 
-#### Military tactics
-The Tukari, knowing that the Emuli are most dangerous at a distance, have adjusted their assault strategy to force the Emuli into close combat. The Tukari Military is also highly mobile, with [[Ishar\|Ishar]] being able summon [[Perpendicularity\|perpendicularities]], enabling him and his armies to enter and exit [[Shadesmar\|Shadesmar]]. Their access to the Southern Sea also grants them a major military advantage over other nations.
+Técnicamente, Tukar parece formar parte del gran [[Azir\|Imperio Azishiano]], y el [[Aqasix Supremo]] parece tener la capacidad de convocar al dios-sacerdote a [[Azimir]] cuando lo desee.[10] Sin embargo, desde hace generaciones Tukar está en guerra con [[Emul]], otro estado miembro del imperio, lo que pone en entredicho la capacidad del Supremo para controlarlo.[12] El conflicto se centra en la ciudad de [[Sesemalex Dar]], considerada sagrada tanto por los emuli como por los tukari. Mientras que los emuli la consideran su patria ancestral, se desconocen las motivaciones de los tukari para el conflicto. En oriente, hay cierta confusión sobre si el conflicto es puramente religioso o económico, ya que Sesemalex Dar es un puerto excelente.[13]
 
-## Settlements
-[[Khathazan\|Khathazan]]
-[[Linder Mar\|Linder Mar]]
-[[Riqu Mar\|Riqu Mar]]
-[[Torriqqam\|Torriqqam]]
-## Trivia
-At around 702,000 km, it falls between  and  in total area.
+Los tukari en general son considerados volátiles y locos por los forasteros, los [[Alezi\|alezi]] quedan aliviados por no tener que aliarse con ellos y [[Szeth]] especula con que podrían abandonar repentinamente su cruzada contra Emul e ir a la guerra con [[Marat]].[1][14] La principal forma de comunicarse diplomáticamente con ellos es a través de sus escribas y el propio dios-sacerdote rara vez o nunca habla en persona.[1]
 
+### Calendario
 
-https://coppermind.net/wiki/Tukar
+Utilizan un calendario diferente al vorin. Poco se sabe al respecto, salvo que el año vorin 1168 se considera en la década de los ochenta en el calendario Tukari,[25] aunque se desconoce el año exacto.
+
+## Asentamientos
+
+- [[Khathazan]]
+
+- [[Linder Mar]]
+
+- [[Riqu Mar]]
+
+- [[Torriqqam]]
+
+## Curiosidades
+
+- Con alrededor de 702 000 km2, se sitúa entre Myanmar y Zambia en superficie total.[7]

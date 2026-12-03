@@ -1,213 +1,204 @@
-|**Fabrial**|
+---
+url: "https://es.coppermind.net/wiki/Fabrial"
+aliases:
+  - "Alertador"
+  - "Aumentador"
+  - "Conjuntador"
+  - "Reductor"
+---
+|**Fabrial **||
 |-|-|
-||
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Navani1.jpg]]||
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]*, *[[Yumi and the Nightmare Painter\|Yumi and the Nightmare Painter]]*, and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*, *[[Yumi y el pintor de pesadillas]]*, y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-A **fabrial** is a [[Light\|Light]]-powered mechanical device from [[Roshar\|Roshar]] that uses [[Spren\|spren]] to perform a particular supernatural task. Modern fabrials typically use spren captured in gemstones, while older fabrials like Soulcasters typically have the spren manifest as metal touching (replaceable) gemstones. The magical properties of modern fabrials can usually be activated by anyone who knows how to use them. A person who creates or designs fabrials is called an **artifabrian**. The term "fabrial" is often used colloquially to refer to the entire device. Artifabrians, however, call that a "machine", and use the word fabrial to refer specifically to a gem with a captured spren.
+Un **fabrial** es un dispositivo mecánico alimentado por [[Luz\|luz]], que proviene de [[Roshar]] y que utiliza [[Spren\|spren]] para realizar una tarea específica. Los fabriales modernos usan normalmente spren capturados en gemas, mientras que fabriales más antiguos como los moldeadores de almas suelen hacer que los spren se manifiesten como piedras preciosas (reemplazables) que tocan el metal.[1] Las propiedades mágicas de los fabriales modernos pueden ser activadas por cualquiera que sepa cómo usarlos.[2] Una persona que crea o diseña un fabrial es un **artifabriano**.[3] El término “fabrial” es a menudo utilizado de forma coloquial para referirse a todo el dispositivo. Por su parte, los artifabrianos llaman al conjunto "máquina" y usan la palabra fabrial para referirse específicamente a la la gema que contiene el spren.[4]
 
-## Contents
+## Mecánica
 
-1 Mechanics. [[#Mechanics]] 
+![[attachments/250px-Navani2.jpg|Extracto del <<Cuaderno de Navani\|cuaderno de Navani>> que muestra un brazalete emocional y ejemplos de patrones de luz tormentosa]] 
+La creación de fabriales modernos requiere atrapar el tipo adecuado de [[Spren\|spren]] en una gema tallada para ese propósito.[5] Para atrapar al spren, los artifabrianos lo atraen hasta la gema con algo que el spren conozca y le guste.[6] La gema no debe estar totalmente infundida, pero necesita tener algo de luz en su interior. Alrededor del setenta por ciento de la capacidad máxima funciona mejor.[7]
 
-1. [[#Surge Fabrials]] 
-1. [[#Reactions to Metal]] 
-1. [[#Modification with aluminum]] 
-1. [[#Special Interactions]] 
+Una vez que el spren está entretenido inspeccionando la gema, los artifabrianos retiran la luz tormentosa de la gema, mediante el método arnista, que consiste en acercar varias gemas grandes a la gema infusa para drenar la luz, o utilizar un [[Larkin\|larkin]] o diapasones para el mismo propósito.[8][9][10] Si la luz tormentosa se extrae de una gema con la suficiente celeridad, el spren será absorbido al interior de la gema. Cuando el spren está capturado, puede ser manipulado a voluntad del artifabriano.[11] El tipo de spren que puede ser capturado en una [[Piedrabase\|piedrabase]] depende del tipo y del color de la gema, lo que sugiere que hay miles de combinaciones posibles.[4][10] Estas gemas son encapsuladas en un marco de metal que determinará el efecto del fabrial junto con el tipo de spren.[12] Su poder estará determinado por la cantidad de luz tormentosa que se filtre fuera de la gema, aunque esto no se puede percibir a simple vista.[13] Los spren corrompidos por [[Sja-anat]] tendrán un comportamiento diferente en un fabrial.[14] Es posible utilizar gemas sintéticas en fabriales.[15]
 
-1. [[#Raysium]] 
+A diferencia de la [[Potenciación]] o la [[Antigua Magia]], la mayoría de fabriales pueden ser utilizados por cualquiera, siempre que sepan [[Intención\|cómo]] funcionan (con la excepción de las [[Puerta Jurada\|Puertas Juradas]], que requieren de un Radiante para activarlas, aunque esto puede que sea solo una medida de seguridad y no un requisito).[2][16] Algunos, como los fabriales calefactores, son capaces de funcionar sin intervención humana.[17] La naturaleza autosuficiente de los fabriales los diferencia de la mayoría de las manifestaciones de [[Investidura]] del [[Cosmere]], en las que el usuario accede a la magia y la controla (normalmente con requisitos o limitaciones específicas).[18][19][20]
 
+Parece que los fabriales se ven afectados por un sistema de referencia definido por su usuario. Por ejemplo: una vinculacañas utilizada en un barco transferirá el movimiento del barco a su fabrial emparejado a menos que el usuario conciba ambas vinculacañas como parte del mismo sistema de referencia.[21] El motivo exacto de ello es desconocido pero se sospecha que está relacionado con la respuesta de los spren a la percepción humana.
 
+### Fabriales potenciadores
 
+A diferencia de los fabriales modernos, los antiguos fabriales [[Potenciación\|potenciadores]] fueron creados convenciendo a los spren para que se manifestasen en el Reino Físico.[22][1] Su funcionamiento también es diferente, ya que por ejemplo los [[Moldear almas\|moldeadores de almas]] requieren una petición de ayuda para funcionar, algo innecesario en los fabriales modernos.[23] De todos modos, siguen requiriendo que los spren sean contenidos en una gema de alguna forma, y dos grandes spren pueden verse vigilando las [[Puerta Jurada\|Puertas Juradas]] en [[Shadesmar]].[24] Siempre que los spren no se hayan visto comprometidos, cualquier fabrial potenciador puede ser recreado para funcionar como solía hacerlo.[25] Cualquier [[Potencia]] puede ser replicada por la ciencia fabrial.[26] En la actualidad, algunos fabriales que utilizan potencias son increíblemente raros y la mayoría de ellos data de la época de los [[Caballeros Radiantes]].[27][28]
 
-2 Types. [[#Types]] 
+### Reacciones al metal
 
-2. [[#Altering fabrials]] 
+Una vez atrapados en una gema, los spren responden a los estímulos de forma consistente y predecible. El metal que enjaula la gema crea un estímulo al cual reacciona el spren, presionar el metal contra un llamaspren en un rubí incrementará o reducirá el calor.[5] Los spren reaccionan a distintos metales de formas diversas, con un comportamiento normalmente paralelo a las habilidades [[Alomancia\|alománticas]] para cada metal,[29]. Se pueden colocar múltiples gemas fabriales dentro de una sola jaula, lo que les permite trabajar juntas para obtener resultados más complejos. El [[Brazalete emocional\|brazalete emocional]], por ejemplo, contiene diez gemas dispuestas en patrones que se iluminan dependiendo de la emoción.[13] Los [[Metal divino\|metales divinos]] de las [[Hoja esquirlada\|hojas esquirladas]] pueden ser utilizados en los fabriales.[30]
 
-2. [[#Augmenters]] 
-2. [[#Diminishers]] 
+- Cinc: El [[Cinc]] en contacto con una gema provocará que el spren capturado se manifieste con mayor intensidad.[29]
 
+- Latón: El [[Latón\|latón]] en contacto con una gema hará que el spren se retraiga y que su poder mengüe.[29]
 
-2. [[#Pairing fabrials]] 
+- Bronce: El [[Bronce\|bronce]] en contacto con una gema alertará de objetos, entidades o fenómenos en derredor aumentando su luminosidad.[31][32] Su rango de actuación está determinado por cuánta [[Luz tormentosa\|luz tormentosa]] pueda imbuirse en la gema.[31]
 
-2. [[#Conjoiners]] 
-2. [[#Reversers]] 
-2. [[#Freechairs]] 
+- Peltre: El [[Peltre\|peltre]] en contacto con una gema provocará un incremento en la intensidad del atributo del fabrial, que está en relación con el tipo de spren atrapado en la gema. Esto también drena [[Luz tormentosa\|luz tormentosa]] con más celeridad que otros fabriales, similar a como se comporta el peltre alomántico que se “quema” más rápido que otros metales. Este metal es el usado en los fabriales aumentadores.[33]
 
+- Estaño: El [[Estaño\|estaño]] en contacto con una gema disminuirá la manifestación de otros atributos cercanos. Estos se conocen como fabriales reductores. Al contrario que otros metales, este comportamiento es opuesto a su equivalente alomántico, que incrementa la agudeza sensorial.[34]
 
-2. [[#Warning fabrials]] 
+- Hierro: El [[Hierro\|hierro]] en contacto con una gema atraerá sustancias cercanas.[35] También puede cambiar la polaridad de un fabrial.[36]
 
-2. [[#Alerters]] 
+- Acero: El [[Acero\|acero]] en contacto con una gema probablemente empujará sustancias cercanas,[36] pero los artifabrianos no han descubierto todavía como hacer fabriales repulsores.[35]
 
+- Cobre: El [[Cobre\|cobre]] en un fabrial le permitirá conducir energía o  transmitir pensamientos.[36]
 
-2. [[#Surge Fabrials 2]] 
+### Modificación con aluminio
 
-2. [[#Soulcasters]] 
-2. [[#Regrowth fabrial]] 
-2. [[#Oathgates]] 
-2. [[#Suppressor]] 
+Si un fabrial revestido de aluminio es usado en una habitación es imposible sentir el uso de dicho fabrial fuera de la habitación. Si el fabrial requiere de una conexión externa, como los fabriales parejos de las vinculacañas, la mitad pareja del exterior de la habitación no funcionará adecuadamente porque el emparejamiento ha sido interrumpido. Si el fabrial puede ser utilizado sin conexiones externas en la habitación, como los moldeadores de almas, operará como se espera pero de forma indetectable desde el exterior.[37]
 
+Es posible alterar el comportamiento de un fabrial parejo (de rubí) para transportar ciertos movimientos entre las mitades emparejadas, por ejemplo una vinculacaña transferirá solo el movimiento vertical pero no el lateral al insertar dos láminas de aluminio en la jaula de la gema. Se piensa que el aluminio influye en la capacidad del spren de sentir pensamiento, y por lo tanto, puede que funcione bloqueando la “señal” entre las dos gemas.
 
-2. [[#Unknown types]] 
+Los experimentos de la fervorosa [[Rushu]] sobre el comportamiento del aluminio resultó en una silla móvil para [[Rysn]] que flota mediante una conexión vertical inversa a un objeto pesado (un ancla que permite una corta caida) pero lateralmente desparejada permitiendo el libre movimiento lateral cuando es empujada. Rushu destaca que el movimiento rotatorio de la silla permanece emparejado pero cree que es posible fijarlo con futuras mejoras.[38]
 
-2. [[#Clock]] 
-2. [[#Attractor]] 
-2. [[#Repeller]] 
-2. [[#Stabilizer]] 
-2. [[#Drainer]] 
-2. [[#Urithiru lifts]] 
-2. [[#Aura]] 
+No están confirmados ejemplos de otros tipos de fabriales que se hayan modificado con aluminio de la misma forma. Los fabriales inversos funcionan de forma similar a los fabriales parejos y seguramente éstos se comporten parecido al modificarlos con aluminio.[21] No está claro que efecto puede tener el aluminio en otros fabriales que no dependen de gemas emparejadas. Los fabriales atractores tendrían una "sombra" si estuvieran parcialmente bloqueados por aluminio. Aunque la atracción se curvaría alrededor de los bordes, de la misma manera que se curvaría la luz.[39]
 
+### Interacciones especiales
 
-2. [[#Possible Fabrials]] 
+#### Raysio
 
-2. [[#Stormclock]] 
-2. [[#Gemstone Column]] 
-2. [[#Stormlight transfer device]] 
-2. [[#Threnodite shadow detector]] 
+El [[Raysio\|raysio]] conduce la Investidura, permitiendo el flujo de una gema a otra.[40] Es usado por los [[Fusionado\|Fusionados]] para combatir a los [[Caballeros Radiantes]], empujando la [[Luz tormentosa\|luz tormentosa]] fuera de ellos, y dejándolos vulnerables a los ataques.[41] Parece que la orientación del metal, en lugar de la diferencia de presión, determina en qué dirección fluye la Investidura por el metal, similar a la polaridad magnética.[42]
 
+## Tipos
 
+Los artifabrianos modernos clasifican los fabriales que diseñan en cinco grupos pertenecientes a tres categorías.[3] Los antiguos fabriales, incluyendo los fabriales potenciadores, no encajan en ninguna de estas categorías y están catalogados de forma independiente.
 
+### Fabriales alteradores
 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Como su nombre indica, los fabriales alteradores modifican de forma cualitativa una propiedad o atributo de su objetivo. Ejemplos bien conocidos incluyen alterar la temperatura de un objeto o un área e incrementar o disminuir la sensación de dolor, aunque los artifabrianes creen que tienen potencial para crear fabriales mucho mejores en esta categoría.[3]
 
+#### Aumentadores
 
-## Mechanics
-  An excerpt from <<Navani's notebook\|Navani's notebook>> depicting an Emotion Bracelet and examples of Stormlight patterns
-Creating modern fabrials requires trapping the proper type of [[Spren\|spren]] in a gemstone cut for that purpose. To trap the spren, artifabrians lure it to a gemstone with something it loves and knows well. The gemstone must not be fully infused, but needs to have some Light inside of it. Around seventy percent of the maximum capacity works best.
-Once it is lured into examining the gemstone, artifabrians drain the Light from the gemstone, using the Arnist Method, which involves placing some larger gemstones around the gemstone to drain the Light, using a [[Larkin\|larkin]], or using tuning forks. If the Light is sucked out of the gem quickly enough, the spren will be sucked into the gemstone. After the spren is stuck, the spren can be manipulated to the artifabrian’s content. The types of spren that can be captured in a [[Polestone\|polestone]] depend on the gem's type and color, implying that there are thousands of possible combinations. These fabrial-gems are encased in a metal wire frame, which determines the effect of the fabrial, along with the type of spren. Their power can be determined by the pattern of Light that gets filtered through the gemstone, although it cannot be seen with the naked eye. Spren corrupted by [[Sja-anat\|Sja-anat]] will behave differently in a fabrial. It is possible for synthetic gemstones to be used in fabrials.
-In contrast to [[Surgebinding\|Surgebinding]] or [[Old Magic\|Old Magic]], most fabrials can be operated by anyone, as long as they [[Intent\|know]] how to do so (the only exception being the [[Oathgate\|Oathgates]], which require a Radiant to activate, although that might be a security measure rather than a crucial design element). Some, like heatrials, are even capable of functioning without human input. The self-contained nature of fabrials sets them apart from most manifestations of [[Investiture\|Investiture]] in the [[Cosmere\|cosmere]], wherein the magic is accessed and directed by the user (often with specific requirements or limitations).
-It appears that fabrials are affected by the frame of reference of their user. For example: a spanreed being used on a ship at sea will also transfer the motion of the ship to the conjoined spanreed unless the user can conceive of both spanreeds as belonging to the same frame of reference. The exact cause of this is unknown, but suspected to be related to spren response to human perception.
+Los fabriales que incrementan o mejoran una propiedad son conocidos como aumentadores. Funcionan mejor con fuerzas, emociones o sensaciones.[3] Las [[Semiesquirla\|semiesquirlas]] y los  [[Granarco\|granarcos]] son ejemplos de aumentadores que incrementan la durabilidad.[3][43] También hay fabriales que generan calor, a veces llamados calentadores o caloriales.[44][45][46] Los caloriales se desarrollaron justo antes del [[Asesinato de Gavilar\|banquete de Gavilar]], aunque los primeros modelos eran mucho más ineficientes.[47] Los doloriales que aumentan la sensación de dolor también entran en esta categoría.[48] El peltre se usa para los fabriales aumentadores.[33]
 
-### Surge Fabrials
-Unlike modern fabrials, the ancient [[Surge\|Surge]] fabrials were created by persuading Radiant spren to manifest in the Physical Realm. Their functioning is also different: for example, [[Soulcaster\|Soulcasters]] require a request for aid, which is unnecessary in modern fabrials. However, they still do involve spren being bound to gemstones in some way - two large spren can be seen guarding and controlling the [[Oathgates\|Oathgates]] in [[Shadesmar\|Shadesmar]]. So long as the spren are not compromised, any Surge fabrial can be recreated to operate just as it used to. Any [[Surge\|Surge]] can be replicated by fabrial science. However, in the present day, some fabrials that use Surges are incredibly rare, and most of them date back to the era of the [[Knights Radiant\|Knights Radiant]].
+#### Reductores
 
-### Reactions to Metal
-Once trapped in a gem, spren respond to stimuli in consistent and predictable ways. The metal frame surrounding the gem creates the stimuli the spren react to - pressing metal against a flamespren in a ruby increases and decreases heat. Spren react to different metals in different ways, with their behavior generally paralleling the [[Allomantic\|Allomantic]] powers for each individual metal. Multiple fabrial gems can be placed inside a single wireframe, which lets them work together to create more complex results. The [[Emotion bracelet\|emotion bracelet]], for example, has ten gems, with patterns in which they light up corresponding to different emotions. The [[God Metal\|God Metal]] which [[Shardblade\|Shardblades]] are composed of can be used in fabrials.
+Los fabriales reductores actúan como opuestos de los aumentadores, reduciendo la magnitud de la propiedad objetivo. En general funcionan de forma similar a los aumentadores y con restricciones parecidas.[3] Los [[Dolorial\|doloriales]] que reducen el dolor son un tipo de reductor.[49] El estaño se usa para hacer fabriales reductores.[34]
 
-Zinc: [[Zinc\|Zinc]] in contact with a gemstone will cause its captured spren to more strongly manifest.
-Brass: [[Brass\|Brass]] in contact with a gemstone will cause its spren to withdraw and its power to dim.
-Bronze: [[Bronze\|Bronze]] in contact with a gemstone will cause it to alert someone of objects, entities, or phenomena nearby by increasing its brightness. The range of this construction is determined by how much [[Stormlight\|Stormlight]] can be infused into the gemstone.
-Pewter: [[Pewter\|Pewter]] in contact with a gemstone will cause it to express a certain attribute in force, correlated to the type of spren trapped in the gemstone. This also drains [[Stormlight\|Stormlight]] faster than other types of fabrials, which might be similar to how Allomantic pewter 'burns' faster than most other metals. This metal is the one used to create augmenter fabrials.
-Tin: [[Tin\|Tin]] in contact with a gemstone will cause it to diminish nearby attributes. These are called Diminisher fabrials. Unlike other metals, this seems the opposite of its Allomantic use, to increase sensory acuteness.
-Iron: [[Iron\|Iron]] in contact with a gemstone will cause it to attract nearby substances. It can also change a fabrial's polarity.
-Steel: [[Steel\|Steel]] in contact with a gemstone will cause it to push away nearby substances, but artifabrians have not yet figured out how to make repeller fabrials. It can also change a fabrial's polarity.
-Copper: [[Copper\|Copper]] in a fabrial will allow it to conduct energy or  transmit thoughts.
-### Modification with aluminum
-If a fabrial is used inside a room lined with aluminum, it is impossible to sense the use of the fabrial from outside of that room. If the fabrial requires outside connection (e.g. conjoiner, and specifically spanreed), the conjoined half outside of the room will not function properly because the pairing has been interrupted. If the fabrial can be used entirely within the room (e.g. a Soulcaster), it will operate as designed but be undetectable from outside.
-It is possible to alter the function of a conjoiner (ruby) fabrial to transfer only certain components of motion between the conjoined halves (e.g. A spanreed that can only transfer vertical motion, but not lateral) by inserting pieces of aluminum foil into the fabrial gemstone housing. It is thought that aluminum impacts a spren's ability to sense thoughts, and therefore this may function by blocking parts of the "signal" between the two gemstones. 
-The ardent [[Rushu\|Rushu's]] experimentation with this behavior results in a mobile chair for [[Rysn\|Rysn]] which hovers by being vertically reverse coupled to a heavy object (an anchor which is allowed to fall a short distance) but remains laterally uncoupled allowing for free motion when pushed. Rushu notes that the chair's rotational motion remains coupled, but believes it would be possible to fix that upon further refinement.
-There are no confirmed instances of other types of fabrial being modified by aluminum in the same way. Reverser fabrials are stated to operate similarly to conjoiners and therefore likely behave similarly under aluminum modification. It is unclear what effect aluminum would have on fabrials that do not rely on two paired gemstones. Attractor fabrials would have a "shadow" if partially blocked by aluminum. Though the attraction will bend round the edges, in the same way as light would bend.
+### Fabriales parejos
 
-### Special Interactions
-#### Raysium
-[[Raysium\|Raysium]] conducts Investiture, allowing it to flow from one gemstone to another. It is used by the [[Fused\|Fused]] to combat [[Knights Radiant\|Knights Radiant]], pulling their [[Stormlight\|Stormlight]] away from them, and leaving them vulnerable to attack. It appears that the orientation of the metal, rather than the pressure differential, determines which way that Investiture flows through the metal, much like a magnetic polarity.
+![[attachments/236px-Navani_flying_fabrial_by_Marie_Seeberger.jpg|<<Navani\|Navani>> utilizando un fabrial conjuntador]] 
+Los fabriales parejos son, como su nombre indica, creados en parejas que se mueven en paralelo, o al contrario, a través de grandes distancias. Esta categoría fue recientemente descubierta durante la [[Guerra de la Venganza]].[3] La fuerza se conserva en cada par de fabriales y la fuerza requerida para mover uno es equivalente a la fuerza necesaria para mover ambos. Cuanto más separadas estén las dos mitades, más resistencia se sentirá al moverlas.[50] Pese a las limitaciones de cuán lejos se pueden separar y aún así seguir funcionando (establecido por cierto proceso de su creación), sus posibles aplicaciones están siendo analizadas.[3]
 
-## Types
-For a full listing of known fabrial machine designs, see :Category: Fabrials.
-Modern artifabrians divide the fabrials they design into five groups across three categories. Ancient fabrials, including Surge fabrials, do not fit into these categories and are grouped separately. 
+Mediante el uso de raysio, un spren atrapado en una de las mitades de una pareja de gemas puede transferirse a otra gema que no forme parte de la pareja original. Esto puede provocar una asimetría entre los movimientos de las dos mitades de spren, ya que al mover una gema más grande una cierta distancia, su contraparte emparejada más pequeña se moverá una distancia mayor. Si bien esto permite la multiplicación de la fuerza, no permite la multiplicación de la energía.[51]
 
-### Altering fabrials
-Appropriately named, altering fabrials qualitatively alter the property or attribute they target. Well-known examples include altering the temperature of an object or an area and enhancing or dampening the sensation of pain, though artifabrians believe there is potential for even greater types of fabrials in this category.
+#### Conjuntadores
 
-#### Augmenters
-Altering fabrials that increase or enhance an attribute are known as augmenters. They work best with forces, emotions or sensations. [[Half-shard\|Half-shards]] and [[Grandbow\|Grandbows]] are examples of augmenters that increase durability. There are also heating fabrials that generate heat, sometimes called warmers or heatrials. Heatrials were first developed just before [[Assassination of Gavilar\|Gavilar's feast]], though earlier models were much less effective. Painrials that enhance the feeling of pain also fall under this category. Pewter is used for augmenters.
+Los conjuntadores son  creados a partir de rubíes infusos que son partidos a la mitad después de que se haya capturado al spren.[51] Las dos mitades son capaces de exhibir movimientos paralelos pese a grandes distancias. Las [[Vinculacañas\|vinculacañas]] son el ejemplo más común, uniendo dos plumas y permitiendo la comunicación a larga distancia.[52][3] Los rubíes conjuntados no consumen mucha luz para mantener su conexión en funcionamiento.[53]
 
-#### Diminishers
-Diminishers act as opposites of augmenters, decreasing the magnitude of their targeted trait. In general, they operate in a similar manner to augmenters, with similar restrictions. [[Painrial\|Painrials]] that decrease pain are a type of diminisher. Tin is used to make diminishers.
+#### Inversores
 
-### Pairing fabrials
-  <<Navani\|Navani>> using a conjoiner fabrial
-Pairing fabrials are, as the name suggests, created in pairs that can move in parallel, or the opposite, over great distances. This category was a recent discovery during the [[War of Reckoning\|War of Reckoning]]. Force is conserved between each pair of fabrials, and the force required to move one is equivalent to one required for moving both. The farther apart the two halves are, the more resistance is felt when moving them. Despite limitations in how far the fabrials can be separated and still work (dictated by certain processes during manufacture), conjectures about possible applications are being discussed.
-By using raysium, a half-spren trapped in one half of a conjoined pair of gems can be transferred to another gem, not part of the original pairing. This can lead to an asymmetry between the movements of the two spren halves, as moving a larger gem a certain distance will now make its smaller paired counterpart move a larger distance. While this does allow for force multiplication, it does not allow for energy multiplication.
+Los inversores se crean de forma similar a los conjuntadores, usando amatistas en vez de rubíes. Las dos mitades son capaces de mostrar reacciones equivalentes pero opuestas; levantar una provocará que la pareja descienda.[3] Por lo general, se fabrican con una amatista, pero también es posible utilizar un rubí.[21]
 
-#### Conjoiners
-Conjoiners are created from infused rubies which are split in half after the spren is already captured. The two halves are then able to exhibit parallel movements over large distances. [[Spanreed\|Spanreeds]] are the most widespread example of conjoiner, linking two pens and allowing for long-distance communication. Conjoined rubies don't drain much Light to maintain their connection.
+#### Sillalibres
 
-#### Reversers
-Reversers are created in a similar manner to conjoiners. The two halves are then able to exhibit equal, but opposite reactions; lifting one would cause the other to be lowered. They are usually made with an amethyst, but it is also possible to use a ruby.
+Las sillalibres son dispositivos de movilidad que flotan al acoplarse verticalmente de forma inversa a un objeto pesado (un ancla que puede caer una distancia corta), pero permanecen desacopladas lateralmente, lo que permite el movimiento libre cuando se empujan.[54] Rushu señala que el movimiento rotatorio de la silla permanece acoplado, pero cree que sería posible solucionarlo con un mayor refinamiento.[38]
 
-#### Freechairs
-Freechairs are mobility devices that hover by being vertically reverse coupled to a heavy object (an anchor which is allowed to fall a short distance) but remains laterally uncoupled allowing for free motion when pushed. Rushu notes that the chair's rotational motion remains coupled, but believes it would be possible to fix that upon further refinement.
-[[Scadrian\|Scadrians]] have their own variant of the freechair based on [[Malwish\|Malwish]] airships using [[Iron\|ironskimming]] [[Medallion\|medallions]] and [[Steel\|steelpushing]] [[Primer cube\|primer cubes]].
+### Fabriales admonitorios
 
-### Warning fabrials
-Warning fabrials detect things and give notice to the user. Their range depends on the amount of Stormlight infused into its fabrial-gem.
+Los fabriales admonitorios detectan objetos y lo notifican a su usuario. El rango depende de la cantidad de luz tormentosa que contenga la la gema del fabrial.[3]
 
-#### Alerters
-Alerters use a heliodor to detect the presence of objects, feelings, sensations, or phenomena, and warn the user. There are alerters which can detect approaching people while excluding certain persons from detection. The [[Emotion bracelet\|Emotion bracelet]] is an alerter able to detect different emotions. Bronze is the metal used to stimulate these types of fabrials. Theoretically, a fabrial could be used to detect emotional [[Allomancy\|Allomancy]].
+#### Alertadores
 
-  An Oathgate as seen from <<Shadesmar\|Shadesmar>>
-### Surge Fabrials
-These are fabrials that are able to manipulate Surges, replicating the effects of [[Surgebinding\|Surgebinding]] and [[Voidbinding\|Voidbinding]].
+Los alertadores utilizan una piedra de heliodoro para detectar la presencia de objetos, sensaciones, sentimientos o fenómenos, y advierten al usuario. Hay alertadores que pueden detectar a ciertas personas sin alertar de otras.[3] El [[Brazalete emocional\|brazalete emocional]] es un alertador capaz de detectar diferentes emociones.[13] El bronce es el metal que se utiliza para estimular estos fabriales.[55] Teóricamente, un fabrial podría ser utilizado para detectar la [[Alomancia\|alomancia]] emocional.[56]
 
-#### Soulcasters
-For more information, see [[Soulcasting\|Soulcasting]].
-These fabrials mimic the Radiant ability of [[Soulcasting\|Soulcasting]].   A Soulcaster fabrial consists of two rings and a bracelet connected by chains which hold a group of three gemstones across the back of the hand.  Most are only able to effect small, singular changes, such as turning stone into water, while about one in ten can effect any change. They can be activated by tapping one of the three gemstones when holding the hand against what is to be changed. They manipulate the Surge of Transformation.
+![[attachments/200px-Oathgate_Spren.jpg|Una Puerta Jurada vista desde <<Shadesmar\|Shadesmar>>]] 
 
-#### Regrowth fabrial
-Ancient Radiants possessed fabrials constructed from a large topaz and heliodor, for the Essence of Talus and Sinew respectively, that were able to "regrow" and repair injuries through manipulating the Surge of [[Progression\|Progression]]. In the present day, they have been lost; however, the [[Herald\|Herald]] [[Nale\|Nale]] possesses one capable of bringing someone back even from the brink of death.
+### Fabriales potenciadores
 
-#### Oathgates
-For more information, see [[Oathgate\|Oathgate]].
-These fabrials manipulate the Surge of [[Transportation\|Transportation]], and allow the user to transport anything on top of the platform and in the control chamber between Oathgates in an instant. However, as far as is known, they function in pairs - an Oathgate in [[Urithiru\|Urithiru]] only connects to one Oathgate outside, and the Oathgate outside only connects to one Oathgate in Urithiru. They can only be activated by living [[Shardblade\|Shardblades]], as wielded by the [[Knights Radiant\|Knights Radiant]], or an [[Honorblade\|Honorblade]]. Transportation of more than one person through them requires use of more Stormlight.
+Estos fabriales son capaces de manipular las potencias, replicando los efectos de la [[Potenciación]] y la [[Potenciación del Vacío]].[26][28][57]
 
-#### Suppressor
-For more information, see [[Suppression fabrial\|suppression fabrial]].
-These fabrials can suppress Surgebinding and Invested entities, such as Fused and Radiant spren.
+#### Moldeadores de almas
 
-### Unknown types
-  A fabrial wristwatch
-#### Clock
-Rosharan clocks are fabrials, with their mechanisms powered in some fashion by an infused smokestone in their center, holding a captured [[Logicspren\|logicspren]]. They are noted as being rather expensive, although in recent years they have become more and more common. Dozens of them can be found in [[Kharbranth\|Kharbranth]]. Many have bells hanging from them to announce the hour. In the past, they came only in standing and hanging varieties. Recently, Navani has managed to create a design small enough to wear on one's hand.
+Estos fabriales imitan la habilidad radiante del [[Moldear almas\|Moldeado de almas]]. [58]  Un moldeador de almas consiste en dos anillos y un brazalete conectados por cadenas que sostienen tres gemas en el dorso de la mano. La mayoría de ellos solo son capaces de producir cambios pequeños y de un único tipo, como convertir piedras en agua, mientras que alrededor de uno de cada diez puede producir cualquier cambio.[59] Son activados al tocar una de las tres gemas del dorso mientras se coloca la mano contra el objeto que se desea cambiar.[60] Manipulan la Potencia de la Transformación.
 
-#### Attractor
-Used to attract certain substances, possibly determined by the gemstone used. They use iron in their metal lattices. During the [[Battle of Narak\|Battle of Narak]], Navani unveils one capable of drawing moisture from the air, pooling the water into a globe around the garnet that powers it. [[Shallan\|Shallan]] spots one that gathers smoke from a fire in the [[Ghostbloods\|Ghostbloods's]] hideout at the [[Shattered Plains\|Shattered Plains]]. The *[[Wandersail (1174 ship)\|Wandersail]]* is said to have stabilizers made from attractor fabrials that move weights inside the hull to prevent capsizing.
+#### Fabriales regeneradores
 
-#### Repeller
-Using a steel framework, repellers are able to push away specific materials.
+Los antiguos Radiantes poseían fabriales construidos a partir de un gran topacio y una piedra de heliodoro, para la esencia del astrágalo y el tendón, respectivamente, que era capaz de “regenerar” y curar heridas gracias a la manipulación de la Potencia [[Progresión]].[61] En la actualidad se han perdido, pero aún así, el [[Heraldo]] [[Nale]] posee uno capaz de sanar a una persona que está al borde de la muerte.[62]
 
-#### Stabilizer
-Thaylen engineered fabrials that help to stabilize ships during the highstorm. [[Rysn\|Rysn's]] ship, *[[Wandersail (1174 ship)\|Wandersail]]*, has been equipped with these fabrials.
+#### Puertas Juradas
 
-#### Drainer
-These fabrials can partially drain Stormlight from gems to diminish their glow, for aesthetic purposes.
+Estos fabriales manipulan la Potencia de la [[Transportación]] y permiten al usuario transportar cualquier cosa sobre la plataforma y la cámara de control entre Puertas Juradas en un instante. Pese a ello, y hasta donde sabemos, funcionan en parejas, una Puerta Jurada en [[Urithiru]] solo conecta con una Puerta Jurada en el exterior, y una Puerta Jurada en el exterior solo conecta con una Puerta Jurada en Urithiru. Solo pueden ser activadas por [[Hoja esquirlada\|hojas esquirladas]] vivas, como las empuñadas por los [[Caballeros Radiantes]], o por [[Hoja de Honor\|Hojas de Honor]].[2] Transportar a más de una persona requiere más luz tormentosa.[63]
 
-#### Urithiru lifts
-The lifts in Urithiru are related to conjoined fabrials working together with sets of gears. There are empty slots on the railings on which infused gemstones can be inserted, from which the lift will draw Stormlight and begin to move. The lift draws enough power to reach the next floor, and upon reaching the first destination the platform will keep drawing Stormlight from the gemstone to perpetuate the operation of the fabrial. If at any point during the rise or descend the gemstone is removed, the lift will continue to travel until the following floor, stopping at that position. A lever on the platform can be switched to determine the direction of motion.
+#### Supresor
+
+Estos fabriales pueden despojar temporalmente de sus poderes a los seres Investidos, como los Fusionados y los spren Radiantes.[64][65][66]
+
+### Tipos desconocidos
+
+![[attachments/300px-Fabrial_Watch.jpg|Un fabrial reloj de pulsera]] 
+
+#### Reloj
+
+Los relojes rosharianos son fabriales, que contienen un mecanismo alimentado de alguna forma por cuarzo ahumado infuso en su centro y con un [[Logispren\|logispren]] en su interior.[67][68] Se habla de ellos como si fueran bastante caros, aunque en los últimos años se han vuelto más y más comunes.[69][70] Docenas de ellos pueden verse en [[Kharbranth]]. Muchos tienen campanas colgando de ellos para anunciar las horas.[71] En el pasado solo había variantes de pared o colgados.[68][72] Recientemente Navani ha conseguido crear un diseño lo suficientemente pequeño como para llevarlo en la mano.[73]
+
+#### Atractores
+
+Se utilizan para atraer ciertas sustancias,[74] y posiblemente la sustancia queda determinada según la gema usada. Se utiliza hierro en sus jaulas.[35] Durante la [[Batalla de Narak]], Navani reveló uno capaz de atraer la humedad del aire, atrayendo el agua a una esfera alrededor del granate que lo alimenta.[75] [[Shallan]] se percató de uno que atraía el humo de un fuego en la guarida de los [[Sangre Espectral]] en las [[Llanuras Quebradas]].[76]  Se dice que el *[[Vela Errante (barco año 1174)\|Vela Errante]]* tiene estabilizadores hechos a partir de fabriales atractores que distribuyen el peso del casco para evitar que escore.[77]
+
+#### Repulsor
+
+Mediante una estructura de acero, los repulsores son capaces de repeler materiales específicos.[66][35][78]
+
+#### Estabilizador
+
+Un conjunto de fabriales diseñados en Thaylen que ayudan a estabilizar barcos durante las altas tormentas. El barco de [[Rysn]], el *[[Vela Errante (barco año 1174)\|Vela Errante]]*, está equipado con estos fabriales.[79]
+
+#### Drenadores
+
+Estos fabriales, son capaces de drenar la luz tormentosa de las gemas para disminuir su brillo con fines estéticos.[80][81]
+
+#### Ascensores de Urithiru
+
+Los ascensores de Urithiru están relacionados con los fabriales parejos que funcionan gracias a un conjunto de engranajes.[82] Hay espacios vacíos en los carriles en los que se pueden insertar gemas infusas, entonces el ascensor absorberá luz tormentosa y comenzará a moverse. Los ascensores absorben la suficiente energía para alcanzar el siguiente piso, y una vez alcanzado el primer destino la plataforma seguirá absorbiendo luz de la gema para continuar con la operación del fabrial. Si en algún momento durante el ascenso o descenso se retira la gema, el ascensor terminará de trasladarse al llegar al siguiente piso, donde se detendrá. Una palanca en la plataforma determina la dirección del movimiento.[83]
 
 #### Aura
-For more information, see [[Aura fabrial\|aura fabrial]].
-These fabrials can analyze the [[Spiritweb\|spiritweb]] and [[Connection\|Connections]] of a subject.
 
-### Possible Fabrials
-#### Stormclock
-The wristwatch that [[Dalinar\|Dalinar]] receives from [[Navani\|Navani]] includes a [[Stormclock\|stormclock]], which might be a fabrial, although it might as well operate purely mechanically. The vambrace is also equipped with a clock and a diminisher painrial, while Navani's own version has a switch that allows it to turn into an augmenter, for self-defense.
+Estos fabriales pueden analizar la [[Redespíritu\|redespíritu]] y [[Conexión\|Conexiones]] de un sujeto.[84]
 
-#### Gemstone Column
-There is a column of gemstones in [[Urithiru\|Urithiru's]] lower levels which serves as the main residence for the [[Sibling\|Sibling]] and an access point for all of the fabrials found in Urithiru. A certain pattern of gems control the Tower's defenses against the [[Fused\|Fused]]. [[Raboniel\|Raboniel]] used it to corrupt and disable these defenses. The column also has a defense mechanism designed by [[Melishi\|Melishi]] in the form of a glowing barrier that can be activated by four nodes found throughout the tower.
+### Posibles fabriales
 
-#### Stormlight transfer device
-These devices can move Stormlight between gems, and are used by the moneychangers of [[Celebrant\|Celebrant]] to transfer Stormlight into [[/wiki/Polestone#Perfect Gemstones]].
+#### Reloj de tormentas
 
-#### Threnodite shadow detector
-The [[Ire\|Ire]] have a device capable of detecting [[Cognitive shadows\|cognitive shadows]] from [[Threnody\|Threnody]], which may be similar to a Rosharan alerter fabrial.
+El reloj de pulsera que [[Dalinar]] recibe de [[Navani]] incluye un reloj de tormentas, que quizás sea un fabrial, aunque puede que funcione mecánicamente. El brazalete está equipado también con un reloj y un dolorial reductor, mientras que la versión de Navani tiene un interruptor que le permite convertirlo en un aumentador para su defensa personal.[73][25]
 
-## History
-Pre-Shattering, [[Adonalsium\|Adonalsium]] prevented fabrials from existing.
-During the [[Heraldic Epochs\|Heraldic Epochs]], the [[Knights Radiant\|Knights Radiant]] knew how to create [[Surge\|Surge]] fabrials, replicating all Radiant abilities except those of a [[Bondsmith\|Bondsmith]], using the [[Oathgate\|Oathgates]] as a guide. Their knowledge of non-Surge fabrials, which the modern fabrial science concerns itself with, was far less advanced than that of the current scholars. Some principles, however, were known even then: among others, the lifts in [[Urithiru\|Urithiru]] were created with conjoining fabrials. With the fall of the Radiants, knowledge of most fabrials was lost, with Soulcasters as the major exception. Over time, the stories of Radiant fabrials became vastly exaggerated, with many people believing that they were far more numerous, and much more advanced, than what modern science has created.
-According to [[Nikli\|Nikli]], the original Aimians used devices to terraform Aimia to make it habitable, equating those devices with early fabrials. [[Nikli\|Nikli]] insinuates that the [[Scouring of Aimia\|scouring of Aimia]] was caused by destruction of these fabrials during a number of wars, perhaps the Desolations, because the islands of Aimia could not sustain life without them.
-While the fabrials were known for centuries, it was only recently that the pace of fabrial inventions picked up, with creations such as the heating fabrials and [[Spanreed\|spanreeds]] being only a few decades old at most. Most research occurs in the eastern nations of [[Alethkar\|Alethkar]] and [[Jah Keved\|Jah Keved]], with [[Navani Kholin\|Navani Kholin]] as a particularly important patron. [[Half-shard\|Half-shards]], an important breakthrough in fabrial research that attempts to mimic [[Shardplate\|Shardplate]], were only perfected in 1173, at the tail end of the [[Era of Solitude\|Era of Solitude]].
+#### Columna de gemas
 
-## Trivia
-Fabrials originated in the uncompleted book *[[Mythwalker\|Mythwalker]]*.
-It is possible to create an analog computer using fabrials.
-The term "fabrial" will, eventually, come to be used for all magic-based devices in the [[Cosmere\|cosmere]].
-It is RAFO'd if using gold will allow one to see into the past.
+Hay una columa de gemas en los niveles inferiores de [[Urithiru]] que funciona como residencia principal de [[El Hermano]] y como punto de acceso para todos los fabriales de Urithiru. Un determinado patrón de gemas controla las defensas de la torre contra los [[Fusionado\|Fusionados]]. [[Rabeniel]] utiliza la columa para corromper y desactivar estas defensas. La columna también cuenta con un mecanismo de defensa diseñado por [[Melishi]], que adquiere la forma de una barrera brillante que puede ser activada mediante cuatro nodos distribuidos por toda la torre.
 
+#### Dispositivo de transferencia de luz tormentosa
 
-https://coppermind.net/wiki/Fabrial
+Estos dispositivos permiten mover luz tormentosa entre gemas, y son utilizados por los cambistas de [[Celebrant]] para transferir luz tormentosa a [[Piedrabase\|gemas perfectas]].[85]
+
+#### Detector de umbras de Treno
+
+Los [[Ire]] tienen un dispositivo capaz de detectar [[Sombra cognitiva\|sombras cognitivas]] de [[Treno]], tal vez un dispositivo similar al fabrial alertador de Roshar.[86]
+
+## Historia
+
+Antes de la Fragmentación, [[Adonalsium]] evitó la invención de los fabriales.[87]
+
+Durante las [[Épocas Heráldicas]], los [[Caballeros Radiantes]] ya sabían como crear fabriales [[Potenciación\|potenciadores]], replicando todas las habilidades Radiantes excepto las de los [[Forjadores de Vínculos]], usando las [[Puerta Jurada\|Puertas Juradas]] como guía.[28] Su conocimiento sobre los fabriales no potenciadores, en los que la ciencia moderna está muy volcada, era mucho menor que el actual de los eruditos.[88] Sin embargo, algunos principios eran ya conocidos, entre otros: los ascensores de [[Urithiru]] creados con fabriales parejos.[82] Con la caída de los Radiantes gran parte del conocimiento de los fabriales se perdió, siendo los moldeadores de almas una excepción. Con el tiempo, las historias sobre los fabriales de los Radiantes se exageraron enormemente, haciendo que la mayoría de la gente creyese que sus fabriales eran mucho más numerosos y avanzados que los fabriales creados por la ciencia moderna.[88]
+
+Según [[Nikli]], los aimianos originales usaron dispositivos para transformar Aimia y hacerla habitable, equiparando dichos aparatos a fabriales prematuros. [[Nikli]] insinúa que [[La destrucción de Aimia\|la destrucción de Aimia]] fue provocada por la destrucción de estos fabriales a lo largo de numerosas guerras, quizás las Desolaciones, porque las islas de Aimia no podían desarrollar vida sin ellos.[89]
+
+Pese a que los fabriales han sido conocidos durante siglos, no ha sido hasta hace bien poco que el ritmo de invención de nuevos dispositivos relacionados con los fabriales se ha acelerado, con creaciones como los fabriales de curación y las [[Vinculacañas\|vinculacañas]] que solo tienen unas décadas de antigüedad como mucho. La mayoría de las investigaciones tienen lugar en las naciones orientales de [[Alezkar]] y [[Jah Keved]], siendo [[Navani Kholin]] una importante líder dentro del gremio. Las  [[Semiesquirla\|semiesquirlas]] son un importante descubrimiento producto de estas investigaciones, cuyo objetivo es imitar a las [[Armadura esquirlada\|armaduras esquirladas]] y que tanto se han perfeccionado en 1173, al final de la [[Era de la Soledad]].[90]
+
+## Curiosidades
+
+- Los fabriales se originaron en el libro incompleto *[[Mythwalker]]*.[91]
+
+- Es posible crear el equivalente a un ordenador con fabriales.[92]
+
+- El término "fabrial" llegará, en algún punto, a ser utilizado para todos los elementos alimentados por magia del [[Cosmere]], como el mecanismo que elige a los [[Elantrino\|elantrinos]].[93]
+
+- Se ha contestado RAFO (*Lee y Descubre* en sus siglas en inglés) al preguntar si usar oro permite ver el pasado.[94]

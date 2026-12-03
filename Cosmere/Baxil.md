@@ -1,42 +1,44 @@
-|**Baxil**|
+---
+url: "https://es.coppermind.net/wiki/Baxil"
+---
+|**Baxil **||
 |-|-|
-|**Relatives**|[[Av\|Av]]|
-|**Abilities**|[[Old Magic\|Old Magic]]|
-|**Titles**|Crimson Memory|
-|**Profession**|Thief|
-|**Nationality**|[[Emuli\|Emuli]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Parientes **|[[Av]]|
+|**Capacidades **|[[Antigua Magia]]|
+|**Títulos **|Recuerdo Carmesí|
+|**Oficio **|Ladrón|
+|**Nacionalidad **|[[De Emul\|de Emul]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Baxil** is an [[Emul\|Emuli]] thief on [[Roshar\|Roshar]] who is hired by [[Shalash\|Shalash]]. He would later visit the [[Nightwatcher\|Nightwatcher]] and undergo an unusual transformation, gaining the title **Crimson Memory**.
+**Baxil** es un ladrón [[Emul\|emuli]] de [[Roshar]] que es contratado por [[Shalash]].[1][2] Más tarde visitaría a la [[Vigilante Nocturna]] y sufriría una inusual transformación, ganando el título de **Recuerdo Carmesí**.[3]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Tiene el pelo y la piel oscuros típicos de los [[Makabaki\|makabaki]]. Es más bajo que su primo [[Av]].[1] Tras su transformación, viste telas carmesí por todo el cuerpo, a excepción de los ojos.[3]
 
+Es un hombre tímido y nervioso y molesta a Av con sus sobresaltos. Durante sus trabajos de robo, Av lleva una espada, pero Baxil no. Ha considerado visitar a la Vigilante Nocturna para pedirle el don del coraje para volverse más útil. Se considera a sí mismo desafortunado, y piensa que probablemente no sería capaz de encontrar la [[Antigua Magia]] si lo intentara.[1]
 
-## Appearance and Personality
-He has the characteristic dark skin and hair of the [[Makabaki\|Makabaki]] people. He is shorter than his cousin [[Av\|Av]]. After his transformation, he wears crimson cloths over his entire body with the exception of his eyes.
-He is a nervous, timid man and annoys Av with his jumpiness. During their thieving jobs, Av carries a sword, but Baxil does not. He has considered visiting the Nightwatcher to ask for the boon of courage to make himself more useful. He considers himself unlucky, and thinks that he probably wouldn't even be able to find the [[Old Magic\|Old Magic]] if he tried.
-After visiting the Nightwatcher, he is always wrapped entirely in red bandages, except his eyes. He is invisible to anyone who is not looking for him, and he appears to be more confident.
+Después de visitar a la Vigilante Nocturna, siempre está envuelto completamente en vendas rojas, excepto los ojos. Es invisible para cualquiera que no lo busque, y parece más seguro de sí mismo.[3]
 
-## Attributes and Abilities
-Although he lacks confidence, Baxil is presumably a relatively skilled thief, since Shalash was willing to hire him. Their small team is able to avoid detection even in heavily guarded buildings. He worships [[Jezrien\|Jezrien]] as a god and refers to him using the Emuli title of Prime Kadasix when silently praying.
+## Atributos y habilidades
 
->“*These days, people could only see Baxil if they were looking for him. And he could only touch them if they were trying to kill him.*”
-\-Baxil[3]
-His transformation after visiting the Nightwatcher seems to have limited his physical form and removed some of his senses, as well as making him fascinating to [[Spren\|spren]]. People can only see and touch him in specific circumstances, but he is still able to interact with objects. He can no longer consume tea, though he can taste it to some extent in a place where many people are thinking about it. He also feels that his body is constantly close to dissipating like smoke, and needs to be wrapped in specially prepared red bandages to survive. He also seems to have some sensitivity to the [[Current\|Current]].
-## History
-Baxil and Av were hired by [[Shalash\|Shalash]] to assist her in infiltrating homes and palaces with the goal of destroying artwork, particularly artwork that depicted her. They were not aware of her true identity and simply referred to her as "mistress". Baxil noted that she was an incredibly beautiful woman who did not seem to fit into any Rosharan ethnic group; he and Av assumed that she was of mixed heritage. He also mentioned her strange behavior, unusual clothing, and exceptionally good hearing. However, he never pried into her background, as she seemed dangerous and was paying him very well. They seemed to have been working with their mistress for some time; Baxil had become infatuated with her, and lamented the lack of confidence that prevented him from approaching her romantically.
-During the break-ins, Shalash prohibited Baxil and Av from stealing anything. Baxil's primary job was carrying a sack that contained a variety of destructive tools for Shalash to use; Shalash performed the vandalism herself while Baxil and Av observed. Baxil and Av helped Shalash break into the palace of [[Ashno\|Ashno of Sages]], who was said to be one of the richest and holiest men in Emul. The pair may have also been present during Shalash's destruction of artwork in other places, such as the [[Bronze Palace\|Bronze Palace]] in [[Azimir\|Azimir]] and [[Gavilar\|King Gavilar's]] palace in Kholinar.
-Baxil had a brief conversation with Av about the boons and curses of the Nightwatcher and resolved to visit the [[Valley\|Valley]], hoping that the [[Old Magic\|Old Magic]] could grant him courage.
-Sometime before 1175, he located the Nightwatcher, who gave him an unknown boon and curse, transforming him into the Crimson Memory.
-As the siege of [[Azimir\|Azimir]] began, he met with [[Axies\|Axies]] in a tea shop, providing him a gemstone containing an elusive spren of an unknown type in exchange for specially prepared red bandages he needs to survive. Axies mentioned to him that Shalash and [[Taln\|Taln]] were present in the city. Baxil considered visiting his former employer, but felt he should not do so in his current state; he left the city to continue an unspecified quest.
+A pesar de que no tiene confianza, Baxil es presumiblemente un ladrón relativamente hábil, puesto que Shalash quiso contratarlo. Su pequeño equipo es capaz de evitar ser descubierto incluso en edificios muy vigilados.[1] Adora a [[Jezrien]] como un dios y se refiere a él usando el término emuli title de Kadasix Supremo cuando reza silenciosamente.[1]
 
+>“*De un tiempo a esa parte, la gente solo podía ver a Baxil si estaba buscándolo. Y él solo podía tocarlos si intentaban matarlo.*”
+>\- Baxil[3]
 
+Su transformación tras visitar a la Vigilante Nocturna parece haber limitado su forma física y eliminado algunos de sus sentidos, además de volverle fascinante para los [[Spren\|spren]]. La gente sólo puede verle y tocarle en determinadas circunstancias, pero sigue siendo capaz de interactuar con los objetos. Ya no puede consumir té, aunque puede saborearlo hasta cierto punto en un lugar donde mucha gente piensa en él. También siente que su cuerpo está constantemente a punto de disiparse como el humo, y necesita envolverse en vendas rojas especialmente preparadas para sobrevivir. También parece tener cierta sensibilidad hacia la [[Corriente]].[3]
 
-https://coppermind.net/wiki/Baxil
+## Historia
+
+Baxil y Av fueron contratados por [[Shalash]][2] para ayudarla a infiltrarse en casas y palacios con el objetivo de destruir arte, particularmente arte en el que se la representaba. No eran conscientes de su verdadera identidad y simplemente se referían a ella como «señora». Baxil se dio cuenta de que era una mujer increíblemente hermosa que no parecía encajar en ninguna de las etnias rosharianas; él y Av asumieron que era mestiza. También mencionó su extraño comportamiento, indumentaria inusual, y audición extraordinariamente buena. Sin embargo, nunca se metió en su trasfondo, pues parecía peligrosa y pagaba bien. Parecían llevar trabajando con su señora un tiempo; Baxil estaba embriagado por ella, y lamentó la falta de confianza que le impedía acercarse a ella románticamente.[1]
+
+Durante las infiltraciones, Shalash prohibió a Baxil y Av robar nada. Av principalmente servía como vigía y guardia mientras Baxil ayudaba a Shalash a realizar sus actos vandálicos. Av y Baxil ayudaron a Shalash a colarse en el palacio de [[Ashno\|Ashno de Sages]], del que se decía que era uno de los hombres más ricos y píos de Emul.[1] La pareja quizá estuviera también en la destrucción de arte de Shalash en otros lugares, como el [[Palacio de Bronce]] en [[Azimir]][4] y el palacio del [[Gavilar\|rey Gavilar]] en Kholinar.[5]
+
+Baxil tuvo una breve conversación con Av sobre los dones y maldiciones de la [[Vigilante Nocturna]] y decidió visitar el [[Valle]], esperando que la  [[Antigua Magia]] pudiera otorgarle valor.[1]
+
+En algún momento antes de 1175, localizó a la Vigilante Nocturna, que le otorgó una bendición y una maldición desconocidas, transformándolo en el Recuerdo Carmesí.[3]
+
+Cuando comenzó el asedio de [[Azimir]], se reunió con [[Axies]] en una tetería, proporcionándole una gema que contenía un spren escurridizo de tipo desconocido a cambio de unas vendas rojas especialmente preparadas que necesitaba para sobrevivir. Axies le mencionó que Shalash y [[Taln]] estaban presentes en la ciudad. Baxil consideró la posibilidad de visitar a su antigua jefa, pero pensó que no debía hacerlo en su estado actual; abandonó la ciudad para continuar una búsqueda no especificada.[3]

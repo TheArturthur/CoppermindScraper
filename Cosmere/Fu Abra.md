@@ -1,17 +1,22 @@
-|**Fu Abra**|
+---
+url: "https://es.coppermind.net/wiki/Fu_Abra"
+---
+|**Fu Abra **||
 |-|-|
-|**Region**|[[Purelake\|The Purelake]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|El Lagopuro🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Fu Abra** is a [[Purelaker\|Purelaker]] village on [[Roshar\|Roshar]]. It is located somewhere on the Purelake and is the only village miles around it. A rare fish, known as a [[Kolgril\|kolgril]], can be found near the village.
-The buildings are built on stilts, however, they are only partially raised, with several inches of water being found covering the inside flooring. They have domed roofs, which make them resemble [[Rockbud\|rockbuds]].
-[[Maib\|Maib's]] house is located near the center of the village. It is where [[Ishikk\|Ishikk]] met, more than once, with [[Galladon\|Grump]], [[Baon\|Blunt]], and [[Demoux\|Thinker]] in their search for [[Hoid\|Hoid]]. Ishikk claims that Hoid hasn't been around.
+**Fu Abra** es un pueblo [[De Lagopuro\|de Lagopuro]] en [[Roshar]]. Se encuentra en algún lugar del Lagopuro y es el único pueblo en kilómetros a la redonda. Se puede encontrar un pez raro, conocido como [[Kolgril\|kolgril]], cerca del pueblo.[1]
 
-## Residents
-[[Ishikk\|Ishikk]]
-[[Maib\|Maib]]
-[[Thaspic\|Thaspic]]
+Los edificios están construidos sobre pilotes; sin embargo, solo están parcialmente elevados, con varios centímetros de agua cubriendo el suelo interior. Tienen techos abovedados, lo que los hace parecerse a los [[Rocabrote\|rocabrotes]].[1]
 
+La casa de [[Maib]] se ubica cerca del centro del pueblo. Allí es donde [[Ishikk]] se encuentra más de una vez con [[Galladon\|Gruñón]],[2] [[Baon\|Brusco]],[3] y [[Demoux\|Pensador]][4] en su busqueda de [[Hoid]]. Ishikk afirma que Hoid no ha estado por allí.[1]
 
-https://coppermind.net/wiki/Fu_Abra
+## Residentes
+
+- [[Ishikk]]
+
+- [[Maib]]
+
+- [[Thaspic]]

@@ -1,13 +1,11 @@
-|**Mehen**|
+---
+url: "https://es.coppermind.net/wiki/Mehen"
+---
+|**Mehen **||
 |-|-|
-|**Profession**|Philosopher|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Oficio **|Filósofo|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Mehen** is a philosopher on [[Sel\|Sel]]. The name, derived from the [[/wiki/Aon#Ehe]], had been one they chose upon reaching maturity as a creator, and to distance themselves from their older works.
-
-
-
-https://coppermind.net/wiki/Mehen
+**Mehen** es un filósofo de [[Sel]]. El nombre, derivado del [[Aon\|aon Ehe]], lo había elegido al alcanzar la madurez como creador, y para distanciarse de sus obras más antiguas.[1]

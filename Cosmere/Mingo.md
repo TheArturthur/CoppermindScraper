@@ -1,13 +1,12 @@
-|**Mingo**|
+---
+url: "https://es.coppermind.net/wiki/Mingo"
+---
+|**Mingo **||
 |-|-|
-|**Type**|Crop|
-|**Used for**|Food|
-|**World of Origin**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Cultivo|
+|**Se usa para **|Comida|
+|**Mundo de origen **|[[Komashi]]|
+|**Universo **|[[Cosmere]]|
 
-**Mingo** is a rice-like crop grown on [[Komashi\|Komashi]]. The plant is a bush which, like other plants native to the world, has a magically reduced weight that allows it to float in the air on thermals from the hot ground. They have four broad leaves with a gas pocket under each, which can inflate and be used to provide the bush with some control over its movement. A cluster of seeds, of a deep blue-purple color, grows on top. These seeds can be boiled up into something that resembles rice, aside from the color. 
-Mingo is a staple food in [[Torio\|Torio]], where it is eaten with [[MaiPon sticks\|MaiPon sticks]]. After the activation of the [[Machine\|machine]], mingo bushes appear to have adapted to grow on the ground, with the help of [[Hion\|hion]].
-
-
-
-https://coppermind.net/wiki/Mingo
+El *Mingo* es un cultivo parecido al arroz que se cultiva en [[Komashi]]. Se trata de un arbusto que, como otras plantas autóctonas del planeta, tiene un peso mágicamente reducido que le permite flotar en el aire sobre las corrientes térmicas del suelo caliente. Tienen cuatro hojas anchas con una bolsa de gas debajo de cada una, que puede inflarse y utilizarse para proporcionar al arbusto cierto control sobre su movimiento. En la parte superior crece un racimo de semillas de color azul púrpura intenso. Estas semillas pueden hervirse hasta convertirse en algo parecido al arroz, a excepción del color.[1] 
+El mingo es un alimento básico en [[Torio]], donde se come con [[Palillos MaiPon\|palillos MaiPon]].[2] Tras la activación de la [[Máquina\|máquina]], los arbustos de mingo parecen haberse adaptado para crecer en el suelo, con la ayuda de [[Hion\|hion]].[3]

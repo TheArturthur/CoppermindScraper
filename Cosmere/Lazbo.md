@@ -1,11 +1,11 @@
-|**Lazbo**|
+---
+url: "https://es.coppermind.net/wiki/Lazbo"
+---
+|**Lazbo **||
 |-|-|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Lazbo** is a spicy powder.
-[[Huio\|Huio]] adds some lazbo to a batch of [[Shiki\|shiki]] and [[Lunamor\|Lunamor]] is surprised and impressed by its suitability. Rock instructs Huio to do it to all the shiki.
+El **lazbo** es un polvo picante.
 
-
-
-https://coppermind.net/wiki/Lazbo
+[[Huio]] añade un poco de lazbo a un puñado de [[Shiki\|shiki]] y [[Lunamor]] queda sorprendido e impresionado por su idoneidad. Roca ordena a Huio que lo haga con todos los shiki.[1]

@@ -1,33 +1,28 @@
-|**Inkima**|
+---
+url: "https://es.coppermind.net/wiki/Inkima"
+---
+|**Inkima **||
 |-|-|
-||
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Inkima.jpg]]||
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-[[Brightlady\|Brightlady]] **Inkima** is a woman on Roshar who lived in the [[Alethi\|Alethi]] warcamps at the [[Shattered Plains\|Shattered Plains]].
-She accompanies [[Jakamav\|Jakamav]] to a wine tasting in the [[Outer Market\|Outer Market]] with [[Adolin Kholin\|Adolin Kholin]] and several other [[Lighteyes\|lighteyes]].  (including [[Danlan Morakotha\|Danlan Morakotha]], [[Toral\|Toraland]] ) Later, Adolin invites her and Jakamav to a second wine bar but was rebuffed due to [[House Kholin\|House Kholin's]] ill favor after the [[Battle of the Tower\|Battle of the Tower]].
-Inkima is a plump woman with yellow eyes and hair that she dyed black, indicating that she is likely not of pure Alethi blood. The color red did not suit Inkima, in Adolin's opinion. She has a tinkling laugh that Adolin found obnoxious. Inkima seems to be quite taken with Jakamav, laughing at everything he said.
-She is an acquaintance of Prince Adolin Kholin, and accompanied Toral and some other young lighteyes (including Danlan Morakotha, Jakamav and Inkima)
+La [[Brillante señora\|brillante señora]] **Inkima** es una mujer de Roshar que vivía en los campamentos de guerra [[Alezi\|alezi]] en las [[Llanuras Quebradas]].[1]
 
+Acompaña a [[Jakamav]] a una cata de vinos en el [[Mercado Exterior]] con [[Adolin Kholin]] y varios otros [[Ojos claros\|ojos claros]] (incluyendo a [[Danlan Morakotha]], [[Toral]] e Inkima)[1] Más tarde, Adolin la invita a ella y a Jakamav a un segundo bar de vinos, pero fue rechazado debido al mal carácter de los [[Casa Kholin\|Kholin]] tras la [[Batalla de la Torre]].[2]
 
-Images of Inkima
+Inkima es una mujer regordeta de ojos amarillos y pelo teñido de negro, lo que indica que probablemente no sea de pura sangre alezi.[1] El color rojo no le sentaba bien a Inkima, en opinión de Adolin. Tiene una risa tintineante que a Adolin le resulta odiosa. Inkima parece estar encantada con Jakamav y se ríe de todo lo que dice.[1]
 
+Es una conocida del príncipe Adolin Kholin, y acompañó a Toral y a otros jóvenes ojos claros (entre ellos Danlan Morakotha, Jakamav e Inkima).
 
+- Imágenes de Inkima
+
+- ![[attachments/61px-Inkima.jpg]] 
 
 Inkima by User: Sheep
 
+- ![[attachments/91px-Jakamav_and_inkima.jpg]] 
 
-
-
-
-
-Inkima and Jakamav by User: Sheep
-
-
-
-
-
-
-https://coppermind.net/wiki/Inkima
+Inkima y Jakamav por User: Sheep

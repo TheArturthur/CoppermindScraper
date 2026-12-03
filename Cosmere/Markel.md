@@ -1,13 +1,13 @@
-|**Markel**|
+---
+url: "https://es.coppermind.net/wiki/Markel"
+---
+|**Markel **||
 |-|-|
-||
-|**Type**|Plant, Tree|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Markel.jpg]]||
+|**Tipo **|Árbol|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-The **markel** tree is a type of plant on [[Roshar\|Roshar]]. It can be found in [[Jah Keved\|Jah Keved]] and northwestern [[Alethkar\|Alethkar]].
-It grows up to sixteen feet high and has large, clam-shaped leaves that can open and close. Some Vedens cultivate dwarf varieties of the tree. It has bark coated in stone and branches as "thick as a man's leg". [[Snarlbrush\|Snarlbrush]] grows in dense thickets around markel trees.
+El **markel** es un tipo de árbol en [[Roshar]].[1] Se encuentra en el noroeste de [[Alezkar]].[1]
 
-
-
-https://coppermind.net/wiki/Markel
+Crece hasta los cinco metros de altura y tiene grandes hojas en forma de almeja que pueden abrirse y cerrarse.[2] Tiene la corteza recubierta de piedra y ramas tan «gruesas como las piernas de un hombre».[1] El [[Arbusto marañoso\|arbusto marañoso]] crece en densos matorrales alrededor de los árboles markel.[1]

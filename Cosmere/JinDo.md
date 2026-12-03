@@ -1,31 +1,36 @@
-|**JinDo**|
+---
+url: "https://es.coppermind.net/wiki/JinDo"
+aliases:
+  - "De JinDo"
+  - "Jindo"
+---
+|**JinDo **||
 |-|-|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**JinDo** is a nation on [[Sel\|Sel]]. It is located on the continent of [[Opelon\|Opelon]], and is part of the [[Fjordell Empire\|Fjordell Empire]]. It is bordered by [[Duladel\|Duladel]] to the north and [[Jaador\|Jaador]] to the east.
-The JinDo people have dark brown skin and fine features. [[Jaador\|Jaadorians]] are ethnically JinDo, while [[Dula\|Dula]] peoples are both of JinDo and Aonic heritage. The people of [[MaiPon\|MaiPon]], part of the [[Rose Empire\|Rose Empire]], are distantly related to the JinDo.
+JinDo es una nación en [[Sel]]. Se encuentra en el continente de [[Opelon]] y forma parte de [[Fjorden]]. Limita al norte con [[Duladel]] y al este con [[Jaador]].
 
-## Contents
+El pueblo JinDo tiene piel de color marrón oscuro y rasgos finos.[1] Los habitantes de [[Jaador]] son étnicamente JinDo,[1] mientras que los [[Dula]] tienen ascendencia tanto JinDo como aónica.[2] Los habitantes de [[MaiPon]], parte del [[Imperio Rosa]], están emparentados de forma lejana con los JinDo.
 
-1 Culture. [[#Culture]] 
-2 Notable JinDo People. [[#Notable JinDo People]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+## Cultura
 
+Como seguidores de [[Shu-Keseg]], el pueblo JinDo sigue el principio de la unidad a través de la aceptación, priorizando la paz y la sinceridad por encima de todo. Cuando el Imperio Fjorden comenzó a expandirse, los JinDo decidieron someterse al gobierno fjordell y convertirse externamente a [[Shu-Dereth]] para evitar la guerra.[3]
 
-## Culture
-As followers of [[Shu-Keseg\|Shu-Keseg]], the JinDo people follow the principle of unity through acceptance, preferring peace and openness above all. When the Fjordell Empire began to expand, the JinDo people decided to submit to Fjordell rule and outwardly convert to [[Shu-Dereth\|Shu-Dereth]] in order to avoid fighting.
-The work of prestigious JinDo philosophers, mathematicians, and artists are well-known in other lands. [[Shu-Dereth\|Shu-Dereth]], the official religion of the Fjordell Empire, has its origins in JinDo, as does the [[Shu-Korath\|Shu-Korath]] religion prevalent in [[Teod\|Teod]] and [[Arelon\|Arelon]]. Like the [[Svordish\|Svordish]], the JinDo language has managed to survive Fjordell hegemony, perhaps due to the influence of JinDo culture throughout the empire.
-There is a meditative martial art originating from JinDo called [[ChayShan\|ChayShan]], which can be used to help people focus their minds. This martial art is also the manifestation of [[Investiture\|Investiture]] in the region. JinDo practitioners of ChayShan can use certain body movements to magically enhance themselves, though this effect appears to be temporary.
-The JinDo people are also known for their use of eating utensils called [[MaiPon sticks\|MaiPon sticks]], as well as their strict views on health. Obesity is frowned upon, although some JinDo foods are greasy, like [[HaiKo\|HaiKo]]. Spicy dishes are common in JinDo cuisine, and the nation is a major exporter of spices like [[RaiDel\|RaiDel peppers]].
+El trabajo de prestigiosos filósofos, matemáticos[4] y artistas[5] JinDo es bien conocido en otras tierras. [[Shu-Dereth]], la religión oficial del Imperio Fjorden, tiene sus orígenes en JinDo, al igual que la religión [[Shu-Korath]], predominante en [[Teod]] y [[Arelon]]. Como los [[Svorden\|svordisanos]], el idioma JinDo ha logrado sobrevivir a la hegemonía fjordell, posiblemente debido a la influencia cultural de JinDo en todo el imperio.
 
-## Notable JinDo People
-[[Keseg\|Keseg]], also known as Keshu: Founder of the [[Shu-Keseg\|Shu-Keseg]] religion, from which [[Shu-Dereth\|Shu-Dereth]] and [[Shu-Korath\|Shu-Korath]] branched off.
-[[Atsuko\|Atsuko]]: A JinDo artist who once visited the Rose Empire.
-Baron [[Shuden\|Shuden]]: A JinDo merchant living in Arelon and one of [[Raoden\|Raoden's]] friends.
+Existe un arte marcial meditativo originario de JinDo llamado [[ChayShan]], que ayuda a las personas a enfocar sus mentes. Además, esta disciplina es una manifestación de la [[Investidura]] en la región. Los practicantes de ChayShan pueden realizar ciertos movimientos corporales para potenciarse mágicamente, aunque este efecto parece ser temporal.[6]
+
+El pueblo JinDo también es conocido por el uso de utensilios para comer llamados [[Palillos MaiPon\|palillos MaiPon]], así como por sus estrictas normas sobre la salud. La obesidad es mal vista, aunque algunos alimentos JinDo, como el [[HaiKo]], son grasos. Los platos picantes son comunes en la gastronomía JinDo, y la nación es un importante exportador de especias, como los [[RaiDel\|pimientos RaiDel]].[7]
+
+## Ciudadanos destacados
+
+- [[Keseg]], también conocido como Keshu: fundador de la religión [[Shu-Keseg]], de la cual [[Shu-Dereth]] y [[Shu-Korath]] se ramifican.
+
+- [[Atsuko]]: Un artista JinDo que una vez visitó el Imperio Rosa.[5]
+
+- Baron [[Shuden]]: Un mercader JinDo que vive en Arelon y amigo de [[Raoden]].
+
 ## Trivia
-In the first published edition of *[[Elantris (book)\|Elantris]]*, as well as in *[[The Emperor's Soul\|The Emperor's Soul]]*, the term "Jindoeese" was used to describe things originating from the nation of Jindo. This was changed in the tenth anniversary edition of *Elantris* such that "JinDo" is now used as the nation's name, demonym, and adjectival form.
 
-
-https://coppermind.net/wiki/JinDo
+- En la primera edición publicada de *[[Elantris (libro)\|Elantris]]*, así como en *[[El alma del emperador]]*, el término "Jindoeese" se usaba para describir de la nación de JinDo. Esto fue modificado en la edición del décimo aniversario de *Elantris*, por lo que ahora se utiliza "JinDo" para el nombre de la nación, gentilicio y formas adjetivales.

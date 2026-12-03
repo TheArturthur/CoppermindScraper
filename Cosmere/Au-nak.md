@@ -1,28 +1,31 @@
-|**Au-nak**|
+---
+url: "https://es.coppermind.net/wiki/Au-nak"
+---
+|**Au-nak **||
 |-|-|
-|**Aliases**|Nak-ali|
-|**Profession**|Ambassador|
-|**Ethnicity**|[[Natan\|Natan]]|
-|**Nationality**|[[Natan\|Natan]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Apodos **|Nak-ali|
+|**Oficio **|Embajador|
+|**Etnia **|[[De Natan\|de Natan]]|
+|**Nacionalidad **|[[De Natan\|de Natan]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*Money is behind every war. Religion is but an excuse. Or perhaps a justification.*”
-\-Au-nak[1]
+>“*El dinero está detrás de todas las guerras. La religión no es más que una excusa. O tal vez una justificación. *”
+>\- Au-nak[1]
 
+**Au-nak** es un embajador de la ciudad-estado de [[Nueva Natanan]] en [[Roshar]].[2] La alta forma de su nombre es **Nak-ali**.[1]
 
-**Au-nak** is an ambassador from the city-state of [[New Natanan\|New Natanan]] on [[Roshar\|Roshar]]. The high form of his name is **Nak-ali**.
+## Apariencia y personalidad
 
-## Appearance and Personality
-Au-nak has white hair and bluish skin, like all [[Natan\|Natans]], but he dyes two locks of his hair red. He keeps them braided and hung near his cheeks. He also wears red gloves. He speaks [[Alethi\|Alethi]] with an "airy" Natan accent, elongating the low and midvowels in his words.
-Au-nak and his family are devoutly [[Vorin\|Vorin]]. Au-nak is an outspoken and talkative person with strong beliefs. For instance, he claims that the [[Order of Talenelat\|Order of Talenelat]], Highprince [[Dalinar Kholin\|Dalinar Kholin's]] [[Devotary\|devotary]], is for lesser people. He is rather cynical about religious wars as he believes that every conflict, regardless of professed purpose, is economic in nature. He cites the [[Eighty's War\|Eighty's War]] as an example, since religion was used to justify the [[Emuli\|Emuli]] and [[Tukari\|Tukari]] claims on [[Sesemalex Dar\|Sesemalex Dar]]; Au-nak believes that both sides are actually motivated by the desire to control a great port and possible [[Dawncity\|Dawncity]].
+Au-nak tiene el pelo blanco y la piel azulada, como todos los [[Natanatan\|natanos]], pero se tiñe de rojo dos mechones de pelo[1] que lleva trenzados y colgados cerca de las mejillas. También lleva guantes rojos.[1] Habla [[Alezi\|alezi]] con un acento natano «aéreo», alargando las vocales bajas y las semiabiertas de sus palabras.[1]
 
-## History
-Au-nak grew up in a devoutly [[Vorin\|Vorin]] family, with strong trade connections with the [[Alethi\|Alethi]].
-As an adult, Au-nak visited the [[Shattered Plains\|Shattered Plains]] in 1173 as a visiting dignitary from [[New Natanan\|New Natanan]]. Au-nak was [[Brightlord\|Brightlord]] [[Hatham\|Hatham's]] guest, as they were negotiating a contract. During one of King [[Elhokar Kholin\|Elhokar Kholin's]] parties, Hatham spoke to Au-nak with subservience and respect, but in reality he was attempting to manipulate him. Hatham covertly ordered one of his [[Ardent\|ardents]] to insult Au-nak in conversation, even questioning his Vorin faith, and Au-nak eventually left in anger. Hatham hoped that when he followed Au-nak and persuaded him to finalize the contract, Au-nak would not be suspicious that Hatham agreed so easily to Au-nak's terms.
-Au-nak was present at the coalition meeting at [[Urithiru\|Urithiru]] in 1174 alongside numerous heads of state. He thanked the Alethi for securing the [[Oathgate\|Oathgate]] at [[Stormseat\|Stormseat]], but expressed disapproval of them using it without permission of the Natan people who once lived there. He seemed excited by Queen [[Navani Kholin\|Navani Kholin's]] suggestion that the [[Azish\|Azish]] people should create a set of laws for the [[Coalition of monarchs\|coalition]] forces to follow. He also agreed with [[Taravangian\|Taravangian's]] suggestion that the [[Voidbringer\|Voidbringers]] might be planning to attack [[Jah Keved\|Jah Keved]]. After the [[Battle of Thaylen Field\|Battle of Thaylen Field]], the Natan contingent persisted in their requests to control the Stormseat Oathgate, although it is not clear if Au-nak was still in Urithiru.
+Au-nak y su familia son devotos [[Vorinismo\|vorin]].[1] Au-nak es una persona franca y locuaz con fuertes creencias. Por ejemplo, afirma que la [[Vorinismo\|Orden de Talenelat]], el devotario del alto príncipe [[Dalinar Kholin]], es para gente inferior. Es bastante cínico con respecto a las guerras religiosas, ya que cree que todos los conflictos, independientemente del propósito que profesen, son de naturaleza económica. Cita [[La Guerra de los Ochenta\|la Guerra de los Ochenta]] como ejemplo, ya que la religión se utilizó para justificar las reivindicaciones [[Emul\|emuli]] y [[Tukar\|tukari]] sobre [[Sesemalex Dar]]; Au-nak cree que ambos bandos están motivados en realidad por el deseo de controlar un gran puerto y una posible [[Ciudad del Alba]].[1]
 
+## Historia
 
+Au-nak creció en el seno de una familia devotamente [[Vorin\|vorin]], con fuertes conexiones comerciales con los [[Alezi\|alezi]].[1]
 
-https://coppermind.net/wiki/Au-nak
+De adulto, Au-nak visitó las [[Llanuras Quebradas]] en 1173 como dignatario visitante de [[Nueva Natanan]]. Au-nak era el invitado del [[Ojos claros\|brillante señor]] [[Hatham]], ya que estaban negociando un contrato. Durante una de las fiestas del rey [[Elhokar Kholin]], Hatham se dirigió a Au-nak con sumisión y respeto, pero en realidad estaba intentando manipularlo. Hatham ordenó disimuladamente a uno de sus [[Vorinismo\|fervorosos]] que insultara a Au-nak en la conversación, cuestionando incluso su fe vorin, y Au-nak acabó marchándose enfadado. Hatham esperaba que cuando siguiera a Au-nak y le convenciera de finalizar el contrato, Au-nak no sospechara que Hatham aceptara tan fácilmente las condiciones de Au-nak.[1]
+
+Au-nak estuvo presente en la reunión de la coalición en [[Urithiru]] en 1174 junto a numerosos jefes de estado. Agradeció a los alezi la seguridad de la [[Puerta Jurada]] en [[Sedetormenta]], pero expresó su desaprobación por el hecho de que la utilizaran sin el permiso del pueblo natano que antes vivía allí.[2] Parecía entusiasmado con la sugerencia de la reina [[Navani Kholin]] de que el pueblo [[Azir\|azishiano]] creara un conjunto de leyes para que las fuerzas de la [[Coalición de monarcas\|coalición]] las siguieran.[2] También estuvo de acuerdo con la sugerencia de [[Taravangian]] de que los [[Portadores del Vacío]] podrían estar planeando atacar [[Jah Keved]].[2] Tras la [[Batalla de la Explanada Thayleña]], el contingente natano persistió en sus peticiones de controlar la Puerta Jurada,[3] aunque no está claro si Au-nak seguía en Urithiru.

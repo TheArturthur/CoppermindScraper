@@ -1,16 +1,16 @@
-|**Rod**|
+---
+url: "https://es.coppermind.net/wiki/Rod_(Lumar)"
+---
+|**Rod **||
 |-|-|
-|**Profession**|Innkeeper|
-|**Residence**|[[Diggen's Point\|Diggen's Point]]|
-|**Homeworld**|[[Lumar\|Lumar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*|
+|**Oficio **|Posadero|
+|**Residencia **|[[Punta de Diggen]]|
+|**Mundo natal **|[[Lumar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Trenza del mar Esmeralda]]*|
 
-For the character on [[Roshar\|Roshar]], see [[Rod (Roshar)\|Rod (Roshar)]].
-**Rod** is a citizen of [[Diggen's Point\|Diggen's Point]] on [[Lumar\|Lumar]].
-He is an older man and works as an innkeeper on the island. He usually helps [[Brick\|Brick]], the tavern owner, with brewing on the weekends. He is friends with [[Lem\|Lem]] and plays darts with him, although Lem is better. [[Lem\|Lem]] once helped Rod home when he was drunk.
-Rod was one of the people that Lem approached with an unspoken request for help to get [[Tress\|Tress]] on to the *[[Oot's Dream\|Oot's Dream]]*. Rod likely helped get the word out, although he was not present when Tress stowed away.
+**Rod** es ciudadano de [[Punta de Diggen]] en [[Lumar]].[1]
 
+Es un hombre mayor y trabaja como posadero en la isla. Suele ayudar a [[Ladrillo]], el tabernero, con la elaboración de cerveza los fines de semana. Es amigo de [[Lem]] y juega a los dardos con él, aunque Lem es mejor. [[Lem]] una vez ayudó a Rod a llegar a casa cuando estaba borracho.[1]
 
-
-https://coppermind.net/wiki/Rod_(Lumar)
+Rod fue una de las personas a las que Lem se acercó con una petición tácita de ayuda para subir a [[Trenza]] al *[[Sueño de Oot]]*. Rod probablemente ayudó a correr la voz, aunque no estaba presente cuando Trenza se fue de polizón.[1]

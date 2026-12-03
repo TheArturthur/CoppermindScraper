@@ -1,881 +1,646 @@
-|**Aon**|
+---
+url: "https://es.coppermind.net/wiki/Aon"
+---
+|**Aon **||
 |-|-|
-|**Related to**|[[AonDor\|AonDor]]|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[AonDor]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo de origen **|[[Cosmere]]|
 
-> [!warning] This page or section contains spoilers for *[[The Fires of December\|The Fires of December]]*!This may include worldbuilding details or key plot elements from this book. If you don't want to see this information, consider using the Time Machine.
+> [!info] Parece que esta página necesita actualizarse con nueva información de la edición 10º Aniversario de *[[Elantris (libro)\|Elantris]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-> [!info] This page or section needs to be updated with new information for the 10th Anniversary Edition of *[[Elantris (book)\|Elantris]]* and for *[[The Fires of December\|The Fires of December]]*!Be aware that in its current state, it may not include all additional content yet.
+Los **aones** forman un sistema de escritura utilizado por los pueblos [[Aónico\|aónicos]] de [[Arelon]] y [[Teod]] en el planeta [[Sel]]. Este sistema es logográfico, lo que significa que los aones representan palabras y significados (logogramas), al contrario que ocurre en un alfabeto en el que se representan los sonidos. En contraposición a la mayoría de sistemas de escritura, los aones no se inventaron sino que ya existían y fueron descubiertos por un antiguo [[Elantrino\|elantrino]] a base de prueba y error.[1]
 
-**Aons** are a writing system used by the [[Aonic\|Aonic]] peoples of [[Arelon\|Arelon]] and [[Teod\|Teod]] on [[Sel\|Sel]]. They are logographic, meaning they represent words and meanings, as opposed to an alphabet which represents sounds. Instead of being an invented system like most scripts, the Aons already existed and were discovered by an ancient [[Elantrian\|Elantrian]] through trial and error.
-Aons also serve as the focus for the magic system [[AonDor\|AonDor]] used by [[Elantrian\|Elantrians]]. This, presumably, served as the impetus for the discovering of new Aons.
-Aons are all referred to as “Aon insert name here” such as Aon Rao or Aon Ene. They are disyllabic with two hard vowels.
-It is also possible to combine Aons, resulting in strengthened or combined powers. However, it is incredibly difficult to combine or convert Aons with other types of [[Investiture\|Investiture]]. This is speculated to be because Aons rely so heavily on geography for their power, and would therefore have to be completely recreated in order to be used anywhere other than Arelon and surrounding areas.
-There is one [[Seon\|Seon]] for each Aon, which glows visibly at the Seon's core. Not all Aons have been revealed.
-All Aons are based on Aon Aon, which itself was based off the shape of Arelon. The straight horizontal line at the top represented the northern coastline; the curve to the right, the [[Atad Mountains\|Atad Mountains]]; the dot in the center, [[Lake Alonoe\|Lake Alonoe]]. All Aons shown below are pre-[[Reod\|Reod]] and are thus incomplete since the chasm line to the bottom right of the Aon is not present.
+Además, los aones sirven como foco para el sistema de magia utilizado por los [[Elantrino\|elantrinos]] denominado [[AonDor]]. Esto, presumiblemente, habría servido en su día como estimulo a la hora de descubrir nuevos aones.
 
-## Contents
+Todos los aones se denominan "Aon inserte el nombre aquí", como Aon Rao o Aon Ene. Son disílabas con dos vocales abiertas.
 
-1 Known Aons. [[#Known Aons]] 
+También es posible combinar los aones, lo que fortalece los poderes o los mezcla.[2] No obstante, es increíblemente difícil combinar o transformar aones con otros tipos de [[Investidura]].[3] Se especula que esto se debe a que los aones, hasta la fecha, dependen en gran medida de la geografía a la hora de extraer su poder, y por lo tanto tendrían que recrearse completamente si se quieren utilizar en cualquier otra parte que no sea Arelon y sus zonas cercanas.
 
-1. [[#Aon]] 
-1. [[#Aan]] 
-1. [[#Aeo]] 
-1. [[#Aha]] 
-1. [[#Ake]] 
-1. [[#Ala]] 
-1. [[#Aor]] 
-1. [[#Are]] 
-1. [[#Ashe]] 
-1. [[#Ata]] 
-1. [[#Ate]] 
-1. [[#Ati]] 
-1. [[#Ato]] 
-1. [[#Daa]] 
-1. [[#Dao]] 
-1. [[#Deo]] 
-1. [[#Dii]] 
-1. [[#Dio]] 
-1. [[#Eda]] 
-1. [[#Edo]] 
-1. [[#Ehe]] 
-1. [[#Ela]] 
-1. [[#Ena]] 
-1. [[#Ene]] 
-1. [[#Eno]] 
-1. [[#Eon]] 
-1. [[#Eshe]] 
-1. [[#Eto]] 
-1. [[#Iad]] 
-1. [[#Ial]] 
-1. [[#Ido]] 
-1. [[#Ien]] 
-1. [[#Iir]] 
-1. [[#Ire]] 
-1. [[#Kaa]] 
-1. [[#Kae]] 
-1. [[#Kai]] 
-1. [[#Kie]] 
-1. [[#Kii]] 
-1. [[#Mae]] 
-1. [[#Mai]] 
-1. [[#Mea]] 
-1. [[#Nae]] 
-1. [[#Oed]] 
-1. [[#Olo]] 
-1. [[#Omi]] 
-1. [[#Opa]] 
-1. [[#Ope]] 
-1. [[#Ore]] 
-1. [[#Rao]] 
-1. [[#Reo]] 
-1. [[#Rii]] 
-1. [[#Sao]] 
-1. [[#Sea]] 
-1. [[#Seo]] 
-1. [[#Shao]] 
-1. [[#Sheo]] 
-1. [[#Soi]] 
-1. [[#Soo]] 
-1. [[#Tae]] 
-1. [[#Teo]] 
-1. [[#Tia]] 
-1. [[#Tii]] 
-1. [[#Toa]] 
+Existe un [[Seon\|seon]] para cada Aon, el cual reluce visiblemente en el corazón del primero. Sabemos que hasta el momento no se ha desvelado la totalidad de los aones.[4]
 
+Todos los aones tienen su base en el Aon Aon, el cual a su vez está inspirado en la forma geográfica de Arelon. La línea recta horizontal en la parte superior representa el litoral septentrional de Arelon. La curva en su lado derecho, las [[Montañas Atad\|montañas Atad]]. El punto en el centro, el [[Lago Alonoe\|lago Alonoe]]. Todos los aones listados abajo son anteriores al [[Reod]] y por tanto quedaron incompletos ya que la línea que representaría el «abismo» en la parte inferior derecha del aon no estaba presente.
 
-2 Trivia. [[#Trivia]] 
-3 Notes. [[#Notes]] 
+## Aones Conocidos
 
-
-
-## Known Aons
 ### Aon
 
+- ![[attachments/Aon_Aon.svg]]
 
+>“*Primero, lenguaje*”
+>\- Ars Arcanum
 
+Este aon sirve como punto de partida para el resto de los aones. Su apariencia está basada en la geografía del reino de Arelon.
 
-
-
-
->“*First, Language*”
-\-Ars Arcanum
-
-This Aon serves as the starting point for all other Aons. It's appearance is based off of the geography of the kingdom of Arelon.
-*Examples:* AonDor, Aonic
+*Ejemplos:* AonDor, aónico.
 
 ### Aan
 
+- ![[attachments/Aon_Aan.svg]]
 
+>“*Verdad, hecho*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Truth, Fact*”
-\-Ars Arcanum
-
-*Examples:* [[Aanden\|Aanden]], [[Taan\|Taan]]
+*Ejemplos:* [[Aanden]], [[Taan]]
 
 ### Aeo
 
+- ![[attachments/Aon_Aeo.svg]]
 
+>“*Valentía*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Bravery*”
-\-Ars Arcanum
-
-*Examples:* [[Aeo\|Aeo]], [[Graeo\|Graeo]]
+*Ejemplos:* [[Aeo]], [[Graeo]]
 
 ### Aha
 
+- ![[attachments/Aon_Aha.svg]]
 
+>“*Aliento, aire*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Breath, Air*”
-\-Ars Arcanum
-
-*Examples:* [[Ahan\|Ahan]], [[Dahad\|Dahad]], [[Kahar\|Kahar]], Aha Plantation
+*Ejemplos:* [[Ahan]], [[Dahad]], [[Kahar]], Plantación Aha
 
 ### Ake
 
+- ![[attachments/Aon_Ake.svg]]
 
+>“*Dirección oeste*”
+>\- Ars Arcanum
 
-
-
-
-
->“*The Direction West*”
-\-Ars Arcanum
-
-*Examples:* [[Ake\|The City of Ake]]
+*Ejemplos:* [[Ake\|La ciudad de Ake]]
 
 ### Ala
 
+- ![[attachments/Aon_Ala.svg]]
 
+>“*Belleza, apostura*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Beauty, Handsomeness*”
-\-Ars Arcanum
-
-*Examples:* [[Ala\|Ala]], [[Meala\|Meala]], [[Seinalan\|Seinalan]]
+*Ejemplos:* [[Ala]], [[Meala]], [[Seinalan]]
 
 ### Aor
-*Examples:* Aor Plantation
+
+*Ejemplos:* Plantación de Aor
 
 ### Are
 
+- ![[attachments/Aon_Are.svg]]
 
+>“*Unidad, cohesión*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Unity, Cohesion*”
-\-Ars Arcanum
-
-*Examples:* [[Arelon\|Arelon]], [[Aredel\|Aredel]], [[Maare\|Maare]], [[Waren\|Waren]], Are Plantation
+*Ejemplos:* [[Arelon]], [[Aredel]], [[Maare]], [[Waren]], Plantación Are
 
 ### Ashe
 
+- ![[attachments/Aon_Ashe.svg]]
 
+>“*Luz, iluminación*”
+>\- Ars Arcanum
 
+Cuando se dibuja correctamente el Aon Ashe, este emitirá una luz brillante pero sin calor, suficiente para iluminar una habitación grande.[5] La mayoría de las habitaciones en Elantris tienen placas de metal en las que está inscrito el Aon Ashe, y su brillo será mayor y más constante que el de cualquier farol.[6]
 
-
-
-
->“*Light, Illumination*”
-\-Ars Arcanum
-
-Aon Ashe, when drawn correctly, will emit a bright light, without heat, that is enough to illuminate a large room. Most rooms in Elantris had metal plates inscribed with Aon Ashe that would glow brighter and more steadily than any lantern.
-*Examples:* [[Ashe\|Ashe]], [[Dashe\|Dashe]]
+*Ejemplos:* [[Ashe]], [[Dashe]]
 
 ### Ata
 
+- ![[attachments/Aon_Ata.svg]]
 
+>“*Delicadeza, tersura*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Grace, Smoothness*”
-\-Ars Arcanum
-
-*Examples:* [[Karata\|Karata]], Atad Mountains, [[Atara\|Atara]], Ata Plantation
+*Ejemplos:* [[Karata]], Montañas Atad, [[Atara]], Plantación Ata
 
 ### Ate
->“*Silence*”
-\-Inferred from deleted material
 
-This Aon has the ability to "make a room go completely silent for a short time."
-*Examples:*
+>“*Silencio*”
+>\- Deducido a partir de material eliminado
+
+Este aon tiene la habilidad de «hacer que una habitación se quedé completamente en silencio durante un corto período de tiempo».[7][fn 1]
+
+*Ejemplos:*
 
 ### Ati
 
+- ![[attachments/Aon_Ati.svg]]
 
+>“*Esperanza*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Hope*”
-\-Ars Arcanum
-
-*Examples:* [[Matisse\|Matisse]]
+*Ejemplos:* [[Matisse]]
 
 ### Ato
 
+- ![[attachments/Aon_Ato.svg]]
 
+>“*La dirección norte*”
+>\- Ars Arcanum
 
-
-
-
-
->“*The Direction North*”
-\-Ars Arcanum
-
-*Examples:* [[Ato\|The City of Ato]]
+*Ejemplos:* [[Ato\|La ciudad de Ato]]
 
 ### Daa
 
+- ![[attachments/Aon_Daa.svg]]
 
+>“*Poder, energía*”
+>\- Ars Arcanum
 
+El Aon Daa es el arma ofensiva preferida por los elantrinos. Una vez trazado, emite una ráfaga de luz que deforma y retuerce el aire a su alrededor. Cuando esta ráfaga luminosa golpea en su objetivo lo hace con una fuerza explosiva considerable.[8]
 
-
-
-
->“*Power, Energy*”
-\-Ars Arcanum
-
-Aon Daa is the preferred offensive weapon of the Elantrians. When drawn, a burst of light is emitted that warps and twists the air around it. The outputted light strikes its target with considerable explosive force.
-*Examples:* Daa Plantation
+*Ejemplos:* Plantación Daa
 
 ### Dao
 
+- ![[attachments/Aon_Dao.svg]]
 
+>“*Estabilidad, seguridad*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Stability, Security*”
-\-Ars Arcanum
-
-*Examples:* [[Daora\|Daora]], [[Daorn\|Daorn]]
+*Ejemplos:* [[Daora]], [[Daorn]]
 
 ### Deo
 
+- ![[attachments/Aon_Deo.svg]]
 
+>“*Oro, metal*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Gold, Metal*”
-\-Ars Arcanum
-
-*Examples:* [[/wiki/Arelon#Deo]], [[Deo Plantation\|Deo Plantation]]
+*Ejemplos:* [[Arelon\|Deo]], [[Plantación Deo]]
 
 ### Dii
 
+- ![[attachments/Aon_Dii.svg]]
 
+>“*Madera*”
+>\- Ars Arcanum
 
+Este aon incluye algunos círculos que representan bosques situados en el sur de Arelon.[5]
 
-
-
-
->“*Wood*”
-\-Ars Arcanum
-
-This Aon includes several circles that represent forests in the south of Arelon.
-*Examples:*
+*Ejemplos:*
 
 ### Dio
 
+- ![[attachments/Aon_Dio.svg]]
 
+>“*Firme, inamovible*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Steadfast, Immovable*”
-\-Ars Arcanum
-
-*Examples:* [[Dio\|Dio]], [[Diolen\|Diolen]], [[Dion\|Dion]], [[Dionia\|Dionia]]
+*Ejemplos:* [[Dio]], [[Diolen]], [[Dion]], [[Dionia]]
 
 ### Eda
 
+- ![[attachments/Aon_Eda.svg]]
 
+>“*Superioridad, altanería*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Superior, Lofty*”
-\-Ars Arcanum
-
-*Examples:* [[Edan\|Edan]]
+*Ejemplos:* [[Edan]]
 
 ### Edo
 
+- ![[attachments/Aon_Edo.svg]]
 
+>“*Protección, seguridad*”
+>\- Ars Arcanum
 
+En el AonDor, el Aon Edo crea un delgado muro de luz. El muro sirve como barrera y extraerá poder del Dor para resistir en igual medida cualquier cosa que choque o empuje contra él.[8]
 
-
-
-
->“*Protection, Safety*”
-\-Ars Arcanum
-
-In AonDor, Aon Edo creates a thin wall of light. The wall serves as a barrier, drawing more power from the Dor to resist anything pushing against it with equal strength.
-*Examples:* Edo Plantation
+*Ejemplos:* Plantación Edo
 
 ### Ehe
 
+- ![[attachments/Aon_Ehe.svg]]
 
+>“*Fuego, calor *”
+>\- Ars Arcanum[9]
 
+El Aon Ehe es uno de los pocos aones en el que existe un mito asociado a su origen. Cuando los pueblos aónicos migraron a la tierra que posteriormente se convertiría en Arelon, la gente se mostró al principio temerosa de la vacía ciudad de Elantris. El rey Rhashm (posteriormente [[Raoshem]]) deseaba que su pueblo superase ese miedo, así que escogió Elantris como el centro de su reino. Décadas después, la Shaod comenzó a tomar a la gente, incluida la princesa, [[Elashe]]. Ella aseguró que había visto el Aon Ehe inscrito en una brasa de su chimenea el día que la Shaod la tomó. Esto condujo a la creencia de que una roca o brasa inscrita con el Aon Ehe es un signo de buena suerte y proporciona protección contra los espíritus invernales.[10]
 
+>“*El más inspirador de todos los aones, un símbolo para aquellos con un corazón creativo y una mente sin ataduras*”
+>\- Lenehe, poeta del quinto siglo
 
+Una costumbre habitual entre los poetas y artistas era tomar un nuevo nombre tras alcanzar cierta etapa en su carrera y Ehe era una raíz usada con frecuencia. Ejemplos de esto son los nombres de poetas [[Lenehe]] y [[Ehen]], el artista [[Ehelan]] y el filósofo [[Mehen]]. El motivo es que para ellos Ehe representa la pasión y el peligro inherente del arte.[10]
 
+Cuando se usa en el AonDor, el Aon Ehe crea una columna de fuego, siendo uno de los aones más destructivos incluso sin contar con modificadores. Tanto el tamaño como la dirección de la columna de fuego están determinadas por el tamaño del aon al trazarse y hacía qué dirección se dirija el mismo. A menudo se dibuja en el suelo para que así la columna se forme hacia arriba. Dicha columna se mantiene tan solo durante unos pocos segundos, salvo que se hayan utilizado ciertos modificadores. Antes del Reod, los eruditos eran capaces de crear lámparas que continuarían ardiendo sin importar la situación, incluso bajo el agua. A veces se utilizaba en contiendas aunque el Aon Daa estaba considerado como el «arma superior». Cuando se utiliza como modificador, sirve para crear una protección que al activarse iniciará otra cadena de aones. Se trata de un aon bastante útil, pero la complejidad de su trazo hace que usuarios de este sistema menos habilidosos tengan dificultades a la hora de dibujarlo.[10] Fue el primer aon en «arreglarse» tras añadirle la línea del Abismo.[5]
 
->“*Fire, Warmth*”
-\-Ars Arcanum[9]
+En combinación con otros aones, el Aon Ehe se utiliza para representar «comida caliente» o «camas acogedoras» que estaban disponibles para su venta. También servía como símbolo para representar «peligro», estuviera o no relacionado con el fuego dicho peligro, como por ejemplo avisar de un puente inseguro. Además, al representar uno de los elementos primarios, se utilizaba a menudo en escritos científicos.[10]
 
-
-Aon Ehe is one of the few Aons that has an origin myth associated with it. When the Aonic peoples first migrated to what would become Arelon, the people were initially afraid of the vacant city of Elantris. King Rhashm (later [[Raoshem\|Raoshem]]) wanting to overcome this fear chose Elantris as the center of his kingdom. Decades later the Shaod began to take people, including the princess, [[Elashe\|Elashe]]. She claimed to have seen Aon Ehe inscribed on a coal in her hearth the day after she was taken. This has led to the belief that a rock or piece of coal inscribed with Aon Ehe is good luck and provides protection against winter spirits.
-
->“*The most inspiring of all Aons, a symbol for those with a creative heart and an unhindered mind*”
-\-Lenehe, fifth century poet
-
-A common practice among poets and artists was to take a new name after a certain stage in their development and Ehe was a common root that was used. Examples of this are the poets [[Lenehe\|Lenehe]] and [[Ehen\|Ehen]], the artist [[Ehelan\|Ehelan]], and the philosopher [[Mehen\|Mehen]]. The reasoning being that it represents the passion, and inherent danger, of artistry.
-In AonDor, Aon Ehe creates a column of fire, and is one of the strongest destructive Aons even without modification. The size and direction of the column are determined by the size of the Aon when drawn and the way that it faces. It is often drawn on the floor so the column is directed upwards. The column is maintained for only a few seconds, unless certain modifiers are used. Before the Reod, scholars were able to create lamps that would continue to burn no matter what, even underwater. It was occasionally used in warfare although Aon Daa is accepted as the superior weapon. When used as a modifier it can create a ward that will start other Aon chains. It is a useful Aon, however its complexity makes it difficult for less skilled practitioners. It was the first Aon to be "fixed" by adding the Chasm line.
-Aon Ehe when used in conjunction with other Aons is used to represent warm food or warm beds were available for sale. It also serves as a symbol for danger, whether or not that danger is related to fire, such as an unsafe bridge. Since it represents one of the primal elements, it is often used in scientific writings.
-*Examples:* Ehe Plantation
+*Ejemplos:* Plantación Ehe
 
 ### Ela
 
+- ![[attachments/Aon_Ela.svg]]
 
+>“*Concentración, centro*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Focus, Center*”
-\-Ars Arcanum
-
-*Examples:* [[Elantris (city)\|The City of Elantris]], [[Elao\|Elao]]
+*Ejemplos:* [[Elantris (ciudad)\|La ciudad de Elantris]], [[Elao]]
 
 ### Ena
 
+- ![[attachments/Aon_Ena.svg]]
 
+>“*Bondad*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Kindness*”
-\-Ars Arcanum
-
-*Examples:* [[Torena\|Torena]], Ena Plantation
+*Ejemplos:* [[Torena]], Plantación Ena
 
 ### Ene
 
+- ![[attachments/Aon_Ene.svg]]
 
+>“*Maña, Astucia*”
+>\- Ars Arcanum
 
+Se presupone que la forma del Aon Ene representa los lados opuestos de una discusión, y está formado por dos mitades que en realidad se crean a partir de los mismos símbolos solo que invertidos.[11]
 
+En su uso modero, el Aon Ene se utiliza para representar la inteligencia en su sentido más general. No obstante, los eruditos apuntan que en su origen este aon hacía referencia a la astucia o a la capacidad de ser más ingenioso y anteponerse en pensamiento al oponente. Se trataba de un símbolo a menudo usado para referirse a los embaucadores, a quienes se denominaba «enefel», lo que literalmente se traduce como «asesinos ingeniosos» o «aquellos que matan con astucia». Durante la [[Sel\|Época Media]] un grupo de cuentacuentos, que tomó el nombre de Enefel, comenzó a difundir historias sobre las maravillas de Elantris. Algunos creen que los Enefel eran agentes de los elantrinos, quienes buscaban expandir su influencia y apaciguar la desconfianza que la población rural sentía hacía ellos. Con el tiempo, este grupo de cuentacuentos se convirtió en un grupo de eruditos que recopilaba historias y crónicas. Hacía la Época Tardía ya habían surgido varios y distintos grupos de eruditos y filósofos. La asociación del Aon Ene con estos grupos dió lugar a que su significado se expandiera.[11]
 
+Al usarse en el AonDor, el Aon Ene emite lo que comúnmente se conoce como la «Luz de la Mente». Quienquiera que reciba el toque de esta luz verá mejoradas sus capacidades mentales. Podrán memorizar con mayor rapidez, razonar con mayor claridad, y prevenir los efectos que disminuyen el proceso cognitivo provocados por la enfermedad o la falta de sueño. Puede usarse también como un «aon vinculante», uniendo así listas de aones entre sí y determinando además en qué momento se activarán sus efectos. Su uso está bastante extendido y cualquier maestro de AonDor es hábil utilizándolo.[11] Esto es similar a como se utilizan los [[Spren\|logispren]], los que atraen los debates, para la sincronización en los fabriales.[12]
 
+>“* Ninguna riqueza de oro y plata puede comprar una mente aguda, pero el hombre de ingenio a menudo encontrará tesoros más allá de lo que el mero lucro puede proporcionar.*”
+>\- Enelan, un erudito que vivió un siglo antes del Reod
 
->“*Wit, Cleverness*”
-\-Ars Arcanum
+Aunque de manera tradicional el Aon Ene se asocia con los libros y la investigación académica, ha terminando asociándose también a los mercaderes y los banqueros a raíz de la cita anterior. Los primeros no aprueban lo que ven como una apropiación del símbolo que consideran propio. Este conflicto es en parte responsable del declive en su popularidad a la hora de poner nombres, aunque la gente más tradicional continúa utilizándolo a veces.[11]
 
-The shape of Aon Ene is supposed to represent the two opposing sides of an argument, it is made up of two halves that are made up of the same symbols, only reversed.
-In modern usage Aon Ene has come to mean intelligence in a general sort of way. Scholars note however that originally it referred to cleverness or the ability to out-wit and out-think an opponent. It was a symbol that was often used to refer to trickster figures, which were called "enefel," literally "Wit Killers" or those who kill with wit. During the [[Middle Era\|Middle Era]] a group of storytellers, who took the name Enefel, began spreading stories of the wonders of Elantris. Some believe the Enefel were agents of the Elantrians who sought to expand their influence and quell the suspicion the rural populace felt towards them. Over time, this group of storytellers developed into a group of scholars that collected stories and histories. By the [[Late Era\|Late Era]] several distinct groups of scholars and philosophers had emerged. Aon Ene's association with these groups prompted the expansion of its meaning.
-When used in AonDor, Aon Ene emits what is commonly referred to as the "Light of the Mind." Anyone who is touched by the light has their mental capabilities enhanced. They can memorize more quickly, reason more clearly, and stave off the mental-diminishing effects of illness or lack of sleep. It can also be used as a Linking Aon, joining lists of Aons together and determining when their effects will activate. It is used extensively and any Master of AonDor is skilled in its use. This is similar to how [[Logicspren\|logicspren]], which are drawn to debate, are used for timing in fabrials.
+Ene es también una de las constelaciones mayores que se pueden observar en el cielo nocturno de Arelon. Incluye la estrella polar de Sel.[11]
 
->“* No wealth of gold and silver can purchase a keen mind, but the man of wit will often find treasures beyond what mere lucre can provide.*”
-\-Enelan, a scholar from a hundred years before the Reod
-
-While traditionally Aon Ene is associated with books and scholarly research, it has also become associated with merchants and bankers, in response to the quote above. The former do not approve of what they see as the appropriation of the symbol they claim for their own by the latter. This conflict is in part responsible for Ene's decline in popularity in naming, though traditionalists do sometimes use it.
-Ene is also one of the major constellations that can be observed in the night sky above Arelon. It includes Sel's pole star.
-*Examples:* [[Sarene\|Sarene]], [[Enefel\|Enefel]]
+*Ejemplos:* [[Sarene]], [[Enefel]]
 
 ### Eno
 
+- ![[attachments/Aon_Eno.svg]]
 
+>“*Agua*”
+>\- Ars Arcanum
 
+Este aon incluye una línea «ondulada» que se corresponde con la forma del río Aredel.[5]
 
-
-
-
->“*Water*”
-\-Ars Arcanum
-
-This Aon includes a "wiggly" line that corresponds to the shape of the Aredel River.
-*Examples:* Eno Plantation
+*Ejemplos:* Plantación Eno
 
 ### Eon
 
+- ![[attachments/Aon_Eon.svg]]
 
+>“*Fuerza de voluntad, resistencia*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Willpower, Endurance*”
-\-Ars Arcanum
-
-*Examples:* [[Eondel\|Eondel]], [[Eonic\|Eonic]], [[Eon Plantation\|Eon Plantation]]
+*Ejemplos:* [[Eondel]], [[Eonic]], [[Plantación de Eon]]
 
 ### Eshe
 
+- ![[attachments/Aon_Eshe.svg]]
 
+>“*Don, dote*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Gift, Endowment*”
-\-Ars Arcanum
-
-*Examples:* [[Eshen\|Eshen]], [[Mareshe\|Mareshe]], Eshe Plantation
+*Ejemplos:* [[Eshen]], [[Mareshe]], Plantación Eshe
 
 ### Eto
 
+- ![[attachments/Aon_Eto.svg]]
 
+>“*Cuerpo, carne, músculo*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Body, Flesh, Muscle*”
-\-Ars Arcanum
-
-*Examples:* [[Eton\|Eton]], [[Ketol\|Ketol]]
+*Ejemplos:* [[Eton]], [[Ketol]]
 
 ### Iad
 
+- ![[attachments/Aon_Iad.svg]]
 
+>“*Confianza, fiabilidad*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Trust, Reliable*”
-\-Ars Arcanum
-
-*Examples:* [[Iadon\|Iadon]], Iad Plantation
+*Ejemplos:* [[Iadon]], Plantación Iad
 
 ### Ial
 
+- ![[attachments/Aon_Ial.svg]]
 
+>“*Asistencia, ayuda*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Helpfulness, Aid*”
-\-Ars Arcanum
-
-*Examples:* [[Roial\|Roial]], [[Ial Plantation\|Ial Plantation]], [[Iald\|Iald]]
+*Ejemplos:* [[Roial]], [[Plantación de Ial]], [[Iald]]
 
 ### Ido
 
+- ![[attachments/Aon_Ido.svg]]
 
+>“*Misericordia, perdón*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Mercy, Forgiveness*”
-\-Ars Arcanum
-
-*Examples:* [[Idos Domi\|Idos Domi]], Ido Plantation
+*Ejemplos:* [[Idos Domi]], Plantación Ido
 
 ### Ien
 
+- ![[attachments/Aon_Ien.svg]]
 
+>“*Sabiduría*”
+>\- Ars Arcanum
 
+El Aon Ien se utilizaba en el AonDor como la base para la sanación.[13] Para aprovechar al máximo su potencial, sin embargo, se requerían modificadores especializados que marcasen como objetivo qué parte del cuerpo debía recibir la curación y cómo debía proceder esta.[14]
 
-
-
-
->“*Wisdom*”
-\-Ars Arcanum
-
-Aon Ien was used in AonDor as the basis for healing. To maximize its potential, however, specialized modifiers were required to target the body part that needed to be healed and specify how the healing should take place.
-*Examples:* [[Ien\|Ien]], [[Adien\|Adien]], Ien Plantation
+*Ejemplos:* [[Ien]], [[Adien]], Plantación de Ien
 
 ### Iir
->“*Strength*”
-\-Brandon's Website
+
+>“*Fuerza*”
+>\- Página web de Brandon
 
 ### Ire
 
+- ![[attachments/Aon_Ire.svg]]
 
+>“*Tiempo, edad*”
+>\- Ars Arcanum
 
+[[Ire]] es el nombre de una organización (de [[Elantrino\|elantrinos]]) que aparece en *Nacidos de la bruma: historia secreta*. No se conoce demasiado de este grupo a día de hoy.
 
-
-
-
->“*Time, Age*”
-\-Ars Arcanum
-
-The [[Ire\|Ire]] is the name of an organization of [[Elantrian\|Elantrians]] that appear in Mistborn: Secret History. Not much is known about the group at this stage.
-*Examples:* [[Diren\|Diren]]
+*Ejemplos:* [[Diren]], Los Ire
 
 ### Kaa
->“*Plants*”
-\-Brandon's Website
 
-*Examples:* [[Kaa Plantation\|Kaa Plantation]]
+>“*Plantas*”
+>\- Página web de Brandon
+
+*Ejemplos:* [[Plantación de Kaa]]
 
 ### Kae
 
+- ![[attachments/Aon_Kae.svg]]
 
+>“*Dirección este*”
+>\- Ars Arcanum
 
-
-
-
-
->“*The Direction East*”
-\-Ars Arcanum
-
-*Examples:* [[Kae\|The City of Kae]]
+*Ejemplos:* [[Kae\|La ciudad de Kae]]
 
 ### Kai
 
+- ![[attachments/Aon_Kai.svg]]
 
+>“*Calma, solemnidad*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Calmness, Solemnity*”
-\-Ars Arcanum
-
-*Examples:* [[Kaise\|Kaise]], Kai Plantation
+*Ejemplos:* [[Kaise]], Plantación Kai
 
 ### Kie
->“*Circle*”
-\-Brandon's Website
 
-*Examples:* [[Kie Plantation\|Kie Plantation]]
+>“*Círculo*”
+>\- Página web de Brandon
+
+*Ejemplos:* [[Plantación de Kie]]
 
 ### Kii
 
+- ![[attachments/Aon_Kii.svg]]
 
+>“*Justicia*”
+>\- Ars Arcanum
 
+Cuando se traza en el Aondor, el Aon Kii provocará que aquellos que son culpables sientan dolor.[15]
 
-
-
-
->“*Justice*”
-\-Ars Arcanum
-
-When drawn in AonDor, Kii causes the guilty to feel pain.
-*Examples:* [[Kiin\|Kiin]]
+*Ejemplos:* [[Kiin]]
 
 ### Mae
-*Examples:* MaeDal
+
+*Ejemplos:* MaeDal
 
 ### Mai
 
-
-
-
-
-
+- ![[attachments/Aon_Mai.svg]]
 
 >“*Honor*”
-\-Ars Arcanum
+>\- Ars Arcanum
 
-*Examples:* Maiben, Mai Plantation
+*Ejemplos:* Maiben,[16] Plantación Mai
 
 ### Mea
 
+- ![[attachments/Aon_Mea.svg]]
 
+>“*Consideración, empatía*”
+>\- Ars Arcanum
 
+La forma del Aon Mea se corresponde con la región geográfica en la cual la [[Shaod]] puede afectar a una persona. La «x» que aparece en el aon se corresponde a su vez con un valle fértil en el que existe una alta densidad de vida y actividad cognitiva.[17]
 
-
-
-
->“*Thoughtfulness, Caringness*”
-\-Ars Arcanum
-
-The shape of Aon Mea represents the region in which a person can be taken by the [[Shaod\|Shaod]]. The “x” corresponds to a fertile valley with a high density of life and cognitive activity.
-*Examples:* [[Meala\|Meala]]
+*Ejemplos:* [[Meala]]
 
 ### Nae
 
+- ![[attachments/Aon_Nae.svg]]
 
+>“*Vista, claridad*”
+>\- Ars Arcanum
 
+Al trazarse en el AonDor, el círculo del centro de este aon vibrará creando ondas como si de agua se tratase, para a continuación despejarse y mostrar así una visión aumentada de lo que hay al otro lado. Si un elantrino desea cambiar el objetivo que desea ver ampliada su visión, lo único que debe hacer es colocar su mano en el centro del círculo y mover así el aon.[18]
 
-
-
-
->“*Sight, Clarity*”
-\-Ars Arcanum
-
-When drawn in AonDor, the circle in the center of the Aon "ripples like water" and then clears, showing a magnified view of what is on the other side. By placing their hand on the center of the circle, an Elantrian is able to move the Aon, thereby changing what is magnified.
-*Examples:* Nae Plantation, [[Naen\|Naen]]
+*Ejemplos:* Plantación Nae, [[Naen]]
 
 ### Oed
-*Examples:* [[Hoed\|Hoed]]
+
+*Ejemplos:* [[Hoed]][19]
 
 ### Olo
-*Examples:* [[Olo\|Olo]]
+
+*Ejemplos:* [[Olo]]
 
 ### Omi
 
+- ![[attachments/Aon_Omi.svg]]
 
+>“*Amor*”
+>\- Ars Arcanum
 
+El Aon Omi es una raíz común en palabras arelenas tales como afecto, cuidado, pasión, piedad, fervor y lealtad. También es bastante habitual encontrar Omi como raíz en nombres, en especial en aquellos pertenecientes a la fe korathi. Los sacerdotes korathi a menudo lo utilizan cuando tienen que escoger un nuevo nombre tras unirse al sacerdocio.[20]
 
+>“* El más perfecto de los aones, el cual incorpora por completo la base del Aon Aon, rotándolo para formar un ingenioso símbolo que es al mismo tiempo enrevesado y simple.*”
+>\- Enelan
 
+El Aon Omi quizás es más conocido por su asociación al [[Shu-Korath]]. Cuando [[Korath]] (conocido en [[JinDo]] como KoWho) empezó a enseñar [[Shu-Keseg]] en Arelon escogió el Aon Omi para representar a «Dios», a quien llamó Domi, denominándolo como una «criatura de belleza». Escogió este aon esperando apaciguar con ello la rivalidad que sus seguidores sentían hacía los elantrinos, tomando así un símbolo que los primeros veían como «pagano» para mostrar que cualquier persona debería ser aceptada en la religión. Los sacerdotes korathi actuales ven el uso de aones en su religión como una demostración de que toda persona y creencia puede unirse a través del amor.[20]
 
+Korath le pidió a un herrero elantrino que conocía que forjase para él un colgante de plata con este símbolo. Portar el colgante con el Aon Omi era un acontecimiento bastante común para la época de la Restauración de Elantris, e intercambiar este tipo de colgantes era también una práctica habitual durante las ceremonias matrimoniales korathi.[20]
 
->“*Love*”
-\-Ars Arcanum
+Al usarse en el AonDor, el Aon Omi emitirá una luz de un blanco puro. Esta luz eliminará las emociones negativas de cualquier persona a la que toque, reemplazándolas por un sentimiento de serenidad y paz, lo que hará difícil mantener de manera activa cualquier sensación de odio. Requiere, lo que es algo peculiar, que el elantrino que lo dibuja sienta un afecto sincero hacía aquellos que le rodean; esto hace de Omi uno de los pocos aones que requieren algo más a parte de la habilidad para dibujarlo. Al usarse como modificador sirve para vincular líneas de aones entre sí o, si se utiliza del modo correcto, puede servir como un potenciador menor de poder.[20]
 
-Aon Omi is a common root in Arelene words such as affection, care, passion, piety, zeal, and loyalty. It is also a fairly common root for names as well, especially among those of the Korathi faith. Korathi priests often use it as a base when they choose a new name on joining the priesthood.
-
->“* The most perfect of Aons, fully incorporating the base of Aon Aon and spinning it into a complex icon that is artful and complicated, yet somehow simple at the same time.*”
-\-Enelan
-
-Aon Omi is perhaps most well-known for its association with [[Shu-Korath\|Shu-Korath]]. When [[Korath\|Korath]] (known in [[JinDo\|JinDo]] as KoWho) began teaching of [[Shu-Keseg\|Shu-Keseg]] in Arelon he chose Aon Omi to represent God, who he named Domi, calling it a "Thing of Beauty". He hoped to quell the rivalry his followers felt towards the Elantrians and so chose what they saw as a "heathen symbol" to show how all people should be accepted into the religion. Current Korathi priests view the use of Aons in their religion as evidence that all people and beliefs can be united through love.
-Korath asked an Elantrian smith he was acquainted with to forge him a silver pendant of the symbol. Wearing an Aon Omi pendant was a fairly common occurrence by the time of the Restoration of Elantris, and the exchanging of pendants was a common practice during Korathi marriage ceremonies.
-In AonDor, Aon Omi would emit a pure white light. Anyone touched by this light would have their negative emotions removed, replaced with a feeling of serenity and peace, making actively maintaining a sense of hatred difficult. It is peculiar in that it requires the Elantrian drawing it to feel sincere affection for those around them, making it one of the few Aons that requires anything except the ability to draw it. When used as a modifier it will link lines of Aons together or, if used correctly, serve as a minor power enhancer.
-*Examples:* [[Domi\|Domi]], [[Omin\|Omin]]
+*Ejemplos:* [[Domi]], [[Omin]]
 
 ### Opa
 
+- ![[attachments/Aon_Opa.svg]]
 
+>“*Flor*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Flower*”
-\-Ars Arcanum
-
-*Examples:* [[Opa\|Opa]], [[Opais\|Opais]], Opa Plantation
+*Ejemplos:* [[Opa]], [[Opais]], Plantación Opa
 
 ### Ope
->“*Nation*”
-\-Brandon's Website
 
-*Examples:* [[Opelon\|Opelon]]
+>“*Nación*”
+>\- Página web de Brandon
+
+*Ejemplos:* [[Opelon]]
 
 ### Ore
-*Examples:* Ore Plantation
+
+*Ejemplos:* Plantación Ore
 
 ### Rao
 
+- ![[attachments/Aon_Rao.svg]]
 
+>“*Espíritu, esencia*”
+>\- Ars Arcanum
 
+En el AonDor, el Aon Rao se utiliza como amplificador del poder. El Distrito Metropolitano Elantrino, formado por Elantris y sus cuatro ciudades satélite,[NdT 1] funcionaba como un Aon Rao enorme cuyo objetivo eran los elantrinos y los aones que creaban.[21]
 
+Además, el Aon Rao es una de las constelaciones que se ven en el cielo nocturno areleno.[22]
 
-
-
->“*Spirit, Essence*”
-\-Ars Arcanum
-
-In AonDor, Aon Rao serves as a power amplifier. The Elantrian Metropolitan District, made up of Elantris and its four Gate Cities, served as a massive Aon Rao that targeted the Elantrians and the Aons they created.
-Aon Rao is also one of the constellations in the Arelene night sky.
-*Examples:* [[Raoden\|Raoden]], [[Tenrao\|Tenrao]]
+*Ejemplos:* [[Raoden]], [[Tenrao]]
 
 ### Reo
 
+- ![[attachments/Aon_Reo.svg]]
 
+>“*Castigo, represalia*”
+>\- Ars Arcanum
 
+Este aon era conocido al menos en lugares tan lejanos como por ejemplo el [[Imperio Rosa]].[23]
 
-
-
-
->“*Punishment, Retribution*”
-\-Ars Arcanum
-
-This Aon was known at least as far away as the [[Rose Empire\|Rose Empire]]. It is inscribed on the base of the [[Ever-Slaying Sword\|Ever-Slaying Sword]].
-*Examples:* [[Dreok Crushthroat\|Dreok Crushthroat]], [[Reod\|Reod]]
+*Ejemplos:* [[Dreok Aplastagargantas]], [[Reod]]
 
 ### Rii
 
+- ![[attachments/Aon_Rii.svg]]
 
+>“*Lujo, opulencia*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Wealth, Affluence*”
-\-Ars Arcanum
-
-*Examples:* [[Telrii\|Telrii]], Sorii, Rii Plantation, [[Riino\|Riino]], [[Riina\|Riina]]
+*Ejemplos:* [[Telrii]], Sorii, Plantación Rii, [[Riino]], [[Riina]]
 
 ### Sao
 
+- ![[attachments/Aon_Sao.svg]]
 
+>“*Inteligencia, aprendizaje*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Intelligence, Learning*”
-\-Ars Arcanum
-
-*Examples:* [[Saolin\|Saolin]], Sao Plantation, [[Isadan Sao\|Isadan Sao]]
+*Ejemplos:* [[Saolin]], Plantación Sao, [[Isadan Sao]]
 
 ### Sea
 
+- ![[attachments/Aon_Sea.svg]]
 
+>“*Castidad, fidelidad*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Chastity, Faithfulness*”
-\-Ars Arcanum
-
-*Examples:* [[Seaden\|Seaden]], [[Seala\|Seala]]
+*Ejemplos:* [[Seaden]], [[Seala]]
 
 ### Seo
 
+- ![[attachments/Aon_Seo.svg]]
 
+>“*Lealtad, servicio*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Loyalty, Service*”
-\-Ars Arcanum
-
-*Examples:* [[Seor\|Seor]], [[Seon\|Seon]], Seo Plantation
+*Ejemplos:* [[Seor]], [[Seon]], Plantación Seo
 
 ### Shao
 
+- ![[attachments/Aon_Shao.svg]]
 
+>“*Transformación, cambio*”
+>\- Glosario de Elantris
 
+El Aon Shao puede utilizarse para crear ilusiones atadas a piezas de ropa. Para conseguirlo, no obstante, se requiere de un amplio uso de modificadores.[5] Algo que ha sido modificado por el Aon Shao permanecerá así incluso si se traslada a otro planeta del Cosmere.[24]
 
-
-
-
->“*Transform, Change*”
-\-Elantris Glossary
-
-Aon Shao can be used to create illusions that are tied to pieces of clothing. To do so however requires the extensive use of modifiers. Something changed by Aon Shao would stay permanently even if taken to another planet in the cosmere.
-*Examples:* [[Shaod\|Shaod]], [[Shaor\|Shaor]]
+*Ejemplos:* [[Shaod]], [[Shaor]]
 
 ### Sheo
 
+- ![[attachments/Aon_Sheo.svg]]
 
-
-
-
-
-
->“*Death*”
-\-Ars Arcanum
+>“*Muerte*”
+>\- Ars Arcanum
 
 ### Soi
 
+- ![[attachments/Aon_Soi.svg]]
 
+>“*Orden, organizado*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Order, Organized*”
-\-Ars Arcanum
-
-*Examples:* [[Soine\|Soine]]
+*Ejemplos:* [[Soine]]
 
 ### Soo
 
+- ![[attachments/Aon_Soo.svg]]
 
-
-
-
-
- >“*Mathematics*”
-\-[26]
+>“*Matemáticas*”
+>\- [25]
 
 ### Tae
 
+- ![[attachments/Aon_Tae.svg]]
 
+>“*Abierto*”
+>\- Ars Arcanum
 
+La entrada a la [[Elantris (ciudad)\| biblioteca oculta]] de la ciudad de Elantris está marcada con este aon; al empujar el símbolo se abre el acceso a la misma.[26]
 
-
-
-
->“*Open*”
-\-Ars Arcanum
-
-The entrance to the [[/wiki/Elantris (city)#Hidden Library]] is marked with this Aon; the path opens when the symbol is pushed.
-*Examples:*
+*Ejemplos:*
 
 ### Teo
 
+- ![[attachments/Aon_Teo.svg]]
 
+>“*Grandeza, majestuosidad*”
+>\- Ars Arcanum
 
-
-
-
-
->“*Royal, Majestic*”
-\-Ars Arcanum
-
-*Examples:* [[Eventeo\|Eventeo]], [[Teod\|Teod]], [[Teoras\|Teoras]], [[Teorn\|Teorn]]
+*Ejemplos:* [[Eventeo]], [[Teod]], [[Teoras]], [[Teorn]]
 
 ### Tia
 
+- ![[attachments/Aon_tia.svg]]
 
+>“*Viaje, transporte*”
+>\- Glosario del libro Elantris
 
+Con el Aon Tia un elantrino puede transportarse de un punto a otro. Aplicando los modificadores adecuados, el elantrino puede establecer la distancia y dirección a viajar. 
+Una vez completado el elantrino agarra el aon, el cual se ha solidificado, por su centro y es envuelto entonces por la luz del aon. A continuación aparecerá en el lugar que ha sido especificado en el aon.[8] Había varias placas de metal inscritas con este aon repartidas a lo largo y ancho de Elantris. Un elantrino solo tenía que colocar su mano en el centro del aon de la placa para ser transportado a otra zona de la ciudad.[13] No obstante, este aon podía ser peligroso. En el caso en el que un elantrino estableciese por error el destino del transporte en mitad de un muro, en un cuerpo de agua... sin saberlo, el Aon Tia le transportaría y podría acabar metido en un aprieto.[26] Además, el Aon Tia podría utilizarse para el transporte interplanetario.[27]
 
-
-
-
->“*Travel, Transportation*”
-\-Elantris Glossary
-
-Aon Tia can be used to transport an Elantrian from one point to another. With the correct modifiers the Elantrian can fix the distance and direction that is to be traveled. When completed the Elantrian grabs the center of the Aon, which becomes solid, and is enveloped by the Aon’s light. They then appear where they directed the Aon to take them. There were a number of metal plates inscribed with this Aon scattered throughout Elantris. An Elantrian would only have to place their hand at the center of the Aon to be transported to another region of the city. However, this Aon can be dangerous. If an Elantrian were to designate their arrival area in the middle of a wall, body of water, etc., without knowing, Aon Tia would transfer them and they could get end up in quite the predicament. Aon Tia can be used to transport off-world.
-*Examples:*
+*Ejemplos:*
 
 ### Tii
->“*Green*”
-\-Brandon's Website
 
-*Examples:* [[Tii Plantation\|Tii Plantation]]
+>“*Verde*”
+>\- Página web de Brandon
+
+*Ejemplos:* [[Plantación de Tii]]
 
 ### Toa
 
+- ![[attachments/Aon_Toa.svg]]
 
+>“*Dirección sur*”
+>\- Ars Arcanum
 
+*Ejemplos:* [[Toa\|La ciudad de Toa]]
 
+## Curiosidades
 
+- Además de los aones existe también un alfabeto aónico, donde cada letra representa un único sonido, que se usa para aquellos sonidos que no pueden generarse a partir de los aones. Los propios aones son más antiguos que esta lengua, como demuestra el hecho de que se basan en la tierra. El significado de los aones en la lengua es inherente, sus significados se basan tanto en sus efectos como en su aspecto.[1]  Brandon nunca llegó a desarrollar por completo este alfabeto, pero comentó que es similar al sistema de escritura coreano llamado Hangul.[28]
 
+- El Aon Ela aparece en la cubierta de la edición 10º Aniversario encuadernada en cuero de *Elantris*.
 
->“*The Direction South*”
-\-Ars Arcanum
+- En [[Trenza del mar Esmeralda]], una de las pinturas de [[Howard Lyon]] muestra a [[Hoid]] realizando un [[Aon\|aon Edo]], utilizando el [[Aon\|aon Daa]] como modificador para bloquear un aon lanzado por [[Riina]]. Se ve a [[Riina]] creando un [[Aon\|aon Shao]], que se refiere a la magia de transformación e ilusión. El uso de estos aones concretos no se indica en el propio texto.[29]
 
-*Examples:* [[Toa\|The City of Toa]]
+- Lo más probable es que haya aones aún por descubrir.[1]
 
-## Trivia
-In addition to Aons, there is also an Aonic Alphabet, in which each letter is a single sound, that is used for sounds that can't be produced from Aons. The Aons themselves are older than this language, as shown by the fact that they're based on the land. The meaning of Aons in the language is inherent, their meanings are based on both their effects and how they look. Brandon never fully developed that alphabet, but it is similar to the Korean writing system .
-Aon Ela appears on the cover of the 10th Anniversary leather-bound edition of *Elantris*.
-In [[Tress of the Emerald Sea\|Tress of the Emerald Sea]], one of the paintings by [[Howard Lyon\|Howard Lyon]] shows [[Hoid\|Hoid]] casting [[/wiki/Aon#Edo]], using [[/wiki/Aon#Daa]] as a modifier in order to block an Aon being cast by [[Riina\|Riina]]. [[Riina\|Riina]] is seen casting [[/wiki/Aon#Shao]], which is about transformation and illusion magic. The use of these specific Aons is not stated in the text itself.
-There are most likely undiscovered Aons.
-Anything possible in the [[Cosmere\|Cosmere]] can be replicated using [[AonDor\|AonDor]], with the right Aons, though certain injections of [[Investiture\|Investiture]] may be required. 
-At least some of the Sel constellations are named after major Aons, such as [[/wiki/Aon#Rao]] and [[/wiki/Aon#Ene]].
-In [[The Fires of December\|The Fires of December]], one of  paintings shows Aon Reo on the head of the [[Ever-Slaying Sword\|Ever-Slaying Sword]] where it supposedly kept the large spike from being removed from the heart it pierced. This specific Aon is not specified in the text itself.
+- Cualquier cosa posible en el [[Cosmere]] puede reproducirse utilizando el [[AonDor]], con los aones adecuados, aunque pueden ser necesarias ciertas inyecciones de [[Investidura]].[30]
 
+- Al menos algunas de las constelaciones de Sel llevan el nombre de aones mayores, como el [[Aon\|aon Rao]] y el [[Aon\|aon Ene]].[22]
 
-https://coppermind.net/wiki/Aon
+## Notas del traductor

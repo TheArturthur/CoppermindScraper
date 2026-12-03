@@ -1,17 +1,14 @@
-|**Dug**|
+---
+url: "https://es.coppermind.net/wiki/Dug"
+---
+|**Dug **||
 |-|-|
-|**Born**|310 [[Catacendre\|PC]]|
-|**Residence**|[[Tinweight Settlement\|Tinweight Settlement]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Nacido en **|310 [[Catacendro\|PC]][1]|
+|**Residencia **|[[Asentamiento Pesoestaño]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*Dug knows stuff.*”
-\-Wayne[1]
+>“*Sabe muchas cosas. *”
+>\- Wayne[1]
 
-
-**Dug** is a childhood friend of [[Wayne\|Wayne's]] on [[Scadrial\|Scadrial]]. He and Wayne knew each other in [[Tinweight Settlement\|Tinweight Settlement]] when he was nine and Wayne eleven. Wayne thought Dug knew things, so he repeated to his mother Dug's assertion that people can legally drink at a tavern when they are twelve. Dug also described to Wayne the tough crimes Allomancer [[Jak\|Jak]] had recently solved and defined the term "bastard" as the kind of turd you get when you hold it in too long.
-
-
-
-https://coppermind.net/wiki/Dug
+**Dug** es un amigo de la infancia de [[Wayne]] en [[Scadrial]]. Él y Wayne se conocieron en [[Asentamiento Pesoestaño]] cuando él tenía nueve años y Wayne once. Wayne pensaba que Dug sabía cosas, así que le repitió a su madre la afirmación de Dug acerca de que la gente podía beber legalmente en las tabernas a la edad de doce años. Dug también le describió a Wayne los graves crímenes que Alomante [[Jak]] había resuelto recientemente y definió la palabra "mamón" como el tipo de mojón que tienes que soltar pero te lo aguantas demasiado.[1]

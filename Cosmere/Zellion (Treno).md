@@ -1,32 +1,30 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Zellion (Treno)**|
+---
+url: "https://es.coppermind.net/wiki/Zellion_(Treno)"
+---
+|**Zellion (Treno) **||
 |-|-|
-|**Capacidades**|[[Saltamundos\|Saltamundos]]|
-|**Mundo natal**|[[Treno\|Treno]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Capacidades **|[[Saltamundos]]|
+|**Títulos **|[[Estrella guía]][1]|
+|**Religión **|[[Adonalsium]][1]|
+|**Mundo natal **|[[Treno]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Hombre Iluminado]]*|
 
-Para el individuo que heredó su nombre, ver [[Zellion\|Zellion]].
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El Hombre Iluminado\|El Hombre Iluminado]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+>“* Mi grupo... escuchaba las prédicas de un hombre, el siervo de Adonalsium y el estrella guía original. Lo seguimos hacia una nueva tierra.*”
+>\- Rebeke le explica a Nómada sobre la historia de su pueblo[2]
 
->“*Escapamos de la [[Maldad\|Maldad]]. Luego escapamos de [[Treno\|Treno]].*”
-\-El Coro describiendo su pasado.[1]
+**Zellion** era un predicador en Treno que persuadió a un grupo de trenoditas a abandonar el sistema con él para escapar de la [[Maldad]] y de las luchas internas que surgieron tras los que huyeron en su despertar.[2][3] El nombre de Zellion es de origen [[Yolen\|yoleño]] y significa Aquel que Encuentra, aunque se desconoce si Zellion era nativo de Treno o de Yolen.[4]
 
+## Historia
 
-**Zellion** era un predicador en Treno que persuadió a un grupo de trenoditas a abandonar el sistema con él debido a las luchas internas entre ellos tras la llegada de la [[Maldad\|Maldad]]. Bajo su guía, terminaron en Cántico.
-El método que utilizó para lograr esto es desconocido; sin embargo, el [[Coro\|Coro]] describió las naves espaciales como el principal medio de transporte.
-Su nombre aparentemente tenía origen en [[Yolen\|Yolen]], sin embargo, se desconoce si él mismo era de allí o era nativo de Treno.
+Los seguidores de Zellion estaban compuestos por aquellos que creían en sus enseñanzas sobre Adonalsium y aquellos que le siguieron hasta [[Cántico]].[2] El grupo viajó en naves avanzadas tecnologicamente, [3] lo más probable a través del espacio en el [[Reino Físico]], ya que [[Cántico]] no tiene un acceso fácil al [[Reino Cognitivo]] mediante [[Perpendicularidad]].[5]
 
-## Notas
+A su llegada al nuevo sistema, los viajeros crearon naves basadas en las que les llevaron hasta el planeta. Muchos de la primera generación en Cántico murieron y resucitaron, como todos los thredonitas bajo determinadas circunstancias,[6] en umbras convirtiendose así en el [[Coro]] del pueblo.[3] Se desconoce si Zellion se encontraba entre este grupo.
 
-Este artículo es muy corto. Por favor, ayuda a The Coppermind .
-|**[[El Hombre Iluminado\|El Hombre Iluminado]] (**[[C%C3%A1ntico\|Cántico]]**)**|
-|-|-|
-|**Personajes**|[[N%C3%B3mada\|Nómada]] · [[Auxiliar\|Auxiliar]] · [[Rebeke Salvamento\|Rebeke]] · [[Eleg%C3%ADa Salvamento\|Elegía]] · [[Rey Incandescente\|Rey Incandescente]] · [[Compasi%C3%B3n\|Compasión]] · [[Confianza\|Confianza]] · [[Contemplaci%C3%B3n\|Contemplación]] · [[Fervor\|Fervor]] · [[Jeffrey Jeffrey\|Jeffrey Jeffrey]]|
-|**Lugares**|[[Baliza\|Baliza]] · [[Uni%C3%B3n\|Unión]] · [[Instalaci%C3%B3n de investigaci%C3%B3n scadriana\|Instalación de investigación scadriana]]|
-|**Magia**|[[Esquirla del Amanecer\|Esquirla del Amanecer]] · [[Sol coraz%C3%B3n\|Sol corazón]] · [[Chamuscado\|Chamuscado]] · [[Coro\|Coro]]|
+Varias generaciones después,[1] algunos en Cántico creen que Zellion les llevó al planeta específicamente para mantenerlos enfocados en huir del sol para así no tener tiempo que perder en conflictos internos.[2]
 
+## Curiosidades
 
+- El nombre de Zellion era originalmente el nombre de un personaje principal de la quinta [[Obras sin publicar\|obra sin publicar]] de [[Brandon Sanderson\| Sanderson]]; [[The Sixth Incarnation of Pandora]].[7][8].
 
-https://es.coppermind.net/wiki/Zellion_(Treno)
+- Antes de la publicación de [[El Hombre Iluminado]], Sanderson utilizó el nombre Zellion como su mote online en varios videojuegos. De todas formas, él supone que no lo volverá a utilizar ya que lo ha usado en una de sus obras publicadas.[7][9][10]

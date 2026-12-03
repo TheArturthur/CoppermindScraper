@@ -1,38 +1,36 @@
-|**Niter**|
+---
+url: "https://es.coppermind.net/wiki/Niter"
+---
+|**Niter **||
 |-|-|
-|**Died**|[[Battle of the Tower\|Battle of the Tower]], 1173|
-|**Titles**|Head of the Cobalt Guard|
-|**Profession**|Soldier|
-|**Groups**|[[Cobalt Guard\|Cobalt Guard]]|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|[[Batalla de la Torre]], 1173[1]|
+|**Títulos **|Jefe de la Guardia de Cobalto|
+|**Oficio **|Soldado|
+|**Grupo **|[[Guardia de Cobalto]]🐱︎|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Niter** is the head of the [[Cobalt Guard\|Cobalt Guard]] in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]] during the [[War of Reckoning\|War of Reckoning]].
+**Niter** es el jefe de la [[Guardia de Cobalto]] en [[Alezkar]] en [[Roshar]] durante la [[Guerra de la Venganza]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Niter es un [[Ojos claros\|ojos claros]] de piel morena y lleva una barba negra corta.[2] Presumiblemente viste el uniforme azul oscuro de la Guardia de Cobalto.[3] Es desconfiado por naturaleza, aunque [[Dalinar]] señala que no es un mal rasgo en un guardaespaldas. Le entusiasma la perspectiva de ver a un [[Portador de esquirlada\|portador de esquirlada]] en acción.[2] [[Zahel]] lo consideraba un buen hombre.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Niter is a tan-skinned [[Lighteyes\|lighteyes]], and he wears a short black beard. He presumably wears the dark blue uniform of the Cobalt Guard. He is naturally suspicious, although [[Dalinar\|Dalinar]] notes that this is not a bad trait in a bodyguard. He is excited by the prospect of watching a [[Shardbearer\|Shardbearer]] in action. [[Zahel\|Zahel]] thought of him as a good man.
+Aunque Niter tiene los ojos claros, es de un [[Dahn\|dahn]] bajo. Sirvió en la Guardia de Cobalto durante años, presumiblemente ascendiendo hasta convertirse en su capitán.[2] Conoce personalmente a los líderes de la [[Casa Kholin\|casa Kholin]] en las [[Llanuras Quebradas]], incluidos Dalinar y [[Adolin]], que le tienen en gran estima.[2][4] También es amigo de Zahel y es probable que trabajase con él a menudo debido al entrenamiento de la Guardia de Cobalto en el manejo de la espada.[1][3]
 
-## Attributes and Abilities
-Although Niter is lighteyed, he is of a low [[Dahn\|dahn]]. He served the Cobalt Guard for years, presumably working his way up to become their captain. He is personally acquainted with the leadership of [[House Kholin\|House Kholin]] on the [[Shattered Plains\|Shattered Plains]] including Dalinar and [[Adolin\|Adolin]], who hold him in high regard. He is also friends with Zahel and likely worked with him often due to the Cobalt Guard's training in swordsmanship.
+## Historia
 
-## History
-It is not known when Niter became head of the Cobalt Guard, but he was part of the group for a number of years. The Guard was well-run under his leadership; the members were exceptionally brave and loyal.
-He was present when the Kholins received a messenger from Highprince [[Thanadal\|Thanadal]] declining a meeting with Dalinar. Niter personally helped intercept the messenger and had the Cobalt Guard clear a space around Dalinar and Adolin so that they could discuss the message. Dalinar then asked Niter to retrieve his [[Shardhammer\|Shardhammer]] and Niter seemed to think that he was going to do something impressive with it. Dalinar thought Niter would probably be disappointed since he planned to use the hammer to dig a latrine ditch.
-Prior to the [[Battle of the Tower\|Battle of the Tower]], Niter and the Cobalt Guard helped Adolin prepare for the battle. They brought him his [[Ryshadium\|Ryshadium]], [[Sureblood\|Sureblood]]. Niter presumably died during the battle, as most of the Cobalt Guardsmen were killed fighting alongside Dalinar and Adolin after Sadeas's betrayal. Zahel later said that he died keeping the Kholin men alive.
-Niter was succeeded as head of the Cobalt Guard by [[Kaladin\|Kaladin]], who had great respect for the Guard and integrated the few surviving members with [[Bridge Four\|Bridge Four]].
-Dalinar mentioned that Niter was among the few people he would have trusted to investigate the murders of [[Torol Sadeas\|Torol Sadeas]] and [[Vedekar Perel\|Vedekar Perel]] in [[Urithiru\|Urithiru]] if he were still alive.
+No se sabe cuándo se convirtió Niter en jefe de la Guardia de Cobalto, pero formó parte del grupo durante varios años.[2] La Guardia estaba bien dirigida bajo su liderazgo; los miembros eran excepcionalmente valientes y leales.[5][6]
 
+Estaba presente cuando los Kholin recibieron un mensajero del alto príncipe [[Thanadal]] declinando una reunión con Dalinar. Niter ayudó personalmente a interceptar al mensajero e hizo que la Guardia de Cobalto despejase un espacio alrededor de Dalinar y Adolin para que pudiesen discutir el mensaje. Dalinar pidió entonces a Niter que recuperase su [[Martillo esquirlado\|martillo esquirlado]] y Niter pareció creer que iba a hacer algo impresionante con él. Dalinar pensó que Niter probablemente se sentiría decepcionado, ya que pensaba utilizar el martillo para cavar una zanja de letrinas.[2]
 
+Antes de la [[Batalla de la Torre\|batalla de la Torre]], Niter y la Guardia de Cobalto ayudaron a Adolin a prepararse para la batalla. Le trajeron a su [[Ryshadio\|ryshadio]], [[Sangre Segura]].[7] Es de suponer que Niter murió durante la batalla, ya que la mayoría de los Guardias de Cobalto murieron luchando junto a Dalinar y Adolin tras la traición de Sadeas.[7] Zahel dijo más tarde que murió manteniendo vivos a los hombres de Kholin.[1]
 
-https://coppermind.net/wiki/Niter
+Niter fue sucedido como jefe de la Guardia de Cobalto por [[Kaladin]],[1] que sentía un gran respeto por la Guardia e integró a los pocos miembros supervivientes en el [[Puente Cuatro]].[6]
+
+Dalinar mencionó que Niter era una de las pocas personas en las que habría confiado para investigar los asesinatos de [[Torol Sadeas]] y [[Vedekar Perel]] en [[Urithiru]] si aún estuviese vivo.[4]

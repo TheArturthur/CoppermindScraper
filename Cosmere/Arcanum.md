@@ -1,17 +1,23 @@
-  The Arcanum logo
-**Arcanum - The Brandon Sanderson Archive** is a collection of questions and their answers asked at various signings, releases, and other events. It aims to be a complete resource of all questions asked to [[Brandon\|Brandon]] on his works, with a special focus on the [[Cosmere\|Cosmere]]. It was designed to replace the old [[Theoryland Interview Database\|Theoryland Interview Database]] that was mostly focused on the Wheel of Time and Robert Jordan works.
+---
+url: "https://es.coppermind.net/wiki/Arcanum"
+---
+![[attachments/300px-Arcanum.png|Logo del Arcanum]] 
+**Arcanum - The Brandon Sanderson Archive** es una recopilación de preguntas y respuestas realizadas en diferentes firmas de libros, lanzamientos y otros eventos. Su objetivo es ser un recurso completo de todas las preguntas hechas a [[Brandon]] sobre sus obras, con un enfoque especial en el [[Cosmere]]. Fue diseñado para reemplazar la antigua [[Theoryland Interview Database\|Base de Datos de Entrevistas de Theoryland]], que estaba mayoritariamente centrada en *La Rueda del Tiempo* y las obras de Robert Jordan.
 
-## History
-For many years Brandon Sanderson's fans were using Theoryland Interview Database to store questions answered by Brandon. It was maintained by Robert Jordan's fandom and so it wasn't easy for Brandon's fans to keep up to date. It was obvious that a new solution was required and multiple attempts to set up a new website were made behind the scenes by 17th Shard administration. 
-Work on the final version of the website started on 28th of June 2016. A small team started to brainstorm the design and functionality ideas, that were then transformed into a working prototype. The project was publicly announced on 22nd of May 2017 on the 17th Shard forum. On the 6th of June, almost exactly one year after the start of the project, a big group of prominent 17th Shard members were invited to help fill the new website with all known Words of Brandon. Those users would be later known as Arcanists and most of them continue to work on Arcanum to this day.
-The name of Arcanum as well as launch date was announced on 25th of October 2017.
-On 8th of November 2017 Arcanum was opened to the public with over 7,700 entries ready for fans to browse.
-The Palanaeum project was published on GitHub under the  on 26th of April 2018.
+## Historia
 
+Durante muchos años, los fans de Brandon Sanderson usaron la base de datos de entrevistas de *Theoryland* para almacenar las preguntas respondidas de Brandon. Dicha base era mantenida por el fandom de Robert Jordan, por lo que no era sencillo para los fans de Brandon mantenerla actualizada. Era evidente que se necesitaba una nueva solución y la administración de 17th Shard hizo múltiples intentos entre bastidores para crear un nuevo sitio web.
 
+El trabajo en la versión final del sitio comenzó el 28 de junio de 2016. Un pequeño equipo realizó una lluvia de ideas para el diseño y funcionalidades, que luego se transformaron en un prototipo funcional. El proyecto fue anunciado públicamente el 22 de mayo de 2017 en el foro de 17th Shard.[1] El 6 de junio, casi exactamente un año después del inicio del proyecto, un gran grupo de miembros destacados de 17th Shard fue invitado a ayudar a llenar el nuevo sitio con todas las *Words of Brandon* conocidas. Estos usuarios serían luego conocidos como *Arcanists*, y la mayoría sigue trabajando en Arcanum a día de hoy.
 
+El nombre de Arcanum, así como su fecha de lanzamiento, fueron anunciados el 25 de octubre de 2017.[2]
 
+El 8 de noviembre de 2017, Arcanum fue abierto al público con más de 7 700 publicaciones listas para ser consultadas por los fans.[3]
 
+El proyecto Palanaeum fue publicado en GitHub bajo la licencia de código abierto AGPL el 26 de abril de 2018.[4]
 
+Ver también
 
-https://coppermind.net/wiki/Arcanum
+- Página principal del Arcanum
+
+- Palanaeum en GitHub

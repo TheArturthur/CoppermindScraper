@@ -1,7 +1,9 @@
-*Esta página de  enumera artículos que tienen títulos similares.  Si un enlace interno te ha traído hasta aquí, por favor, modifica el enlace para que lleve a la página deseada.*
+---
+url: "https://es.coppermind.net/wiki/Bigotes"
+---
+*Esta página de desambiguación enumera artículos que tienen títulos similares. 
+ Si un enlace interno te ha traído hasta aquí, por favor, modifica el enlace para que lleve a la página deseada.*
 
-[[Bigotes (Scadrial)\|Bigotes (Scadrial)]] es un hombre de Scadrial
-[[Bigotes (taynix)\|Bigotes (taynix)]] es una [[Hiperbabosa\|hiperbabosa]] de [[Detritus\|Detritus]], en la saga [[Escuadr%C3%B3n (saga)\|Escuadrón]]
+- [[Bigotes (Scadrial)]] es un hombre de Scadrial
 
-
-https://es.coppermind.net/wiki/Bigotes
+- [[Bigotes (taynix)]] es una [[Hiperbabosa\|hiperbabosa]] de [[Detritus]], en la saga [[Escuadrón (saga)\|Escuadrón]]

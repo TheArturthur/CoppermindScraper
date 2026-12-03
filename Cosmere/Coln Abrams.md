@@ -1,11 +1,10 @@
-|**Coln Abrams**|
+---
+url: "https://es.coppermind.net/wiki/Coln_Abrams"
+---
+|**Coln Abrams **||
 |-|-|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Defending Elysium\|Defending Elysium]]*|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[La defensa del Elíseo]]*|
 
-**Coln Abrams** was a [[United Intelligence Bureau\|United Intelligence Bureau]] operative, investigating the [[Phone Company\|Phone Company]] and trailing [[Jason Write\|Jason Write]] in a hope to discover how to travel faster than light. The UIB had decided to give up their investigations on Jason, so Coln stole some equipment and went against orders. Jason soon found Coln and let Coln follow him. Coln accepted, as he had little other choice, though he continued to hold a grudge against Jason.
-
-
-
-https://coppermind.net/wiki/Coln_Abrams
+**Coln Abrams** era un agente de la [[Oficina de Inteligencia de Gobiernos Unidos]] que investigaba a la [[Compañía Telefónica]] y seguía a [[Jason Write]] con la esperanza de descubrir cómo viajar más rápido que la luz.[1] La OIGU había decidido abandonar sus investigaciones sobre Jason, por lo que Coln robó algunos equipos y fue en contra de las órdenes. Jason no tardó en encontrar a Coln y le permitió seguirle. Él aceptó, pues no tenía otra opción, aunque seguía guardando rencor a Jason.

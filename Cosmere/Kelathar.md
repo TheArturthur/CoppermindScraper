@@ -1,14 +1,14 @@
-|**Kelathar**|
+---
+url: "https://es.coppermind.net/wiki/Kelathar"
+---
+|**Kelathar **||
 |-|-|
-||
-|**Princedom**|[[Ruthar princedom\|Ruthar princedom]]|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Kelathar_locator.png]]||
+|**Principado **|[[Principado Ruthar]]🐱︎|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Kelathar** is a city in [[Alethkar\|Alethkar]] in the [[Ruthar princedom\|Ruthar princedom]] on [[Roshar\|Roshar]].
-It is located near the source of a major tributary of the [[Windrunner River\|Windrunner River]], probably in the northern foothills of the [[Sunmaker Mountains\|Sunmaker Mountains]].
+**Kelathar** es una ciudad de [[Alezkar]] en el [[Principado Ruthar\|principado Ruthar]], en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Kelathar
+Se encuentra cerca del nacimiento de un importante afluente del [[Río Corredor del Viento\|río Corredor del Viento]], probablemente en las estribaciones septentrionales de los [[Montes del Hacedor de Soles\|montes del Hacedor de Soles]].[1]

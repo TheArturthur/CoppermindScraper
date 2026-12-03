@@ -1,13 +1,12 @@
-|**Halbeth**|
+---
+url: "https://es.coppermind.net/wiki/Halbeth"
+---
+|**Halbeth **||
 |-|-|
-|**Profession**|Doctor|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Médico|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-Dr. **Halbeth** is a doctor in the [[DDF\|Defiant Defense Force]].
-Dr. Halbeth is involved in studying [[Spensa\|Spensa's]] brainwaves and believes the increase in activity in the [[Writellum\|Writellum]] section of her brain when interacting with the [[Varvax\|Krell]] is proof of the defect. Based on this conclusion, he recommends removing Spensa immediately from Flight School. On [[Ironsides\|Ironsides']] orders, Dr. Halbeth condemns Dr. [[Thior\|Thior's]] alternative explanations of Spensa's brain readings.
+El doctor **Halbeth** es un médico de la [[FDD\|Fuerza de Defensa Desafiante]].[1]
 
-
-
-https://coppermind.net/wiki/Halbeth
+Se dedica a estudiar las ondas cerebrales de [[Spensa]] y cree que el aumento de actividad en la sección [[Writellum]] de su cerebro al interactuar con los [[Varvax\|krell]] es prueba del defecto. Basándose en esta conclusión, recomienda sacar a Spensa inmediatamente de la escuela de vuelo. Por orden de [[Férrea]], el doctor Halbeth condena las explicaciones alternativas del doctor [[Thior]] sobre las lecturas cerebrales de Spensa.[1]

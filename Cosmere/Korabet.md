@@ -1,14 +1,14 @@
-|**Korabet**|
+---
+url: "https://es.coppermind.net/wiki/Korabet"
+---
+|**Korabet **||
 |-|-|
-|**Profession**|Sergeant in Amaram's army|
-|**Groups**|Amaram's army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Sargento en Ejército de Amaram|
+|**Grupo **|Ejército de Amaram|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-Sergeant **Korabet** was one of [[Gare\|Gare's]] sergeants in [[Amaram\|Amaram's]] army on [[Roshar\|Roshar]].
-He and [[Nalem\|Nalem]] often accompanied Gare around. He was present when [[Kaladin\|Kaladin]] bribed Gare to transfer [[Cenn\|Cenn]] to his squad.
+El sargento **Korabet** era uno de los sargentos de [[Gare]] en el ejército de [[Amaram]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Korabet
+Él y [[Nalem]] acompañaban a menudo a Gare.[1] Estaba presente cuando [[Kaladin]] sobornó a Gare para que transfiriera a [[Cenn]] a su escuadrón.

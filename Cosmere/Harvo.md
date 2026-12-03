@@ -1,14 +1,13 @@
-|**Harvo**|
+---
+url: "https://es.coppermind.net/wiki/Harvo"
+---
+|**Harvo **||
 |-|-|
-|**Species**|[[Singer\|Singer]]|
-|**Nationality**|[[Listener\|Listener]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Especie **|[[Cantor]]|
+|**Nacionalidad **|[[Oyente]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Harvo** is a [[Singer\|singer]] on [[Roshar\|Roshar]].
-Harvo is one of the [[Listener\|listeners]] and survived at least most of the [[War of Reckoning\|War of Reckoning]]. When [[Venli\|Venli]] left [[Urithiru\|Urithiru]] to find to the listeners, [[Rlain\|Rlain]] asked her to give his regards to Harvo and [[Thude\|Thude]] if they were still alive.
+**Harvo** es un [[Cantor\|cantor]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Harvo
+Harvo es un [[Oyente\|oyente]] y sobrevivió al menos a la mayor parte de la [[Guerra de la Venganza]]. Cuando [[Venli]] dejó [[Urithiru]] para ir a buscar a los oyentes, [[Rlain]] le pidió que diera recuerdos a Harvo y [[Thude]] si seguían vivos.[1]

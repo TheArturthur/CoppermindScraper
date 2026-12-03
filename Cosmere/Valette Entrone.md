@@ -1,16 +1,15 @@
-|**Valette Entrone**|
+---
+url: "https://es.coppermind.net/wiki/Valette_Entrone"
+---
+|**Valette Entrone **||
 |-|-|
-|**[[House Entrone\|House Entrone]]**|
-|**Relatives**|[[Gave Entrone\|Gave Entrone]]|
-|**Ancestors**|[[Charrs Entrone\|Charrs Entrone]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Alloy of Law\|Alloy of Law]]*|
+|**[[Casa Entrone]] **||
+|**Parientes **|[[Gave Entrone]]|
+|**Ancestros **|[[Charrs Entrone]]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Lady Valette Entrone** is a noble in [[Elendel\|Elendel]].
-She was courted by [[Waxillium Ladrian\|Waxillium Ladrian]] at some point in the past. After seeing Waxillium, Valette was courted by another man, who [[Gave Entrone\|Gave Entrone]] described as dreadful. However, she eventually married, and the Entrones were all pleased with her union.
+**Lady Valette[1] Entrone** es una noble en [[Elendel]].[2]
 
-
-
-https://coppermind.net/wiki/Valette_Entrone
+Ella fue cortejada por [[Waxillium Ladrian]] en algún momento en el pasado.[2] Después de ver a Waxillium, Valette fue cortejada por otro hombre, el cual [[Gave Entrone]] describió como espantoso. Sin embargo, ella finalmente se casó, y los Entrone estaban todos contentos con su unión.[1]

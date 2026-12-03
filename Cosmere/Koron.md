@@ -1,13 +1,13 @@
-|**Koron**|
+---
+url: "https://es.coppermind.net/wiki/Koron"
+---
+|**Koron **||
 |-|-|
-|**Related to**|Alethkar|
-|**Type**|Accent|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|Alezkar|
+|**Tipo **|Acento|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Koron** is an [[Alethi\|Alethi]] accent. It is from near the [[Sunmaker Mountains\|Sunmaker Mountains]] in Central [[Alethkar\|Alethkar]], though the etymology of the name Koron is not clear, as there are not towns or regions in the area with a name similar to Koron.
-Koron accents are slow drawls, with "to" sounding like "ta." [[Rial\|Rial]] has a Koron accent.
+El **koron** es un acento [[Alezi\|alezi]]. Procede de las proximidades de los [[Montes del Hacedor de Soles\|montes del Hacedor de Soles]] en [[Alezkar]] central, aunque la etimología del nombre Koron no está clara, ya que no existen ciudades o regiones en la zona con un nombre similar.[1]
 
-
-
-https://coppermind.net/wiki/Koron
+El acento koron es un acento lento, en el que "to" suena como "ta". [[Rial]] tiene acento koron.[1]

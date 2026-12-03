@@ -1,15 +1,14 @@
-|**Yarn Dred**|
+---
+url: "https://es.coppermind.net/wiki/Yarn_Dred"
+---
+|**Yarn Dred **||
 |-|-|
-|**World**|[[Nalthis\|Nalthis]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Nalthis]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“*[[Vasher\|Vasher]] killed a good friend of ours over in **Yarn Dred** a couple months back. Denth used to have four people in this team.*”
-\-Tonk Fah on Yarn Dred[1]
+>“*[[Vasher]] mató a un buen amigo nuestro en Yarn Dred hace un par de meses. Denth tenía a cuatro miembros en este equipo. *”
+>\- Tonk Fah sobre Yarn Dred[1]
 
+**Yarn Dred** es un lugar en [[Nalthis]], posiblemente una ciudad o pueblo.[1]
 
-**Yarn Dred** is a place on [[Nalthis\|Nalthis]], possibly a city or town.
-[[Vasher\|Vasher]] killed [[Arsteel\|Arsteel]] in a duel in Yarn Dred a few months before Denth and his crew came to [[T'Telir\|T'Telir]] to try to incite war between [[Idris\|Idris]] and [[Hallandren\|Hallandren]].
-
-
-
-https://coppermind.net/wiki/Yarn_Dred
+[[Vasher]] mató a [[Arsteel]] en un duelo en Yarn Dred unos meses antes de que Denth y su banda llegaran a [[T'Telir]] para intentar incitar a la guerra entre [[Idris]] y [[Hallandren]].[1]

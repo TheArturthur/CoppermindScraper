@@ -1,626 +1,769 @@
-|**Roshar**|
+---
+url: "https://es.coppermind.net/wiki/Roshar"
+aliases:
+  - "Blanco comecuernos"
+  - "Mishim"
+  - "Nomon"
+  - "Roshariano"
+  - "Saf veden"
+  - "Salas"
+---
+|**Roshar **||
 |-|-|
-||
-|**[[Shard\|Shards]]**|[[Honor\|Honor]][[Odium\|Odium]][[Retribution\|Retribution]][[Cultivation\|Cultivation]] |
-|**[[Perpendicularity\|Perpendicularities]]**|[[Honor's Perpendicularity\|Honor's Perpendicularity]] [[Cultivation's Perpendicularity\|Cultivation's Perpendicularity]] [[Well of Control\|Well of Control]]|
-|**[[Investiture\|Investitures]]**|[[Surgebinding\|Surgebinding]], [[Old Magic\|Old Magic]], [[Voidbinding\|Voidbinding]]|
-|**Surface Gravity**|0.7 [[Cosmere standard\|cosmere standard]]|
-|**Radius**|0.9 cosmere standard|
-|**System**|[[Rosharan system\|Rosharan system]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Roshar.jpg]]||
+|**[[Esquirla\|Esquirlas]] **|[[Honor]] [[Odium]][1] [[Represalia]][2][3] [[Cultivación]] (anteriormente)|
+|**[[Perpendicularidad\|Perpendicularidades]] **|[[Perpendicularidad de Honor]] (anteriormente) [[Perpendicularidad de Cultivación]] (anteriormente) [[Pozo de Control]]|
+|**[[Investidura\|Investiduras]] **|[[Potenciación]], [[Antigua Magia]], [[Potenciación del Vacío]]|
+|**Gravedad en superficie **|0,7 [[Estándar del Cosmere\|estándar del Cosmere]][4]|
+|**Radio **|0,9 estándar del Cosmere[4]|
+|**Sistema **|[[Sistema roshariano]][5]|
+|**Universo **|[[Cosmere]]|
 
->“*It is difficult not to feel very small, at times, on this domineering, majestic tempest of a planet.*”
-\-Khriss[6]
+>“*It is difficult not to feel very small, at times, on this domineering, majestic tempest of a planet. *”
+>\- Khriss[6]
 
+**Roshar** es el segundo planeta desde el sol en el [[Sistema roshariano\|sistema roshariano]], orbitando entre [[Ashyn]] y [[Braize]]. También es el nombre del supercontinente que contiene a todos los habitantes conocidos del planeta.[4] Roshar posee tres satélites naturales, aunque en el momento de su creación poseía cuatro; sin embargo, la cuarta luna se estrelló con el tiempo contra Roshar.[5][7]
 
-  The planetary symbol for Roshar in the future of the Cosmere, simplifying the traditional <<Double Eye of the Almighty\|Double Eye of the Almighty>>.
-**Roshar** is the second planet from the sun in the [[Rosharan system\|Rosharan system]], orbiting between [[Ashyn\|Ashyn]] and [[Braize\|Braize]]. It is also the name of the supercontinent that contains all of the planet's known inhabitants. Roshar possesses three natural satellites, though it possessed four at the point of creation, however, the fourth moon eventually crashed into Roshar.
-The planet was directly created by Adonalsium around twelve to thirteen thousand years before the Night of Sorrows.
-People from Roshar are referred to as Rosharans. The planet is particularly noteworthy due to the activity of several [[Shard\|Shards]] of [[Adonalsium\|Adonalsium]] in the area; the various forms of magic used by its residents, including [[Surgebinding\|Surgebinding]] through the use of [[Stormlight\|Stormlight]]; and the portability of their local form of Investiture.
+El planeta fue creado directamente por Adonalsium alrededor de doce o trece mil años antes de la Noche de las Penas.[8]
 
-## Contents
+A los habitantes de Roshar se les conoce como rosharianos.[9] El planeta es particularmente digno de mención debido a la actividad de varias [[Esquirla\|Esquirlas]] de [[Adonalsium]] en la zona; las diversas formas de magia utilizadas por sus residentes, incluida la [[Potenciación\|potenciación]] mediante el uso de la luz tormentosa; y la portabilidad de su forma local de Investidura.[4][10][11]
 
-1 Planetary Characteristics. [[#Planetary Characteristics]] 
+## Características planetarias
 
-1. [[#Physical and Orbital Characteristics]] 
-1. [[#Surface]] 
-1. [[#Soul and Tones]] 
-1. [[#Time Dilation]] 
+>“*Aquí, en este mundo, [[Honor\|(yo)]] hallé la perfección, una reliquia del [[Adonalsium\|ser al que había matado]] por su propio bien. Roshar se había creado por completo a partir de ecuaciones, como un grandioso homenaje a la naturaleza divina de las matemáticas, celebrando la íntima relación entre canto, números y arte... [[Spren\|(Ellos)]] no estaban reemplazando la obra de Adonalsium, sino expandiéndola. Continuando las ecuaciones. La naturaleza podía ser ecuaciones. La naturaleza era ecuaciones. También lo eran los juramentos.*”
+>\- Honor sobre Roshar[8][12]
 
+Roshar fue construido por Adonalsium siguiendo las matemáticas y ecuaciones fundamentales de la naturaleza y el universo. Esto le otorgó un orden sobrenatural.[8][12]
 
-2 Atmosphere. [[#Atmosphere]] 
+No hay depósitos de petróleo por eventos de extinción masiva en Roshar.[13]
 
-2. [[#Climate]] 
+El agua de lluvia en las altas tormentas está mezclada con una especie de lechada llamada [[Crem\|crem]]. Cuando este se seca, se endurece y se convierte en roca. Dado que las altas tormentas siempre barren de este a oeste, el crem se acumula en el lado este de cualquier cosa que permanezca quieta y no se limpie regularmente. Con el tiempo, el continente se desplaza muy lentamente por el planeta a medida que las altas tormentas provocan la erosión de la parte occidental y una acumulación en la parte oriental.[14] Esta agua de lluvia está llena de nutrientes, y a las plantas les va mejor que a las que reciben agua de otras fuentes, como el agua de un lago o de un río. Varios cremlinos buscan y comen plantas mientras beben el agua de lluvia.[15]
 
-2. [[#Night of Sorrows and the True Desolation]] 
+### Características físicas y parámetros
 
+![[attachments/400px-MapaRosharColorES.png|Mapa de Roshar]] 
+La aceleración gravitatoria en Roshar es notablemente inferior a la habitual, con 6,86 m/s2, o el 70% del estándar del Cosmere.[4] Aunque todavía está en rangos comunes.[16] Esto se debe, en parte, al pequeño tamaño del planeta; Roshar tiene una circunferencia de aproximadamente 35 580 km (22 110 millas), lo que da un radio de 5663 km, y se sitúa justo por debajo del 90% del tamaño estándar del Cosmere.[4][17] Esto da como resultado una masa planetaria de 3,296×1024 kilogramos y una densidad de 4,33 g/cm3.
 
+Roshar tiene 0° de inclinación axial.[18] Al no tenerla, el sol recorre el ecuador. Los rosharianos pueden geolocalizarse fácilmente y saber la hora por la trayectoria y la ubicación del sol.[19][20][21][22][23][24]
 
+Roshar no tiene tectónica de placas.[1][fn 1] Roshar produce un campo magnético suficiente a través de procesos internos desconocidos para protegerse de su sol, lo que permite que la vida lo habite.[30]
 
-3 Spren and Ecology. [[#Spren and Ecology]] 
+### Superficie
 
-3. [[#Spren]] 
+La mayor parte de la superficie de Roshar es agua. La hidrosfera está dividida en varios océanos, conocidos como el [[Océano sin Fin\|océano sin Fin]], el [[Océano de los Orígenes\|océano de los Orígenes]], el [[Océano de las Aguas Hirvientes\|océano de las Aguas Hirvientes]], las [[Profundidades Septentrionales]], y las [[Profundidades Meridionales]]. La hidrosfera también está dividida en mares, como el [[Mar de Aimia\|mar de Aimia]], el [[Mar Reshi\|mar Reshi]], y el [[Mar de Tarat\|mar de Tarat]].[31]
 
-3. [[#Ancient Spren]] 
+En un momento del pasado de Roshar no había grandes masas de tierra.[32] Como todo el sistema roshariano, el supercontinente roshariano fue diseñado por [[Adonalsium]]; se construyó siguiendo la forma de un conjunto de Julia,[33] ya que el continente fue moldeado por las matemáticas fundamentales y los patrones de la naturaleza y el universo.[8][12] El continente no está formado por procesos tectónicos,[1] ya que carece de placas tectónicas en su totalidad. En cambio, el continente está formado y moldeado por Adonalsium, y luego por la erosión del viento y las tormentas, así como los depósitos de crem.[14]
 
+El supercontinente roshariano es el único continente del planeta, aunque no necesariamente la única masa de tierra, si bien es probable que no haya otras masas de tierra dignas de mención, ya que [[Ishar]] no pudo encontrar las islas [[Uvara]] a pesar de tres mil años de búsqueda.[34][35]
 
-3. [[#Ecology]] 
+El continente principal se encuentra principalmente en el hemisferio sur, abarcando desde unos pocos grados al norte del ecuador hasta unos 55° al sur del mismo, y se extiende aproximadamente 120° de longitud.[31][36][37][38] Tiene una superficie de unos 4×107 kilómetros cuadrados.
 
-3. [[#Flora]] 
-3. [[#Fauna]] 
+### Órbita y rotación
 
+El período orbital de Roshar es de alrededor de 1,1 años estándar.[39][40][41][42][43][fn 2] Su semieje mayor se desconoce actualmente.
 
+El día solar de Roshar es de unas 20 horas rosharianas, y hay unos 500 días solares al año.[44] El final de un año roshariano está marcado por las dos primeras semanas del Llanto.[45]
 
+### Alma y tonos
 
-4 History. [[#History]] 
+Espiritualmente, se sabe que Roshar tiene una [[Redespíritu\|redespíritu]], a la que se [[Conexión\|conectan]] los muchos spren de Roshar.[46] El planeta también posee un alma.[47][48]
 
-4. [[#Pre-Desolation Roshar]] 
+Se afirma que Roshar tiene cuatro tonos naturales, que probablemente se remontan a la creación del planeta por Adonalsium.[49][12][50] Además de estos cuatro tonos del planeta, el planeta también está asociado con los tonos de [[Honor]], [[Cultivación]] y [[Odium]], que se Invistieron en él.[2][51][1] Esto probablemente cambió después del nacimiento de [[Represalia]] y el éxodo de Cultivación.[52][53]
 
-4. [[#Creation and Early Inhabitants]] 
-4. [[#Arrival of the Shards]] 
-4. [[#The Expulsion and Early Interactions]] 
+Los tonos, y el propio Roshar, parecen poseer algún tipo de capacidad de acción, ya que se afirma que «eligieron» a [[Ba-Ado-Mishram]].[54] Además, parece que «adoptan» a las Esquirlas que residen en el sistema.[1]
 
+### Dilatación del tiempo
 
-4. [[#The Heraldic Epochs]] 
+Tras la combinación de Honor y Odium en Represalia, el tiempo se dilata significativamente en el espacio que rodea a Roshar, tanto en el Reino Físico como en el Cognitivo. Este efecto es más fuerte en la [[Noche de las Penas]] y disminuye con el tiempo, hasta que Roshar se realinea con el flujo estándar del tiempo después de aproximadamente una década, durante la cual pasan entre setenta y ochenta años para el resto del Cosmere.[55] Esto tuvo un efecto inmenso en el comercio y la comunicación interplanetarios, debido a los riesgos que conlleva entrar en un área de dilatación temporal tan grande. Algunas partes, debido a esto, consideran inviable dicho comercio.[3][56]
 
-4. [[#The Desolations]] 
-4. [[#The Last Desolation]] 
+## Atmósfera
 
+El nivel de oxígeno en la atmósfera de Roshar es más alto que el de la mayoría de los otros planetas del Cosmere.[4][57] Este elevado nivel de oxígeno ha estado presente desde su creación y se mantiene gracias a la producción de oxígeno del océano.[57]
 
-4. [[#The Era of Solitude]] 
+### Clima
 
-4. [[#The False Desolation]] 
-4. [[#The Recreance]] 
-4. [[#The Scouring of Aimia]] 
-4. [[#Corruption of Shinovar]] 
-4. [[#The Hierocracy and the War of Loss]] 
-4. [[#Reunification of Alethkar]] 
-4. [[#Rediscovery of the Listeners]] 
+Con la excepción de [[Shinovar]] y algún [[Lait\|lait]] bien protegido, todo Roshar es frecuentemente asolado por [[Alta tormenta\|altas tormentas]], enormes huracanes que viajan de este a oeste. Estas tormentas llegan con frecuencia y, aunque no parecen seguir un patrón simple, los [[Predicetormentas\|predicetormentas]] son capaces de predecir con exactitud su calendario mediante complejas matemáticas.[58] Como resultado, Shinovar es el único lugar de Roshar que tiene tierra.[59] Una alta tormenta consiste en una nube cumulonimbus de gran altitud y dispersión, que roza la parte superior de la troposfera de Roshar; pueden ser tormentas parecidas a un derecho que traen lluvias torrenciales y fuertes vientos. Sin embargo, con la muerte del [[Padre Tormenta]] y la Ascensión de Represalia, la alta tormenta fue consumida por la tormenta eterna, que ahora cubre la mayor parte de Roshar, excluyendo [[Azir]] y Urithiru.[53][55]
 
-4. [[#Assassination of Gavilar Kholin]] 
+El único aspecto constante del clima roshariano es el [[Llanto]]. El Llanto se produce cada quinientos días y consiste en cuatro semanas de lluvias constantes sin crem. El día central de esas cuatro semanas se conoce como el Día Claro y alterna entre ser un día despejado en medio de la lluvia y ser una alta tormenta.[60] Normalmente hay menos altas tormentas en las semanas que preceden al Llanto.[61] Las estaciones que siguen al Llanto suelen tener tormentas más débiles, lo que las hace buenas para la agricultura.[62] Tras la llegada de la tormenta eterna y antes de la Noche de las Penas, los patrones meteorológicos se trastocaron y la lluvia normal se volvió más común.[63]
 
+Debido a su oblicuidad cero, Roshar no experimenta verdaderas estaciones, sino que éstas se definen simplemente por la temperatura actual, el clima y las tormentas, sin relación con la radiación solar.[18] Estas estaciones son relativamente aleatorias, y a menudo bastante cortas, durando normalmente solo unas pocas semanas.[61][64] Las predicetormentas pueden preverlas de forma aproximada. Las estaciones se definen principalmente por los cambios en las tormentas.[18] Al no estar causadas por la inclinación axial, pueden variar mucho incluso entre naciones relativamente cercanas en el mismo hemisferio.[65]
 
-4. [[#The Eighties War]] 
-4. [[#The War of Reckoning]] 
+Las regiones ecuatoriales de Roshar, en particular las islas Reshi, destacan por su intenso calor y humedad en comparación con el resto del planeta.[66][24][67]
 
+El extremo sur de Roshar se vuelve frío, helado cerca de los polos.[68]
 
-4. [[#Lead Up to the True Desolation]] 
+#### Noche de las Penas y la Verdadera Desolación
 
-4. [[#Battle of Thaylen Field]] 
-4. [[#Expedition to Aimia]] 
-4. [[#Singer Occupation of Urithiru]] 
-4. [[#Expedition to Emul and Ascension of Taravangian]] 
-4. [[#Contest of Champions]] 
-4. [[#Second Battle of Narak]] 
-4. [[#Battle of Azimir]] 
+Tras el nacimiento de Represalia el Palahanah 1175, la nueva Esquirla puso fin por completo a las altas tormentas y la tormenta eterna se extendió hasta cubrir todo Roshar con su actividad incesante. Esto provocó lluvias y relámpagos constantes, y Roshar quedó sumido en una noche eterna. Este cambio devastador en el clima afectó profundamente a las civilizaciones locales y probablemente afectó al ecosistema local que dependía de las altas tormentas. Estos cambios ambientales se clasifican como la Noche de las Penas.[3] Mientras Roshar estaba cubierta por la tormenta eterna, Azir y Urithiru, según los acuerdos alcanzados entre Dalinar y Odium, quedaron libres de la tormenta.[3]
 
-4. [[#The Defection of Greater Makabakam and Thaylenah]] 
+No está claro si la Verdadera Desolación sigue en curso en la era espacial de Roshar, o si cesó en algún momento antes de tales acontecimientos.
 
+## Spren y Ecología
 
-4. [[#The Cleansing of Shinovar]] 
-
-
-4. [[#True Desolation]] 
-4. [[#Space Age]] 
-
-
-5 Culture and Society. [[#Culture and Society]] 
-
-5. [[#Nations]] 
-5. [[#Calendar]] 
-5. [[#Currency]] 
-5. [[#Food and Drink]] 
-
-5. [[#Wines]] 
-5. [[#Other Beverages]] 
-5. [[#Drinking Culture]] 
-
-
-5. [[#Languages]] 
-
-5. [[#Writing]] 
-
-
-5. [[#Singer Society]] 
-5. [[#Spren Society]] 
-5. [[#Secret Organizations]] 
-5. [[#Prejudices]] 
-
-
-6 Planetary System. [[#Planetary System]] 
-
-6. [[#Moons]] 
-6. [[#Stars and Constellations]] 
-6. [[#Other Planets]] 
-
-
-7 Trivia. [[#Trivia]] 
-8 Notes. [[#Notes]] 
-
-
-## Planetary Characteristics
->“*Here in this world [[Honor\|I]] found perfection, a relic of the [[Adonalsium\|being I had slain for his own good]]. Roshar had been grown entirely from equations, as a grand testament to the divine nature of mathematics—a celebration of the intimate relationship between song, numbers, and art... [[Spren\|They]] weren’t replacing Adonalsium’s work, but expanding upon it. Continuing the equations. Nature could be equations. Nature was equations. So were oaths.*”
-\-Honor on Roshar[8][12]
-
-Roshar was built by Adonalsium following the fundamental mathematics and equations of nature and the universe. This granted it a preternatural orderliness.
-There are no oil deposits from mass extinction events on Roshar.
-The rainwater in highstorms is laced with a sort of slurry called [[Crem\|crem]]. When crem dries, it hardens into rock. Since the highstorms always sweep from east to west, crem builds up on the eastern side of anything that stays still and isn't regularly cleaned. Over time, the continent is very slowly shifting across the planet as the highstorms cause erosion of the western portion and a build-up on the eastern portion. This rainwater is full of nutrients, and plants given it fare better than those given water from other sources, such as lake or river water. Various cremlings search out and eat plants as they lap up the stormwater.
-
-### Physical and Orbital Characteristics
-  Map of Roshar
-Gravitational acceleration on Roshar is notably lower than usual, at 6.86 m/s (70% of the cosmere standard), though it is still within common ranges. This is due, in part, to the planet's small size; Roshar has a circumference of approximately 22110 miles (35580 km), giving a radius of 3519 miles (5663 km), and comes in just under 90% of the cosmere standard size. These yield a planetary mass of 3.296×10 kilograms, and an average density of 4.33 g/cm.
-Roshar has 0° of axial tilt. As a result, the planet does not have a seasonal cycle. This also allows Rosharans to easily tell their location and time by the path and location of the sun.
-The orbital period of Roshar is 1.1 standard years.
-A day on Roshar is 20 Rosharan hours and there are 500 days in a year. The end of a Rosharan year is marked by the first two weeks of the Weeping.
-Roshar does not have plate tectonics, though it does have earthquakes and a magnetic field.
-
-### Surface
-Most of Roshar's surface is water. The hydrosphere is separated into several oceans, known as the [[Endless Ocean\|Endless Ocean]], the [[Ocean of Origins\|Ocean of Origins]], the [[Steamwater Ocean\|Steamwater Ocean]], the [[Northern Depths\|Northern Depths]], and the [[Southern Depths\|Southern Depths]]. The hydrosphere is also divided into seas, such as the [[Aimian Sea\|Aimian Sea]], the [[Reshi Sea\|Reshi Sea]], and the [[Tarat Sea\|Tarat Sea]].
-At one point in Roshar's past there were no large landmasses. Like all of the Rosharan system, the Rosharan supercontinent was designed by [[Adonalsium\|Adonalsium]]; it was constructed following the shape of a Julia set, for the continent was shaped by the fundamental mathematics and patterns of nature and the universe. The continent is not formed by tectonic processes, as it lacks plate tectonics in their entirety. The continent is instead formed and shaped by Adonalsium, and then by wind and storm erosion, and crem deposition.
-The Rosharan supercontinent is the only continent on the planet, though not necessarily the only landmass, though it is probable that there are no other noteworthy landmasses as [[Ishar\|Ishar]] could not find the [[Uvara\|Uvara]] islands despite three thousand years of searching.
-The main continent lies primarily in the southern hemisphere, spanning from just a few degrees north of the equator to about 55° south of the equator, and extends approximately 120° longitude. It covers roughly 4×10 square kilometers.
-
-### Soul and Tones
-Spiritually, Roshar is known to have a [[Spiritweb\|Spiritweb]], to which the many spren of Roshar [[Connection\|Connect]]. The planet also possesses a soul.
-Roshar is stated to have four natural tones, likely reaching back to the planet's creation by Adonalsium. On top of these four tones of the planet, the planet is also associated with the tones of [[Honor\|Honor]], [[Cultivation\|Cultivation]], and [[Odium\|Odium]], who Invested themselves within it. This likely changed after the birth of [[Retribution\|Retribution]] and the exodus of Cultivation.
-The tones, and Roshar itself, appear to possess some form of agency, for they were stated to have "chosen" [[Ba-Ado-Mishram\|Ba-Ado-Mishram]]. Furthermore, it has been stated to "adopt" Shards who reside within the system.
-
-### Time Dilation
-Following the combination of Honor and Odium into Retribution, time becomes significantly dilated in the space around Roshar in both the Physical and Cognitive Realms. This effect is strongest on the [[Night of Sorrows\|Night of Sorrows]] and diminishes in strength over time, until Roshar realigns with the standard flow of time after about a decade, during which approximately seventy to eighty years pass for the rest of the cosmere. This had a immense effect on interplanetary trade and communication, due to risks involved with entering an area of such heavy temporal dilation. Some parties, due to this, consider such trade infeasible.
-
-## Atmosphere
-The level of oxygen in the atmosphere of Roshar is higher than that of most other planets in the cosmere. This heightened level of oxygen has been present since its creation and is maintained by the production of oxygen from the ocean.
-
-### Climate
-With the exception of [[Shinovar\|Shinovar]] and the occasional well-sheltered [[Lait\|lait]], all of Roshar is frequently ravaged by powerful [[Highstorm\|highstorms]], massive hurricanes travelling from east to west. These storms come frequently and, though they do not appear to follow a simple pattern, [[Stormwarden\|stormwardens]] are able to accurately predict their schedule through complex mathematics. As a result, Shinovar is the only place on Roshar that has soil. A highstorm consists of a high altitude, wide-spread , scraping the top of Roshar's troposphere; they can be -like storms bringing heavy rain and strong winds. Though with the death of the [[Stormfather\|Stormfather]] and the Ascension of Retribution the highstorm was consumed by the Everstorm, which now covers the majority of Roshar, excluding [[Azir\|Azir]] and Urithiru.
-The one consistent aspect of the Rosharan climate is the [[Weeping\|Weeping]]. The Weeping occurs every five hundred days and consists of four weeks of steady crem-free rain. The middle day of those four weeks is known as the Lightday and alternates between being one clear day in the midst of the rain and being a highstorm. There are typically fewer highstorms in the weeks leading up to the Weeping. The seasons following the weeping typically have weaker storms, making them good for farming. Following the appearance of the Everstorm and before the Night of Sorrows, weather patterns become odder and regular rainfall became far more common.
-Due to having zero obliquity, Roshar does not experience true seasons, with them instead simply being defined by current temperature, climate, and storms, unrelated to irradiance. These seasons are relatively random, and are often quite short, usually lasting only a few weeks. They can be roughly predicted by stormwardens. Seasons are primarily defined by changes in the storms. Due to not being caused by axial tilt, they can vary greatly even between relatively nearby nations on the same hemisphere.
-The equatorial regions of Roshar, particularly the Reshi Isles, are notable for their intense heat and humidity compared with the rest of the planet.
-The far south of Roshar gets cold, freezing near the poles.
-
-#### Night of Sorrows and the True Desolation
-Following the birth of Retribution on Palahanah 1175, the Highstorm was completely ceased by the new Shard and the Everstorm was spread to cover all of Roshar and continue unabating. This led to constant rainfall and lightning, and Roshar being left in an eternal night-like state. This devastating change in the climate deeply impacted local civilizations, and likely impacted the local ecosystem which had a reliance upon the Highstorm. These environmental changes are classified as the Night of Sorrows. Whilst Roshar was covered by the Everstorm, Azir and Urithiru, as per the agreements made between Dalinar and Odium, were left free of the storm.
-It is unclear if the True Desolation is still ongoing as of Roshar's space age, or if it ceased sometime before such developments.
-
-## Spren and Ecology
 ### Spren
-  An <<Honorspren\|honorspren>> in the Physical Realm.
-For more information about spren, see [[Spren\|Spren]].
-Among many factors that make Roshar unique among other [[Cosmere\|cosmere]] worlds is the overabundance of [[Spren\|spren]]. Spren are small pieces of [[Investiture\|Investiture]] that have acquired sentience - and, in some cases, sapience - through the influence of Roshar's living creatures. They are a mix of different [[Shard\|Shardic]] Investiture, mainly [[Honor\|Honor]] and [[Cultivation\|Cultivation]], and exist mostly in the [[Cognitive Realm\|Cognitive Realm]]. However, they can and will often become partially visible in the [[Physical Realm\|Physical Realm]], and some transition there entirely.
-Three main groups of spren can be recognized. The nature spren correspond to various natural phenomena, such as [[/wiki/Spren#Windspren]] or [[/wiki/Spren#Flamespren]], which appear in the presence of wind and fire respectively. Emotion spren are attracted to emotions, such as [[/wiki/Spren#Fearspren]] appearing when one is afraid or [[/wiki/Spren#Gloryspren]] for people who feel intense pride. However, a natural phenomenon or an emotion will not necessarily summon a spren, as they may not be present in the physical place's Cognitive equivalent. All of or a majority of these spren were made by Adonalsium. 
-The third group of spren are so-called true spren. Those spren are all sentient, and have an organized society in the Cognitive Realm. They transition to the Physical Realm only when searching for a prospective [[Knight Radiant\|Knight Radiant]] to bond, as the shift robs them of most of their higher functions, which they reclaim through forming a [[Nahel bond\|Nahel bond]]. The Radiant spren seem to represent higher concepts, such as honor for the [[Honorspren\|honorspren]] or truth and lies for [[Cryptic\|Cryptics]]. All ten varieties of true spren were made by Honor and Cultivation, seven being a mix, [[Cultivationspren\|one being of Cultivation]], and [[Honorspren\|one of Honor]]. The tenth were made to not be as human and these include the Stormfather, Nightwatcher, and Sibling.
-In addition to those, there is a number of unique spren who are far more powerful than others. Among those is the [[Nightwatcher\|Nightwatcher]], who can grant boons and curses; the [[Stormfather\|Stormfather]], who controls the [[Highstorm\|highstorms]]; the [[Sibling\|Sibling]], who controls the tower-city of [[Urithiru\|Urithiru]]; and [[Cusicesh\|Cusicesh]], who announces the beginning of the next step of the Long Trail to the Iriali and opens a perpendicularity for them.
 
-#### Ancient Spren
->“*There were echoes, of [[Adonalsium\| my predecessor]]. Little bits of him left behind. Three powerful incarnations who had his voice, and many smaller ones representing aspects of nature and personality....Shadows of divinity with instructions to protect, to shroud, to nurture. One sang to me, in particular, and that invigorated me, though I did not know why the Wind was chosen to protect. Wind, invisible Wind, so flighty and immaterial.*”
-\-Honor's Memories[8]
+![[attachments/250px-Syl_caravan.jpg|Una <<Honorspren\|honorspren>> en el Reino Físico.]] 
 
-Early in Roshar's history there were three major spren, the [[Stone\|Stone]], the [[Wind\|Wind]], and the [[Night\|Night]]. These spren predate the Shattering, and are considered to be echoes of Adonalsium, and to possess its voice. Before the arrival of [[Odium\|Odium]], the Wind and Stone were worshipped by the Singers. The Night, however, was feared and scorned. Due to this, it eventually abandoned Roshar, but Cultivation made the [[Nightwatcher\|Nightwatcher]] with some of its remaining essence. Furthermore, the [[Sibling\|Sibling]] was made using the essence of the [[Stone\|Stone]], and the [[Stormfather\|Stormfather]] from the essence of the [[Wind\|Wind]].
-Before the creation of the three Bondsmith spren known during the Era of Solitude, [[Bondsmith\|Bondsmiths]] bonded to these three spren.
-Eventually, these primeval spren went silent, with the Night entirely leaving the planet. This silence lasted for thousands of years, until the Wind and Stone began to move and communicate once more in the days leading up to the [[Contest of champions\|Contest of champions]] and the [[Night of Sorrows\|Night of Sorrows]].
+Uno de los muchos factores que hacen que Roshar sea único entre los demás mundos del [[Cosmere]] es la sobreabundancia de [[Spren\|spren]]. Los spren son pequeñas piezas de [[Investidura]] que han adquirido sensibilidad (y, en algunos casos, sapiencia) a través de la influencia de las criaturas vivas de Roshar.[69] Son una mezcla de Investiduras de varias [[Esquirla\|Esquirlas]], principalmente de [[Honor]] y [[Cultivación]], y existen sobre todo en el [[Reino Cognitivo]].[70][71] Sin embargo, pueden y suelen hacerse parcialmente visibles en el [[Reino Físico]], pasando algunos a este por completo.
 
-### Ecology
-For a list of Rosharan flora and fauna, see :Category:Rosharan lifeforms.
-The shape and form of Rosharan ecology is influenced by four major factors: low gravity, high oxygen content, highstorms, and spren. The high oxygen content and the low gravity permit the existence of megafauna comparable only to the largest [[Sandling\|sandlings]] on [[Taldain\|Taldain]], while several species of animals are capable of forming spren bonds, further augmenting their capabilities. However, the most visually notable feature of Rosharan ecology is the way vast majority of them adapted to highstorms. Multiple species of both flora and fauna have developed shells to protect themselves from extreme weather, withdrawing into them whenever any danger approaches.
-Several species are noted as having body parts made of stone, such as the bark of [[Dalewillow\|dalewillow]] or hooves of [[Ryshadium\|Ryshadiums]]. As stone doesn't grow naturally, three possibilities must be considered:
+Se pueden reconocer tres grupos principales de spren. Los spren de la naturaleza corresponden a diversos fenómenos naturales, como los [[Spren\|vientospren]] o los [[Spren\|llamaspren]], que aparecen en presencia del viento y del fuego, respectivamente. Los spren de emoción son atraídos por las emociones, como los [[Spren\|miedospren]] que aparecen cuando uno tiene miedo o los [[Spren\|glorispren]] para las personas que sienten un intenso orgullo.[71] Sin embargo, un fenómeno natural o una emoción no convocarán necesariamente a un spren, ya que pueden no estar presentes en el equivalente cognitivo del lugar físico. Todos o la mayoría de estos spren fueron hechos por Adonalsium.
 
-The substance is actually stone, somehow either grown or gathered by the creatures,
-The substance is organic, but highly similar in appearance and texture to stone,
-The substance is hardened crem, deliberately cultivated by those creatures.
+El tercer grupo de spren abarca a los llamados spren verdaderos. Todos estos spren son conscientes y tienen una sociedad organizada en el Reino Cognitivo.[71] Sólo pasan al Reino Físico cuando buscan un posible [[Caballero Radiante]] con el que vincularse, ya que el cambio les priva de la mayoría de sus funciones superiores, que recuperan al formar un [[Vínculo Nahel\|vínculo Nahel]].[62] Los spren Radiantes parecen representar conceptos superiores, como el honor para los [[Honorspren\|honorspren]] o la verdad y la mentira para los [[Críptico\|crípticos]]. Las diez variedades de spren verdaderos fueron creadas por Honor y Cultivación, siete de ellas son una mezcla, [[Cultivacispren\|una es de Cultivación]], y [[Honorspren\|una de Honor]]. La décima se creó para que no fuera tan humana e incluye al Padre Tormenta, la Vigilante Nocturna y el Hermano.[12]
+
+Además de éstos, hay una serie de spren únicos que son mucho más poderosos que otros. Entre ellos se encuentra la [[Vigilante Nocturna]], que puede conceder bendiciones y maldiciones; el [[Padre Tormenta]], que controla las [[Alta tormenta\|altas tormentas]]; el [[Hermano]], que controla la ciudad-torre de [[Urithiru]]; y [[Cusicesh]], que anuncia el comienzo del siguiente paso del Largo Sendero a los iriali y les abre una perpendicularidad.[72]
+
+#### Spren antiguos
+
+>“*Quedaban ecos, por supuesto, de [[Adonalsium\|mi antecesor]]. Pedacitos de él dejados atrás. Tres poderosas encarnaciones que tenían su voz, y muchas otras más pequeñas que representaban aspectos de la naturaleza y la personalidad...Sombras de divinidad con instrucciones de proteger, de amortajar, de nutrir. Una en particular me cantó, y eso me vigorizó, aunque no sabía por qué se había elegido al niento para proteger. Al viento, la invisible Viento, tan voluble e incorpórea.*”
+>\- Recuerdos de Honor[8]
+
+Al principio de la historia de Roshar había tres spren principales, [[Piedra]], [[Viento]] y [[Noche]].[73][74][8] Estos spren son anteriores a la Fragmentación, y se considera que son ecos de Adonalsium y que poseen su voz.[8] Antes de la llegada de [[Odium]], los cantores adoraban al Viento y la Piedra.[75][76] Sin embargo, la Noche era temida y despreciada. Debido a esto, con el tiempo abandonó Roshar, pero Cultivación creó a la [[Vigilante Nocturna]] con parte de su esencia restante.[63] Además, el [[Hermano]] se creó con la esencia de [[Piedra]], y el [[Padre Tormenta]] con la esencia de [[Viento]].[63]
+
+Antes de la creación de los tres spren de los Forjadores de Vínculos conocidos durante la Era de la Soledad, los [[Forjadores de Vínculos]] se vincularon a estos tres spren.[63]
+
+Con el tiempo, estos spren primigenios se quedaron en silencio, y la Noche abandonó por completo el planeta. Este silencio duró miles de años, hasta que Viento y Piedra comenzaron a moverse y comunicarse una vez más en los días previos al [[Duelo de campeones\|duelo de campeones]] y la [[Noche de las Penas]].[77][63]
+
+### Ecología
+
+La forma de la ecología de este planeta está influida por cuatro factores principales: baja gravedad, alto contenido de oxígeno, altas tormentas y spren. La abundancia de oxígeno y la baja gravedad permiten la existencia de una megafauna sólo comparable a la de los [[Cavadizo\|cavadizos]] más grandes de [[Taldain]], mientras que varias especies de animales son capaces de formar vínculos con spren, lo que aumenta aún más sus capacidades.[78] Sin embargo, la característica más notable a nivel visual de la ecología roshariana es la forma en que la gran mayoría de ellos se ha adaptado a las altas tormentas. Múltiples especies, tanto de flora como de fauna, han desarrollado caparazones para protegerse del clima extremo, replegándose en ellos cada vez que se acerca algún peligro.
+
+Se ha observado que varias especies tienen partes del cuerpo hechas de piedra, como la corteza del [[Daliasauce\|daliasauce]] o las pezuñas de los [[Ryshadio\|ryshadios]].[79] Como la piedra no crece de forma natural, hay que considerar tres posibilidades:
+
+- La sustancia es en realidad piedra, de alguna manera cultivada o recogida por las criaturas.
+
+- La sustancia es orgánica, pero muy similar en apariencia a la piedra.
+
+- La sustancia es crem endurecido, cultivado deliberadamente por esas criaturas.
+
 #### Flora
-Rosharan flora had to adapt to several conditions not found on other worlds, such as the severe weather and scarcity of soil. Due to this, they have developed various idiosyncratic traits and properties indicative of Rosharan flora, such as the use of hardened crem for protection, or the ability to move out of the intense winds of highstorm. Flora in eastern Roshar is most prominent in well-protected laits, which provide defence from the strong winds and rains. 
 
-  In highstorm-heavy regions, laits like this are the oases of plant life.
-The largest family of plants on Roshar are the [[Rockbud\|rockbuds]]. They are characterized by having a thick outer shell from which they take their name, and tendrils, which retract into the shell upon detecting danger. The Rosharan grass, which acts in this way, is likely another subspecies of rockbud, albeit close enough in appearance to Shin grass to retain the name. Similar mechanism has been developed by [[Vinebud\|vinebuds]], which grow from a sturdy, yet elastic stem and, rather than spreading their tendrils along the ground, waft them in the air, akin to anemones. [[Rocklily\|Rocklily]] leaves are an essential component of the diet of chull larvae.
-Further to the east, where the highstorms are the strongest, even such measures are not enough. There, plants grow mostly in sheltered areas, such as the [[Shattered Plains\|chasms]] and [[Lait\|laits]], while remaining sparse in the open air. More fragile flora, such as vines and weeds, grow and flourish in such terrain, though some, like [[Knobweed\|knobweed]], seem to prefer flatlands, utilizing highstorms deliberately to spread.
-Contrarily, in the west where highstorms are weakened by the mountain ranges, plants are much less sensitive to stimulation and retract their leaves more slowly.
-Roshar does have larger flora. Some trees, including the aforementioned [[Dalewillow\|dalewillow]], have trunks made of stone while others, such as the [[Jella\|jella]], augment their wooden bark by accumulating crem. Like rockbuds, they withdraw their fronds into the trunks when sensing danger. There are also species such as [[Makam\|makam]] and [[Cobwood\|cobwood]], which appear to be sturdy enough to sustain highstorms without added protection.
-Rosharan grass is known to move away from disruptions or vibrations, often fully retracting to protect itself. It is type of shallowly burrowed seed pod that has enough room to hold moisture and contain the coiled up leaf. They at most grow to around three feet tall. Seeds emerge from the leaf tip to either be consumed and redeposited as faeces, or carried and redesposited by the wind. Some reeds produce flowers that entice cremlings, who then feast on the flower petals. During their feasting, these cremlings rub themselves with spores, which are released elsewhere and grow into the next generation of reeds. Due to the hardness of crem, most Rosharan plants have roots that grow into cracks in the ground.
+La flora de Roshar tuvo que adaptarse a varias condiciones que no se dan en otros mundos, como el clima severo y la escasez de tierra. Debido a esto, han desarrollado varios rasgos y propiedades característicos de la flora roshariana, como el uso de crem endurecido para protegerse o la capacidad de alejarse de los intensos vientos de las altas tormentas. La flora del este de Roshar es más prominente en los laits, que están bien protegidos y ofrecen defensa contra los fuertes vientos y las lluvias.
 
+![[attachments/250px-Lait-Esp.png|En regiones con fuertes altas tormentas, los laits como este son los oasis de la vida vegetal.]] 
+La familia de plantas más grande de Roshar son los [[Rocabrote\|rocabrotes]]. Se caracterizan por tener un grueso caparazón exterior, del que toman su nombre, y unos zarcillos que se repliegan en el caparazón al detectar un peligro. La hierba roshariana, que actúa de este modo, es probablemente otra subespecie de rocabrote, aunque lo suficientemente parecida a la hierba de Shinovar como para conservar el nombre. Un mecanismo similar ha sido desarrollado por la [[Lianabrote\|lianabrote]], que crece a partir de un tallo robusto pero elástico y que, en lugar de extender sus zarcillos por el suelo, los agita en el aire, de forma parecida a las anémonas.[80] Las hojas de [[Rocalirio\|rocalirio]] son un componente esencial en la dieta de las larvas de chull.[81]
 
-Some species of native Rosharan flora are edible for humans. This includes a number of fruits as well as a rice-like plant called [[Tallew\|tallew]], and [[Lavis\|lavis]], a type of rockbud that produces grain. Tallew, lavis, and longroot appear to be the major ingredients of Rosharan diet, with massive farmlands devoted to them throughout the continent. In the West, the same niche appears to be filled by [[Clema\|clema]].
-Additionally, there exist a number of plants with known healing properties. This includes antiseptics, such as the sap of [[Knobweed\|knobweed]] and [[Fourleaf\|fourleaf]], as well as [[Lister's oil\|lister's oil]]; treatments for specific diseases, such as [[Bitterleaf\|bitterleaf]] for epilepsy and [[Bloodivy\|bloodivy]] for the [[Grindings\|grindings]]; anesthetics like [[Winterwort\|winterwort]] and [[Firemoss\|firemoss]]; and other, more specific medicines, such as [[Denocax salve\|denocax]], which encourages skin healing.
-By contrast, several species of plant are noted to have detrimental effect on humans. Firemoss is known to be highly addictive, and [[Blackbane\|blackbane's]] leaves, once dried, are extremely poisonous. Eating shells of rockbuds is similarly known to be unhealthy, although the [[Unkalaki\|Unkalaki]] are capable of eating them without problems, likely thanks to their [[Singer\|singer]] ancestry. While not all plants are edible, some, like [[Breachtree\|breachtree]] and [[Narbin\|narbin]], are grown to make fabrics.
+Más al este, donde las altas tormentas son más fuertes, ni siquiera estas medidas son suficientes. Allí, las plantas crecen sobre todo en zonas resguardadas, como los [[Llanuras Quebradas\|abismos]] y los [[Lait\|laits]], mientras que resultan escasas al aire libre.[82] La flora más frágil, como las enredaderas y las hierbas, crece y florece en estos terrenos, aunque algunas, como el [[Matopomo\|matopomo]], parecen preferir las tierras llanas, utilizando las altas tormentas deliberadamente para extenderse.
 
-  A Chasmfiend, with gleaming <<Mandra\|mandras>> surrounding it. They allow the greatshell to exist despite its enormous size.
+Por el contrario, en el oeste, donde las altas tormentas están debilitadas por las cordilleras, las plantas son mucho menos sensibles a los estímulos y retraen sus hojas más lentamente.
+
+Roshar también tiene flora más grande. Algunos árboles, como el ya mencionado [[Daliasauce\|daliasauce]], tienen troncos de piedra, mientras que otros, como el [[Jella\|jella]], aumentan su corteza de madera acumulando crem. Al igual que los rocabrotes, retiran sus hojas hacia el interior de los troncos cuando perciben algún peligro. También hay especies como el [[Makam\|makam]] y el [[Maderazorca\|maderazorca]], que parecen ser lo suficientemente resistentes como para soportar altas tormentas sin protección añadida.[83][84]
+
+La hierba roshariana es conocida por alejarse de perturbaciones o vibraciones, a menudo replegándose completamente para protegerse.[85][86] Es un tipo de vaina de semilla excavada poco profunda que tiene espacio suficiente para retener la humedad y contener la hoja enrollada. Como mucho alcanzan un metro de altura. Las semillas emergen del extremo de la hoja para ser consumidas y redepositadas como heces, o transportadas y redepositadas por el viento.[86] Algunos juncos producen flores que atraen a los cremlinos, que se dan un festín con los pétalos. Durante su festín, estos cremlinos se frotan con esporas, que se liberan en otro lugar y se convierten en la siguiente generación de juncos.[87] Debido a la dureza del crem, la mayoría de las plantas rosharianas tienen raíces que crecen en las grietas del suelo.[88]
+
+Usos humanos
+
+Algunas especies de la flora roshariana autóctona son comestibles para el ser humano. Entre ellas se encuentran varias frutas, así como una planta parecida al arroz llamada [[Taliú\|taliú]], y [[Lavis\|lavis]], un tipo de rocabrote que produce grano. El taliú, la lavis y el largorraíz parecen ser los principales ingredientes de la dieta roshariana, con enormes tierras de cultivo dedicadas a ellos en todo el continente.[62] En el oeste, el mismo lugar parece estar ocupado por el [[Clem\|clem]].[89]
+
+Además, existen varias plantas con propiedades curativas conocidas. Entre ellas se encuentran los antisépticos, como la savia de [[Matopomo\|matopomo]] y la [[Hoja de trébol\|hoja de trébol]], así como el [[Aceite de lister\|aceite de lister]]; tratamientos para enfermedades específicas, como [[Hojamarga\|hojamarga]] para la epilepsia y [[Hiedra de sangre\|hiedra de sangre]] para la [[Molienda\|molienda]]; anestésicos como la [[Hierba de invierno\|hierba de invierno]] y el [[Musgoardiente\|musgoardiente]]; y otros medicamentos más específicos, como el [[Savia de denocax\|denocax]], que favorece la curación de la piel.[90][91][92][85][10][93]
+
+En cambio, hay varias especies de plantas que tienen efectos perjudiciales para el ser humano. Se sabe que el musgoardiente es altamente adictivo, y que las hojas de [[Ruinaoscura\|ruinaoscura]], una vez secas, son extremadamente venenosas. También se sabe que comer caparazones de rocabrote no es saludable, aunque los [[Unkalaki]] son capaces de comerlos sin problemas, probablemente gracias a su ascendencia [[Cantor\|cantora]].[94] Aunque no todas las plantas son comestibles, algunas, como el [[Brechárbol\|brechárbol]] y el [[Narbin\|narbin]], se cultivan para hacer tejidos.[61][95]
+
+![[attachments/250px-Abismoide.png|Un abismoide rodeado de resplandecientes <<Mandra\|mandras>>. Estos permiten que el grancaparazón exista a pesar de su enorme tamaño.]] 
+
 #### Fauna
-Roshar contains a wide variety of fauna, most of which appears to be shelled. While most creatures are native to the world, some have been introduced into Roshar during human exodus from [[Ashyn\|Ashyn]], among them mammals and birds.
-Like Rosharan flora, the animals of Roshar have also adapted to their environment, such as the lower-than-standard gravity and higher-than-standard oxygen levels. Following from this, most Rosharan fauna is known to breathe oxygen. The harsh environment and weather placed various pressures upon Rosharaun fauna. Several species, including the largest, grow massive shells which can protect them from highstorms. Others hide in dens or, in case of small [[Sarpenthyn\|sarpenthyn]], ooze between the cracks in the rock.
 
+Roshar contiene una gran variedad de fauna, la mayor parte de la cual parece tener caparazón. Aunque la mayoría de las criaturas son nativas del mundo, algunas han sido introducidas en Roshar durante el éxodo humano desde [[Ashyn]], entre ellas mamíferos y aves.[96]
 
-Multiple native species, as well as at least one imported animal, have formed symbiotic relationships with [[Spren\|spren]]. This appears to be faciliated by gemhearts, crystals that grow naturally within the bodies of those creatures. 
+Al igual que la flora roshariana, los animales de Roshar también se han adaptado a su inusual  medio ambiente, como la gravedad inferior a la estándar y los niveles de oxígeno superiores a la norma.[6] A raíz de esto, se sabe que la mayoría de la fauna roshariana tiene respiración de oxígeno. El duro entorno y el clima ejercieron diversas presiones sobre la fauna roshariana. Varias especies, incluidas las más grandes, desarrollan enormes caparazones que les protegen de las altas tormentas. Otros se esconden en guaridas o, en el caso de los pequeños [[Sarpenthyn\|sarpenthyn]], rezuman entre las grietas de la roca.[97]
 
-Larger animals on Roshar utilize bonds with [[Mandra\|mandras]], or luckspren, to decrease the pull of gravity on them, allowing creatures such as [[Chasmfiend\|chasmfiends]] to exist without collapsing upon themselves. In the case of [[Skyeel\|skyeels]], the same bond, coupled with smaller size, permits them to fly.
-The native sentient species, the [[Singer\|Singers]], bond with a variety of spren to attain a number of forms, which alter their mental state, biological functions and appearance. While bonded, the spren remain within the gemheart.
-[[Ryshadium\|Ryshadium]] bond with what appears to be musicspren, attaining higher intelligence and physical strength. It is, however, unclear so far whether or not they have gemhearts.
-The fish in the [[Purelake\|Purelake]] gain various medicinal benefits through spren bonds.
+Simbiosis con spren
 
-Mammals dwell mostly in Shinovar, though a few species have been successfully exported east. Those include horses, which are widely used as far east as Alethkar, and hogs, which are the primary source of non-Soulcast meat. While most mammals are domesticated, hogs, as well as minks and rats, can be found in the wild. Several species of birds are known to exist, although they are all known as "chickens" among Eastern Rosharans. This includes actual chickens as well as more colorful birds, such as parrots. In contrast to mammals, they do not seem to do well in the wild, as all examples observed so far are domesticated. Amphibians, such as the [[Lurg\|lurg]] can also be found, as well as wide variety of fish, including both fresh- and seawater ones. Cephalopods also exist, albeit with unusual properties -- [[Zatalef\|zatalef]], for example, is described as bat-like, implying the ability to fly. Another category is [[Sarpenthyn\|sarpenthyn]], which appear to be similar to both mollusks and cephalopods, albeit without shells and with smaller number of arms.
+Varias especies autóctonas, así como al menos un animal importado, han establecido relaciones simbióticas con los [[Spren\|spren]]. Esto parece ser facilitado por las gemas corazón, cristales que crecen naturalmente dentro de los cuerpos de esas criaturas.
 
+- Los animales más grandes de Roshar utilizan vínculos con [[Mandra\|mandras]], o suertespren, para disminuir la atracción de la gravedad sobre ellos, lo que permite a criaturas como los [[Abismoide\|abismoides]] existir sin derrumbarse sobre sí mismos. En el caso de las [[Anguila aérea\|anguilas aéreas]], el mismo vínculo, unido a su menor tamaño, les permite volar.
 
-The largest known group of animals on Roshar are crustaceans. Those can be of various sizes, from finger-long to four-stories-high. They are all noted as having violet blood and multiple stages of life, with the initial stage being called a larva and the process of switching between stages called pupation. The creation of shells is aided by the presence of crem in the rain, which the creatures can process into minerals.
-One of the largest crustacean family are [[Cremling\|cremlings]], a group of tiny, multi-legged scavengers preying mostly on deceased animals, although they will also feed on uncovered plants after highstorms. Cremlings come in variety of colors, with different features, numbers of legs, and behaviours. While most are individuals, some are part of the [[Sleepless\|Sleepless]] swarms, and as such share a sentient hivemind. The [[Sleepless\|Sleepless]] cremlings are bred for particular purposes, such as imitating human body parts.
+- Los [[Cantor\|cantores]], la especie consciente nativa, se vinculan con una variedad de spren para alcanzar una serie de formas que alteran su estado mental, sus funciones biológicas y su apariencia. Mientras están vinculados, los spren permanecen dentro de la gema corazón.
 
-  A Santhid. Roshar's greatest creatures are far larger than humans.
-Other than the cremlings, Roshar also features a number of larger crustaceans that are nonetheless smaller than humans. This group includes predatory species, such as the [[Axehound\|axehound]], herbivores like [[Axehind\|axehind]], and near-cremling sized creatures like [[Legger\|leggers]] and [[Larkin\|larkin]], as well as species like crabs. The larkin in particular are unusual for their flight, as well as the ability to pull Stormlight out of other creatures and absorb it.
-The largest family of animals on Roshar are known as [[Greatshell\|greatshells]], which exist both on land and in the seas. All greatshells possess gemhearts and utilize them to attract [[Mandra\|mandras]] to decrease their own weight. The land greatshells include domesticated herbivores known as [[Chull\|chulls]] and two large predatory species, the [[Chasmfiend\|chasmfiend]] and the extinct [[Lanceryn\|lanceryn]]. The marine greatshells include the [[Yu-nerig\|yu-nerig]], which comes on land to pupate and is known to feed on humans, and the [[Tai-na\|Tai-na]], the largest animals known to inhabit the cosmere. Their legs are said to be sixty feet long, while the body itself stretches hundreds of feet tall. The back of Tai-na, which sticks out above water, is an ecosystem of its own, inhabited by multiple species of plants and animals, as well as humans.
-The [[Santhid\|santhid]], a massive marine species with large shell and a number of tendrils, might be considered a greatshell, and houses its own ecosystem, much like the Tai-na; however, as they were considered half-mythical until very recently, it's impossible to state so with any certainty.
+- Los [[Ryshadio\|ryshadios]] se unen a lo que parecen ser musispren, alcanzando una mayor inteligencia y fuerza física. Sin embargo, hasta ahora no está claro si tienen o no gema corazón.[6]
 
+- Los peces de [[Lagopuro]] obtienen diversos beneficios medicinales gracias a los vínculos con spren.[98]
 
-A large number of domesticated creatures on Roshar are the imports from Ashyn. Many forms of birds are domesticated: some for food, others for pets. Hogs are kept for meat; minks, like birds, are pets; and horses are common riding mounts -- though the last animal can be worth as much as a village. Of the local wildlife, axehounds are often kept and bred, similar to dogs, while chulls are the primary mount for hauling cargo or for riders who cannot afford to keep a horse. Another greatshell species called a [[Gumfrem\|gumfrem]] is kept for its gemhearts, which can be used to [[Soulcast\|Soulcast]] meat.
+Animales sin caparazón
 
+Los mamíferos habitan sobre todo en Shinovar, aunque algunas especies se han exportado con éxito al este. Entre ellas se encuentran los caballos, que se utilizan ampliamente hasta Alezkar, y los cerdos, que son la principal fuente de carne obtenida sin moldeado de almas. Aunque la mayoría de los mamíferos están domesticados, los cerdos, así como los visones y las ratas,[99] pueden encontrarse en estado salvaje. Se conoce la existencia de varias especies de aves, aunque todas ellas son conocidas como "pollos" entre los rosharianos del este. Esto incluye a los pollos reales, así como a las aves más coloridas, como los loros. A diferencia de los mamíferos, no parece que se desenvuelvan bien en la naturaleza, ya que todos los ejemplares observados hasta el momento están domesticados. También se pueden encontrar anfibios, como el [[Lurg\|lurg]], así como una gran variedad de peces, tanto de agua dulce como salada. También existen cefalópodos, aunque con propiedades inusuales: el [[Zatalef\|zatalef]], por ejemplo, se describe como un murciélago, lo que implica la capacidad de volar.[100] Una categoría sin un análogo claro en la Tierra son los [[Sarpenthyn\|sarpenthyn]], que parecen ser similares tanto a los moluscos como a los cefalópodos, aunque sin conchas y con menor número de brazos.[97]
 
-Due to the presence of the Shard [[Cultivation\|Cultivation]], the creatures on Roshar have higher chance of developing sapience. So far, behavior indicating sapience has been observed in five species, [[Ryshadium\|Ryshadium]] horses, [[Tai-na\|Tai-na]], [[Chasmfiend\|Chasmfiends]], [[Santhid\|santhidyn]] and [[Larkin\|Larkin]],all of which appear to have intelligence beyond that of regular animals and in some cases even comparable to that of singers and humans.
-Separately from this, Roshar is known to have developed two independent sapient species: [[Siah Aimian\|Siah Aimians]] and [[Singer\|Singers]]. Both of them are humanoid, and capable of breeding with humans. Roshar's other sentient species are humans, who immigrated there from [[Ashyn\|Ashyn]]; the Iriali, who have since fully integrated with the population of the planet; and the [[Sleepless\|Sleepless]] (known also as Dysian Aimians), who are not native to the planet.
+Animales con caparazón
 
-## History
-For a list of Rosharan events and eras, see :Category:Rosharan events .
-### Pre-Desolation Roshar
-#### Creation and Early Inhabitants
->“*Blue against a black sky, a globe of infinite potential. This was a new creation, I sensed—one of Adonalsium’s most recent masterworks. It sang to me its name through tones and rhythm, and I told it mine... Here in this world I found perfection, a relic of the being I had slain for his own good.*”
-\-Honor on Roshar[8]
+El mayor grupo de animales conocido en Roshar son los crustáceos. Pueden ser de varios tamaños, desde un dedo de largo hasta cuatro pisos de altura. Todos ellos tienen sangre violeta y múltiples etapas vitales, siendo la etapa inicial llamada larva y el proceso de cambio entre etapas llamado pupa.[81] La creación de caparazones es facilitada por la presencia de crem en la lluvia, que las criaturas pueden procesar en minerales.
 
-The planet of Roshar predates the [[Shattering\|Shattering]], and was created by Adonalsium. It had likely existed for about twelve to thirteen thousand years by the time of the True Desolation. It is unknown if Roshar, and the rest of the system, was directly created by the axon, or if it was formed from preexistent primordial material. However, it is known that, from the moment of its creation, it had more oxygen then most other inhabited planets in the cosmere.
-For some period of time, Roshar had no major landmasses, with the Rosharan supercontinent that defines the surface not yet existing, at least not in its modern form. This supercontinent was then grown by [[Adonalsium\|Adonalsium]], using fundamental mathematical laws and patterns that govern the cosmere, at an unknown point in time. Along with the planet, Adonalsium would create three primeval spren, the [[Wind\|Wind]], the [[Stone\|Stone]], and the [[Night\|Night]]. These spren would watch over and protect Roshar for many millennia.
-At the point of creation, Roshar possessed four moons. These moons were placed in intentional, albeit unstable orbits around Roshar. Eventually, the fourth moon crashed into the surface of the planet at an unknown point in time before the [[Shattering\|Shattering]] and the arrival of [[Honor\|Honor]]. The fragments buried themselves into the area that would come to be known as the Shattered Plains.
-Much of the ecology of the planet existed from this time, including the [[Highstorm\|highstorms]], though they were less destructive, and the [[Spren\|spren]]. Singers lived on Roshar prior to the [[Shattering\|Shattering]]. The [[Singers\|singers]] were the primary inhabitants of Roshar at this time and are likely the [[Dawnsingers\|Dawnsingers]] spoken of in modern times, though they did not yet have access to the [[Surges\|Surges]] as Honor gave those to them after he arrived to Roshar. They worshipped Adonalsium and the Stone and Wind.
+Una de las familias de crustáceos más grandes es la de los [[Cremlino\|cremlinos]], un grupo de pequeños carroñeros con múltiples patas que se alimentan principalmente de animales muertos, aunque también lo hacen de plantas descubiertas tras las altas tormentas. Los cremlinos son de varios colores, con diferentes rasgos, número de patas y comportamientos.[62] Aunque la mayoría son individuales, algunos forman parte de los enjambres de los [[Insomne\|Insomnes]] y, como tales, comparten una mente colmena. Los cremlinos de los [[Insomne\|Insomnes]] se crían con fines particulares, como imitar partes del cuerpo humano.[101][102]
 
-#### Arrival of the Shards
-Over ten-thousand years before the [[True Desolation\|True Desolation]], shortly after the Shattering, [[Honor\|Honor]] and [[Cultivation\|Cultivation]] discovered Roshar and settled there. Honor felt an immediate attachment to the [[Wind\|Wind]], feeling it call to and invigorate him. Honor granted the Singers the power of [[/wiki/Surgebinding#Cohesion]], which allowed the Singers to shape and [[Connection\|Connect]] to the [[Stone\|stone of Roshar]]. He would, however, place various limitations upon it, to prevent the events that happened on [[Yolen\|Yolen]] from uncontrolled [[Microkinesis\|Microkinesis]]. Around two thousand years after their arrival, Honor and Cultivation would make the true spren.
-These Shards, and the ones to come, would come to be an immense motive force on the course of history for both singers and humans. Their arrival, and subsequent influence and relations with sapient and non-sapient entities of the world, would come to shape the societal, cultural, and political arrangements in society was based. This was only intensified with their active role in the existence of the people of Roshar over the millennia. 
-The Singers would come to worship the Shards that inhabited the planet, though the process was slow and gradual. With some singers continuing to worship Adonalsium even several millennia after the arrival of Honor and Cultivation.
-Due to a lack of love or worship by the people of Roshar, the Night eventually left the planet. This occurred some time after Honor and Cultivation's arrival on Roshar.
+![[attachments/250px-Shallan_And_The_Santhid.png|Un santhid. Las criaturas más gigantescas de Roshar son muchísimo más colosales que los humanos.]] 
+Aparte de los cremlinos, Roshar también cuenta con una serie de crustáceos de mayor tamaño que, sin embargo, son más pequeños que los humanos. Este grupo incluye especies depredadoras, como el [[Sabueso-hacha\|sabueso-hacha]], herbívoras como el [[Axehind\|axehind]], y criaturas del tamaño de un cremlino como los [[Patoso\|patosos]] y los [[Larkin\|larkin]], así como especies que pueden encontrarse en la Tierra, como los cangrejos.[103] Los larkin en particular son inusuales por su capacidad para volar, así como por la capacidad de extraer luz tormentosa de otras criaturas y absorberla.[104]
 
-#### The Expulsion and Early Interactions
+La familia de animales más grande de Roshar es la de los [[Grancaparazón\|grancaparazones]], que existen tanto en la tierra como en los mares. Todos poseen gemas corazón y las utilizan para atraer a los [[Mandras\|mandras]] para disminuir su propio peso. Entre los grancaparazones terrestres se encuentran los herbívoros domésticos conocidos como [[Chull\|chulls]] y dos grandes especies depredadoras, el [[Abismoide\|abismoide]] y el extinto [[Lanceryn\|lanceryn]]. Los grancaparazones marinos son el [[Yu-nerig\|yu-nerig]], que acude a tierra para pupar y se sabe que se alimenta de humanos,[105] y el [[Tai-na\|tai-na]], los animales más grandes que se conocen en el Cosmere. Se dice que sus patas miden dieciocho metros de largo, mientras que el propio cuerpo se extiende a más de treinta metros de altura. El lomo de los Tai-na, que sobresale por encima del agua, es un ecosistema propio, habitado por múltiples especies de plantas y animales, así como por humanos.[106]
 
->“*They came from another world, using powers that we have been forbidden to touch. Dangerous powers, of spren and Surges. They destroyed their lands and have come to us begging*”
-\-From the Eila Stele[122]
+El [[Santhid\|santhid]], una especie marina masiva con una enorme coraza y numerosos zarcillos, podría considerarse un grancaparazón, y alberga su propio ecosistema, al igual que el Tai-na; sin embargo, al ser considerados más o menos míticos hasta hace muy poco, es imposible afirmarlo con certeza.[71]
 
+Domesticación
 
-Humans fled to Roshar from Ashyn, another planet in the [[Rosharan system\|Rosharan system]] and then known as Alaswha, seven-thousand one hundred years before the True Desolation. They had destroyed the planet using the Surges, though Honor would later imply it was the [[Dawnshard\|Dawnshards]], after Odium, who had been contacted by the humans after Hoid told them of the [[Shards\|Shards]], tricked [[Ishar\|Ishar]] into experimenting with Surges and had convinced one city state to form an empire. Honor would back a different state and the warring would led to the destruction of the planet. As the planet burned [[Jezrien\|Jezrien]], the new leader of the empire, would make peace with [[Makibak\|Makibak]], the leader of Honor’s faction. Honor had spent around nine hundred years helping humanity on Ashyn, and over these centuries, many Singers would come to believe that Honor had abandoned them. These feelings of abandonment by their god left them predisposed to side with Odium when he appeared to them. Odium's arrival in the Rosharan system, and the subsequent movement of him and humanity to Roshar, is the essential cause of much of Rosharan history, and would lay the foundation of its course for the following millennia. [[Nale\|Nale]] states, upon hearing the [[Wind\|Wind]] and [[Kaladin\|Kaladin's]] rendition of the [[Wandersail\|Wandersail]], that it was the notes of that song, the Pure Tones of Roshar, that originally guided the people of Ashyn to Roshar.
-Along with humanity, a large variety of animals from Ashyn would come to Roshar. These include pigs, minks, rats, a variety of parrots, and domestic dogs. The minks would become wild and feral, and rats would prosper despite the small amount that made it through to Roshar. Dogs, however, would go extinct within three-hundred years, due to too small of a breeding population making it through the portal. [[Axehound\|Axehounds]] were eventually bred and domesticated as a substitute for dogs.
-Following the arrival of humanity on Roshar, Honor and Cultivation commanded the singers to take the humans in despite the forbidden powers they had relating to [[Spren\|spren]] and [[Surge\|Surges]], and they were given [[Shinovar\|Shinovar]] to live in since Shinovar could support the plants and animals they brought and this was where their portal opened by Ishar was. With the humans came [[Odium\|Odium]] and [[Hoid\|Hoid]], who was in shock at what happened and wondered if he could have changed it.
-Much like in singer societies, human societies were deeply influenced by the resident Shards of the system. The Shards acted as a fundamental driving influence on various aspects of their societal structure, shaping religion, culture, morality, institutions, rituals, and so forth. All known religions on Roshar, apart from that of the Iriali, in some way descends from the influence, direct or indirect, of the Shards. 
-Over time, the Singers began to side with Odium, fueled by dissatisfaction with a god they believed had abandoned them. This switching of sides would increase tensions between the two species, and, along with the natural desire for hegemonic expansion, would lay the foundation for future conflict between them.
-Within fifty years, the humans especially those under Makibak grew dissatisfied with what they were given and with how they were treated by the singers if they went east. The conflict between the invading humans and the singers living on Roshar became the [[First Desolation\|First Desolation]]. At some point during the First Desolation, [[Talenel\|Talenel]] attempted to kill Cultivation, but failed in his attempted. Due to this attempt, he would be cursed.
-The creation of the [[Fused\|Fused]] by Odium led to Honor and Ishar to begin to plan the creation of the [[Heralds\|Heralds]]. Ishar would make the [[Connection\|Connections]] between the Heralds and Honor. Each Herald swore an oath to Honor in the order that they would to be known by (Jezrien, Nale, Chanarach, etc). Hoid was offered a place, but [[Talenel\|Talenel]] would take it up.
-Fifty years before the creation of the [[Heralds\|Heralds]], Honor, Cultivation, and Odium entered a contract designed by Cultivation and bond by Honor. This deal stipulated how the Shards could interact, restricted the power of [[Surgebinding\|Surgebinding]], and trapped all three Shards to the Roshar system. This caused Roshar to adopt Odium like it had Cultivation and Honor.
+Un gran número de criaturas domesticadas en Roshar son importadas de Ashyn. Se domestican muchas formas de aves; algunas para alimentarse y otras como mascotas. Los cerdos se crían por su carne, los visones, al igual que las aves, son mascotas, mientras que los caballos son monturas comunes. De la fauna local, se suelen tener y criar sabueso-hachas, similares a los perros, mientras que los chulls son la principal montura para transportar carga o para los jinetes que no pueden permitirse tener un caballo. Otra especie de grancaparazón, llamada [[Gumfremo\|gumfremo]] se mantiene por sus gemas corazón, que pueden utilizarse para [[Moldear almas\|moldear]] carne.[79]
 
-  A <<Vorin\|Vorin>> perspective on the history of mankind.
-### The Heraldic Epochs
-#### The Desolations
+Sapiencia
 
-The [[Desolation\|Desolations]] were conflicts between mankind and [[Voidbringer\|Voidbringers]]. The first Desolation occurred when humans invaded Roshar from the land they were given. Some of the singers were infused with Odium's [[Investiture\|Investiture]] and became the [[Fused\|Fused]], according to the Heralds, only around four thousand Fused exist in total. The Fused did not pass into the [[Beyond\|Beyond]] and were instead reborn into the bodies of singers. 
-To combat this, the [[Herald\|Heralds]] made a deal with Honor called the [[Oathpact\|Oathpact]]. This deal sealed away the Fused on Braize. However, there was a loophole. The Heralds could choose to allow the Fused to return to Roshar, so they were caught on Braize and tortured. The return of Heralds and Fused and the conflict that occurred became known as the Desolations. The spren started to mimic the herald's [[Honorblade\|Honorblades]] and the [[Knights Radiant\|Knights Radiant]] were formed. They helped to fight and rebuild society after a Desolation.
-Each Desolation returned humanity to the Stone Age. The process of sealing away the Fused is known as the Isolation. Each interregnum was a period of progress leading up to the next Desolation. Thus, human history on Roshar would be defined by a cycle of interregnum and Desolation, where humanity progresses, and where it regresses.
-Time during this period was separated into several-century long Epochs, which are further separated into years. The exact method for defining when an Epoch starts or ends is currently unknown. One Desolation began to show signs of occurring in the Eighth Epoch, year 337, when a small village in [[Natanatan\|Natanatan]] was attacked by the [[Midnight Essence\|Midnight Essence]].
-Around six-thousand years before the Night of Sorrows, Honor and Cultivation created the [[Sibling\|Sibling]] out of the essence of the Stone, mixed with their own Investiture. The Sibling would come to play a vital role in the Desolations, acting as the mind of Urithiru and one of the three Bondsmith Spren.
-At the conclusion of a Desolation fifty years before the Last Desolation, Honor and Odium clashed above [[Stormseat\|Stormseat]] or [[Natanatan\|Natanatan]] in general. Within the ground in this region lay the remains of a fourth moon made of a metal unknown to Honor. These remains would react with the shockwave caused by Honor and Odium, liquifying the ground in a pattern causing the creation of the [[Shattered Plains\|Shattered Plains]]. It was after this event that Honor made a pact with the [[Unmade\|Unmade]] [[Ba-Ado-Mishram\|Ba-Ado-Mishram]] to defeat Odium.
-The time between each Desolation grew shorter with each subsequent Desolation. At first there were centuries between Desolations, which eventually shortened into decades, which finally became a single year between the Last Desolation and the one directly before it.
+Debido a la presencia de la Esquirla [[Cultivación]], las criaturas de Roshar tienen más posibilidades de desarrollar sapiencia.[107] Hasta ahora, se ha observado un comportamiento que indica sapiencia en cinco especies: los caballos [[Ryshadio\|ryshadios]], los [[Tai-na\|tai-na]], los [[Abismoide\|abismoides]], los [[Santhid\|santhid]] y los [[Larkin\|larkin]], todos los cuales parecen tener una inteligencia superior a la de los animales normales y, en algunos casos, incluso comparable a la de los cantores y los humanos.[108]
 
-#### The Last Desolation
+Aparte de esto, se sabe que Roshar ha desarrollado dos especies sapientes independientes: los [[Siah aimiano\|Siah aimianos]] y los [[Cantor\|cantores]]. Ambas son humanoides, y capaces de reproducirse con los humanos.[109][94] Las otras especies sensibles de Roshar son los humanos, que emigraron allí desde [[Ashyn]], los iriali, que desde entonces se han integrado completamente con la población del planeta,[110][111] y los [[Insomne\|Insomnes]] (conocidos también como Dysian aimianos), que no son nativos del planeta.[112][113][114]
 
-  The Last Desolation
->“*A...a decision has been made. It is time for the Oathpact to end.*”
-\-Jezrien's words to Kalak[147]
+## Historia
 
+### Roshar antes de la Desolación
 
-At the end of the [[Last Desolation\|Last Desolation]], around four-thousand-five-hundred years before the True Desolation, nine of the ten Heralds had survived the fighting. As usual, they were supposed to return to [[Braize\|Braize]] to hold back the [[Fused\|Fused]]. However, knowing they could not face more torture, they came up with an alternative plan with the help of [[Honor\|Honor]], who realized what effects immortality had on the Heralds. [[Talenel\|Talenel]], the only Herald never to have broken during the millennia of Desolations and the only Herald who had died that time, would remain on Braize by himself. They had been warned that lingering on Roshar could lead to the start of another Desolation, but [[Ishar\|Ishar]] claimed that Talenel by himself would be enough to hold back the Desolations and maintain the Oathpact. Rather than tell mankind the truth, the Heralds proclaimed that they had finally won the war against the Voidbringers.
-This deception lasted for around four-thousand-five-hundred years, until Talenel finally returned from Braize to Roshar in 1174 due to the breaking of Chanarach, who had been killed and sent back to Braize in Ishi 1168.
-After the Desolation, Honor would reside in [[Shinovar\|Shinovar]] for two-thousand-five-hundred years thinking about how he was falling apart and failing at his role.
+#### Creación y primeros habitantes
 
-### The Era of Solitude
->“*The Voidbringers were cast back into the Tranquiline Halls. The Heralds followed to force them out of heaven as well, and Roshar's Heraldic Epochs ended. Mankind entered the Era of Solitude. The modern era.*”
-\-Kabsal to Shallan[90]
+>“*Azul sobre un cielo negro, un orbe de infinito potencial. Aquella era una nueva creación, percibí, una de las obras maestras más recientes de Adonalsium. Me cantó su nombre a través de tonos y ritmo, y yo le dije el mío... Aquí, en este mundo, hallé la perfección, una reliquia del ser al que había matado por su propio bien.*”
+>\- Honor sobre Roshar[8]
 
+El planeta de Roshar es anterior a la [[Fragmentación]], y fue creado por Adonalsium.[115] Probablemente ya existía desde hace unos doce o trece mil años antes de la Verdadera Desolación.[116][fn 3] Se desconoce si Roshar, y el resto del sistema, fueron creados directamente a partir de ejes o si se formaron a partir de material primordial preexistente. Sin embargo, se sabe que, desde el momento de su creación, tenía más oxígeno que la mayoría de los demás planetas habitados del Cosmere.[57]
 
-#### The False Desolation
+Durante algún tiempo, Roshar no tuvo grandes masas de tierra, y el supercontinente roshariano que define la superficie aún no existía, al menos no en su forma moderna.[32] Este supercontinente fue luego desarrollado por [[Adonalsium]], utilizando leyes y patrones matemáticos fundamentales que gobiernan el Cosmere, en un momento desconocido.[115][8][117][30] Junto con el planeta, Adonalsium crearía tres spren primigenios,[[Viento]], [[Piedra]], y [[Noche]]. Estos vigilarían y protegerían Roshar durante muchos milenios.[63][8]
 
->“*Something must be done about the remnants of Odium’s forces. The parsh, as they are now called, continue their war with zeal, even without their masters from Damnation.*”
-\-Drawer 30-20, first emerald[151]
+En el momento de la creación, Roshar poseía cuatro lunas. Estas se colocaron en órbitas intencionadas, aunque inestables, alrededor de Roshar.[118] Con el tiempo, la cuarta luna se estrelló contra la superficie del planeta en un momento desconocido antes de la [[Fragmentación]] y la llegada de [[Honor]].[7] Los fragmentos quedaron enterrados en la zona que más tarde se conocería como las Llanuras Quebradas.[7]
 
-The [[False Desolation\|False Desolation]] began around two-thousand-five-hundred years after the Last Desolation, around two-thousand years prior to the Night of Sorrows, when [[Ba-Ado-Mishram\|Ba-Ado-Mishram]] absorbed the power of the [[Well of Control\|Well of Control]] and learned how to [[Connection\|Connect]] with the majority of the singers, giving them [[Regal\|forms of power]] and access to [[Voidlight\|Voidlight]]. In response to her accessing of the Well of Control, the Tones of Roshar chose her, and the planet aligned with her.
-The Radiants, unaware of how she did this, sought a way to end the fighting for good, as the Heralds had promised them. The fighting became particularly intense at this time, as the singers made a push towards [[Feverstone Keep\|Feverstone Keep]], possibly as part of a plan to capture [[Rall Elorim\|Rall Elorim]].
-Working together, the scholars among the Radiants theorized that an [[Unmade\|Unmade]] could be imprisoned like a regular [[Spren\|spren]]. In reality, this method was taught to [[Melishi\|Melishi]] by [[Honor\|Honor]] in order to fulfill a promise to Odium. Thus was devised a plan to trap Ba-Ado-Mishram and prevent her from Connecting with the singers and providing them with Voidlight. This plan would require Melishi, the only [[Bondsmith\|Bondsmith]] of his generation, and a special prison, a perfect heliodor. Although Melishi was confident the plan would succeed in destroying the Voidbringers, [[Naze-daughter-Kuzodo\|Naze-daughter-Kuzodo]] warned of unintended side effects. Although the plan succeeded, sealing Ba-Ado-Mishram into the Spiritual Realm, Naze-daughter-Kuzodo's warning was correct. Because she had been Connected to all the singers and an extent all of Roshar, their Connection and [[Identity\|Identity]] was torn out of them, creating slaveform or parshmen. The situation was further worsened by how the tones of Roshar and the planet itself had chosen and aligned with Ba-Ado-Mishram. In the moment when she was sealed away, the planet went still as its rhythms and tones froze. This cessation continued for three seconds.
-This additionally allowed for the creation of the [[Deadeye\|deadeyes]], as when Mishram was released the deadeyes began to heal. After Mishram was imprisoned, Tanavast began to lose control of Honor and when [[Garith\|Garith]] reached towards the Shard, all the Radiants were shown a vision of what they would do. This was likely the cause of the Recreance as the Radiants saw what they could do.
-As Tanavast had made an alliance with Mishram millennia earlier, his betrayal of Mishram caused him to lose control of Honor leading to his demise as it was a broken oath. A part of the mind of Tanavast would live on in the [[Stormfather\|Stormfather]] and the Shard would not be taken up by another [[Shard\|Vessel]] until Palahanah 1175, when it was briefly taken up by [[Dalinar Kholin\|Dalinar Kholin]].
-At the end of the False Desolation, a group of singers known as the [[Last Legion\|Last Legion]] were allowed to leave the fight by [[Ba-Ado-Mishram\|Ba-Ado-Mishram]]. They would eventually arrive at the ruins of [[Natanatan\|Natanatan]] on the [[Shattered Plains\|Shattered Plains]]. Seeking freedom, they fled during a highstorm and took on dullform to escape the Fused's control. In order to avoid forgetting their knowledge, they composed songs, including [[Song of Listing\|Song of Listing]], [[Song of Secrets\|Song of Secrets]] and [[Song of Histories\|Song of Histories]]. They didn't, however, know how to transform into any forms except dullform and mateform by themselves. They planned to remain living as tribes and refugees, unnoticed and forgotten, as they studied and rediscovered the forms.
+Gran parte de la ecología del planeta existía desde esta época, incluidas las [[Alta tormenta\|altas tormentas]], aunque eran menos destructivas,[119] y los [[Spren\|spren]].[120][121] Los cantores vivían en Roshar antes de la [[Fragmentación]].[122] Eran los principales habitantes de Roshar en aquella época y probablemente sean los cantores del alba de los que se habla en la actualidad, aunque aún no tenían acceso a las Potencias, ya que Honor se las dio después de llegar a al planeta.[123][12] Adoraban a Adonalsium[75] y a la Piedra y el Viento.[75][76][124]
 
-#### The Recreance
+#### Llegada de las Esquirlas
 
-During the lead up to the [[Day of Recreance\|Day of Recreance]], many events occurred which demoralized the Knights Radiant. The [[Sibling\|Sibling]] withdrew from [[Urithiru\|Urithiru]] which forced the Knights to abandon their ancestral home. This was mostly due to Melishi’s experimentation with imprisoning spren, which caused him to withdraw from the Sibling, and the upcoming Recreance. Many Radiants however blamed this on a perceived unworthiness, including increased conflicts between the [[Windrunners\|Windrunners]] and [[Skybreakers\|Skybreakers]], but scholars of the time disagreed. This concern extended to potential infiltration by [[Unmade\|Unmade]]. While this was occurring, the False Desolation was coming to a close. The presumed success in imprisoning Ba-Ado-Mishram leading to the singers having their Connection and Identity ripped out of them likely influenced the Radiants. In the midst of this turmoil, the Radiants discovered the truth about the origins of humans on Roshar. The singers had been the original inhabitants of Roshar. The humans came as refugees from their [[Ashyn\|homeworld]], which they had destroyed with surges. After being taken in by the singers and given [[Shinovar\|Shinovar]], they invaded Roshar and started the Desolations. While Honor had comforted previous generations who learned this, this time he was dying. He raved about the [[Dawnshard\|Dawnshards]] and promised the Radiants they would destroy Roshar like they had their homeworld.
-As a result of these revelations, nine of the ten orders decided to abandon their oaths, and in agreement with their spren, kill them. They believed that this would prevent the destruction of Roshar Honor warned them about. At the locations they left their [[Shardplate\|Plate]] and [[Shardblade\|Blades]], men quickly began fighting over the weapons, leading to much death and destruction. The Radiants, other than the Skybreakers, were quickly turned on and killed because of the sense of betrayal felt. Society for both spren and humans drastically changed in the aftermath. Those with Shardblades quickly consolidated their power, including using *[[Arts and Majesty\|Arts and Majesty]]* to justify women not wielding them. It is likely that this is when [[Lighteyes\|lighteyes]] truly came to power. The genocide decimated the populations of spren societies. Most of the survivors were children forced to spend centuries without nurture or guidance. Some societies took two thousand years to fully recover.
+Más de diez mil años antes de la [[Verdadera Desolación]], poco después de la Fragmentación, [[Honor]] y [[Cultivación]] descubrieron Roshar y se establecieron allí.[8] Honor sintió un apego inmediato a [[Viento]], sintiendo que lo llamaba y lo vigorizaba.[8] Honor concedió a los cantores el poder del [[Potenciación\|moldeado de la piedra]], que les permitió dar forma y [[Conexión\|Conectarse]] a la [[Piedra\|piedra de Roshar]].[12] Sin embargo, le impondría varias limitaciones para evitar que los acontecimientos ocurridos en [[Yolen]] se convirtieran en [[Microquinesis\|microquinesis]] incontrolada.[125] Unos dos mil años después de su llegada, Honor y Cultivación crearían los spren verdaderos.[12]
 
-#### The Scouring of Aimia
+Estas Esquirlas, y las que vendrían, se convertirían en una inmensa fuerza motriz en el curso de la historia tanto para los cantores como para los humanos. Su llegada, y la consiguiente influencia y relaciones con las entidades sapientes y no sapientes del mundo, llegarían a configurar los acuerdos sociales, culturales y políticos en los que se basaba la sociedad. Esto solo se intensificó con su papel activo en la existencia del pueblo de Roshar a lo largo de los milenios.
 
-What exactly occurred during the [[Scouring of Aimia\|Scouring of Aimia]] is unknown but it appears that the vast majority of [[Aimia\|Aimia]]’s ecosystem collapsed, leading to the extinction of the [[Lanceryn\|lanceryn]] and the near extinction of the [[Larkin\|larkin]]. Most creatures there are quite rare since the scouring. The island of [[Akinah\|Akinah]], however, was not destroyed and is still protected from outsiders by the [[Sleepless\|Sleepless]]. [[Hessi\|Hessi]] indicates in [[Mythica\|Mythica]] that [[Dai-Gonarthis\|Dai-Gonarthis]] may have been responsible for the scouring.
-At some point prior to this event, the [[Dawnshard\|Dawnshard]] of Change was brought to Aimia, and the [[Sleepless\|Sleepless]] became its guardians due to the decline in the lanceryn and larkin.
+Los cantores llegarían a adorar a las Esquirlas que habitaban el planeta, aunque el proceso fue lento y gradual. Algunos continuaron adorando a Adonalsium incluso varios milenios después de la llegada de Honor y Cultivación.[75]
 
-#### Corruption of Shinovar
-Around a thousand years before the Night of Sorrows, circa 175 of the Vorin calendar, Ishar let himself be corrupted by the [[Well of Control\|Well of Control]]. Following this, he would begin to corrupt and manipulate the leadership of Shinovar. He would, in part, use them for the purposes of finding proper replacement Heralds in order to reforge the Oathpact.
+Debido a la falta de amor o adoración por parte de la gente de Roshar, Noche acabaría abandonando el planeta.[63] Esto ocurrió algún tiempo después de la llegada de Honor y Cultivación a Roshar.[8]
 
-#### The Hierocracy and the War of Loss
+#### La expulsión y primeras interacciones
 
-The [[Hierocracy\|Hierocracy]] began when the [[Vorinism\|Vorin Church]] decided to conquer the world and run the government rather than just provide spiritual guidance. They claimed their conquering was for the good of the people. Some of the most powerful ardents claimed to have visions from the [[Almighty\|Almighty]], which they used to solidify their rule and obfuscate their religion. One of their main goals was to destroy knowledge of the failures of Vorinism, including [[Shadesmar\|Shadesmar]], the Knights Radiant, and the Recreance.
-They were primarily successful, as even the major libraries on Roshar are missing this information. Around five-hundred years before the Night of Sorrows, before the Hierocracy could spread to the west, [[Sadees\|Sadees]], who would come to be known as the Sunmaker, united the princedoms of [[Alethkar\|Alethkar]] to drive out the Hierocracy. They fought in various large battles in what came to be known as the [[War of Loss\|War of Loss]]. The Sunmaker successfully cast down the Hierocracy and stated the visions were a fraud. 
-Sadees's victory in the War of Loss affected much of eastern Roshar. Sadees declared himself king of Alethkar and began a conquest of Roshar. Although the extent of his empire is not exactly known, [[Herdaz\|Herdaz]] and [[Azir\|Azir]] were both included. He committed genocide in Azir and killed approximately ten percent of the population. His empire quickly collapsed after his death, however, as he did not choose an heir, and his ten sons divided the kingdom into princedoms and became [[Highprince\|highprinces]]. The effects of the Hierocracy on Vorinism can still be felt centuries later. The central leadership of the church was destroyed and split into mostly independent [[Devotaries\|Devotaries]]. The ardents became slaves who could not own land or property. Their revisions to historical texts also perpetuate, and it is difficult to find information about pre-Hierocracy history or the Knights Radiant.
+*Artículo principal:* [[Expulsión]]
 
-#### Reunification of Alethkar
-In the year 1140, House Kholin, led by [[Gavilar Kholin\|Gavilar Kholin]], led a war in order to reunify Alethkar like Sadees did before him. This conquest was successful, subjugating all ten Alethi princedoms under a singular crown for the first time since the times of the Sunmaker. It was during this war that [[Dalinar Kholin\|Dalinar Kholin]] earned his Shards, including his [[Shardblade\|Blade]], [[Oathbringer (Shardblade)\|Oathbringer]]. The war ended in 1145 with all ten Alethi [[Highprince\|Highprinces]] being unified into a single nation under Gavilar.
+>“*Vinieron de otro mundo, empleando poderes a los que se nos ha prohibido acceder. Poderes peligrosos, de los spren y las potencias. Destruyeron sus tierras y vinieron a nosotros suplicando *”
+>\- Del Eila Stele[126]
 
-#### Rediscovery of the Listeners
-In 1166, Dalinar and Gavilar Kholin went on a hunting trip a little south of the [[Shattered Plains\|Shattered Plains]]. While Dalinar was scouting an unmapped forest in this region, he stumbled upon [[Eshonai\|Eshonai]], a young listener with an interest in exploring. She then led Dalinar to her family’s camp. At first the ruling council decided to let only a select few meet with the humans. The humans would take an interest to the ancient steel weapons of the listeners. Due to a translating mistake, the Alethi would come to believe that the [[Chasmfiend\|chasmfiends]] were the listener’s gods. When the Alethi left, they gifted Eshonai’s family modern weapons and told them to claim one of the ten cities on the eastern edge of the Plains. When the humans visited again, Eshonai’s family had claimed a city. It was during this trip that Eshonai’s sister, [[Venli\|Venli]], was given a gemstone containing the [[Voidspren\|Voidspren]] [[Ulim\|Ulim]]. Some time later Venli, with the help of Ulim, facilitated the rediscovery of warform, just in time for an attack by another listener family. After that confrontation, the listeners began to unite into one nation.
+Los humanos huyeron a Roshar desde Ashyn, otro planeta del [[Sistema roshariano\|sistema roshariano]] y entonces conocido como Alaswha, siete mil cien años antes de la Verdadera Desolación.[126][127][128][112][12] Habían destruido el planeta usando las Potencias (aunque Honor insinuaría más tarde que fueron las [[Esquirlas del Amanecer]]) después de que Odium, con quien los humanos habían contactado después de que Hoid les hablara de las [[Esquirla\|Esquirlas]], engañó a [[Ishar]] para que experimentara con las Potencias y convenció a una ciudad-estado para que formara un imperio.[129][128] [12][35] Honor apoyaría a un estado diferente y la guerra llevaría a la destrucción del planeta. Mientras el planeta ardía, [[Jezrien]], el nuevo líder del imperio, haría las paces con [[Makibak]], el líder de la facción de Honor.[12][130] Honor había pasado unos novecientos años ayudando a la humanidad en Ashyn, y a lo largo de estos siglos, muchos cantores llegaron a creer que Honor los había abandonado. Estos sentimientos hacia su dios los predisponía a ponerse del lado de Odium cuando se les apareció.[1][131][132] La llegada de Odium al sistema rosariano y el posterior traslado de él y de la humanidad a Roshar es la causa esencial de gran parte de la historia rosariana y sentaría las bases de su curso durante los milenios siguientes. [[Nale]] afirma, al escuchar la interpretación de [[Viento]] y [[Kaladin]] del *[[Vela Errante]]*, que fueron las notas de esa canción, los Tonos Puros de Roshar, las que guiaron originalmente al pueblo de Ashyn a Roshar.[133]
 
+Junto con la humanidad, una gran variedad de animales de Ashyn llegarían a Roshar. Entre ellos se encuentran cerdos, visones, ratas, una variedad de loros y perros domésticos. Los visones se volverían salvajes y asilvestrados, y las ratas prosperarían a pesar de la pequeña cantidad que llegó a Roshar. Los perros, sin embargo, se extinguirían en trescientos años, debido a que una población reproductora demasiado pequeña logró atravesar el portal.[96] Con el tiempo, se criaron y domesticaron sabuesos-hacha como sustitutos de los perros.[96]
 
-For more information, see [[Assassination of Gavilar\|Assassination of Gavilar]].
-In 1167, during the signing celebration of the Alethi-Listener treaty, Gavilar revealed his plans to return the Fused to Roshar to Eshonai. This led her to warning the Five. Together, the Five decided that he had to be killed before he could go through with his plans. Coming to this decision, they sent [[Szeth\|Szeth]] as an assassin, and successfully killed the king. It is also said that the Herald Nale pointed Venli in the direction of Szeth's Oathstone. 
-This assassination was traced back to the Listeners, as three Listeners remained to take credit for ordering the assassination, leading to [[Elhokar Kholin\|Elhokar Kholin]] and the Ten Highprinces to declare war upon them in the [[Vengeance Pact\|Vengeance Pact]], beginning the [[War of Reckoning\|War of Reckoning]].
-At the same time as Gavilar's assassination, [[Shallan Davar\|Shallan Davar]] killed her mother, the Herald [[Chanarach\|Chanarach]]. Chanarach was sent to Braize, and was thus once more subjected to torture by the Fused.
+Tras la llegada de la humanidad a Roshar, Honor y Cultivación ordenaron a los cantores que acogieran a los humanos a pesar de los poderes prohibidos que tenían en relación con los spren y las Potencias, [126] [124] y se les dio [[Shinovar]] para vivir, ya que esa región podía sustentar las plantas y animales que traían, y aquí es donde se abrió su portal por parte de Ishar.[129][134][135] Con los humanos llegaron [[Odium]] y [[Hoid]], que estaba en estado de shock por lo sucedido y se preguntaba si podría haberlo cambiado.[136][135]
 
-#### The Eighties War
-For more information, see [[Eighty's War\|Eighty's War]].
-Meanwhile, in the Makabakam region, Emul and Tukar began to engage in a protracted war over ownership of the Dawncity of [[Sesemalex Dar\|Sesemalex Dar]]. The Emuli had the city situated as their capital, and claimed it was their ancestral homeland, granted to them by the Heralds themselves. On the other side, the Tukari, led by the Herald Ishar, also claimed rightful ownership of the city for unknown reasons.
-This conflict was not something new, with various wars over Sesemalex Dar occurring over the history of the two nations, with the Eighty's War only being the most recent iteration of these conflicts.
+Al igual que en las sociedades de cantores, las sociedades humanas estuvieron profundamente influenciadas por las Esquirla residentes del sistema. Estas actuaron como una influencia fundamental en varios aspectos de su estructura social, dando forma a la religión,[137] la cultura, la moralidad, las instituciones, los rituales, etc. Todas las religiones conocidas en Roshar, aparte de la de los iriali, descienden de alguna manera de la influencia, directa o indirecta, de las Esquirla.
 
-#### The War of Reckoning
-For more information, see [[War of Reckoning\|War of Reckoning]].
-Opening in 1167, the war between the [[Alethkar\|Alethi]] and the [[Listeners\|Listeners]] started with the [[Assassination of Gavilar\|Assassination of Gavilar]] by [[Szeth\|Szeth]], who would come to be known as the Assassin in White, on the orders of the listeners who had learned that [[Gavilar Kholin\|Gavilar]] had been trying to bring about the return of the [[Fused\|old listener gods]]. The Alethi [[Highprince\|Highprinces]] would then head to the [[Shattered Plains\|Shattered Plains]] where they fought a war of attrition against the listeners. The majority of the Alethi armies were on the Plains, including most of their [[Shardwielding\|Shardbearers]].
-As the years went on the fighting devolved into contest between the Highprinces and the listeners over the gemhearts of [[Chasmfiend\|chasmfiends]] which could be used to grow food for the armies. Throughout the war, [[Venli\|Venli]] had been manipulated by [[Ulim\|Ulim]] towards finding [[Regal\|forms of power]] in order to bring about the [[Everstorm\|Everstorm]], though this was under the guise of helping the listeners. After 7 years of war, [[Dalinar Kholin\|Dalinar Kholin]] would lead his army in addition to those of [[Aladar\|Aladar]], [[Roion\|Roion]], and [[Sebarial\|Sebarial]] to the center of the Plains, [[Narak\|Narak]] during the Weeping.
-During the [[Battle of Narak\|Battle of Narak]], the listeners summon the Everstorm and the [[Stormfather\|Stormfather]] sent an unexpected [[Highstorm\|highstorm]] to the Plains. Lucky, [[Shallan Davar\|Shallan Davar]] was able to open the [[Stormseat\|Stormseat]][[Oathgate\|Oathgate]] allowing the armies to escape to [[Urithiru\|Urithiru]]. The [[True Desolation\|True Desolation]] would start almost immediately after this battle.
-This Desolation was started by the breaking of Chanarach, who was killed by Shallan in Ishi 1167, and thus the release of the Fused back to Roshar for the first time in four-thousand-five-hundred years.
+Con el tiempo, los cantores empezaron a ponerse del lado de Odium, alimentados por la insatisfacción con un dios que creían que los había abandonado.[1][131][132] Este cambio de bando aumentaría las tensiones entre las dos especies y, junto con el deseo natural de expansión hegemónica, sentaría las bases para un futuro conflicto entre ellas.*[Falta cita]*
 
-### Lead Up to the True Desolation
-On Ishishach 1173, during the [[Battle of Narak\|Battle of Narak]], the [[Everstorm\|Everstorm]] was summoned by Odium and a collection of [[Listeners\|Listeners]]. This brought an end to the Era of Solitude, and brought forth the True Desolation. Following the True Desolation, the Alethi side of the Battle of Narak came across an oathgate leading to Urithiru, which they promptly occupied as their base of operations.
+En el plazo de cincuenta años, los humanos, especialmente los que estaban bajo el dominio de Makibak, se sintieron insatisfechos con lo que se les daba y con el trato que recibían de los cantores si iban al este.[76] El conflicto entre los humanos invasores y los cantores que vivían en Roshar se convirtió en la [[Primera Desolación]].[138] En algún momento durante esta, [[Talenel]] intentó matar a Cultivación, pero fracasó en su intento. A causa de esta tentativa, sería maldecido.[139][140]
 
-#### Battle of Thaylen Field
-For more information, see [[Battle of Thaylen Field\|Battle of Thaylen Field]].
-  Map of the conflict situation after the Battle of Thaylen Field
-The first true battle of the True Desolation. It began with the singer fleet sailing from [[Marat\|Marat]] to [[Thaylenah\|Thaylenah]] which was a weaker military power and had been hit hard by the Everstorm. The fleet would arrive at [[Thaylen City\|Thaylen City]], but the fighting would not start with the singers, as the Unmade Nergaoul would arrive and turn the forces of [[Amaram\|Amaram]] to Odium’s side.
-During the battle Dalinar Kholin and Odium would meet and Odium would try to claim Dalinar by using his memories and Nergaoul against him. Dalinar would rebuke Odium and would swear the Third Ideal, opening [[Honor's Perpendicularity\|Honor's Perpendicularity]] allowing [[Kaladin\|Kaladin]], [[Shallan\|Shallan]], and [[Adolin\|Adolin]] to join the battle. The limited Radiant forces would be instrumental in defeating the singer army who would have to retreat.
-At the end of the battle, the [[Unmade\|Unmade]] [[Nergaoul\|Nergaoul]] was sealed away in the [[King's Drop\|King's Drop]]. The Unmade was studied for a period following his being sealed away, but he was eventually locked in an aluminum box and hidden away at the bottom of the ocean to keep him out of enemy hands.
+La creación de los [[Fusionado\|Fusionados]] por parte de Odium llevó a Honor e Ishar a comenzar a planear la creación de los [[Heraldo\|Heraldos]].[141][142] Ishar establecería las [[Conexión\|Conexiones]] entre los Heraldos y Honor. Cada uno juró lealtad a Honor en el orden en que serían conocidos (Jezrien, Nale, Chanarach, etc.). A Hoid se le ofreció un lugar, pero sería [[Talenel]] el que lo ocuparía.[139][140]
 
-#### Expedition to Aimia
-For more information, see [[Expedition to Akinah\|Expedition to Akinah]].
-After the rediscovery of the [[First Dreams\|First Dreams]], by a [[Thaylenah\|Thaylen]] war ship. At around the say time [[Rysn\|Rysn]]’s pet [[Larkin\|larkin]], [[Chiri-Chiri\|Chiri-Chiri]], was reaching the stage in her growth where she needed to return to the island of [[Akinah\|Akinah]]. This prompted Rysn to lead an expedition to [[Aimia\|Aimia]] on her ship the [[Wandersail (1174 ship)\|Wandersail]]. The [[Coalition of monarchs\|Coalition]] hoped to discover if the [[Oathgate\|Oathgate]] on the island was operation or not. The [[Sleepless\|Sleepless]] [[Nikliasorm\|Nikli]] caused various types of sabotage in an effort to stop the expedition.
-The crew eventually made it to the island, where [[Lopen\|Lopen]], [[Huio\|Huio]], [[Rushu\|Rushu]], and a number of sailors land on the island to search for loot and to check on the Oathgate, but discover a fake Oathgate. At the same time, Rysn and Cord followed Chiri-Chiri into a cavern under the island where Cord discovers a suit of [[Shardplate\|Shardplate]] and eight [[Soulcaster\|Soulcasters]]. This is where Rysn becomes the [[Dawnshard\|Dawnshard]] of Change and negotiates her and her crew’s freedom from the Sleepless. The Oathgate would turn out to be functional, but would not be unlocked.
+Cincuenta años antes de la creación de los [[Heraldo\|Heraldos]], Honor, Cultivación y Odium firmaron un contrato diseñado por Cultivación y vinculado por Honor. Este acuerdo estipulaba cómo podían interactuar las Esquirlas, restringía el poder de la [[Potenciación\|potenciación]], y atrapaba a las tres Esquirlas en el sistema roshariano. Esto hizo que el planeta adoptara a Odium como lo había hecho con Cultivación y Honor.[1]
 
-#### Singer Occupation of Urithiru
-For more information, see [[Occupation of Urithiru\|Occupation of Urithiru]].
-In 1175, an invasion of Urithiru was proposed by the newly awakened [[Raboniel\|Raboniel]] To facilitate the plan they set up the [[Emuli offensive\|Emuli offensive]] and the Veden betrayal as a distraction. Raboniel and her forces were dropped off by Heavenly Ones several weeks away from the tower and then hiked up to the tower through the caverns that led to the basement. The singer force would dispatch of the human guards and would enter the pillar room, where Raboniel would start to corrupt the [[Sibling\|Sibling]] causing all the remaining Radiant to fall unconscious, except for [[Kaladin\|Kaladin]] and [[Lift\|Lift]] who only lost their powers. Raboniel would have [[Moash\|Moash]] use his [[Honorblade\|Honorblade]] to open the [[Kholinar\|Kholinar]] [[Oathgate\|Oathgate]] to bring further forces.
-The Sibling would inform [[Navani\|Navani]] about the corruption via [[Spanreed\|spanreed]]. Navani would then have Battalionlord [[Teofil\|Teofil]] lead an attack into the pillar room hoping that they could disable whatever Raboniel had done. This attack would be destroyed when [[Lezian\|The Pursuer]] joined the fight. Teofil’s men bought Navani the time needed to activate a shield, by using one of the four nodes, around the pillar which would keep Raboniel from further corrupting the Sibling though this did cost them one node which did weaken the shield. Navani would soon after be captured by the singers.
-Kaladin would evade capture while transporting an unconscious [[Teft\|Teft]] by hiding in a room that he was led to by the Sibling. The next day, the Sibling would inform Navani that another node had been found. Kaladin would then be informed and he would go face Lezian and Raboniel with only a spear and half of his power. The node would end up corrupted and destroyed, which further weakened Kaladin’s powers. Due to these events, Navani would have the glove made by [[Tomor\|Tomor]] left for Kaladin.
-A few days later, the Sibling told Navani about a node in a well in the Breakaway market, which Raboniel overheard and would head towards it. Frantic, the Sibling told Kaladin that another node had been found in the Breakaway market. Kaladin would go down there and used the glove to simulate his Lashings. After fighting both Lezian and [[Leshwi\|Leshwi]], Kaladin dove into the well and destroyed the node before Raboniel could corrupt it. This was a trap as Lezian placed a lid on the well. Kaladin then had to descend down the well and out of the tower into a highstorm. Dalinar would then saved Kaladin who informed him of the true situation in the tower.
-After Kaladin’s fight, the human population would begin to rise up. Kaladin was heavily injured and was not healing, so [[Venli\|Venli]], [[Rlain\|Rlain]], and [[Dabbid\|Dabbid]] would save Lift who could heal Kaladin. Lift also reawakened Teft. In an attempt to free the tower, Kaladin, Teft, Lift, and Dabbid would try to reawaken the captured Radiants. Lift and Teft would go to the infirmary where the Radiants were held, while Kaladin faced Lezian. In the infirmary, Lift and Teft faced Moash who would cut through Lift’s legs and would injure Teft before using a [[Raysium\|raysium]] dagger to kill Teft’s spren, [[Phendorana\|Phendorana]]; the shock of which allowed Moash to kill Teft and destroy the final node. Kaladin forced the Pursuer to flee during their fight, titling him as the Defeated One. After becoming insensate from seeing a dead Teft, and the Pursuer coming to kill him, Kaladin stuck the Pursuer in his last body to a wall and used a Reverse Lashing to rip his head off. Kaladin then chases after the [[Fused\|Fused]] holding his father. This chase would lead to them falling towards the base of the mountain. As this was during a highstorm, Dalinar gave him more time, during which Kaladin swore the Fourth Ideal and saved his father.
-During the Occupation, Navani and Raboniel worked together to discover [[Anti-Voidlight\|Anti-Voidlight]], through which they were able to bring permanent death to the Fused. Following this discover, Raboniel was able to discover [[Anti-Stormlight\|Anti-Stormlight]], to be used as a weapon against Spren and the Knights Radiant.
-While the fight near the infirmary was happening, Navani attacks Raboniel using a raysium dagger with some Anti-Voidlight and some [[Fabrial\|fabrials]] she had built during her captivity. As Raboniel is disabled by the fabrials, Navani stabbed Raboniel with the dagger, though it does not kill her. Suddenly Moash appears and Navani runs towards the pillar while the dying Raboniel tries to slow Moash. When she reaches the pillar, she sings the Rhythm of the Tower with the Sibling and bonds the spren, effectively ending the invasion as Kaladin forces the singer forces to leave.
+![[attachments/250px-La-historia-del-hombre.png|Una perspectiva <<Vorin\|vorin>> sobre la historia de la Humanidad, por <<Greg Call\|Greg Call>>]] 
 
-#### Expedition to Emul and Ascension of Taravangian
-For more information, see [[Emuli offensive\|Emuli offensive]].
-  Map of the conflict situation after the Liberation of Urithiru
-After his recovery from [[Hearthstone\|Hearthstone]], the famed [[Herdaz\|Herdazian]] general [[Dieno\|The Mink]], suggested an assault into [[Emul\|Emul]] as that is where the singers were the weakest and had been using [[Order of Skybreakers\|Skybreakers]] to distract from that. [[Taravangian\|Taravangian]] would send twenty thousand Veden soldiers for the assault in preparation for his betrayal of the [[Coalition of monarchs\|Coalition of monarchs]], though Dalinar had been prepared for it.
-Early into the expedition Odium visited Taravangian and gave him the order to betray the Coalition armies as a distraction from the invasion of Urithiru. This betrayal was quickly ended with Taravangian arrested and the Veden army practically destroyed, even though it was reenforced with a small force of singers and Skybreakers. After a strategy meeting, the [[Highprince\|Highprince]] [[Ruthar\|Ruthar]] began disparaging [[Jasnah\|Jasnah]] leading to a duel wherein he ‘died’ but was quickly healed by [[Renarin\|Renarin]]. This event was used to outlaw honor duels in Alethkar. Later in the expedition Jasnah would use her Shardplate in order to engage in a battle. It is around this time that Taravangian would begin to manipulate Szeth for his plan to eliminate Odium. [[Sja-anat\|Sja-anat]] would have Renarin deliver two gemstones containing corrupted spren to Taravangian, who planned to use them as bait for Odium.
-During the expedition, Dalinar meets the Herald [[Ishar\|Ishar]], and Jasnah and [[Hoid\|Wit]] begin drafting the contract for the [[Contest of champions\|Contest of champions]], which Odium and Dalinar enter after the meeting with Ishar.
-Taravangian was assassinated by Szeth, who had been enraged after learning that his father was likely dead, while being met by Odium. On his transition to the Cognitive Realm, he managed to kill Odium's Vessel with the Cognitive Aspect of Nightblood, and took the Shard for himself. Thus, he ascended as the new Vessel of Odium, while leaving the destroyed body of Rayse behind to be mistaken for himself.
+### Las Épocas Heráldicas
 
-#### Contest of Champions
-For more information, see [[Contest of champions\|Contest of champions]].
-The Contest of Champions between Odium and Dalinar, wherein the fate of Roshar and the Oathpact was to be decided, was planned to occur on Palahanah 1175. The deal was struck initially towards the beginning of the war, and the final terms were set around the end of the Occupation of Urithiru using a contract drafted by Hoid and Jasnah. Due to a loophole in the contract, Odium sent forces to [[Azir\|Azir]], [[Thaylenah\|Thaylenah]], and the [[Shattered Plains\|Shattered Plains]] in an attempt to capture and claim them before the Contest.
-On the day of the contest, just after his return from the [[Spiritual Realm\|Spiritual Realm]], Dalinar met Odium at the top of Urithiru as agreed. It was then that Odium revealed his champion, [[Gavinor Kholin\|Gavinor Kholin]] who Odium had swapped as [[Navani\|Navani]] left the Spiritual Realm, and then prepared for what appeared to him to be twenty years. Unable to kill Gavinor, Dalinar would briefly Ascend to Honor, before breaking all oaths made by Honor, which included the one holding Odium to Roshar. This also made him lose the [[Shard\|Shard]]. 
-Following this, Odium claimed Honor, becoming [[Retribution\|Retribution]] and killed Dalinar, who still arguably won because by freeing Odium, he made the other Shards pay attention to him, as he once again became a threat. Furthermore, Dalinar's actions had removed Odium’s time to prepare for his conquest of the [[Cosmere\|cosmere]].
-
-#### Second Battle of Narak
-For more information, see [[Second Battle of Narak\|Second Battle of Narak]].
-
-The [[Second Battle of Narak\|Second Battle of Narak]] began when almost a thousand [[Fused\|Fused]] (accounting for nearly half of the battle capable Fused), a force of [[Order of Skybreakers\|Skybreakers]], and at least one [[Thunderclast\|thunderclast]] marched on the [[Shattered Plains\|Shattered Plains]]. At the same time, other forces were heading towards [[Azimir\|Azimir]] and [[Thaylen City\|Thaylen City]]. This was in an attempt to capture the capital of the Shattered Plains, [[Narak\|Narak]], so that after the [[Contest of champions\|Contest of champions]] Odium would hold the land as there was a loophole in the contract that he could exploit. The Coalition would decide to send a force of three hundred [[Knights Radiant\|Radiants]] led by [[Sigzil\|Sigzil]] to the Shattered Plains to counter the Fused. Odium would assign [[El\|El]] to lead his army and had him use the [[Unmade\|Unmade]] [[Dai-Gonarthis\|Dai-Gonarthis]] to bring additional forces to the battle.
-
-
-Sigzil would arrive at the Plains on the fourth of the ten days. The battle was divided across four plateaus: Narak One, which held the city of Narak; Narak Two, which held the [[Oathgate\|Oathgate]]; and Naraks Three and Four, which were two adjacent plateaus. Sigzil would suggest that they defend all four plateaus so that the enemy would waste time breaking through the defenses on Naraks Three and Four before they could get to the important Naraks One and Two. This allowed them to predict how the battle would go.
-The next day, the battle began with Windrunners intercepting squads of [[Shanay-im\|Heavenly Ones]] with boulders meant to crush the defenders. The fighting would continue to rage on for a few days, with Narak Four being abandoned on the second day after Sigzil’s arrival and Narak Three being lost two days later. On the day before the Contest, Sigzil would meet with [[Venli\|Venli]] of the [[Listeners\|listeners]] who was in a similar no win scenario. They decided to have [[Jasnah\|Jasnah]] make a treaty with the listeners where in the listeners would have control of the Plains. This is also the day where the humans would retreat to Urithiru, ending the battle. Also, Sigzil would break his bond with his spren [[Vienta\|Vienta]] to save her from death at the hands of [[Moash\|Moash]]. The Fused would retreat when they learned of the treaty during the Contest and [[Retribution\|Retribution]] would admit that he would have to honor their sovereignty.
-
-#### Battle of Azimir
-For more information, see [[Battle of Azimir\|Battle of Azimir]].
-
-When [[Dalinar\|Dalinar Kholin]] made the contract for the [[Contest of champions\|Contest of champions]] with [[Odium\|Odium]], it was agreed that afterwards the borders would be settled as they were at the time and [[Rayse\|Rayse]], the [[Vessel\|Vessel]] of the Odium said he would not exploit any loopholes. But when [[Taravangian\|Taravangian]] took up the [[Shard\|Shard]], he was able to exploit loopholes in the contract. There was only one major one: that if he were able to take the capitals of a nation, it would belong to him. Thus in an attempt to claim the [[Azir\|Azir]] by taking the capital, [[Azimir\|Azimir]] by using its [[Oathgate\|Oathgate]] to transfer the army from the [[Cognitive Realm\|Shadesmar]]
-The Coalition learned of the threat to [[Azimir\|Azimir]] when [[Adolin Kholin\|Adolin Kholin]] and [[Shallan Davar\|Shallan Davar]] returned to Urithiru after the trial in [[Lasting Integrity\|Lasting Integrity]] and they would stumble upon the [[Singer\|singer]] army heading towards Azimir. This was on the first of the ten days before the Contest of champions. The Coalition would send two thousand soldiers from Urithiru under Adolin to support the Azish as an army was heading towards Azimir after fighting in [[Emul\|Emul]].
-
-
-The fighting began on the on the third day. It started with the singers pushing out of the [[Oathgate\|Oathgate]]’s control room with the defenders pushing them back. The fighting would follow a similar pattern until the fifth day, when the singers would try to kill the Azish [[Shardwielding\|Shardbearer]] [[Neziham\|Neziham]], but Adolin would stop that from happening. On the sixth day it was learned that the reinforcements were not coming as Emul and [[Tashikk\|Tashikk]] had betrayed them for [[Odium\|Odium]]. On the seventh day the tides would change, with the singers bringing in a [[Thunderclast\|thunderclast]], who was killed, but not before killing Neziham and severely injuring Adolin. The signers would also take control of the dome around the Oathgate and the defenders would start to fight the singers at the various openings in the dome. The fighting would continue through the ninth day with all available people being drawn in to hold the gaps. The day would end with the singers defeating the last of the defenders and seemingly taking the city. A few survivors including Adolin and the emperor [[Yanagawn\|Yanagawn]] would make it to a saferoom.
-Due to the legal definition of holding the city: was holding the imperial throne, it was decided that a group of the remaining defenders would enter the palace and hold the throne room. The group would encounter little resistance as it was meant to be a trap so that Adolin and the [[Fused\|Fused]] [[Abidi\|Abidi]] could fight. Adolin would win the fight and would call upon a group of [[Deadeye\|deadeyes]] to help his group hold off against the singers for the half hour until the Contest, thus forming the [[Unoathed\|Unoathed]]. They would be successful, with Azir being one of the few nations to avoid Odium and then [[Retribution\|Retribution]]’s grasp.
-
-
-Due to the apparent unlikelihood of the [[Coalition of monarchs\|Coalition of monarchs]] winning the [[Contest of champions\|Contest]], many nations decided to join [[Odium\|Odium]] in exchange for favorable terms. The initial betrayal of Emul and Tashikk caused issues for the defense of [[Azimir\|Azimir]] as those two countries heavily delayed the army that the defenders had been holding out for. These included [[Emul\|Emul]], [[Tashikk\|Tashikk]], [[Steen\|Steen]], [[Tukar\|Tukar]] and the rest of the Azish states, all of whom seceded from the [[Azir\|Azish Empire]]; [[New Natanan\|New Natanan]] and [[Dawn's Shadow\|Dawn's Shadow]], on the East coast; and [[Thaylenah\|Thaylenah]]. These deals were made over the course of the nine full days before the Contest. These combined with the countries that had either joined Odium ([[Jah Keved\|Jah Keved]] and [[Iri\|Iri]]) earlier in the war, had been conquered ([[Alethkar\|Alethkar]], [[Marabethia\|Marabethia]], [[Babatharnam\|Babatharnam]], [[Yulay\|Yulay]], the [[Shattered Plains\|Shattered Plains]], [[Herdaz\|Herdaz]], and [[Rira (country)\|Rira]]), or had been taken over through agents in the country like [[Shinovar\|Shinovar]]; meant that the newly [[Ascension\|Ascended]] [[Retribution\|Retribution]] controlled almost the entire world except for Azir, [[Urithiru\|Urithiru]], and in essence the Shattered Plains who he had to give their autonomy.
-Thaylenah would switch to Odium’s side after a lengthy discussion between [[Jasnah\|Jasnah]] and Odium wherein both sides tried to convince [[Fen\|Fen]] to side with them. Odium would end up pointing out Jasnah’s hypocrisy, which would be the thing that convinced Fen. Either way Odium was going to win as he had agents in the merchant council, a body with as much power as Fen, making the queen’s decision irrelevant.
-
-#### The Cleansing of Shinovar
-For more information, see [[Cleansing of Shinovar\|Cleansing of Shinovar]].
-[[Szeth\|Szeth]] and [[Kaladin\|Kaladin]] were sent by Dalinar to [[Shinovar\|Shinovar]] to heal the [[Herald\|Herald]] Ishar and to cleanse the land of the [[Unmade\|Unmade]] that had been infecting the land for decades. When they arrived, they found the [[Honorbearers\|Honorbearers]], the [[Stone Shamanism\|Stone Shamans]] that held the [[Honorblade\|Honorblades]], corrupted by the Unmade. They went to each of the ten Monasteries that were dedicated to the Honorblades, except for the [[Order of Windrunners\|Windrunner]] Monastery, and claimed the Honorblade after defeating the Honorbearer (though some were not fought in their monastery which was then visited as a formality). Along the way they encountered [[Nale\|Nale]], who was the challenge at the [[Order of Skybreakers\|Skybreaker]] Monastery. After defeating the Honorbearer of the [[Order of Dustbringers\|Dustbringer]] Monastery, Nale told Szeth that Ishar wanted to turn him into a Herald. At the Skybreaker Monastery, Nale told Szeth and Kaladin that Ishar was the corrupting influence as he had claimed the [[Well of Control\|Well of Control]]. They group would go to the [[Order of Bondsmiths\|Bondsmith]] Monastery, where they encountered Ishar. Here Szeth had to fight all the Honorbearers, he had killed including his father [[Neturo\|Neturo]], who had been turned into human [[Fused\|Fused]]. Kaladin and Szeth swore their Fifth Ideals during the fight. At the request of the [[Wind\|Wind]] in order to save the [[Spren\|spren]] from [[Retribution\|Retribution]], Ishar refounded the [[Oathpact\|Oathpact]]; and to fill [[Jezrien\|Jezrien]]’s place, Kaladin became a Herald. This time though, the Heralds’ minds would go to a place like [[Visions\|Dalinar’s visions]].
-
-### True Desolation
-For more information, see [[Night of Sorrows\|Night of Sorrows]].
-  Map of the conflict situation after the Night of Sorrows
-With the [[Ascension\|Ascension]] of [[Retribution\|Retribution]] the True Desolation began with the [[Night of Sorrows\|Night of Sorrows]] when the [[Everstorm\|Everstorm]] covered almost the entire planet. As the Everstorm consumed the [[Highstorm\|highstorm]], it caused severe time dilation around Roshar. The only areas that were not blanketed in the Everstorm were Urithiru and Azir, the two nations that did not either join Odium or fall to his armies. Though it would take a month for the sky above Azir to clear. The time dilation would last around a decade for those on Roshar and about seventy to eighty years to those on other worlds according to [[Thaidakar\|Thaidakar]].
-Even several years after the Contest of Champions, in 348 [[Catacendre\|PC]] in the Scadrian reckoning, travel to and from Roshar in Shadesmar was still considered extremely dangerous. This made interplanetary trade infeasible.
-
-### Space Age
-Long after the True Desolation, Roshar became involved in interplanetary conflicts. Some years prior to his defeat, the [[Cinder King\|Cinder King]] killed a [[Thaylenah\|Thaylen]] [[Worldhopper\|worldhopper]] and learned of Roshar from the man’s books. What he learned inspired the Cinder King to conquer all of [[Canticle\|Canticle]], forming [[Union\|Union]]. These books also described Rosharans as dangerous and war-like. They are considered uncivilized by the [[Scadrial\|Scadrian]] [[TimeTellers\|TimeTellers]].
-Roshar and Scadrial became the two main superpowers in the space age. They fought several battles, such as the [[Battle of Aheleha\|Battle of Aheleha]], and both attempted to take control of [[First of the Sun\|First of the Sun]]. The [[Aviar\|Aviar]] were of particular interest to both parties, as well as the rumored [[Perpendicularity\|perpendicularity]] on the planet. A Skybreaker was sent to First of the Sun to convince their people to ally with Roshar, but the [[First Company\|First Company]] rejected the offer.
-
-## Culture and Society
-For a list of Rosharan cultural topics, see :Category:Rosharan culture.
-Roshar is inhabited by two major sapient species who have developed complex societies, the humans and the singers, and the collective history was shaped by the conflict and relations between one another.
-The total human population of Roshar, as of the [[True Desolation\|True Desolation]], is numbered at many millions of individuals. Roshar is more populated than [[Scadrial\|Scadrial]] and [[Nalthis\|Nalthis]], but less populated than [[Sel\|Sel]].
-
-### Nations
-Roshar's population categorizes their history into a number of epochs. Most notable is the [[Silver Kingdoms\|Silver Kingdoms]] Epoch, or the Heraldic Epoch, when the [[Knights Radiant\|Knights Radiant]] kept the peace. They protected Roshar from their home, the great city of [[Urithiru\|Urithiru]]. The ten Silver Kingdoms are:
-
-
-[[Iri\|Iri]]
-[[Shin Kak Nish\|Shin Kak Nish]]
-[[Sela Tales\|Sela Tales]]
-[[Aimia\|Aimia]]
-[[Makabakam\|Makabakam]]
-[[Valhav\|Valhav]]
-[[Rishir\|Rishir]]
-[[Alethela\|Alethela]]
-[[Natanatan\|Natanatan]]
-[[Thalath\|Thalath]]
-
-Various nations rose and fall over Rosharan history, outside of the Silver Kingdoms, and thus no longer stand in the modern day:
-
-
-[[Bayala\|Bayala]]
-[[Eiliz\|Eiliz]]
-[[Revv\|Revv]]
-[[Sur\|Sur]]
-[[Tarma\|Tarma]]
-[[Akak\|Akak]]
-
-
-[[Kharbranth\|Kharbranth]]
-
-
-In the modern era, the Era of Solitude, the current division of thirty-one known countries and regions in Roshar are: 
-
-
-[[Thaylenah\|Thaylenah]]
-[[Frostlands\|Frostlands]]
-[[Alethkar\|Alethkar]]
-[[Herdaz\|Herdaz]]
-[[Jah Keved\|Jah Keved]]
-[[Tu Bayla\|Tu Bayla]]
-[[Triax\|Triax]]
-[[Tu Fallia\|Tu Fallia]]
-[[Greater Hexi\|Greater Hexi]]
-[[Marat\|Marat]]
-[[Tukar\|Tukar]]
-[[Emul\|Emul]]
-[[Azir\|Azir]]
-[[Yulay\|Yulay]]
-[[Marabethia\|Marabethia]]
-[[Babatharnam\|Babatharnam]]
-[[Desh\|Desh]]
-[[Yezier\|Yezier]]
-[[Alm\|Alm]]
-[[Tashikk\|Tashikk]]
-[[Liafor\|Liafor]]
-[[Steen\|Steen]]
-[[Aimia\|Aimia]]
-[[Shinovar\|Shinovar]]
-[[Iri\|Iri]]
-[[Rira (country)\|Rira]]
-[[Kadrix\|Kadrix]]
-[[Quili\|Quili]]
-[[Abri\|Abri]]
-[[Arak\|Arak]]
-[[Sumi\|Sumi]]
-
-### Calendar
-The Vorin calendar is divided up into ten months, with ten weeks each. Both the months and the weeks are named after the Vorin numerals (which, in turn, are derived from the names of the [[Herald\|Heralds]]), and are sometimes combined into abbreviations. Such abbreviations have the full name of the month and two suffixes, for week and day. As an example Chachel means it's the third day of the week. Interestingly, Kaladin, who gets paid once a week, refers to payday as "third pass". Presumably, this means that another way to talk about days of the week is by saying first, second, third, fourth or fifth pass.
-Each week is made up of five days, with a month being made of ten weeks or fifty days, and a year on Roshar is 500 days long, ultimately defined by the time between two [[Weeping\|Weepings]].
-Although the Rosharan year is 500 days long, these days are shorter than usual, coming in at 20 Rosharan hours, which are themselves cut down into 50 Rosharan minutes. Consequently, a Rosharan year is only 10% longer than the cosmere standard. The sun rises at the fifth hour and sets at the fifteenth. Dates are written in glyphs in order of year, month, week, and day, with each number separated by periods. For example, the third day of Ishi during the month of Ishi in the year 1173 would be written as 1173.10.10.3.
-Other cultures across Roshar have different calendars, which consequently leads to differences in recorded year between nations and cultures. One culture known to make use of a different calendar are the Unkalaki. The Tukari and Emuli, and potentially the Azish in general, in which whose reckoning deems the period from Vorin year 1167 and 1174 to be in the eighties of an unclear century and millennium. Singers can also measure the passage of time by using the Rhythms. They do this intuitively by attuning to the Rhythm of Peace.
-
-
-### Currency
-
-The primary form of currency found on Roshar are spheres, pieces of gemstone encased in a sphere of glass with one side flattened to prevent rolling. The gemstones can be any of the ten [[Polestone\|Polestones]] and there are three denominations: chip, mark, and broam. The ten gemstones are organized into five value levels with some gem types having equivalent values. These value levels are determined by [[Soulcasting\|Soulcasting]] properties, so diamonds, which can create quartz, crystal, and glass, have the lowest value, and emeralds, which can create grain, have the highest. Spheres, like all gems on Roshar, have the ability to hold and leak Stormlight. Spheres with light are referred to as infused and those without are referred to as dun. Although dun spheres can be used as currency, people are suspicious of them because light is the easiest way to determine a sphere is real.
-Because of their ability to hold Stormlight, spheres are commonly used on Roshar as a source of light. The light from spheres is considered to be steadier and more consistent than traditional light sources such as candles. It can be expensive, however, as spheres are also used for currency, so the use of spheres as a source of light is often a sign of wealth. Diamonds are considered the best light source because it is both the cheapest and the closest to natural light.
-The denomination of spheres in eastern Roshar is weaker than in the west, with some people drilling holes in spheres to carry them on strings. Unencased gems can also be used as currency in some places, often with an upcharge for being more difficult to authenticate.
-The [[Shin\|Shin]] use coins made of [[Greatshell\|greatshell]] carapace instead of gemstones.
-Glass beads without gemstones inside are called 'Ends', and are mainly used as gambling tokens.
-
-### Food and Drink
-A wide variety of alcoholic drinks can be found on Roshar.
-
-#### Wines
-  Types of Rosharan wine
-On Roshar, the term "wine" refers to a number of alcoholic drinks, only a small subset of which are made of fermented fruit. The use of the term "wine" is the result of linguistic shift, much in the same way that all birds became [[Chicken\|chickens]] and all small crustaceans became [[Cremling\|cremlings]]. The alcohols that fall under the term "wine" are categorized by strength and color, with different colors denoting different alcohol content. Additionally, the stronger "wines" are actually distilled spirits.
-In order from weakest to strongest, those are:
-
-**Pink**, which typically has a distinct floral taste. It's said to assist alertness. This wine is actually a juice and has no alcoholic content.
-**Orange**, fruity and with notes of ginger, although apparently it's not made of fruit.
-**Yellow**, which has a deep, "bold" taste while being weak enough to drink casually.
-**Auburn**, spicy and with a earthy aroma -- this could be closest to red wine, as it's made of fermented fruit.
-**Red**, said to be "flavorful with a pleasant burn."
-**Sapphire**, with a taste of nuts and honey, made of [[Lavis\|lavis]] grain. It's usually infused, and the closest equivalent to whiskey.
-**Blue**, tasting of berry and lemon.
-**Violet**, the strongest, typically with an aroma of sandalwood.
-Within those colors, a number of different wines exist -- for example, among the sapphire varieties are **kimik**, **vari** and **Veden saph**. While generally the wine colors are standardized, they gain their color by intentional colored infusions, and are occasionally made without them.
-
-#### Other Beverages
-  Rosharan drinks
-Apart from wines, Roshar has a number of other alcoholic drinks. Among those is beer, of which the most popular variety appears to be [[Mudbeer\|mudbeer]], often drunk to warm up. Another drink is a liquor called [[Honu\|honu]], which comes in several varieties that differ in strength. Both beer and honu are made from [[Lavis\|lavis]] grain.
-The [[Unkalaki\|Unkalaki]] people have a number of their own alcoholic beverages. This includes a brownish drink called [[Shiki\|shiki]], which has to be chilled overnight, and the infamous Horneater lager, which is far stronger than regular beers, with one bartender claiming it melts their cups. Strongest among the Horneater beverages is the  **Horneater white**. A clear, distilled moonshine, it is the strongest known alcohol on Roshar (with the possible exception of some violet wines). It is known to strip paint, and can apparently be deadly to non-Unkalaki. It is comparable to .
-Other, unspecified alcohols drank across Roshar include a variety of ciders, juices and lagers.
-
-#### Drinking Culture
-[[Vorinism\|Vorin]] parties typically involve wine of the weakest colors, watered down to prevent the participants from getting drunk too quickly. Sapphire appears to be the strongest color imbibed casually, and the phrase "to be in (someone)'s violets" refers to a person being heavily, perhaps dangerously drunk.
-Beer and [[Mudbeer\|mudbeer]] are typical casual drinks, commonly served in taverns. Among [[Unkalaki\|Unkalaki]], mudbeer is also used for duels - the winner is decided by who can drink the most without passing out.
-Like most processes on Roshar, the act of drinking has its own dedicated [[Spren\|spren]]. Winespren, or [[/wiki/Spren#Alespren]], appear near people who are heavily intoxicated, taking form of small bubbles clinging to nearby objects. They are considered quite rare or even nonexistent, as they require a person to be deeply drunk before they appear, which can also lead to the assumption that an alespren sighting was simply a drunken hallucination; however, both [[Axies\|Axies]] and [[Nazh\|Nazh]] attest to their existence.
-
-### Languages
-The languages on Roshar can be grouped into five main language families. The [[Vorin\|Vorin]] language family primarily contains languages spoken in the east. [[Alethi\|Alethi]], [[Veden\|Veden]], and [[Herdazian\|Herdazian]] are the most closely related, with [[Thaylen\|Thaylen]] a bit more distant. [[Natan\|Natan]], another Vorin language, is nearly dead. This family does include some minor languages like [[Bavland\|Bav]]. [[Kharbranthian\|Kharbranthian]] is not considered its own language and is instead a dialect.
-The next language family, [[Makabaki\|Makabaki]], contains around thirty languages, most of which are split off from [[Azish\|Azish]].
-The [[Iri\|Iri]] language family contains Iriali, [[Riran\|Riran]], [[Reshi\|Reshi]], [[Selay\|Selay]] and various [[Purelake\|Purelake]] dialects, and other surrounding languages.
-The Dawnate language family are languages with roots in the [[Dawnchant\|Dawnchant]]. These include [[Shin\|Shin]], [[Listener\|Listener]], and [[Unkalaki\|Unkalaki]]. They share similar grammar, but the vocabulary is quite different.
-The Aimian language family has two very different languages that get lumped together. Presumably the two languages are related to the [[Siah Aimian\|Siah]] and [[Dysian Aimian\|Dysian]] Aimians.
-Spren in Shadesmar speak their own languages, of which we have little information on.
-Rosharan phrases and curses often have distinct connotations specific to Roshar, such as mentioning Stormfather or storms in some way. [[Alethi\|Alethi]] and other [[Vorin\|Vorin]] cultures are also likely to use [[Almighty\|Almighty]] or [[Heralds\|Heralds]] in their phrases, while [[Singer\|Singer]] / [[Listener\|Listener]] phrases would often use rhythms or tones.
-
-#### Writing
-There are at least five Rosharan writing systems, the Alethi [[Women's script\|Women's script]], [[Thaylen script\|Thaylen script]], the [[Glyphs\|Glyphs]], the [[Azir\|Azish]] script and the [[Shin\|Shin]] warrior script.
-Vorinism teaches that it is unnatural and not masculine for men to read and write in the Alethi script.
-Although men being able to read Glyphs is permitted, people have a heavy prejudice towards [[Stormwarden\|Stormwardens]], who have adapted glyphs into a full writing system, although this prejudice is largely due to the Vorin teachings about those who claim to see the future.
-[[Glyphs\|Glyphs]] are largely logographic, meaning writing symbols or pictures to convey ideas, rather than an alphabet like The Women's script.
-Thaylen is an abjad, meaning it has little to no written vowels, instead, vowels are inferred. An example of this is the name of the slaver [[Tvlakv\|Tvlakv]].
-Thaylen is typically written vertically, but is sometimes written left to right
-[[Dalinar\|Dalinar]] describes the Azish writing system as looking like the tracks cremlings make.
-
-### Singer Society
-For more information about the Singers, see [[Singer\|Singer]].
-Though once the planet's dominant species, in the [[Era of Solitude\|Era of Solitude]], the [[Singer\|singers]] have been subdued by humans. The majority of their species are [[Parshmen\|parshmen]], singers whose [[Identity\|Identity]] and [[Connection\|Connection]] have been stripped from them by the capture of [[Ba-Ado-Mishram\|Ba-Ado-Mishram]], rendering them mostly docile and wordlessly obedient. The singer culture of old has only been preserved by the [[Last Legion\|Last Legion]], or listeners, on the [[Shattered Plains\|Shattered Plains]] - the last enclave of non-[[Parshmen\|parshmen]] singers on Roshar - and the [[Fused\|Fused]], spirits of long-dead singers, on [[Braize\|Braize]].
-Among the listeners, the Fused are considered gods - however, they are highly dangerous to interact with, and the listeners fled to what became the [[Shattered Plains\|Shattered Plains]] to escape their influence. In the present day, but prior to the [[Everstorm\|Everstorm]], they were ruled by the Five, a council composed of representatives of each form the listeners could assume. History and knowledge are passed down among them mostly in form of songs, set to the [[Rhythm\|Rhythms]] that all singers can attune to.
-Following the Everstorm, the previously lost Identity and Connection were restored to the parshmen, returning them to full sentience. The listeners, on the other hand, were all but decimated, first by the storm and then by becoming possessed by the Fused, with only a small group escaping west. The current singer culture, such as it is, is mostly based around following the word of the Fused like gospel; however, the former parshmen retain some of the culture of their states of origin - for example, in [[Azir\|Azir]] they attempted to sue the government for backpay, while in [[Thaylenah\|Thaylenah]], they took to the sea.
-
-  A map showing some of the spren cities in <<Shadesmar\|Shadesmar>>.
-### Spren Society
-Within [[Shadesmar\|Shadesmar]], the sentient [[Spren\|spren]] have their own countries. Among those is a [[Honorspren\|honorspren]] state, with its capital in the city of [[Lasting Integrity\|Lasting Integrity]] and a number of strongholds, as well as a [[Highspren\|Highspren]] country, and a city-state of the [[Cryptic\|Cryptics]]. There are also free cities, such as [[Celebrant\|Celebrant]], where various spren intermingle. This includes [[Cultivationspren\|cultivationspren]], which, though ruled by a council called the [[Ring\|Ring]], do not have holdings of their own. However, even the "ethnic" spren states do not appear to be strictly isolationist - for example, honorspren military ships are partially crewed by [[/wiki/Spren#Mistspren]].
-As the inversion of the [[Physical Realm\|Physical Realm]] and its supercontinent, Shadesmar is mostly composed of the sea of beads, with a number of narrow peninsulas and islands corresponding to Physical rivers and lakes. As such, travel is done mostly by boat. Merchant and military ships, pulled by teams of harnessed [[Mandra\|mandras]], traverse the vast spaces between the cities, ferrying goods, news and travellers. Trade with lands outside of Roshar isn't unusual - in Celebrant, one may buy canned food (presumably from [[Scadrial\|Scadrial]] or some [[Worldhopper\|worldhopper]] settlement) and [[Nalthis\|Nalthian]] artwork. The price of various items is largely based on their permanence in the Cognitive Realm, with the most persistent objects selling for thousands of broams.
-The relationship between various spren kinds appears to have its own share of political turmoil. Several years prior to the [[Everstorm\|Everstorm]], the honorspren tried and failed to conquer the rest of Shadesmar, making the other spren unfriendly towards them. By contrast, Cryptics are generally understood to be unwilling to expand beyond their city; however, they are also widely considered to be uncomfortable company.
-After the events of the [[Recreance\|Recreance]], spren have mixed opinions of humans. [[Reachers\|Reachers]], [[Inkspren\|inkspren]], and older honorspren are generally opposed to any attempt to restore contact, while cultivationspren, Cryptics, and younger honorspren are supportive of new [[Nahel bond\|Nahel bonds]], albeit cautiously so.
-
-### Secret Organizations
-There are many secret organizations on Roshar, potentially nine. These include worldhopping organizations with a strong presence on Roshar, such as the [[Ghostbloods\|Ghostbloods]], the [[Ire\|Ire]], the [[Seventeenth Shard\|Seventeenth Shard]], and the [[Sleepless\|Sleepless]]; as well as strictly Rosharan organizations such as the [[Skybreakers\|Skybreakers]], the [[Sons of Honor\|Sons of Honor]], the [[Diagram (group)\|Diagram]], and the [[Envisagers\|Envisagers]].
-The Ire are a [[Selish\|Selish]] group with unknown motivations, although they sell things on Roshar. The Ghostbloods are a group led by [[Thaidakar\|Thaidakar]] who are trying to establish an Investiture monopoly by using the [[Oathgates\|Oathgates]] and Stormlight. The Seventeeth Shard is an anti-interventionist worldhopping organization. Meanwhile, the Sleepless on Roshar were focused on protecting the Dawnshard underneath Akinah, until it was taken up by [[Rysn\|Rysn]] who they now protect.
-As for the Rosharan organizations, most of them have goals that in some way relate to [[Surgebinder\|Surgebinders]] and/or the True Desolation. For example, the Sons of Honor want to start the True Desolation to bring back the Heralds, while their splinter group the Envisagers want to bring back Surgebinders. Counter to that, the Skybreakers want to kill the Radiants in order to stop the True Desolation. The Diagram focuses on saving people from what they see as the inevitable True Desolation.
-
-### Prejudices
-Rosharans would be distrustful of albinos, partially due to their reddish eyes.
-
-## Planetary System
-  Roshar and its surrounding celestial bodies
-  Roshar Moonrise Table
-For more information, see [[Rosharan system\|Rosharan system]].
-Roshar is the second planet from its sun.
-
-### Moons
-For most of its existence, Roshar has possessed three natural satellites. The first and smallest moon is violet **Salas**. The middle moon is **Nomon**, which is a bright pale blue. The final moon is **Mishim**, which is smaller than Nomon and green. 
-Generally, the moons' colors echo Roshar's [[Shard\|Shards]], in order: [[Odium\|Odium]], [[Honor\|Honor]], [[Cultivation\|Cultivation]]. The Shin refer to the moons as the Three Sisters, and call each moon by its order, with Salas being the First Sister, Nomon the Second Sister and Mishim the Third Sister, while in [[Natanatan\|Natanatan]], Nomon is considered to be male. The [[Singer\|singers]] call Nomon Honor's Moon.
-All three moons rise and fall in the same order every night and have highly unstable orbits on an astronomical timescale. They complete two orbits per day. These moons are relatively small. They orbit relatively close to the surface, and during the night they come closer than their geosynchronous orbit altitude. Aside from the darkness of the seventeenth hour (sometimes known as the **hateful hour**), one moon is always visible in the night sky.
-Prior to Honor's arrival in the system, the planet also had a fourth moon, which died and fell. Fragments of this moon are buried underneath the land that would become the [[Shattered Plains\|Shattered Plains]]. These fragments hide their surroundings from even the sight of a Shard, and are made of something greater than [[Aluminum\|aluminum]]. When Honor and Odium clashed over [[Natanatan\|Natanatan]], the fragments reacted to their discordant tones and liquefied the surrounding land in a symmetrical pattern, forming the Shattered Plains. The [[Sleepless\|Sleepless]] are aware of the fourth moon and its fragments, and appear to have used their ability to conceal their surroundings to hide from the Shards of Roshar. Even the Shards do not fully understand the nature of the fourth moon.
-
-### Stars and Constellations
-Other notable features of Rosharan sky are [[Taln's Scar\|Taln's Scar]] and [[Tear\|Reya's Tear]]. The Scar is a great swath of red stars that stand out against the white ones. It is important in Rosharan astrology, particularly its position on one's seventh birthday. The [[Tear\|Tear]] is a particularly bright star, named after a single tear shed by a woman named [[Reya\|Reya]] from Rosharan mythology.
-
-### Other Planets
-There are two other telluric planets in the [[Rosharan system\|Rosharan system]]: [[Braize\|Braize]] and [[Ashyn\|Ashyn]]. Both of them are currently inhabited. The remaining celestial bodies in the system are ten gas giants, named after Vorin numerals, which are separated from the telluric planets by an asteroid belt.
-
-## Trivia
-Although the word "dozen" is often used in the [[The Stormlight Archive\|The Stormlight Archive]], Rosharans actually would say tens instead and Brandon just translated "tens" into "dozens" to make the book easier to read.
-At some point, the Rosharan supercontinent was originally planned to be shaped like a cymatic pattern, but this idea was scrapped in favor of a Julia Set. In [[The Way of Kings Prime\|The Way of Kings Prime]], it was laid out in a three-pronged shape.
-There is no chocolate on Roshar.
-Roshar is of interest to several powers in the cosmere, as it is a world where pure Investiture is incredibly easy to come by.
-Due to the influence of  on Vorin Theology and the Surgebinding chart, it is likely the importance of ten on Roshar is based on the ten  of the .
-
-
-https://coppermind.net/wiki/Roshar
+#### Las Desolaciones
+
+*Artículo principal:* [[Desolación]]
+
+Las [[Desolación\|Desolaciones]] fueron conflictos entre la humanidad y los [[Portadores del Vacío]]. La primera Desolación tuvo lugar cuando los humanos invadieron Roshar desde la tierra que se les había concedido.[138] Algunos de los cantores fueron infundidos con la [[Investidura]] de Odium y se convirtieron en los [[Fusionado\|Fusionados]]. Según los Heraldos, solo existen unos cuatro mil Fusionados en total.[143] Los Fusionados no pasaban al [[Más Allá]]; en cambio, renacían en los cuerpos de los cantores.
+
+Para combatir esto, los [[Heraldos]] hicieron un trato con Honor llamado el [[Juramento]]. Este acuerdo selló a los Fusionados en Braize. Sin embargo, había una laguna. Los Heraldos podían optar por permitir que los Fusionados regresaran a Roshar, por lo que fueron capturados en Braize y torturados. El regreso de Heraldos y Fusionados y el conflicto que se producía entonces se bautizó como las Desolaciones.[144] Los spren empezaron a imitar las [[Hoja de Honor\|Hojas de Honor]] de los heraldos y se formaron los [[Caballeros Radiantes]]. Estos últimos ayudaban a luchar y a reconstruir la sociedad tras cada Desolación.[145]
+
+Cada Desolación devolvió a la humanidad a la Edad de Piedra.[146][137] El proceso de aislar a los Fusionados se conoce como Aislamiento.[127][147] Cada intervalo entre guerras fue un período de progreso que condujo a la siguiente Desolación.[148] Así, la historia humana en Roshar se definiría por un ciclo de intervalo entre guerras y Desolación, donde la humanidad progresa,[148] y donde retrocede.[146][137]
+
+El tiempo durante este período se dividió en épocas de varios siglos, que a su vez se dividen en años.[149][93] Actualmente se desconoce el método exacto para definir cuándo comienza o termina una época.[150] Una Desolación comenzó a mostrar signos de que ocurriría en la Octava Época, año 337, cuando una pequeña aldea en [[Natanatan]] fue atacada por la [[Esencia de Medianoche]].[149]
+
+Alrededor de seis mil años antes de la Noche de las Penas, Honor y Cultivación crearon al [[Hermano]] a partir de la esencia de la Piedra, mezclada con su propia Investidura.[63] El Hermano llegaría a desempeñar un papel vital en las Desolaciones, actuando como la mente de Urithiru y uno de los tres spren Forjadores de Vínculos.*[Falta cita]*
+
+Al final de una Desolación cincuenta años antes de la Última Desolación, Honor y Odium chocaron sobre [[Sedetormenta]] o [[Natanatan]] en general. En el suelo de esta región yacían los restos de una cuarta luna hecha de un metal desconocido para Honor. Estos restos reaccionarían con la onda de choque causada por Honor y Odium, licuando el suelo en un patrón que provocaría la creación de las [[Llanuras Quebradas]]. Fue después de este acontecimiento cuando Honor hizo un pacto con la [[Deshecho\|Deshecha]] [[Ba-Ado-Mishram]] para derrotar a Odium.[7]
+
+El tiempo entre cada Desolación se acortaba con cada una de ellas. Al principio había siglos entre Desolaciones, que con el tiempo se acortaron a décadas, que finalmente se convirtieron en un solo año entre la Última Desolación y la inmediatamente anterior.[93]
+
+#### La Última Desolación
+
+*Artículo principal:* [[Última Desolación]]
+
+![[attachments/618px-Oathpact_Abandoned_by_Petar_Penev.jpg|La Última Desolación]] 
+
+>“*Se ha…, se ha tomado una decisión. Es hora de que el Juramento llegue a su fin. *”
+>\- Las palabras de Jezrien a Kalak[151]
+
+Al final de la [[Última Desolación]], cenra de unos cuatro mil quinientos años antes de la Verdadera Desolación,[152] nueve de los diez Heraldos habían sobrevivido al combate. Como de costumbre, debían regresar a [[Braize]] para contener a los [[Fusionado\|Fusionados]]. Sin embargo, sabiendo que no podían enfrentarse a más torturas, idearon un plan alternativo con la ayuda de [[Honor]], que se dio cuenta de los efectos que la inmortalidad tenía en los Heraldos.[137] [[Talenel]], el único Heraldo que nunca se rompió durante los milenios de Desolaciones y el único Heraldo que murió, se quedaría en Braize por su cuenta.[144] Se les había advertido de que quedarse en Roshar podría provocar el inicio de otra Desolación, pero [[Ishar]] afirmó que Talenel sería suficiente para contener él solo las Desolaciones y mantener el Juramento. En lugar de decir la verdad a la humanidad, los Heraldos proclamaron que finalmente habían ganado la guerra contra los Portadores del Vacío.[151]
+
+Este engaño duró unos cuatro mil quinientos años, hasta que Talenel finalmente volvió de Braize a Roshar en 1174 debido a la ruptura de Chanarach, quien había sido asesinada y enviado de vuelta a Braize en Ishi 1168.[144][153][154]
+
+Después de la Desolación, Honor residiría en [[Shinovar]] durante dos mil quinientos años pensando en cómo se estaba viniendo abajo y fracasando en su papel.[137]
+
+### La Era de la Soledad
+
+>“*Los Portadores del Vacío fueron devueltos a los Salones Tranquilos. Los Heraldos los siguieron para expulsarlos también del Cielo, y las Épocas Heráldicas de Roshar terminaron. La humanidad entró en la Era de la Soledad. La era moderna. *”
+>\- Kabsal a Shallan[95]
+
+#### La Falsa Desolación
+
+*Artículo principal:* [[Falsa Desolación]]
+
+>“*Debe hacerse algo con los restos de las fuerzas de Odium. Los parsh, como se llaman ahora, siguen guerreando con ímpetu, incluso sin sus amos salidos de Condenación.*”
+>\- Del cajón 30-20, primera esmeralda[155]
+
+La [[Falsa Desolación]] comenzó alrededor de dos mil quinientos años después de la Última Desolación,[156] alrededor de dos mil años antes de la Noche de las Penas, cuando [[Ba-Ado-Mishram]] absorbió el poder del [[Pozo de Control]][137] y aprendió a [[Conexión\|Conectarse]] con la mayoría de los cantores, dándoles [[Regios\|formas de poder]] y acceso a la [[Luz del vacío\|luz del vacío]].[157] En respuesta a su acceso al Pozo de Control, los Tonos de Roshar la eligieron, y el planeta se alineó con ella.[54]
+
+Los Radiantes, sin saber cómo lo había hecho, buscaron la forma de poner fin a la lucha para siempre, como les habían prometido los Heraldos.[158] La lucha se volvió particularmente intensa en este momento, cuando los cantores avanzaron hacia la [[Fortaleza de la Fiebre de Piedra]], posiblemente como parte de un plan para capturar [[Rall Elorim]].[21][159]
+
+Trabajando juntos, los eruditos entre los Radiantes teorizaron que un [[Deshecho]] podría ser aprisionado como un [[Spren\|spren]] normal.[160] En realidad, este método fue enseñado a [[Melishi]] por [[Honor]] para cumplir una promesa con Odium. Así se ideó un plan para atrapar a Ba-Ado-Mishram e impedir que se conectara con los cantores y les proporcionara luz del vacío.[161] Este plan requeriría a Melishi, el único [[Forjador de Vínculos]] de su generación,[162] y una prisión especial, un heliodoro perfecto.[160][163] Aunque Melishi confiaba en que el plan tendría éxito en la destrucción de los Portadores del Vacío, [[Naze-hija-Kuzodo]] advirtió de efectos secundarios no deseados.[164] Aunque el plan tuvo éxito, al sellar a Ba-Ado-Mishram en el Reino Espiritual,[163] la advertencia de Naze-hija-Kuzodo fue correcta.[165] Debido a que había estado Conectada con todos los cantores y, en cierta medida, con todo Roshar, su Conexión e [[Identidad]] les fue arrancada, creando las formas esclavas o parshmenios.[166] La situación empeoró aún más por cómo los tonos de Roshar y el propio planeta habían elegido y se habían alineado con Ba-Ado-Mishram.[54] En el momento en que fue encerrada, el planeta se quedó inmóvil mientras sus ritmos y tonos se congelaban. Este cese continuó durante tres segundos.[163]
+
+Esto permitió además la creación de los [[Ojomuerto\|ojomuertos]], ya que cuando Mishram fue liberada, los ojomuertos comenzaron a curarse.[55] Después de que Mishram fuera encarcelada, Tanavast comenzó a perder el control de Honor y cuando [[Garith]] se acercó a la Esquirla, todos los Radiantes tuvieron una visión de lo que harían. Esta fue probablemente la causa de la Traición, ya que los Radiantes vieron lo que podrían causar.[163][54]
+
+Como Tanavast había hecho una alianza con Mishram milenios antes, su traición a esta le hizo perder el control de Honor, lo que condujo a su derrota, ya que se trataba de un juramento roto. Una parte de la mente de Tanavast viviría en el [[Padre Tormenta]] y la Esquirla no sería asumida por otro [[Recipiente]] hasta Palahanah 1175, cuando fue asumida brevemente por [[Dalinar Kholin]].[54][167]
+
+Al final de la Falsa Desolación, un grupo de cantores conocidos como la [[Última Legión]] recibió permiso de [[Ba-Ado-Mishram]] para abandonar la lucha.[168] Con el tiempo llegarían a las ruinas de [[Natanatan]] en las [[Llanuras Quebradas]]. Buscando la libertad, huyeron durante una alta tormenta y adoptaron la forma gris para escapar del control de los Fusionados. Para no olvidar sus conocimientos, compusieron canciones, como la [[Canción de las clasificaciones\|canción de las clasificaciones]], [[Canción de los secretos\|canción de los secretos]] y la [[Canción de las historias\|canción de las historias]]. Sin embargo, no sabían cómo transformarse en ninguna forma excepto en la forma gris y la forma carnal por sí mismos. Planeaban seguir viviendo como tribus y refugiados, desapercibidos y olvidados, mientras estudiaban y redescubrían las formas.[169]
+
+#### La Traición
+
+*Artículo principal:* [[Día de la Traición]]
+
+Durante el período previo al [[Día de la Traición]], ocurrieron muchos acontecimientos que desmoralizaron a los Caballeros Radiantes. El [[Hermano]] se retiró de [[Urithiru]], lo que obligó a los Caballeros a abandonar su hogar ancestral.[170] Esto se debió principalmente a la experimentación de Melishi con el encarcelamiento de spren, que le llevó a separarse del Hermano y a la inminente Traición. Sin embargo, muchos Radiantes culparon de esto a la percepción de que ya no eran dignos, incluyendo el aumento de los conflictos entre los [[Orden de los Corredores del Viento\|Corredores del Viento]] y los [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]], pero los eruditos de la época no estaban de acuerdo.[171][172] Esta preocupación se extendía a la posible infiltración de los [[Deshecho\|Deshechos]].[173] Mientras esto ocurría, la Falsa Desolación estaba llegando a su fin. El presunto éxito en el encarcelamiento de Ba-Ado-Mishram, que llevó a que a los cantores se les arrancara su Conexión e Identidad, probablemente influyó en los Radiantes.[166] En medio de esta agitación, los Radiantes descubrieron la verdad sobre los orígenes de los humanos en Roshar. Los cantores habían sido los habitantes originales de Roshar. Los humanos llegaron como refugiados desde su [[Ashyn\|planeta natal]], que habían destruido con las potencias. Tras ser acogidos por los cantores y recibir [[Shinovar]], invadieron Roshar y comenzaron las Desolaciones. Aunque Honor había consolado a las generaciones anteriores que se enteraron de esto, esta vez se estaba muriendo. Deliraba sobre las [[Esquirla del Amanecer\|Esquirlas del Amanecer]] y prometió a los Radiantes que destruirían Roshar como habían hecho con su planeta natal.[129]
+
+Como resultado de estas revelaciones, nueve de las diez órdenes decidieron abandonar sus juramentos y, de acuerdo con sus spren, matarlos. Creían que esto evitaría la destrucción de Roshar de la que Honor les había advertido.[129] En los lugares en los que dejaron sus [[Armadura esquirlada\|armaduras]] y [[Hoja esquirlada\|hojas]], los hombres empezaron rápidamente a pelearse por las armas, lo que provocó mucha muerte y destrucción.[174] Los Radiantes, a excepción de los Rompedores del Cielo, fueron rápidamente atacados y asesinados por la sensación de traición que habían despertado.[159] La sociedad, tanto para los spren como para los humanos, cambió drásticamente a raíz de esto. Los que tenían hojas esquirladas consolidaron rápidamente su poder, incluso utilizando *[[Artes y Majestuosidad]]* para justificar que las mujeres no las empuñaran.[175] Es probable que fuera entonces cuando los [[Ojos claros\|ojos claros]] alcanzaron realmente el poder. El genocidio diezmó las poblaciones de las sociedades spren. La mayoría de los supervivientes fueron niños obligados a pasar siglos sin crianza ni guía. Algunas sociedades tardaron dos mil años en recuperarse por completo. [176]
+
+#### La destrucción de Aimia
+
+*Artículo principal:* [[La destrucción de Aimia]]
+
+Se desconoce lo que ocurrió exactamente durante [[La destrucción de Aimia\|la destrucción de Aimia]], pero parece que la mayor parte del ecosistema de [[Aimia]] colapsó, lo que llevó a la extinción de los [[Lanceryn\|lanceryn]] y a la casi extinción de los [[Larkin\|larkin]].[177] La mayoría de las criaturas allí son bastante raras desde la destrucción.[178] La isla de [[Akinah]], sin embargo, no fue destruida y todavía está protegida de los forasteros por los [[Insomne\|Insomnes]].[179] [[Hessi]] indica en [[Mítica]] que [[Dai-Gonarthis]] puede haber sido responsable de la destrucción.[180]
+
+En algún momento anterior a este acontecimiento, la [[Esquirla del Amanecer]] Cambio fue llevada a Aimia, y los [[Insomne\|Insomnes]] se convirtieron en sus guardianes debido al declive de los lanceryn y larkin.[181]
+
+#### Corrupción de Shinovar
+
+Alrededor de mil años antes de la Noche de las Penas, alrededor de 175 del calendario vorin, Ishar se dejó corromper por el [[Pozo de Control]].[182][183] A continuación, comenzaría a pervertir y manipular a los líderes de Shinovar. En parte, los utilizaría para encontrar Heraldos sustitutos adecuados con el fin de rehacer el Juramento.[184][185]
+
+#### La Hierocracia y la Guerra de la Pérdida
+
+*Artículos principales:* [[Hierocracia]] y [[Guerra de la Pérdida]]
+
+La [[Hierocracia]] comenzó cuando la [[Vorinismo\|Iglesia vorin]] decidió conquistar el mundo y dirigir el gobierno en lugar de limitarse a proporcionar orientación espiritual.[177] Afirmaron que dicha conquista era por el bien de la gente. Algunos de los fervorosos más poderosos afirmaban tener visiones del [[Todopoderoso]], que utilizaban para consolidar su gobierno y ofuscar su religión. Uno de sus principales objetivos era destruir el conocimiento de los fracasos del vorinismo, incluyendo [[Shadesmar]], los Caballeros Radiantes y la Traición.[69][95]
+
+Tuvieron éxito principalmente, ya que incluso las principales bibliotecas de Roshar carecen de esta información. Antes de que la Hierocracia pudiera extenderse hacia el oeste, [[Sadees]], el Hacedor de Soles, unió a los principados de [[Alezkar]] para expulsar a la Hierocracia.[186][187][188] Lucharon en muchas batallas épicas como no se han visto desde entonces en lo que se conoció como la [[Guerra de la Pérdida]].[174] El Hacedor de Soles derrocó con éxito a la Hierocracia y declaró que las visiones eran un fraude.
+
+La victoria de Sadees en la Guerra de la Pérdida afectó a gran parte del este de Roshar. Sadees se declaró rey de Alezkar y comenzó la conquista de Roshar.[189] Aunque no se conoce con exactitud la extensión de su imperio, [[Herdaz]] y [[Azir]] estaban incluidas. Cometió un genocidio en Azir y mató aproximadamente al diez por ciento de la población.[190] Sin embargo, su imperio se derrumbó rápidamente tras su muerte, ya que no eligió heredero, y sus diez hijos dividieron el reino en principados y se convirtieron en [[Alto príncipe\|altos príncipes]].[191] Los efectos de la Hierocracia en el vorinismo aún pueden sentirse en la época moderna. La cúpula central de la iglesia fue destruida y se dividió en [[Vorinismo\|devotarios]] mayoritariamente independientes.[83][177] Los fervorosos se convirtieron en esclavos que no podían poseer tierras ni propiedades.[95][192] Sus revisiones de los textos históricos también se mantienen, y es difícil encontrar información sobre la historia anterior a la Hierocracia o sobre los Caballeros Radiantes.[69]
+
+#### Reunificación de Alezkar
+
+En el año 1140, la casa Kholin, liderada por [[Gavilar Kholin]], libró una guerra para reunificar Alezkar como hizo Sadees antes que él. Esta conquista fue un éxito, sometiendo a los diez principados alezi bajo una corona singular por primera vez desde los tiempos del Hacedor de Soles. Fue durante esta guerra cuando [[Dalinar Kholin]] ganó sus esquirladas, incluyendo su [[Hoja esquirlada\|espada]], [[Juramentada (hoja esquirlada)\|Juramentada]].[193][194] La guerra terminó en 1145 con la unificación de los diez [[Alto príncipe\|altos príncipes]] alezi en una sola nación bajo el mando de Gavilar.[195]
+
+#### Redescubrimiento de los oyentes
+
+En 1166, Dalinar y Gavilar Kholin fueron de caza un poco al sur de las [[Llanuras Quebradas]]. Mientras Dalinar exploraba un bosque sin cartografiar en esta región, se topó con [[Eshonai]], una joven oyente con interés en explorar.[196][95][197] Ella condujo a Dalinar al campamento de su familia.[198] Al principio, el consejo gobernante decidió que solo unos pocos elegidos se reunieran con los humanos. Los humanos se interesarían por las antiguas armas de acero de los oyentes. Debido a un error de traducción, los alezi llegarían a creer que los [[Abismoide\|abismoides]] eran los dioses de los oyentes.[199] Cuando los alezi se marcharon, obsequiaron a la familia de Eshonai con armas modernas y les dijeron que reclamaran una de las diez ciudades del extremo oriental de las Llanuras.[199] Cuando los humanos volvieron a visitarlos, la familia de Eshonai había reclamado una ciudad. Fue durante este viaje cuando a la hermana de Eshonai, [[Venli]], le entregaron una gema que contenía el [[Vacíospren\|vacíospren]] [[Ulim]].[200] Algún tiempo después, Venli, con la ayuda de Ulim, facilitó el redescubrimiento de la forma de guerra, justo a tiempo para un ataque de otra familia oyente. Después de ese enfrentamiento, los oyentes comenzaron a unirse en una sola nación.[198]
+
+En 1167, durante la celebración de la firma del tratado alezi-oyente, Gavilar reveló a Eshonai sus planes de hacer volver a los Fusionados a Roshar. Esto la llevó a avisar a los Cinco. Juntos, decidieron que había que matarlo antes de que pudiera llevar a cabo sus planes. Llegando a esta decisión, enviaron a [[Szeth]] como asesino, y mataron con éxito al rey.[152][201]
+
+Este asesinato fue rastreado hasta los ryentes, ya que tres de ellos se quedaron para atribuirse el mérito de ordenar el asesinato,[202] lo que llevó a [[Elhokar Kholin]] y a los diez altos príncipes a declararles la guerra en el [[Pacto de la Venganza]], comenzando la [[Guerra de la Venganza\|guerra de la Venganza]].
+
+Al mismo tiempo que el asesinato de Gavilar,[203] [[Shallan Davar]] mató a su madre, la Heraldo [[Chanarach]].[204] Esta fue enviada a Braize, y por lo tanto fue sometida una vez más a tortura por los Fusionados.[153]
+
+#### La Guerra de los Ochenta
+
+Mientras tanto, en la región de Makabakam, Emul y Tukar comenzaron a enzarzarse en una prolongada guerra por la propiedad de la Ciudad del Alba de [[Sesemalex Dar]]. Los emuli tenían la ciudad situada como su capital, y afirmaban que era su patria ancestral, concedida a ellos por los propios Heraldos.[205][206] Por otro lado, los tukari, liderados por el Heraldo Ishar, también reclamaban la propiedad legítima de la ciudad por razones desconocidas.[206]
+
+Este conflicto no era algo nuevo, con varias guerras sobre Sesemalex Dar ocurriendo a lo largo de la historia de las dos naciones, siendo la guerra de los Ochenta sólo la iteración más reciente de estos conflictos.[207]
+
+#### La Guerra de la Venganza
+
+En 1167, la guerra entre los [[Alezkar\|alezi]] y los [[Oyente\|oyentes]] comenzó con el [[Asesinato de Gavilar\|asesinato de Gavilar]] por parte de [[Szeth]] (quien llegaría a ser conocido como el Asesino de Blanco) por orden de los oyentes que se habían enterado de que [[Gavilar Kholin\|Gavilar]] había estado tratando de provocar el regreso de los [[Fusionado\|antiguos dioses oyentes]]. [152][201] Los [[Alto príncipe\|altos príncipes]] alezi se dirigirían entonces a las [[Llanuras Quebradas]], donde librarían una guerra de desgaste contra los oyentes.[208] La mayoría de los ejércitos alezi estaban en las Llanuras, incluidos la mayoría de sus [[Portador de esquirlada\|portadores de esquirlada]].[209]
+
+Con el paso de los años, la lucha se convirtió en una contienda entre los altos príncipes y los oyentes por las gemas corazón de los [[Abismoide\|abismoides]], que podían utilizarse para producir alimentos para los ejércitos.[208] A lo largo de la guerra, [[Ulim]] había manipulado a [[Venli]] para que encontrara [[Regios\|formas de poder]] con el fin de provocar la [[Tormenta eterna\|tormenta eterna]], aunque esto se hizo con el pretexto de ayudar a los oyentes.[210][102] Después de 7 años de guerra, [[Dalinar Kholin]] lideraría su ejército, además de los de [[Aladar]], [[Roion]] y [[Sebarial]], hacia el centro de las Llanuras, hacia [[Narak]], durante El Llanto.[211][212]
+
+Durante la [[Batalla de Narak]], los oyentes convocaron la tormenta eterna y el [[Padre Tormenta]] envió una inesperada [[Alta tormenta\|alta tormenta]] a las Llanuras. Por suerte, [[Shallan Davar]] pudo abrir la [[Puerta Jurada]] de [[Sedetormenta]] permitiendo que los ejércitos escaparan a [[Urithiru]].[213][214] La [[Verdadera Desolación]] comenzaría casi inmediatamente después de esta batalla.
+
+Esta Desolación comenzó con la ruptura de Chanarach, que fue asesinada por Shallan en Ishi 1167, y, por lo tanto, la liberación de los Fusionados de vuelta a Roshar por primera vez en cuatro mil quinientos años.[153]
+
+### Camino hacia la Verdadera Desolación
+
+En Ishishach 1173, durante la [[Batalla de Narak\|batalla de Narak]], la [[Tormenta eterna\|tormenta eterna]] fue convocada por Odium y un grupo de [[Oyente\|oyentes]]. Esto puso fin a la Era de la Soledad y provocó la Verdadera Desolación. [215] Tras la Verdadera Desolación, el bando alezi de la batalla de Narak se topó con una Puerta Jurada que conducía a Urithiru, que rápidamente ocuparon como base de operaciones.[19]
+
+#### Batalla de la Explanada Thayleña
+
+![[attachments/400px-Conflict_Situation_1174_ES.png|Mapa de la situación del conflicto tras la Batalla de la Explanada Thayleña]] 
+Fue la primera batalla real de la Verdadera Desolación.[216] Comenzó con la flota de cantores navegando desde [[Marat]] a [[Thaylenah]], que era un poder militar más débil y había sido duramente golpeado por la tormenta eterna.[138][217][218] La flota llegaría a [[Ciudad Thaylen]], pero la lucha no comenzaría con los cantores, ya que el Deshecho Nergaoul llegaría y pondría a las fuerzas de [[Amaram]] del lado de Odium.[216]
+
+Durante la batalla, Dalinar Kholin y Odium se encontrarían y este último intentaría reclamar a Dalinar usando sus recuerdos y a Nergaoul en su contra.[219] Dalinar reprendería a Odium y juraría el Tercer Ideal, abriendo la [[Perpendicularidad de Honor]] permitiendo que [[Kaladin]], [[Shallan]] y [[Adolin]] se unieran a la batalla.[148] Las limitadas fuerzas de los Radiante serían fundamentales para derrotar al ejército de cantores, que tendría que retirarse.[220]
+
+Al final de la batalla, el [[Deshecho]] [[Nergaoul]] fue sellado en la [[Lágrima del Rey]]. Fue estudiado durante un tiempo después de ser sellado, pero con el tiempo fue encerrado en una caja de aluminio y escondido en el fondo del océano para mantenerlo fuera del alcance del enemigo.[220][221][222][223]
+
+#### Expedición a Aimia
+
+Ocurre después del redescubrimiento del *[[Primeros Sueños]]*, por un barco de guerra [[Thaylenah\|thayleño]].[224] Alrededor de esa época, la mascota [[Larkin\|larkin]] de [[Rsyn]], [[Chiri-Chiri]], estaba llegando a la etapa de su crecimiento en la que necesitaba regresar a la isla de [[Akinah]].[225] Esto llevó a Rsyn a liderar una expedición a [[Aimia]] en su barco, el *[[Vela Errante (barco año 1174)\|Vela Errante]]*.[226] La [[Coalición de monarcas\|coalición]] esperaba descubrir si la [[Puerta Jurada]] de la isla estaba operativa o no.[227] El [[Insomne]] [[Nikliasorm\|Nikli]] provocó varios tipos de sabotaje en un intento por detener la expedición.
+
+Con el tiempo, la tripulación llegó a la isla, donde [[Lopen]], [[Huio]], [[Rushu]] y varios marineros desembarcaron en la isla para buscar botín y comprobar la Puerta Jurada, pero descubrieron una falsa.[228][229] Al mismo tiempo, Rsyn y Cuerda siguieron a Chiri-Chiri hasta una caverna bajo la isla, donde la unkalaki descubre un conjunto de [[Armadura esquirlada\|armadura esquirlada]] y ocho [[Moldeador de almas\|moldeadores de almas]].[66] Aquí es donde Rsyn se convierte en la [[Esquirla del Amanecer]] Cambio y negocia su libertad y la de su tripulación de los Insomnes.[230][181] La Puerta Jurada resultaría funcional, pero no se desbloquearía.[231][229]
+
+#### Ocupación cantora de Urithiru
+
+En 1175, Rabeniel, la recién despertada, propuso una invasión de Urithiru.[127] Para facilitar el plan, organizaron la [[Ofensiva emuli\|ofensiva emuli]] y la traición de los veden como distracción.[232] Rabeniel y sus fuerzas fueron dejadas por los Celestiales a varias semanas de distancia de la torre y luego subieron a través de las cavernas que conducían al sótano.[233] La fuerza de cantores se desharía de los guardias humanos y entraría en la sala de la columna, donde Rabeniel empezaría a corromper al [[Hermano]], haciendo que todos los Radiantes restantes quedaran inconscientes, excepto [[Kaladin]] y [[Lift]], que solo perdieron sus poderes.[234][235][236] Rabeniel haría que [[Moash]] usara su [[Hoja de Honor\|hoja de Honor]] para abrir la [[Puerta Jurada]] de [[Kholinar]] y traer más fuerzas.[236]
+
+El Hermano informaría a [[Navani]] de la corrupción a través de [[Vinculacañas\|vinculacañas]]. Ella haría que el jefe de batallón [[Teofil]] liderara un ataque en la sala del pilar con la esperanza de que pudieran desactivar lo que Rabeniel hubiera hecho. Este ataque sería destruido cuando [[Lezian\|el Perseguidor]] se uniera a la lucha. Los hombres de Teofil le dieron a Navani el tiempo necesario para activar un escudo, utilizando uno de los cuatro nodos, alrededor del pilar que impediría que Rabeniel siguiera corrompiendo al Hermano, aunque esto les costó un nodo que debilitó el escudo.[237][238] Navani sería capturada poco después por los cantores.[238]
+
+Kaladin evadía su captura mientras transportaba a un [[Teft]] inconsciente escondiéndose en una habitación a la que lo había llevado el Hermano.[238][239] Al día siguiente, el Hermano informaba a Navani de que se había encontrado otro nodo. Kaladin recibió la información y se enfrentaría a Lezian y Rabeniel con solo una lanza y la mitad de su poder. El nodo acabaría corrompido y destruido, lo que debilitaría aún más los poderes de Kaladin.[240][241] Debido a estos acontecimientos, Navani haría que el guante hecho por [[Tomor]] se lo dejaran a Kaladin.[242]
+
+Unos días después, el Hermano le contó a Navani que había un nodo en un pozo del mercado de Apartado, lo cual escuchó Rabeniel y acudiría allí.[51] Frenético, el Hermano le dijo a Kaladin lo mismo, por lo que bajaría allí y usaría el guante para simular sus enlaces. Después de luchar contra Lezian y [[Leshwi]], Kaladin se sumergió en el pozo y destruyó el nodo antes de que Rabeniel pudiera corromperlo. Esto era una trampa, ya que Lezian había colocado una tapa en la salida. Kaladin tuvo que descender y salir de la torre en medio de una alta tormenta.[243] Dalinar salvó a Kaladin, quien le informó de la verdadera situación en la torre.[244]
+
+Después de la lucha de Kaladin, la población humana comenzaría a alzarse.[245] Kaladin estaba gravemente herido y no se estaba curando, así que [[Venli]], [[Rlain]], y [[Dabbid]] salvarían a Lift, que podía curar a Kaladin. Lift también despertó a Teft.[246] En un intento por liberar la torre, Kaladin, Teft, Lift y Dabbid intentarían despertar a los Radiantes capturados. Lift y Teft irían a la enfermería donde estaban los Radiantes, mientras Kaladin se enfrentaba a Lezian.[247] En la enfermería, Lift y Teft se enfrentaron a Moash, quien cortó las piernas de Lift e hirió a Teft antes de usar una daga de [[Raysio\|raysio]] para matar a la spren [[Phendorana]]; el impacto de la cual permitió a Moash matar a Teft y destruir el nodo final.[247][248] Kaladin obligó al Perseguidor a huir durante su lucha, apodándolo el Derrotado. Después de quedar aturdido al ver el cadáver de Teft y con el Perseguidor acercándose para matarlo, Kaladin sujetó el último cuerpo del Perseguidor contra una pared y utilizó un Látigo Inverso para arrancarle la cabeza.[249] Kaladin persiguió a los [[Fusionado\|Fusionados]] que retenían a su padre. Esta persecución les llevaría a caer hacia la base de la montaña. Como esto ocurría durante una alta tormenta, Dalinar le dio más tiempo, durante el que Kaladin juró el Cuarto Ideal y salvó a su padre.[249][250][251][252]
+
+Durante la ocupación, Navani y Rabeniel trabajaron juntas para descubrir la [[Antiluz del vacío\|antiluz del vacío]], a través de la cual fueron capaces de llevar la muerte permanente a los Fusionados. Tras este descubrimiento, Rabeniel fue capaz de descubrir la [[Antiluz tormentosa\|antiluz tormentosa]], para usarla como arma contra los spren y los Caballeros Radiantes.[253]
+
+Mientras tiene lugar la lucha cerca de la enfermería, Navani ataca a Rabeniel con una daga de raysio con algo de antiluz del vacío y algunos [[Fabrial\|fabriales]] que había construido durante su cautiverio. Como Rabeniel está incapacitada por los fabriales, Navani la apuñala con la daga, aunque no la mata. De repente, Moash aparece y Navani corre hacia el pilar mientras Rabeniel, moribunda, intenta retrasar a Moash. Cuando llega al pilar, canta al Ritmo de la Torre con el Hermano y vincula al spren, poniendo fin a la invasión cuando Kaladin obliga a los cantores a irse.[254][249][250][255][128] [256]
+
+#### Expedición a Emul y Ascensión de Taravangian
+
+![[attachments/400px-Conflict_Situation_1175_ES.png|Mapa de la situación del conflicto tras la liberación de Urithiru]] 
+Tras la recuperación de [[Piedralar]], el famoso general [[Herdaz\|herdaziano]] [[Dieno\|el Visón]], sugirió un asalto a [[Emul]], ya que allí era donde los cantores eran más débiles y habían estado utilizando a los [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] para que no se centraran en eso.[257] [[Taravangian]] enviaría veinte mil soldados veden para el asalto en preparación para su traición a la [[Coalición de monarcas\|coalición de monarcas]], aunque Dalinar estaba preparado para ello.[258][259]
+
+Al principio de la expedición, Odium visitó a Taravangian y le ordenó traicionar a los ejércitos de la coalición para distraerlos de la invasión de Urithiru.[260] Esta traición terminó rápidamente con el arresto de Taravangian y la práctica destrucción del ejército veden, a pesar de que estaba reforzado con una pequeña fuerza de cantores y Rompedores del Cielo.[260][261] Después de una reunión estratégica, el [[Alto príncipe\|alto príncipe]] [[Ruthar]] comenzó a menospreciar a [[Jasnah]], lo que llevó a un duelo en el que «murió», pero fue rápidamente curado por [[Renarin]]. Este evento se utilizó para prohibir los duelos de honor en Alezkar.[67] Más adelante en la expedición, Jasnah usaría su armadura esquirlada para participar en una batalla.[23] Es por esta época cuando Taravangian empezaría a manipular a Szeth para llevar a cabo su plan de eliminar a Odium.[262][263] [[Sja-anat]] haría que Renarin entregara dos gemas que contenían spren corruptos a Taravangian, quien planeaba usarlos como cebo para Odium.[264]
+
+Durante la expedición, Dalinar se encuentra con el Heraldo [[Ishar]], y Jasnah y [[Hoid\|Sagaz]] comienzan a redactar el contrato para el [[Duelo de campeones\|duelo de campeones]], al que Odium y Dalinar acceden tras el encuentro con Ishar.[265][128][266]
+
+Taravangian fue asesinado por Szeth, que se enfureció al saber que su padre probablemente estaba muerto, mientras se encontraba con Odium.[266] En su transición al Reino Cognitivo, logró matar al Recipiente de Odium con el aspecto cognitivo de Sangre Nocturna, y tomó la Esquirla para sí mismo. Así, ascendió como el nuevo Recipiente de Odium, mientras dejaba atrás el cuerpo destruido de Rayse para que lo confundieran con él.[256]
+
+#### Duelo de campeones
+
+El duelo de campeones entre Odium y Dalinar, en el que se decidiría el destino de Roshar y el Juramento, estaba previsto para el Palahanah 1175.[266] El acuerdo se alcanzó inicialmente hacia el comienzo de la guerra, y los términos finales se establecieron hacia el final de la ocupación de Urithiru utilizando un contrato redactado por Hoid y Jasnah.[267][266] Debido a una laguna en el contrato, Odium envió fuerzas a [[Azir]], [[Thaylenah]] y las [[Llanuras Quebradas]] en un intento de capturarlas y reclamarlas antes de dicho duelo.[268]
+
+El día del duelo, justo después de su vuelta del [[Reino Espiritual]], Dalinar se encontró con Odium en la cima de Urithiru, tal y como habían acordado. Fue entonces cuando Odium reveló a su campeón, [[Gavinor Kholin]], a quien Odium había sustituido cuando [[Navani]] dejó el Reino Espiritual, y le preparó durante lo que a él le parecieron veinte años.[35] Al no poder matar a Gavinor, Dalinar Ascendería brevemente a Honor, antes de romper todos los juramentos hechos por esta, incluido el que mantenía a Odium con Roshar. Esto también le hizo perder la [[Esquirla]].
+
+Después de esto, Odium reclamó Honor, convirtiéndose en [[Represalia]] y mató a Dalinar, quien aún podría decirse que ganó porque al liberar a Odium, hizo que las otras Esquirlas le prestaran atención, ya que una vez más se convirtió en una amenaza. Además, las acciones de Dalinar habían eliminado el tiempo que tenía Odium para prepararse para su conquista del [[Cosmere]].[48][35][167][269][53]
+
+#### Segunda batalla de Narak
+
+Preparativos
+
+La [[Segunda batalla de Narak]] comenzó cuando casi mil [[Fusionado\|Fusionados]], (que representaban casi la mitad de los Fusionados capaces de luchar), una fuerza de [[Rompedores del Cielo]] y al menos un [[Tronador\|tronador]] marcharon hacia las [[Llanuras Quebradas]]. Al mismo tiempo, otras fuerzas se dirigían hacia [[Azimir]] y [[Ciudad Thaylen]].[270][143] Esto fue en un intento de capturar la capital de las Llanuras Quebradas, [[Narak]], para que después del [[Duelo de campeones\|duelo de campeones]] Odium se apoderara de la tierra, ya que había una laguna en el contrato que podía aprovechar. La coalición decidiría enviar una fuerza de trescientos [[Caballeros Radiantes\|Radiantes]] liderados por [[Sigzil]] a las Llanuras Quebradas para contrarrestar a los Fusionados.[271][143] Odium asignaría a [[El]] para liderar su ejército y le haría usar al [[Deshecho]] [[Dai-Gonarthis]] para llevar fuerzas adicionales a la batalla.[272]
+
+La batalla
+
+Sigzil llegaría a las Llanuras el cuarto de los diez días. La batalla se dividió en cuatro mesetas: Narak Principal, que contenía la ciudad de Narak; Narak Dos, que contenía la [[Puerta Jurada]]; y Narak Tres y Cuatro, que eran dos mesetas adyacentes. Sigzil sugeriría que defendieran las cuatro mesetas para que el enemigo perdiera tiempo rompiendo las defensas de las Narak Tres y Cuatro antes de poder llegar a las importantes Naraks Principal y Dos. Esto les permitió predecir cómo iría la batalla.[143]
+
+Al día siguiente, la batalla comenzó con los Corredores del Viento interceptando a los escuadrones de [[Shanay-im\|Celestiales]] con rocas destinadas a aplastar a los defensores.[131] La lucha continuaría durante unos días, con Narak Cuatro abandonada al segundo día tras la llegada de Sigzil y Narak Tres perdida dos días después.[132][273] El día antes del duelo, Sigzil se reuniría con [[Venli]] de los [[Oyentes\|oyentes]], que se encontraba en una situación similar sin posibilidad de ganar. Decidieron que [[Jasnah]] hiciera un tratado con los oyentes en el que estos tendrían el control de las Llanuras.[274][134][275][276] Este es también el día en que los humanos se retiran a Urithiru, poniendo fin a la batalla. Además, Sigzil rompería su vínculo con su spren [[Vienta]] para salvarla de la muerte a manos de [[Moash]].[275] Los Fusionados se retirarían cuando se enteraran del tratado firmado durante el duelo y [[Represalia]] admitiría que tendría que honrar su soberanía.[53][3]
+
+#### Batalla de Azimir
+
+Antecedentes
+
+Cuando [[Dalinar\|Dalinar Kholin]] hizo el contrato para el [[Duelo de campeones\|duelo de campeones]] con [[Odium]], se acordó que después las fronteras se establecerían como estaban en ese exacto momento y [[Rayse]], el [[Recipiente]] del Odium dijo que no explotaría ninguna laguna.[266] Pero cuando [[Taravangian]] se hizo con la [[Esquirla]], pudo aprovechar estas lagunas del contrato. Solo había una importante: que si lograba tomar las capitales de una nación, le pertenecerían. Así, en un intento de reclamar [[Azir]] tomando la capital, [[Azimir]], utilizó su [[Puerta Jurada]] para transferir el ejército desde [[Reino Cognitivo\|Shadesmar]][277]
+
+La coalición se enteró de la amenaza a [[Azimir]] cuando [[Adolin Kholin]] y [[Shallan Davar]] volvieron a Urithiru después del juicio en [[Integridad Duradera]] y se toparon con el ejército de [[Cantor\|cantores]] que se dirigía hacia Azimir. Esto fue el primero de los diez días antes del duelo de campeones.[277] La coalición enviaría dos mil soldados de Urithiru bajo el liderazgo de Adolin para apoyar a los azishianos, ya que un ejército se dirigía hacia Azimir después de luchar en [[Emul]].[271]
+
+La batalla
+
+Los combates comenzaron al tercer día.[278] Empezaron cuando los cantores salieron de la sala de control de la [[Puerta Jurada]] y los defensores los hicieron retroceder.[278] Los combates seguirían un patrón similar hasta el quinto día, cuando los cantores intentarían matar al portador de esquirlada azishiano [[Neziham]], pero Adolin evitaría que eso sucediera.[279] El sexto día se supo que los refuerzos no llegarían, ya que Emul y [[Tashikk]] los habían traicionado y se habían unido a [[Odium]].[280] Al séptimo día las tornas cambiarían, con los cantores trayendo a un [[Tronador\|tronador]], que fue asesinado, pero no sin antes matar a Neziham e hiriendo gravemente a Adolin.[281][170][282] Los cantores también tomarían el control de la cúpula que rodea la Puerta Jurada y los defensores empezarían a luchar contra los cantores en las diversas aberturas de la cúpula.[283] La lucha continuaría hasta el noveno día, con todas las personas disponibles siendo atraídas para mantener las brechas. El día terminaría con los cantores derrotando al último de los defensores y aparentemente tomando la ciudad. Unos pocos supervivientes, entre ellos Adolin y el emperador [[Yanagawn]], llegarían a un refugio.[182][284]
+
+Debido a la definición legal de posesión de la ciudad, que era poseer el trono imperial, se decidió que un grupo de los defensores restantes entraría en el palacio y ocuparía la sala del trono. El grupo encontraría poca resistencia, ya que estaba destinado a ser una trampa para que Adolin y el [[Fusionado]] [[Abidi]] pudieran luchar. Adolin ganaría la lucha y pediría a un grupo de [[Ojomuerto\|ojomuertos]] que ayudaran a su grupo a resistir a los cantores durante la media hora que faltaba hasta el duelo, formando así los [[Injuramentados]]. Tendrían éxito, y Azir sería una de las pocas naciones que evitaría caer en las garras de Odium y luego de [[Represalia]].[285][183] [286][287][288][53][289]
+
+Debido a la aparente improbabilidad de que la [[Coalición de monarcas\|coalición de monarcas]] ganara el [[Duelo de campeones\|duelo]], muchas naciones decidieron unirse a [[Odium]] a cambio de condiciones favorables. La traición inicial de Emul y Tashikk causó problemas para la defensa de [[Azimir]], ya que esos dos países retrasaron en gran medida el ejército que los defensores habían estado esperando.[280] Entre ellos se encontraban [[Emul]], [[Tashikk]], [[Steen]], [[Tukar]] y el resto de los estados azishianos, todos los cuales se separaron del [[Azir\|imperio azishiano]]; [[Nueva Natanan]] y [[Sombra del Amanecer]], en la costa este; y [[Thaylenah]].[280][290][291] Estos acuerdos se hicieron en el transcurso de los nueve días completos anteriores al duelo. Estos, combinados con los países que se habían unido a Odium ([[Jah Keved]] e [[Iri]]) al principio de la guerra, habían sido conquistados ([[Alezkar]], [[Marabezia]], [[Babazarnam]], 
+[[Yulay]], las [[Llanuras Quebradas]], [[Herdaz]], y [[Rira (país)\|Rira]]), o se habían apoderado de ellos a través de agentes en el país como [[Shinovar]]; significaba que el recién [[Ascensión\|Ascendido]] [[Represalia]] controlaba casi todo el mundo, excepto Azir, [[Urithiru]] y, en esencia, las Llanuras Quebradas, a las que tuvo que conceder su autonomía.[53][292][293][294][220][295]
+
+Thaylenah se pasaría al bando de Odium tras un largo debate entre [[Jasnah]] y Odium en el que ambos bandos intentaron convencer a [[Fen]] para que se pusiera de su lado. Odium acabaría señalando la hipocresía de Jasnah, lo que convencería a la reina.[296][290] De cualquier manera, Odium iba a ganar, ya que tenía agentes en el consejo de mercaderes, un organismo con tanto poder como Fen, lo que hacía irrelevante la decisión de su reina.[291]
+
+#### La purga de Shinovar
+
+Dalinar envió a [[Szeth]] y [[Kaladin]] a [[Shinovar]] para curar al [[Heraldo]] Ishar y limpiar la tierra de el [[Deshecho]], que la había estado infectando durante décadas.[297] Cuando llegaron, encontraron a los [[Portador de Honor\|portadores de Honor]], los [[Chamanes de la piedra\|chamanes de la piedra]] que tenían las [[Hoja de Honor\|hojas de Honor]], corrompidos por el Deshecho.[298] Fueron a cada uno de los diez monasterios dedicados a las hojas de Honor, excepto al monasterio de los [[Corredores del Viento]], y reclamaron la hoja de Honor tras derrotar al portador de Honor (aunque algunos no fueron combatidos en su monasterio, que fue visitado como una formalidad).[299][278][300] [301][302][303][88][286] Por el camino se encontraron con [[Nale]], que era el desafío en el monasterio de los [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]].[88] Después de derrotar al portador del Honor del monasterio de los Portadores del Polvo, Nale le dijo a Szeth que Ishar quería convertirlo en Heraldo.[303] En el monasterio de los Rompedores del Cielo, Nale les dijo a Szeth y Kaladin que Ishar era la influencia corruptora, ya que había reclamado el Pozo del Control.[182] El grupo se dirigió al monasterio de los [[Forjadores de Vínculos]], donde se encontraron con Ishar.[286] Aquí Szeth tuvo que luchar contra todos los portadores de Honor que había matado, incluido su padre [[Neturo]], que se había convertido en un humano [[Fusionado]].[287] Kaladin y Szeth juraron sus Quintos Ideales durante la lucha.[288][304] A petición de [[Viento]], para salvar a los [[Spren\|spren]] de [[Represalia]], Ishar refundó el [[Juramento]]; y para ocupar el lugar de [[Jezrien]], Kaladin se convirtió en Heraldo. Esta vez, sin embargo, las mentes de los Heraldos se dirigirían a un lugar como [[Visiones\|las visiones de Dalinar]].[52][53]
+
+### Verdadera Desolación
+
+![[attachments/400px-Conflict_Situation_NoS_ES.png|Mapa de la situación del conflicto tras la Noche de las Penas]] 
+Con la [[Ascensión]] de [[Represalia]], la Verdadera Desolación comenzó con la [[Noche de las Penas]], cuando la [[Tormenta eterna\|tormenta eterna]] cubrió casi todo el planeta. A medida que esta consumía la [[Alta tormenta\|alta tormenta]], causaba una grave dilatación temporal alrededor de Roshar.[53][52] Las únicas zonas que no quedaron cubiertas por la tormenta eterna fueron Urithiru y Azir, las dos naciones que no se unieron a Odium ni sucumbieron ante sus ejércitos. Aunque el cielo de Azir tardaría un mes en despejarse.[3][55] Según [[Kelsier\|Thaidakar]], la dilatación temporal duraría alrededor de una década para los que estuvieran en Roshar y entre setenta y ochenta años para los que estuvieran en otros mundos.[55]
+
+Incluso varios años después del duelo de campeones, en 348 [[Catacendro\|PC]] en el cómputo scadriano, los viajes hacia y desde Roshar seguían considerándose extremadamente peligrosos. Esto hacía inviable el comercio interplanetario.[56]
+
+### Era espacial
+
+Mucho después de la Verdadera Desolación, Roshar se vio envuelto en conflictos interplanetarios.[305] Algunos años antes de su derrota, el [[Rey Incandescente]] mató a un [[Thaylenah\|thayleño]] [[Saltamundos\|saltamundos]] y se enteró de Roshar por los libros del hombre. Lo que aprendió inspiró al Rey Incandescente a conquistar todo [[Cántico]] formando [[Unión]].[306] Estos libros también describían a los rosharianos como peligrosos y belicosos. Los [[Decidores del Tiempo]] [[Scadrial\|scadrianos]] los consideran incivilizados.[305]
+
+## Cultura y sociedad
+
+Roshar está habitada por dos especies sapientes principales que han desarrollado sociedades complejas, los humanos y los cantores, y la historia colectiva fue moldeada por el conflicto y las relaciones entre ellos.
+
+La población humana total de Roshar, a partir de la [[Verdadera Desolación]], se cifra en muchos millones de individuos.[307][308][46][309] Roshar está más poblada que [[Scadrial]] y [[Nalthis]], pero menos poblada que [[Sel]].[310]
+
+### Naciones
+
+La población de Roshar clasifica su historia en varias épocas. La más notable es la Época de los [[Reinos Plateados]], o la Época Heráldica, cuando los [[Caballeros Radiantes]] mantuvieron la paz. Protegían Roshar desde su hogar, la gran ciudad de [[Urithiru]]. Los diez Reinos Plateados son:
+
+- [[Iri]]
+
+- [[Shin Kak Nish]]
+
+- [[Sela Tales]]
+
+- [[Aimia]]
+
+- [[Makabakam]]
+
+- [[Valhav]]
+
+- [[Rishir]]
+
+- [[Alezela]]
+
+- [[Natanatan]]
+
+- [[Thalath]]
+
+A lo largo de la historia roshariana, fuera de los Reinos Plateados, surgieron y desaparecieron varias naciones, que ya no existen en la actualidad:
+
+- [[Bayala]][311]
+
+- [[Eiliz]]
+
+- [[Revv]]
+
+- [[Sur]]
+
+- [[Tarma]]
+
+- [[Akak]]
+
+- Moladetia[312]
+
+- Silnaka[312]
+
+- [[Kharbranth]][313]
+
+En la era moderna, la Era de la Soledad, la división actual de treinta y un países y regiones en Roshar son:
+
+- [[Thaylenah]]
+
+- [[Tierras Heladas]]
+
+- [[Alezkar]]
+
+- [[Herdaz]]
+
+- [[Jah Keved]]
+
+- [[Tu Bayla]]
+
+- [[Triax]]
+
+- [[Tu Fallia]]
+
+- [[Gran Hexi]]
+
+- [[Marat]]
+
+- [[Tukar]]
+
+- [[Emul]]
+
+- [[Azir]]
+
+- [[Yulay]]
+
+- [[Marabezia]]
+
+- [[Babazarnam]]
+
+- [[Desh]]
+
+- [[Yezier]]
+
+- [[Alm]]
+
+- [[Tashikk]]
+
+- [[Liafor]]
+
+- [[Steen]]
+
+- [[Aimia]]
+
+- [[Shinovar]]
+
+- [[Iri]]
+
+- [[Rira (país)\|Rira]]
+
+- [[Kadrix]]
+
+- [[Quili]]
+
+- [[Abri]]
+
+- [[Arak]]
+
+- [[Sumi]]
+
+### Calendario
+
+El calendario vorin se divide en diez meses, con diez semanas cada uno. Tanto los meses como las semanas reciben el nombre de los números vorin (que, a su vez, provienen de los nombres de los [[Heraldo\|Heraldos]]), y a veces se combinan en abreviaturas. Estas abreviaturas tienen el nombre completo del mes y dos sufijos, para la semana y el día. Como ejemplo, Chachel significa que es el tercer día de la semana.[314] Curiosamente, Kaladin, que cobra una vez a la semana, se refiere al día de pago como "tercer pase".[315] Es de suponer que esto significa que otra forma de hablar de los días de la semana es diciendo primer, segundo, tercer, cuarto o quinto pase.
+
+Cada semana tiene cinco días, y un año de Roshar tiene 500 días, definidos en última instancia por el tiempo entre dos [[Llanto\|Llantos]].[315][316][60]
+
+Aunque el año roshariano tiene 500 días, estos días son más cortos de lo normal, con aproximadamente 20 horas de Roshar, que a su vez se dividen en 50 minutos rosharianos.[fn 4][40] En consecuencia, un año de Roshar es tan solo un 10% más largo que el estándar del Cosmere.[317][6][39]El sol sale a la quinta hora y se pone a la decimoquinta. Las fechas se escriben en glifos en el orden de año, mes, semana y día, con cada número separado por puntos. Por ejemplo, el tercer día de Ishi durante el mes de Ishi del año 1173 se escribiría como 1173.10.10.3.[45]
+
+Otras culturas a lo largo de Roshar tienen diferentes calendarios, lo que lleva a diferencias en los años de referencia entre naciones y culturas. Una cultura conocida que utiliza un calendario diferente son los Unkalaki. En el caso de los tukari y emuli, y potencialmente los azishianos en general, sabemos que el periodo del año 1167 y 1174 está en la década de los ochenta de un siglo y milenio desconocidos.[206][66][318] Los cantores también pueden medir el paso del tiempo utilizando los Ritmos. Lo hacen de forma intuitiva al sintonizar con el Ritmo de la Paz.[45]
+
+Ejemplos de abreviaturas
+
+|**Abreviatura **|**Mes **|**Semana **|**Día **|
+|-|-|-|-|
+|Chachanan|Chach|Nan|Nan|
+|Jesachev|Jes|Chach|Vev|
+|Kaktach|Kak|Tanat|Chach|
+
+### Moneda
+
+*Artículo principal:* [[Esferas]]
+
+El principal tipo de moneda que se encuentra en Roshar son las esferas, piezas de gema encerradas en una esfera de cristal con un lado aplanado para evitar que rueden.[316] Las gemas pueden ser cualquiera de las diez [[Piedrabase\|piedrasbase]] y hay tres denominaciones: chip, marco y broam. Las diez gemas están organizadas en cinco niveles de valor, con algunos tipos de gemas que tienen valores equivalentes.[319] Estos niveles de valor están determinados por las propiedades del [[Moldear almas\|moldeado de almas]], por lo que, a diferencia de la Tierra, los diamantes, que pueden crear cuarzo, cristal y vidrio, tienen el valor más bajo, y las esmeraldas, que pueden crear grano, tienen el más alto.[99] Las esferas, al igual que todas las gemas de Roshar, tienen la capacidad de contener y filtrar luz tormentosa. Las esferas con luz se denominan infusas y las que no la tienen se denominan opacas. Aunque las esferas opacas pueden usarse como moneda, la gente desconfía de ellas porque la luz es la forma más fácil de determinar que una esfera es real.[92]
+
+Debido a su capacidad de retener luz tormentosa, las esferas se utilizan comúnmente en Roshar como fuente de luz. La luz de las esferas se considera más estable y consistente que las fuentes de luz tradicionales, como las velas.[90] Sin embargo, puede ser cara, ya que las esferas también se utilizan como moneda, por lo que el uso de esferas como fuente de luz suele ser un signo de riqueza. Los diamantes se consideran la mejor fuente de luz porque es la más barata y la más parecida a la luz natural.[320]
+
+La denominación de las esferas en el este de Roshar es más débil que en el oeste, y algunas personas perforan agujeros en ellas para llevarlas en cordeles.[89] En algunos lugares, las gemas sin revestimiento también pueden usarse como moneda, a menudo con un recargo por ser más difíciles de autentificar.[119]
+
+Los [[Shin\|shin]] utilizan monedas hechas con caparazones de [[Grancaparazón\|grancaparazón]] en lugar de gemas.[321]
+
+Las cuentas de cristal sin gemas en su interior se denominan *cabos*.
+
+### Comida y bebida
+
+En Roshar se puede encontrar una gran variedad de bebidas alcohólicas.
+
+#### Vinos
+
+![[attachments/250px-VinosdeRoshar.png|Tipos de vino de Roshar]] 
+A diferencia de los vinos de la Tierra, en Roshar el término se refiere a una serie de bebidas alcohólicas, de las cuales sólo un pequeño subconjunto está hecho de fruta fermentada. El uso del término "vino" es el resultado de un cambio lingüístico, de la misma manera que todos los pájaros se convirtieron en [[Pollo\|pollos]] y todos los pequeños crustáceos se convirtieron en [[Cremlino\|cremlinos]].[322] Los alcoholes que caen bajo el término "vino" se clasifican por fuerza y color, con diferentes colores que denotan diferentes contenidos de alcohol. Además, los "vinos" más fuertes son en realidad licores destilados.[323]
+
+En orden de más débil a más fuerte, son:
+
+- **Rosa**, que suele tener un marcado sabor floral. Se dice que ayuda al estado de alerta. Este vino es en realidad un zumo y no tiene contenido alcohólico.[323]
+
+- **Naranja**, afrutado y con notas de jengibre, aunque aparentemente no está hecho de fruta.
+
+- **Amarillo**, que tiene un sabor profundo y "atrevido", aunque es lo suficientemente débil como para beberlo casualmente.
+
+- **Rojizo**, picante y con un aroma terroso; podría ser el más parecido al vino tinto de la Tierra, ya que está hecho de fruta fermentada.
+
+- **Rojo**, del que se dice que es "sabroso con un agradable ardor".
+
+- **Zafiro**, con sabor a frutos secos y miel, elaborado con grano de [[Lavis\|lavis]]. Suele estar infusionado y es el equivalente más cercano al whisky de la tierra.
+
+- **Azul**, con sabor a bayas y limón.
+
+- **Violeta**, el más fuerte, normalmente con aroma a sándalo.[324]
+
+Dentro de esos colores, existen varios vinos diferentes (por ejemplo, entre las variedades de zafiro están el **kimik**, el **vari** y el **saf veden**).[325] Aunque generalmente los colores del vino están estandarizados, adquieren su color mediante infusiones de color intencionadas, y en ocasiones se elaboran sin ellas.
+
+#### Otras bebidas
+
+![[attachments/200px-Rosharan_Alcohol_by_Yen_Shu_Liao.jpg|Bebidas de Roshar]] 
+Además de los vinos, en Roshar existen otras bebidas alcohólicas. Entre ellas se encuentra la cerveza, cuya variedad más popular parece ser la [[Cerveza Terrosa\|cerveza Terrosa]], que a menudo se bebe para entrar en calor.[61] Otra bebida es un licor llamado [[Honu\|honu]], que se presenta en diversas variedades que difieren en su graduación.[326] Tanto la cerveza como el honu se elaboran con grano [[Lavis\|lavis]].[221]
+
+Los [[Unkalaki\|unkalaki]] tienen sus propias bebidas alcohólicas. Entre ellas se encuentra una bebida de color marrón llamada [[Shiki\|shiki]], que tiene que ser enfriada durante la noche, y la infame cerveza comecuernos, que es mucho más fuerte que las cervezas normales, y de la cual un camarero afirma que derrite sus copas. La más fuerte de las bebidas de los comecuernos es el   **blanco comecuernos**. Se trata de un licor casero destilado, y es el alcohol más fuerte conocido en Roshar (con la posible excepción de algunos vinos violetas). Se sabe que quita la pintura, y aparentemente puede ser mortal para los no Unkalaki.[327][325] Es comparable al Everclear.[323]
+
+Otros alcoholes no especificados que se beben en Roshar incluyen una variedad de sidras, zumos y cervezas.[324]
+
+#### Cultura de la bebida
+
+Las fiestas [[Vorinismo\|vorin]] suelen incluir vino de los colores más débiles y aguado para evitar que los participantes se emborrachen demasiado rápido.[325] El zafiro parece ser el color más fuerte que se bebe casualmente, y la frase "darle al violeta" se refiere a una persona que está muy, quizás peligrosamente, borracha.
+
+La cerveza y la [[Cerveza Terrosa\|cerveza Terrosa]] son bebidas informales típicas, que se sirven habitualmente en las tabernas.[328] Entre los [[Unkalaki]], la cerveza terrosa también se utiliza para los duelos: el ganador se decide por quién puede beber más sin desmayarse.[316]
+
+Como la mayoría de los procesos en Roshar, el acto de beber tiene sus propios spren específicos. Los vinospren, o [[Spren\|cervespren]], aparecen cerca de las personas que están muy ebrias, tomando la forma de pequeñas burbujas que se aferran a los objetos cercanos. Se consideran bastante raros o incluso inexistentes, ya que requieren que una persona esté muy borracha para que aparezcan, lo que también puede llevar a suponer que un avistamiento de cervespren fue simplemente una alucinación de borracho; sin embargo, tanto [[Axies]] como [[Nazh]] dan fe de su existencia.[22][324]
+
+### Idiomas
+
+Las lenguas de Roshar pueden agruparse en cinco familias lingüísticas principales. La familia lingüística [[Vorin\|vorin]] contiene principalmente las lenguas habladas en el este. El [[Alezkar\|alezi]], el [[Jah Keved\|veden]] y el [[Herdaz\|herdaziano]] son las más afines, mientras que el [[Thaylenah\|thayleño]] está un poco más alejado. El [[Natanatan\|natano]], otra lengua vorin, está casi muerto.[329][330] Esta familia incluye algunas lenguas menores como el [[Bavlandia\|bav]]. El [[Kharbranthiano\|kharbranthiano]] no se considera una lengua propia, sino un dialecto.[331]
+
+La siguiente familia lingüística, el [[Makabakam\|makabaki]], contiene una treintena de lenguas, la mayoría de las cuales provienen del [[Azir\|azishano]].[331]
+
+La familia lingüística [[Iriali\|iriali]] contiene los idiomas hablados en [[Iri]], [[Rira]], las [[Islas Reshi]], [[Selay]] y varios dialectos propios de [[Lagopuro]], así como otras lenguas próximas.[329][332][331]
+
+La familia lingüística alborea incluye lenguas con raíces en el [[Canto del alba]]. Entre ellas se encuentran el [[Shinovar\|shin]], el [[Oyente\|oyente]] y el [[Unkalaki\|unkalaki]]. Comparten una gramática similar, pero el vocabulario es bastante diferente.[331]
+
+La familia lingüística aimiana contiene dos lenguas muy diferentes que se agrupan. Es de suponer que las dos lenguas están relacionadas con los [[Siah aimiano\|Siah aimianos]] y los[[Dysian aimiano\|Dysian aimianos]].[331]
+
+Los spren en Shadesmar hablan sus propios idiomas, de los cuales tenemos muy poca información.[331]
+
+Las frases y maldiciones rosharianas suelen tener connotaciones específicas del planeta, como mencionar de algún modo al Padre Tormenta o las tormentas. También es probable que los [[Alezi\|alezi]] y otras culturas [[Vorin\|vorin]] utilicen al [[Todopoderoso]] o a los [[Heraldos]] en sus frases, mientras que las frases [[Cantor\|cantoras]] u [[Oyente\|oyentes]] suelen utilizar ritmos o tonos.
+
+#### Escritura
+
+Existen al menos cinco sistemas de escritura rosharianos: la [[Escritura femenina\|escritura femenina]] alezi, la [[Escritura thayleña\|escritura thayleña]], los [[Glifo\|glifos]], la escritura [[Azir\|azishiana]] y la escritura de los guerreos [[Shin\|shin]].[333][197][320][334][335]
+
+El vorinismo enseña que es antinatural y poco masculino que los hombres lean y escriban escritura alezi.[99]
+
+Aunque se permite que los hombres sean capaces de leer glifos, la gente tiene un fuerte prejuicio hacia los [[Predicetormentas\|predicetormentas]], que han adaptado los glifos a un sistema de escritura completo, aunque este prejuicio se debe en gran parte a las enseñanzas vorin sobre aquellos que afirman ver el futuro.[25][336]
+
+Los [[Glifos\|glifos]] son en gran medida logográficos, es decir, símbolos de escritura o imágenes para transmitir ideas, en lugar de un alfabeto como la escritura femenina.[333]
+
+La lengua thayleña es un abjad, lo que significa que apenas tiene vocales escritas; en su lugar, las vocales se deducen. Un ejemplo de esto es el nombre del esclavista [[Tvlakv]].[337]
+
+El thayleño se escribe normalmente en vertical, pero a veces se escribe de izquierda a derecha[337].
+
+[[Dalinar]] describe el sistema de escritura azishiano como parecido a las huellas que dejan los cremlinos.
+
+### Sociedad cantora
+
+Aunque una vez fueron la especie dominante del planeta, en la [[Era de la Soledad]], los [[Cantor\|cantores]] han sido sometidos por los humanos. La mayoría de su especie son [[Parshmenios\|parshmenios]], cantores a los que la captura de [[Ba-Ado-Mishram]] les ha quitado la [[Identidad]] y la [[Conexión]], haciéndolos en su mayoría dóciles y mudamente obedientes.[338][157] La cultura cantora de antaño sólo ha sido preservada por la [[Última Legión]], u oyentes, en las [[Llanuras Quebradas]] (el último enclave de cantores no [[Parshmenios\|parshmenios]] en Roshar) y los [[Fusionado\|Fusionados]], espíritus de cantores muertos hace tiempo, en [[Braize]].
+
+Entre los oyentes, los Fusionados son considerados dioses; sin embargo, es muy peligroso interactuar con ellos, y los oyentes huyeron a lo que se convirtió en las [[Llanuras Quebradas]] para escapar de su influencia. En la actualidad, pero antes de la [[Tormenta eterna\|tormenta eterna]], estaban gobernados por los Cinco Sabios, un consejo compuesto por representantes de cada una de las formas que podían adoptar los oyentes. La historia y el conocimiento se transmiten entre ellos sobre todo en forma de canciones, ambientadas en los [[Ritmo\|Ritmos]] a los que todos los cantores pueden armonizar.[169]
+
+Tras la tormenta eterna, la Identidad y la Conexión perdidas fueron restauradas a los parshmenios, devolviéndoles su plena sensibilidad.[79] Los oyentes, por otro lado, fueron prácticamente diezmados, primero por la tormenta y luego al ser poseídos por los Fusionados, y sólo un pequeño grupo escapó al oeste.[339] La cultura actual de los cantores, tal como es, se basa principalmente en seguir la palabra de los fusionados como si fuera un evangelio; sin embargo, los antiguos parshmenios conservan parte de la cultura de sus estados de origen; por ejemplo, en [[Azir]] intentaron demandar al gobierno reclamando pagas retroactivas, mientras que en [[Thaylenah]] se hicieron a la mar[221][340]
+
+![[attachments/200px-MarLucesPerdidas.png|Mapa que muestra algunas de las ciudades spren en <<Shadesmar\|Shadesmar>>.]] 
+
+### Sociedad spren
+
+Dentro de [[Shadesmar]], los [[Spren\|spren]] sintientes tienen sus propios países.[71] Entre ellos hay un estado [[Honorspren\|honorspren]], con su capital en la ciudad de [[Integridad Duradera]] y una serie de fortalezas, así como un país de [[Altospren\|altospren]] y una ciudad-estado de los [[Críptico\|crípticos]].[341][342][69] También hay ciudades libres, como [[Celebrant]], donde se mezclan varios spren. Esto incluye a los [[Cultivacispren\|cultivacispren]], que, aunque están gobernados por un consejo llamado [[El Anillo\|el Anillo]], no tienen posesiones propias.[341][207][343] Sin embargo, incluso los estados spren "étnicos" no parecen ser estrictamente aislacionistas: por ejemplo, los barcos militares honorspren están parcialmente tripulados por [[Brumaspren\|brumaspren]].[344]
+
+Al ser la inversión del [[Reino Físico]] y su supercontinente, Shadesmar se compone en su mayor parte de un mar de cuentas, con una serie de estrechas penínsulas e islas que corresponden a los ríos y lagos físicos.[345] Como tal, los viajes se realizan principalmente en barco. Los barcos mercantes y militares, tirados por equipos de [[Mandra\|mandras]] provistos de arneses, atraviesan los vastos espacios entre las ciudades, transportando mercancías, noticias y viajeros.[346] El comercio con tierras de fuera de Roshar no es inusual: en Celebrant se puede comprar comida enlatada (presumiblemente de [[Scadrial]] o de algún asentamiento [[Saltamundos\|saltamundos]]) y obras de arte de [[Nalthis]]. El precio de los variados artículos se basa en gran medida en su permanencia en el Reino Cognitivo, con los objetos más persistentes vendiéndose por miles de broams.[341]
+
+La relación entre los distintos tipos de spren parece tener su propia dosis de agitación política. Varios años antes de la [[Tormenta eterna\|tormenta eterna]], los honorspren fracasaron en su intento de conquistar el resto de Shadesmar, lo que hizo que los demás spren se mostraran poco amistosos con ellos. Por el contrario, se entiende que los crípticos no están dispuestos a expandirse más allá de su ciudad; sin embargo, también se considera que son una compañía incómoda.[176]
+
+Tras los acontecimientos de la [[Traición]], los spren tienen opiniones encontradas sobre los humanos. Los [[Alcanzadores\|alcanzadores]], los [[Tintaspren\|tintaspren]] y los honorspren más antiguos se oponen en general a cualquier intento de restablecer el contacto, mientras que los cultivacispren, los crípticos y los honorspren más jóvenes apoyan los nuevos [[Vínculo Nahel\|vínculos Nahel]], aunque con cautela.[258]
+
+### Organizaciones secretas
+
+Hay muchas organizaciones secretas en Roshar, potencialmente nueve.[347] Entre ellas se encuentran organizaciones de saltamundos con una fuerte presencia en Roshar, como los [[Sangre Espectral]],[11] los [[Ire]],[348] la [[Decimoséptima Esquirla]],[332][349] y los [[Insomne\|Insomnes]],[113][350] así como organizaciones estrictamente rosharianas como los [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]],[351] los [[Hijos de Honor]],[351] el [[Diagrama (grupo)\|Diagrama]][352] y los [[Vislumbradores]].[28]
+
+Los Ire son un grupo de [[Sel]] con motivaciones desconocidas, aunque venden cosas en Roshar.[348] Los Sangre Espectral son un grupo liderado por [[Thaidakar]] que intenta establecer un monopolio de la Investidura utilizando las [[Puerta Jurada\|Puertas Juradas]] y la luz tormentosa.[11] La Decimoséptima Esquirla es una organización anti-intervencionista de saltamundos.[332][349] Mientras tanto, los Insomnes de Roshar se centraron en proteger la Esquirla del Amanecer que se encontraba bajo Akinah, hasta que fue recogida por [[Rysn]], a quien ahora protegen.[353][181]
+
+En cuanto a las organizaciones rosharianas, la mayoría de ellas tienen objetivos relacionados de alguna manera con los [[Potenciación\|potenciadores]] y/o la Verdadera Desolación. Por ejemplo, los Hijos de Honor quieren iniciar la Verdadera Desolación para traer de vuelta a los Heraldos, mientras que el grupo que se escindió de ellos, los Vislumbradores, quieren traer de vuelta a los potenciadores.[28][354][351] En contraposición, los Rompedores del Cielo quieren matar a los Radiantes para detener la Verdadera Desolación.[351] El Diagrama se centra en salvar a la gente de lo que consideran la inevitable Verdadera Desolación.[352]
+
+### Prejuicios
+
+Los habitantes de Roshar desconfiarían de los albinos, en parte debido a sus ojos rojizos.[355]
+
+## Sistema planetario
+
+![[attachments/250px-Roshar_and_Surroundings.jpeg|Roshar y los cuerpos celestes circundantes]] 
+
+Roshar es el segundo planeta desde su sol.[4]
+
+### Lunas
+
+Durante la mayor parte de su existencia, Roshar tuvo tres satélites naturales. La primera y más pequeña luna es la violeta «Salas». La luna del medio es «Nomon», que es de un azul pálido brillante. La última luna es «Mishim», que es más pequeña que Nomon y de color verde. Los shin se refieren a las lunas como las Tres Hermanas, y llaman a cada luna por su orden, siendo Salas la Primera Hermana, Nomon la Segunda Hermana y Mishim la Tercera Hermana, mientras que en [[Natanatan]], Nomon se considera masculino.[356] Los [[Cantor\|cantores]] llaman a Nomon la Luna de Honor.[233]
+
+Las tres lunas se elevan y descienden en el mismo orden cada noche y tienen órbitas muy inestables en una escala de tiempo astronómica. Completan dos órbitas por día.[357] Estas lunas son relativamente pequeñas.[149][fn 5] Giran en órbita relativamente cerca de la superficie, y durante la noche se acercan más que su altitud de órbita geosincrónica.[358][359]
+
+Antes de la llegada de Honor al sistema, el planeta también tenía una cuarta luna, que murió y cayó. Los fragmentos de esta luna están enterrados bajo la tierra que se convertiría en las [[Llanuras Quebradas]]. Estos fragmentos ocultan su entorno incluso a la vista de una Esquirla, y están hechos de algo más grande que el [[Aluminio\|aluminio]]. Cuando Honor y Odium se enfrentaron sobre [[Natanatan]], los fragmentos reaccionaron a sus tonos discordantes y licuaron la tierra circundante en un patrón simétrico, formando las Llanuras Quebradas.[49][7] Los [[Insomne\|Insomnes]] son conscientes de la existencia de la cuarta luna y sus fragmentos, y parecen haber utilizado su capacidad de ocultación del entorno para esconderse de las Esquirlas de Roshar.[360][7] Ni siquiera las Esquirlas comprenden del todo la naturaleza de la cuarta luna.[303][7]
+
+### Estrellas y constelaciones
+
+Otras características notables del cielo roshariano son la [[Cicatriz de Taln]] y la [[Lágrima\|Lágrima de Reya]]. La Cicatriz es una gran franja de estrellas rojas que destacan sobre las blancas.[85] Es importante en la astrología roshariana, especialmente su posición en el séptimo cumpleaños de una persona.[83] La [[Lágrima]] es una estrella especialmente brillante, llamada así por una única lágrima derramada por una mujer de la mitología roshariana llamada [[Reya]].[58]
+
+### Otros planetas
+
+Hay otros dos planetas telúricos en el [[Sistema roshariano\|sistema roshariano]]: [[Braize]] y [[Ashyn]].[4] Ambos están actualmente habitados. Los restantes cuerpos celestes del sistema son diez gigantes gaseosos, con nombres de números vorin, que están separados de los planetas telúricos por un cinturón de asteroides.[4]
+
+## Curiosidades
+
+- Aunque en [[El archivo de las tormentas]] se utiliza a menudo la palabra "docena", los rosharianos dirían en realidad decenas y Brandon se limitó a traducir "decenas" por "docenas" para facilitar la lectura del libro.[361]
+
+- En algún momento, se planeó originalmente que el supercontinente roshariano tuviera forma de patrón cimático, pero esta idea fue descartada en favor de un conjunto de Julia. En *[[El camino de los reyes Prime]]*, se dispuso en forma de triple punta.[36]
+
+- No hay chocolate en Roshar.[362]
+
+- Roshar es de interés para varias fuerzas del Cosmere, ya que es un mundo en el que la Investidura pura es increíblemente fácil de conseguir.
+
+- Al menos un gesto obsceno roshariano requiere el uso de las dos manos, una representando a un hombre y otra representando a una mujer.[363]
+
+- Debido a la influencia de la Cábala en la teología vorin y en la tabla de la potenciación,[364][365][366][367] Es probable que la importancia del diez en Roshar se base en los diez Sefirot del árbol de la vida.

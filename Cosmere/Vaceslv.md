@@ -1,35 +1,31 @@
-|**Vaceslv**|
+---
+url: "https://es.coppermind.net/wiki/Vaceslv"
+---
+|**Vaceslv **||
 |-|-|
-|**Profession**|Soldier|
-|**Groups**|[[Kholinar Wall Guard\|Kholinar Wall Guard]]|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Ethnicity**|[[Thaylen\|Thaylen]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Soldado|
+|**Grupo **|[[Guardia de la Muralla de Kholinar]]🐱︎|
+|**Residencia **|[[Kholinar]]|
+|**Etnia **|[[De Thaylenah\|de Thaylenah]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Vaceslv** is a member of the [[Kholinar Wall Guard\|Kholinar Wall Guard]] in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. He is a part of [[Noro\|Noro's]] squad, Platoon Seven, Squad Two.
+**Vaceslv** es un miembro de la [[Guardia de la Muralla de Kholinar]] de [[Alethkar]], [[Roshar]]. Forma parte de la segunda escuadra del séptimo pelotón, comandado por [[Noro]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Abilities. [[#Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Kaladin describe a Vaceslv como un hombre muy simpático, [[Alezi\|alezi]], pero de evidente ascendencia [[Thaylenah\|thayleña]]. Vaceslv pertenece al décimo [[Dahn\|dahn]], el rango más bajo para un [[Ojos claros\|ojos claros]], y considera inútiles a los «medieros», es decir, aquellos ojos claros que son al menos del octavo dahn pero sin ser del todo un alto señor. Durante una patrulla, cuando el grupo de Vaceslv pasa junto a [[Adolin]], vestido como un mediero, Vaceslv se burla del afán estereotípico de los medieros por vestirse de manera elegante.[1]
 
+## Habilidades
 
-## Appearance and Personality
-Kaladin describes Vaceslv as a friendly man; [[Alethi\|Alethi]], but with obvious [[Thaylen\|Thaylen]] heritage. Vaceslv is of the tenth [[Dahn\|dahn]], the lowest rank of [[Lighteyes\|lighteyes]], and views 'middlers'—lighteyes who are of at least the eighth dahn but not quite highlords—as useless. During a patrol, when Vaceslv's group passes [[Adolin\|Adolin]], who is disguised as a middler, Vaceslv mocks the stereotypical middler desire for fancy clothing.
+Vaceslv está entrenado para utilizar la espada lateral, la porra y una pequeña rodela mientras está de patrulla. También cuenta con entrenamiento en el uso de picas y escudos grandes y rectangulares en formaciones defensivas.[1]
 
-## Abilities
-Vaceslv is trained in using a side sword, truncheon, and small round shield while on patrol. He is also trained in the use of a tower shield and pike in a defensive formation.
+## Historia
 
-## History
-Vaceslv came to know Kaladin as a fellow soldier in his squad. Vaceslv and another member named [[Alaward\|Alaward]] tried multiple times to get Kaladin to play cards with them; Kaladin declined, thinking of his experiences with [[Sah\|Sah]] and the other [[Voidbringers\|Voidbringers]].
-After a raid by the [[Fused\|Fused]], Vaceslv was noted as having taken a gash to the chest that required assistance from surgeons, but he was able to recover. Noro's squad, likely including Vaceslv, was present when Highmarshal [[Azure\|Azure]] revealed how she supplied food for the army.
-Vaceslv followed Kaladin into [[Kholinar Palace\|Kholinar Palace]] with his squad and fought in the [[/wiki/Siege of Kholinar#Battle of Kholinar Palace]]. Most of his squadmates, including Noro and [[Beard\|Beard]], were killed in the fighting. There were a few survivors, but Vaceslv is not mentioned as being one of them, and may have died in the battle.
+Vaceslv conoció a Kaladin como un soldado de su escuadrón. Vaceslv y otro miembro llamado [[Alaward]] intentaron en múltiples ocasiones convencer a Kaladin de que jugara a las cartas con ellos; Kaladin rechazó dichas ofertas, pues le recordaba a sus experiencias con [[Sah]] y los otros [[Portadores del Vacío]].[1]
 
+Tras un ataque de los [[Fusionado\|Fusionados]], se menciona que Vaceslv se había llevado un tajo en el pecho que requirió atención de los cirujanos,[1] pero finalmente pudo recuperarse. La escuadra de Noro, probablemente incluyendo a Vaceslv, estaba presente cuando la alta mariscal [[Celeste]] reveló cómo conseguía comida para el ejército.[2]
 
-
-https://coppermind.net/wiki/Vaceslv
+Vaceslv siguió a Kaladin hasta el [[Palacio de Kholinar\|palacio de Kholinar]] junto con su escuadra y luchó en la [[Asedio a Kholinar\|batalla del palacio de Kholinar]]. La mayoría de sus compañeros de escuadrón, incluyendo a Noro y a [[Barba]], murieron durante la batalla.[3] Hubo unos pocos supervivientes, pero no se menciona a Vaceslv como uno de ellos, por lo que podría haber muerto en combate.

@@ -1,14 +1,15 @@
-|**Vigor**|
+---
+url: "https://es.coppermind.net/wiki/Vigor"
+---
+|**Vigor **||
 |-|-|
-|**Profession**|DDF pilots|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Oficio **|Piloto de la FDD|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Escuadrón]]*|
 
-Callsign **Vigor** is a former cadet in the [[DDF\|DDF]] [[Flight School\|Flight School]] who was kicked out before graduation, after she was shot down and ejected from her aircraft.
-She is in her early twenties, with a prominent scar across her forehead.
-She was placed in the reserve, and was drafted to fly in [[Spensa\|Spensa's]] place during the battle in which [[Hurl\|Hurl]] died. Spensa arrived before she could take off, and reluctantly, Vigor relinquished the [[Poco\|Poco]] to Spensa.
+Identificador **Vigor** es una antigua cadete de la [[Escuela de vuelo\|escuela de vuelo]] de la FDD que fue expulsada antes de graduarse, después de que fuera derribada y eyectada de su nave.[1]
 
+Tiene unos veinte años y una cicatriz prominente en la frente.[1]
 
-
-https://coppermind.net/wiki/Vigor
+Pasó a la reserva y fue reclutada para volar en lugar de [[Spensa]] durante la batalla en la que murió [[Arcada]]. Spensa llegó antes de que ella pudiera despegar y, a regañadientes, Vigor cedió el [[Poco]] a Spensa.[1]

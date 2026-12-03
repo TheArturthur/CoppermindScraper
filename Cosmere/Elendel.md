@@ -1,402 +1,424 @@
-|**Elendel**|
+---
+url: "https://es.coppermind.net/wiki/Elendel"
+aliases:
+  - "Cuarto Octante"
+  - "Evasiones"
+  - "Paseo de Hammond"
+  - "Senado de Elendel"
+---
+|**Elendel **||
 |-|-|
-||
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-PlanoElendel.png]]||
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Elendel**, also called **Elendel City** or just the **City** by residents and the '**Del** by the [[Outer Cities\|Outer Cities]], is the largest city in the [[Elendel Basin\|Elendel Basin]] on [[Scadrial\|Scadrial]] and in the [[Cosmere\|cosmere]] at large. Named by [[Spook\|Spook]], the Lord Mistborn, after [[Elend Venture\|Elend Venture]], it is located at the mouth of the Irongate river where it flows into [[Hammondar Bay\|Hammondar Bay]]. People from Elendel are called Elenders or Elendelers. Although no accurate census exists for the size of its population, [[Waxillium Ladrian\|Wax]] estimates there are millions, maybe as many as five million residents of the city as of 341 [[Catacendre\|PC]].
-Elendel is also the central power in the Basin, and largely in the whole of Northern Scadrial as well. The city is also the home of many high noble houses, such as [[House Ladrian\|House Ladrian]], [[House Tekiel\|Tekiel]], [[House Yomen\|Yomen]], and [[House Cett\|Cett]], amongst others.
+**Elendel**, también llamada **Ciudad de Elendel**,[1] es la ciudad más grande de la [[Cuenca de Elendel\|cuenca de Elendel]] en [[Scadrial]] y en el [[Cosmere]] en general.[2][3] El nombre fue elegido por el lord Nacido de la Bruma, [[Fantasma]], en honor de [[Elend Venture]]. Se encuentra localizada en la desembocadura del río Puerta de Hierro, que acaba su curso en la [[Bahía de Hammondar\|bahía de Hammondar]]. El gentilicio de Elendel es elendense.[4]Aunque no existe un censo preciso sobre el tamaño de su población, [[Waxillium Ladrian\|Wax]] estima que hay millones, tal vez hasta cinco millones de residentes en la ciudad en 341 [[Catacendro\|PC]].[1]
 
-## Contents
+Elendel también es el poder central en la Cuenca y, en gran medida, en todo el norte de Scadrial. La ciudad también es hogar de muchas casas nobles importantes, como las Casas [[Casa Ladrian\|Ladrian]], [[Casa Tekiel\|Tekiel]], [[Casa Yomen\|Yomen]], y [[Casa Cett\|Cett]], entre otras.[2]
 
-1 Structure. [[#Structure]] 
+## Estructura
 
-1. [[#Surroundings and Geography]] 
-1. [[#The City]] 
-1. [[#Notable Locations]] 
+![[attachments/300px-PlanoElendel.png]] 
 
-1. [[#First Octant]] 
-1. [[#Second Octant]] 
-1. [[#Third Octant]] 
-1. [[#Fourth Octant]] 
-1. [[#Fifth Octant]] 
-1. [[#Sixth Octant]] 
-1. [[#Seventh Octant]] 
-1. [[#Eighth Octant]] 
-1. [[#Other Places]] 
+### Geografía y entorno
 
+Elendel se encuentra a orillas del [[Río Puerta de Hierro\|río Puerta de Hierro]], donde confluye con la bahía de Hammondar, en la parte occidental de la ciudad.[2] El agua cerca de los muelles de Elendel es relativamente tranquila, con olas plácidas.[5] Las regiones exteriores de Elendel se denominan [[Estados Exteriores]], y están formadas principalmente por huertos, campos y pastos.[2][6] Elendel se encuentra en el lugar por el que los [[Originadores]] subieron a la superficie tras el Catacendro, razón por la que en Elendel hay muchas cavernas, que se encontraban por todo el planeta antes del Catacendro. Estas cavernas incluyen los [[Pozos de Hathsin]], las cavernas de [[Urteau]] y [[Ciudad Fadrex\|Fadrex]] y muchas más.[7] Sin embargo, algunas de estas cuevas se perdieron en la memoria y en 348 [[Catacendro\|PC]], el gobierno seguía redescubriendo cuevas.[8] Elendel también experimenta viento marino en ocasiones, debido a la proximidad de la ciudad al [[Mar de Yomend\|mar de Yomend]].[9][2]
 
+### La ciudad
 
+Elendel está dividida en ocho octantes, cada uno de los cuales funciona como un distrito administrativo de la ciudad con su propia comisaría, y la mayoría parecen tener sus propios distritos financieros e industriales.[10][11] En el centro de la ciudad, entre todos los octantes, se encuentra el Eje, un anillo de canales que rodea el [[Campo del Renacimiento]], un gran parque público donde los Originadores salieron de las cavernas tras el Catacendro.[12][7] El parque cuenta con una fuente termal situada debajo, que calienta el aire que hay sobre ella.[13] El Campo del Renacimiento también tiene muchas estatuas de personajes importantes para la historia de la ciudad, como Vin y Elend, entre otros.[14] Bordeando cada octante hay un canal de unos cuatro metros de profundidad[15] que fluye desde la Cuenca hasta el centro de la ciudad a través del Eje.[2] Estos canales se utilizan como carreteras para transportar a la gente por la ciudad en barcazas.[16] Hacia 348 [[Catacendro\|PC]], Las tensiones con los malwish eran tan fuertes que el gobierno instaló artillería en el perímetro de la ciudad por si se producía un ataque. Estos cañones tenían un alcance de poco más de seiscientos metros en línea recta.[17]
 
-2 Culture. [[#Culture]] 
+>“*Representaba lo mejor que podía lograr la gente: era un monumento al ingenio, el hogar de miles de ideas, de tipos de persona, de vivencias diferentes.*”
+>\- Reflexión de Wax sobre la ciudad[18]
 
-2. [[#People]] 
+Elendel también tiene muchos ferrocarriles, con cuarenta y cuatro estaciones repartidas por toda la ciudad, que son tradicionalmente propiedad y están gestionadas por un miembro de la Casa propietaria del terreno.[19] La ciudad, situada en la bahía de Hammondar, cuenta con grandes muelles que permiten el comercio con otras ciudades de la Cuenca y, más tarde, el Consorcio Malwish. Los muelles se consideran bastante peligrosos.[20] Los muelles conectan con los canales a través del [[Río Puerta de Hierro\|río Puerta de Hierro]], que utilizan los barcos que transportan mercancías y personas desde y hacia la ciudad.[2][16] Durante la mayor parte de la historia de la ciudad, las calzadas se hicieron de adoquines lisos.[21] Sin embargo, con la llegada del automóvil, las calles empezaron a hacerse de asfalto. La ciudad fue testigo de una gran planificación en sus primeros años de historia, con la creación de calles grandes y anchas, mucho más anchas de lo que nadie hubiese considerado necesario.[13] Para 342 [[Catacendro\|PC]], muchas calles tenían farolas eléctricas.[1] Elendel también cuenta con muchos parques grandes, como el Campo del Renacimiento y un gran parque en el Quinto Octante.[2] Elendel también dispone de grandes almacenes de alimentos.[22] El protagonismo de algunos de los Originadores hizo que muchos edificios o calles llevasen sus nombres.[2]
 
-2. [[#Ethnicity and Propriety]] 
-2. [[#Cuisine.2C Sports.2C Music and Art]] 
-2. [[#Languages and Accents]] 
-2. [[#Education and Broadsheets]] 
+En Elendel se ve una marcada diferencia entre los barrios ricos y pobres. Tiene muchos barrios marginales, llenos de trabajadores con salarios bajos que a menudo están muy endeudados. Los suburbios suelen estar situados cerca de plantas de carbón y fábricas, probablemente debido a la calidad de vida más baja y el coste de la vida en estas zonas. En los barrios marginales también hay comedores sociales.[23] Los barrios vecinos más ricos son más espaciosos, con casas independientes o incluso mansiones.[24] Estos barrios ricos también contienen edificios más grandes y nuevos, como rascacielos. Elendel está en constante cambio, con barrios privilegiados que se deterioran poco a poco, mientras que todos los que pueden permitírselo se mudan a barrios más nuevos.[25]
 
+### Ubicaciones destacadas
 
-2. [[#Fashion]] 
+#### Primer Octante
 
-2. [[#Men]] 
-2. [[#Women]] 
+- [[Madion Ways]][2]
 
+- [[Universidad de Elendel]][2]
 
-2. [[#Marriage]] 
-2. [[#Architecture]] 
+#### Segundo Octante
 
-2. [[#Mansions and Skyscrapers]] 
-2. [[#Regular Tenements and Slums]] 
-2. [[#Innovation]] 
+- Mansión del Gobernador[22]
 
+- Plaza de Lestib[26]
 
-2. [[#Calendar]] 
+- [[Paseo de Hammond]][27]
 
+- [[Archivos Nacionales]][22]
 
-3 Economy. [[#Economy]] 
+- [[Primer Banco de Seguros]][27]
 
-3. [[#Companies and Jobs]] 
+- Mansión Tekiel y la [[Casa Tekiel]] en general[10][2]
 
-3. [[#Houses]] 
+- [[Cámara de Procedimientos]]
 
+#### Tercer Octante
 
-3. [[#Trade]] 
+- Casa de [[Ranette]][13]
 
-3. [[#The Basin and the Roughs]] 
-3. [[#The South]] 
+- [[Rousseau's]], en la calle Yomen[27]
 
+- [[Pontoriente]][28]
 
-3. [[#Currency and Banking]] 
+#### Cuarto Octante
 
+![[attachments/180px-MBWG_The_Fourth_Octant_by_Marco_Bernardini.png|Mapa del Cuarto Octante]] 
+- [[Mansión Ladrian]][1][2]
 
-4 Government and Politics. [[#Government and Politics]] 
+- [[Edificio Columna de Hierro]][2]
 
-4. [[#Legislative Branch]] 
+- [[Mansión Yomen]][2]
 
-4. [[#The Senate]] 
-4. [[#Known Senate Members]] 
-4. [[#Known Laws]] 
-4. [[#Taxation]] 
+- [[Parque del Humedal]][2]
 
+- Cabaña de [[Winsting Innate]][2]
 
-4. [[#Executive Branch]] 
+- Iglesia del Superviviente[2]
 
-4. [[#The Governor]] 
-4. [[#Ministers]] 
+- Distrito Bourton[2]
 
+- Paseo Tindwyl[2]
 
-4. [[#Constabulary and Law Enforcement]] 
+- [[Torre ZoBell]][2]
 
-4. [[#Ranks]] 
-4. [[#Equipment]] 
-4. [[#Crime and Gangs]] 
+- [[La Espuela Borracha]]
 
+- [[Parque del Humedal]]
 
-4. [[#Judicial Branch]] 
-4. [[#Military]] 
+- Avenida Feder[16]
 
-4. [[#History]] 
-4. [[#Weapons.2C Equipment and Men]] 
+- Calle Setenta y tres[16]
 
+#### Quinto Octante
 
-4. [[#Foreign Policy]] 
-
-4. [[#Outer Cities]] 
-4. [[#Roughs]] 
-4. [[#The South 2]] 
-
-
-
-
-5 History. [[#History 2]] 
-
-5. [[#Creation and Early History]] 
-5. [[#The Third Century]] 
-
-5. [[#The Vanishers .28341.29]] 
-5. [[#Riots and Unrest .28341-342.29]] 
-5. [[#New Seran and New Peoples .28342.29]] 
-5. [[#Tension with the Malwish and the Outer Cities .28342-348.29]] 
-5. [[#Improvement of Relations .28348-350.29]] 
-
-
-
-
-6 Notable Residents. [[#Notable Residents]] 
-7 Notes. [[#Notes]] 
-
-
-## Structure
-
-### Surroundings and Geography
-Elendel lies on the [[Irongate River\|Irongate River]] where it meets Hammondar Bay in the western part of the city. The water near Elendel’s docks is relatively calm, with placid waves. The outer regions of Elendel are called the [[Outer Estates\|Outer Estates]], mostly consisting of orchards, fields and pastures. Elendel lies on the place where the [[Originators\|Originators]] climbed up onto the surface after the Catacendre, which is why there are many caverns in Elendel that were located all over the planet before the Catacendre. These caverns include the [[Pits of Hathsin\|Pits of Hathsin]], the caverns of [[Urteau\|Urteau]] and [[Fadrex City\|Fadrex]] and many more. However, some of these caves were lost to memory and by 348 [[Catacendre\|PC]], the government was still rediscovering caves. Elendel also experiences seaborne wind on occasion, due to the city's proximity to the [[Sea of Yomend\|Sea of Yomend]].
-
-### The City
-Elendel is divided into eight octants, each functioning as an administrative district of the city with its own dedicated constabulary, and most seeming to have their own financial and industrial districts. In the center of the city between all the octants is the Hub, a ring of canals surrounding the [[Field of Rebirth\|Field of Rebirth]], a large public park where the Originators climbed out of the caverns after the Catacendre. The park has a hot spring located underneath, which warms up the air above it. The Field of Rebirth also has many statues of people important to the city's history like Vin and Elend, among others. Bordering each octant is a roughly fourteen foot deep canal that flows from the Basin into the center of the city through the Hub. These canals are used as roads to transport people around the city by barge. By 348 [[Catacendre\|PC]], tensions with the Malwish were so high that the government installed artillery on the city perimeter in case of an attack. These guns had a range of a little over two thousand feet straight upwards.
-
->“*It represented the best that people could achieve: a monument to ingenuity, a home to thousands of different ideas, types of people, and experiences.*”
-\-Wax reflecting on the city[20]
-
-Elendel also has a lot of railways, with forty-four railway stations throughout the city, traditionally owned and managed by a member of the house that owns the land. The city also invested in a large subway system. Elendel, lying on Hammondar Bay, has large docks, allowing for trade with other Basin cities and later with the Malwish Consortium. The docks are considered to be pretty dangerous. The docks connect to the canals via [[Irongate River\|Irongate River]], which are used by boats carrying goods and people to and from the city. For most of the city's history, roads were made of smooth paving stones. However, with the advent of the motorcar, roads started being made of asphalt. The city saw a lot of planning in its early history, with the creation of large wide streets, far wider than anyone would have assumed necessary. By 342 [[Catacendre\|PC]], many streets had electrical street lamps. Elendel also has multiple large parks, such as the Field of Rebirth and a large park in the Fifth Octant. Elendel also has large food storages. The prominence of some of the Originators led to many buildings or streets being named in honor of them.
-Elendel sees a stark difference between the rich and poor neighborhoods. It has many slums, filled with low wage workers who are often deep into debt. The slums are often located near coal plants and factories, likely due to the lower quality of life and the cost of living in these areas. The slums also have soup kitchens. The richer neighbors are more spacious, with separate houses or even mansions. These rich neighborhoods also contain larger and newer buildings like skyscrapers. Elendel is always changing, with prime neighborhoods slowly falling into disrepair, while everyone who can afford to moves away to newer neighborhoods.
-
-### Notable Locations
-
-#### First Octant
-[[Madion Ways\|Madion Ways]]
-[[Elendel University\|Elendel University]]
-#### Second Octant
-
-
-[[Hammond Promenade\|Hammond Promenade]]
-[[National Archives\|National Archives]]
-[[First Insurance Bank\|First Insurance Bank]]
-Tekiel manor, and [[House Tekiel\|House Tekiel]] in general
-[[House of Proceedings\|House of Proceedings]]
-#### Third Octant
-[[Ranette\|Ranette's]] house
-[[Rousseau's\|Rousseau's]] on Yomen street
-[[Eastbridge\|Eastbridge]]
-#### Fourth Octant
-  Map of the Fourth Octant
-[[Ladrian mansion\|Ladrian mansion]]
-[[Ironspine Building\|Ironspine Building]]
-[[Yomen mansion\|Yomen mansion]]
-[[Dampmere Park\|Dampmere Park]]
-[[Winsting Innate\|Winsting Innate's]] "Cottage"
-Church of the Survivor
-Bourton district
-Tindwyl Promenade
-[[ZoBell Tower\|ZoBell Tower]]
-The [[Drunken Spur\|Drunken Spur]]
-Feder Way Street
-Seventy-Third Street
-[[Ahlstrom Tower\|Ahlstrom Tower]]
-#### Fifth Octant
-[[Cett mansion\|Cett mansion]]
-[[Longard\|Longard]]
-[[Tekiel Tower\|Tekiel Tower]]
-[[The Village\|The Village]]
-Tin Gate
-Breakouts
-Demoux Promenade
-[[Brigs Wennington\|Brigs Wennington]] lighting
-#### Sixth Octant
-Northside sixth
-[[Calour Publications\|Calour Publications]]
-[[Briggs %26 Sons\|Briggs & Sons]]
-[[Gold Button Bar\|Gold Button Bar]]
-[[Shywood Hall\|Shywood Hall]]
-#### Seventh Octant
-Inner seventh
-[[Marksman\|Marksman's]] hideout
-[[Linville %26 Lyons\|Linville & Lyons]]
-[[Metalurgistics Allied\|Metalurgistics Allied]]
-Merchant Docks
-#### Eighth Octant
-The Eight Octant doesn't contain any known notable buildings or locations.
-#### Other Places
-[[Coolerim Playhouse\|Coolerim Playhouse]]
-[[Counselor's Cup\|Counselor's Cup]]
-[[Feder Tower\|Feder Tower]]
-[[First Central Bank\|First Central Bank]]
-[[First Union Bank (Elendel)\|First Union Bank]]
-[[Margothian District\|Margothian District]]
-[[Silver Voyager club\|Silver Voyager club]]
-[[Stardial Row\|Stardial Row]]
-[[Monogram\|Monogram]]
-
-## Culture
-### People
-#### Ethnicity and Propriety
-During the time of the Final Empire, there were distinct ethnicities in the [[Skaa\|skaa]], the [[Noble\|nobles]] and the [[Terris\|Terris]]. Harmony changed their genetics back to what they had been before the [[Lord Ruler\|Lord Ruler]] Ascended, but kept the Terris as a separate ethnicity. A fifth of the Originators were Terris, which led to greater diversity in skin color and height among the population post-Catacendre. The people of Elendel typically associate the Terris with darker skin. Elendel also has a population of people with [[Koloss\|koloss]] blood, referred to as the koloss-blooded, with skin ranging from mottled granite to various shades of blue. Like full koloss, they continue growing taller throughout their life, which causes many to be taller than regular humans. The people living in Elendel are taller than in other parts of the Basin.
-Despite the efforts of many people, Elendel is a stratified society, with the nobility being the most powerful. There are sixteen Great Houses in Elendel. Many of Elendel’s societal norms came from the originators, such as that women deserve equality and opportunity, that the common people should have power and that society must strive to progress itself. High society in Elendel includes several hundred individuals of varying rank, wealth, and responsibility. By 342 [[Catacendre\|PC]], many older noblemen feel that they can say whatever they wish, especially to and about subordinates. It is considered proper to remove one's hat when indoors. City people, especially politicians, are intimidated by firearms. The people of the Basin aren't explorers. Some people believe that Elendel is filled with harmful electric rays, which [[Aluminum\|aluminum]] is said to block. By the third century, noblemen and even Allomancers were no longer able to subdue people by their presence just off of reputation alone. Ladies are often addressed as “your Lady” or “Ladyship,” while lords are addressed as “my Lord.” It is considered important that when one becomes a man, he can and must make his own decisions.
-
-#### Cuisine, Sports, Music and Art
-The people of Elend enjoy a wide variety of foods and drinks. One popular drink is called Vif Sparkle Tonic. They also drink coffee. The Malwish cuisine had a large impact on Elendel cuisine, and by 348 [[Catacendre\|PC]] Elendel enjoyed hot chocolate from the Malwish. Popular snacks include [[Pectin-Ade\|Pectin-Ade]]. They also eat Malwish pastries, such as cinnamon puffs. Another common dish is noodles. Some people in the city also enjoy Roughs food, like stew and beans. They also eat chocolate. Hotel food is generally considered to be bad. Elendel is considered by many to have good alcoholic drinks. Elendel's alcohol is often strongly flavoured, smoky and complex. A famous brand of wine, advised by the celebrity [[Jak\|Jak]], is called [[Chamblis Montreau\|Chamblis Montreau]].
-The people of Elendel enjoy a wide variety of songs and types of music. There are a variety of popular orchestras, such as the [[Hot Tin Orchestra\|Hot Tin Orchestra]]. A well known song is called [[The Last Breath\|the Last Breath]]. Street musicians are also common in Elendel. Brass music isn't really a thing in Elendel. Common instruments include: harps, woodwinds, drums, horns and clarinets. Although it is frowned upon, some bands make use of Allomancy to boost their performance to the next level. The people also use graffiti. A common sport played in Elendel is called [[Noseball\|Noseball]]. There are also rifle and shooting clubs around the city. Additionally, after the invention and spread of the automobile, young lords and ladies began racing each other in the streets. They also bet on the outcomes of these races, and while the constabulary tries fining them, the young aristocracy often finds ways to dodge the constables, like paying street urchins to lead the constables away from a certain area at a predetermined time. The first official street racing circuit was established in 341 [[Catacendre\|PC]] at the old fairgrounds abutting the Irongate River. Explorers can join the [[Elendel Explorer's League\|Elendel Explorer's League]]. There are a number of stories about travelling to [[Marsh\|Death's]] domain.
-
-#### Languages and Accents
-Most people speak a language called skaa, a collection of dialects of Imperial, the language of the [[Final Empire\|Final Empire]]. Some Terris people also speak the Terris language, which was revived due to considerable efforts from the Terris Originators. Besides these spoken languages, another language is used to write important legal documents. This language is called [[High Imperial\|High Imperial]], and it is used as a scholarly and formal language. People from the different octants have their own accents.
-
-#### Education and Broadsheets
-Following the Words of Founding, Elendelers prioritize education to further society and reduce inequality. They attempt to give every child, regardless of wealth or heritage, a broad education. Children in Elendel attend neighborhood-run schools throughout their younger years. For adults, the  is the most prestigious and expensive option for university education, but there are other free or affordable academies and colleges. Dozens of small presses print daily broadsheet newspapers in Elendel, sometimes with morning and afternoon printings from the same press. Broadsheets are commonly used by businesses for advertisements and often include serialized adventure stories.
-
-### Fashion
-Clothing is central to the Elendel life and experience. People in Elendel view a well-tailored suit or a well-cut dress as a representation of status, wealth, and success.
-
-#### Men
-The men of Elendel have a sophisticated sense of fashion. The aristocracy generally wears fine white shirts and dark suits. They also wear finely made cravats, which are sometimes colored silver or other colorful colors, such as lavender. This way, the cravat offsets their dark dress. They also wear cuff links on the sleeves of their shirts. These cuff links are commonly made from wood, and may be set with gemstones. The men of Elendel also wear lots of hats, such as bowler hats. The aristocracy wear satin vests, often colored green. Some suits have tailcoats. Between the years 300 [[Catacendre\|PC]] to 340 [[Catacendre\|PC]] formal waistcoats grew stouter. It is also common to fold a pocket square in your breast pocket. Rich people also wear aluminum lined hats, to keep [[Allomancy\|Allomancy]] from affecting their emotions. When out in cold weather, men may wear fur parkas. Common men may wear suspenders, trousers and T-shirts. Salesmen in Elendel often wear bowties. Some people also wear a garment named after the ancient [[Mistcloak\|Mistcloak]], these being Mistcoats.
-
-#### Women
-Like the men, the women of Elendel also wear intricate and well-designed clothing. Many aristocratic women wear dresses or skirts. These dresses generally have narrow waists, are colored with rich and deep colors, and sometimes have decorations on them, like flowers. They also wear thick skirts, that often touch the ground and have lots of folds through long pleated skirts. Many women also wear tight vest-like coats over their dresses. Many progressive ladies wear pleated skirts with tight buttoned jackets. Both skirts and dresses are often made of thin materials. The year 338 [[Catacendre\|PC]] saw dresses with short overcoats and long skirts with a slight bustle. 348 [[Catacendre\|PC]] saw fashion favor skirts without pockets. More daring fashion include sleek dresses with sequins. Necklines dropped in the years 310 [[Catacendre\|PC]] to 342 [[Catacendre\|PC]], with mere bits of gauze draping across the neck and over the shoulders. Simultaneously, hemlines rose to midcalf. The necklines are used to put emphasis on the face and delicate drooping chains. Working class women also wear dresses, though trousers are more common in some professions, such as the constabulary.
-Many women also wear hats. Their hair is often braided, or worn in a bun. Some women also use bright red lipstick. Women often have long eyelashes. In 348 [[Catacendre\|PC]], ghostly pale skin is considered fashionable, and because of this people use face powders. [[House Elariel\|House Elariel]] makes some of its wealth by designing and selling clothing, and their flagship store is located in Elendel. Besides this house, the company [[Gilles %26 Gilles\|Gilles & Gilles]] is famous for designing tasteful clothing for the aristocracy.
-
-  A <<Survivorist\|Survivorist>> Missionary
-### Marriage
-Elenders also marry each other. The aristocracy often do this because of political or economic reasons, but the common people do it for love. Weddings are generally organized by the woman, and a man is, by protocol, only required to send a formal invitation to a priest to conduct the wedding ceremony. It is also common for the couple to make wedding portraits before the wedding. People are generally engaged for about eight months before they get married. The ceremony is often performed in a church of the couple's religion. It is customary for both the groom and the bride to wear white. After the ceremony, there is often a feast to celebrate the union. It is also customary for the woman to take the man's surname. Despite vows, many men take mistresses, and some women as well, although women usually choose the coachman. A particular way of holding hands symbolizes courtship, with the man's arm above the woman's, taking her hand lightly with his fingers wrapping down under her palm.
-
-### Architecture
-#### Mansions and Skyscrapers
-Elendel is home to many powerful and rich people, and as is custom, many of them live in mansions or skyscrapers. These buildings are large and imposing. Due to the difficulty of building a skyscraper, they are relatively new, and didn't really exist before the third century. Before the invention and wide spread use of the motorcar, mansions often had a coachyard attached to them. Mansions generally have an entrance hall, a sitting room, a study and much more. By 348 [[Catacendre\|PC]], some of Elendel's highest skyscrapers had reached seventy to eighty stories high. It is common for skyscrapers to use actual stone for the first few floors only, with most others being made or something lighter, like ceramics. Both mansions and skyscrapers are usually made of stone or bricks, and contain carved stonework. The insides of these buildings are sometimes made of hardwood and marble. The windows often contain stained glass. And the grounds around them are kept well manicured. Classical mansions often have rugs with intricate patterns in dark shades, and the picture frames are often carved an ornate gold. Modern tastes, in 342 [[Catacendre\|PC]], meant that many buildings were full of paintings and portraits.
-Elendel mansions and skyscrapers often have a large household staff, with maids, errand boys, cooks and more. This household staff is most often run by a butler, who is trained after ancient Terris ideals. Additionally, rich people often hire governesses to look after their children. Sometimes these buildings are split between multiple buildings and locations. In this manner, many houses maintain a large ballroom located a few streets away from the mansion. In Basin architecture, [[Mistwraith\|mistwraith]] statues became common as wards in cemeteries.
-
-#### Regular Tenements and Slums
-But not every building in Elendel is a mansion or a skyscraper, most buildings are regular houses. Many buildings are made of bricks, and they generally have very few windows. These houses are arrayed in vibrant neighborhoods, which often have streets lined with large trees, due to the fertility of the Basin. By 341 [[Catacendre\|PC]], most neighborhoods had cobbled streets. At the same time, many houses already had electricity, even though it was relatively new.
-Elendel also has many slums. The walls of the slum tenements are often grey and ashen, due to the presence of nearby coal plants that cause ashfalls. The slums often have narrow streets, similar to alleys. In contrast with this, wealthy neighborhoods are clean. The houses in rich neighborhoods are often white, and apartment buildings sometimes have spiky iron decorations around their upper window. These neighborhoods also have less ‘character', for example, it's much quieter then in other neighborhoods and there's no laundry airing in front of buildings.
-
->“*Progress here was like a wrecking crew. You either moved with it or you became rubble*”
-\-Waxillium Ladrian Musing in Elendel's rapid technological advancements[20]
-
-#### Innovation
-Elendel's architectural styles and manners of construction have changed much over the centuries, in part because of innovation. It is likely that immediately after the Catacendre, Elendel's architecture was very similar to that of the [[Final Empire\|Final Empire]]. Over a long time, buildings in the city grew taller, and by the third century there were many skyscrapers. These tall buildings were only possible due to the innovation of concrete and better construction techniques. Additionally, the invention of trains completely changed the city. The government built railways and train stations, and materials became cheaper, thus leading to more construction. Similarly the invention of the motorcar also changed the city. The adaptation of the city to motorcars was noted as being remarkably fast. Many roads were smoothed, new roads were constructed of the newly discovered asphalt and Elendel built larger roads. The advent of electricity might have brought the biggest change in the city's architecture however. A short while after its discovery, Elendel saw rapid construction of many electrical devices, such as electrical lamps. Electricity only became more and more important to the city as time continued.
-
-### Calendar
-After the Catacendre, the year was 368 days long, divided evenly into 16 months of 23 days each. The seven days of the week were named for seven of the Allomantic metals: Ironday, Steelday, Tinday, Pewterday, Zincday, Brassday, and Copperday. The months in this calendar were named to honor the Preservers and the Shards, and each new year began in autumn with the month of Lers. The months, in order, are: Lers, Kels, Marsh, Doxil, Hammondar, Tenson, Alcett, Lestib, Belsdret, Cladence, Marewill, Breezin, Vinuarch, Elendar, Tindwylar and Sazembar. The month of Kels has a holiday known as [[Survivorday\|Survivorday]], Marsh has [[All Sliver's Night\|All Sliver's Night]], Hammondar has [[Day of Founding\|Day of Founding]], Tenson has [[Vershaday\|Vershaday]], Alcett has [[Harmontide\|Harmontide]], Marewill has [[Mistwatch Eve\|Mistwatch Eve]], Vinuarch has [[Day of Ascent\|Day of Ascent]] and Tindwylar has [[Mareweather\|Mareweather]].
-
-## Economy
-### Companies and Jobs
-Elendel is a capitalist society. This means that there are great reasons to start a company and make money. Despite the best efforts of its early rulers, the city has fallen prey to the legacy of inequality the Final Empire established; most companies are owned by already wealthy people or houses, and it is relatively rare for a common man or woman to start a successful business and become wealthy. Despite this, there are some common people who have managed to begin large and profitable companies. Due to the Basin's excellent climate, water is free of charge in Elendel, although some people have wondered why nobody has found a way to charge the collection of rainwater yet. Most common people have low wages and work long hours. They also tend to work the same jobs as their parents or even grandparents. During the fourth century, guilds and professionals gained economic ground and political clout, although the noble houses still ruled the city economically. Many people are part of Trade Unions, which aim to increase their wage and living conditions. The City is also home to the largest and most prestigious committee of bankers and other financial leaders, the [[Argien-Ohr Financial Circle\|Argien-Ohr Financial Circle]]. Elendel also has a thriving stock market, with stocks such as [[EBSE\|EBSE]].
-
-#### Houses
-Most companies are owned or semi owned by noble houses. Noble houses deal in all sorts of business, such as banking, security, the producing of materials like steel and more. Additionally, many people depend on the houses for work and wages, and the noble houses indirectly decide their quality of life. These people are generally considered full members of the house after a generation or two, after which they earn more then new members. Many Noble houses are part of an organisation known as the [[Noble Houses Collective\|Noble Houses Collective]]. The houses also own a large part of the land in the city.
-
-### Trade
-#### The Basin and the Roughs
-Most of Elendel's trade is done with the rest of the Basin. The goods are generally transported by way of railway or canal. Elendel uses  ships to trade by way of the sea, though this network is less developed, and oceangoing vessels are exceedingly rare. By 348 [[Catacendre\|PC]], many ships still lacked radios. For centuries, the Outer Cities produced raw materials such as food, textiles, ore, stone, and lumber for Elendel. In turn, manufacturers in Elendel processed these resources and shipped goods back to the cities. By the turn of the fourth century however, the Outer Cities grew in wealth and could afford their own manufacturing and production infrastructure. However, between Elendel’s trade restrictions, import taxes, and the lack of direct shipping between most cities, Outer Cities goods often remained more expensive. Elendel is largely reliant on the food, such as grain, produced in the east of the Basin to feed its population, and although they have warehouses, interruptions in this trade often cause riots and unrest. Additionally, Elendel imports ice from the mountains along the Basin's edges. By 342 [[Catacendre\|PC]], this ice had become cheaper then ever before. A loaf of bread in Elendel costs about five clips.
-Elendel also engages in trade with the [[Roughs\|Roughs]]. Elendel exports food to the Roughs. In turn, the Roughs export metals back to Elendel. The two nations also exchange people, largely by railway. Elendel imports seafood from [[New Tremredare\|New Tremredare]].
-
-#### The South
-Starting with the discovery of the Southern Scadrians in 342 [[Catacendre\|PC]], Elendel began trading with the South. The Malwish gifted the Elenders three skimmers and a handful of meddallions, while Elendel granted them access to a few Allomancers. In 350 [[Catacendre\|PC]], the Malwish Consortium forbade the trade of most types of goods, including harmonium, to the North. Beside the exchange of goods, the two regions also exchanged culture. The Malwish cuisine had a large impact on Elendel cuisine, and by 348 [[Catacendre\|PC]] Elenders enjoyed hot chocolate from the Malwish. They also imported Malwish pastries, such as cinnamon puffs.
-
-### Currency and Banking
-The people of Elendel use two types of coins, [[Boxing\|Boxings]] and [[Clip\|Clips]]. Boxings, sometimes called notes, are the more valuable coins, and boxings are used as the most common form of payment. A boxing is worth one hundred clips. Most of the existing boxings and clips are made by the [[First Central Bank\|First Central Bank]]. These coins show the Lord Mistborn on the front side, with his left hand outspread toward the Elendel Basin, and on the back a picture of the first central bank. In 311 [[Catacendre\|PC]], a defective type of coin was minted, these coins saw the right pillars on the back side of the coin spaced to closely. This coin was worth as much as a small house. In the year 348 [[Catacendre\|PC]], there were four people who had a hundred twenty million boxings or more, [[Wayne Terrisborn\|Wayne Terrisborn]], and after his passing [[Allriandre Durkel\|Allriandre Durkel]], was the fourth richest person in the city, with roughly a hundred twenty million boxings. Paper money is also more widespread than during the Final Empire; 1-note bills worth 10 boxings are the most common, but 5-, 10-, 20-, and 50-note bills are all circulated.
-
- 
-Elendel also has multiple banks, like the First Central Bank and the [[First Union Bank (Elendel)\|First Union Bank]]. These banks, or at least some of them, have a threshold for how much money in the accountability reports can be wrong. Many of these banks are also cooperations.
-
-## Government and Politics
-Elendel's government is separated into three different branches, the Legislative branch, the Executive branch and the judicial branch. 
-
-### Legislative Branch
-The legislative branch focuses on drafting and revising new laws. This is done by way of a senate. People generally rely on either their House or trade Union to vote for them on new laws. The noble house leaders represent everyone working for their house. The Elendel government also has multiple institutions, likely named after the same ones in the [[Final Empire\|Final Empire]], called cantons, like the canton of cartography. During the government of 348 [[Catacendre\|PC]], [[House Cett\|House Cett]] was amongst the most powerful faction leaders. The government also uses subsidies to help the economy and fix large problems. Schools are government run.
-
-#### The Senate
-The legislative branch of Elendel is bicameral in nature. Both houses, however, are comprised of politicians called Senators. There are mixed methods of appointment, some hereditary and some elected. One house is comprised entirely of noble Houses. Whoever inherits any given High Noble title also inherits their vote in the Senate, although they can assign a proxy to do the actual voting. Just over a hundred noble houses are represented in the senate. The other house is elected by the people, divided by profession via guilds (i.e., there is a seat for Orchard Growers, and one for Seamstresses, etc). Among these elected senators, instead of representing professions, a few seats represent specific historical groups. It is unknown how long the term limits and years of service are. It is also unknown if the guild seats are weighted in some way to reflect number of constituents or importance towards the city, or what allows a group of workers to get a seat in the senate. The senate can also vote on appointing a Select Council to deal with a certain issue or problem. A Select Council is a council of a few senate members, meant to improve the speed and efficiency with which the problem is handled. It is usually used for handling small matters and affairs, such as traffic in the city hub, but can also be used to handle emergencies. A select council is usually formed with a time limit.
-Generally however, the nobles are a little less corrupt then the elected senators. This is because the elected senators often do everything in their power not to lose their seat, compared to the nobles who do not have such a problem, but can vote for whatever they think best. This problem leads the elected senators to not always vote on what they believe is best. There is an orchard-growers seat on the Senate. There are 243 senators as of 348 [[Catacendre\|PC]].
-
-#### Known Senate Members
-[[Darlin Cett\|Darlin Cett]]
-[[Dupon Melstrom\|Dupon Melstrom]]
-[[Inis Julien\|Inis Julien]]
-[[Lady Faula\|Lady Faula]]
-[[Lady Gardre\|Lady Gardre]]
-[[Maraya\|Maraya]]
-[[Mari Hammondess\|Mari Hammondess]]
-[[Mi'chelle Yomen\|Mi'chelle Yomen]]
-[[Senator Vindel\|Senator Vindel]]
-[[Waxillium Ladrian\|Waxillium Ladrian]]
-[[Winsting Innate\|Winsting Innate]]
-[[Yancey Yaceczko\|Yancey Yaceczko]]
-#### Known Laws
-Elendel has a lot of laws. Most of Elendel's laws date from a time when Elendel was the center of the Basin, but by 348 [[Catacendre\|PC]] more people lived in the outer cities then in Elendel, which lead to some of these laws being considered outdated. Among these laws are the criminal codes, of which article eighty nine states a criminal's rights. The Elendel criminal code also allows for the death sentence, and it is used on occasion. The Elendel law also allow for the constabulary to give someone a city-wide deputized forbearance. This gives the person in question the right to act as a lawman, investigating crimes and making arrests. The decision to give someone this is made by the Constabulary, but must be approved or ratified by the Senate, though whether this goes before the full Senate or is handled by a sub-committee is currently unclear. This deputized state needs to be renewed once in a while. Furthermore, Elendel is the creator of the United justice act, a law meant to strengthen Elendel's constabulary. Code seventeen of this law states that Elendel has jurisdiction throughout the Basin. Many Outer Cities aren't happy about this law however, and Bilming even repealed it completely. Elendel has legislation that focuses on shared influence, trying to prevent the nobility from ruling.
-In accordance with the Allomantic Agreement of '94, the use of Allomancy in certain circumstances is forbidden. The full text is unknown, but one provision criminalizes the use of rioters for commercial gain. This does not include hiring a Soother or Rioter for their services, thus being affected with express consent. There are entire departments dedicated to watching for violations of this agreement, thus, significant government resources are expended on the enforcement of this law. This law, or a different one about the same topic, also states that Rioter/Soother parlors are supposed to have aluminum sheets in the walls to contain the effects of their Allomancy. This rule isn't uniformly enforced however. With the spread of motorcars, the Senate approved a new law about the parking of motorcars, stating that they need to be parked orderly. Breaking this law is punishable by a fine. There is also a law about killing lions, as they are considered a national treasure. Elendel has numerous anti corruption laws, although the effectiveness of these laws is debatable, as a large number of politicians have been found guilty of corruption.
-Due to the threat of Malwish and Outer Cities invasions, by 348 [[Catacendre\|PC]], it was made illegal to ship military supplies out of Elendel. Each of the octants keeps records of the date that somebody in their octant is born, although if the date is unsure, the records may contain a question mark. There is also bill 775, which is commonly called the worker's-rights manifesto. The law also contains a number of rules for the Elendel University. Some of these were made by Harmony himself, such as one rule that dictates a broad education. A title, like Lord or Lady, can be given to someone if the governor and the council, with a quorum of the major house seats in the city, ratify. In the years between 342 [[Catacendre\|PC]] and 348 [[Catacendre\|PC]], there was at least one vote on the authority of the constabulary, and as a result, constables' authority was reduced.
-
-#### Taxation
-Elendel's government makes most of its money through taxation. They heavily tax the trading of [[Aluminum\|Aluminum]], ensuring that prices stay high. Elendel taxes the outer cities a little on traded goods, in order to maintain Basin infrastructure and pay constables to police docks. But the Elendel government also taxes the Outer Cities on goods entering and leaving Elendel by railway or canal. Outer Cities have lobbied for years to get some direct lines running around the Basin, but they have always been denied. Because of this, Elendel tariffs essentially set prices around the Basin, they can ensure that any goods produced in Elendel are never undercut and can provide incentives for anything not produced in the city to be sold at a discount. The Senate and governor use these tariffs to push the outer cities to accept centralised rule. Railway taxes were exceptionally high in Vinuarch of 342 [[Catacendre\|PC]] because the eighteenth railway line was out of service.
-
-### Executive Branch
-#### The Governor
-First elected after the disappearance of the Lord Mistborn, the executive branch of the Elendel government is headed by the governor of Elendel. The governor is formally addressed as His Honor the governor, Your Honor and more names along the same lines. The governor is appointed by the senate, and while he does not need to be a part of the senate, if he is, then he must revoke his seat. If, for some reason, the governor is left incapable of carrying out his duty, an Interim governor will be appointed. By 342 [[Catacendre\|PC]], there had only been a single non-noble governor in the history of Elendel. The governor is aided in his daily tasks by a vice-governor. The governor's job is also remarked by some as chewing up the good man, while letting the bad man float along blissfully. The governor also has his own guards, appropriately named the governor's guards.
-As head of the executive branch, the governor is in charge of the entire Elendel Constabulary, with the several Constable-generals directly below him. This means, among other things, that he needs to sign any changes or improvements to the constabulary, like new training programs, before they can be implemented. The constabulary also needs approval from the governor to institute martial law. In addition, the Governor has the ability to veto senate bills.
-
-#### Ministers
-The governor is assisted in his duty as head of the executive branch by an executive staff. This staff contains a wide range of professions include the sanitation director, minister of trade, secretary of education, minister of public affairs, and minister of science and technology. After 348 [[Catacendre\|PC]], it also had the new position of Disaster Preparations Officer.
-
-### Constabulary and Law Enforcement
-Elendel has a large constabulary, also called the guard. This constabulary is divided into eight precincts, with one located in each of the city's octants. Each of these precincts employs roughly six hundred constables. While the constabulary offers good work, and steady promotions, there is not much prestige and wealth going around, except for the rank of Constable-General. Many of Elendel's poor citizens distrust the constables. There are also proportionally few women in the constabulary. Though the Outer Cities consider it meddling, Elendel constables have limited authority to operate outside of Elendel, including sending constables to other jurisdictions and operating as a policing force outside the chain of command of each local constabulary. The year 348 [[Catacendre\|PC]] saw reforms by special detective [[Marasi Colms\|Marasi Colms]] about how to police slums and the proper training of constables.
-
-#### Ranks
-Each of the precincts are headed by a Constable-general. These Constable-generals are among the most powerful people in the city, and their work involves more bureaucracy then field-work. Despite this, the position is highly coveted, and people have been known to get out of retirement to accept the position. Most constables either start as lieutenants, later becoming captains, or corporals, later becoming sergeants. It is unclear what divides these ranks, other then lieutenants being higher ranked then sergeants, but most lieutenants are noble-blooded. It usually takes ten to fifteen years to get promoted from corporal to sergeant. It is possible for a sergeant to work his way up to the rank lieutenant, but it doesn't happen often. Before becoming a corporal, and perhaps a lieutenant as well, one becomes a so called junior corporal. These men often run messages.
-There is also a rank called special detective, members of this rank or job don't have to wear uniforms, although some still choose to do so. The Governor has the authority to appoint a Constable-General to the position of "lord high constable". The lord high constable holds authority over the other seven Constable-Generals, and remains Constable-General of his own octant. There also seems to be a dearth of Metalborn amongst the constabulary. Many metalborn are "contractors", which implies that such people are either paid a lot for their services, or are somehow loaned by a Noble House. Some constables are also part of a firing squad.
-
-#### Equipment
-Constables also make use of a wide range of equipment, from uniforms to weapons. Members of the Elendel constabulary wear brown uniforms. They also wear steel domed helmets. The fourth octant constabulary owns a dozen aluminum lined helmets, all of which were donated to the constabulary by Waxillium Ladrian. Constabulary officers bear blue plumes on their helmets. Additionally, constabulary captains bear two plumes. Credentials are either engraved on a small steel sheet, or written down on paper. Credentials also include a year's date on them, so constables get new credentials every year. The constabulary also owns a lot of firearms. In 348 [[Catacendre\|PC]], the constabulary switched to new [[Bastion (Scadrial)\|Bastion]] rifles.
-
-#### Crime and Gangs
-Despite Elendel's large and effective constabulary, crime still thrives in the city. Most of the octants have their own gangs, such as the [[Cobblers\|Cobblers]]. Additionally, Elendel has a number of crime syndicates. A number of nobles also deal in illegal trades, and while the constabulary attempts to find evidence for this, and will arrest them once they have it, they often lack proper proof.
-
-### Judicial Branch
-Elendel also has an intricate judicial system. Judges are appointed by the Governor, although it's unknown if the decision needs to be ratified by any body. Additionally, and likely because of this very reason, most judges are noble. Judges have the ability to assign capital punishment. There is an office of prosecutors who try criminals. There may or may not also be a group of public defenders. One insider noted the flagrant corruption in the prosecutor's office. A case is assigned to the best solicitors if a wealthy patron promises monetary and political rewards for the right verdict, and cases which might be important to the city but lack a patron are ignored. The people in the prosecutor's offices work all hours. Senior solicitors generally use junior solicitors as assistants. The chances for wealth and prestige are bountiful here, but cases that can actually make a difference are often languished.
-
-### Military
-#### History
-For most of its history, Elendel lacked a proper military. There were no large conflicts, except a few skirmishes with the more violent [[Koloss\|koloss]] clans from the [[Roughs\|Roughs]], and crime was handled by the constabulary. However, with the rising threat of both the Outer Cities and the Southern peoples, Elendel established a military between the years 342 [[Catacendre\|PC]] and 348 [[Catacendre\|PC]]. During this time, most of Elendel's navy was located in the south, protecting the trade and cargo ships from potential attack. During the year 348 [[Catacendre\|PC]], Elendel's military was on high alert, and the Elendel senate made conscription plans, in case if an attack, and installed various guns on the outskirts of the city. With the defeat of an organisation known as the Set, Elendel's military gained access to valuable new technology. It is unclear what happened to Elendel's military after the city united with the rest of the Basin, but it can be assumed that the Outer Cities' militaries and Elendel's military merged.
-
-#### Weapons, Equipment and Men
-Elendel's military has access to high quality weapons and equipment. It is also a large manufacturer of arms, and multiple of Elendel's noble houses deal in the arms trade and innovation. The government authorised the research and creation of new and deadly weapons, such as machine guns, in case of a Malwish invasion. The military typically uses lead or copper-jacketed lead bullets as ammunition, but if they need stronger bullets they might use steel. The aftermath of Bilming's, and by an extension the [[Set\|Set's]], attempt to destroy Elendel led to Elendel gaining valuable technology, such as self propelled rocketry and Trellium bombs, and with a little bit of refining, Elendel received a huge boost in military might.
-The military has barely ten thousand troops. These troops are spread out over two main branches, the navy and the ground forces. Elendel also has a large amount of intelligence operatives, mostly located in the Outer Cities. The Elendel military also has numerous medals, which can be given to soldiers for distinguished service.
-
-### Foreign Policy
-#### Outer Cities
-For most of its early history, Elendel had a fine relationship with the Outer Cities. Relations gradually decreased however, as the Outer Cities grew in population and became more independent. Since most laws stemmed from a time that the Outer Cities were mere villages, and most people lived in Elendel, this demographic and economic increase led to the Outer Cities wishing for more representation and say in Basin politics, which Elendel declined time and time again. This is in part due to the fact that the Elenders believed that they've let the Outer Cities' inhabitants grow to independent. The politicians in Elendel were also afraid of a change in their culture due to influence from the Outer Cities, furthering this divide.
-Elendel also taxes the Outer Cities heavily in the form of tariffs on the trading of goods. Most trade in the Basin is done by way of canal or railway, and the canals lead exclusively to and from Elendel, so all trade by water must be either to or through Elendel and to one of the few cities along a single canal. Additionally, the railroads have historically followed canals, so most train freight must also go through the capital city. The tariffs established by the Elendel senate result in the Houses and businesses in Elendel being the only ones with the funds to maintain and build railroads, which in turn means they get to keep all goods flowing through them. These tariffs and taxation policies also played a very large role in Elendel becoming very unpopular amongst the wider basin.
-Elendel often claimed jurisdiction on certain topics throughout the entire Basin, but well into the third century cities started to repeal and challenge this, such as Bilming repealing the United justice act. The people also feel like Elendel is setting their governor up as a sort of emperor of the Basin. In 348 [[Catacendre\|PC]], the Elendel senate approved the [[Elendel Supremacy Bill\|Elendel Supremacy Bill]], which gave Elendel authority over the other cities. This caused relations to decrease to such levels that both sides were preparing for all out war. War was prevented, mostly due to the revelation of the [[Set\|Set]], but tensions remained high. Two years later however, in 350 [[Catacendre\|PC]], the Elendel senate passed a vote regarding the creation of a National Assembly, which aimed to represent every city in the Basin. This caused the Outer Cities and Elendel to become one nation, and improved relations between the two.
-
-#### Roughs
-Elendel hasn't always had a good relationship with the Roughs. For most of its history, the two had a fine relationship, although the Roughs don't have a centralised government. Throughout its history, Elendel has controlled and exerted pressure on the Roughs by way of its taxes on the trading of goods, which is the Roughs' lifeblood. This has at times led to the Roughs' inhabitants disliking the Elendel government. Elendel is also the source of many transients, people who make their way to the Roughs to exploit resources and people here, furthering the dislike. By 348 [[Catacendre\|PC]], many people in the Roughs disliked Elendel and its people, and some called for the creation of a completely independent Roughs nation. In 350 [[Catacendre\|PC]], Elendel attempted to make the Roughs part of its new National assembly, but it is unknown if this attempt succeeded.
-
-#### The South
-Elendel's relationship with the [[/wiki/Southern Scadrian#Nations]] has never been great, and since the discovery of the South, it has only ever decreased. This is mostly due to the way that the North and South first met. The crew of a crashed [[/wiki/Southern Scadrian#Malwish]] Airship, the [[Brunstell\|Brunstell]], was taken captive and tortured for information by a criminal organisation called the Set. While they were freed not long after, the remaining crewmembers of the Brunstell took this experience back home. Additionally, the South also felt that they were robbed of the [[Bands of Mourning\|Bands of Mourning]], which was given to the [[Kandra\|Kandra]], who despite being neutral, were viewed as Northern spies and servants by the South.
-The next couple years saw relations between the two nation sour even further, although the nations also began trading together. The South, feeling threatened by Elendel, united under the Malwish banner. Meanwhile Elendel attempted to do the same thing, and Basin opinion of the South decreased heavily. Both nations, feeling threatened by the other, also began to increase their military funding and strength. The Basin's unification and Elendel's possession of the newly invented Trellium bombs lead to further decreases in relations, as the Malwish Consortium saw them become more and more threatening and powerful.
-
-## History
-### Creation and Early History
-The location that would become Elendel was created during the [[Catacendre\|Catacendre]] by [[Harmony\|Harmony]]. He also moved the caverns full of people to this location. These people, called Originators, a fifth of which were Terris, founded Elendel on the Tinth of [[Hammondar\|Hammondar]]. They crowned [[Spook\|Spook]] emperor, and built him a two story log house. Multiple of the great noble houses during later centuries were founded during this time as well, such as [[House Hammondess\|House Hammondess]] and [[House Demoux\|House Demoux]]. Other houses suddenly saw a rise to prominence, such as [[House Ladrian\|House Ladrian]]. In the city’s early history, the various noble houses began claiming land and administered the rebuilding of society.
-Spook would later become known as the Lord Mistborn, and he would rule Elendel for a full century. The Lord Mistborn's laws would shape Elendel for centuries to come. Some version of a Senate was initiated during his rule, and official records state that after a century of leadership, one day he simply disappeared. First century philosopher [[Galabris Menthon\|Galabris Menthon]] was the first to question whether or not Harmony had a metal, a question which would keep people wondering until the discovery of Harmonium. Early into the city's history, Spook had a statue of [[Elend\|Elend]] and [[Vin\|Vin]] built. Vin's statue took a time to get right. He also thought it greatly important to bring as much equality to the people of Elendel as possible. Spook worked hard to prevent slums in his city, building nice, long-lasting buildings for the poor to live in. Lady Allrianne Ladrian also worked to teach the women of Elendel that they could do nearly anything the men could do, but that they also were expected to be the model of ladylike behavior, which has been viewed by some as a heavy double standard. Elendel fought several skirmishes with the more violent koloss clans from the Roughs.
-
-### The Third Century
-Since then, the current system of three-branch government settled into its current state. Although the days of the violent House wars during the [[Final Empire\|Final Empire]] were over, houses still skirmished now and then. At an unknown point in time, likely during the late 200s or early 300s PC, motorcars were invented. The first experimental motorcars were unreliable steampowered curiosities. Shortly after their invention, advancements led to the Basin’s first gas-powered motorcars. Elendel aesthetics tended toward refined automobiles with enclosed cabins. Sometime during the third century, before 340 [[Catacendre\|PC]], [[Tim Vashin\|Tim Vashin]] made motorcars affordable. Gum was also invented around this time.
-For many years, much scientific advancement came at the hands of lone scientists working in their private laboratories. However, that era drew to a close as the Elendel Basin reached a historic turning point: a looming technological arms race between the North and the South. Statistician and psychologist Mirabell also wrote her book about why some people work harder then others during the early third century. These years also saw a rise in workers' wages. In the first 6 months of the year 311, the stakeholders of the first central bank made a plan together and started loaning to poor and common people, which would make them very wealthy. The incandescent light bulb was also invented during this time, although some claim [[Remmingtel Tarcsel\|Remmingtel Tarcsel]] as the inventor and some claim Professor [[Hanlanaze\|Hanlanaze]] as the inventor.
-
-#### The Vanishers (341)
-In Doxil of the year 341 [[Catacendre\|PC]], the leader of the [[United Tradeworkers Union\|United Tradeworkers Union]], [[Elors Durnsed\|Elors Durnsed]], made it known that he would set aside any objection to the closure of wage negotiations with the [[Noble Houses Collective\|Noble Houses Collective]], which led to outrage amongst the Line Riveters and Shovelmen he represented. This ensured that the contract, as originally written, will stay active to the end of the financial quarter. This revelation caused stocks to rise significantly. At the same time, the favoured candidate for the Canalworker's second seat was proven to be a Rioter. The same year, on the 14th of vinuarch, 342 [[Catacendre\|PC]], a train from House Tekiel was robbed by the [[Vanishers\|Vanishers]]. These Vanishers would rob a number of trains, and later the [[Coolerim Playhouse\|Coolerim Playhouse]], before robbing the [[Yomen-Ostlin wedding dinner\|Yomen-Ostlin wedding dinner]]. During this wedding dinner, the Vanishers fought, and were beaten by, Lawman [[Waxillium Ladrian\|Waxillium Ladrian]] and his deputy [[Wayne\|Wayne]]. Afterwards, in another engagement, the Vanishers gang was captured and prosecuted by the Elendel constabulary, with notable help from Waxillium Ladrian.
-
-#### Riots and Unrest (341-342)
-In the year 342 [[Catacendre\|PC]] the constabulary was experimenting with the use of motorcars, testing if they could be a replacement for horse-drawn carriages. Some people in the constabulary are also trying to find out to what extent petty crimes in a region foretell greater ones. In 342 [[Catacendre\|PC]], the Lekals were gaining more popularity, aiming for the position of governor at the next election. In the years 341 [[Catacendre\|PC]] and 342 [[Catacendre\|PC]], there were two votes about maintaining trade tariff and one about raising them. At the same time, [[Evanotype\|Evanotypes]], Evanoscopes and telegrams were invented. A company called [[Tarcsel Electric\|Tarcsel Electric]] invented sound amplification devices, and this, among many other notable electrical inventions, led to it rising quickly to become an exceptionally large and wealthy company. The modernisation of the city during this time, with new technologies like motorcars and electricity, lead to large amounts of unemployment. Additionally, the advent of electricity caused working hours to expand, forcing many working-class people to either work later into the night or be fired. Both of these caused much dismay and several flare-ups of civil unrest, including labor disputes in the steel and textile industries and union strikes for construction and dock workers.
-That same year, the Senate voted on bill 775, the so called worker's-rights manifesto. This bill was vetoed by the governor however. This, among many other things such as the high unemployment rates due to new technologies, led to labour disputes and riots across the city. Governor Innate's brother, [[Winsting Innate\|Winsting Innate]], was also found dead during an auction, with a large part of the city's criminal elite lying around him. Seeing this scandal, and the riots, governor Innate made promises to the public, such as the construction of more coach lines to compete with the rail lines, going places the railroad couldn't, and higher tariffs on imports from Bilming. The people weren't happy with this however, and governor Innate had no choice but to declare martial law and appoint a Lord High Constable, [[Claude Aradel\|Claude Aradel]], who was one of the chief constables. At the culmination of the riots, during a political speech by the Governor that was completely failing to defuse the situation, Aradel used his authority to arrest Governor Innate on charges of corruption, and deputized the angry mob to help him go around the city arresting suspected co-conspirators. Though Innate hanged himself in his cell before he could face charges for his alleged crimes, many powerful nobles were found guilty. The population appeared to accept this as proof that the government was changing, and a couple months later, the Senate elected Aradel to be the new Governor, notably the first one ever without any noble lineage.
-
-#### New Seran and New Peoples (342)
-A couple months after this the Senate approved a new law about the parking of motorcars, stating that they need to be parked orderly. Breaking this law is punishable by a fine. Lord Ladrian also proposed a worker's rights' act to the Senate. Tensions with the Outer Cities had been growing for decades, but these last few years, tensions with the Outer Cities were at an all-time high. Senator [[Inis Julien\|Inis Julien]] and other members of a delegation from Elendel that were invited to the unveiling of the [[Pewternaut\|Pewternaut]] class ships publicly mocked them as unnecessary. This likely contributed to the growing anti-Elendel sentiment in some cities. Governor Aradel sent a representative, Waxillium Ladrian, to a gathering of the Outer cities' political elite in New Seran. Ladrian caused a scandal however, and the Outer Cities blamed him, and by extension the Elendel Senate, for the death of hostess [[Kelesina Shores\|Kelesina Shores]]. This led to outrage on both sides' political elite, and Elendel and the Outer cities were closer to war then ever before. Governor Aradel managed to contain the situation somewhat however.
-A couple of days after this, news arrived of new peoples, with technologies unknown to the Basin and its peoples. A day later, Senator Waxillium Ladrian flew above Elendel on a [[Malwish\|Malwish]] Airship, and landed on the roof of [[Ahlstrom Tower\|Ahlstrom Tower]]. The Ladrian senator revealed that he had negotiated a trade deal between the two nations, granting Elendel six medallions, and the governor established formal contact with the Southerners.
-
-  Governor Varlance and vice-governor Adawathwyn
-#### Tension with the Malwish and the Outer Cities (342-348)
-In the next six years, a lot happened. Elendel established more contact with the Malwish people, and new trade routes between the Basin and the South were discovered. The Malwish also sent an ambassador, [[Jonnes\|Jonnes]] to Elendel. Relations with them soon soured however, and both nations began seeing the other as a threat to their security. These years also saw extensive militarisation by both countries. Between 342 [[Catacendre\|PC]] and 348 [[Catacendre\|PC]], the Elendel military was formed, although by 348 [[Catacendre\|PC]] they hadn't had any engagements yet. Governor [[Claude Aradel\|Claude Aradel]] stepped down in 346 [[Catacendre\|PC]], and, due to tensions with the Malwish people, during the next elections, the senate voted governor [[Varlance\|Varlance]] into office, he served as a sort of hedge against the constant noise from the Malwish about how weak the basin was. Despite this, Varlance was not considered a great governor, he essentially acted as a puppet for some other politicians, and during his first few years he rededicated seventeen parks in the city. The past decade, aluminum dropped in price, going from extravagant to merely expensive.
-At some point between the years 342 and 348 a group of sewer builders found an unexplored cavern below Elendel, and they reported it to the government, but due to bureaucratic nonsense it was never properly investigated. In 348 [[Catacendre\|PC]] the government started construction on a citywide underground train system. At some point a demolitions man filed a report stating that seismic readings indicated a new, unmapped, cavern was near. At the same time, a local group of gang enforcers were also active in Elendel. This group was employed by a mix of Outer Cities interests and an organisation known as the [[Set\|Set]]. These gangsters were actually smuggling military supplies out of Elendel to the Outer Cities. The year 347 [[Catacendre\|PC]] had an intercity constabulary training event. According to the latest census in 348 [[Catacendre\|PC]], more people lived in the Outer Cities then in Elendel. In the same year, the Senate drew up a plan to unite the Basin, wanting to appear strong before the Malwish. This plan was called the [[Elendel Supremacy Bill\|Elendel Supremacy Bill]]. It gave Elendel authority over the Outer Cities, and places the Elendel governor as supreme leader of the Basin. This bill was also made because many politicians were afraid of letting power escape the capital, afraid of a change in their culture because of Outer Cities politics. The Senate was divided on this bill, with 122 voting for, and 118 voting against. Additionally, senator Melstrom was discovered as being corrupt during the voting on this bill. Shortly after the vote, a new ambassador, [[Daal\|Daal]], from the newly formed Malwish Consortium arrived in Elendel.
-Tensions with the Outer Cities were higher then ever before, and with the vote on the Elendel Supremacy Bill, war seemed inevitable. The Senate made conscription plans, in case if an attack, and installed various guns on the outskirts of the city. When news arrived by telegram of an incident regarding Elendel and Bilming constables, the Senate agreed to let a small council of senators deal with it. When another telegram arrived, confirming the existence of a bomb with city levelling capabilities located in [[Bilming\|Bilming]], the council also took up the responsibility of dealing with this. They discussed multiple possibilities of defending themselves, concluding that they needed to use the [[Bands of Mourning\|Bands of Mourning]]. They struck a deal with the Malwish ambassador Daal, promising to return the bands to the South in exchange for letting them use it this once. The Bands were empty however, but Daal took them anyways and left Elendel on his airship, taking willing senators with him. The remaining Senators and constables, along with the governor, immediately began an evacuation of the city. The evacuation was, due to fear of panic amongst the civilians, explained to be because of mysterious gas leaks. Many civilians used the trains to escape the city, but many people also fled by car. The government also employed all officially known Allomancers. After the politicians realised that the bomb would arrive by way of ship, the evacuation effort focused on getting people out from the westernmost octants, and the governor approved the mass sinking of private boats to slow a potential tsunami, promising recompensation for all the damages. Although Elendel constables, Waxillium Ladrian and Wayne, managed to stop the bomb from exploding at full power, therefore saving the city of Elendel, a tsunami caused the dockside buildings to become a disaster zone for weeks after.
-
-#### Improvement of Relations (348-350)
-In the following two years Elendel repealed the Elendel Supremacy Bill, and a National Assembly for all the cities in the Basin was created. As a result of this, relations between Elendel and the Outer Cities improved dramatically. These years also saw tensions with the Malwish consortium grow even more hostile, and the consortium closed its borders and forbade most forms of trade. The Basin also continued the development of the new trellium bombs, called Investiture bombs, and while the consortium forbade the trading of harmonium to the North, the Basin had enough of it and trellium to be dangerous. During 350 [[Catacendre\|PC]], Senators also called for the addition of the Roughs as a province, and Senator Ladrian went on a tour of the Roughs to drum up support for this. In the same year, the Basin sent [[Marasi Colms\|Marasi Colms]] to the South as an ambassador, hoping to calm the tensions.
-
-## Notable Residents
-For a full list see, see :Category:Residents of Elendel.
-
-[[Waxillium Ladrian\|Waxillium Ladrian]]
-[[Claude Aradel\|Claude Aradel]]
-[[Steris Harms\|Steris Harms]]
-[[Varlance\|Varlance]]
-[[Marasi Colms\|Marasi Colms]]
-[[Jackstom Harms\|Jackstom Harms]]
-[[Winsting Innate\|Winsting Innate]]
-[[Wayne\|Wayne]]
-[[Edwarn Ladrian\|Edwarn Ladrian]]
-[[Reddi\|Reddi]]
-
-
-
-https://coppermind.net/wiki/Elendel
+- [[Mansión Cett]]][1][2]
+
+- [[Longard]][2]
+
+- [[Torre Tekiel]][2]
+
+- [[La Aldea]][2]
+
+- Puerta de Estaño
+
+- Evasiones[2]
+
+- Paseo Demoux[2]
+
+- [[Brigs Wennington]][29]
+
+#### Sexto Octante
+
+- 6º Zona Norte[2]
+
+- [[Ediciones Calour]][30]
+
+- [[Briggs & Hijos]][29]
+
+#### Séptimo Octante
+
+- 7º Interior[2]
+
+- Escondite de [[El Tirador\|el Tirador]][21]
+
+- [[Linville & Lyons]][21][30]
+
+- [[Metalúrgicos Aliados]][29]
+
+- Puerto Mercantil
+
+#### Octavo Octante
+
+- El Octavo Octante no contiene edificios ni lugares destacados conocidos.
+
+#### Otros lugares
+
+- [[Torre Ahlstrom]][31]
+
+- [[Teatro Coolerim]][23]
+
+- La [[Copa del Consejero]][32]
+
+- [[Torre Feder]][27]
+
+- [[Primer Banco Central]][33]
+
+- [[Banco Primera Unión (Elendel)\|Banco Primera Unión]][21]
+
+- [[Distrito Margociano]][11]
+
+## Cultura
+
+### Gentes
+
+#### Etnicidad y pureza
+
+Durante el Imperio Final existían etnias diferenciadas entre los [[Skaa\|skaa]], los [[Noble\|nobles]] y los [[Terrisano\|terrisanos]]. Armonía volvió a cambiar su genética a la que tenían antes de que ascendiese el [[Lord Legislador\|lord Legislador]], pero mantuvo a los terrisanos como etnia separada. Una quinta parte de los Originadores eran terrisanos, lo que dio lugar a una mayor diversidad de color de piel y estatura entre la población posterior al Catacendro.[34][35][36] La gente de Elendel suele asociar a los terrisanos con la piel oscura.[37] Elendel también cuenta con una población de personas con sangre de [[Koloss\|koloss]], conocidos como los de «sangre koloss», con una piel que va desde el granito moteado a varios tonos de azul.[38][39][40] Al igual que los [[Koloss\|koloss]], siguen creciendo a lo largo de su vida, por lo que pueden ser más altos que los humanos normales.[41] Los habitantes de Elendel son más altos que en otras partes de la Cuenca.[42]
+
+Para 342 [[Catacendro\|PC]], muchos nobles de más edad creen que pueden decir lo que quieran, especialmente a sus subordinados.[22] Se considera correcto quitarse el sombrero cuando se está en interiores.[43] La gente de la ciudad, especialmente los políticos, se sienten intimidados por las armas de fuego.[44] Los habitantes de la Cuenca no son exploradores.[18] En el siglo III, los nobles e incluso los alománticos ya no eran capaces de imponerse a la gente con su sola presencia por su reputación.[22] A las mujeres con título se las llama «lady» y a los hombres «lord».[45] Se considera importante que cuando uno se convierte en hombre, puede y debe tomar sus propias decisiones.[10]
+
+#### Gastronomía, deportes, música y arte
+
+Los habitantes de Elend disfrutan de una gran variedad de comidas y bebidas. Una bebida popular es la tónica gaseosa Vif.[30] También beben café.[46] La cocina malwish tuvo un gran impacto en la cocina de Elendel, y por 348 [[Catacendro\|PC]] en Elendel se disfrutaba del chocolate caliente malwish.[47] Entre los aperitivos más populares están los [[Pectin-Ada]].[48] También comen pasteles malwish, como hojaldres de canela.[47] Otro plato habitual son los fideos.[49] Algunos habitantes de la ciudad también disfrutan de la comida de Los Áridos, como el estofado y las judías.[16] También comen chocolate.[50] La comida de los hoteles suele considerarse mala.[51] Muchos consideran que Elendel tiene buenas bebidas alcohólicas. El alcohol de Elendel suele tener un sabor fuerte, ahumado y complejo.[17] Una famosa marca de vino, aconsejada por el célebre [[Jak]], se llama [[Chamblis Montreau]].[48]
+
+Los habitantes de Elendel disfrutan con una gran variedad de canciones y tipos de música. Una canción muy conocida se llama [[El último aliento]]. Los músicos callejeros también son habituales en Elendel.[52] La música de viento no es muy común en Elendel.[53] El arpa es un instrumento común.[34] La gente también hace grafitis.[54] Un deporte muy practicado en Elendel es el [[Balonmorro\|balonmorro]].[55] También hay clubes de tiro con pistola y rifle por toda la ciudad.[34] Además, tras la invención y difusión del automóvil, los jóvenes lores y ladys empezaron a competir entre sí en las calles. También apuestan sobre los resultados de estas carreras, y mientras la policía intenta multarlos, la joven aristocracia a menudo encuentra formas de esquivar a los agentes, como pagar a maleantes callejeros para que alejen a los agentes de una determinada zona a una hora predeterminada. El primer circuito oficial de carreras callejeras se creó en 341 [[Catacendro\|PC]] en el antiguo recinto ferial junto al río Puerta de Hierro.[48] Hay varias historias sobre viajes a los dominios de [[Marsh\|Muerte]].[56]
+
+#### Idiomas y acentos
+
+La mayoría habla una lengua llamada skaa. Es probable que esta lengua sea la misma o esté relacionada con la que hablaban los habitantes del Imperio Final.[53] Algunos terrisianos también hablan la lengua de Terris, recuperada gracias a los esfuerzos de los Originadores terrisanos.[9] Además de estas dos lenguas habladas, se utiliza otra para redactar documentos jurídicos importantes. Esta lengua se llama [[Alto imperial\|alto imperial]], y se utiliza como lenguaje académico y formal.[24] Las personas de los distintos octantes tienen sus propios acentos.[11]
+
+### Moda
+
+#### Hombres
+
+Los hombres de Elendel tienen un sofisticado sentido de la moda. La aristocracia suele vestir camisas blancas y trajes de calidad. También llevan corbatas de confección refinada, que a veces son plateadas o de otros colores vistosos,[57] como el lavanda.[40] También llevan gemelos en las mangas de la camisa. Estos gemelos suelen ser de madera y pueden estar engastados con piedras preciosas. Los hombres de Elendel llevan muchos sombreros, como bombines.[58] Los aristócratas llevan chalecos de satén, a menudo de color verde.[23] En las fiestas suelen llevar trajes oscuros, con frac.[1] Entre los años 300 [[Catacendro\|PC]] y 340 [[Catacendro\|PC]] los chalecos formales se hicieron más robustos.[53] También es habitual doblar un pañuelo en el bolsillo del pecho.[23] Los ricos también llevan sombreros forrados de aluminio, para evitar que la [[Alomancia\|alomancia]] afecte a sus emociones.[9] Cuando hace frío, los hombres pueden llevar parkas de piel.[59] Los hombres comunes pueden llevar tirantes, pantalones y camisetas.[60] Los vendedores de Elendel suelen llevar pajarita.[61] Algunas personas también llevan una prenda que lleva el nombre de la antigua [[Capa de brumas\|capa de brumas]], el gabán de bruma.[1]
+
+#### Mujeres
+
+Al igual que los hombres, las mujeres de Elendel también visten ropas intrincadas y bien diseñadas. Muchas mujeres aristócratas usan vestidos o faldas. Estos vestidos suelen tener la cintura estrecha,[1] están coloreados con colores intensos,[34] y a veces tienen adornos, como flores.[12] También llevan faldas, que a menudo tocan el suelo y tienen muchos pliegues a través de largos faldones plisados.[1] Muchas mujeres también llevan abrigos ajustados en forma de chaleco sobre sus vestidos. Muchas damas de tendencia progresista llevan faldas plisadas con chaquetas ajustadas abotonadas.[53] Tanto las faldas como los vestidos suelen estar hechos de buenos materiales.[62] En el año 338 [[Catacendro\|PC]] los vestidos se caracterizaban por abrigos cortos y faldas largas con un ligero vuelo.[63] En el año 348 [[Catacendro\|PC]] la moda favoreció las faldas sin bolsillos.[17]Entre los años 310 [[Catacendro\|PC]] y 342 [[Catacendro\|PC]],[34] los escotes descendieron, con meros trozos de gasa que se drapeaban sobre el cuello y los hombros. Simultáneamente, los bajos de los vestidos subieron hasta la mitad de la pantorrilla.[53] Los escotes se utilizan para enfatizar el rostro y las delicadas cadenas colgantes.[62]
+
+Muchas mujeres también usan sombreros. Su cabello suele estar trenzado.[61] o recogido en un moño.[12] Algunas mujeres también utilizan pintalabios rojo intenso.[53] A menudo, las mujeres tienen pestañas largas.[64] En el año 348 [[Catacendro\|PC]], la piel pálida fantasmal se considera de moda, y debido a esto, la gente usa polvos faciales.[51] La [[Casa Elariel]] obtiene parte de su riqueza diseñando y vendiendo ropa, y su tienda insignia se encuentra en Elendel.[65] Además de esta casa, la empresa [[Gilles & Gilles]] es famosa por diseñar ropa de buen gusto para la aristocracia.[48]
+
+### Matrimonio
+
+Los elendenses también se casan entre sí. La aristocracia a menudo lo hace por razones políticas o económicas,[23] pero la gente común lo hace por amor. Las bodas suelen estar organizadas por la mujer, y el hombre, por protocolo, solo está obligado a enviar una invitación formal a un sacerdote para que dirija la ceremonia nupcial. También es común que la pareja se haga retratos de boda antes de la ceremonia.[21] Los novios suelen estar comprometidos unos ocho meses antes de casarse.[23] La ceremonia suele celebrarse en una iglesia de la religión de la pareja. Es costumbre que tanto el novio como la novia vistan de blanco.[61] Tras la ceremonia, suele celebrarse un banquete para festejar la unión.[38] También es costumbre que la mujer adopte el apellido del hombre.[23] A pesar de los votos, muchos hombres toman amantes, y algunas mujeres también, aunque las mujeres suelen elegir al cochero.[23] El cortejo se simboliza con una forma particular de tomarse de la mano, con el brazo del hombre por encima del de la mujer, tomando su mano ligeramente con los dedos envueltos debajo de su palma.[34]
+
+### Arquitectura
+
+#### Mansiones y rascacielos
+
+Elendel es el hogar de muchos ricos y poderosos y, como es costumbre, muchos de ellos viven en mansiones o rascacielos. Estos edificios son grandes e imponentes.[66] Debido a la dificultad de construir un rascacielos, son relativamente nuevos y no existían realmente antes del siglo III. Antes de la invención y el uso generalizado del automóvil, las mansiones solían tener una cochera adjunta.[1] Las mansiones suelen tener un hall de entrada, una sala de estar, un estudio y mucho más.[21][66] Para el año 348 [[Catacendro\|PC]], algunos de los rascacielos más altos de Elendel habían alcanzado entre setenta y ochenta pisos de altura.[67] Es habitual que los rascacielos utilicen piedra auténtica solo en los primeros pisos y que la mayoría de los demás se construyan con materiales más ligeros, como la cerámica.[1] Tanto las mansiones como los rascacielos suelen ser de piedra o ladrillo y contienen cantería tallada. A veces, el interior de estos edificios es de madera noble y mármol.[68] Las ventanas suelen tener vidrieras. Y los jardines que las rodean están muy bien cuidados.[69] Las mansiones clásicas suelen tener alfombras con intrincados dibujos en tonos oscuros y los marcos de los cuadros suelen estar tallados en oro ornamentado.[66] Los gustos modernos, en 342 [[Catacendro\|PC]], implicaban que muchos edificios estuviesen llenos de cuadros y retratos.[23]
+
+Las mansiones y rascacielos de Elendel suelen tener un personal doméstico numeroso, con criadas, recaderos, cocineros y demás. Este personal doméstico suele estar dirigido por un mayordomo, formado según los antiguos ideales de Terris.[66][70] Además, los ricos suelen contratar institutrices para que cuiden de sus hijos.[71] A veces, estas dependencias se reparten entre varios edificios y ubicaciones. De este modo, muchas casas mantienen un gran salón de baile situado a pocas calles de la mansión.[34]
+
+#### Viviendas habituales y suburbios
+
+Pero no todos los edificios de Elendel son mansiones o rascacielos, la mayoría son casas normales. Muchos edificios son de ladrillo y suelen tener muy pocas ventanas.[72] Estas casas están dispuestas en barrios vibrantes, que a menudo tienen calles repletas de grandes árboles, debido a la fertilidad de la Cuenca. En el año 341 [[Catacendro\|PC]], la mayoría de los barrios tenían calles adoquinadas.[24] Al mismo tiempo, muchas casas ya tenían electricidad, aunque era algo relativamente nuevo.
+
+Elendel también tiene muchos barrios marginales. Las paredes de las barriadas suelen ser grises y cenicientas, debido a la presencia de plantas de carbón cercanas que provocan la caída de cenizas. Los suburbios suelen tener calles estrechas, parecidas a callejones.[21] En contraste con esto, los barrios ricos están limpios. Las casas de los barrios ricos suelen ser blancas, y los edificios de apartamentos a veces tienen adornos de hierro puntiagudos alrededor de la ventana superior. Estos barrios también tienen menos «personalidad», por ejemplo, son mucho más silenciosos que otros barrios y no hay ropa tendida delante de los edificios.[22]
+
+>“*El progreso era como un equipo de demoliciones: o avanzabas con él o te convertías en escombros.*”
+>\- Waxillium Ladrian reflexionando sobre los rápidos avances tecnológicos de Elendel[18]
+
+#### Innovación
+
+Los estilos arquitectónicos y las formas de construcción de Elendel han cambiado mucho a lo largo de los siglos, en parte debido a la innovación. Es probable que inmediatamente después del Catacendro, la arquitectura de Elendel fuera muy similar a la del [[Imperio Final]]. Durante mucho tiempo, los edificios de la ciudad se hicieron más altos, y en el siglo III ya había muchos rascacielos. Estos edificios altos solo fueron posibles gracias a la innovación del hormigón y a mejores técnicas de construcción. Además, la invención de los trenes cambió por completo la ciudad. El gobierno construyó ferrocarriles y estaciones de tren, y al abaratarse los materiales aumentó el número de construcciones. Del mismo modo, la invención del automóvil también cambió la ciudad. Algunas carreteras se construyeron con el asfalto recién inventado y Elendel necesitó calles más grandes.[13] Sin embargo, la llegada de la electricidad podría haber supuesto el mayor cambio en la arquitectura de la ciudad. Poco después de su descubrimiento, Elendel fue testigo de la rápida construcción de muchos aparatos eléctricos, como lámparas eléctricas.[1] Con el paso del tiempo, la electricidad fue cobrando cada vez más importancia en la ciudad.[73]
+
+## Economía
+
+### Empresas y empleos
+
+Elendel es una sociedad capitalista. Esto significa que hay grandes razones para crear una empresa y ganar dinero. Sin embargo, la mayoría de las empresas son propiedad de personas o Casas ya adineradas, y es relativamente raro que un hombre o una mujer corriente inicie un negocio de éxito y se haga rico. A pesar de ello, hay algunas personas corrientes que han conseguido crear empresas grandes y rentables. Debido al excelente clima de la Cuenca, el agua es gratuita en Elendel, aunque algunos se preguntan por qué nadie ha encontrado aún la forma de cobrar la recogida de agua de lluvia.[26] La mayoría de la gente corriente tiene salarios bajos y trabaja muchas horas. También tienden a trabajar en los mismos empleos que sus padres o incluso sus abuelos.[21] Muchas personas forman parte de sindicatos, cuyo objetivo es aumentar su salario y mejorar sus condiciones de vida.[74] La ciudad también alberga el mayor y más prestigioso comité de banqueros y otros líderes financieros, el [[Círculo Financiero Argien-Ohr]].[48] Elendel también cuenta con un próspero mercado bursátil, con valores como [[MVCE]].[55][74]
+
+#### Casas
+
+La mayoría de las empresas son propiedad o semipropiedad de Casas Nobles.[46][75][21] Las Casas Nobles se dedican a todo tipo de negocios, como la banca, la seguridad o la producción de materiales como el acero, entre otros.[12] Además, muchas personas dependen de las Casas para obtener trabajo y salario, y estas deciden indirectamente su calidad de vida. Por lo general, estas personas son consideradas miembros de pleno derecho de la Casa después de una o dos generaciones, tras lo cual ganan más que los nuevos miembros.[23][10] Muchas Casas Nobles forman parte de una organización conocida como el [[Colectivo de las Casas Nobles]].[74] Las Casas también poseen gran parte del suelo de la ciudad.[66]
+
+### Comercio
+
+#### La Cuenca y los Áridos
+
+La mayor parte del comercio de Elendel se realiza con el resto de la Cuenca. Las mercancías se transportan generalmente por ferrocarril o canal. Elendel utiliza barcos clíper para comerciar por mar.[76] En el año 348 [[Catacendro\|PC]], muchos barcos aún carecían de radios.[45] Elendel depende en gran medida de los alimentos, como el grano, que se producen en el este de la Cuenca para alimentar a su población, y aunque disponen de almacenes, las interrupciones de este comercio suelen provocar disturbios y revueltas.[9] Además, Elendel importa hielo de las montañas que bordean la Cuenca. En el año 342 [[Catacendro\|PC]], este hielo se había vuelto más barato que nunca.[32] Una barra de pan en Elendel cuesta unos cinco óbolos.[48]
+
+Elendel también comercia con [[Los Áridos]] y les exporta alimentos.[23] A su vez, Los Áridos exportan metales a Elendel.[40] Las dos naciones también intercambian personas, principalmente por ferrocarril.[10]
+
+#### El sur
+
+A partir del descubrimiento de los scadrianos del sur en 342 [[Catacendro\|PC]], Elendel comenzó a comerciar con el sur. Los malwish regalaron a los elendenses tres ajustadores y un puñado de medallones, mientras que Elendel les concedió acceso a unos cuantos alomantes.[17] En 350 [[Catacendro\|PC]], el Consorcio Malwish prohibió el comercio de la mayoría de las mercancías, incluido el armonium, con el Norte.[14] Además del intercambio de bienes, las dos regiones también intercambiaron cultura. La cocina malwish tuvo un gran impacto en la cocina de Elendel, y en el año 348 [[Catacendro\|PC]] los elendenses disfrutabal del chocolate de los malwish.[47] También importaban pasteles malwish, como los hojaldres de canela.[47]
+
+### Moneda y banca
+
+Los habitantes de Elendel utilizan dos tipos de monedas, [[Arquilla\|arquillas]] y [[Óbolo\|óbolos]]. Las monedas de mayor valor, a veces llamadas simplemente «monedas», son las arquillas, y estas se utilizan como la forma de pago más común.[77] Una orquilla equivale a cien óbolos.[48] La mayoría de las arquillas y óbolos existentes son fabricados por el [[Primer Banco Central]]. Estas monedas muestran al Lord Nacido de la Bruma en el anverso, con la mano izquierda extendida hacia la Cuenca de Elendel, y en el reverso una imagen del primer banco central. En 311 [[Catacendro\|PC]], Se acuñó un tipo de moneda defectuosa, estas monedas presentaban los pilares del reverso demasiado juntos. Esta moneda valía tanto como una casa pequeña.[75] En el año 348 [[Catacendro\|PC]], había cuatro personas que tenían ciento veinte millones de arquillas o más. [[Wayne Terrisano]], y tras su fallecimiento [[Allriandre Durkel]], fueron la cuarta persona más rica de la ciudad, con aproximadamente ciento veinte millones de arquillas.[78]
+
+![[attachments/533px-Elendel_by_Connor_Chamberlain.jpg|]] 
+Elendel también cuenta con varios bancos, como el Primer Banco Central y el [[Banco Primera Unión (Elendel)\|Banco Primera Unión]]. Estos bancos, o al menos algunos de ellos, tienen un umbral para la cantidad de dinero que puede estar equivocado en los informes de contabilidad.[25] Muchos de estos bancos son también cooperativas.[75]
+
+## Política y Gobierno
+
+El gobierno de Elendel se divide en tres poderes: Legislativo, Ejecutivo y el Judicial.
+
+### Poder legislativo
+
+El poder legislativo se centra en la elaboración y revisión de nuevas leyes. Esto se hace mediante un Senado. Por lo general, los ciudadanos confían en que su Casa o el sindicato voten por ellos las nuevas leyes. Los líderes de las Casas Nobles representan a todos los que trabajan para la misma.[1] El gobierno de Elendel también cuenta con múltiples instituciones, probablemente denominadas igual que las del [[Imperio Final]], llamadas cantones, como el cantón de cartografía.[2] Durante el gobierno de 348 [[Catacendro\|PC]], Los líderes de la [[Casa Cett]] se encontraban entre los más poderosos de las facciones.[79] El gobierno también utiliza las subvenciones para ayudar a la economía y solucionar grandes problemas.[55] Las escuelas están gestionadas por el gobierno.[54]
+
+#### Senado
+
+El poder legislativo de Elendel es de naturaleza bicameral. Ambas cámaras, sin embargo, están compuestas por políticos llamados Senadores. Existen métodos mixtos de designación, algunos hereditarios y otros electos. Una de las cámaras está compuesta en su totalidad por Casas Nobles. Quien hereda cualquier título de Alto Noble también hereda su voto en el Senado, aunque puede asignar un apoderado para que realice la votación propiamente dicha. La otra cámara es elegida por el pueblo, dividida por profesiones a través de gremios (por ejemplo, hay un escaño para los hortelanos, otro para las costureras, etc.). Entre estos senadores electos hay unos pocos escaños que representan a grupos históricos específicos, en lugar de representar profesiones.[51] Se desconoce la duración de los plazos y los años de servicio. Tampoco se sabe si los escaños de los gremios se ponderan de alguna manera para reflejar el número de electores o la importancia para la ciudad, o cómo se permite a un grupo de trabajadores conseguir un escaño en el Senado. El Senado también puede votar el nombramiento de un consejo selecto para tratar un determinado asunto o problema. Un consejo selecto es un consejo formado por unos pocos miembros del Senado, cuyo objetivo es mejorar la rapidez y eficacia con la que se trata el problema. Suele utilizarse para tratar problemas y asuntos menores, como el tráfico en el centro de la ciudad, pero también puede utilizarse para gestionar emergencias. Se suele formar un consejo selecto con un límite de tiempo.[79]
+
+Sin embargo, en general, los nobles son un poco menos corruptos que los senadores electos.Esto se debe a que los senadores electos suelen hacer todo lo posible por no perder su escaño, en comparación con los nobles, que no tienen ese problema, sino que pueden votar lo que les parezca mejor. Este problema lleva a los senadores electos a no votar siempre lo que consideran mejor.[51] Hay un escaño de horticultores en el Senado.[10] En el año 348 [[Catacendro\|PC]] hay 243 senadores.[51]
+
+#### Miembros del Senado
+
+- [[Darlin Cett]]
+
+- [[Dupon Melstrom]]
+
+- [[Inis Julien]]
+
+- [[Lady Faula]]
+
+- [[Lady Gardre]]
+
+- [[Maraya]]
+
+- [[Mari Hammondess]]
+
+- [[Mi'chelle Yomen]]
+
+- [[Senador Vindel]]
+
+- [[Waxillium Ladrian]]
+
+- [[Winsting Innate]]
+
+- [[Yancey Yaceczko]]
+
+#### Leyes conocidas
+
+Elendel tiene muchas leyes. La mayoría de las leyes datan de una época en la que Elendel era el centro de la Cuenca, pero para 348 [[Catacendro\|PC]] en las ciudades periféricas vivía más gente que en Elendel, lo que hizo que algunas de estas leyes se considerasen anticuadas.[51] Entre estas leyes se encuentran los códigos penales, cuyo artículo ochenta y nueve establece los derechos del delincuente.[80] El código penal de Elendel también permite la pena de muerte, que se utiliza en ocasiones.[46] La ley también permite que la policía otorgue a alguien una dispensa en toda la ciudad. Esto le da derecho a actuar como agente de la ley, investigar delitos y efectuar detenciones. La decisión de concedérsela a alguien la toma la Policía, pero debe ser aprobada o ratificada por el Senado, aunque actualmente no está claro si esto se somete al pleno del Senado o si se encarga de ello una subcomisión.[81] Este estado de excepción debe renovarse de vez en cuando.[49] Además, en Elendel se creó la Ley de Justicia Unificada, una ley destinada a reforzar la policía de Elendel. El código diecisiete de esta ley establece que Elendel tiene jurisdicción en toda la Cuenca. Sin embargo, muchas ciudades exteriores no están contentas con esta ley, y Bilming llegó a derogarla por completo.[57]
+
+De conformidad con el Acuerdo Alomántico del 94, el uso de la alomancia en determinadas circunstancias está prohibido. Se desconoce el texto completo, pero una disposición tipifica como delito el uso de encendedores con fines comerciales. La presente disposición no contempla la contratación de los servicios de un aplacador o un encendedor, siendo el interesado consciente y aceptando expresamente esta exclusión. Existen departamentos completos dedicados a la vigilancia del cumplimiento de este acuerdo. En consecuencia, se destinan significativos recursos gubernamentales a la ejecución de esta ley.[46] Esta ley, o una diferente sobre el mismo tema, también establece que los locales donde trabajan aplacadores o encendedores deben tener láminas de aluminio en las paredes para contener los efectos de su alomancia. Sin embargo, esta regla no se aplica de manera uniforme.[26] Con la proliferación de automóviles, el Senado aprobó una nueva ley sobre el estacionamiento de vehículos motorizados, estableciendo que deben estacionarse de manera ordenada. El incumplimiento de esta ley está sujeto a multa.[52] También existe una ley que prohíbe matar leones, ya que se consideran un tesoro nacional.[43] Elendel cuenta con numerosas leyes anticorrupción, aunque su eficacia es discutible, ya que un gran número de políticos han sido declarados culpables de corrupción.[51]
+
+Debido a la amenaza de invasiones malwish y de las ciudades exteriores, en el año 348 [[Catacendro\|PC]], se declaró ilegal enviar suministros militares fuera de Elendel.[82] Cada uno de los octantes lleva un registro detallado de las fechas de nacimiento de sus integrantes. No obstante, en aquellos casos en los que exista incertidumbre respecto a la fecha exacta, el registro correspondiente puede incluir un signo de interrogación. También existe el proyecto de ley 775, comúnmente conocido como el manifiesto de los derechos de los trabajadores.[9] La ley también contiene una serie de normas para la Universidad de Elendel. Algunas de ellas fueron creadas por el propio Armonía, como la que establece una amplia educación.[19] Un título, como los de Lord o Lady, puede concederse a alguien si lo ratifican el gobernador y el consejo, con un quórum de las principales cámaras de la ciudad.[83] En los años entre 342 [[Catacendro\|PC]] y 348 [[Catacendro\|PC]], hubo al menos una votación sobre la autoridad de la policía y, como resultado, se redujo la autoridad de los alguaciles.[84]
+
+#### Fiscalidad
+
+El gobierno de Elendel obtiene la mayor parte de sus ingresos a través de los impuestos. Gravan fuertemente el comercio de [[Aluminio\|aluminio]], lo que garantiza que el precio se mantenga alto.[10] Elendel grava levemente las mercancías comercializadas en las ciudades periféricas para mantener las infraestructuras de la Cuenca y pagar a los alguaciles que vigilan los muelles.[25] Pero el gobierno de Elendel también grava con impuestos a las Ciudades Exteriores por las mercancías que entran y salen de Elendel por ferrocarril o canal. Las ciudades exteriores han presionado durante años para conseguir algunas líneas directas entre ellas alrededor de la Cuenca, pero siempre se les ha denegado. Por ello, las tarifas de Elendel fijan los precios en toda la Cuenca, garantizan que los bienes producidos en Elendel nunca se vendan a precios inferiores y ofrecen incentivos para que todo lo que no se produzca en la ciudad se venda con descuento. El Senado y el gobernador utilizan estas tarifas para presionar a las ciudades exteriores para que acepten un gobierno centralizado.[25] Los impuestos ferroviarios eran excepcionalmente altos en vinuarzo de 342 [[Catacendro\|PC]] porque la decimoctava línea de ferrocarril estaba fuera de servicio.[10]
+
+### Poder Ejecutivo
+
+#### Gobernador
+
+El poder ejecutivo del gobierno de Elendel está encabezado por el gobernador. Se le llama formalmente su excelencia el gobernador,[45] señoría y otros nombres en la misma línea.[31] El gobernador es nombrado por el Senado y, aunque no tiene por qué formar parte de él, si lo hace debe renunciar a su escaño. Si, por alguna razón, el gobernador queda incapacitado para desempeñar su cargo, se nombrará un gobernador interino. Hasta el año 342 [[Catacendro\|PC]], solo había habido un gobernador no noble en la historia de Elendel.[85] El gobernador es asistido en sus tareas diarias por una vicegobernadora. Hay quien dice que quien ostentaba el puesto de gobernador devoraba a la buena gente y dejaba flotar feliz por su superficie a la mala.[51] El gobernador también tiene sus propios guardias, apropiadamente llamados los guardias del gobernador.[22]
+
+Como jefe del poder ejecutivo, el gobernador está al mando de toda la Policía de Elendel, con varios alguaciles generales directamente por debajo de él. Esto significa, entre otras cosas, que tiene que firmar cualquier cambio o mejora de la policía, como nuevos programas de formación, antes de que puedan aplicarse.[86] La policía también necesita la aprobación del gobernador para instaurar la ley marcial.[26] Además, el Gobernador tiene capacidad para vetar proyectos de ley del Senado.[9]
+
+#### Ministros
+
+El gobernador es asistido en su tarea de jefe del poder ejecutivo por un personal ejecutivo. Este personal contiene un amplio abanico de profesiones, como el director de Limpieza, la ministra de Comercio, la secretaria de Educación, el ministro de Actividades Públicas y el ministro de Ciencia y Tecnología.[26] Tras 348 [[Catacendro\|PC]], también se ha creado el puesto de responsable de preparativos para desastres.[87]
+
+### Policía y fuerzas del orden
+
+Elendel cuenta con una gran policía, también llamada guardia.[38] Esta policía está dividida en ocho comisarías, una en cada octante de la ciudad. Cada una de estas comisarías emplea a unos seiscientos agentes.[34] Aunque la policía ofrece un buen trabajo y promociones constantes, no hay mucho prestigio ni riqueza, excepto para el rango de Comisario General.[9] Muchos de los ciudadanos pobres de Elendel desconfían de los alguaciles.[21] También hay proporcionalmente pocas mujeres en la policía.[9] En el año 348 [[Catacendro\|PC]] se aplicaron las reformas de la detective especial [[Marasi Colms]] sobre cómo vigilar los barrios bajos y la formación adecuada de los agentes.[34]
+
+#### Rangos
+
+Cada uno de los distritos está dirigido por un Comisario General. Estos comisarios generales se encuentran entre las personas más poderosas de la ciudad, y su trabajo implica más burocracia que trabajo de campo. A pesar de ello, el puesto es muy codiciado, y se sabe de personas que salen de la jubilación para aceptarlo.[21] La mayoría de los alguaciles empiezan como tenientes, que más tarde se convierten en capitanes, o en cabos, que más tarde se convierten en sargentos. No está claro qué diferencia a estos rangos, aparte de que los tenientes tienen un rango superior al de los sargentos, pero la mayoría de los tenientes son de sangre noble. Normalmente se tarda entre diez y quince años en ascender de cabo a sargento. Es posible que un sargento ascienda hasta el rango de teniente, pero no ocurre a menudo.[21] Antes de llegar a cabo, y quizás también a teniente, uno se convierte en el llamado cabo novato. Estos hombres suelen llevar mensajes.[26]
+
+También existe un rango llamado detective especial, los miembros de este rango o trabajo no tienen que llevar uniforme, aunque algunos siguen optando por hacerlo.[34] El Gobernador tiene la autoridad para darle a un comisario general el cargo de «lord alto comisario». El lord alto comisario tiene autoridad sobre los otros siete comisarios generales, y sigue siendo comisario general de su propio octante. También parece haber escasez de nacidos del metal entre la policía. Muchos nacidos del metal son «contratistas», lo que implica que estas personas o bien cobran mucho por sus servicios, o bien son prestados de alguna manera por una Casa Noble.[26] Algunos agentes también forman parte de un pelotón de fusilamiento.[88]
+
+#### Equipamiento
+
+Los alguaciles también hacen uso de una amplia gama de equipamiento, desde uniformes hasta armas. Los miembros de la policía de Elendel visten uniformes marrones.[89][90] También llevan cascos con cúpula de acero. La policía del cuarto octante posee una docena de cascos forrados de aluminio, todos ellos donados a la policía por Waxillium Ladrian.[91] Los oficiales de policía llevan penachos azules en el casco. Además, los capitanes de policía llevan dos penachos.[22] Las credenciales se graban en una pequeña lámina de acero o se escriben en papel.[46][82] Las credenciales también incluyen la fecha del año, por lo que los agentes obtienen credenciales nuevas cada año.[92] La policía también posee muchas armas de fuego. En 348 [[Catacendro\|PC]], la policía cambió los rifles por los nuevos [[Bastión (Scadrial)\|Bastión]].[93]
+
+#### Delincuencia y bandas
+
+A pesar de la amplia y eficaz policía de Elendel, la delincuencia sigue prosperando en la ciudad. La mayoría de los octantes tienen sus propias bandas, como los [[Remendones]].[55] Además, Elendel cuenta con varios sindicatos del crimen. Algunos nobles también se dedican al comercio ilegal, y aunque la policía intenta encontrar pruebas de ello, y los arresta cuando las tiene, a menudo carece de las pruebas adecuadas.[94]
+
+### Poder Judicial
+
+Elendel también cuenta con un intrincado sistema judicial. Los jueces son nombrados por el gobernador, aunque se desconoce si la decisión debe ser ratificada por algún órgano. Además, y probablemente por esta misma razón, la mayoría de los jueces son nobles.[49] Los jueces tienen capacidad para asignar la pena capital. Hay una fiscalía que juzga a los delincuentes. También puede haber o no un grupo de defensores públicos. Una persona con información privilegiada señaló la flagrante corrupción en la fiscalía. Un caso se asigna a los mejores abogados si un mecenas rico promete recompensas económicas y políticas por el veredicto correcto, y se ignoran los casos que podrían ser importantes para la ciudad pero carecen de mecenas. El personal de las fiscalías trabaja a todas horas. Los procuradores más veteranos suelen utilizar a los más jóvenes como ayudantes. Las oportunidades de riqueza y prestigio son abundantes aquí, pero los casos que realmente pueden marcar la diferencia a menudo se quedan en segundo plano.[9]
+
+### Ejército
+
+#### Historia
+
+Durante la mayor parte de su historia, Elendel careció de un ejército propiamente dicho. No había grandes conflictos y la policía se encargaba de la delincuencia. Sin embargo, ante la creciente amenaza tanto de las Ciudades Exteriores como de las gentes del Sur, Elendel estableció un ejército entre los años 342 [[Catacendro\|PC]] y 348 [[Catacendro\|PC]].[51] Durante este tiempo, la mayor parte de la armada de Elendel se encontraba en el sur, protegiendo los barcos de comercio y carga de posibles ataques.[64] En el año 348 [[Catacendro\|PC]], el ejército de Elendel estaba en alerta máxima, y el senado de Elendel hizo planes de reclutamiento, en caso de ataque, e instaló varios cañones en las afueras de la ciudad.[64][95] Con la derrota de una organización conocida como el Grupo, el ejército de Elendel obtuvo acceso a nueva y valiosa tecnología.[14] No está claro qué ocurrió con el ejército de Elendel tras la unión de la ciudad con el resto de la Cuenca, pero cabe suponer que los ejércitos de las ciudades exteriores y el de Elendel se fusionaron.
+
+#### Armas, equipos y soldados
+
+El ejército de Elendel tiene acceso a armas y equipamiento de alta calidad. También es un gran fabricante de armas, y muchas de las casas nobles de Elendel se dedican al comercio de armas y a la innovación. El gobierno autoriza la investigación y creación de armas nuevas y mortíferas, como ametralladoras, en caso de invasión malwish.[96] Los militares suelen utilizar como munición balas de plomo o de plomo recubiertas de cobre, pero si necesitan balas más potentes pueden utilizar acero.[58] Las secuelas del intento de Bilming, y por extensión del [[El Grupo\|Grupo]], de destruir Elendel hicieron que esta obtuviese tecnología valiosa, como cohetes autopropulsados y bombas de trellium, y con un poco de perfeccionamiento, Elendel recibió un enorme impulso en poder militar.[14]
+
+El ejército cuenta con apenas diez mil efectivos. Estas tropas están repartidas en dos ramas principales, la marina y las fuerzas terrestres.[64] Elendel también cuenta con un gran número de agentes de inteligencia, la mayoría ubicados en las ciudades exteriores.[97] El ejército de Elendel también cuenta con numerosas medallas, que pueden concederse a los soldados por servicios distinguidos.[51]
+
+### Política Exterior
+
+#### Ciudades exteriores
+
+Durante la mayor parte de su historia, Elendel mantuvo buenas relaciones con las ciudades exteriores. Sin embargo, las relaciones disminuyeron gradualmente a medida que las ciudades exteriores crecían en población y se hacían más independientes. Dado que la mayoría de las leyes proceden de una época en la que las ciudades exteriores eran meras aldeas, y la mayoría de la gente vivía en Elendel, este aumento demográfico y económico llevó a las ciudades exteriores a desear más representación y voz en la política de la Cuenca, a lo que Elendel se negó una y otra vez. Esto se debe, en parte, a que los elendeses creían que habían dejado que los habitantes de las ciudades exteriores se independizaran.[67] Los políticos de Elendel también temían un cambio en su cultura debido a la influencia de las ciudades exteriores, lo que aumentaba esta división.[51]
+
+Elendel también aplica fuertes impuestos a las ciudades exteriores en forma de aranceles sobre el comercio de mercancías. La mayor parte del comercio de la Cuenca se realiza por canal o ferrocarril, y los canales conducen exclusivamente a Elendel y desde Elendel, por lo que todo el comercio por agua debe realizarse hacia o a través de Elendel y hacia una de las pocas ciudades situadas a lo largo de un mismo canal. Además, los ferrocarriles han seguido históricamente los canales, por lo que la mayor parte del transporte ferroviario de mercancías debe pasar también por la capital. Los aranceles establecidos por el Senado de Elendel hacen que las Casas y empresas de Elendel sean las únicas con fondos para mantener y construir ferrocarriles, lo que a su vez significa que consiguen que todas las mercancías fluyan a través de ellos. Estas políticas arancelarias y fiscales también desempeñaron un papel muy importante en la impopularidad de Elendel entre la población de la Cuenca.[25]
+
+Elendel solía reclamar jurisdicción sobre ciertos temas en toda la Cuenca, pero bien entrado el siglo III las ciudades empezaron a revocar y desafiar la legislación, como Bilming, que revocó la ley de justicia unida.[57] El pueblo también siente que Elendel está erigiendo a su gobernador en una especie de emperador de la Cuenca.[25] En 348 [[Catacendro\|PC]], el Senado de Elendel aprueba la [[Ley de la Supremacía de Elendel]], que otorga a Elendel autoridad sobre las demás ciudades.[51] Esto hizo que las relaciones disminuyesen hasta tal punto que ambas partes se preparaban para una guerra total.[97] Se evitó la guerra, sobre todo gracias a la revelación del [[El Grupo\|Grupo]], pero las tensiones siguieron siendo elevadas. Sin embargo, dos años más tarde, en 350 [[Catacendro\|PC]], el Senado de Elendel aprobó una votación relativa a la creación de una Asamblea Nacional, cuyo objetivo era representar a todas las ciudades de la Cuenca. Esto provocó que las ciudades exteriores y Elendel se convirtiesen en una sola nación, mejorando las relaciones entre ambas.[14]
+
+#### Los Áridos
+
+Elendel no siempre ha tenido una buena relación con los Áridos. Durante la mayor parte de su historia, ambos mantuvieron una buena relación, aunque los Áridos no tienen un gobierno centralizado. A lo largo de su historia, Elendel ha controlado y ejercido presión sobre los Áridos mediante sus impuestos sobre el comercio de mercancías, que es su sustento.[25] En ocasiones, esto ha provocado que los habitantes de Roughs sientan aversión por el gobierno de Elendel. Elendel es también la fuente de muchos viajeros transitorios, personas que se dirigen a los Áridos para explotar los recursos y a la gente de aquí, fomentando la antipatía. En el año 348 [[Catacendro\|PC]], a mucha gente de los Áridos le desagradaba Elendel y su gente, y algunos pedían la creación de una nación completamente independiente. En 350 [[Catacendro\|PC]], Elendel intentó que los Áridos formasen parte de su nueva Asamblea Nacional, pero se desconoce si este intento tuvo éxito.[14]
+
+#### Sur
+
+La relación de Elendel con las [[Scadrianos del sur\|naciones del sur]] nunca ha sido buena y, desde el descubrimiento del sur, no ha hecho más que disminuir. Esto se debe principalmente a la forma en que el norte y el sur se encontraron por primera vez. La tripulación de una nave [[Scadrianos del sur\|malwish]] estrellada, la [[Brunstell]], fue capturada y torturada para obtener información por una organización criminal llamada el Grupo.[98] Aunque fueron liberados poco después, los miembros supervivientes de la tripulación de la Brunstell se llevaron esta experiencia de vuelta a casa.[31] Además, el sur también se sintió despojado de los [[Brazales de Duelo]], que fueron entregados a los [[Kandra\|kandra]], quienes a pesar de ser neutrales, eran vistos por el sur como espías y sirvientes del norte.[17][99]
+
+En los dos años siguientes, las relaciones entre ambas naciones se agriaron aún más, aunque también empezaron a comerciar entre ellas. El sur, sintiéndose amenazado por Elendel, se unió bajo la bandera malwish. Mientras tanto, Elendel intentó hacer lo mismo, y la opinión de la Cuenca sobre el sur empeoró mucho. Ambas naciones, sintiéndose amenazadas por la otra, empezaron también a aumentar su financiación y fuerza militar.[17] La unificación de la Cuenca y la posesión por parte de Elendel de las recién inventadas bombas de trellium provocaron un mayor deterioro de las relaciones, ya que el Consorcio Malwish los veía cada vez más amenazantes y poderosos.[14]
+
+## Historia
+
+### Creación e historia temprana
+
+El lugar que se convertiría en Elendel fue creado durante el [[Catacendro]] por [[Armonía]]. También trasladó las cavernas llenas de gente a este lugar. Estas personas, llamadas Originadores, una quinta parte de los cuales eran terrisanos,[34] fundaron Elendel. Coronaron rey a [[Fantasma]], y le construyeron una casa de madera de dos pisos.[100] Varias de las grandes casas nobles de siglos posteriores se fundaron también durante esta época, como la [[Casa Hammondess]] y la [[Casa Demoux]]. Otras casas alcanzaron la importancia repentinamente, como la [[Casa Ladrian]].
+
+Más tarde, Fantasma sería conocido como lord Nacido de la Bruma, y gobernaría Elendel durante todo un siglo. Sus leyes darían forma a Elendel durante siglos. Durante su mandato se puso en marcha una especie de Senado, y los registros oficiales afirman que, tras un siglo de liderazgo, simplemente, un día, desapareció.[25] El filósofo del siglo I [[Galabris Menthon]] fue el primero en preguntarse si Armonía tenía o no un metal, cuestión que seguiría planteándose la gente hasta el descubrimiento del armonium.[76] Al principio de la historia de la ciudad, Fantasma hizo construir una estatua de [[Elend]] y [[Vin]]. La estatua de Vin tardó un tiempo en quedar bien.[7] También consideraba muy importante aportar la mayor igualdad posible a los habitantes de Elendel. Fantasma trabajó duro para evitar los barrios marginales en su ciudad, construyendo edificios bonitos y duraderos para que vivieran los pobres. Lady Allrianne Ladrian también se esforzó por enseñar a las mujeres de Elendel que podían hacer casi todo lo que hacían los hombres, pero que también se esperaba de ellas que fueran el modelo de comportamiento femenino, lo que algunos consideran una doble moral..[83]
+
+### El siglo tercero
+
+Desde entonces, el actual sistema de gobierno de tres poderes se asentó en su estado actual. Aunque los días de las violentas guerras entre casas durante el [[Imperio Final]] habían terminado, las casas seguían teniendo refriegas de vez en cuando.[11] En el siglo III, [[Tim Vashin]] hizo asequibles los automóviles. En esta época también se inventó el chicle.[9] La estadística y psicóloga Mirabell también escribió su libro sobre por qué unas personas trabajan más que otras a principios del siglo III.[22] En estos años también aumentaron los salarios de los trabajadores. En los primeros 6 meses del año 311, los accionistas del primer banco central elaboraron juntos un plan y empezaron a conceder préstamos a la gente pobre y corriente, lo que los haría muy ricos.[75] La bombilla incandescente también se inventó en esta época, aunque algunos reivindican a [[Remmingtel Tarcsel]] como inventor y otros al profesor [[Hanlanaze]].[101]
+
+#### Los Desvanecedores (341)
+
+En doxil del año 341 [[Catacendro\|PC]], el líder del [[Sindicato de Comerciantes Unidos]], [[Elors Durnsed]], hizo saber que dejaría de lado cualquier objeción al cierre de las negociaciones salariales con el [[Colectivo de las Casas Nobles]], lo que provocó la indignación de los remachadores y los paleadores a los que representaba. Esto garantizó que el contrato, tal y como estaba redactado originalmente, se mantendría activo hasta el final del trimestre financiero. Esta revelación provocó una importante subida de las acciones. Al mismo tiempo, se demostró que el candidato favorito para el segundo escaño de los trabajadores del Canal era un Encendedor.[74] El mismo año, el 14 de vinuarzo, 342 [[Catacendro\|PC]], un tren de la Casa Tekiel fue asaltado por los [[Desvanecedores]]. Estos robarían varios trenes y más tarde el [[Teatro Coolerim]], antes de robar en el [[Banquete nupcial Yomen-Ostlin\|banquete nupcial Yomen-Ostlin]].[10] Durante este banquete de boda, los Desvanecedores lucharon, y fueron derrotados, por el agente de la ley [[Waxillium Ladrian]] y su ayudante [[Wayne]].[38] Posteriormente, en otro enfrentamiento, la banda de los Desvanecedores fue capturada y perseguida por la policía de Elendel, con la notable ayuda de Waxillium Ladrian.[88]
+
+#### Disturbios y revueltas (341-342)
+
+En el año 342 [[Catacendro\|PC]] la policía experimenta con el uso de coches de motor, probando si pueden sustituir a los carruajes tirados por caballos.[94] Algunos miembros de la policía también intentan averiguar hasta qué punto los delitos menores de una región presagian otros mayores.[9] En 342 [[Catacendro\|PC]], los Lekal ganaban más popularidad y aspiraban al cargo de gobernador en las siguientes elecciones.[102] En los años 341PC  y 342 [[Catacendro\|PC]], hubo dos votaciones sobre mantener los aranceles comerciales y una sobre subirlos.[25] Al mismo tiempo, se inventan los [[Evanotipo\|evanotipos]], los evanoscopios y los telegramas.[68][103]Una empresa llamada [[Electricidad Tarcsel]] inventó dispositivos de amplificación del sonido, y esto, entre otros muchos inventos eléctricos notables, la llevó a ascender rápidamente hasta convertirse en una empresa excepcionalmente grande y rica.[55] La modernización de la ciudad durante esta época, con nuevas tecnologías como el automóvil y la electricidad, provocó un gran desempleo, para consternación de la población.[9]
+
+Ese mismo año, el Senado votó el proyecto de ley 775, el llamado manifiesto de los derechos de los trabajadores. Sin embargo, esta ley fue vetada por el gobernador. Esto, entre otras muchas cosas como las altas tasas de desempleo debidas a las nuevas tecnologías, provocó conflictos laborales y disturbios en toda la ciudad. El hermano del gobernador Innate, [[Winsting Innate]], también apareció muerto durante una subasta, con gran parte de la élite criminal de la ciudad a su alrededor. Al ver este escándalo, y los disturbios, el gobernador Innate hizo promesas al público, como la construcción de más líneas de autocares para competir con las líneas ferroviarias, llegando a lugares donde el ferrocarril no podía, y aranceles más altos a las importaciones de Bilming.[9] Sin embargo, el pueblo no estaba contento con esto, y el gobernador Innate no tuvo más remedio que declarar la ley marcial y nombrar a un lord alto comisario, [[Claude Aradel]], que era uno de los principales alguaciles.[102] En el momento culminante de los disturbios, durante un discurso político del gobernador que no consiguió apaciguar la situación, Aradel hizo uso de su autoridad para arrestar al gobernador Innate acusado de corrupción, y encomendó a la multitud enfurecida que lo ayudasen a recorrer la ciudad arrestando a presuntos conspiradores.[104] Aunque Innate se ahorcó en su celda antes de poder enfrentarse a los cargos por sus presuntos crímenes, muchos nobles poderosos fueron declarados culpables.[85] La población pareció aceptarlo como prueba de que el gobierno estaba cambiando y, un par de meses después, el Senado eligió a Aradel como nuevo gobernador, el primero sin linaje noble.
+
+#### Nueva Seran y pueblos nuevos (342)
+
+Un par de meses después de esto, el Senado aprobó una nueva ley sobre el estacionamiento de automóviles, estableciendo que deben aparcarse ordenadamente. El incumplimiento de esta ley se castiga con una multa.[52] Lord Ladrian también propuso al Senado una ley sobre los derechos de los trabajadores.[79] Las tensiones con las ciudades exteriores habían ido en aumento durante décadas,[105] pero estos últimos años, las tensiones eran máximas. El senador [[Inis Julien]] y otros miembros de una delegación de Elendel que fueron invitados a la presentación de las naves de clase [[Peltrenauta]] se burlaron públicamente de ellas por considerarlas innecesarias.[76] Esto probablemente contribuyó al creciente sentimiento anti-Elendel en algunas ciudades.[106] El gobernador Aradel envió a un representante, Waxillium Ladrian, a una reunión de la élite política de las ciudades exteriores en Nueva Seran. Sin embargo, Ladrian provocó un escándalo y las ciudades exteriores lo culparon a él, y por extensión al Senado de Elendel, de la muerte de la anfitriona [[Kelesina Shores]].[107] Esto provocó la indignación de las élites políticas de ambos bandos, y Elendel y las ciudades exteriores estuvieron más cerca de la guerra que nunca. Sin embargo, el gobernador Aradel consiguió contener un poco la situación.[31]
+
+Un par de días después de esto, llegaron noticias de nuevos pueblos, con tecnologías desconocidas para la Cuenca y sus gentes. Un día después, el senador Waxillium Ladrian sobrevoló Elendel en un dirigible [[Malwish\|malwish]] y aterrizó en el tejado de la [[Torre Ahlstrom]].[31] El senador Ladrian reveló que había negociado un acuerdo comercial entre las dos naciones, concediendo a Elendel seis medallones, estableciendo el gobernador contacto formal con los sureños.[31]
+
+![[attachments/300px-Varlance_and_Adawathwyn.jpg|Gobernador Varlance y vicegobernadora Adawathwyn]] 
+
+#### Tensión con los malwish y las ciudades periféricas (342-348)
+
+En los seis años siguientes ocurrieron muchas cosas. Elendel estableció más contactos con el pueblo malwish y se descubrieron nuevas rutas comerciales entre la Cuenca y el Sur.[18] Los malwish también enviaron un embajador, [[Jonnes]], a Elendel.[51] Sin embargo, las relaciones con ellos no tardaron en deteriorarse y ambas naciones empezaron a considerar a la otra como una amenaza para su seguridad. Estos años también fueron testigos de una amplia militarización por parte de ambos países.[108] Entre 342 [[Catacendro\|PC]] y 348 [[Catacendro\|PC]], se formó el ejército de Elendel, aunque hasta 348 [[Catacendro\|PC]] no habían tenido ningún combate todavía.[51] El gobernador [[Claude Aradel]] dimitió en 346 [[Catacendro\|PC]],[51] y, debido a las tensiones con el pueblo malwish, durante las siguientes elecciones, el senado votó al gobernador [[Varlance]] para el cargo, quien sirvió como una especie de protección contra el constante ruido de los malwish sobre lo débil que era la Cuenca. A pesar de esto, Varlance no fue considerado un gran gobernante, esencialmente actuó como una marioneta de otros políticos, y durante sus primeros años rededicó diecisiete parques de la ciudad.[51] En la última década, el aluminio bajó de precio, pasando de lujoso a simplemente caro.[109]
+
+En algún momento entre los años 342 y 348, un grupo de constructores de alcantarillas encontró una caverna inexplorada bajo Elendel, e informaron de ello al gobierno, pero debido a tonterías burocráticas nunca se investigó adecuadamente. En 348 [[Catacendro\|PC]] el gobierno inició la construcción de un sistema de trenes subterráneos para toda la ciudad. En algún momento, un encargado de demoliciones presentó un informe en el que afirmaba que las lecturas sísmicas indicaban la proximidad de una nueva caverna no cartografiada. Al mismo tiempo, un grupo local de matones también estaba activo en Elendel. Este grupo estaba empleado por una mezcla de intereses de las ciudades exteriores y una organización conocida como [[El Grupo\|el Grupo]].[61] Estos mafiosos se dedicaban al contrabando de suministros militares desde Elendel a las ciudades exteriores.[82] El año 347 [[Catacendro\|PC]] tuvo lugar un acto de formación de la policía entre ciudades.[4] Según el último censo de 348 [[Catacendro\|PC]], En las ciudades exteriores vivía más gente que en Elendel.[51] Ese mismo año, el Senado elaboró un plan para unir la Cuenca, queriendo parecer fuerte ante los malwish. Este plan se denominó [[Ley de la Supremacía de Elendel]]. Otorga a Elendel autoridad sobre las ciudades exteriores y sitúa al gobernador de Elendel como líder supremo de la Cuenca. Este proyecto de ley también se hizo porque muchos políticos temían dejar que el poder escapara de la capital, temían un cambio en su cultura a causa de la política de las ciudades exteriores. El Senado se dividió en torno a este proyecto, con 122 votos a favor y 118 en contra. Además, se descubrió que el senador Melstrom era corrupto durante la votación de este proyecto de ley.[51] Poco después de la votación, un nuevo embajador, [[Daal]], del recién formado Consorcio Malwish llegó a Elendel.[17]
+
+Las tensiones con las ciudades exteriores eran mayores que nunca, y con la votación del Proyecto de Ley de la Supremacía de Elendel, la guerra parecía inevitable. El Senado hizo planes de reclutamiento, en caso de ataque, e instaló varios cañones en las afueras de la ciudad.[64][95] Cuando llegaron noticias por telegrama de un incidente relacionado con los alguaciles de Elendel y Bilming, el Senado acordó dejar que un pequeño consejo de senadores se ocupase del asunto.[79] Cuando llegó otro telegrama, confirmando la existencia de una bomba con capacidad para destruir una ciudad que estaba ubicada en [[Bilming]], el consejo también asumió la responsabilidad de lidiar con esto.[64]Discutieron múltiples posibilidades de defenderse, concluyendo que necesitaban usar los [[Brazales de Duelo]].[110] Llegaron a un acuerdo con el embajador malwish Daal, prometiendo devolver los brazales al sur a cambio de dejarles usarlas esta vez. Sin embargo, los brazales estaban vacíos, pero Daal los cogió de todos modos y abandonó Elendel en su aeronave, llevándose consigo a unos senadores dispuestos a todo.[99] Los senadores y alguaciles restantes, junto con el gobernador, iniciaron inmediatamente la evacuación de la ciudad. Por temor a que cundiera el pánico entre la población civil, se dijo que la evacuación se debía a unos misteriosos escapes de gas. Muchos civiles utilizaron los trenes para escapar de la ciudad, pero muchas personas también huyeron en coche.[97] El gobierno también contrató a todos los alomantes conocidos oficialmente. Cuando los políticos se dieron cuenta de que la bomba llegaría por barco, los esfuerzos de evacuación se centraron en sacar a la gente de los octantes más occidentales, y el gobernador aprobó el hundimiento masivo de barcos privados para frenar un posible tsunami, prometiendo una compensación por todos los daños.[45] Aunque los alguaciles de Elendel, Waxillium Ladrian y Wayne, consiguieron evitar que la bomba explotase con toda su potencia, salvando así la ciudad de Elendel, un tsunami provocó que los edificios del muelle se convirtiesen en una zona catastrófica durante semanas después.[69]
+
+#### Mejora de las relaciones (348-350)
+
+En los dos años siguientes, Elendel deroga la Ley de la Supremacía de Elendel y se crea una Asamblea Nacional para todas las ciudades de la Cuenca. Como resultado, las relaciones entre Elendel y las ciudades exteriores mejoraron drásticamente. Durante estos años, las tensiones con el Consorcio Malwish se volvieron aún más hostiles, y el consorcio cerró sus fronteras y prohibió la mayoría de las formas de comercio. La Cuenca también continuó el desarrollo de las nuevas bombas de trellium, llamadas bombas de Investidura, y aunque el consorcio prohibió el comercio de armonium al norte, la Cuenca tenía suficiente tanto de éste como de trellium para ser peligrosa. During 350 [[Catacendro\|PC]], Los senadores también pidieron la incorporación de los Áridos como provincia, y el senador Ladrian realizó una gira por éstos para recabar apoyos para ello. Ese mismo año, la Cuenca envió a [[Marasi Colms]] al Sur como embajadora, con la esperanza de calmar las tensiones.[14]
+
+## Residentes destacados
+
+- [[Waxillium Ladrian]]
+
+- [[Claude Aradel]]
+
+- [[Steris Harms]]
+
+- [[Varlance]]
+
+- [[Marasi Colms]]
+
+- [[Jackstom Harms]]
+
+- [[Winsting Innate]]
+
+- [[Wayne]]
+
+- [[Edwarn Ladrian]]
+
+- [[Reddi]]

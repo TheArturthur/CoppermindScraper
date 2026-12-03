@@ -1,89 +1,70 @@
-|**Mar de las Luces Perdidas**|
+---
+url: "https://es.coppermind.net/wiki/Mar_de_las_Luces_Perdidas"
+---
+|**Mar de las Luces Perdidas **||
 |-|-|
-||
-|**Mundo**|[[Shadesmar\|Shadesmar]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Mar_Luces_Perdidas_locator.png]]||
+|![[attachments/200px-MarLucesPerdidas.png]]||
+|**Mundo **|[[Shadesmar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“* The sea of beads rolling against itself began to sound soothing. Even rhythmic.*”
-\- Adolin watching the Sea of Lost Lights[1]
+>“* El mar de cuentas que rodaba contra sí mismo empezó a sonar relajante. Rítmico, incluso. *”
+>\- Adolin observando el mar de las Luces Perdidas[1]
 
+El **mar de las Luces Perdidas** es un gran mar en el este de [[Shadesmar]], el [[Subastral\|subastral]] de [[Roshar]].[2] Se desconoce el origen de su nombre.
 
-The **Sea of Lost Lights** is a large sea in eastern [[Shadesmar\|Shadesmar]], the [[Subastral\|subastral]] of [[Roshar\|Roshar]]. The origin of its name is unknown.
+## Geografía
 
-## Sumario
+El mar de las Luces Perdidas se encuentra en la región de Shadesmar correspondiente a las naciones [[Reino Físico\|físicas]] de [[Alezkar]], [[Jah Keved]], y [[Herdaz]], así como a las [[Tierras Heladas]], las [[Colinas Irreclamadas]], y [[Thaylenah]].[3][4] Al oeste, desemboca en el [[Mar de las Almas\|mar de las Almas]]; al este, alcanza las orillas de la [[Extensión del Cielo Roto]] y la [[Extensión de los Vapores]].[2] Una franja de tierra lo separa del [[Mar de Thaylen\|mar de Thaylen]], representación cognitiva de la isla de [[Thaylenah]].[4]
 
-1 Geography. [[#Geography]] 
+|**Accidentes topográficos **|||
+|-|-|-|
+|**Nombre **|**Tipo de relieve **|**Ubicación relativa del Reino Físico[4][5] **|
+|[[Mar de los Oráculos]]|Mar|Norte de [[Alezkar]] y [[Jah Keved]]|
+|[[Fosa Salavashi]]|Mar|[[Montes del Hacedor de Soles]]|
+|[[Profundidades de Aguacristalina]]|Mar|Sur de [[Alezkar]]/ oeste de las [[Tierras Heladas]]|
+|[[Los Bajíos Luminosos]]|Mar|Sur de las [[Tierras Heladas]]|
+|[[Canal de Marcadiente]]|Vía navegable|Frontera oriental de [[Alezkar]]/[[Tierras de la Corona Orientales]]|
+|[[Tierras de la Corona Orientales]]|Vía navegable|[[Tierras de la Corona Orientales]]|
+|[[Canal de Hallen Sur]]|Vía navegable|[[Colinas Irreclamadas]]|
+|[[Canal de Celebrant]]|Vía navegable|Frontera del [[Principado Sebarial]] y las [[Tierras de la Corona Orientales]]|
+|[[Canal de Ascuaoscura]]|Vía navegable|Frontera del [[Principado Sebarial]] y las [[Tierras de la Corona Orientales]]|
+|[[Nor Channel]]|Vía navegable|Frontera entre el [[Principado Bethab]] y el [[Principado Sebarial]]|
 
-1. [[#Topographical Features]] 
-1. [[#Ecology]] 
-1. [[#Notable Locations]] 
+### Accidentes topográficos
 
+Como todos los «mares» de Shadesmar, el mar de las Luces Perdidas no está lleno de agua, sino de pequeñas cuentas que representan los diversos aspectos [[Reino Cognitivo\|cognitivos]] de los objetos físicos.[6] En Shadesmar no hay vientos, y los únicos fenómenos meteorológicos conocidos son la alta tormenta y las franjas de nubes comunes en el subastral.[7] Sin embargo, el mar se agita y las cuentas se mueven constantemente y chocan entre sí.[1]
 
-2 History. [[#History]] 
-3 Notes. [[#Notes]] 
+El mar de las Luces Perdidas tiene numerosas penínsulas, correspondientes a ríos físicos, y varias islas pequeñas, equivalentes a lagos.[4] La tierra está hecha de un material parecido al vidrio oscuro o la obsidiana.[6] A veces se abren canales en las penínsulas para facilitar la navegación.[8] Muchos de estos canales están cortados por las penínsulas que representan el [[Río Curva de la Muerte\|río Curva de la Muerte]].[5]
 
+### Ecología
 
-## Geography
-The Sea of Lost Lights lies in the region of Shadesmar corresponding to the [[Physical Realm\|Physical]] nations of [[Alethkar\|Alethkar]], [[Jah Keved\|Jah Keved]], and [[Herdaz\|Herdaz]], as well as the [[Frostlands\|Frostlands]], [[Unclaimed Hills\|Unclaimed Hills]], and [[Thaylenah\|Thaylenah]]. To the west, it flows into the [[Sea of Souls\|Sea of Souls]]; to the east, it reaches the shores of the [[Expanse of the Broken Sky\|Expanse of the Broken Sky]] and [[Expanse of the Vapors\|Expanse of the Vapors]]. A stretch of land separates it from [[Thaylen Sea\|Thaylen Sea]], the Cognitive representation of the island of [[Thaylenah\|Thaylenah]].
+En Shadesmar hay una gran variedad de plantas que, al igual que en el Reino Físico, parecen diferir según la región. En la sección norte del Mar de las Luces Perdidas, se pueden encontrar plantas parecidas a helechos y árboles parecidos a setas que crecen a lo largo de las costas de la península que reflejan los ríos de Alezkar.[9][7] Más al sur, una jungla hecha de árboles negros con hojas multicolores, árboles rojos que terminan en minerales y musgo, se puede encontrar en la isla que representa los [[Estrechos de Ceño Largo]].[10] A lo largo del borde sur del mar de las Luces Perdidas, hay árboles de cristal con ramas puntiagudas y sin hojas.[11]
 
+Existe una población bastante numerosa de [[Spren\|spren]] no sapientes que viven en el océano de cuentas.[6][9][7]
 
-|**Topographical Features**|
-|-|-|
-|**Name**|**Type of Landform**|**Relative Physical Realm Location**|
-|[[Sea of Oracles\|Sea of Oracles]]|Sea|Northern [[Alethkar\|Alethkar]] and [[Jah Keved\|Jah Keved]]|
-|[[Salavashi Trench\|Salavashi Trench]]|Sea||
-|[[Glasswater Deep\|Glasswater Deep]]|Sea|South [[Alethkar\|Alethkar]]/ western [[Frostlands\|Frostlands]]|
-|[[Luminous Shallows\|Luminous Shallows]]|Sea|Southern [[Frostlands\|Frostlands]]|
-|[[Smolderbrand Channel\|Smolderbrand Channel]]|Waterway|Eastern border of [[Alethkar\|Alethkar]]/[[Eastern Crownlands\|Eastern Crownlands]]|
-|[[North Hallen Channel\|North Hallen Channel]]|Waterway|[[Eastern Crownlands\|Eastern Crownlands]]|
-|[[South Hallen Channel\|South Hallen Channel]]|Waterway|[[Unclaimed Hills\|Unclaimed Hills]]|
-|[[Celebrant Channel\|Celebrant Channel]]|Waterway|Border of [[Sebarial princedom\|Sebarial Princedom]] and [[Eastern Crownlands\|Eastern Crownlands]]|
-|[[Emberdark Channel\|Emberdark Channel]]|Waterway|Border of [[Sebarial princedom\|Sebarial Princedom]] and [[Eastern Crownlands\|Eastern Crownlands]]|
-|[[Nor Channel\|Nor Channel]]|Waterway|Border of [[Bethab princedom\|Bethab]] and [[Sebarial princedom\|Sebarial Princedoms]]|
+### Lugares destacados
 
-### Topographical Features
-Like all "seas" in Shadesmar, the Sea of Lost Lights isn't filled with water, but rather small beads that represent the various [[Cognitive Realm\|Cognitive]] aspects of physical objects. There are no winds in Shadesmar, and the only known weather phenomenas are the highstorm and the strips of clouds common to the subastral. Nonetheless, the sea roils and the beads constantly move and clack against each other.
-The Sea of Lost Lights has numerous peninsulas, corresponding to Physical rivers, and several small islands, equivalent to lakes. The land is made from a material akin to dark glass or obsidian. Channels are occasionally cut through the peninsulas to make sea travel easier. Many of these channels are cut through the peninsulas that represent the [[Deathbend River\|Deathbend River]].
+Los spren verdaderos viven en varias ciudades y otros asentamientos de Shadesmar. El mar de las Luces Perdidas incluye los siguientes asentamientos:
 
-### Ecology
-There is a variety of plant life in Shadesmar, which, like in the Physical Realm, appears to differ based on region. In the northern section of the Sea of Lost Lights, fernlike plants and mushroom-like trees can be found growing along the peninsula shorelines that reflect rivers in Alethkar.Further south, a jungle made of black trees with multicolored leaves, red trees that end in minerals, and moss, can be found on the island representing the [[Longbrow's Straits\|Longbrow's Straits]]. Along the southern edge of the Sea of Lost Lights, there are crystal trees with spikey limbs and no leaves.
-A fairly sizeable population of non-sapient [[Spren\|spren]] that live within the ocean of beads.
+- [[Celebrant]]
 
-### Notable Locations
-True spren live in a number of cities and other settlements within Shadesmar. The Sea of Lost Lights includes the following settlements;
+- [[Villacandela]]
 
+- [[Ascuaoscura]]
 
-[[Celebrant\|Celebrant]]
-[[Candlemore\|Candlemore]]
-[[Emberdark\|Emberdark]]
-[[Burning Gardens\|Burning Gardens]]
-[[Ravizadth\|Ravizadth]]
-[[Riino's lighthouse\|Riino's lighthouse]]
+- [[Los Jardines Ardientes]]
 
-## History
-At some point in recent past, [[Honorspren\|honorspren]] attempted to conquer all of Shadesmar, including the Sea of Lost Lights. The attempt left them with a poor reputation among other sapient [[Spren\|spren]]. For this reason, they are rare in places like [[Celebrant\|Celebrant]], although their warships still sail there.
-At the beginning of the [[True Desolation\|True Desolation]], many cities in the Sea of Lost Lights were taken over by the [[Fused\|Fused]], although they ruled rather lightly, save for occasionally setting things on fire.
-After being transported to Shadesmar through the corrupted [[Kholinar\|Kholinar]] [[Oathgate\|Oathgate]], [[Shallan\|Shallan]], [[Kaladin\|Kaladin]], and their spren, as well as [[Adolin\|Adolin]] and [[Azure\|Azure]], got trapped in the Sea of Lost Lights. They traveled to [[Riino's lighthouse\|Riino's lighthouse]], where they managed to find passage to [[Celebrant\|Celebrant]] on a ship crewed by [[Reacher\|Reachers]] and pulled by [[Mandra\|mandra]]. There, they were chased by the Fused and ended up taking refuge on the honorspren ship *[[Honor's Path\|Honor's Path]]*. When the Fused were seen chasing the ship, the humans and their spren escaped, before traveling over the island that represented [[Longbrow's Straits\|Longbrow's Straits]] to reach [[Thaylen City\|Thaylen City]].
-At some point around 1175 the Ghostbloods created a shipping route through the Sea of Lost Lights with the intent to move Investiture through the area.
+- [[Ravizadth]]
 
-## Notes
+- [[Faro de Riino]]
 
-> [!info] ¡Esta página está completa!Esta página contiene todo el conocimiento que tenemos sobre este tema en este momento.
-LadyLameness (talk) 02:59, 4 April 2022 (UTC)
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
+## Historia
 
+En algún momento del pasado reciente, los [[Honorspren\|honorspren]] intentaron conquistar todo Shadesmar, incluido el mar de las Luces Perdidas. El intento les dejó una mala reputación entre los otros [[Spren\|spren]] sapientes.[12] Por esta razón, son poco frecuentes en lugares como [[Celebrant]], aunque sus barcos de guerra siguen navegando por allí.[13]
 
+Al inicio de la [[[Verdadera Desolación]], muchas ciudades del mar de las Luces Perdidas fueron tomadas por los [[Fusionado\|Fusionados]], aunque gobernaron con bastante ligereza, salvo para prender fuego a algunas cosas de vez en cuando.[13]
 
-https://es.coppermind.net/wiki/Mar_de_las_Luces_Perdidas
+Tras ser transportados a Shadesmar a través de la [[Puerta Jurada]] corrupta de [[Kholinar]], [[Shallan]], [[Kaladin]] y sus spren, así como [[Adolin]] y [[Celeste]], quedaron atrapados en el mar de las Luces Perdidas.[6] Viajaron hasta el [[Faro de Riino\|faro de Riino]], donde lograron encontrar pasaje a [[Celebrant]] en un barco tripulado por [[Alcanzador\|alcanzadores]] y tirado por [[Mandra\|mandra]].[14] Allí  fueron perseguidos por los Fusionados y acabaron refugiándose en el barco honorspren *[[Sendero de Honor]]'*.[13] Cuando vieron a los Fusionados persiguiendo el barco, los humanos y sus spren escaparon, antes de viajar sobre la isla que representaba los [[Estrechos de Ceño Largo]] para llegar a [[Ciudad Thaylen]].[10][15]
+
+En algún momento alrededor de 1175, los Sangre Espectral crearon una ruta marítima a través del mar de las Luces Perdidas con la intención de trasladar Investidura por la zona.[16]

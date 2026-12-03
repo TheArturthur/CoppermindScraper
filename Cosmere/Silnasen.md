@@ -1,32 +1,34 @@
-|**Silnasen**|
+---
+url: "https://es.coppermind.net/wiki/Silnasen"
+aliases:
+  - "De Silnasen"
+  - "Siln"
+---
+|**Silnasen **||
 |-|-|
-||
-|**Nation**|[[Jah Keved\|Jah Keved]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Silnasen_locator.png]]||
+|**Nación **|[[Jah Keved]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Silnasen** is a city on [[Roshar\|Roshar]]. It is located at the foot of a mountain range in southern [[Jah Keved\|Jah Keved]], near [[Triax\|Triax]] and [[Bavland\|Bavland]].
+**Silnasen** es una ciudad de [[Roshar]]. Se ubica a los pies de una cadena montañosa en el sur de [[Jah Keved]], cerca de [[Triax]] y [[Bavlandia]].[1]
 
-## Contents
+## Historia
 
-1 History. [[#History]] 
-2 Culture. [[#Culture]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Silnasen está habitada por una población indígena distinta del resto de veden y están considerados como su propio grupo étnico.[2]
 
+Según [[Natata Ved]], la Silnasen antigua estaba gobernada por un rey llamado [[NanKhet]]. NanKhet se apoderó del trono después de que su hermano, el rey [[NanHar]], muriera mientras incursionaba con su ejército en el territorio que actualmente se conoce como [[Triax]]. En tan solo tres meses, NanKhet sobrevivió a seis intentos de asesinato por parte de miembros de su propia familia. Cansado de tener que defender su vida, ejecutó a cientos de personas durante un banquete y, cuando ya no quedaba nadie para ayudarle, lo estrangularon hasta matarlo.[3] La dinastía Siln se fundó tras su muerte.[3]
 
-## History
-Silnasen has an indigenous population that is distinct from the other Veden and are considered their own ethnic group.
-According to [[Natata Ved\|Natata Ved]], ancient Silnasen was ruled by a king named [[NanKhet\|NanKhet]]. NanKhet took over the throne after his brother, King [[NanHar\|NanHar]], died while campaigning with his army in modern-day [[Triax\|Triax]]. NanKhet survived six assassination attempts from his own family members in three months. Weary of defending his life, he executed hundreds of people at a feast, then choked to death when no one was left to help him. The Siln dynasty was founded after his death.
-At some points in its history, Silnasen has been governed as an independent city-state. Their monarchs have generally declined to claim the first [[Dahn\|dahn]] in order to avoid provoking the Veden and [[Alethi\|Alethi]].
+En ciertos momentos de la historia, Silnasen se ha gobernado como una ciudad estado independiente.[4] Generalmente sus monarcas han rechazado reclamar el primer [[Dahn\|dahn]] para no provocar a los veden y a los [[Alezi\|alezi]].[4]
 
-## Culture
-The Siln speak the Siln language. Siln people typically have tan skin and medium-to-dark hair, they are also known to live a hunter-gatherer lifestyle. In the present day, the Siln are thought of as a less modernized society than the rest of Jah Keved. [[Shallan Davar\|Shallan Davar]] compares the Siln to other indigenous people in [[Iri\|Iri]] and the [[Reshi Isles\|Reshi Isles]]. Their disputes tend to result in posturing rather than actual combat because they live a lifestyle in which hunting skill is too valuable to risk in battle. They are not known to commit assassinations.
-At least some of the Siln people follow [[Vorinism\|Vorinism]]; a Siln [[Ardent\|ardent]] named [[Urv\|Urv]] studies at the [[Jokasha Monastery\|Jokasha Monastery]].
-There is some degree of racism towards the Siln people by Vedens. How widespread or systematized it is, is currently unknown.
+## Cultura
 
-## Trivia
-In [[The Way of Kings Prime\|The Way of Kings Prime]], Silnasen was the historical name of [[Shinovar\|Shinovar]], and was one of the Epoch Kingdoms.
+Los siln hablan la lengua siln. Suelen tener la piel morena y el pelo de color entre medio y oscuro, y se les conoce por llevar un estilo de vida cazador-recolector.[5] En la actualidad, se considera a los siln como una sociedad menos modernizada que el resto de Jah Keved. [[Shallan Davar]] compara a los siln con otros pueblos indígenas de [[Iri]] y las [[Islas Reshi\|islas Reshi]]. Sus conflictos no suelen dar lugar a combates reales, puesto que en el estilo de vida que siguen la habilidad de cazar es demasiado valiosa para arriesgarla en combate. Se piensa que no cometen asesinatos.[2]
 
+Al menos parte del pueblo siln sigue el [[Vorinismo\|vorinismo]]. Un [[Fervoroso\|fervoroso]] siln llamado [[Urv]] estudia en el [[Monasterio de Jokasha\|monasterio de Jokasha]].[6]
 
-https://coppermind.net/wiki/Silnasen
+Existe cierto grado de racismo hacia los siln por parte de los veden.[6] Se desconoce cómo de extendido o normalizado está.
+
+## Curiosidades
+
+- En *[[El camino de los reyes Prime]]*, Silnasen era el nombre histórico de [[Shinovar]], y era uno de los Reinos de Época.[7]

@@ -1,18 +1,33 @@
-*This  page lists articles associated with the same title.  If an internal link led you here, please change the link to point directly to the intended article.*
-**Kholin** may refer to [[House Kholin\|House Kholin]] or any of the following:
+---
+url: "https://es.coppermind.net/wiki/Kholin"
+---
+*Esta página de desambiguación enumera artículos que tienen títulos similares. 
+ Si un enlace interno te ha traído hasta aquí, por favor, modifica el enlace para que lleve a la página deseada.*
 
-## People
-[[Adolin Kholin\|Adolin Kholin]]
-[[Renarin Kholin\|Renarin Kholin]]
-[[Dalinar Kholin\|Dalinar Kholin]]
-[[Aesudan Kholin\|Aesudan Kholin]]
-[[Elhokar Kholin\|Elhokar Kholin]]
-[[Gavilar Kholin\|Gavilar Kholin]]
-[[Navani Kholin\|Navani Kholin]]
-[[Jasnah Kholin\|Jasnah Kholin]]
-## Places
-[[Kholin princedom\|Kholin princedom]]
-[[Shattered Plains\|Kholin warcamp]]
+**Kholin** puede hacer referencia a la [[Casa Kholin\|casa Kholin]] o a cualquiera de las siguientes opciones:
 
+## Personas
 
-https://coppermind.net/wiki/Kholin
+- [[Adolin Kholin]]
+
+- [[Renarin Kholin]]
+
+- [[Dalinar Kholin]]
+
+- [[Aesudan Kholin]]
+
+- [[Elhokar Kholin]]
+
+- [[Gavilar Kholin]]
+
+- [[Navani Kholin]]
+
+- [[Jasnah Kholin]]
+
+- [[Gavinor Kholin]]
+
+## Lugares
+
+- [[Principado Kholin]]
+
+- [[Las Llanuras Quebradas\|Campamento de guerra Kholin]]

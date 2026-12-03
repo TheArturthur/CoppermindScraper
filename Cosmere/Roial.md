@@ -1,41 +1,42 @@
-|**Roial**|
+---
+url: "https://es.coppermind.net/wiki/Roial"
+---
+|**Roial **||
 |-|-|
-||
-|**Spouse**|[[Eoldess\|Eoldess]]|
-|**Died**|Stabbed by one of [[Telrii\|Telrii's]] men|
-|**Bonded With**|[[Opa\|Opa]]|
-|**Titles**|Duke of [[Ial Plantation\|Ial Plantation]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|![[attachments/200px-Roial_by_King_Oreo.png]]||
+|**Cónyuge **|[[Eoldess]][1]|
+|**Fallecido **|Apuñalado por uno de los hombres de [[Telrii]][2]|
+|**Vinculado con **|[[Opa]]|
+|**Títulos **|Duque de la [[Arelon\|Plantación Ial]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-Duke **Roial** of [[Ial Plantation\|Ial Plantation]] was an old Arelene merchant and nobleman.
+El duque **Roial** de la [[Arelon\|plantación Ial]] era un antiguo mercader y noble areleno.
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Roial es un hombre increíblemente hogareño, delgado y de complexión diminuta, con mechones de cabello blanco como la nieve.[3] A sus 25 años, [[Sarene]] considera que Roial es lo suficientemente mayor como para ser su padre, o incluso su abuelo.[4]
 
+Tras conocerlo por primera vez, Sarene destaca que es «estentóreo en vez de reservado, casi más malicioso que distinguido» y que domina las conversaciones pese a su aspecto hogareño y complexión delgada.[3] Más adelante descubre que a pesar de sus riquezas, Roial es un hombre muy frugal salvo por sus lujosos jardines, a los que ama profundamente y por los que pasa mucho tiempo paseando.[5]
 
-## Appearance and Personality
-Roial is an incredibly homely man, spindly and diminutive of frame, with locks of powder-white hair. At 25, [[Sarene\|Sarene]] is of age where Roial is old enough to be her father, perhaps even her grandfather.
-Upon first meeting him, Sarene notes that he is "boisterous instead of reserved, almost more mischievous than distinguished" and that he dominates conversations despite his homely looks and slight frame. She later learns that despite his riches, Roial is a very frugal man - except when it comes to his luxurious gardens, which he loves dearly and spends much time wandering in.
+## Atributos y habilidades
 
-## Attributes and Abilities
-Roial is either the second or the third richest man in Arelon. This is through his skill as a merchant. 
-He also has a [[Seon\|seon]] named [[Opa\|Opa]].
+Roial es el segundo o tercer hombre más rico de Arelon.[6][5] Esto se debe a su habilidad como mercader.
 
-## History
-Roial's late wife [[Eoldess\|Eoldess]] died ten years before the [[Reod\|Reod]].
-Also prior to the Reod, he was the governor of [[Iald\|Iald]], a port city. After the fall, he was the only Elantris-appointed official to remain in power. He supported King [[Iadon\|Iadon's]] rise to power and helped stabilize the new monarchy. As an old politician, he was involved in many schemes--one being supporting Prince [[Raoden\|Raoden]] privately against his father--but was ultimately concerned with the well-being of Arelon and felt guilty for helping Iadon in creating the "monstrosity" which was killing Arelon. After Raoden was taken by the Shaod and believed dead, his group which worked against Iadon in minor ways largely dissolved. Roial did agree to a final meeting in Kiin's house, where he met Princess Sarene. Sarene quickly took control of the group.
-When Princess [[Sarene\|Sarene]] arrived in Arelon, Roial was one of the richest men in Arelon, as his holdings included Iald, which was the second most wealthy city in the country. The only way Iadon stayed king was by including national tax revenue as his income. However, as Duke [[Telrii\|Telrii]] started taking money from [[Hrathen\|Hrathen]] and the [[Fjordell Empire\|Fjordell Empire]], Roial eventually became the third richest man in Arelon.
-After King Iadon committed suicide, Roial and Sarene tried to prevent Telrii (and, by association, Fjorden) from becoming king, and Sarene suggested that they marry. As Sarene inherited Raoden's fortune, they would have sufficient funds to defeat Telrii, and because Sarene had a connection to the throne, Roial's kingship would have some legitimacy. Roial was kind and respected Sarene greatly, assuring her that their marriage would be only political, and she would not have to perform in the bedroom. Roial's intent was that he would die in a few years and Sarene could have a new, younger husband. None of this planning ever came to pass, for at Roial and Sarene's wedding ceremony, Hrathen had poisoned Sarene, making her appear to be taken by the Shaod. As such, Sarene was thrown into Elantris and Telrii became king.
-When Sarene returned from Elantris, Roial and the other lords met her at the gate. After a short talk with Hrathen, they returned to Kiin's house.
-Roial and the others planned an attempt to take the throne back from Telrii somehow, but Count [[Ahan\|Ahan]]--a longstanding friend, rival, and fellow conspirator against Iadon--betrayed Roial to Telrii, who then ordered a soldier to kill him. The soldier stabbed Roial. This led to [[Raoden\|Raoden]] proclaiming his return. Raoden tried to save Roial but was to inexperienced with healing [[Aon\|Aons]]; Roial died after saying his final words to Raoden. He was buried alongside [[Eondel\|Eondel]], [[Karata\|Karata]] and [[Saolin\|Saolin]] in one of the graves dedicated to those who had fought for Arelon.
+También tiene un [[Seon\|seon]] llamado [[Opa]].[5]
 
+## Historia
 
+La última mujer de Roial, [[Eoldess]], murió diez años antes del [[Reod]].[1]
 
-https://coppermind.net/wiki/Roial
+También antes del Reod, Roial fue gobernador de [[Iald]], una ciudad portuaria. Tras la caída, fue el único cargo designado por Elantris que permaneció en el poder.[3] Apoyó al rey [[Iadon]] en su ascenso al poder y ayudó a establecer la nueva monarquía. Como antiguo político, estaba involucrado en muchas tramas (siendo una de ellas apoyar al príncipe [[Raoden]] en contra de su padre), pero en última instancia se preocupaba por el bien de Arelon y se sentía culpable por ayudar a Iadon a construir la «monstruosidad» que estaba matando Arelon.[7][3] Cuando Raoden fue tomado por la Shaod y dado por muerto, el grupo que trabajaba en contra de Iadon se disolvió en gran medida. Roial accedió a un último encuentro en la casa de [[Kiin]], donde conoció a la princesa [[Sarene]].[3] Esta no tardó en tomar el control del grupo.
+
+Cuando la princesa Sarene llegó a Arelon, Roial era uno de los hombres más ricos del país, ya que sus posesiones incluían Iald, la segunda ciudad más rica del país. El único modo por el que Iadon se mantenía como rey era incluyendo los beneficios de los impuestos como parte de su riqueza.[3] Sin embargo, cuando el duque [[Telrii]] comenzó a recibir dinero de [[Hrathen]] y el [[Fjorden\|imperio fjordell]], Roial pasó a ser la tercera persona más rica de Arelon.
+
+Tras el suicidio del rey Iadon, Roial y Sarene trataron de impedir que Telrii (y por extensión Fjorden) se hiciera rey, y Sarene sugirió que se casaran. Como Sarene había heredado la fortuna de Raoden, juntos tendrían suficientes fondos para derrotar a Telrii, y puesto que Sarene tenía conexión con el trono, el reinado de Roial tendría cierta legitimidad. Roial era amable y respetaba enormemente a Sarene, y le aseguró que su matrimonio sería solamente político, y que no tendrían que consumarlo en la cama. La idea de Roial era que él moriría en unos pocos años y Sarene podría encontrar a un nuevo marido más joven.[8] Estos planes no llegaron a ver la luz, ya que en la ceremonia de boda de Roial y Sarene, [[Hrathen]] había envenenado a la novia, haciendo que pareciera que había sido afectada por la Shaod.[4][9] Esto hizo que Sarene fuera arrojada a Elantris y Telrii pasase a ser rey.[10][11]
+
+Cuando Sarene volvió de Elantris, Roial y los demás nobles la recibieron en la puerta. Tras una corta conversación con Hrathen, volvieron a casa de Kiin.[12]
+
+Roial y los demás forjaron un plan para intentar recuperar el trono de las manos de Telrii, pero el conde [[Ahan]]; amigo, rival y compañero en las conspiraciones contra Iadon desde hacía tiempo; traicionó a Roial ante Telrii, quien ordenó a un soldado que matara al traidor. El soldado apuñaló a Roial. Esto llevó a [[Raoden]] a proclamar su regreso. Trató de salvar a Roial, pero no tenía la suficiente experiencia con los [[Aon\|aones]] de curación. Roial murió tras decir sus últimas palabras a Raoden.[2] Fue enterrado junto a [[Eondel]], [[Karata]] y [[Saolin]] en una de las tumbas dedicadas a aquellos que habían luchado por Arelon.[13]

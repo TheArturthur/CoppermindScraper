@@ -1,15 +1,15 @@
-|**Elors Durnsed**|
+---
+url: "https://es.coppermind.net/wiki/Elors_Durnsed"
+---
+|**Elors Durnsed **||
 |-|-|
-|**Titles**|Union Leader|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Títulos **|Union Leader|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Elors Durnsed** is the leader of the [[United Tradeworkers Union\|United Tradeworkers Union]] on [[Scadrial\|Scadrial]].
-In 341 [[Catacendre\|PC]], Durnsed was the leader of the trade union during tense negotiations with the [[Noble Houses Collective\|Noble Houses Collective]]. The talks hit an impasse, but Durnsed abruptly withdrew his opposition to closing the negotiations, allowing the existing contract to continue.
-Many rank-and-file union members were enraged by Durnsed's capitulation, which he did not explain. Rumors swirled that Durnsed had been corrupted during secret meetings with representatives of the nobles; a political cartoon in  *The Elendel Daily* depicted him as a sycophant willing to accept bribes. Durnsed's actions contributed to the labor unrest in Elendel that continued for several years.
+**Elors Durnsed** es el líder del [[Sindicato de Comerciantes Unidos]] en [[Scadrial]].[1]
 
+En 341 [[Catacendro\|PC]], Durnsed fue el líder del sindicato durante las tensas negociaciones con el Colectivo de Casas Nobles. Las conversaciones llegaron a un punto muerto, pero Durnsed retiró bruscamente su oposición al cierre de las negociaciones, permitiendo que continuara el contrato existente.[1]
 
-
-https://coppermind.net/wiki/Elors_Durnsed
+Muchos sindicalistas afiliados se enfurecieron por la capitulación de Durnsed, que ni siquiera dio explicaciones. Corrían rumores de que Durnsed se había dejado corromper durante las reuniones secretas con los representantes de los nobles; una caricatura política de *El Diario de Elendel* lo describía como un adulador dispuesto a aceptar sobornos.[1] Las acciones de Durnsed contribuyeron a los disturbios laborales en Elendel, que se prolongaron durante varios años.[2]

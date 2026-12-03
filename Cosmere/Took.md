@@ -1,18 +1,18 @@
-|**Took**|
+---
+url: "https://es.coppermind.net/wiki/Took"
+---
+|**Took **||
 |-|-|
-|**Died**|c. 1173|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|c. 1173[1]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*He's like a slave, only better 'cuz he's a Shin. He don't run or talk back or anything. Don't have to pay him, neither. He's like a parshman, but smarter. Worth a right many spheres, Oi'd say.*”
-\-Took speaking of Szeth[1]
+>“*Es como un esclavo, solo que mejor, porque es un shin. No se escapa ni te replica ni nada. Tampoco hay que pagarle. Es como un parshmenio, pero más listo. Vale muchas esferas, diría yo. *”
+>\- Took hablando de Szeth[1]
 
+**Took** es un trabajador temporal [[Ojos oscuros\|ojos oscuros]] de [[Bavlandia]] y uno de los antiguos amos de [[Szeth]].[1]
 
-**Took** is a [[Darkeyed\|darkeyed]] transient worker in [[Bavland\|Bavland]] and one of [[Szeth\|Szeth's]] former masters.
-He speaks in a Bav dialect and wears dirty, ragged clothing. Took appears to consider himself superior to Szeth on the basis of ethnicity. Unlike most of Szeth's masters, who eventually grow uncomfortable with Szeth's obedience, Took considers it natural for Szeth to obey. He calls Szeth a child due to his [[Shin\|Shin]] ethnicity.
-Took traded a farmer for Szeth in exchange for a sack of seeds, but fabricated a story about Szeth swearing to serve him his entire life. Though Took viewed himself as a seasoned traveler, he mainly cycled through the same towns in every few years. He typically stayed in poorer districts, too cheap to pay for anything finer, and frequented local bars in hopes of free drinks in exchange for wild stories--his finest being a tale in which he stole a [[Sphere\|sphere]] from the [[Nightwatcher\|Nightwatcher]] that glowed black at night. Took would also use Szeth to impress the bars' patrons. On one evening, in the company of [[Ton (Veden)\|Ton]], [[Amark\|Amark]], and a few other acquaintances, he ordered Szeth to wound himself in order to impress the miners with Szeth's obedience. As the evening wore on, the pair eventually left the bar. Took was stabbed by [[Makkek\|Makkek]] and his thugs that night while drunkenly walking home.
+Habla en un dialecto bav y viste con ropa sucia y andrajosa. Took parece sentirse superior a Szeth por su etnia. A diferencia de la mayoría de amos de Szeth, a los que terminó incomodándoles su obediencia, Took considera que es algo natural que Szeth obedezca. Llama a Szeth «niño» debido a que es de etnia [[Shin\|shin]].[1]
 
-
-
-https://coppermind.net/wiki/Took
+Took intercambió a un granjero por Szeth a cambio de un saco de semillas, pero se inventó una historia en la que Szeth juraba servirle toda la vida. Aunque Took se veía a sí mismo como un viajero experimentado, tan solo se desplazaba entre los mismos pueblos cada pocos años. Usualmente se quedaba en los distritos pobres, demasiado baratos como para pagar por algo de calidad, y frecuentaba bares locales con la esperanza de conseguir bebidas gratis a cambio de historias extravagantes; su mejor historia era aquella en la que le robó una [[Esfera\|esfera]] que emitía un brillo negro de noche a la [[Vigilante Nocturna]]. Took también usaba a Szeth para impresionar a los clientes de los bares. Una tarde, en compañía de [[Ton (Veden)\|Ton]], [[Amark]] y otros conocidos, le ordenó a Szeth herirse a sí mismo para impresionar a los mineros con su obediencia. A medida que la tarde se iba acabando, ambos terminaron abandonando el bar. Esa misma noche, Took fue apuñalado por [[Makkek]] y su grupo de ladrones mientras volvía borracho a casa.[1][2]

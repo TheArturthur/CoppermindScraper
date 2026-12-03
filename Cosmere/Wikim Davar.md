@@ -1,71 +1,68 @@
-|**Wikim Davar**|
+---
+url: "https://es.coppermind.net/wiki/Wikim_Davar"
+aliases:
+  - "Wikim"
+---
+|**Wikim Davar **||
 |-|-|
-||
-|**[[House Davar\|House Davar]]**|
-|**Parents**|[[Lin Davar\|Lin Davar]], [[Chanarach\|Chanarach]]|
-|**Siblings**|[[Helaran\|Helaran]], [[Balat\|Balat]], [[Jushu\|Jushu]], [[Shallan\|Shallan]]|
-|**Born**|c. 1154|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Wikim.jpg]]||
+|**[[Casa Davar]] **||
+|**Padres **|[[Lin Davar]], [[Chanarach]]|
+|**Hermanos **|[[Helaran]], [[Balat]], [[Jushu]], [[Shallan]]|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Tet Wikim Davar** is a [[Lighteyed\|lighteyed]] [[Veden\|Veden]] on [[Roshar\|Roshar]], son of [[Shallan's mother\|Brightness Davar]] and [[Lin Davar\|Lin Davar]].
-His siblings are [[Helaran\|Helaran]], [[Balat\|Balat]], his younger twin [[Jushu\|Jushu]], and [[Shallan\|Shallan]].
+**Tet Wikim Davar** es un [[Ojos claros\|ojos claros]] [[Veden]] de [[Roshar]], hijo de la [[Madre de Shallan\|brillante Davar]] y [[Lin Davar]].[1][2]
 
-## Contents
+Sus hermanos son [[Helaran]], [[Balat]], su mellizo [[Jushu]] y [[Shallan]].
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+## Apariencia y personalidad
 
-3. [[#Move to Urithiru]] 
+![[attachments/200px-Wikim_by_Marie_Seeberger.jpg|]] 
+Wikim Davar es el mellizo mayor y tercer hijo de la familia Davar. Wikim es delgado, de tez pálida y ojos hundidos.[3] Tiene el pelo corto, casi como un [[Fervoroso\|fervoroso]].[4] Se parece razonablemente a su mellizo [[Jushu]], aunque nadie los confundiría con el otro.[3]
 
+Tras la muerte de su madre, probablemente cayera en depresión: se queda tan delgado que parece que sea por enfermedad, casi nunca habla o sonríe y tiene pensamientos suicidas.[4] [[Shallan]] le intenta ayudar a superarla incentivando su interés por las matemáticas.[3] Como resultado, Wikim empieza a sonreir de nuevo y a interesarse más por sus estudios, tanto que considera convertirse en fervoroso.[5][6] No es una persona muy cariñosa y siempre se queja de los abrazos.[7] Una de las características de su personalidad es que es considerado.[8]
 
-4 Relationships. [[#Relationships]] 
+## Atributos y habilidades
 
-4. [[#Shallan]] 
-4. [[#Lin Davar]] 
+A Wikim le gustan y se le dan bien las matemáticas. También parece sabes algo de biología, ya que conoce los efectos de la [[Ruinaoscura\|ruinaoscura]].[3] Tras la muerte de [[Lin Davar\|su padre]], se ocupa de distraer a los acreedores de la deuda familiar, lo que consigue hacer durante cierto tiempo. Esto puede indicar que tenga algunas habilidades políticas.[9]
 
+## Historia
 
-5 Notes. [[#Notes]] 
+![[attachments/418px-Davar_family_by_zoethatcher_art.jpg|Con sus padres y hermanos]] 
+Cuando era más pequeño, su [[Madre de Shallan\|madre]] quería que fuera [[Fervoroso\|fervoroso]].[3] Cuando ella muere, Wikim entra en depresión y se convierte en el blanco de la ira de su [[Lin Davar\|padre]]. Casi nunca hablaba o sonreía, y se quedaba mirando a paredes u hogueras durante mucho tiempo. Sentía rencor hacia su padre y, cuando el [[Alto príncipe\|alto príncipe]] [[Valam]] manda a su hijo bastardo, [[Redin]], a la mansión Davar en busca de personas que hablasen en contra de Lin, Wikim le pide a [[Shallan]] que lo haga.[4]
 
+En la [[Feria de la Fiesta Media]] decide quedarse en el carruaje, donde Shallan le visita. Wikim se da cuenta de lo que está haciendo y le pregunta sobre sus trucos para hacer que sus hermanos se sientan mejor. Aunque este dice que ni mujer ni espada le podrían hacer sentir mejor, Shallan le da unos problemas matemáticos que había preparado con esfuerzo para él. Wikim ignora a Shallan inicialmente, lo que le hace que esta se sienta fatal, pero acaba cogiendo el lápiz e intentando resolver los problemas con una sonrisa en la cara.[3]
 
-## Appearance and Personality
- 
-Wikim Davar is the older twin and third son of the Davar family. Wikim is slender, pale, spindly, and with sunken eyes. His hair is cut so short he almost looked like an [[Ardent\|ardent]]. He shares some resemblance to his twin [[Jushu\|Jushu]], but they would not be mistaken for one another.
-After his mother's death Wikim probably suffers from depression: he is so thin he looks sickly, he rarely talks or smiles, and he has suicidal thoughts. [[Shallan\|Shallan]] helps him get out of the depression by pushing his interest in math. After this, Wikim starts laughing again and becomes more interested in his studies. He even talks of becoming an ardent. He is not the affectionate type and always complains about hugs. One of his prominent personality traits is that he is thoughtful.
+Después de ese día, empezó a salir poco a poco de su depresión. Casi siempre llevaba consigo problemas de matemáticas, con lo que su padre no estaba nada contento, pero los fervorosos se pronunciaron en defensa de Wikim diciendo que es la voluntad del Todopoderoso. Empezó a sonreir de nuevo, e incluso a hablar de hacerse fervoroso. Un día habla con Shallan para agradecerle su ayuda y le da una bolsa que contiene [[Ruinaoscura\|ruinaoscura]]. Le explica que es una planta paralizante, capaz de ser letal parando la respiración; y que la tenía porque había estado pensando en suicidarse, pero ya no la necesitaba. También le dice que los efectos de la planta se vuelven más fuertes con el tiempo.[5]
 
-## Attributes and Abilities
-Wikim likes math and seems to be proficient at it. He also seems to have biology knowledge, as he knows the effects of [[Blackbane\|blackbane]]. After [[Lin Davar\|his father's]] death, he takes care of distracting creditors and seems to be able to keep them at bay for some time; this means he does have some political abilities.
+El día que [[Balat]] se iba a escapar con [[Eylita]], Wikim es el que le dice que su padre ha convocado a su casa a la ojos claros. Él y [[Jushu]] se quedan a las puertas del salón de festejos mientras que su padre y Balat discuten, y entran corriendo cuando Lin cae al suelo paralizado y piensan que está muerto. Shallan les explica que había usado la planta que Wikim le había dado años antes. Éste comprueba que su padre está vivo y retrocede, por lo que Shallan se acerca y remata al brillante señor.[10]
 
-## History
-  With his parents and siblings
-When Wikim was younger, his [[Shallan's mother\|mother]] wanted him to be an [[Ardent\|ardent]]. After her death, he fell into depression, being a constant target of his [[Lin Davar\|father's]] anger. He would rarely speak, or even smile, and would stay long times staring at fires or walls. He did resent his father and when the [[Highprince\|highprince]] [[Valam\|Valam]] sent his bastard son, [[Redin\|Redin]] to their house seeking for people who would speak against him, Wikim asked [[Shallan\|Shallan]] to do so.
-At the [[Middlefest Fair\|Middlefest Fair]] he decided to stay in the carriage, where Shallan went to visit him. Wikim saw through her and openly asked about her tricks for making all her brothers feel better. After stating that no woman or sword would do the trick with him, Shallan gave him math problems that she had spent lots of time creating for him. Though he dismissed the effort and her, making Shallan feel miserable, he ended up taking a pencil and trying them with a smile on his face.
-After that day, he slowly came out of his depression. He almost always had math problems with him, at which his father first railed, but the ardents stood up and said this was the Almighty's wish. Wikim started laughing again and even talked of becoming an ardent himself. One day, he thanked Shallan for her help and gave her a pouch with [[Blackbane\|blackbane]]. He explained this plant would paralyze and even stop breathing; he had it because he had been thinking about suicide, but didn't need it anymore. He also explained the plant would become more powerful with time.
-The day [[Balat\|Balat]] was going to run away with [[Eylita\|Eylita]], Wikim was the one to let him know his father had summoned her to their house. Along with [[Jushu\|Jushu]], he stayed at the door of the feast hall while his father and Balat argued. They ran in when his father went to the floor paralyzed, thinking he was dead. Shallan explained she used the pouch he had given her years ago. Wikim was the one who found out he was still alive and stepped back. Shallan had to step in to finish the job.
-After his father's death, and while Shallan tried to steal [[Jasnah Kholin\|Jasnah Kholin's]] [[Soulcaster\|Soulcaster]], Wikim helped Balat with their house affairs. His role was to keep the creditors distracted.
+Tras la muerte de su padre y mientras Shallan intenta robar el [[Moldeador de almas\|moldeador de almas]] de [[Jasnah Kholin]], Wikim ayuda a Balat con los asuntos de la casa, siendo su papel distraer a los acreedores.[10]
 
-### Move to Urithiru
-As historic events began occurring across [[Roshar\|Roshar]], Shallan felt guilty about abandoning her brothers. She lost contact with them after losing her [[Spanreed\|spanreed]] on the *[[Wind's Pleasure\|Wind's Pleasure]]* and became increasingly worried after learning of the [[Veden civil war\|Veden civil war]]. After [[Urithiru\|Urithiru]] was discovered, she wrote them a number of letters telling them to come live with her there, but she did not receive any response. Shallan eventually learned from [[Mraize\|Mraize]] that the Davar lands had fallen and that he was bringing her family to Urithiru; her service to the [[Ghostbloods\|Ghostbloods]] as Veil would fulfill the debt of the broken Soulcaster.
-Mraize fulfilled his promise and Wikim, [[Jushu\|Jushu]], Balat, and Eylita arrived in Urithiru after the [[Battle of Thaylen Field\|Battle of Thaylen Field]]. Jushu's clothes were worn and he had lost some weight. The family reunited with Shallan and attended her wedding to [[Adolin Kholin\|Adolin Kholin]].
-Wikim and his brothers were given quarters near Shallan's in Urithiru. Shallan visited often, but she felt some regret about the way that she perceived Wikim and the rest of her family after having changed so much since leaving her childhood home.
+### Traslado a Urithiru
 
-## Relationships
+A medida que eventos históricos empezaban a ocurrir en [[Roshar]], Shallan se sintió culpable por abandonar a sus hermanos. Perdió el contacto con ellos tras perder su [[Vinculacañas\|vinculacañas]] en el *[[Placer del Viento]]* y se fue preocupando cada vez más al enterarse de la [[Guerra civil veden\|guerra civil veden]].[11] Tras el descubrimiento de [[Urithiru]], les escribió numerosas cartas pidiéndoles que fueran a vivir allí con ella, pero no obtuvo respuesta.[12] Shallan acabó enterándose mediante [[Mraize]] que el territorio Davar había caído y que él se estaba encargando de llevar a su familia a Urithiru; su servicio como Velo a los [[Sangre Espectral]] resarciría la deuda del moldeador de almas roto.[13]
+
+Mraize cumplió su promesa y Wikim, [[Jushu]], Balat y Eylita llegaron a Urithiru tras la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]]. La ropa de Jushu estaba desgastada y él había perdido peso. La familia se reunió con Shallan y acudieron a su boda con [[Adolin Kholin]].[7]
+
+Wikim y sus hermanos recibieron habitaciones cerca de las de Shallan en Urithiru. Shallan les visitaba a menudo, aunque sentía remordimientos por cómo había cambiado su percepción de Wikim y el resto de la familia desde que dejó su hogar de la infancia.[8]
+
+## Relaciones
+
 ### Shallan
->“*I was wrong. About what you're doing. I see through it. And... and still it’s working. Damnation, but it’s working. Thank you.*”
-\-Wikim to Shallan[5]
 
+>“*I was wrong. About what you're doing. I see through it. And... and still it’s working. Damnation, but it’s working. Thank you. *”
+>\- Wikim a Shallan[5]
 
-[[Shallan\|Shallan]] spends much of her time trying to make her brothers feel better. In the case of Wikim, she spends time preparing math problems for him. This helps him get out of his depression, and he expresses his gratefulness by giving her the pouch of [[Blackbane\|blackbane]] he doesn't think he needs anymore. Shallan loves him very much, and seeing him smile makes her feel warm inside. He does love her back, but complains when she shows him affection.
+[[Shallan]] pasa la mayoría de su tiempo intentando animar a sus hermanos. En el caso de Wikim, le prepara problemas de matemáticas.[3] Esto le ayuda a salir de su depresión, y se lo agradece dándole su bolsa de [[Ruinaoscura\|ruinaoscura]] porque cree que ya no la necesita.[14] Shallan le quiere mucho, y verlo sonreír le hace sentirse muy bien.[3] Él también la quiere, pero se queja cuando ésta le muestra afecto.[7]
 
 ### Lin Davar
-Wikim's [[Lin Davar\|father]], just as he does to his other sons, screams at and mistreats him. Although Wikim hopes to become an ardent, Lin likely would never allow him to, as he feels that in the absence of [[Helaran\|Helaran]] and [[Balat\|Balat]], Wikim is the best one to lead the [[House Davar\|house]]. His father opposes his interest in math until he is convinced by his [[Ardent\|ardents]] that the Almighty approves of his interest.
 
-
-
-https://coppermind.net/wiki/Wikim_Davar
+Su [[Lin Davar\|padre]] le grita y le trata mal, igual que al resto de sus hermanos.[1] Aunque Wikim esperaba poder hacerse fervoroso, es probable que Lin nunca le hubiese dejado, ya que cree que es el mejor candidato a llevar la [[Casa Davar\|casa]] a falta de [[Helaran]] y [[Balat]].[6] Lin no apoya su interés en las matemáticas hasta que sus [[Fervoroso\|fervorosos]] le convencen de que el Todopoderoso lo aprueba.[5]

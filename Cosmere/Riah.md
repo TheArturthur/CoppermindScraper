@@ -1,19 +1,17 @@
-|**Riah**|
+---
+url: "https://es.coppermind.net/wiki/Riah"
+---
+|**Riah **||
 |-|-|
-|**Died**|during the [[Recreance\|Recreance]]|
-|**Abilities**|[[Splinter\|Splinter]] of [[Honor\|Honor]]|
-|**Species**|[[Honorspren\|Honorspren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Fallecido **|durante la [[Traición]]|
+|**Capacidades **|[[Astilla]] de [[Honor]]|
+|**Especie **|[[Honorspren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*Please, ask your spren. Do they know of an honorspren named Riah? She was my friend once. Precious to me.*”
-\-Leshwi to Venli[1]
+>“*Por favor, pregunta a tu spren. ¿Sabe algo de una honorspren llamada Riah? Fue mi amiga una vez. Muy apreciada para mí. *”
+>\- Leshwi a Venli[1]
 
+**Riah** es un [[Honorspren\|honorspren]] que vivió antes de la [[Primera Desolación]].[1]
 
-**Riah** is an [[Honorspren\|honorspren]] who lived before the [[First Desolation\|First Desolation]].
-[[Leshwi\|Leshwi]] was friends with her, and was extremely important to Leshwi. Leshwi had [[Venli\|Venli]] ask [[Timbre\|Timbre]] if she knew Riah, but Timbre didn't know her, and said that she had likely died during the [[Recreance\|Recreance]].
-
-
-
-https://coppermind.net/wiki/Riah
+[[Leshwi]] era amiga suya, para quien era muy importante. Leshwi hizo que [[Venli]] preguntase a [[Timbre]] si conocía a Riah, pero Timbre no la conocía y dijo que probablemente había muerto durante la [[Traición]].[1]

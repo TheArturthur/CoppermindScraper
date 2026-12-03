@@ -1,16 +1,16 @@
-|**Rez**|
+---
+url: "https://es.coppermind.net/wiki/Rez"
+---
+|**Rez **||
 |-|-|
-|**Profession**|Guard|
-|**Residence**|[[Yeddaw\|Yeddaw]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Edgedancer (novella)\|Edgedancer]]*|
+|**Oficio **|Guardia|
+|**Residencia **|[[Yeddaw]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Danzante del Filo (novella)\|Danzante del Filo]]*|
 
-**Rez** is a guard in [[Yeddaw\|Yeddaw]] in [[Tashikk\|Tashikk]] on [[Roshar\|Roshar]].
+**Rez** es un guardia en [[Yeddaw]] en [[Tashikk]] en [[Roshar]].
 
-## History
-On the day that [[Lift\|Lift]] entered [[Yeddaw\|Yeddaw]], Rez was stationed at a guard post above the city. He reported to Captain [[Hauka\|Hauka]] as part of immigration enforcement. He was eating in the guard chamber when Lift ran in looking for pancakes. Rez attempted to grab Lift, but she slipped between his legs. He then helped Hauka and another guard unsuccessfully pursue Lift. After Lift finished causing mayhem, Hauka asked Rez to take over immigration for an hour so that she could take a break.
+## Historia
 
-
-
-https://coppermind.net/wiki/Rez
+El día que [[Lift]] entró en [[Yeddaw]], Rez se encontraba en un puesto de guardia sobre la ciudad. Le informa a la capitana [[Hauka]] como parte del cuerpo de control de inmigración. Estaba comiendo en el cuarto de los guardias cuando Lift entró corriendo en busca de tortitas. Rez intentó agarrar a Lift, pero esta se escurrió entre sus piernas. Luego, ayudó a Hauka y a otro guardia a perseguir a Lift sin éxito alguno. Después de que Lift dejase de causar caos, Hauka le pidió a Rez que tomase el control de la inmigración durante una hora para que ella se pudiese tomar un descanso.[1]

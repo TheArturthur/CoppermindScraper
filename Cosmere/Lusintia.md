@@ -1,27 +1,28 @@
-|**Lusintia**|
+---
+url: "https://es.coppermind.net/wiki/Lusintia"
+---
+|**Lusintia **||
 |-|-|
-|**Abilities**|[[Nahel bond\|Nahel bond]], [[Windrunner\|Windrunner]] magic, [[Splinter\|Splinter]] of [[Honor\|Honor]]|
-|**Bonded With**|[[Dabbid\|Dabbid]]|
-|**Species**|[[Honorspren\|Honorspren]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Vínculo Nahel]], magia de los [[Corredores del Viento]],[[Astilla]] de [[Honor]]|
+|**Especie **|[[Honorspren]]|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*How could you endanger yourself in such a manner? Do you not realize that mortals die if broken?*”
-\-Lusintia to Shallan Davar[1]
+>“*¿Cómo has podido arriesgarte de esa manera? ¿No eres consciente de que los mortales morís si os rompéis? *”
+>\- Lusintia a Shallan Davar[1]
 
+**Lusintia** es una [[Honorspren\|honorspren]] de [[Integridad Duradera]] en [[Roshar]].[2]
 
-**Lusintia** is an [[Honorspren\|honorspren]] from [[Lasting Integrity\|Lasting Integrity]] on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Lusintia is an [[Honorspren\|honorspren]] who appears in [[Shadesmar\|Shadesmar]] as a short woman wearing a stiff jacket and trousers that give the appearance of a uniform, with chin-long hair.
-She is very loyal to the idea that the honorspren are right to isolate themselves from the humans, and she is willing to act as a guard on the [[Lightweaver\|Lightweaver]] [[Shallan Davar\|Shallan Davar]]. Lusintia is outraged by the idea of Shallan colluding with [[Kalak\|Kalak]], though she holds a great reverence for the [[Herald\|Herald]] himself. She has a softer side as well, which shows when she frantically asks [[Pattern\|Pattern]] for advice following Shallan's "accident" and when she assures Shallan that they would not have let her die. Like other honorspren, Lusintia is ignorant of the types of subterfuge that humans sometimes use.
+Lusintia es una [[Honorspren\|honorspren]] que aparece en [[Shadesmar]] como una mujer de baja estatura que viste una chaqueta rígida y pantalones que dan la apariencia de un uniforme, con el pelo largo hasta la barbilla.[2]
 
-## History
-Lusintia acted as a guide for [[Shallan\|Shallan]] on her first day in [[Lasting Integrity\|Lasting Integrity]]. She was also assigned to watch her covertly, meaning that she was immediately on scene when Shallan fell from a tree. Flustered, Lusintia and a number of other honorspren were tricked by Pattern into believing that Shallan required [[Stormlight\|Stormlight]] to heal. After carrying her to the room where the honorspren stored their Stormlight, Lusintia was embarrassed to realize that Shallan used up an entire emerald [[Sphere\|sphere]] and had to stay back to fill out a report. As Formless, Shallan later impersonated Lusintia while attempting to assassinate [[Kalak\|Kalak]]. When a group of honorspren led by [[Sekeir\|Sekeir]] interrupted Shallan while she spoke with the Herald, Lusintia accused her of attempting to influence the course of her husband, [[Adolin Kholin\|Adolin Kholin's]] trial.
-After the trial, Shallan is disappointed not to see Lusintia in the initial group of honorspren that left Lasting Integrity to bond with [[Order of Windrunners\|Windrunners]]. However, [[Kaladin\|Kaladin]], [[Sylphrena\|Syl]], and other Windrunners see her trailing [[Dabbid\|Dabbid]] before any of the other honorspren arrive in [[Urithiru\|Urithiru]].
+Es muy leal a la idea de que los honorspren hacen bien en aislarse de los humanos y está dispuesta a actuar como guardia de la [[Orden de los Tejedores de Luz\|Tejedora de Luz]] [[Shallan Davar]].[1] A Lusintia le indigna la idea de que Shallan se confabule con [[Kalak]], aunque siente una gran admiración por el propio [[Heraldo]].[2][3] También tiene un lado más suave, que se muestra cuando pide consejo frenéticamente a [[Patrón]] tras el "accidente" de Shallan y cuando le asegura que no la habrían dejado morir. Al igual que otros honorspren, Lusintia ignora los tipos de subterfugios que a veces utilizan los humanos.[1]
 
+## Historia
 
+Lusintia hizo de guía para [[Shallan]] en su primer día en [[Integridad Duradera]].[2] También fue asignada para vigilarla de forma encubierta, lo que significa que estuvo inmediatamente en el lugar cuando Shallan cayó de un árbol. Nerviosa, Lusintia y otros honorspren fueron engañados por Patrón haciéndoles creer que Shallan necesitaba [[Luz tormentosa\|luz tormentosa]] para curarse. Tras llevarla a la sala donde los honorspren almacenaban su Luz tormentosa, Lusintia se avergonzó al darse cuenta de que Shallan había gastado toda una [[Esfera\|esfera]] esmeralda y tuvo que quedarse atrás para cumplimentar un informe.[1] Como Sinforma, Más tarde, Shallan se hizo pasar por Lusintia mientras intentaba asesinar a [[Kalak]]. Cuando un grupo de honorspren liderado por [[Sekeir]] interrumpió a Shallan mientras hablaba con el Heraldo, Lusintia la acusó de intentar influir en el curso del juicio de su marido, [[Adolin Kholin]].[3]
 
-https://coppermind.net/wiki/Lusintia
+Tras el juicio, Shallan se siente decepcionada al no ver a Lusintia en el grupo inicial de honorspren que abandonó Integridad Duradera para vincular a [[Orden de los Corredores del Viento\|Corredores del Viento]].[4] Sin embargo, [[Kaladin]], [[Sylphrena\|Syl]] y otros Corredores del Viento la ven siguiendo a [[Dabbid]] antes de que los demás honorspren lleguen a [[Urithiru]].[5][6]

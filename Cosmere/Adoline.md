@@ -1,11 +1,11 @@
-|**Adoline**|
+---
+url: "https://es.coppermind.net/wiki/Adoline"
+---
+|**Adoline **||
 |-|-|
-|**Groups**|[[Aspect\|Aspect]]|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
+|**Grupos **|[[Aspecto\|Aspectos]]|
+|**Mundo natal **|[[Tierra (Legión)]]|
 
-**Adoline** is one of [[Stephen Leeds\|Stephen Leeds']] [[Aspect\|aspects]]. 
-Stephen mentions that Adoline has OCD.
+**Adoline** is one of [[Stephen Leeds]]' aspects.
 
-
-
-https://coppermind.net/wiki/Adoline
+Stephen mentions that Adoline has OCD.[1]

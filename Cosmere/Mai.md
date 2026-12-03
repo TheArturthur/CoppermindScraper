@@ -1,17 +1,16 @@
-|**Mai**|
+---
+url: "https://es.coppermind.net/wiki/Mai"
+---
+|**Mai **||
 |-|-|
-||
-|**Abilities**|[[Splinter\|Splinter]] of [[Devotion\|Devotion]]|
-|**Bonded With**|[[Riika\|Riika]]|
-|**Species**|[[Seon\|Seon]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|![[attachments/Aon_Mai.svg]]||
+|**Capacidades **|[[Astilla]] de [[Devoción]]|
+|**Vinculado con **|[[Riika]]|
+|**Especie **|[[Seon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-For the JinDo dish, see [[RaiDomo Mai\|RaiDomo Mai]].
-**Mai** is a [[Seon\|seon]] bonded with [[Riika\|Riika]]. His name, which comes from the [[Aon\|Aon]] [[/wiki/Aon#Mai]], means "honor."
-Mai always read Riika a story at bedtime, or she could not sleep. He was taken to [[Teod\|Teod]] with [[Sarene\|Sarene]] during the [[Invasion of Arelon\|Invasion of Arelon]], from where he communicated with [[Ashe\|Ashe]] and told him that Sarene was surrounded by [[Dakhor\|Dakhor]] monks at the docks.
+**Mai** es una [[Seon\|seon]] vinculada a [[Riika]].[1] Su nombre, que proviene del [[Aon\|aon]] [[Aon\|Mai]], significa «honor». [2]
 
-
-
-https://coppermind.net/wiki/Mai
+Mai siempre le leía un cuento a Riika a la hora de dormir, o cuando no podía conciliar el sueño.[1] Fue llevado a [[Teod]] con [[Sarene]] durante la [[Invasión de Arelon]], desde donde se comunicó con [[Ashe]] y le dijo que Sarene estaba rodeada de monjes [[Dakhor\|dakhor]] en los muelles.[3]

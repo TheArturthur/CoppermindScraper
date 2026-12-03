@@ -1,58 +1,41 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Fortaleza de la Fiebre de Piedra**|
+---
+url: "https://es.coppermind.net/wiki/Fortaleza_de_la_Fiebre_de_Piedra"
+---
+|**Fortaleza de la Fiebre de Piedra **||
 |-|-|
-|**Mundo**|[[Roshar\|Roshar]]🐱︎|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra\|El ritmo de la guerra]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“* El enemigo avanza de nuevo contra la Fortaleza de la Fiebre de Piedra. Ojalá supiéramos qué los tiene tan interesados en ese territorio. ¿Podrían estar empecinados en conquistar Rall Elorim?*”
-\- Cajón 19-2 del Archivo de gemas de Urithiru, tercer topacio[1]
+>“* El enemigo avanza de nuevo contra la Fortaleza de la Fiebre de Piedra. Ojalá supiéramos qué los tiene tan interesados en ese territorio. ¿Podrían estar empecinados en conquistar Rall Elorim? *”
+>\- Cajón 19-2 del Archivo de gemas de Urithiru, tercer topacio[1]
 
-
-La **Fortaleza de la Fiebre de Piedra** es una antigua fortaleza en [[Roshar\|Roshar]], estaba en uso durante la [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] y la [[Traici%C3%B3n\|Traición]].
-
-## Sumario
-
-1 Apariencia. [[#Apariencia]] 
-2 Ubicación. [[#Ubicaci.C3.B3n]] 
-3 Historia. [[#Historia]] 
-4 Notas. [[#Notas]] 
-
+La **Fortaleza de la Fiebre de Piedra** es una antigua fortaleza en [[Roshar]],[2] estaba en uso durante la [[Falsa Desolación]] y la [[Traición]].[3]
 
 ## Apariencia
-La Fortaleza de la Fiebre de Piedra es una fortaleza de muralla simple hecha de piedra roja en una grieta en el lado a sotavento de una formación rocosa. La almenara de la torre es una pared vertical frente a una llanura abierta de piedra. El interior de la pared tiene una serie de escaleras en zigzag que descienden hasta el suelo de la grieta. A lo largo de la base de la pared hay plataformas y hendiduras para que los arqueros disparen a un enemigo si se acerca.
-Los edificios dentro de la fortaleza están construidos uno junto al otro a lo largo de las paredes naturales de la grieta. La única decoración que tienen los edificios son recolectores de lluvia en los techos, ya que están diseñados para ser prácticos. Los arcos en la muralla son de estilo arquitectónico clásico tardío.
+
+La Fortaleza de la Fiebre de Piedra  es una fortaleza de muralla simple hecha de piedra roja en una grieta en el lado a sotavento de una formación rocosa. La almenara de la torre es una pared vertical frente a una llanura abierta de piedra. El interior de la pared tiene una serie de escaleras en zigzag que descienden hasta el suelo de la grieta. A lo largo de la base de la pared hay plataformas y hendiduras para que los arqueros disparen a un enemigo si se acerca. La Fortaleza tiene una puerta de acceso que conduce a un patio; hay puertas principales y algunas puertas laterales.[2]
+
+Los edificios dentro de la fortaleza están construidos uno junto al otro a lo largo de las paredes naturales de la grieta. La única decoración que tienen los edificios son recolectores de lluvia en los techos, ya que están diseñados para ser prácticos.[2] Los arcos en la muralla son de estilo arquitectónico clásico tardío.[3]
 
 ## Ubicación
-Aunque se desconoce la ubicación exacta de la Fortaleza de la Fiebre de Piedra, está cerca de [[Rall Elorim\|Rall Elorim]], la capital de [[Iri\|Iri]].
+
+Aunque se desconoce la ubicación exacta de la Fortaleza de la Fiebre de Piedra, está cerca de [[Rall Elorim]], la capital de [[Iri]].[1]
 
 ## Historia
-La Fortaleza de la Fiebre de Piedra era una posición de retiro cerca de una de las líneas del frente durante la Falsa Desolación. Los [[Cantor\|cantores]] conectados a [[Ba-Ado-Mishram\|Ba-Ado-Mishram]] mostraron interés en la zona por alguna razón desconocida. Las Órdenes de los [[Orden de los Custodios de Piedra\|Custodios de Piedra]] y los [[Orden de los Corredores del Viento\|Corredores del Viento]] estaban en el frente luchando.
-La mayoría de ellos regresaron al castillo. Un explorador enviado para encontrarse con ellos informó que eran amigables, pero los hombres dentro del castillo estaban confundidos acerca de por qué los Radiantes venían. Mientras llevaban su armadura esquirlada, los Radiantes cargaron hacia adelante en línea. Cuando se detuvieron justo dentro del alcance de las flechas, más Corredores del Viento descendieron del cielo para unirse a ellos. Un hombre con una capa azul dio un paso adelante, clavó su hoja en el suelo, se quitó su armadura y se dio la vuelta para irse. Mientras lo hacía, el resplandor de las armas empezó a desvanecerse. Los demás Caballeros siguieron su ejemplo. Había soldados esperando a que los Radiantes regresasen del fuerte.
-Hombres dentro del fuerte salieron y examinaron las armas abandonadas. Inicialmente, algunos oficiales gritaron que se dejasen las hojas en paz. Sin embargo, se vieron rápidamente superados, ya que los hombres se apresuraron a reclamar un arma. No pasó mucho tiempo antes de que la pelea se transformase en lucha, con hombres usando las hojas recién obtenidas para matar a otros soldados.
-Una de las visiones de [[Dalinar Kholin\|Dalinar Kholin]] se desarrolló en Fortaleza de la Fiebre de Piedra, mostrando una recreación y las secuelas.
 
-## Notas
+La Fortaleza de la Fiebre de Piedra era una posición de repliegue cerca de una de las líneas del frente durante la Falsa Desolación. Los [[Cantor\|cantores]] vinculados a [[Ba-Ado-Mishram]] se interesaron por la zona, pero la razón de su interés no quedó clara de inmediato.[1] Las Órdenes de [[Custodios de la Piedra]] y [[Corredores del Viento]] estaban entre los que luchaban en el frente.[2]
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-Este artículo estaba completo y revisado , pero tras la publicación de *[[El ritmo de la guerra\|El ritmo de la guerra]]*, ahora necesita volver a revisarse.
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
+Durante una batalla, cientos de [[Caballeros Radiantes]] que habían combatido en las cercanías regresaron a pie a la fortaleza. Un explorador enviado a su encuentro informó de que eran amistosos, pero los hombres de dentro estaban confusos en cuanto a por qué venían a la fortaleza. Ataviados con su armadura esquirlada, los Radiantes avanzaron en fila. Cuando se detuvieron a tiro de arco, más Corredores del Viento descendieron del cielo para unirse a ellos y todos los Radiantes invocaron sus hojas esquirladas. Un hombre vestido con una capa azul se adelantó, clavó su espada en el suelo, se quitó la armadura y se dio la vuelta para alejarse. Al hacerlo, el brillo de las armas empezó a desvanecerse. Los demás Caballeros siguieron su ejemplo. Después de que los antiguos Radiantes abandonaran sus juramentos, soldados desconocidos se hicieron visibles en la distancia, esperando a que los Radiantes regresaran de la fortaleza.[2]
 
+Los soldados que se encontraban dentro de la fortaleza y observaron los hechos se sorprendieron al principio, pero no tardaron en salir para examinar las armas desechadas. Al principio, algunos oficiales gritaron que dejaran en paz las espadas. Sin embargo, pronto se vieron desbordados por los hombres que se apresuraban a reclamar una. No pasó mucho tiempo antes de que la lucha se convirtiera en pelea, y los hombres utilizaron sus recién obtenidas espadas para matar a otros soldados.[2]
 
+### Visión e investigación de Dalinar
 
-https://es.coppermind.net/wiki/Fortaleza_de_la_Fiebre_de_Piedra
+Una de las [[Visiones de Dalinar\|visiones]] de [[Dalinar Kholin]] estaba ambientada en la Fortaleza de la Fiebre de Piedra, mostrando los acontecimientos allí ocurridos y sus secuelas. Dalinar creía estar presenciando el [[Día de la Traición]]. Dentro de la visión, intentó obtener más información sobre lo que estaba sucediendo, pero se encontró con respuestas crípticas.[2]
+
+Fuera de la visión, Dalinar no pudo encontrar ninguna información sobre la Fortaleza de la Fiebre de Piedra,[4] ya que el nombre parecía haberse perdido en la historia.[5] Más tarde trajo a la visión a otras personas, como [[Jasnah]], [[Navani]] y [[Yanagawn]]; Jasnah pudo reducir el marco temporal a hace unos dos mil años, pero no había suficientes detalles geográficos para determinar la ubicación de la fortaleza.[3] [[Shallan]] pensó más tarde en la Fortaleza de la Fiebre de Piedra mientras leía las notas que [[Ialai Sadeas]] había tomado mientras investigaba a los [[Sangre Espectral]]. Ialai mencionó varios términos oscuros, y Shallan se preguntó si también serían lugares antiguos que habían caído en el olvido.[5]
+
+Dalinar se encontró con una representación de [[Odium]] por primera vez mientras experimentaba la visión de la Fortaleza de la Fiebre de Piedra; Odium comentó el nivel de pasión y emoción que se estaba produciendo.[6]

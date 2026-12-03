@@ -1,16 +1,16 @@
-|**Blome**|
+---
+url: "https://es.coppermind.net/wiki/Blome"
+---
+|**Blome **||
 |-|-|
-|**Abilities**|[[/wiki/Bronze#Allomantic Use]]|
-|**Profession**|Bartender|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Capacidades **|[[Bronce\|Buscador]]|
+|**Oficio **|Camarero|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-**Blome** is a [[Bronze\|bronze]] [[Misting\|Misting]] (aka a [[Seeker\|Seeker]]) and a bartender for Lord [[Winsting Innate\|Winsting Innate]] at his mansion in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+**Blome** es un [[Brumoso\|brumoso]] de [[Bronce\|bronce]] (también denominado [[Buscador\|buscador]]) y camarero de lord [[Winsting Innate]] en su mansión de [[Elendel]] en [[Scadrial]].[1]
 
-## History
-Blome worked for House Innate for an unknown length of time, but he did more for Innate than simply tending bar.  Blome was a Seeker, which allowed him to tell which of Winsting's guests were [[Allomancer\|Allomancers]]. He was present at an auction for Winsting's vote that took place in the year 342. He indicated to Winsting that no one there was burning any metals. When [[Paalm\|Paalm]] assassinated Winsting, Blome was presumably among those killed in the fighting.
+## Historia
 
-
-
-https://coppermind.net/wiki/Blome
+Blome trabajó para la casa Innate durante un espacio desconocido de tiempo, pero hizo más por Innate que solo atender la barra.[1]  Blome era un buscador, lo que le permitía decir cuáles de los invitados de Winsting eran [[Alomante\|alomantes]]. Estaba presente en una puja por el voto de Winsting que tuvo lugar en el año 342. Le indicó a Winsting que ninguno de los presentes estaba quemando metales. Cuando [[Paalm]] asesinó a Winsting, Blome presumiblemente se encontraba entre los muertos en la pelea.[2]

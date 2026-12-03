@@ -1,42 +1,32 @@
-|**Shu-Keseg**|
+---
+url: "https://es.coppermind.net/wiki/Shu-Keseg"
+---
+|**Shu-Keseg **||
 |-|-|
-|**Related to**|[[JinDo\|JinDo]]|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|[[JinDo]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Shu-Keseg** is a religion practiced on the [[Sel\|Selish]] continent known as [[Opelon\|Opelon]] ([[Aonic\|Aonic]] term) or [[Sycla\|Sycla]] ([[Fjorden\|Fjordell]] term), as well as the nearby nation of [[Teod\|Teod]]. Two opposing sects, [[Shu-Korath\|Shu-Korath]] and [[Shu-Dereth\|Shu-Dereth]], later developed from this parent religion. 
+El **Shu-Keseg** es una religión practicada en el continente de [[Sel]] conocido como [[Opelon]] (según el término [[Aónico\|aónico]]) o [[Sycla]] (según el término [[Fjordell\|fjordell]]), así como la cercana nación de [[Teod]].[1][2][3] Dos sectas opuestas, [[Shu-Korath]] y [[Shu-Dereth]], se desarrollaron posteriormente a partir de esta religión matriz. [4][5]
 
-## Contents
+## Creencias
 
-1 Beliefs. [[#Beliefs]] 
-2 Origins & History. [[#Origins .26 History]] 
+Los ideales fundamentales del Shu-Keseg giran en torno a la unidad (en concreto, la unidad de la "mente") y la aceptación.[5] Sus seguidores creen en un Dios único y omnipotente[6] llamado Dashu.[7]
 
-2. [[#Sects]] 
+## Orígenes e historia
 
+El Shu-Keseg fue fundado por un hombre [[JinDo]] llamado [[Keseg]] que predicaba el poder de la unidad.[5][6] Las enseñanzas de la religión se encuentran en un libro llamado [[Do-Kando]].[8]
 
-3 Notable Members. [[#Notable Members]] 
-4 Notes. [[#Notes]] 
+### Sectas
 
+Los estudiantes de Keseg, [[Korath]] y [[Dereth]], abandonaron JinDo para difundir el Shu-Keseg, pero discreparon sobre cómo lograr el principio central de la unidad. Korath predicaba que la humanidad debía unirse a través del amor, mientras que Dereth enseñaba a lograr la unidad a través de la obediencia. Este cisma dio lugar a las dos sectas opuestas del Shu-Korath y el Shu-Dereth.[5]
 
-## Beliefs
-Shu-Keseg's core ideals center around unity – specifically unity of mind – and acceptance. Its followers believe in a single, omnipotent God named Dashu.
+#### Influencia cultural
 
-## Origins & History
-Shu-Keseg was founded by a [[JinDo\|JinDo]] man named [[Keseg\|Keseg]] who preached the power of unity. Keseg was considered a great teacher, and was given the honorific name of KeHwo. The religion’s teachings are held in a book called the [[Do-Kando\|Do-Kando]].
-In [[Arelon\|Arelon]], Shu-Keseg was tolerated, but the godlike power of the pre-[[Reod\|Reod]] [[Elantrian\|Elantrians]] precluded most people from converting.
+La nación de Fjorden, hogar del Shu-Dereth, utilizó la nueva religión como excusa para conquistar las naciones cercanas bajo el pretexto de la unificación divina.[9][10]
 
-### Sects
-Keseg’s students, [[Korath\|Korath]] and [[Dereth\|Dereth]], left JinDo to spread Shu-Keseg, but they disagreed about how to achieve the central tenet of unity. Korath preached that mankind should be united through love, whereas Dereth taught of achieving unity through obedience. This schism resulted in the two opposing sects of Shu-Korath and Shu-Dereth.
-Korath's teachings became popular in [[Teod\|Teod]] and it is considered the home of Shu-Korath. After the fall of its First Empire around three hundred years ago, the leader of Fjorden converted to Shu-Dereth. The new religion was then used as an excuse to conquer nearby nations under the guise of divine unification, creating the modern Fjordell Empire.
-Due to the dominance of the Empire, Shu-Dereth is the state religion of all of Opelon, except for Arelon. Shu-Keseg is still recognized as the predecessor to Shu-Dereth and Shu-Korath, but it is only practiced (unofficially) in JinDo. After the [[Reod\|Reod]], the Fjordell Empire sought to conquer the last remaining bastion of Shu-Korath in Teod; it also planned to convert or destroy the remaining Korathi in Arelon along with any possibility of the Elantrians returning.
+- Países
+- La nación de JinDo, aunque oficialmente se convirtió al Shu-Dereth para evitar la guerra, sigue practicando principalmente el Shu-Keseg.[5]
 
-## Notable Members
-Countries
-The nation of JinDo, while officially converted to Shu-Dereth to avoid war, still primarily practices Shu-Keseg
-People
-[[Shuden\|Shuden]] – A baron of [[Arelon\|Arelon]], originally from JinDo
-
-
-
-
-https://coppermind.net/wiki/Shu-Keseg
+- Personas
+- [[Shuden]] - Un barón de [[Arelon]], originario de JinDo[5]

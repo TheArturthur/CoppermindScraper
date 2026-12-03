@@ -1,13 +1,13 @@
-|**Chamblis Montreau**|
+---
+url: "https://es.coppermind.net/wiki/Chamblis_Montreau"
+---
+|**Chamblis Montreau **||
 |-|-|
-|**Products**|Alcohol|
-|**City**|[[Elendel\|Elendel]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Productos **|Alcohol|
+|**Ciudad **|[[Elendel]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Chamblis Montreau** is a brand of alcohol in [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
-In 342 [[Catacendre\|PC]], the company ran an advertisement in *[[The House Record\|The House Record]]* in conjunction with Gentleman [[Jak\|Jak]] promoting **Chamblis 328**, presumably a wine or other alcohol that was bottled in 328 [[Catacendre\|PC]]. Jak praised the drink within his story, and an advertisement at the end of the piece included his endorsement of drinking Chamblis 328 while smoking [[Doxonar (brand)\|Doxonar]] brand cigars.
+**Chamblis Montreau** es una marca de alcohol en [[Elendel]] en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Chamblis_Montreau
+En 342 [[Catacendro\|PC]], la empresa publicó un anuncio en *[[El Archivo Local]]* junto con el caballero [[Jak]] promocionando el *Chamblis 328*, presumiblemente un vino u otro alcohol que se embotellaba en 328 [[Catacendro\|PC]]. Jak elogiaba la bebida dentro de su historia, y un anuncio al final de la pieza incluía su aprobación de beber Chamblis 328 mientras se fumaba cigarros de marca [[Doxonar (marca)\|Doxonar]] .[1]

@@ -1,17 +1,20 @@
-|**Ruli**|
+---
+url: "https://es.coppermind.net/wiki/Ruli"
+---
+|**Ruli **||
 |-|-|
-|**Family**|
-|**Relatives**|[[Gvori\|Gvori]], [[Karavangia\|Karavangia]], [[Taravangian's granddaughter\|Taravangian's granddaughter]]|
-|**Ancestors**|[[Taravangian\|Taravangian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Familia **||
+|**Parientes **|[[Gvori]], [[Karavangia]], [[Nieta de Taravangian\|la nieta de Taravangian]]|
+|**Ancestros **|[[Taravangian]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-**Ruli** is one of [[Taravangian\|Taravangian's]] granddaughters on [[Roshar\|Roshar]]. She has a gap-toothed smile.
-In a letter sent to Taravangian while he is in [[Urithiru\|Urithiru]], [[Karavangia\|Karavangia]] enclosed a sketch of herself, Ruli, and [[Gvori\|Gvori]]. Ruli had included a small drawing of some flowers. Ruli is not the grandchild who was trapped following a rockfall.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+**Ruli** es una de las nietas de [[Taravangian]] en [[Roshar]]. Tiene una sonrisa de dientes separados.[1]
 
-
-https://coppermind.net/wiki/Ruli
+En una carta que le mandaron a Taravangian durante su estancia en [[Urithiru]], [[Karavangia]] envió un boceto de ella, Ruli y [[Gvori]]. Ruli incluyó también un pequeño dibujo de unas flores.[1] Ruli no era la nieta que se quedó atrapada por el desprendimiento de una roca.[2]

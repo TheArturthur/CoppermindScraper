@@ -1,17 +1,19 @@
-|**Serugiadis**|
+---
+url: "https://es.coppermind.net/wiki/Serugiadis"
+---
+|**Serugiadis **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Groups**|Kholin army|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Grupo **|Ejército de Kholin|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-**Serugiadis** is a lanky young [[Alethi\|Alethi]] [[Shardbearer\|Shardbearer]] who serves under [[Highprince\|Highprince]] [[Dalinar Kholin\|Dalinar Kholin]].
-Serugiadis receives his [[Shardplate\|Shardplate]] from [[Adolin Kholin\|Adolin Kholin]], who won them during his duels with the other highprinces' Shardbearers. During the [[Battle of Narak\|Battle of Narak]], Serugiadis and [[Rust Elthal\|Rust Elthal]], under the command of [[Teleb\|Teleb]], fight at the head of Highprince [[Sebarial\|Sebarial's]] army.
-Adolin once courted Serugiadis' sister.
-He is seen by [[Dalinar\|Dalinar]] in practice with a [[Shardbow\|Shardbow]] along with [[Rust Elthal\|Rust Elthal]] in [[Urithiru\|Urithiru]] before travelling to [[Azimir\|Azimir]] for the first time.
+**Serugiadis** es un joven y larguirucho [[Alezi\|alezi]] [[Portador de esquirlada\|portador de esquirlada]] que sirve a las órdenes del [[Alto príncipe\|alto príncipe]] [[Dalinar Kholin]].[1]
 
+Serugiadis recibe su [[Armadura esquirlada\|armadura esquirlada]] de [[Adolin Kholin]], que las ganó durante sus duelos con los otros portadores de esquirlada de los altos príncipes.[2][3] Durante la [[Batalla de Narak\|batalla de Narak]], Serugiadis y [[Rust Elthal]], bajo el mando de [[Teleb]], luchan a la cabeza del ejército del alto príncipe [[Sebarial]].[1]
 
+Adolin cortejó una vez a la hermana de Serugiadis.[1]
 
-https://coppermind.net/wiki/Serugiadis
+Es visto por [[Dalinar]] practicando con un [[Arco esquirlado\|arco esquirlado]] junto con [[Rust Elthal]] en [[Urithiru]] antes de viajar a [[Azimir]] por primera vez.[4]

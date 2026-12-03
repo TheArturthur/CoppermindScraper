@@ -1,32 +1,32 @@
-|**Elis**|
+---
+url: "https://es.coppermind.net/wiki/Elis"
+aliases:
+  - "De Elis"
+  - "Elisano"
+---
+|**Elis **||
 |-|-|
-|**Ethnicity**|Elisian|
-|**Region**|[[Darkside\|Darkside]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Etnia **|Elisano|
+|**Región **|[[Lado Oscuro]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-The **Kingdom of Elis** is an independent nation on the [[Darkside\|Darkside]] of the planet [[Taldain\|Taldain]]. People from Elis are known as **Elisians**.
+El **reino de Elis** es una nación independiente del [[Lado Oscuro]] del planeta [[Taldain]].[1] A los habitantes de Elis se les conoce como **elisanos**.
 
-## Contents
+## Cultura
 
-1 Culture. [[#Culture]] 
-2 Politics. [[#Politics]] 
-3 Notable Elisians. [[#Notable Elisians]] 
-4 Notes. [[#Notes]] 
+Los elisanos tienen la piel morena, los ojos oscuros y el pelo oscuro. Normalmente prefieren tomar el té con canela.[2]
 
+## Política
 
-## Culture
-Elisians have dark brown skin, dark eyes, and dark hair. They commonly prefer to take their tea with cinnamon.
+Las relaciones entre Elis y la [[Dinastía]] son tensas. El príncipe [[Gevalden]] viajó al [[Lado Diurno]] con la esperanza de conseguir la ayuda de los [[Maestría de la arena\|maestros de la arena]] como arma para utilizar contra el imperio.[3]
 
-## Politics
-Relations between Elis and the [[Dynasty\|Dynasty]] are strained. Prince [[Gevalden\|Gevalden]] journeyed to [[Dayside\|Dayside]] hoping to gain the aid of the [[Sand mastery\|sand masters]] as a weapon to use against the empire.
-Though the Darksider population in [[Lonzare\|Lonzare]] is quite diverse, there are apparently no Elisians living there. This is presumably due to the restrictions and control that the Dynasty has enforced, limiting travel between Darkside and Dayside.
+Aunque la población oscurense de [[Lonzare]] es bastante diversa, aparentemente no hay elisanos viviendo allí. Es de suponer que esto se debe a las restricciones y el control que la Dinastía ha impuesto, limitando los viajes entre el Lado Oscuro y el Lado Diurno.[2]
 
-## Notable Elisians
-For a list of all Elisian characters, see :Category: Elisians.
-[[Khrissalla\|Khrissalla]]
-[[Gevalden\|Gevalden]]
-[[Deral\|Deral]]
+## Elisanos destacados
 
+- [[Khrissalla]]
 
-https://coppermind.net/wiki/Elis
+- [[Gevalden]]
+
+- [[Deral]]

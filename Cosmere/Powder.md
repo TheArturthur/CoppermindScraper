@@ -1,12 +1,11 @@
-|**Powder**|
+---
+url: "https://es.coppermind.net/wiki/Powder"
+---
+|**Powder **||
 |-|-|
-|**Abilities**|[[Epic\|Epic]]|
-|**Homeworld**|[[Earth (Reckoners)\|Earth (Reckoners)]]|
-|**Introduced In**|*[[The Reckoners\|The Reckoners]]*|
+|**Capacidades **|[[Épico]]|
+|**Mundo natal **|[[Tierra (Reckoners)]]|
 
-**Powder**  is an [[Epic\|Epic]] that tried to conquer . He could cause unstable materials like gunpowder to explode just by looking at them.
-He attempted to conquer Canada during the second year of Epics, and attacked their military bases. When he attacked the base in  where [[Abraham\|Abraham]] was stationed, he killed Abraham's entire squad, but Abraham survived due to being imprisoned awaiting a court-martial.
+**Powder**  is an Epic that tried to conquer Canada. He could cause unstable materials like gunpowder to explode just by looking at them.
 
-
-
-https://coppermind.net/wiki/Powder
+He attempted to conquer Canada during the second year of Epics, and attacked their military bases. When he attacked the base in Trenton where [[Abraham]] was stationed, he killed Abraham's entire squad, but Abraham survived due to being imprisoned awaiting a court-martial.[1]

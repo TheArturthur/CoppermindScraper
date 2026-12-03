@@ -1,50 +1,45 @@
-|**Noorden**|
+---
+url: "https://es.coppermind.net/wiki/Noorden"
+---
+|**Noorden **||
 |-|-|
-||
-|**Profession**|Scholar, [[Obligator\|Obligator]] |
-|**Groups**|Venture army|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|![[attachments/200px-Noorden.jpeg]]||
+|**Oficio **|Erudito, [[Obligador]] (anteriormente)|
+|**Grupo **|Ejército de Venture|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Noorden** is a scholar and former [[Obligator\|obligator]] in the Canton of Orthodoxy of the [[Steel Ministry\|Steel Ministry]] in the [[Final Empire\|Final Empire]] on [[Scadrial\|Scadrial]]. After the [[Collapse\|Collapse]], he was employed by [[Elend Venture\|Elend Venture]] to act as a scribe and bureaucrat.
+**Noorden** es un erudito y ex-[[Obligador\|obligador]] en el Cantón de la Ortodoxia[1] del [[Ministerio del Acero]] en el [[Imperio Final]], en [[Scadrial]]. Tras el [[Colapso]], fue contratado por [[Elend Venture]] para ser escriba y burócrata.[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Noorden tiene los tatuajes en los ojos de un obligador de rango bastante alto. Usa grandes gafas para ocultar los tatuajes que logran cubrirlos en su mayoría.[2] Aunque renunció a su lealtad al Ministerio del Acero, algunas personas todavía encuentran los tatuajes como recordatorios desagradables del pasado de Noorden.[2] A menudo lleva una túnica marrón sencilla.[3]
 
-3. [[#Early Life]] 
-3. [[#The Collapse and Employment by Elend Venture]] 
-3. [[#The New Empire]] 
+Aunque Noorden era miembro del Ministerio del Acero, su actitud es atípica de un obligador. Es muy alegre y jovial, a diferencia de la mayoría de los otros miembros del Ministerio.[2][3] Él tiene tendencia a ser hablador y a veces necesita que le llamen la atención para que vaya al grano.[3] Tiende a mantener horarios extraños porque se involucra mucho en sus proyectos de investigación.[4]
 
+## Atributos y habilidades
 
-4 Notes. [[#Notes]] 
+Noorden era un erudito; tenía una comprensión brillante de las leyes de la [[Asamblea de Luthadel]][2][5] Noorden tenía una comprensión brillante de las leyes de la Asamblea de Luthadel, así como un don para las matemáticas, demostrado en su capacidad para recolectar e interpretar datos sobre la enfermedad de la bruma.[3] Es minucioso y confiable, y su disposición alegre tiende a animar a los demás.[3] Él es reflexivo y piensa de manera muy lógica; [[Elend]] aprecia el hecho de que Noorden valore la estabilidad por encima de la riqueza y el poder, a diferencia de muchos de los políticos en Luthadel.[2]
 
+## Historia
 
-## Appearance and Personality
-Noorden has the eye tattoos of an obligator of fairly high rank. He wears large spectacles to hide the tattoos, and they successfully cover most of them. Although he renounced his loyalties to the Steel Ministry, some people still find the tattoos to be off-putting reminders of Noorden's past. He often wears a simple brown robe.
-Though Noorden was a member of the Steel Ministry, his attitude is atypical of an obligator. He is very happy and cheerful, unlike most other members of the Ministry. He has a tendency to be chatty and sometimes needs to be prodded to make his point. He tends to keep odd hours because he becomes so engrossed in his research projects.
+### Primeros años
 
-## Attributes and Abilities
-Noorden was a scholar; he had a brilliant understanding of the laws of the [[Luthadel Assembly\|Luthadel Assembly]] as well as a gift for mathematics, shown in his ability to collect and interpret data on the mist sickness. He is thorough and reliable, and his cheerful disposition tends to uplift others. He is thoughtful and thinks in a very logical manner; [[Elend\|Elend]] appreciates the fact that Noorden values stability over wealth and power, unlike many of the politicians in Luthadel.
+Noorden se unió al Ministerio del Acero por primera vez para perseguir su vocación como erudito; no era un noble de alto rango y esa era su única opción de carrera además de convertirse en un comerciante.[2] Se unió al Cantón de la Ortodoxia, cuyos obligadores desempeñaban diversas funciones burocráticas.[6][1] No encajaba entre otros obligadores; pasaba la mayor parte de su tiempo trabajando solo.[2][3] A pesar de su aislamiento, Noorden llegó a tener un rango bastante alto en el Ministerio.[2] Noorden era un buen hombre y nunca entendió bien el nivel de opresión que el Ministerio ayudaba a imponer sobre los [[Skaa\|skaa]].[2]
 
-## History
-### Early Life
-Noorden first joined the Steel Ministry to pursue his calling as a scholar; he was not a high-ranked noble and it was his only career option aside from becoming a merchant. He joined the Canton of Orthodoxy, whose obligators performed diverse bureaucratic functions. He didn't fit in among other obligators; he spent most of his time working alone. Despite his isolation, he became quite highly-ranked in the Ministry. Noorden was a good man, and never fully understood the level of oppression that the Ministry helped impose on the [[Skaa\|skaa]].
+### El Colapso y el trabajo para Elend Venture
 
-### The Collapse and Employment by Elend Venture
-The [[Collapse\|Collapse]] was a catastrophe for Noorden; it destroyed his entire way of life. However, he was one of the very few obligators that remained in [[Luthadel\|Luthadel]], perhaps as a result of his unusual personality. He was then employed by [[Elend Venture\|Elend Venture]] to work as a bureaucrat for Elend's new kingdom. Elend hired Noorden for his ability as a scribe, but he also appreciated Noorden's unique perspective as a former obligator, rather than a [[Skaa\|skaa]] or high noble. Noorden would become highly loyal to Elend, believing that his new laws were brilliant.
-When Elend was deciding what to do about the election for king of the [[Central Dominance\|Central Dominance]], Noorden questioned whether it really would be so bad if [[Ashweather Cett\|Ashweather Cett]] won. However, Elend convinced Noorden that Cett should not win, explaining that he was a tyrant who would just rule as he wanted, bringing chaos to the kingdom. Elend reflected that the other Assemblymen would not be as easy to convince as Noorden, since they weren't guided by logic.
-Noorden acted as a scribe to witness the [[Luthadel Assembly\|Luthadel Assembly's]] vote for king. After an apparent deadlock, [[Lord Habren\|Lord Habren]] asked if he was allowed to change his vote, and only Noorden and Elend knew that the law said they could do so before the voting was formally closed. However, Noorden said nothing out of loyalty to Elend. Elend himself was the one to confirm that votes could still be changed; Habren and [[Lord Hue\|Lord Hue]] changed their votes to [[Ferson Penrod\|Ferson Penrod]], giving him the victory over Elend.
+El [[Colapso]] fue una catástrofe para Noorden; destruyó toda su forma de vida. Sin embargo, fue uno de los pocos obligadores que se quedaron en [[Luthadel]], posiblemente como resultado de su personalidad inusual. Fue entonces empleado por [[Elend Venture]] para trabajar como burócrata en el nuevo reino de Elend. Elend contrató a Noorden por su habilidad como escriba, pero también apreciaba la perspectiva única de Noorden como un ex-obligator, en lugar de un [[Skaa\|skaa]] o un alto noble. Noorden se volvería muy leal a Elend, creyendo que sus nuevas leyes eran brillantes.[2]
 
-### The New Empire
-When Elend later became emperor of the [[New Empire\|New Empire]], Noorden continued working for him. He mapped the areas affected by the [[Mist\|mist]], and counted the number of people affected by the mist sickness. Vin told Noorden to check the percentage of people affected by the mist sickness, and to his surprise, they discovered that the number was always exactly sixteen percent, a statistical anomaly.
-In a later conference, Noorden reported having found that the number of sick people was *always* sixteen percent, across multiple cases; they concluded that some intelligent entity was controlling who was affected. In that same conference, Elend's council discovered [[Hemalurgy\|Hemalurgy]], and Noorden relayed the limited information he had about the creation of [[Steel Inquisitor\|Steel Inquisitors]] from his time in the Ministry. Elend also told Noorden to map the movements of the [[Koloss\|koloss]], suspecting that they might be not random, but controlled by someone. Elend later used the information collected by Noorden to take control of many bands of koloss.
+Cuando Elend estaba decidiendo qué hacer con respecto a la elección para rey del [[Dominio Central]], Noorden cuestionó si realmente sería tan malo que [[Ashweather Cett]] ganase. Sin embargo, Elend convenció a Noorden de que Cett no debería ganar, explicando que era un tirano que gobernaría como quisiese, trayendo el caos al reino. Elend reflexionó que los demás miembros de la Asamblea no serían tan fáciles de convencer como Noorden, ya que no estaban guiados por la lógica.[2]
 
+Noorden actuó como escriba en la votación de la [[Asamblea de Luthadel]] para elegir al rey. Después de un empate aparente, [[Lord Habren\|lord Habren]] preguntó si se le permitía cambiar su voto, y solo Noorden y Elend sabían que la ley decía que podía hacerlo antes de que se cerrase la votación formalmente. Sin embargo, Noorden no dijo nada por lealtad a Elend. Fue el propio Elend quien confirmó que los votos aún podían ser cambiados; Habren y [[Lord Hue\|lord Hue]] cambiaron sus votos a [[Ferson Penrod]], dándole la victoria sobre Elend.[5]
 
+### El Nuevo Imperio
 
-https://coppermind.net/wiki/Noorden
+Cuando Elend se convirtió más tarde en el emperador del [[Nuevo Imperio]], Noorden continuó trabajando para él. Cartografió las areas afectadas por la [[Bruma\|bruma]], y contó el número de personas afectadas por la enfermedad de las brumas.[7][3] Vin pidió a Noorden comprobar el porcentaje de gente afectada por la enfermedad, y para su sorpresa, descubrieron que el número era siempre el dieciséis porciento, una anomalía estadística.[3]
+
+En una reunión posterior, Noorden informó haber descubierto que el número de personas enfermas era "siempre" del dieciséis por ciento, en múltiples casos; concluyeron que alguna entidad inteligente estaba controlando quiénes resultaban afectados. En esa misma reunión, el consejo de Elend descubrió la [[Hemalurgia\|hemalurgia]], y Noorden transmitió la información limitada que tenía sobre la creación de los [[Inquisidor de acero\|Inquisidores de acero]] de su tiempo en el Ministerio. Elend también pidió a Noorden cartografiar los movimientos de los [[Koloss\|koloss]], sospechando que podrían no ser aleatorios, sino controlados por alguien.[1] Más tarde, Elend utilizó la información recopilada por Noorden para tomar el control de muchos grupos de koloss.[4]

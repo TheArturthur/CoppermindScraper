@@ -1,46 +1,44 @@
-|**Dai-Gonarthis**|
+---
+url: "https://es.coppermind.net/wiki/Dai-Gonarthis"
+aliases:
+  - "Dai-gonarthis"
+---
+|**Dai-Gonarthis **||
 |-|-|
-|**Abilities**|[[Splinter\|Splinter]] of [[Odium\|Odium]]|
-|**Titles**|Black Fisher|
-|**Groups**|[[Unmade\|Unmade]]|
-|**Species**|[[Spren\|Spren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Capacidades **|[[Astilla]] de [[Odium]]|
+|**Títulos **|Pescadora Negra|
+|**Grupo **|Deshecho|
+|**Especie **|[[Spren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*Let me no longer hurt! Let me no longer weep! Dai-Gonarthis! The Black Fisher holds my sorrow and consumes it!*”
-\-Tanatesach 1173, 28 seconds pre-death. A darkeyed female street juggler. Note similarity to sample 1172-89.[1]
+>“*¡Que ya no me duela! ¡Que ya no llore! ¡Dai-Gonarthis! ¡El Pescador Negro sostiene mi pena y la consume! [NdT 1] *”
+>\- Tanatesach 1173, 28 segundos antes de la muerte. Una malabarista callejera ojos oscuros. Advertir su similitud con la muestra 1172-89.[1]
 
+**Dai-Gonarthis** es una de los [[Deshecho\|Deshechos]],[2] un antiguo y terrible [[Spren\|spren]] de [[Odium]].[3] También se la conoce como la **Pescadora Negra**.[2]
 
-**Dai-Gonarthis** is one of the [[Unmade\|Unmade]], an ancient and terrible [[Spren\|spren]] of [[Odium\|Odium]]. She is also known as the **Black Fisher**.
+## Apariencia y personalidad
 
-## Contents
+Dai-Gonarthis desea romper y quemar el mundo.[4] Hasta Odium considera que liberarla es peligroso y, durante la [[Verdadera Desolación]], el spren pensaba que nunca lo volvería a hacer.[2][4]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+Dai-Gonarthis puede emplear la [[Conexión]] y la Potencia de la Transportación para crear [[Potenciación\|Puertas de lo Otro]], pero solo entre dos ubicaciones que tengan una gran concentración de [[Investidura]].[5] Al menos antes de la [[Noche de las Penas]], la mayoría de lugares controlados por la [[Coalición de monarcas\|coalición de monarcas]] estaban protegidos de su toque, si bien las tierras de lo que anteriormente era el [[Reino Plateado]] de [[Natanatan]] no lo estaban.[2] Sus Puertas de lo Otro se manifiestan como un círculo de luz violeta que se extiende hacia el suelo como un pozo o un túnel. Aquellos que atraviesan una de sus Puertas de lo Otro parecen saltar hacia afuera, a menudo con el suficiente impulso como para que sea necesario que alguien los ayude a estabilizarse cuando llegan al suelo.[4] Utilizar esta habilidad conlleva un coste, aunque no es uno que deba pagarse de inmediato.[2]
 
-## Appearance and Personality
-Dai-Gonarthis wishes to break and burn the world. Even Odium considers her dangerous to unleash and, at the time of the [[True Desolation\|True Desolation]], the spren thought he would never do so again.
+Al igual que muchos Deshechos, Dai-Gonarthis también parece tener alguna habilidad para causar daño emocional y sufrimiento, visto que [[Jezrien]] se pregunta si fue ella la responsable del dolor que sintió [[Dalinar Kholin]] después de incendiar [[Rathalas]] y matar a [[Evi Kholin]].[6] Un [[Susurro de Muerte]] sugiere que tiene la habilidad de tomar la pena de una persona y consumirla,[1] lo cual podría funcionar de forma similar a la manera en la que Odium tomó las emociones de [[Moash]].
 
-## Attributes and Abilities
-Dai-Gonarthis can utilize [[Connection\|Connection]] and the Surge of Transportation to create [[/wiki/Surgebinding#Transportation]], though only between two locations that have a high concentration of [[Investiture\|Investiture]]. At least prior to the [[Night of Sorrows\|Night of Sorrows]], most places controlled by the [[Coalition of monarchs\|coalition of monarchs]] were protected from her touch, though the lands of the former [[Silver Kingdom\|Silver Kingdom]] of [[Natanatan\|Natanatan]] were not. Her Elsegates manifest as a circle of violet light that extends into the ground like a pit or tunnel. Those traveling through one of her Elsegates appear to jump out of the exit, often with enough momentum that they need someone to help stabilize them when they land. Using this ability of hers has a cost, though not one that needs to be paid immediately.
-Like many of the Unmade, Dai-Gonarthis also appears to have some ability to cause emotional pain and suffering, as [[Jezrien\|Jezrien]] wonders if she was responsible for the pain [[Dalinar Kholin\|Dalinar Kholin]] felt after he burned [[Rathalas\|Rathalas]] and killed [[Evi Kholin\|Evi Kholin]]. One [[Death Rattle\|Death Rattle]] implies that she has the ability to take a person's sorrow and consume it, which may work similarly to how Odium took [[Moash\|Moash's]] emotions.
+## Historia
 
-## History
-[[Hessi\|Hessi]] posits in *[[Mythica\|Mythica]]* that Dai-Gonarthis may have been responsible for the [[Scouring of Aimia\|scouring of Aimia]], although her sources are limited and she is unsure whether Dai-Gonarthis is one of the Unmade at all.
+[[Hessi]] especula en *[[Mítica]]* que Dai-Gonarthis podría haber estado involucrada en la [[La destrucción de Aimia\|destrucción de Aimia]], aunque sus fuentes son limitadas y ni siquiera está segura de que Dai-Gonarthis sea una de los Deshechos. También duda de que realmente sea un Deshecho.[7]
 
->“*So outside of reason that it was barely worth consideration*”
-\-Vienta on Odium's decision to empower Dai-Gonarthis again[4]
+>“*Es tan poco razonable que apenas merecía consideración. *”
+>\- Vienta sobre la decisión de Odium de volver a conferir poder a Dai-Gonarthis[4]
 
+Poco después de Ascender a Odium, [[Taravangian]] se reúne con el [[Fusionado]] [[El]] y le pide que desarrolle un plan para llevar a más de sus fuerzas a las [[Llanuras Quebradas]]. Tras confirmar que Odium estaba dispuesto a pagar un precio importante para lograrlo, El le respondió que, sin un [[Orden de los Nominadores de lo Otro\|Nominador de lo Otro]] aliado o la [[Hoja de Honor\|hoja de Honor]] de [[Battar]], la única forma de desplazar a tiempo más fuerzas a las Llanuras Quebradas era una Puerta de lo Otro de Dai-Gonarthis.[2] Odium le encarga a El que viaje a los [[Picos Comecuernos]], donde Dai-Gonarthis sería capaz de Conectar la [[Perpendicularidad de Cultivación]] con el [[Pozo de Control]].[2][8] Más tarde, El dirigió un ejército compuesto por cientos de [[Regio\|Regios]] a través de la Puerta de lo Otro para unirse al ataque sobre [[Narak]].[4]
 
-Shortly after his Ascension to Odium, [[Taravangian\|Taravangian]] met with the [[Fused\|Fused]] [[El\|El]] and asked him to develop a plan for bringing more of Odium's forces to the [[Shattered Plains\|Shattered Plains]]. After confirming that Odium was willing to pay a significant price to do so, El responded that, without an allied [[Order of Elsecallers\|Elsecaller]] or [[Battar\|Battar's]] [[Honorblade\|Honorblade]], an Elsegate from Dai-Gonarthis was the only way to get more forces to the Shattered Plains in time. Odium then instructed El to travel to the [[Horneater Peaks\|Horneater Peaks]], where Dai-Gonarthis would be able to Connect [[Cultivation's Perpendicularity\|Cultivation's Perpendicularity]] to the [[Well of Control\|Well of Control]]. El then led an army of hundreds of [[Regal\|Regals]] through the Elsegate to join the attack on [[Narak\|Narak]].
+## Curiosidades
 
-## Trivia
-The name Dai-Gonarthis is most likely derived from , an ancient Canaanite deity later reimagined as a Lovecraftian sea god.
+- El nombre Dai-Gonarthis probablemente deriva de Dagón, una antigua deidad cananea más tarde reimaginada como un dios marino Lovecraftiano.[9][10]
 
-
-https://coppermind.net/wiki/Dai-Gonarthis
+## Notas del traductor

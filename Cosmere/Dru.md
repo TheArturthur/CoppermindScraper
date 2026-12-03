@@ -1,16 +1,17 @@
-|**Dru**|
+---
+url: "https://es.coppermind.net/wiki/Dru"
+---
+|**Dru **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Drehy\|Drehy]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Familia **||
+|**Cónyuge **|[[Drehy]][1]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Dru** is a slender [[Alethi\|Alethi]] man on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-Dru worked in the district quartermaster's office. After the discovery of [[Urithiru\|Urithiru]], Dru relocated there along with most of the other Alethi from the warcamps on the [[Shattered Plains\|Shattered Plains]]. At some point he began seeing [[Drehy\|Drehy]], one of the men of [[Bridge Four\|Bridge Four]].
-After the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Dru boiled bandages for the wounded. As [[Kaladin\|Kaladin]] had returned from [[Kholinar\|Kholinar]] without Drehy, Dru believed that he had been killed and his eyes were reddened with grief. [[Lopen\|Lopen]] saw him working and patted him on his shoulder in an attempt to comfort him. He was presumably reunited with Drehy after Kaladin helped recover him, [[Gavinor\|Gavinor]], and the others from the [[Frostlands\|Frostlands]]. He married Drehy, presumably sometime during 1175.
+**Dru** es un hombre [[Alezi\|alezi]] esbelto en [[Roshar]] durante la [[Era de la Soledad]].[2]
 
+Dru trabajaba en la oficina de intendencia del distrito.[3] Tras el descubrimiento de [[Urithiru]], Dru se trasladó allí junto con la mayoría de los otros alezi de los campamentos de guerra de las [[Llanuras Quebradas]]. En algún momento, comenzó a salir con [[Drehy]], uno de los hombres del [[Puente Cuatro]].
 
-
-https://coppermind.net/wiki/Dru
+Tras la [[Batalla de la Explanada Thayleña]], Dru hirvió vendas para los heridos.[2] Como Kaladin había regresado de Kholinar sin Drehy, Dru creía que lo habían matado y sus ojos estaban enrojecidos por su dolor. [[Lopen]] lo vio trabajando y le dio un golpecito en el hombro en un intento de consolarlo. Probablemente se reunió con Drehy después de que Kaladin ayudase a recuperarlo a él, a [[Gavinor]] y al resto en las [[Tierras Heladas]].[4] Es de suponer que se casó con Drehy en algún momento de 1175.[1]

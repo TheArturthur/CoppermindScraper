@@ -1,21 +1,24 @@
-|**Vono**|
+---
+url: "https://es.coppermind.net/wiki/Vono"
+---
+|**Vono **||
 |-|-|
-|**Profession**|Guardsman|
-|**Nationality**|[[Azish\|Azish]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Guardsman|
+|**Nacionalidad **|[[De Azir\|de Azir]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Vono** is an [[Azish\|Azish]] guardsman on [[Roshar\|Roshar]] that serves [[Prime Aqasix\|Prime Aqasix]] [[Yanagawn\|Yanagawn]] the First.
+**Vono** es un guardia real [[Azishiano\|azishiano]] en [[Roshar]] al servicio del [[Aqasix Supremo]] [[Yanagawn]] el Primero.[1]
 
-## Appearance and Personality
-Vono has light brown skin. He seems to use proper etiquette when given an audience with the Prime Aqasix, although he uses informal language.
+## Apariencia y Personalidad
 
-## History
-Vono was likely a high-ranking guardsman, as he served on a ship that carried Yanagawn, [[Noura\|Noura]], [[Unoqua\|Unoqua]], [[Dalksi\|Dalksi]], and other Azish dignitaries.
-After the Azish delegation decided to leave [[Thaylen City\|Thaylen City]] prior to the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Vono was assigned to guard [[Lift\|Lift]] in her cabin on Yanagawn's ship so that she would not attempt to join the battle. However, Lift escaped by kicking Vono in the groin, incapacitating him. She was able to hide Vono under the bunk in her cabin (presumably using the [[/wiki/Surgebinding#Abrasion]]) just before the ship left port.
-Vono did not recover until the ship was underway, and he reported Lift's escape to Yanagawn and Noura. Yanagawn was angry, but managed to avoid shaming Vono. Vono's report caused Yanagawn to consider returning to Thaylenah, but moments later he received a message stating that the [[Sadeas princedom\|Sadeas]] troops led by [[Meridas Amaram\|Meridas Amaram]] had switched sides and were attacking the city.
+Vono tiene la piel marrón clara. Parece usar la etiqueta adecuada cuando se le da una audiencia con el Aqasix Supremo, aunque usa lenguaje informal.[1]
 
+## Historia
 
+Vono probablemente era un guardia real de alto cargo, ya que sirvió en el barco que llevaba a Yanagawn, [[Noura]], [[Unoqua]], [[Dalksi]] y otros dignatarios azishianos.[1]
 
-https://coppermind.net/wiki/Vono
+Después de que la delegación de Azish decidiera irse de [[Ciudad Thaylen]] antes de la [[Batalla de la Explanada Thayleña]], a Vono se le asignó vigilar a [[Lift]] en su cabina en el barco de Yanagawn para que no pudiera intentar unirse a la batalla. Sin embargo, Lift se escapa dandole una patada en la ingle, incapacitandolo. Lift escondió a Vono bajo su litera en la cabina (probablemente usando [[Potenciación\|la potencia de Abrasión]] justo antes de que el barco surcara del puerto.[1]
+
+Vono no se recuperó hasta que el barco estaba ya de camino, y comunicó el escape de Lift a Yanagawn y Noura. Yanagawn se enfadó, pero se esforzó por no culpar a Vono. El informe de Vono causó que Yanagawn considerara volver a Thaylenah, pero momentos después recibió un mensaje diciendo que las tropas de [[Principado Sadeas\|Sadeas]] lideradas por [[Meridas Amaram]] habían cambiado de bando y estaban atacando la ciudad.[1]

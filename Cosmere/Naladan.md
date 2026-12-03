@@ -1,13 +1,12 @@
-|**Naladan**|
+---
+url: "https://es.coppermind.net/wiki/Naladan"
+---
+|**Naladan **||
 |-|-|
-|**Profession**|Naturalist|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Naturalista|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Naladan** was a naturalist on [[Roshar\|Roshar]].
-She spent most of her life chasing [[Santhid\|santhidyn]], but failed to get a good look at any them.
+**Naladan** era una naturalista en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Naladan
+Pasó la mayor parte de su vida persiguiendo [[Santhid\|santhidyn]], pero no consiguió ver bien a ninguno.[1]

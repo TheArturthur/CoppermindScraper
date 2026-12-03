@@ -1,16 +1,15 @@
-|**Tai**|
+---
+url: "https://es.coppermind.net/wiki/Tai"
+---
+|**Tai **||
 |-|-|
-|**Died**|c. Nanaches 1174|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|c. Nanaches 1174[1]|
+|**Residencia **|[[Kholinar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Tai** is one of [[Grund\|Grund's]] friends in [[Kholinar\|Kholinar]] on [[Roshar\|Roshar]].
+**Tai** es uno de los amigos de [[Grund]] en [[Kholinar]] en [[Roshar]].[1]
 
-## History
-Tai lived on the streets as a beggar during the [[Siege of Kholinar\|Siege of Kholinar]]. They were one of the people that [[Shallan\|Shallan]] (as Veil) believed that she was helping by distributing food. However, Shallan was not aware that her actions had attracted the attention of a brutal gang known as the [[Grips\|Grips]]. The Grips would force Tai, Grund, and their friends to wait for Shallan's deliveries, then beat them and take all of the food for themselves. The Grips killed multiple people when they were disappointed by Shallan's deliveries or when they suspected someone of hiding food. Shallan was oblivious to the situation until she saw the Grips kill Grund; as he was dying, he told her that Tai and his other friends were already dead and that they all hated her.
+## Historia
 
-
-
-https://coppermind.net/wiki/Tai
+Tai vivió en las calles como mendigo durante el [[Asedio a Kholinar\|asedio a Kholinar]]. Eran una de las personas a las que [[Shallan]] (como Velo) creía estar ayudando al distribuir alimentos. Sin embargo, Shallan no sabía que sus acciones habían atraído la atención de una brutal banda conocida como los [[Agarrones]]. Estos obligarían a Tai, Grund y sus amigos a esperar las entregas de Shallan, luego los golpearían y se llevarían toda la comida para ellos. Los Agarrones mataron a varias personas cuando se sintieron decepcionados por las entregas de Shallan o cuando sospecharon que alguien ocultaba comida. Shallan era ajena a la situación hasta que vio cómo los Agarrones mataban a Grund; mientras éste agonizaba, le dijo que Tai y sus otros amigos ya estaban muertos y que todos la odiaban.[1]

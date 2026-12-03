@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Downloaded wiki assets are stored byte-for-byte (some SVGs use CRLF)
+Cosmere/attachments/** -text

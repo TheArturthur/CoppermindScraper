@@ -1,14 +1,14 @@
-|**Mintez**|
+---
+url: "https://es.coppermind.net/wiki/Mintez"
+---
+|**Mintez **||
 |-|-|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Mintez** is an [[Alethi\|Alethi]] highlord on the [[Shattered Plains\|Shattered Plains]].
-Mintez works as Aladar's bodyguard and often wears Highprince [[Aladar\|Aladar's]] [[Shardplate\|Shardplate]], as Aladar himself was better as a general not a warrior. Mintez accompanied Aladar's forces on Dalinar's expedition to the center of the Shattered Plains. He was present for the [[Battle of Narak\|Battle of Narak]], although he did not wear Aladar's Shardplate in that fight. Mintez survived that battle and was teleported to [[Urithiru\|Urithiru]] along with the other soldiers when [[Shallan Davar\|Shallan Davar]] engaged the Oathgate. He continued serving as Aladar's bodyguard there, including accompanying the highprince to a meeting on the fortification of [[Vedenar\|Vedenar]] in Urithiru's Gallery of Maps wearing the full Plate.
+**Mintez** es un alto señor [[Alezi\|alezi]] en las [[Llanuras Quebradas]].
 
-
-
-https://coppermind.net/wiki/Mintez
+Mintez trabaja como guardaespaldas de Aladar[1] y a menudo lleva la [[Armadura esquirlada\|armadura esquirlada]] del alto príncipe [[Aladar]],[2] ya que el propio Aladar era mejor como general que como guerrero.[1] Mintez acompañó a las fuerzas de Aladar en la expedición de Dalinar al centro de las Llanuras Quebradas.[2] Estuvo presente en la [[Batalla de Narak\|batalla de Narak]], aunque no llevó la armadura esquirlada de Aladar en ese combate. Mintez sobrevivió a esa batalla y fue teletransportado a [[Urithiru]] junto con los demás soldados cuando [[Shallan Davar]] activó la Puerta Jurada. Allí continuó sirviendo como guardaespaldas de Aladar, e incluso acompañó al alto príncipe a una reunión sobre la fortificación de [[Vedenar]] en la Galería de Mapas de Urithiru vistiendo la armadura completa.[1]

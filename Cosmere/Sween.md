@@ -1,11 +1,10 @@
-|**Sween**|
+---
+url: "https://es.coppermind.net/wiki/Sween"
+---
+|**Sween **||
 |-|-|
-|**Nation**|[[Babatharnam\|Babatharnam]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Babazarnam]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Sween** is a town in southeastern [[Babatharnam\|Babatharnam]] on [[Roshar\|Roshar]], just north of the mountains that separate [[Azir\|Azir]] and [[Sela Tales\|Selay]] lands. Sween is located near the river that forms the border of Babatharnam and [[Yulay\|Yulay]], which flows into the [[Purelake\|Purelake]].
-
-
-
-https://coppermind.net/wiki/Sween
+**Sween** es una ciudad en el sureste de [[Babazarnam]] en [[Roshar]], justo al norte de las montañas que separan las tierras de [[Azir]] y [[Sela Tales]]. Sween se encuentra cerca del río que forma la frontera de Babazarnam y [[Yulay]], que desemboca en el [[Lagopuro]].[1]

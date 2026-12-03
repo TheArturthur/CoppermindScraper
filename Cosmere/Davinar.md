@@ -1,14 +1,14 @@
-|**Davinar**|
+---
+url: "https://es.coppermind.net/wiki/Davinar"
+---
+|**Davinar **||
 |-|-|
-||
-|**Princedom**|[[Thanadal princedom\|Thanadal princedom]]|
-|**Nation**|[[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Davinar_locator.png]]||
+|**Principado **|[[Principado Thanadal]]🐱︎|
+|**Nación **|[[Alezkar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Davinar** is a town in [[Thanadal princedom\|Thanadal princedom]] in central [[Alethkar\|Alethkar]] during the [[Era of Solitude\|Era of Solitude]].
-It is located at the western edge of the [[Sea of Spears\|Sea of Spears]].
+**Davinar** es una ciudad en el [[Principado Thanadal\|principado Thanadal]], en el centro de [[Alezkar]] durante la [[Era de la Soledad]].[1]
 
-
-
-https://coppermind.net/wiki/Davinar
+Se encuentra en el borde occidental del [[Mar de las Lanzas\|mar de las Lanzas]].[1]

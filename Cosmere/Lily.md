@@ -1,12 +1,11 @@
-|**Lily**|
+---
+url: "https://es.coppermind.net/wiki/Lily"
+---
+|**Lily **||
 |-|-|
-||
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|![[attachments/200px-Codenames_by_barlydoodles.png]]||
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Lily** is a small terrier who is [[Kaise\|Kaise's]] pet while she is stationed on [[Scadrial\|Scadrial]].
-
-
-
-https://coppermind.net/wiki/Lily
+**Lily** es un pequeño perro terrier y mascota de [[Kaise]] mientras está viviendo en [[Scadrial]].[1]

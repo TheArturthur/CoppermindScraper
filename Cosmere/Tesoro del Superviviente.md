@@ -1,40 +1,39 @@
-**Este artículo está en proceso de traducción. Por favor, sigan circulando.**
-
-
-|**Tesoro del Superviviente**|
+---
+url: "https://es.coppermind.net/wiki/Tesoro_del_Superviviente"
+---
+|**Tesoro del Superviviente **||
 |-|-|
-|**Mundo de origen**|[[Scadrial\|Scadrial]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Caja fuerte, clavos [[Hemalúrgico\|hemalúrgicos]]|
+|**Creadores **|[[Kelsier]] (según la leyenda), se desconoce quién o quiénes fueron los verdaderos creadores|
+|**Propietarios **|[[Jak]] y [[Elizandra]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*La historia inventada del mismo Superviviente, según la que sangraba por su herida de lanza y se detuvo allí a beber, tenía sentido.*”
-\-Jak sobre el tesoro del Superviviente[1]
+>“*Clavos nuevos. Muchos. Con ellos, la tribu podrá crecer. Estaban perdiendo las guerras contra sus vecinos, porque mi tribu siempre ha sido la más pequeña de la zona. Con esto, podrán incrementar su número en docenas de nuevos miembros. Es un auténtico tesoro para ellos. *”
+>\- Elizandra, sobre cómo los koloss verían el tesoro[1]
 
+El **Tesoro del Superviviente** es un alijo de clavos de [[Hierro\|hierro]] situado en los [[Pozos de Eltania]], en [[Scadrial]].[1]
 
-El **tesoro del Superviviente** es un escondite del que se habla en las historias de [[Scadrial\|Scadrial]].
-Según la leyenda, el tesoro se encuentra donde el [[Superviviente\|Superviviente]] se detuvo a beber después de que el [[Lord Legislador\|lord Legislador]] lo apuñalara con una lanza. Se dice que está «opuesto al cielo, elevado solo por la misma vida». El último deseo de [[Mikaff\|Mikaff]] fue encontrar este tesoro.
-Durante sus aventuras en [[Los %C3%81ridos\|los Áridos]], el alomante [[Jak\|Jak]] encontró y recuperó una caja situada a 30 metros de profundidad en las aguas de los [[Pozos de Eltania\|Pozos de Eltania]] que coincidía con las historias sobre el tesoro del Superviviente. Según su relato, la caja tenía un pestillo que liberaba lo que parecía ser una cámara de aire, en la que sopló el aire de sus pulmones para elevar el tesoro a la superficie. Este relato es probablemente exagerado y algunos de los detalles han sido rebatidos por su editor [[Handerwym\|Handerwym]]. La caja recuperada por Jak era de [[Aluminio\|aluminio]] puro y contenía varios clavos [[Hemal%C3%BArgico\|hemalúrgicos]] adecuados para fabricar [[Koloss\|koloss]].
+## Leyenda
 
-## Notas
+Se dice que el tesoro fue escondido por el Superviviente ([[Kelsier]]) cuando se detuvo a beber algo tras ser apuñalado por el [[Lord Legislador\|lord Legislador]]. El tesoro está «escondido opuesto al cielo» y solo la vida misma puede sacarlo a la luz. Las leyendas también afirman que la ubicación está marcada por el símbolo de una punta de lanza y un grupo de huellas ensangrentadas dejadas por el Superviviente herido.[1] Incluso [[Alomante Jak\|alomante Jak]] admite que estas historias deben de ser en parte inventadas.[1]
+Según la leyenda, el tesoro se encuentra donde el [[Superviviente]] se detuvo a beber después de que el [[Lord Legislador\|lord Legislador]] lo apuñalara con una lanza. Se dice que está «opuesto al cielo, elevado solo por la misma vida». El último deseo de [[Mikaff]] fue encontrar este tesoro.[1]
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[Nacidos de la bruma Era 2\|Nacidos de la bruma Era 2]]**|
-|-|-|
-|**Personajes**|[[Waxillium Ladrian\|Waxillium Ladrian]] · [[Wayne\|Wayne]] · [[Marasi Colms\|Marasi Colms]] · [[Steris Harms\|Steris Harms]] · [[MeLaan\|MeLaan]] · [[Miles Dagouter\|Miles Dagouter]] · [[Ranette\|Ranette]] · [[Edwarn Ladrian\|Edwarn Ladrian]] · [[Paalm\|Sangradora]] · [[Claude Aradel\|Claude Aradel]] · [[Telsin Ladrian\|Telsin Ladrian]]|
-|**Lugares**|[[Elendel\|Elendel]] · [[Cuenca de Elendel\|Cuenca de Elendel]] · [[Los %C3%81ridos\|Los Áridos]] · [[Nueva Seran\|Nueva Seran]] · [[Bilming\|Bilming]] · [[Consorcio Malwish\|Consorcio Malwish]]|
-|**Cultura**|[[Iglesia del Superviviente\|Supervivencialismo]] · [[El Camino\|El Camino]] · [[Lasquismo\|Lasquismo]] · [[Trell (trellismo)\|Trellismo]]|
-|**Organizaciones**|[[El Grupo\|El Grupo]] · [[Desvanecedores\|Desvanecedores]] · [[Sangre Espectral\|Sangre Espectral]]|
-|**Periódicos**|[[El Diario de Elendel\|El Diario de Elendel]] · [[El Archivo Local\|El Archivo Local]] · [[El Nuevo Ascendiente\|El Nuevo Ascendiente]]|
-|**Otros**|[[Alto Imperial\|Alto Imperial]] · [[Acuerdo Alom%C3%A1ntico del 94\|El Acuerdo Alomántico del 94]]|
+## Historia
 
-|**[[Nacidos de la bruma (saga)\|Nacidos de la bruma]] ([[Scadrial\|Scadrial]])**|
-|-|-|
-|**Libros [[/wiki/Nacidos de la bruma#Era 1]]**|[[El Imperio Final (libro)\| El Imperio Final]] · [[El Pozo de la Ascensi%C3%B3n (libro)\| El Pozo de la Ascensión]] · [[El H%C3%A9roe de las Eras\|El Héroe de las Eras]] |
-|**Libros [[/wiki/Nacidos de la bruma#Era 2]]**|[[Aleaci%C3%B3n de ley\|Aleación de ley]] · [[Sombras de identidad\|Sombras de identidad]] · [[Brazales de Duelo (libro)\| Brazales de Duelo]] · [[El metal perdido\|El metal perdido]]  |
-|**[[Esquirla\|Esquirlas]]**|[[Conservaci%C3%B3n\|Conservación]] · [[Ruina\|Ruina]] · [[Armon%C3%ADa\|Armonía]]|
-|**Historia**|[[Scadrial cl%C3%A1sico\|Scadrial clásico]] · [[El Imperio Final (in-world)\| El Imperio Final]] · [[Catacendro\|Catacendro]] · [[Elendel\|Elendel]] · [[Scadriano del sur\|Scadriano del sur]]|
-|**Magia**|[[Artes met%C3%A1licas\|Artes metálicas]] ([[Alomancia\|Alomancia]], [[Feruquimia\|Feruquimia]], [[Hemalurgia\|Hemalurgia]]) · [[Nacido del metal\|Nacido del metal]] · [[/wiki/Alomancia#Nacido de la bruma]] · [[Brumoso\|Brumoso]] · [[Sabio\|Sabio]] · [[Ferrin\|Ferrin]] · [[Nacidoble\|Nacidoble]] · [[Composici%C3%B3n\|Composición]] · [[Atium\|Atium]] · [[Lerasium\|Lerasium]] · [[Armonium\|Armonium]] · [[Trellium\|Trellium]]|
-|**Multimedia**|[[Mistborn Adventure Game\|Mistborn Adventure Game‎‎]] · Mistborn: Birthright · [[Pel%C3%ADcula de Nacidos de la bruma\|Película de Nacidos de la bruma]] · Mistborn: House War|
+Durante sus aventuras en [[Los Áridos\|los Áridos]], Jak buscó el tesoro durante muchos meses, consciente de que su descubrimiento era el último deseo de su amigo [[Mikaff]]. Tras ser capturado por los [[Koloss\|koloss]], ahuyentó a su jefe, mató a su campeón y se convirtió brevemente en su «rey».[2][1] Sin embargo, los koloss no querían a un humano como líder. Al cabo de unos días, lo encerraron en una pequeña cueva natural sin salida aparente. Consiguió escapar saltando a un río cercano, pero lo recapturaron rápidamente. Luego lo llevaron a un pequeño manantial natural oculto en un oasis que no aparecía en ningún mapa. La zona era un lugar sagrado para los koloss, y allí se encontraban varios ancianos respetados. El oasis albergaba un estanque extremadamente profundo con paredes de piedra, con forma de punta de flecha. Jak también se dio cuenta de que el agua que goteaba sobre las rocas cercanas se asemejaba a huellas de sangre. Todas las señales coincidían con las leyendas que rodeaban los Pozos de Eltania.[1]
 
+En ese momento, [[Elizandra]] reveló que tenía sangre de koloss y que Jak había superado sin saberlo todas las pruebas que los estos le habían planteado. Pretendían usar la [[Hemalurgia\|hemalurgia]] para transformar tanto a Jak como a Elizandra en koloss completos. Jak afirmó de repente que ya era un koloss y que lo demostraría recuperando el Tesoro del Superviviente. Utilizando [[Estaño\|estaño]] que Elizandra le pasó a través de un beso, recuperó una caja fuerte situada a más de 33 metros de profundidad en las aguas del lago. Según su relato, la caja tenía un pestillo que liberaba lo que parecía ser una vejiga, en la que sopló aire de sus pulmones, elevando el tesoro a la superficie («elevado solo por la misma vida», según las leyendas). La caja se abrió con una llave que Jak había encontrado en la mina de Vorágine, y contenía suficientes clavos de hierro para crear docenas de koloss. Los koloss estaban tan emocionados por este descubrimiento que Jak y Elizandra pudieron escapar con la caja vacía, dándose cuenta pronto de que valía una pequeña fortuna, ya que estaba hecha de [[Aluminio\|aluminio]] puro.[1]
 
+## Autenticidad
 
-https://es.coppermind.net/wiki/Tesoro_del_Superviviente
+Dado que Kelsier murió siglos antes del descubrimiento de Jak, la procedencia real del tesoro no está clara. Se desconoce quién lo colocó allí o cómo comenzaron las leyendas que rodean al Superviviente. La historia de su descubrimiento también se ve oscurecida por el estilo de escritura fantasioso de Jak. Sin embargo, [[Handerwym]] confirma la mayoría de los puntos destacados de la narración de Jak, incluyendo sus interacciones con los koloss, la ubicación y la forma del estanque, y la recuperación y naturaleza del «tesoro». El hecho de que los koloss veneraran la zona y la mantuvieran en secreto también da credibilidad a que las leyendas tengan su origen en hechos reales.[1]
+
+## Especulaciones
+
+> [!info] Esta página o sección usa información basada en teorías y especulaciones
+Se recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
+
+Es probable que quienquiera que creara la caja utilizara aluminio para ocultar los clavos a aquellos que, de otro modo, podrían detectarlos, como algunos alomantes y [[Ruina]].
+
+La atribución del tesoro a Kelsier es razonable, aunque no está confirmada. Es uno de los pocos individuos en la historia de Scadrial que podría haber tenido acceso a un gran número de clavos hemalúrgicos, además de la motivación y los recursos (incluida una gran cantidad de aluminio) para mantenerlas ocultas. Se sabe que influyó en los acontecimientos de Scadrial como una [[Sombra cognitiva\|sombra cognitiva]] tras su muerte.[3] Es consciente de que los koloss tienen valor en la batalla,[4] y también sabe cómo se fabrican.[5] Tiene un clavo hemalúrgico clavado en su propio ojo y fue capaz de regresar a Scadrial en el [[Reino Físico]].[6] Aunque es poco probable que Kelsier colocara la caja en el lago inmediatamente después de su lucha con el lord Legislador, es posible que la colocara allí en algún otro momento.

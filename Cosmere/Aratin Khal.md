@@ -1,39 +1,38 @@
-|**Aratin Khal**|
+---
+url: "https://es.coppermind.net/wiki/Aratin_Khal"
+aliases:
+  - "Aratin"
+---
+|**Aratin Khal **||
 |-|-|
-|**Family**|
-|**Parents**|[[General Khal\|General Khal]], [[Teshav\|Teshav]]|
-|**Siblings**|[[Halam\|Halam]], [[Meleran\|Meleran]]|
-|**Relatives**|[[Idani\|Idani]] |
-|**Profession**|Soldier|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Ethnicity**|[[Alethi\|Alethi]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Familia **||
+|**Padres **|[[General Khal]], [[Teshav]]|
+|**Hermanos **|[[Halam]], [[Meleran]]|
+|**Parientes **|[[Idani]] (primo)|
+|**Oficio **|Soldado|
+|**Residencia **|[[Urithiru]]|
+|**Etnia **|[[De Alezkar\|de Alezkar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Aratin Khal** is an [[Alethi\|Alethi]] soldier on [[Roshar\|Roshar]]. He is the second son of [[General Khal\|General Khal]] and [[Teshav\|Teshav]] and an accomplished [[Vehah\|vehah]] wrestler.
+**Aratin Khal** es un soldado [[Alezi\|alezi]] de [[Roshar]]. Es el segundo hijo del [[General Khal\|general Khal]] y [[Teshav]] y un consumado luchador de [[Vehah]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Aratin es ojos claros y tiene treinta y tantos años.[2] Tiene un físico muy musculoso, con una cabeza que parece demasiado pequeña para su cuerpo. Aratin tiene un espacio considerable entre sus dientes que es visible cuando sonríe. Cuando lucha, Aratin lo hace sin camisa y con los leotardos vehah tradiconales y, seguramente, utiliza un [[Takama\|takama]] después de las peleas.[1]
 
+Al haberse criado en una familia alezi prominente, Aratin es capaz de hablar formalmente y de forma educada con otros ojos claros de alto [[Dahn\|dahn]]. Sin embargo, puede ser informal cuando se le permite. Su padre le enseñó a respetar pero no a temer a sus superiores, y está dispuesto a luchar contra [[Dalinar Kholin]] sin preocuparse de hacerle daño.[1]
 
-## Appearance and Personality
-Aratin is lighteyed, and is at least in his mid-thirties. He has a very muscular physique, with a head that appears almost too small for his body. Aratin has a noticeable gap in his teeth that is visible when he smiles. While wrestling, Aratin goes shirtless with traditional vehah leggings, and presumably wears a [[Takama\|takama]] after his bouts.
-Having been raised in a prominent Alethi family, Aratin is capable of polite, formal speech with other lighteyes of a high [[Dahn\|dahn]]. He can be informal when given permission, however. His father taught him to respect but not fear his superiors, and he is willing to wrestle [[Dalinar Kholin\|Dalinar Kholin]] without worrying about hurting him.
+## Atributos y habilidades
 
-## Attributes and Abilities
-The Khal family is a linchpin of the Kholin army: Aratin's father is a general, his mother is a prominent scribe and politician that participates in military strategy, and his brothers are both captains. Aratin's rank is unclear, but he is well known to Dalinar.
-Aratin is extremely strong and an accomplished traditional vehah wrestler, often winning difficult bouts. In late 1173, he went on a winning streak, remaining undefeated for at least several months into the next year.
+La familia Khal es una pieza importante en el ejército Kholin. El padre de Aratin es un general, su madre es una destacada escriba y política que participa en la estrategia militar, y sus hermanos son ambos capitanes. El rango de Aratin no está claro, pero Dalinar lo conoce bien.[1]
 
-## History
-Aratin is the second son of General Khal and Teshav, after [[Halam\|Halam]] but before [[Meleran\|Meleran]]. General Khal played a large role in raising Aratin, teaching him how to treat his superiors. Aratin presumably lived on the [[Shattered Plains\|Shattered Plains]] during the [[War of Reckoning\|War of Reckoning]] and traveled to Urithiru through the [[Narak\|Narak]] [[Oathgate\|Oathgate]] during or after the [[Battle of Narak\|Battle of Narak]]. He often wrestled in a large training room near the quarters of the Kholin soldiers in the tower.
-In early 1174, Aratin was challenged to a wrestling match by Dalinar Kholin, who had become restless waiting for a dueling partner. Aratin warned Dalinar that he had not lost a match in months, but happily agreed to the contest. Aratin managed to trip Dalinar over his hip and tried to put him in a chokehold on the ground. Dalinar managed to wriggle free of the chokehold, but Aratin grabbed him under the arms and pressed his face to the mat, pinning Dalinar. Dalinar tried to break free of Aratin's grip by arching his back and twisting, putting pressure on Aratin's shoulders as he held Dalinar down. Aratin seemed to start slipping, but the match was interrupted by [[Navani\|Navani]]. Dalinar raised a fist and bowed to Aratin, congratulating him on his victory; Aratin told him that it had been an honor. Once the duel was over, Aratin's friends came over to congratulate him on his victory, and he winced and held his shoulder when one slapped him on the back. Dalinar realized that Aratin had held the advantage and he should have given up sooner to avoid any injuries.
+Aratin es extremadamente fuerte y un consumado luchador en el combate vehah tradicional, y a menudo gana combates difíciles. A finales de 1173,  tuvo una racha ganadora y permaneció invicto durante al menos varios meses del año siguiente.[1]
 
+## Historia
 
+Aratin es el segundo hijo del general Khal y Teshav, después de [[Halam]] pero antes que [[Meleran]].[1] El general Khal estuvo muy implicado en la crianza de Aratin, enseñándole cómo tratar a sus superiores. Probablemente, Aratin vivió en las [[Llanuras Quebradas]] durante la [[Guerra de la Venganza]] y viajó a Urithiru a través de la [[Puerta Jurada]] de [[Narak]] durante o tras la [[Batalla de Narak\|batalla de Narak]]. A menudo luchaba en una sala de entrenamiento cerca de la residencia de los soldados Kholin en la torre.[1]
 
-https://coppermind.net/wiki/Aratin_Khal
+A principios de 1174, Dalinar Kholin desafió a Aratin a una pelea, ya que se había puesto impaciente esperando un compañero de duelo. Aratin avisó a Dalinar que no había perdido una pelea en meses, pero aceptó encantado el desafío. Aratin logró doblegar a Dalinar y lo hizo rodar sobre su cadera, e intentó hacerle una presa asfixiante. Dalinar consiguió liberarse del intento de asfixia, pero Aratin lo agarró por debajo de los brazos desde atrás y lo retuvo con la cara contra la esterilla, inmovilizando a Dalinar. El alto príncipe intentó liberarse de Aratin arqueando la espalda y retorciéndose, ejerciendo presión sobre los hombros de Aratin mientras éste sujetaba a Dalinar. Cuando parecía que las fuerzas de Aratin empezaban a ceder, la pelea fue interrumpida por [[Navani]]. Dalinar alzó el puño e inclinó la cabeza hacia Aratin, felicitándolo por su victoria, a lo que Aratin respondió que había sido un honor. Una vez terminada la pelea, los amigos de Aratin se acercaron a felicitarlo por la victoria, y él hizo una mueca y se agarró el hombro cuando uno de ellos le dio una palmada en la espalda. Dalinar se dio cuenta en ese momento que Aratin había tenido la ventaja y debería haberse rendido antes para evitar lesiones.[1]

@@ -1,13 +1,11 @@
-|**Olin Tober**|
+---
+url: "https://es.coppermind.net/wiki/Olin_Tober"
+---
+|**Olin Tober **||
 |-|-|
-|**Profession**|Professor|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Oficio **|Profesor|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Olin Tober** is a professor at [[Elendel University\|Elendel University]] on [[Scadrial\|Scadrial]]. He is knowledgable about modern and ancient dog breeds, and wrote multiple letters to  and [[The Two Seasons\|The Two Seasons]] broadsheet about the inaccuracy in the depiction of the Ascendant Warrior’s wolfdog [[Kandra\|kandra]], stating it was historically inaccurate to make it a wolfhound instead of a wolf dog, since wolfhounds did not exist pre-Catacendre. He released a "Tober's accurate Soonie Pup", which sold for a fivespin with a trade-in of the other kind of Soonie pup, and sponsored [[Nicki Savage\|Nicki Savage's]] broadsheet column with it. His version included a patented zippered pocket, presumably inspired by the ability of kandra to store items within their bodies.
-
-
-
-https://coppermind.net/wiki/Olin_Tober
+**Olin Tober** es un profesor de la [[Universidad de Elendel]] en [[Scadrial]]. Es un gran conocedor de las razas caninas modernas y antiguas, y escribió varias cartas a Industrias Soonie y al periódico *[[Las Dos Estaciones]]* sobre la inexactitud de la representación del perro lobo [[Kandra\|kandra]] de la Guerrera Ascendente, afirmando que era históricamente inexacto convertirlo en un sabueso en lugar de un perro lobo, ya que los sabuesos no existían antes de Catacendro. Puso a la venta un «Cachorrito Soonie veraz de Tober», que se vendía por un quintejo canjeando el otro tipo de cachorro Soonie, y patrocinó con él la columna de [[Nicki Savage]] en un periódico de gran tirada. Su versión incluía un bolsillo con cremallera patentado, presumiblemente inspirado en la capacidad de los kandra para guardar objetos dentro de sus cuerpos.[1]

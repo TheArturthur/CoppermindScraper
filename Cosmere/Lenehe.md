@@ -1,13 +1,12 @@
-|**Lenehe**|
+---
+url: "https://es.coppermind.net/wiki/Lenehe"
+---
+|**Lenehe **||
 |-|-|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Lenehe** is a poet on [[Sel\|Sel]]. The name, derived from the [[/wiki/Aon#Ehe]], had been one they chose upon reaching maturity as an artist, and to distance themselves from their older works.
-Lenehe said that Aon Ehe was "The most inspiring of all Aons, a symbol for those with a creative heart and an unhindered mind."
+**Lenehe** es un poeta de [[Sel]]. El nombre, derivado del [[Aon\|aon Ehe]], había sido el que eligió al alcanzar la madurez como artista, y para distanciarse de sus obras más antiguas.[1]
 
-
-
-https://coppermind.net/wiki/Lenehe
+Lenehe dijo que el aon Ehe era "El más inspirador de todos los aones, un símbolo para aquellos con un corazón creativo y una mente sin obstáculos."[1]

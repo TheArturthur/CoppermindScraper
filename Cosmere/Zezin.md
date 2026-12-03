@@ -1,19 +1,20 @@
-|**Zezin**|
+---
+url: "https://es.coppermind.net/wiki/Zezin"
+---
+|**Zezin **||
 |-|-|
-|**Species**|[[Figment\|Figment]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Starsight\|Starsight]]*|
+|**Especie **|[[Quimera]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Estelar]]*|
 
->“*We will stop this from going further, Cuna. We’ll resist Winzik. Clean up his mess.*”
-\-Zezin to Cuna[1]
+>“*Eh... Evitaremos que esto vaya a más, Cuna. Nos resistiremos a Winzik. Arreglaremos este sinsentido. *”
+>\- Zezin a Cuna[1]
 
+**Zezin** es una [[Quimera\|quimera]] que sirve a le ministre [[Cuna]] en la [[Supremacía]].[1]
 
-**Zezin** is a [[Figment\|figment]] who serves Minister [[Cuna\|Cuna]] in the [[Superiority\|Superiority]].
-Zezin uses a variety of scents to portray their emotions, including wet soil to indicate anger and rotting fruit for sorrow and anguish.
-Zezin did not initially believe Cuna when they suggested that [[Winzik\|Winzik]] would attempt to summon a [[Delver\|delver]], and were shocked and angry when [[Starsight (station)\|Starsight]] was attacked by one of the beings. Despite the situation at hand, Zezin did not believe that Winzik intended for the delver to assault the space station, or that he was using it to destroy the Superiority government for his own gain. Cuna urged Zezin to escape Starsight without them as they would be unable to keep up with the figment. Before departing, Zezin promised Cuna that they would continue to resist Winzik and try to rectify the situation.
-Some time after escaping the Superiority, Cuna mentioned having allies among the figments that they had been unable to contact, possibly referring to Zezin.
+Zezin utiliza diversos olores para representar sus emociones, como la tierra húmeda para indicar la ira y la fruta podrida para la pena y la angustia.[1]
 
+En un principio, Zezin no creyó a Cuna cuando sugirió que [[Winzik]] intentaría invocar a un [[Zapador\|zapador]], y se sintió conmocionado y furioso cuando [[Visión Estelar]] fue atacada por uno de los seres. A pesar de la situación, Zezin no creía que Winzik pretendiera que el zapador asaltara la estación espacial, ni que la utilizara para destruir el gobierno de la Supremacía en su propio beneficio. Cuna instó a Zezin a que escapara de Visión Estelar sin elle, ya que sería incapaz de seguir el ritmo de la quimera. Antes de partir, Zezin prometió a Cuna que seguirían resistiendo a Winzik e intentarían rectificar la situación.[1]
 
-
-https://coppermind.net/wiki/Zezin
+Algún tiempo después de escapar de la Supremacía, Cuna mencionó tener aliados entre las quimeras con los que no habían podido contactar,[2] posiblemente refiriéndose a Zezin.

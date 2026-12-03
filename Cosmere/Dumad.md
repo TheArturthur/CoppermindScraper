@@ -1,25 +1,29 @@
-|**Dumad**|
+---
+url: "https://es.coppermind.net/wiki/Dumad"
+---
+|**Dumad **||
 |-|-|
-||
-|**Died**|Killed by [[Wayne\|Wayne]] in 348 [[Catacendre\|PC]]|
-|**Abilities**|[[Hemalurgy\|Hemalurgist]]|
-|**Groups**|[[Set\|Set]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|![[attachments/200px-Dumad_by_Matthew_Johnson.png]]||
+|**Fallecido **|Asesinado por [[Wayne]] en 348 [[Catacendro\|PC]][1]|
+|**Capacidades **|[[Hemalurgia\|Hemalurgo]]|
+|**Grupo **|[[El Grupo]]🐱︎|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Lost Metal\|The Lost Metal]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Dumad** is a member of the [[Set\|Set]] on [[Scadrial\|Scadrial]].
+**Dumad** es un miembro del [[El Grupo\|Grupo]] en [[Scadrial]].[2]
 
-## Attributes and Abilities
-Dumad is a [[Hemalurgy\|Hemalurgist]] with at least four spikes, which grant [[Allomancy\|Allomantic]] [[Steel\|steel]] and [[Duralumin\|duralumin]]. Additionally, he possesses Allomantic [[Pewter\|pewter]], [[Chromium\|chromium]] and [[Bronze\|bronze]]. He is skilled in Allomantic steel with [[Waxillium Ladrian\|Waxillium]] suspecting that he may be a natural Coinshot.  He is capable of detecting [[Feruchemy\|Feruchemy]] which suggests he is also highly skilled with Allomantic bronze.
+## Atributos y habilidades
 
-## History
-Dumad habitually used [[Duralumin\|duralumin]]-enhanced Steelpushes, using the incredible strength added by burning duralumin to compensate for the relative newness of his powers, compared to Wax's skill acquired from a lifetime of use. Instead of metal vials traditionally used by other Allomancers, which could be affected by Coinshots and [[Lurcher\|Lurchers]], he replenished his metals after each usage of duralumin by drinking from an aluminum flask - which even Wax thought was a good idea.
-During the events prior to the Set's attempt to destroy [[Elendel\|Elendel]] with a [[Trellium\|trellium]]-[[Harmonium\|harmonium]] bomb, Dumad and his partner [[Getruda\|Getruda]] attempted several times to defeat Wax and Wayne. The final attempt was at the end of Wax and Wayne's assault on [[Bilming\|the Shaw]], protecting the rocket which the lawmen had deduced was the delivery method for the bomb. He was specifically trained by the Set in order to act as a counter to Waxillium Ladrian, but was ultimately defeated by [[Wayne\|Wayne]] after the pair decided to fight each other's doubles, rather than their own. Despite Wax's warning to stay back from Dumad due to his Leecher powers, Wayne chose to grapple with the man. Dumad attempted to capture Wayne using a pair of aluminum handcuffs, but only succeeded in clamping one of Wayne's wrists. Wayne managed to clamp the other end to Dumad's wrist. Dumad used a duralumin-enhanced Steelpush to propel both he and Wayne high into the air, but before he could drink from his aluminum flask to burn steel to slow them down, he discovered that Wayne had swiped the flask and could only watch helplessly as Wayne flung the flask away from them into the [[Mists\|mists]]. The pair slammed into the floor at great speed; Dumad was instantly killed, but Wayne's stored healing was just barely enough to allow him to get up and walk away, lamenting that they had fallen too fast for Dumad to hear his witty remarks. 
-Upon discovering that the rocket was in fact a decoy, and that the real bomb was on a [[Pewternaut\|Pewternaut]] ship already sailing towards Elendel, Wax and Wayne harvested the spikes from Dumad and Getruda's corpses. Wax was able to use the powers gained from Dumad's duralumin-giving spike to Steelpush directly from the Shaw to the sailing Pewternaut.
+Dumad es un [[Hemalurgia\|hemalurgo]] con al menos cuatro clavos, que otorgan [[Acero\|acero]] y [[Duraluminio\|duraluminio]][[Alomancia\|alománticos]].[3] Además, posee [[Peltre\|peltre]], [[Cromo\|cromo]] y [[Bronce\|bronce]] alománticos.[4] Es hábil con el acero alomántico y [[Waxillium Ladrian\|Waxillium]] sospecha que puede ser un lanzamonedas natural. Es capaz de detectar la feruquimia, lo que sugiere que también es muy hábil con el bronce alomántico.[4]
 
+## Historia
 
+Dumad usaba habitualmente empujes de acero potenciados por el [[Duraluminio\|duraluminio]], usando la increíble fuerza añadida al quemar duraluminio para compensar la relativa inexperiencia con sus poderes, comparada con la habilidad de Wax adquirida tras una vida usándola. En lugar de los frascos de metal tradicionalmente utilizados por otros alomantes, que podían verse afectados por lanzamonedas y [[Atraedor\|atraedores]], reponía sus metales después de cada uso de duraluminio al beber de una botella de aluminio, lo cual incluso Wax consideraba una buena idea.[4]
 
-https://coppermind.net/wiki/Dumad
+Durante los sucesos previos al intento del Grupo de destruir [[Elendel]] con una bomba de [[Trellium\|trellium]]-[[Armonium\|armonium]], Dumad y su socio [[Getruda]] intentaron varias veces derrotar a Wax y Wayne. El último intento fue al final del asalto de Wax y Wayne al [[Bilming\|Shaw]], protegiendo el cohete que los agentes de la ley habían deducido que era el método de entrega para la bomba.[5] Fue específicamente entrenado por el Grupo con el fin de actuar como contrapeso de Waxillium Ladrian, pero finalmente fue derrotado por [[Wayne]] después de que ambos decidieran luchar contra el doble del otro, en lugar de contra el suyo propio.[6] A pesar de la advertencia de Wax de mantenerse alejado de Dumad debido a sus poderes de sanguijuela, Wayne decidió enfrentarse al hombre cuerpo a cuerpo. Dumad intentó capturar a Wayne utilizando un par de esposas de aluminio, pero solo logró enganchar una de las muñecas de Wayne. Wayne logró sujetar el otro extremo a la muñeca de Dumad. Dumad utilizó un empuje de acero mejorado con duraluminio para propulsarse a sí mismo y a Wayne alto hacia el aire, pero antes de que pudiese beber de su frasco de aluminio para quemar acero y frenar su caída, descubrió que Wayne le había robado el frasco y solo pudo observar impotente cómo Wayne lanzaba el frasco lejos de ellos hacia las [[Bruma\|brumas]]. La pareja se estrelló contra el suelo a gran velocidad; Dumad murió en el acto, pero la curación almacenada de Wayne fue apenas suficiente para permitirle levantarse y alejarse, lamentando que hubiesen caído demasiado rápido para que Dumad pudiese escuchar sus ingeniosos comentarios. [1]*[expandir]*
+
+Al descubrir que el cohete era en realidad un señuelo y que la verdadera bomba estaba en un barco [[Peltrenauta]] que ya se dirigía hacia Elendel en barco, Wax y Wayne recolectaron los clavos de los cadáveres de Dumad y Getruda. Wax pudo utilizar los poderes obtenidos del clavo de duraluminio de Dumad para empujar el estaño directamente desde el Shaw hacia el Peltrenauta que estaba navegando.[7][3]

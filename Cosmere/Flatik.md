@@ -1,11 +1,9 @@
-|**Flatik**|
+---
+url: "https://es.coppermind.net/wiki/Flatik"
+---
+|**Flatik **||
 |-|-|
-|**Species**|[[Drull\|Drull]]|
-|**Homeworld**|[[Mirandus\|Mirandus]]|
-|**Introduced In**|*[[Dark One (franchise)\|Dark One]]*|
+|**Especie **|[[Drull]]|
+|**Mundo natal **|[[Mirandus]]|
 
-**Flatik** is one of [[Rastik\|Rastik's]] two [[Kretchsires\|Kretchsires]], alongside [[Rasgor\|Rasgor]]. They tended Rastik from their sprouting. It is unknown if they are still alive.
-
-
-
-https://coppermind.net/wiki/Flatik
+**Flatik** is one of [[Rastik]]'s two [[Kretchsires]], alongside [[Rasgor]]. They tended Rastik from their sprouting. It is unknown if they are still alive.[1]

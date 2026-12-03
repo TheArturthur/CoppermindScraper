@@ -1,311 +1,311 @@
-
-
-|**Sigzil**|
+---
+url: "https://es.coppermind.net/wiki/Sigzil"
+aliases:
+  - "Nómada"
+---
+|**Sigzil **||
 |-|-|
-||
-|**Abilities**|[[Order of Windrunners\|Windrunner]] , [[Order of Skybreakers\|Skybreaker]] , [[Dawnshard\|Dawnshard]] , [[Shardbearer\|Shardbearer]], [[Worldhopper\|Worldhopper]]|
-|**Bonded With**|[[Auxiliary\|Auxiliary]], [[Vienta\|Vienta]] |
-|**Titles**|Sunlit Man, Sess Nassith Tor,  Scholar with a Spear |
-|**Aliases**|Nomad, Zellion, Sunlit, Sig|
-|**Groups**|[[Knights Radiant\|Knights Radiant]]  [[Bridge Four\|Bridge Four]], [[Worldsingers\|Worldsingers]], Sadeas army , Kholin army |
-|**Ethnicity**|[[Makabaki\|Makabaki]]|
-|**Nationality**|[[Azish\|Azish]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Sigzil_Portrait_by_Marie_Seeberger.jpg]]||
+|**Capacidades **|[[Orden de los Corredores del Viento\|Corredor del Viento]] (anteriormente), [[Portador de esquirlada]]🐱︎,[1] [[Orden de los Rompedores del Cielo\|Rompedor del Cielo]] (anteriormente),[2] [[Esquirla del Amanecer]] (anteriormente),,  [[Portador de esquirlada\|portador de esquirlada]]🐱︎,  [[Saltamundos]]|
+|**Vinculado con **|[[Auxiliar]], [[Vienta]] (anteriormente)|
+|**Títulos **|El Hombre Iluminado,[3] Sess Nassith Tor (Aquel que Escapó del Sol)[4]|
+|**Apodos **|Nómada,[5] Zellion,[6] Iluminado, Sig|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Corredores del Viento\|Corredor del Viento]]/[[Orden de los Rompedores del Cielo\|Rompedor del Cielo]]), [[Puente Cuatro]]🐱︎, [[Cantamundos]]🐱︎, Ejército de Sadeas (anteriormente), Ejército de Kholin (anteriormente)|
+|**Etnia **|[[Makabaki\|makabaki]]|
+|**Nacionalidad **|[[De Azir\|de Azir]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Sunlit Man\|The Sunlit Man]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El Hombre Iluminado]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Sigzil**, later known as **Nomad** or **Zellion**, is an [[Azish\|Azish]] member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]], a companylord of the [[Knights Radiant\|Radiant]] [[Order of Windrunners\|Order of Windrunners]], and later a [[Skybreaker\|Skybreaker]], [[Dawnshard\|Dawnshard]], and wandering [[Arcanist\|arcanist]]. He was previously apprenticed to [[Hoid\|Hoid]] and is now a full [[Worldsinger\|Worldsinger]].
+**Sigzil**, más tarde conocido como **Nómada** o **Zellion**,[6] es un [[Azir\|azishiano]] miembro del [[Puente Cuatro]] en [[Roshar]] y un jefe de compañía de la orden [[Caballeros Radiantes\|Radiante]] de los [[Orden de los Corredores del Viento\|Corredores del Viento]], y más tarde [[Rompedor del Cielo]], [[Esquirla del Amanecer]] y arcanista errante.[7][8][2] Anteriormente fue aprendiz de [[Hoid]] y ahora es un [[Cantamundos\|cantamundos]] de pleno derecho.[9]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+![[attachments/200px-Sigzil_Shuravf.jpg|]] 
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+>“*Mi amo me entrenó para hacer preguntas, y eso hago. *”
+>\- Sigzil[10]
 
-1. [[#Religion]] 
+### Apariencia
 
+Sigzil tiene piel morena oscura, pelo negro, grueso y rizado y va bien afeitado.[7][11] Es considerado bajo en su tierra natal, Azir, cuyo pueblo se considera a su vez pequeño en comparación con otros pueblos rosharianos, pero se lo considera muy alto si se compara con gente de otros planetas.[12] Tiene un tatuaje del [[Puente Cuatro]] en la frente cubriendo el lugar donde solía estar su marca de esclavo.[13]
 
+Debido a la naturaleza Investida de Sigzil, su apariencia está fijada; cada vez que está Investido, su aspecto vuelve a ser como era cuando tomó por primera vez la Esquirla del Amanecer.[14] Esto se ve, por ejemplo, en cómo se le quemó el pelo durante su llegada a Cántico[15] pero rápidamente volvió a crecer hasta recuperar su longitud completa.[14][16]
 
+### Personalidad
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+Sigzil normalmente es callado y reservado,[11] aunque, cuando asume su papel como [[Cantamundos\|cantamundos]], muestra un conocimiento profundo de una variedad de culturas y habla abiertamente y de forma locuaz.[17] Parece disfrutar de conversaciones profundas, especialmente cuando son individuales, y tiene una manera formal de expresarse.[11] También muestra una faceta crítica, particularmente alrededor de gente desordenada o cuando se enfrenta a otras culturas con métodos menos organizados y burocráticos. No acepta del todo la homosexualidad, debido a la visión azishiana al respecto. De todas formas, no trata mal a [[Drehy]] a pesar de su punto de vista.[13][18] Sin embargo, se toma las enseñanzas de [[Hoid]] muy seriamente e intenta ser más abierto de mente.[13]
 
-2. [[#Surgebinding]] 
-2. [[#Dawnshard]] 
+>“*Después de tantos años, seguía siendo la misma persona. Igual que un pedazo de metal seguía siendo, en términos estrictos, la misma sustancia después de forjar un hacha con él.*”
+>\- Sigzil reflexionando sobre sí mismo durante su estancia en Cántico.[19]
 
-2. [[#Skipping]] 
+Aunque es increíblemente organizado y estudioso, Sigzil piensa menos de sí mismo por haber fallado los exámenes de servicio gubernamental en Azir. Probablemente como consecuencia de crecer en un país donde todo está bien organizado, él prefiere que haya una relación clara entre él y quienquiera que sea su superior. También manifiesta la necesidad de esclarecer exactamente cuál es la cadena de mando del Puente Cuatro en lo que respecta a los asuntos alezi tras el inicio de la [[Verdadera Desolación]].[13]
 
+A pesar de su inclinación por mantener las cosas organizadas, Sigzil no se conforma con ser solo un oficinista, y quiere ser «primero en llegar al cielo», en lugar de pasar todo su tiempo con la cabeza metida en libros de contabilidad.[13] Es alentador y optimista con sus amigos.[20][21]
 
+Su personalidad cambió mucho después de convertirse en Esquirla del Amanecer y huir de Roshar, ya que los acontecimientos y una vida escapando de la Brigada Nocturna tuvieron un gran efecto en él. Se considera a sí mismo muy cambiado, aunque cree que en el fondo sigue siendo la misma persona que siempre fue.[12] Se volvió mucho más severo y temerario.[19]
 
+#### Religión
 
-3 History. [[#History]] 
+Durante su estancia en Roshar, fue modestamente religioso, creyendo en Yaezir y en el emperador azishiano.[6] Tras conocer el Cosmere y tener que huir de Roshar, parece perder gran parte de su fe, aun así, todavía cree en el [[Dios del Más Allá]], y una parte de él sigue queriendo creer en Yaezir.[6][3]
 
-3. [[#Worldsinger]] 
-3. [[#War of Reckoning]] 
+## Atributos y habilidades
 
-3. [[#Bridgeman]] 
-3. [[#Lieutenant]] 
+Sigzil ha sido entrenado en el uso de la lanza y en tácticas de lanceros por Kaladin, y maneja el arma de forma «aceptable».[22] Sabe leer y escribir la escritura azishiana, aunque, por deferencia a los ideales alezi, se limita a usar glífos para escribir los informes como escriba del Puente Cuatro.[13] Su comprensión de otras culturas, su habilidad de trabajar con números fácilmente, y su sensatez son cualidades valiosas para la [[Orden de los Corredores del Viento]].[23] También habla [[Alezi\|alezi]] y [[Malwish\|malwish]].[24]
 
+A diferencia de la mayoría de la gente, Sigzil está Conectado a dos lugares; Roshar y Cántico.[25] Debido a su Conexión con Cántico, Sigzil puede compartir Investidura con otros [[Treno\|trenoditas]], transfiriéndola directamente a través del tacto.[26][6]
 
-3. [[#Windrunner]] 
+### Potenciación
 
-3. [[#Urithiru]] 
-3. [[#Battle of Thaylen Field]] 
-3. [[#Mission to Aimia]] 
-3. [[#Evacuation of Hearthstone]] 
+![[attachments/200px-Worth_Saving_by_Ernanda_Souza.jpg|]] 
+Se había vinculado previamente a la [[Honorspren\|honorspren]] [[Vienta]][27][28] y había jurado al menos el [[Orden de los Corredores del Viento\|Tercer Ideal]] de la orden de los Corredores del Viento,[29][30] lo que le permitía absorber [[Luz tormentosa\|luz tormentosa]] y usar las [[Potencia\|Potencias]] de [[Potenciación\|Adhesión]] y [[Potenciación\|Gravitación]].[13][31] Con el tiempo, su vínculo se rompió[32][25][33] (aunque conservó cierto control sobre sus antiguos poderes)[2] y vinculó a un [[Altospren\|altospren]] conocido como [[Auxiliar]],[2] alcanzando al menos el [[Orden de los Rompedores del Cielo\|Cuarto ideal de esa orden]].[29]
 
+Con estos vínculos, Sigzil tiene acceso tanto a la [[Hoja esquirlada\|hoja]] como a la [[Armadura esquirlada\|armadura esquirlada]].[34][35] Tras exponerse al sol de Cántico, su armadura esquirlada arde con una luz roja anaranjada y deja una estela de humo.[3][35]
 
-3. [[#Companylord]] 
+### Esquirla del Amanecer
 
-3. [[#Emuli Offensive]] 
-3. [[#Second Battle of Narak]] 
-3. [[#Renouncing Oaths]] 
+Cuando Sigzil tenía treinta y ocho años, [[Hoid]] le otorgó la [[Esquirla del Amanecer]] Existe.[36][37][38] Esto le dio mejoras en resistencia, fuerza, aguante y curación, así como la capacidad de absorber Investidura de la mayoría de las fuentes.[39][5] Esto le ha permitido establecer Conexiones con otros planetas,[34] aunque estas habilidades necesitan algo de Investidura para funcionar.[5] También fija su apariencia, incluyendo rasgos como la longitud de su pelo, para que luzca tal como estaba en el momento en que tomó la Esquirla del Amanecer.[14]
 
+Un efecto secundario de poseer y haber poseído esta Esquirla del Amanecer, es que Sigzil es incapaz de dañar físicamente a los demás, ya que su cuerpo se bloquea cada vez que intenta hacerlo. Sigzil se refiere a este efecto como su **Tormento**, aunque no todos los afectados se refieren a él como tal.[40] Es capaz de mitigarlo utilizando un [[Sol corazón\|sol corazón]] que tomó de [[Cántico]], lo que le permite luchar con normalidad introduciendo en él parte de la Investidura no deseada.[41] A continuación, esta Investidura se filtra y purifica, lo que permite a Sigzil absorberla para alimentar sus habilidades.[42]
 
-3. [[#Dawnshard 2]] 
+#### Saltos
 
-3. [[#Becoming a Dawnshard]] 
-3. [[#Giving Up the Dawnshard]] 
-3. [[#The Night Brigade]] 
+Tras convertirse en una Esquirla del Amanecer, adquirió la habilidad de **saltar** a otros mundos. Cuando tiene suficiente Investidura, puede viajar rápidamente a otros planetas a través de la [[Conexión]] a todos los lugares que las Esquirlas del Amanecer le han concedido.[43] Cada salto requiere aproximadamente 20 000 [[Aliento biocromático\|Unidades Equivalentes al Aliento]] de [[Investidura]] para iniciarse.[5]
 
+Sus destinos cuando salta son aparentemente aleatorios, pero se sabe que son atraídos por fuentes de Investidura. Por lo tanto, es muy improbable que acabe en un planeta en el que no haya fuentes naturales de Investidura.[44]
 
-3. [[#Canticle]] 
+## Historia
 
-3. [[#Arrival on Canticle]] 
-3. [[#Escape From Union]] 
-3. [[#Arrival at Beacon]] 
-3. [[#Rebellion against the Cinder King]] 
-3. [[#Scadrian Research Facility]] 
-3. [[#Saving the Beaconites]] 
+### Cantamundos
 
+Sigzil fue la primera persona en generaciones de su familia en tener una oportunidad de pasar las pruebas de servicio gubernamental en Azir, lo que le hubiera dado la opción de asistir a una escuela «real». Aunque más tarde consideraría eso un «sueño estúpido», ya que, como el hijo de un obrero, tenía poco tiempo para estudiar. Sin embargo, antes de presentarse a las pruebas se metió en algún tipo de problema y tubo que ser rescatado por [[Hoid]], quien lo acogió como aprendiz de [[Cantamundos\|cantamundos]].[13]
 
-3. [[#UTol]] 
-3. [[#Space Age]] 
+Hoid y Sigzil viajaron juntos a muchos lugares de Roshar, incluyendo [[Babazarnam]], donde Hoid tuvo que pagar para liberar a Sigzil de la prisión en tres ocasiones distintas.[45] Mientras estaban en las [[Llanuras Quebradas]], intentó matar a alguien y pensó que lo había conseguido, aunque su víctima en realidad sobrevivió. Este evento parece ser la causa de que se convirtiese en [[Hombre del puente\|hombre del puente]].[11] Un tiempo después de que [[Kaladin]] se uniera al Puente Cuatro, Sigzil creía que Hoid pensaba que él estaba muerto.[17]
 
+### Guerra de la Venganza
 
-4 Relationships. [[#Relationships]] 
+![[attachments/250px-Bridge_Four_by_Rachel_J_Corey.jpg|Con otros hombres del puente]] 
 
-4. [[#Auxiliary]] 
-4. [[#Vienta]] 
-4. [[#Cinder King]] 
-4. [[#Hoid]] 
-4. [[#Kaladin]] 
-4. [[#Zeal]] 
+#### Hombre del puente
 
+Después de que Kaladin empezara a intentar rehabilitar el Puente Cuatro, Sigzil se mostró brusco y desdeñoso con sus esfuerzos al principio, siendo uno de los más críticos.[46] También era tímido en cuanto a sus conocimientos como cantamundos y se escabulle cuando [[Roca]] menciona que lo es.[45] Sin embargo, con el tiempo empezó a sentirse más cómodo y a contar historias de sitios lejanos como [[Marabezia]],[11] [[Yulay]],[47] Babazarnam,[45] y [[Shinovar]].[17]
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+Después de que Kaladin se curara lo suficiente de haber estado colgado durante una [[Alta tormenta\|alta tormenta]] para volver a hacer carreras de puentes, él, Roca, y Sigzil observaron una batalla y discutieron las tácticas detrás de poner las vidas de los hombres del puente en tal peligro. Esa noche, impresionado por el análisis previo de Sigzil, Kaladin habló con él sobre la educación que cada uno había recibido en su pasado mientras los demás servían su estofado.[11] Una vez, mientras estaban de servicio en los abismos, Sigzil escuchó por casualidad la conversación de [[Teft]] con Kaladin y amplió la explicación sobre el [[Caballeros Radiantes\|Primer Ideal]] de los [[Caballeros Radiantes\|Radiantes Perdidos]]. Esas palabras se quedaron grabadas en la mente de Kaladin y le dieron el valor para sugerir entrenar a los hombres con lanzas en preparación para un intento de escape; Sigzil aceptó de buen grado el plan, al igual que el resto.[47]
 
+>“*No «cuento historias». Difundo conocimiento de culturas, pueblos, pensamientos y sueños. Traigo la paz a través de la comprensión.*”
+>\- Sigzil, al Puente Cuatro en los abismos[17]
 
-## Appearance and Personality
- 
-For more images, see [[Sigzil/Gallery\|/Gallery]].
->“*My master trained me to ask questions, so I’m asking them. *”
-\-Sigzil[11]
+Un día, después de que a Kaladin le afeitaran la barba por primera vez desde su tiempo en el ejército de [[Amaram]], Sigzil habla con él sobre si le gustaría ocupar el lugar de los [[Ojos claros\|ojos claros]] y gobernar [[Alezkar]]. Mencionó Babazarnam para mostrar el punto de que el color de ojos no era tanto el problema como el hecho de que gente con poder abusase de su posición, y luego se alejó cuando Roca señaló que sonaba como un cantamundos.[45]
 
+Otra vez, mientras estaba de servicio en los abismos, Sigzil aceptó de mala gana asumir su papel como cantamundos y confirmó que lo que Kaladin había visto en su visión durante una alta tormenta era real, hablando sobre [[Sesemalex Dar]], aunque protestó ante las solicitudes del grupo de «historias». Fue él quien le habló a Kaladin sobre la reverencia de los [[Parshendi]] hacia sus muertos, sembrando la semilla de la idea que Kaladin más tarde tendría de fabricar armaduras a partir de sus cadáveres.[17]
 
-### Appearance
-Sigzil is clean-shaven with dark brown skin and thick, curly black hair. He is considered short in his homeland of Azir, whose people are in turn considered small when compared to some other Rosharan peoples, but he is considered to be very tall when compared to people from other planets. He has a [[Bridge Four\|Bridge Four]] tattoo on his forehead covering the place where he used to be branded with a slave mark.
-Due to Sigzil’s invested nature, his appearance is set into stone, any time he holds investiture his appearance changes back to how it was when he first picked up the Dawnshard. This is, for example, seen in how his hair was burned away during his arrival on Canticle; it quickly grew back to its full length.
+Una noche, mientras Kaladin sale a vagar por las llanuras, se cruzó con Hoid, quien estaba tocando [[Flauta de caminante\|su flauta]]. Hoid cuenta a Kaladin la historia del *[[Vela Errante]]* antes de decirle que cuidara bien de Sigzil y que le diga que se ha graduado y ahora es un cantamundos de pleno derecho.[9] Cuando Kaladin intenta preguntar a Sigzil sobre Hoid, este se niega a hablar de su antiguo maestro.[48]
 
-### Personality
-Sigzil tends to be quiet and close-mouthed, though when he embraces his role as a [[Worldsinger\|Worldsinger]], he displays deep knowledge of a variety of cultures and speaks openly and volubly. He seems to enjoy deep conversations, especially when conducted one-on-one, and has a formal way of speaking. He also has a judgmental streak, particularly around disorderly people or when faced with other cultures' less organized and bureaucratic methods. He is not very accepting of homosexuality, shaped by Azish views on the subject. Though he doesn't necessarily mistreat [[Drehy\|Drehy]] despite his views. Taking [[Hoid\|Hoid's]] teachings to heart, however, he does attempt to be more open-minded.
+El cambio de actitud de Sigzil hacia Kaladin se hace evidente durante la [[Batalla de la Torre]] cuando Kaladin les dice a su cuadrilla del puente que huyan y lo dejen atrás; Sigzil fue el primero en hablar, negandose rotundamente a dejarlo.[49] Quedó sobrecojido por la habilidad de Kaladin con la lanza defendiendo el puente contra los Parshendi justo antes de que hablara las palabras del [[Orden de los Corredores del Viento\|Segundo Ideal]][50] y le convenció para que les diera una demostración de absorber luz tormentosa mientras estaban sentados alrededor del fuego esa noche en el campamento de guerra de [[Dalinar Kholin]]. Immediatamente empezó a pensar analíticamente sobre los poderes de Kaladin, acosándole con preguntas para ver hasta que punto los poderes podían ser cuantificados, y ideando experimentos para ser capaz de descubir esas mismas respuestas.[51]
 
->“*He was still the same person all these years later. Just as a hunk of metal was technically the same substance after being forged into an axe.*”
-\-Sigzil reflecting on himself during his time in Canticle.[20]
+#### Teniente
 
-Despite being incredibly organized and studious, Sigzil thinks less of himself for failing the governmental service exams in Azir. Likely as a result of growing up in a country where everything is well-organized, he prefers a clear relationship between himself and whomever he works for. He also expresses the need to figure out exactly what Bridge Four's chain of command is in regard to Alethi affairs after the beginning of the [[True Desolation\|True Desolation]].
-Despite his penchant for keeping things organized, Sigzil is not content with only being a clerk and wants to be the "first into the sky," rather than spending all his time poring over ledgers. He is encouraging and optimistic to his friends.
-His personality changed greatly after he became a Dawnshard and fled Roshar, as the events and a life of fleeing the Night Brigade had a great effect on him. He considers himself to have changed greatly, though considers himself to ultimately be the same person as he always was. He grew much harsher and more brash.
+![[attachments/200px-Experiments_by_Marie_Seeberger.jpg|Experimentando en <<Lopen\|Lopen>> los poderes de <<Kaladin\|Kaladin>>]] 
+Después de que Dalinar asegurara las vidas de los hombres de los puentes y el Puente Cuatro fuera transferido al ejército de Dalinar, Kaladin ascendió a Sigzil al rango de teniente y lo nombró secretario de la cuadrilla de los hombres del puente, ya que era el único miembro que podía leer [[Glifos\|glifos]]. Se unió al resto de la cuadrilla cuando se tatuaron los glifos de «libertad» y «Puente Cuatro» en la frente sobre sus marcas de esclavos.[52]
 
-#### Religion
-During his time on Roshar, he was modestly religious, believing in Yaezir and the Azish emperor. After learning about the Cosmere, and having to flee Roshar, he appears to lose much of his faith, after this he still believes in the [[God Beyond\|God Beyond]], and a part of him continues to want to believe in Yaezir.
+Sigzil diseñó experimentos para medir y documentar el alcance de las habilidades de [[Corredor del Viento]] de Kaladin y finalmente las puso en práctica el día que Kaladin, [[Teft]], [[Roca]], [[Lopen]], y él lideraron el primer grupo de unos cuarenta hombres del puente a los abismos para entrenarlos.[53] Sin embargo, cuando se dio cuenta que había demasiadas variables para que los experimentos fueran útiles, cambiaron tácticas y practicaron luchar contra Kaladin para darle una oportunidad de usar sus habilidades de manera práctica.[22]
 
-## Attributes and Abilities
-Sigzil has been trained with the spear and spearman tactics by Kaladin, and he uses the weapon "acceptably". He can read and write the Azish script, though out of deference to Alethi ideals, he sticks with using glyphs to record written reports as Bridge Four's clerk. His understanding of other cultures, ability to work easily with numbers, and his level-headedness are all assets to the [[Order of Windrunners\|Order of Windrunners]]. Sigzil also speaks [[Alethi\|Alethi]] and [[Malwish\|Malwish]].
-Unlike most people, Sigzil is Connected to two places: Roshar and Canticle. Due to his Connection to Canticle, Sigzil is able to share Investiture with other [[Threnody\|Threnodites]], directly transferring it via touch.
+Sigzil enviaba reportes regularmente a Kaladin, detallando el estado de sus tropas y suministros, además de crear rutas para que Kaladin y Teft llevaran a los aprendices a patrullar más allá de los [[Llanuras Quebradas\|campamentos de guerra]].[54] También siguió encontrandose con Roca y Lopen en los abismos para ayudar a Kaladin a ganar control sobre sus poderes, durante esas ocasiones usaba el entrenamiento de su antiguo maestro para hacer preguntas precisas y analíticas sobre cómo los parshendi habían ganado control sobre un asesino [[Shin\|shin]] y quién podría haber saboteado la barandilla de [[Elhokar]].[10]
 
-### Surgebinding
- 
-Sigzil had previously bonded the [[Honorspren\|honorspren]] [[Vienta\|Vienta]] and had sworn at least the [[/wiki/Order of Windrunners#The Third Ideal]] of the Order of Windrunners, which allowed him to draw in [[Stormlight\|Stormlight]] and use the [[Surge\|Surges]] of [[/wiki/Surgebinding#Adhesion]] and [[/wiki/Surgebinding#Gravitation]]. He also had a number of [[Squire\|squires]], including [[Deti\|Deti]], [[Weiss\|Weiss]], [[Atakin\|Atakin]], [[Kalleb\|Kalleb]], and [[Fent\|Fent]]. Eventually, his bond was broken (although he retained some control over his old powers) and he bonded a [[Highspren\|highspren]] known as [[Auxiliary\|Auxiliary]], reaching at least the [[/wiki/Order of Skybreakers#The Fourth Ideal]].
-With these bonds, Sigzil has access to both a [[Shardblade\|Shardblade]] and [[Shardplate\|Shardplate]]. After being exposed to Canticle's sun, his Shardplate burns with red-orange light, and trails smoke.
+Él, Lopen y [[Peet]] iban de vez en cuando al mercado en sus noches libres, acompañados en ocasiones por Teft o [[Moash]].[10][55] Sigzil, a quien le gustaba estar informado, escuchaba las noticias de los pregoneros y compró algo de [[Chouta\|chouta]] camino a la taberna una noche en que Kaladin estaba con el grupo. Sacó el tema del alojamiento para los hombres del Puente Cuatro que se casaran mientras miraban a Peet hablar con [[Ka]]. Cuando los [[Picos Comecuernos]] salieron en la conversación, empezó a contar a los otros sobre ellos hasta que Roca tomó el relevo y les contó la versión de los propios [[Unkalaki\|comecuernos]] sobre su creación. Sigzil reconoce a Hoid cuando Roca menciona encontrarse con un dios de pelo blanco viniendo de los [[Perpendicularidad de Cultivación\|océanos de los picos]].[55]
 
-### Dawnshard
-When Sigzil was thirty-eight years old he was given the [[Dawnshard\|Dawnshard]] Exist by [[Hoid\|Hoid]]. This gave him enhancements in durability, strength, endurance, and healing, as well as the ability to absorb Investiture from most sources. This has allowed him to form Connections to planets though these abilities need some Investiture to function. It also sets his appearance, including features like his hair length, to look as it did the moment he took the Dawnshard.
-A side effect of holding and having held this Dawnshard is that Sigzil is unable to physically harm others, with his body locking up whenever he tries to attack. Sigzil comes to refer to this effect as his **Torment**, though not all others affected this way would refer to it as such. He is able to mitigate this using a [[Sunheart\|sunheart]] he took from [[Canticle\|Canticle]], allowing him to fight as normal by pushing some of the unwanted Investiture into it. This Investiture is then filtered and purified, allowing Sigzil to absorb it to fuel his abilities.
+El día del duelo de [[Adolin]] contra otros cuatro duelistas, Sigzil fue uno de los cuarenta guardias que Kaladin trajo para proteger a los Kholin durante el duelo, y pasó el tiempo justo antes del evento intentando convencer sin éxito a Kaladin de revelar sus poderes.[56] Después de que Kaladin se perdiera en los abismos durante la expedición para llevar a [[Shallan]] a ver la crisálida de un [[Abismoide\|abismoide]], Sigzil hizo turnos con los otros para esperar su regreso. Cuando tubo un turno con Teft, él le enseñó a jugar [[Michim\|michim]]. En ese momento, Teft reveló más sobre su pasado de lo que nunca había dicho antes, sintiéndose impulsado a hablar gracias a la tranquila atención de Sigzil; quien lo escuchó en confianza y nunca reveló lo que sabía con los demás.[57][58] Inmediatamente después del regreso de Kaladin, Sigzil y la mayoría del resto del Puente Cuatro fueron con el ejército de Dalinar a la expedición para descubrir [[Urithiru]] y terminar la [[Guerra de la Venganza]].[59]
 
-#### Skipping
-After becoming a Dawnshard, he gained the ability to **Skip** to other worlds. When he has enough Investiture, he can quickly travel to other planets via the [[Connection\|Connection]] to all places that the Dawnshard granted to him. Each Skip requires approximately 20,000 [[BioChromatic Breath\|Breath Equivalent Units]] of [[Investiture\|Investiture]] to be initiated.
-His Skip destinations are seemingly random, but are known to be attracted to sources of Investiture. Therefore, it is very unlikely for him to end up on a planet where natural sources of Investiture are not present.
+Durante la [[Batalla de Narak]], Sigzil fue uno de los hombres del puente que manifestó la habilidad de usar luz tormentosa.[60][13] Él y los otros miembros del Puente Cuatro que sobrevivieron la batalla esperaron a Kaladin en la plataforma que servía de [[Puerta Jurada]] en Narak; cuando Kaladin llega, Sigzil lo guía para usar a [[Syl]] como [[Hoja esquirlada\|hoja esquirlada]] para activar la plataforma, llevándolos a Urithiru.[60]
 
-## History
-### Worldsinger
-Sigzil was the first person in his family in generations to have a chance at passing the governmental service tests in Azir, which would have given him the opportunity to attend a "real" school, though he later came to consider that a "silly dream," since, as the son of a laborer, he had little time to study. Before taking the tests, however, he got into some sort of trouble and had to be rescued by [[Hoid\|Hoid]], who took him on as an apprentice [[Worldsinger\|Worldsinger]].
-Hoid and Sigzil traveled to many places on Roshar together, including to [[Babatharnam\|Babatharnam]], where Hoid had to pay to have Sigzil freed from prison on three separate occasions. While they were on the [[Shattered Plains\|Shattered Plains]], he attempted to kill someone and thought he was successful, though his victim actually survived. This event appears to be what caused him to be made a [[Bridgeman\|bridgeman]]. Sometime after [[Kaladin\|Kaladin]] joined Bridge Four, he believed that Hoid thought he was dead.
+### Corredor del Viento
 
-### War of Reckoning
-  With other bridgemen
-#### Bridgeman
-After Kaladin started trying to rehabilitate Bridge Four, Sigzil was abrasive and scornful of his efforts at first, among the loudest critics. He was also shy about his knowledge as a Worldsinger and walked off when [[Rock\|Rock]] mentioned his being one. Over time, however, he began to warm up and tell stories about far-off places like [[Marabethia\|Marabethia]], [[Yulay\|Yulay]], Babatharnam, and [[Shinovar\|Shinovar]].
-After Kaladin was healed enough from being strung up in a [[Highstorm\|highstorm]] to go on bridge runs again, he, Rock, and Sigzil observed a battle and discussed the tactics behind putting the bridgemen's lives in such danger. That evening, impressed by Sigzil's earlier analysis, Kaladin discussed with him the education in each of their pasts while the others got their stew. In the chasms one time while on duty, Sigzil happened on [[Teft\|Teft's]] conversation with Kaladin and expanded on the [[/wiki/Knights Radiant#Immortal Words]] of the [[Knight Radiant\|Lost Radiants]]. Those words stuck in Kaladin's head and gave him the courage to suggest training the men with spears in preparation for an escape attempt; Sigzil wholeheartedly agreed to the plan, as did the rest.
-
->“*I do not ‘give tales.’ I spread knowledge of cultures, peoples, thoughts, and dreams. I bring peace through understanding.*”
-\-Sigzil, to Bridge Four in the chasms[18]
-
-One day after Kaladin had his beard shaved off for the first time since his time in [[Amaram\|Amaram's]] army, Sigzil discussed with him whether or not he would like to take the [[Lighteyes\|lighteyes']] place and rule [[Alethkar\|Alethkar]]. He brought up Babatharnam to illustrate the point that eye color was not the problem so much as people with power abusing their positions, then stalked off when Rock pointed out that he sounded like a Worldsinger.
-Another time on chasm duty, Sigzil reluctantly agreed to fill his role as a Worldsinger and confirmed that what Kaladin had seen in his vision during a highstorm was real by telling about [[Sesemalex Dar\|Sesemalex Dar]], though he protested at the group's requests for "stories." He was the one to tell Kaladin about the [[Parshendi\|Parshendi's]] reverence for their dead, planting the seeds for Kaladin's later idea about crafting armor from their corpses.
-One night, when Kaladin went out wandering on the plains, he crossed paths with Hoid, who was playing [[Trailman's flute\|his flute]]. Hoid told Kaladin the story of the *[[Wandersail\|Wandersail]]* before telling Kaladin to take good care of Sigzil and to inform him that he had been graduated and was now a full Worldsinger. When Kaladin tried to ask Sigzil about Hoid, he refused to discuss his former master.
-Sigzil's change of attitude towards Kaladin was made very apparent during the [[Battle of the Tower\|Battle of the Tower]] when Kaladin told the bridge crew to run away but to leave him behind; Sigzil was the first to speak up, flatly refusing to leave him. He was overawed by Kaladin's skill with the spear as Kaladin defended the bridge against the Parshendi just after he spoke the words of the [[/wiki/Order of Windrunners#The Second Ideal]] and talked him into giving them a demonstration of drawing in Stormlight while they sat around the fire that evening in [[Dalinar Kholin\|Dalinar Kholin's]] warcamp. He immediately began thinking analytically about Kaladin's powers, plying him with questions to see how much he could quantify the powers he had experienced, and devising experiments to be able to do just that.
-
-#### Lieutenant
-  Testing <<Kaladin\|Kaladin's>> powers on <<Lopen\|Lopen>>
-After Dalinar secured the lives of the bridgemen and Bridge Four transfered to Dalinar's army, Kaladin promoted Sigzil to the rank of lieutenant and appointed him the bridge crew's clerk, since he was the only member of Bridge Four who could read [[Glyphs\|glyphs]]. He joined with the rest of the crew when they got "freedom" and "Bridge Four" glyphs tattooed on their foreheads over their slave brands.
-Sigzil devised experiments to measure and document the extent of Kaladin's [[Windrunner\|Windrunner]] abilities and finally put them into practice the day Kaladin, [[Teft\|Teft]], [[Rock\|Rock]], [[Lopen\|Lopen]], and he led the first group of forty bridgemen into the chasms to train them. When he realized there were too many variables for his experiments to be meaningful, however, they changed tactics and practiced fighting against Kaladin to give him an opportunity to put his abilities to practical use.
-Sigzil sent regular reports to Kaladin detailing the status of their troops and supplies, as well as creating routes for Kaladin and Teft to take the trainees on patrol beyond the [[/wiki/Shattered Plains#Warcamps]]. He also continued meeting with Rock and Lopen in the chasms to help Kaladin gain control over his powers, during those times using his own former master's training to ask pointed and analytical questions about how the Parshendi gained control over a [[Shin\|Shin]] assassin and who might have sabotaged [[Elhokar\|Elhokar's]] railing.
-He, Lopen, and [[Peet\|Peet]] sometimes went to the market on nights off, accompanied at times by Teft or [[Moash\|Moash]]. Sigzil, who liked to be informed, listened to the criers' news and bought some [[Chouta\|chouta]] on the way to the tavern one night when Kaladin was with the group. He brought up the topic of housing the married men of Bridge Four as they watched Peet conversing with [[Ka\|Ka]]. When the [[Horneater Peaks\|Horneater Peaks]] came up in conversation, he started telling the others about them until Rock took over and told them the [[Horneater\|Horneaters']] version of their creation. Sigzil recognized Hoid when Rock mentioned meeting a white-haired god coming up from the [[Cultivation's Perpendicularity\|peak ocean]].
-The day of [[Adolin\|Adolin's]] duel against four others, Sigzil was one of forty guards Kaladin brought to guard the Kholins during the duel, and he spent the time before the event trying and failing to convince Kaladin to reveal his powers. After Kaladin was lost in the chasms on the expedition to take [[Shallan\|Shallan]] to see a [[Chasmfiend\|chasmfiend]] chrysalis, Sigzil took shifts with the others awaiting his return. When he had a shift with Teft, he taught him to play [[Michim\|michim]]. Teft revealed more about his past then than he had at any other time, feeling prompted to speak by Sigzil's quiet attentiveness; Sigzil listened in confidence and never revealed what he knew to the others. Immediately after Kaladin's return, Sigzil and most of the rest of Bridge Four went with Dalinar's army on the expedition to discover [[Urithiru\|Urithiru]] and end the [[War of Reckoning\|War of Reckoning]].
-During the [[Battle of Narak\|Battle of Narak]], Sigzil was one of the bridgemen who manifested the ability to use Stormlight. He and the other members of Bridge Four who had survived the battle waited for Kaladin on the plateau that served as Narak's [[Oathgate\|Oathgate]]; after Kaladin's return, Sigzil walked him through using [[Syl\|Syl]] as a [[Shardblade\|Shardblade]] to activate the platform, taking them to Urithiru.
-
-### Windrunner
 #### Urithiru
-  Speaking with <<Kaladin\|Kaladin>> and <<Lyn\|Lyn>> at the gemstone reserve
->“*I don’t want to be huddled over a ledger when Bridge Four takes to the air. I want to be first into the sky.*”
-\-Sigzil[14]
 
+![[attachments/300px-Joining_the_Windrunners_by_Marie_Seeberger.jpg|Hablando con <<Kaladin\|Kaladin>> y <<Lyn\|Lyn>> en la reserva de gemas]] 
 
-Bridge Four went on scouting trips to explore Urithiru, and Sigzil was part of the group on one of these missions when they found [[Torol Sadeas\|Torol Sadeas']] body. Later, he approached Kaladin about many administrative issues the crew was facing, such as the need for a real scribe, the problem of how to accommodate the bridgemen as they pursued relationships, and their place in the army as budding Windrunners. He attempted to convey the idea of why he felt some responsibility for the others' religious beliefs and social views by telling Kaladin Hoid's story about [[Mishim\|Mishim]], but failed to get the point across. As they discussed the possibility of recruitment, Kaladin led him to the quartermaster's office to pick up the royal emerald reserve so Bridge Four could practice drawing in Stormlight. Kaladin told him he was glad Sigzil had failed the exams in Azir, and Sigzil realized he felt the same; the realization liberated him.
-Kaladin, after deciding to recruit more members to Bridge Four, gathered the potential Windrunner squires together and assigned Sigzil three squads of bridgemen to talk them through the process of drawing in Stormlight. After some time of working with the recruits, Rock noticed smoke on the horizon; Bridge Four went to investigate and discovered a caravan, including Rock's family, recovering from a [[Voidbringer\|Voidbringer]] attack. Later, Sigzil organized experiments with all of Bridge Four to measure the effect of the [[/wiki/Surgebinding#Gravitation]] and to measure the distance away from Kaladin where their powers began to fade. He practiced flying with Basic Lashings with the rest of the crew regularly. One practice session, Sigzil admitted to being one of the many members of Bridge Four who had come to Rock to discuss how they felt they didn't fit in with the rest.
-After Kaladin left on the expedition to [[Kholinar\|Kholinar]], Dalinar lent [[Jezrien\|Jezrien's]] [[Honorblade\|Honorblade]] to Bridge Four so they could continue to practice, albeit one at a time, with their Windrunner powers. Sigzil drew up a rotation for them, changing possession daily as an added measure of security.
+>“*No quiero estar encorvado sobre un libro de cuentas mientras el Puente Cuatro se lanza al aire. Quiero ser el primero en llegar al cielo. *”
+>\- Sigzil[13]
 
-#### Battle of Thaylen Field
-He was among the group that accompanied Dalinar to [[Thaylen City\|Thaylen City]] to check on [[Amaram\|Amaram's]] progress helping rebuild the city and to meet with Queen [[Fen\|Fen]] and the other monarchs who had joined their coalition. After the theft of the Honorblade and Teft's subsequent swearing of the [[/wiki/Order of Windrunners#The Third Ideal]], Bridge Four transferred to the middle of the [[Battle of Thaylen Field\|Battle of Thaylen Field]] using Thaylen City's Oathgate and defended the platform until the close of the battle. Afterwards, the group was tasked with flying wounded up to the Oathgate from the triage stations.
+El Puente Cuatro fue en expediciones de reconocimiento por Urithiru, y Sigzil, en una de esas misiones, era parte del grupo que encontró el cuerpo de [[Torol Sadeas]].[61] Más tarde, se acercó a Kaladin para tratar varios asuntos administrativos que enfrentaba la cuadrilla, como la necesidad de un escriba real, el problema de cómo acomodar a los hombres del puente mientras buscaban relaciones, y su lugar en el ejército como aspirantes a Corredores del Viento. Intentó transmitir la idea de por qué sentía cierta responsabilidad sobre las creencias religiosas y los puntos de vista sociales de los demás, contándole a Kaladin la historia de Hoid sobre [[Mishim]], pero no logró que se entendiera su punto. Mientras hablaban sobre la posibilidad de reclutar a más gente, Kaladin lo guió a la oficina del intendente para recoger la reserva real de esmeraldas para que el Puente Cuatro pudiera practicar la absorción de luz tormentosa. Kaladin le dice a Sigzil que se alegraba que hubiera suspendido los exámenes en Azir, y Sigzil se dio cuenta de que compartía el sentimiento; la revelación lo liberó.[13]
 
- 
-#### Mission to Aimia
-During the following year, Sigzil bonded a spren of his own, becoming a fully-fledged Windrunner of the Third Ideal. He continued to run experiments on stormlight and Lashings with Kaladin, discovering that Reverse Lashings require one to visualize the desired outcome to work. He and others of the Windrunners acted as scouts for Dalinar, going on reconnaissance missions to various places. Sigzil, [[Lyn\|Lyn]], and [[Leyten\|Leyten]] flew to [[Akinah\|Akinah]], where Leyten was attacked from behind by strange shadows in the clouds that drained his stormlight. Lyn and Sigzil were barely able to rescue Leyten after his ability to use [[Surges\|surges]] failed.
+Kaladin, después de decidir reclutar más miembros para el Puente Cuatro, agrupó los potenciales escuderos de Corredor del Viento y asignó a Sigzil tres escuadrones de hombres de los puentes para que les explicara el proceso de absorber luz tormentosa. Después de trabajar un rato con los reclutas, Roca notó humo en la lejanía; el Puente Cuatro fue a investigar y descubrió una caravana, en la que se encontraba la familia de Roca, recuperándose de un ataque de [[Portadores del Vacío]].[62] Más tarde, Sigzil organizó un experimento con todo el Puente Cuatro para medir el efecto de la [[Potenciación\|Potencia de Gravitación]] y medir la distancia a la que pueden estar de Kaladin antes de que sus poderes empiecen a desvanecerse.[20][31] Practicaba el vuelo con enlaces básicos con el resto de la cuadrilla regularmente. En una de las sesiones de práctica, Sigzil admitió ser uno de los muchos miembros del Puente Cuatro que habían ido a Roca para hablar de como sentían que no encajaban con el resto.[31]
 
-#### Evacuation of Hearthstone
-Sigzil also took part in the expedition to evacuate [[Hearthstone\|Hearthstone]], where he and the others engaged in a battle with the [[Fused\|Heavenly Ones]]. Sigzil paired off with [[Leshwi\|Leshwi]], who managed to stab him through the chest. The blow should have been fatal, but Leshwi had mercy on Sigzil out of deference to Kaladin, who had spared the life of another Fused earlier. Kaladin instructed Sigzil to drop his spear, bow to Leshwi, and retire from the battle to watch over the squires.
+Después de que Kaladin se fuera en la expedición a [[Kholinar]], Dalinar prestó la [[Hoja de Honor\|hoja de Honor]] de [[Jezrien]] al Puente Cuatro para que pudieran continuar practicando, aunque solo uno a la vez, con sus poderes de Corredor del Viento. Sigzil organizó una rotación para ellos, cambiando quién poseía la hoja diariamente como medida de seguridad adicional.[63]
 
->“*We Windrunners … we're acting in defiance of honorspren law. We’d make the worst envoys, because of … well, they don’t much like Kaladin, to be honest.*”
-\-Sigzil to the coalition[28]
+#### Batalla de la Explanada Thayleña
 
-### Companylord
-When they returned to Urithiru, Dalinar relieved Kaladin of duty and directed him to promote some of the other Windrunners. After discussing Sigzil's new role with him, Kaladin announced to the others that Sigzil would be promoted to the rank of companylord and would oversee daily administrative matters such as supplies and recruitment. It took some time for the monarchs in the coalition to get used to Sigzil as leader of and spokesman for the Windrunners, as they were used to looking to Kaladin. Sigzil affirmed at their next meeting that the Windrunners would offer support to the offensive in [[Emul\|Emul]], then suggested that the coalition send an envoy to the [[Honorspren\|honorspren]] to address the discontinuance of honorspren seeking humans to bond as Radiants. He displayed a keen insight into their mindset, offering details on how the spren were likely to be thinking about humans, [[Nahel bond\|Nahel bonds]], and the [[Recreance\|Recreance]], but refused to go himself, explaining that the honorspren were unlikely to receive a Windrunner well.
+Él estaba en el gurpo que acompañó a Dalinar a [[Ciudad Thaylen]] para comprovar el progreso de [[Amaram]] ayudando a reconstruir la ciudad y para encontrarse con la reina [[Fen]] y los otros monarcas que se habían unido a la coalición.[64] Después del robo de la hoja de Honor[65] y el posterior juramento del [[Orden de los Corredores del Viento\|Tercer Ideal]] por parte de [[Teft]], el Puente Cuatro se transportó al medio de la [[Batalla de la Explanada Thayleña]] utilizando la Puerta Jurada de Ciudad de Thaylen y defendieron la plataforma hasta el final de la batalla.[66] Después, el grupo recibió la tarea de trasladar volando a los heridos desde los puestos de triaje hasta la Puerta Jurada.[67]
 
-#### Emuli Offensive
- 
-Instead, Sigzil and most of the force of Windrunners and squires went to Emul. They were needed to fight against the [[Skybreakers\|Skybreakers]], who almost took down one of the coalition's new flying platforms that granted Dalinar and the [[Dieno\|Mink]] an aerial view of the battle before Sigzil and several others flew over to chase away the attackers. Dalinar looked to Sigzil, as companylord, to send groups back to Urithiru as scouts after the Fused invasion there disrupted communications. Despite finding that nothing was ostensibly wrong at the tower beyond supposed [[Fabrial\|fabrial]] malfunctions, Dalinar remained suspicious because he knew the enemy's powers would be able to put up a good front of life as usual; he asked Sigzil to send a group in secret to spy out the situation.
-In the field, the Windrunners continued their tradition of having a nightly stew for the group in their camp, and Sigzil took a turn telling stories one evening when Dalinar came to visit the camp to speak with [[Renarin\|Renarin]]. Later, when Dalinar determined the best way to learn about his abilities as a [[Bondsmith\|Bondsmith]] was to speak to the [[Herald\|Herald]] [[Ishar\|Ishar]], Sigzil took a small team, including the [[Order of Lightweavers\|Lightweaver]] [[Stargyle\|Stargyle]], to scout Ishar's location. When they returned, Stargyle used his abilities to create an illusion that played out what they saw as they flew over Ishar's pavilion. Dalinar ordered Sigzil to do another scouting mission while he spoke with [[Jasnah\|Jasnah]], though he was already decided that they would fly over to [[Tukar\|Tukar]] to meet Ishar.
+![[attachments/200px-Sigzil_by_paintweaver.jpg|]] 
 
->“*I … don't think he’s altogether sane, despite what Shalash says.*”
-\-Sigzil to Dalinar, about Ishar[80]
+#### Misión a Aimia
 
-Sigzil and four other Windrunners flew with Dalinar and [[Szeth\|Szeth]] to Tukar. Sigzil approached Ishar first, landing to speak with the Herald and to ensure that there was no trap set for them. He warned Dalinar against approaching the man, who seemed insane, and when Dalinar was determined to go through with it, Sigzil and the others who were of the Third Ideal summoned their Blades to better protect him. Ishar, convinced that Dalinar was Odium's champion come to fight him, summoned his [[Honorblade\|Honorblade]] and attacked Dalinar; Sigzil deflected his attack and fought against Ishar with the other four, but they were no match for the Herald. Ishar used his abilities to Connect the Windrunners one by one to the ground and drain their stormlight into it, effectively disabling them. After Szeth used [[Nightblood\|Nightblood]] to collapse the [[Perpendicularity\|perpendicularity]] Dalinar had opened, the Windrunners' Connections to the ground had also vanished. When Sigzil drew in stormlight again, though, he found that it didn't do much to dull the pain and tiredness.
-Shortly after, Ishar fled through another perpendicularity into [[Shadesmar\|Shadesmar]]. Sigzil and the others waited in the sky above the camp, then descended again when it seemed obvious that Ishar was not immediately coming back. They poked through the Herald's tent among several odd corpses covered in sheets, and Sigzil found a ledger detailing his experiments: records recounting how long each [[Spren\|spren]] had lived in the body the Herald had created for it in the [[Physical Realm\|Physical Realm]]. Appalled, the group fled back to their camp in Emul.
+Durante el siguiente año, Sigzil vinculó su propio spren, convirtiéndose en un Corredor del Viento de pleno derecho del Tercer Ideal.[68] Continuó organizando experimentos con luz tormentosa y enlaces con Kaladin, descubriendo que los enlaces inversos requieren una visualización del resultado deseado para que ocurran.[69] Él y otros Corredores del Viento actuaban como exploradores para Dalinar, yendo en misiones de reconocimiento a varios lugares. Sizil, [[Lyn]], y [[Leyten]] volaron a [[Akinah]], donde Leyten fue atacado desde detrás por unas sombras extrañas en las nubes que le drenaron su luz tormentosa.[70] Lyn y Sigzil apenas fueron capaces de rescatar a Leyten después de que su habilidad para usar las [[Potencia\|Potencias]] fallara.[71]
 
-#### Second Battle of Narak
-In the days leading up to the contest between Dalinar and Odium, Sigzil discovered a force of Fused approaching the Shattered Plains. Dalinar assigned Sigzil, as companylord of the Windrunners, to take charge of the defense of [[Narak\|Narak]], the end goal being to avoid losing the warcamps before the start of the contest. Sigzil, along with his spren, [[Vienta\|Vienta]], and the [[Dieno\|Mink]], developed a plan to defend Narak involving deliberately using two of the plateaus (Narak Four and Narak Three) as weak points, so that the defenders could maintain control of the key plateaus (Narak Prime, whose capture would count as the capture of the Shattered Plains as per the terms of Dalinar and Odium's contract, and Narak Two, the location of the Oathgate). The plan worked, though Sigzil's Radiant forces suffered huge losses as they were forced to face large numbers of the Fused, including a new brand, the Focused Ones, as well as a thunderclast, [[Kai-garnis\|Kai-garnis]]. [[Moash\|Moash]] arrived using an Elsegate, created by [[El\|El]] and [[Dai-Gonarthis\|Dai-Gonarthis]], which he used to bring further enemy reinforcements to continue the bombardment of Narak. Sigzil, with the help of the [[Order of Lightweavers\|Lightweaver]] [[Stargyle\|Stargyle]], deployed a subterfuge involving the illusion of a large stash of Stormlight-infused gemstones to cause the enemy to target the less-important Narak Three.
-[[Leyten\|Leyten]] and his spren, [[Ethenia\|Ethenia]], engaged Moash, and though Sigzil attempted to support, he was unable to stop both Radiant and spren from being killed as he watched, helpless. On the last day before the contest, with his forces having taken considerable losses and their Stormlight reserves all but gone (the Bondsmiths being lost in the [[Spiritual Realm\|Spiritual Realm]] and thus unavailable to produce more), Sigzil was about to call the retreat through the Narak Two [[Oathgate\|Oathgate]] when he received a message from [[Venli\|Venli]], who had arrived through the chasms with a small force of listeners, chasmfiends, and defector Heavenly Ones, including [[Leshwi\|Leshwi]]. Working with Venli, he wrote a treaty with the listeners giving them control of the Shattered Plains while becoming allies with Urithiru. Sigzil and Venli developed a plan in which Venli's forces pretend to join the Fused, take Narak, and then force the Fused to retreat from the Shattered Plains using the terms of the treaty. 
+#### Evacuación de Piedralar
 
->“*I've heard the name of my killer screamed on the lips of a dying man. And it’s not you.*”
-\-Sigzil fighting a Fused[86]
+Sigzil también formó parte de la expedición para evacuar [[Piedralar]], donde él y los otros entraron en combate contra los [[Fusionado\|Celestiales]].[72] Sigzil se enfrentó a [[Leshwi]], quién logró apuñalarlo en el pecho. El golpe debería haber sido fatal, pero Leshwi tubo compasión por Sigzil en deferencia a Kaladin, quien había perdonado la vida a otro Fusionado previamente. Kaladin ordenó a Sigzil tirar su lanza, inclinarse ante Leshwi, y retirarse de la batalla para cuidar a los escuderos.[23]
 
-#### Renouncing Oaths
-The plan worked, but at the last second before retreating, Moash arrived and used anti-Stormlight to make Sigzil fall out of the sky, breaking several bones and immobilizing him temporarily. Unable to use his powers, Sigzil couldn't stop Moash from cornering Vienta and attacking her with an anti-Stormlight weapon. Before Moash was able to deal the killing blow to the spren, Sigzil renounced his Windrunner oaths, thus making Vienta a deadeye, but saving her life.
+>“*Los Corredores del Viento… actuamos en contra de la ley de los honorspren. Seríamos los peores enviados, por culpa de… bueno, porque Kaladin no les cae muy bien, la verdad.*”
+>\- Sigzil a la coalición[27]
 
-### Dawnshard
-#### Becoming a Dawnshard
-Back in Urithiru, Sigzil spent a day recuperating under the care of [[Lirin\|Lirin]]. He was dazed from the pain of losing Vienta. His rest was interrupted when Wit rushed in and demanded that Sigzil take up Wit's Dawnshard. Odium had ascended to [[Retribution\|Retribution]], and if the new god discovered Wit held a Dawnshard, he could claim it for himself. Moments before Retribution located Wit, Wit transferred his Dawnshard to Sigzil. During the transfer, Sigzil learned that the Dawnshard's [[Intent\|Intent]] was "Exist". The transfer sent Sigzil to Shadesmar, and, as Retribution found Wit and destroyed his body, Sigzil fled, undetected. Since the birth of Retribution meant that Stormlight no longer existed, the Oathgates had ceased to function and Sigzil could not return to the Physical Realm. Instead, he traveled Shadesmar until he found the [[Iriali\|Iriali]] caravan undertaking the Fifth Journey. A non-Iriali family saw him and took pity on him, taking him aboard their car. On the cart, he met the [[Highspren\|highspren]] [[12124\|12124]], who had fled to Shadesmar after being rejected by [[Szeth\|Szeth]].
-Some time after this, Sigzil and 12124 decided to bond, making Sigzil a Skybreaker. 12124 also decided to change his name to [[Auxiliary\|Auxiliary]]. This name was derived from the insult delivered by [[Nale\|Nale's]] highspren when Auxiliary and Szeth decided to abandoned their bond. Sigzil and Auxiliary managed to swear up to the Fourth Ideal.
-Becoming a Dawnshard also left him with a warping of his [[Spiritweb\|spiritweb]] that he described as a "Torment": any attempt to hurt another person would cause his muscles to lock up, leaving him temporarily helpless. 
-In a moment of need, Sigzil, carrying the Dawnshard, reached out for Investiture to protect himself. Looking for Investiture, the Dawnshard found it in Auxiliary and started to use his essence to fuel Sigzil's abilities, burning him away. Sigzil just barely managed to stop it before Auxiliary was entirely burned away, which left the [[Highspren\|highspren]] with only his mind intact.
+### Jefe de compañía
 
-#### Giving Up the Dawnshard
-Eventually, Sigzil gave the Dawnshard to somebody else, and was unaware of who currently held it during his time on Canticle.
+Cuando volvieron a Uritiru, Dalinar eximió a Kaladin de su deber y le pidió que ascendiera a algunos de los otros Corredores del Viento.[68][8] Después de discutir el nuevo rol de Sigzil con él, Kaladin anunció a los otros que este sería ascendido al rango de jefe de compañía y supervisaría los asuntos administrativos diarios como suministros y reclutamiento.[8] Tomó un tiempo que los otros monarcas de la coalición se acostumbraran a Sigzil como líder y portavoz de los Corredores del Viento, ya que estaban acostumbrados a Kaladin. Sigzil confirmó en su siguiente encuentro que los Corredores del Viento ofrecerían su ayuda con la ofensiva en [[Emul]], luego sugirió que la coalición enviara un representante a los [[Honorspren\|honorspren]] para abordar el cese de los honorspren en la búsqueda de humanos con quienes vincularse como Radiantes. Exhibió un preciso entendimiento de la percepción de los honorspren, ofreciendo detalles de cómo los spren probablemente veían ahora a los humanos, el [[Vínculo Nahel\|vínculo Nahel]], y la [[Traición]], pero se negó a ir él mismo, explicando que era improbable que los honorspren recibieran bien a un Corredor del Viento.[27]
 
-#### The Night Brigade
-The Dawnshard given to Sigzil by Wit put him on the radar of the [[Night Brigade\|Night Brigade]], who began to hunt him down across the cosmere, despite the fact that Sigzil had already given the Dawnshard away. He attempted to explain to the Night Brigade that he was no longer a Dawnshard, but they continued to hunt him regardless, intending to capture his lingering [[Connection\|Connection]] to the Dawnshard by making a [[Hemalurgy\|Hemalurgic]] spike out of him, and using the Connection to locate the Dawnshard. Thus he was forced to continue running from them for decades. During this time, he had visited tens of planets, including [[Ashyn\|Ashyn]] and [[Threnody\|Threnody]].
-At some point, he came to an unnamed cavern planet on his run from the Night Brigade. During his stay, he stole a set of ragged clothes before Skipping to another planet.
+#### Ofensiva emuli
 
-  On Canticle
-### Canticle
-#### Arrival on Canticle
-After Nomad's visit to the cavern world, he skipped to a planet known as [[Canticle\|Canticle]]. After a short while he awoke, lying in the mud amid a group of prisoners. With only fifteen hundred BEUs left he couldn’t form a strong enough [[Connection\|Connection]] to the planet, leaving him unable to understand anyone around him.
-Soon after he awoke he was spotted by two government officials, they tried speaking to him but he couldn’t understand them. Eventually they decided to simply chain him down with the rest, leaving him to die in the sunlight. Nomad resisted them, trying to fight them. Unfortunately his torment prevented him from touching them, and the action drew the attention of a [[Charred\|Charred]]. He and Nomad fought, but eventually Nomad was overwhelmed when a second Charred showed up. After taking a hit to his side Nomad was left dazed, and the government officials chained him to the ground. While the Canticlites were firing up their engines Nomad summoned [[Auxiliary\|Auxiliary]] as a crowbar, breaking through the chain. He then made Auxiliary into a hook and chain, attaching it to one of the hoverbikes. It was at this point that the sunlight reached him, setting his skin aflame, he didn’t spend much time in the sunlight however, as he was immediately yanked out of the light by the hoverbike.
-They took him to the city of [[Union\|Union]]. Nomad was hauled upward and was brought up onto the surface of the city, where a crowd began to gather around him. The Cinder King noticed him and approached, questioning him and becoming angered when Nomad couldn't answer, due to not speaking his languages. This led the Cinder King to take off his glove and touch Nomad, recoiling in shock when nothing happened. Shortly afterwards, Nomad was seized by guards and dragged away as the city began to disassemble.
-He had golden bracers affixed to his forearms, before being dragged to the front into a muddy ring surrounded by ships situated in an arena formation. He noticed people in white cloaks bringing prisoners into the arena, before a group of charred rushed in after them. Nomad attempted to run, though was greatly slowed by the mud. He pulled himself on top of a box and was faced with a female charred, and he quickly realized that the Cinder King expected him to die in the area. Realizing this, he quickly fled and summoned his Shardblade in the mud as a crowbar, which he used to defend himself from the charred, eventually managing to disarm her. Following the disarming, Nomad fled up a pile of boxes and found one of the prisoners sitting at the top as well. From the boxes, he watched the rest of the arena. 
-Not long later, the female charred approached him again, and he managed to trick his Torment and pin her to the floor. Boasting to the Cinder King about his accomplishment. Consequently, a shock of cold ran through him, originating from the bracers, which quickly sent him into unconsciousness.
+![[attachments/200px-Sigzil_by_Esther_Schrader.jpg|]] 
+En vez de ir en la misiva de los honorspren, Sigzil y la mayoría de la fuerza de Corredores del Viento y sus escuderos fueron a Emul. Eran necesarios para luchar contra los [[Rompedores del Cielo]], quienes casi destruyen una de las nuevas plataformas voladoras de la coalición que permitía a Dalinar y a [[Dieno\|El Visón]] una vista aérea de la batalla antes de que Sigzil y algunos otros volaran allí para hacer huir a los atacantes.[73] Dalinar confió en Sigzil, como jefe de compañía, para  enviar a grupos de vuelta a Urithiru como exploradores después de que la invasión de los Fusionados cortara las comunicaciones. A pesar de no encontrar nada fuera de lo normal en la torre más allá del malfuncionamiento de los [[Fabrial\|fabriales]], Dalinar se mantuvo desconfiado porque sabía que los poderes del enemigo podrían aparentar que todo seguía con normalidad; pidió a Sigzil que enviara a un grupo en secreto para espiar la situación.[74]
 
-#### Escape From Union
->“*You should have kept reading. It’s not compassion that drives me, Cinder Fool. It’s not ruthlessness either. I really do only want to get away. But there’s one thing you need to know about my people. You promised me no tricks. And you should never break an oath to a Rosharan.*”
-\-Sigzil to the Cinder King
+En el campamento, los Corredores continuaron su tradición de comer un estofado en grupo por las noches en su campamento, y Sigzil tomó su turno para contar historias cuando una noche Dalinar vino a visitar el campamento para hablar con [[Renarin]].[75] Más tarde, cuando Dalinar decidió que la mejor manera de aprender sobre sus habilidades como [[Forjador de Vínculos]] era hablar con el [[Heraldo]] [[Ishar]], Sigzil llevó un pequeño equipo, incluyendo al [[Orden de los Tejedores de Luz\|Tejedor de Luz]] [[Sidéreo]], para explorar la localización de Ishar. Cuando volvieron, Sidéreo usó sus habilidades para crear una ilusión que mostró lo que habían visto mientras sobrevolaban el pabellón de Ishar. Dalinar ordenó a Sigzil hacer otra ronda de reconocimiento mientras él hablaba con [[Jasnah]], aunque ya había decidido que volarían hacia [[Tukar]] para reunirse con Ishar.[76]
 
-When Nomad awoke, he found himself manacled to a wall on the outside of a ship. Worried about what was about to happen, he considered various possible methods of escape. After giving up, he decided to watch the Cinder King as he placed his hand against a man, quickly turning him into a shriveled corpse, and shortly after forcibly turning a woman into a charred.
+>“*Yo… no creo que esté cuerdo del todo, por mucho que dijera Shalash.*”
+>\- Sigzil a Dalinar, sobre Ishar[77]
 
-#### Arrival at Beacon
-On Beacon, Hoid appeared to Nomad and apologized for what he did to him.
+Sigzil y otros cuatro Corredores del Viento volaron con Dalinar y [[Szeth]] hasta Tukar. Sigzil fue el primero en acercarse a Ishar, aterrizando para hablar con el Heraldo y asegurarse de que no había ninguna trampa preparada para ellos. Advirtió a Dalinar de no acerarse al hombre, el cual parecía loco, y cuando Dalinar continuó decidido a seguir con el plan, Sigzil y el resto, que habían jurado el Tercer Ideal, invocaron sus hojas para poder protegerlo mejor. Ishar, convencido de que Dalinar era el campeón de Odium que venía a luchar contra él, invocó su propia [[Hoja de Honor\|hoja de Honor]] y atacó a Dalinar; Sigzil desvió su ataque y luchó contra Ishar junto con los otros cuatro, pero no fueron rivales para el Heraldo. Ishar usó sus habilidades para Conectar a los Corredores uno a uno al suelo drenando así su luz tormentosa, incapacitándolos de forma eficaz. Después de que Szeth usara a [[Sangre Nocturna]] para colapsar la [[Perpendicularidad\|perpendicularidad]] que Dalinar había abierto, las conexiones de los Corredores del Viento con el suelo también habían desaparecido. Sin embargo, cuando Sigzil absorbió luz tormentosa otra vez, se dio cuenta que no le calmaba mucho el dolor o cansancio.[77]
 
-#### Rebellion against the Cinder King
-Eventually, Nomad began to lead a rebellion with the Beaconites in order to overthrow the Cinder King.
+Poco después, Ishar se escapó a través de otra perpendicularidad a [[Shadesmar]]. Sigzil y los demás esperaron en el cielo sobre el campamento, y luego descendieron otra vez cuando era obvio que Ishar no volvería inmediatamente. Hurgaron en la tienda del Heraldo en medio de varios cadáveres extraños cubiertos por sábanas, y Sigzil encontró un libro detallando sus experimentos: registros de cuánto tiempo cada [[Spren\|spren]] había sobrevivido en el cuerpo que el Heraldo había creado para ellos en el [[Reino Físico]]. Consternados, el grupo huyó de vuelta a su campamento en Emul.[77]
 
-#### Scadrian Research Facility
->“*What are their problems to us? You’re a mercenary, Rosharan. You know there are dozens of these little planets scattered around, all with their own backward monarchies and their own stupid ways of doing things. What, you want us to take in everyone who is having a bad day?*”
-\-The TimeTellers to Zellion and the Beaconites
+#### Segunda batalla de Narak
 
-Zellion used the Refugee and Lost Expatriate Bill of the [[Silverlight Codes of Interplanetary Conduct\|Silverlight Codes of Interplanetary Conduct]], requesting asylum in order to force the Scadrians to take him into their facility as a refugee. They agreed to allow him to enter and negotiate, under the condition that he only bring three people. He agreed to their terms and entered with Confidence, Contemplation, and Rebeke.
-Upon entering, he quickly noticed that the Scadrians were of the [[TimeTellers\|TimeTellers]] faction. The TimeTellers began to question if he had a Blade and what his role was in interstellar politics, of which he denied any involvement in, and questioned how he made it to Canticle, to which he lied and claimed he came through Shadesmar. He quickly learned that they were providing the Cinder King with technology and knowledge in exchange for sunhearts, to which he responded with great fury. He attempted to tell them that he was a tyrant, to which they responded that they cared not, angering him further, though he didn't speak his objections.
-Confidence, Contemplation, and Rebeke lost all hope of salvation at their rejection of their pleas, and left the facility, kindly telling Zellion to stay with his own kind. Exhausted, Nomad settled at a wall and began to rest. Awakening after the Beaconites leave, he watched with the Scadrians as they made their last stand before surrendering to the Cinder King. Rage and self-hatred boiled in his mind as he watched the Cinder King's forces round up the Beaconites, berating himself for being the man who runs away. In his emotions, he muttered his Radiant Oaths once again but to no avail. He surmised that the previous breaking of his Oaths have restricted his access to making them again. He curled up into a ball and began to cry before realizing the silence within the room. Standing up again, he witnessed as the Charred that had attacked the Beaconites were retreating with their sunhearts, leaving Beacon and its people to burn in the sun.
-In a moment of carelessness, his discussion with Auxillary is noticed by a female Scadrian who presses him on the issue. Zellion deflected the comment and asked what they were working on in response. The Scadrian scientist revealed that they had found a way to recharge the sunhearts, showing off an overcharged one they were experimenting on. Zellion thought back on his musing about the unique current of the world and realized how: a person can give a sliver of their heat into the sunheart before leaving it out in the sun. The subsequent resistance by the portion of that person's soul causes the sunheart to swell with Investiture, much like an incandecent bulb. A similar process could be done using special Investiture too, which allowed for the creation of the Charred's sunhearts.
-Zellion asked the researcher why they had not revealed this information to the people of Canticle but the researcher responded that they did not wish to give away such useful information. Consumed by his desire to help the Beaconites, fragments of dead spren began to manifest around him. This quickly revealed his deception, but Zellion managed to grab the overcharged sunheart before being Pushed by the Scadrians. The Scadrians quickly realized that he was the man who was wanted by the Night Brigade but before they could go further, Auxillary was manifested into a Shardblade. Using the sword, Zellion threatened the Scadrians into freeing him before he began running towards the Beaconites with less than five minutes until sunrise.
+En los días previos a la contienda entre Dalinar y Odium, Sigzil descubrió una fuerza de Fusionados acercándose a las Llanuras Quebradas.[78] Dalinar asignó a Sigzil, como jefe de compañía de los Corredores del Viento, que se encargara de la defensa de [[Narak]], con el objetivo final de evitar la pérdida de los campamentos de guerra antes del inicio del duelo. Sigzil, junto con su spren, [[Vienta]], y [[Dieno\|el Visón]], desarrollaron un plan para defender Narak que implicaba utilizar deliberadamente dos de las mesetas (Narak Cuatro y Narak Tres) como puntos débiles, para que los defensores pudieran mantener el control de las mesetas clave (Narak Principal, cuya captura contaría como la captura de las Llanuras Quebradas según los términos del contrato de Dalinar y Odium, y Narak Dos, la ubicación de la Puerta Jurada).[79][30] El plan funcionó, aunque las fuerzas Radiantes de Sigzil sufrieron enormes pérdidas al verse obligadas a enfrentarse a un gran número de Fusionados, incluyendo una nueva marca, los Enfocados, así como un tronador, [[Kai-garnis]].[80][81] [[Moash]] llegó usando una Puerta de lo Otro creada por [[El]] y [[Dai-Gonarthis]], que usó para traer más refuerzos enemigos para continuar el ataque a Narak.[82] Sigzil, con la ayuda del [[Tejedores de Luz\|Tejedor de Luz]] [[Sidéreo]], desplegó un engaño que consistía en la ilusión de un gran alijo de gemas infundidas con luz tormentosa para hacer que el enemigo se centrara en la menos importante, Narak Tres.[83]
 
-#### Saving the Beaconites
-As he ran, Auxillary notified him that he would not be able to reach the Beaconites before dawn by only running. The timeframe had left only one option, flight. Auxillary told Zellion that he would burn himself to fuel this flight, for he was a Knights Radiant as well and his oaths were never broken. Zellion felt the warmth of his companion's soul swell around him as Auxillary ceased to be, leaving only the dead Shardblade behind. Shardplate formed around Zellion as he flew with the sunrise, flames billowing from behind him in the shape of the Skybreaker glyph.
+[[Leyten]] y su spren, [[Ethenia]], se enfrentaron a Moash, y aunque Sigzil intentó apoyarlo, no pudo evitar que tanto Radiante como spren fueran asesinados mientras él observaba, impotente.[84] En el último día antes del duelo, con sus fuerzas habiendo sufrido pérdidas considerables y sus reservas de luz tormentosa prácticamente agotadas (los Forjadores de Vínculos se habían perdido en el [[Reino Espiritual]] y, por tanto, no estaban disponibles para producir más), Sigzil estaba a punto de llamar a la retirada a través de la [[Puerta Jurada]] de Narak Dos cuando recibió un mensaje de [[Venli]], que había llegado a través de los abismos con una pequeña fuerza de oyentes, abismoides y Celestiales desertores, incluyendo a [[Leshwi]].[85] Trabajando con Venli, escribió un tratado con los oyentes dándoles el control de las Llanuras Quebradas mientras se convertían en aliados de Urithiru. Sigzil y Venli desarrollaron un plan en el que las fuerzas de Venli pretendían unirse a los Fusionados, tomar Narak,[33] y luego forzar a los Fusionados a retirarse de las Llanuras Quebradas usando los términos del acuerdo.
+
+>“*Pero he oído el nombre de mi asesino chillado por los labios de un moribundo. Y no eres tú.*”
+>\- Sigzil luchando contra un Fusionado[85]
+
+El plan funcionó, pero en el último segundo antes de retirarse, Moash llegó y utilizó la luz tormentosa para hacer que Sigzil cayera del cielo, rompiéndole varios huesos e inmovilizándolo temporalmente. Incapaz de usar sus poderes, Sigzil no pudo evitar que Moash acorralara a Vienta y la atacara con un arma con antiluz tormentosa. Antes de que Moash pudiera asestar el golpe mortal a la spren, Sigzil renunció a sus juramentos de Corredor del Viento, convirtiendo así a Vienta en una ojumuerta, pero salvándole la vida.[33]
+
+### Esquirla del Amanecer
+
+#### Convertido en Esquirla del Amanecer
+
+De vuelta en Urithiru, Sigzil pasó un día recuperándose bajo los cuidados de [[Lirin]]. Estaba aturdido por el dolor de haber perdido a Vienta. Su descanso se vio interrumpido cuando Sagaz entró corriendo y exigió que Sigzil se hiciera cargo de la Esquirla del Amanecer de Sagaz. Odium había ascendido a [[Represalia]], y si el nuevo dios descubría que tenía una Esquirla del Amanecer, podría reclamarla para sí. Momentos antes de que Represalia localizara a Sagaz, este transfirió su Esquirla del Amanecer a Sigzil. Durante la transferencia, Sigzil se enteró de que la [[Intención]] de la Esquirla del Amanecer era "Existe". La transferencia envió a Sigzil a Shadesmar y, cuando Represalia encontró a Sagaz y destruyó su cuerpo, Sigzil huyó sin ser detectado.[38] Dado que el nacimiento de Represalia significaba que la luz tormentosa ya no existía, las Puertas Juradas habían dejado de funcionar y Sigzil no podía regresar al Reino Físico. En su lugar, viajó por Shadesmar hasta que encontró la caravana [[Iriali\|iriali]] que emprendía el Quinto Viaje. Una familia no iriali lo vio y se apiadó de él, llevándolo a bordo de su carro. Allí conoció al [[Altospren\|altospren]] [[12124]], que había huido a Shadesmar tras ser rechazado por [[Szeth]].[86]
+
+Algún tiempo después de esto, Sigzil y 12124 decidieron vincularse, convirtiendo a Sigzil en un Rompedor del Cielo. 12124 también decidió cambiar su nombre a [[Auxiliar]].[2] Este nombre deriva del insulto que le dedicó el altopren de [[Nale]] cuando Auxiliar y Szeth decidieron abandonar su vínculo.[87] Sigzil y Auxiliar consiguieron jurar hasta el Cuarto Ideal.[29]
+
+Convertirse en una Esquirla del Amanecer también le provocó una distorsión de su [[Redespíritu\|redespíritu]] que describió como un «tormento»: cualquier intento de hacer daño a otra persona provocaba que sus músculos se bloquearan, dejándolo temporalmente indefenso.
+
+En un momento de necesidad, Sigzil, cargando con la Esquirla del Amanecer, buscó la Investidura para protegerse. Buscando Investidura, la Esquirla del Amanecer la encontró en Auxiliar y empezó a usar su esencia para alimentar las habilidades de Sigzil, quemándolo.[37] Este apenas consiguió detenerlo antes de que Auxiliar se quemara por completo, lo que dejó al [[Altospren\|altospren]] con solo su mente intacta.[88][37]
+
+#### Renuncia de la Esquirla del Amanecer
+
+Con el tiempo, Sigzil le dio la Esquirla del Amanecer a otra persona y no supo quién la tenía durante su estancia en Cántico.[14]
+
+#### La Brigada Nocturna
+
+La Esquirla del Amanecer que Sagaz le dio a Sigzil lo puso en el punto de mira de la [[Brigada Nocturna]], que comenzó a perseguirlo por todo el Cosmere, a pesar de que Sigzil ya había entregado la Esquirla del Amanecer.[89] Intentó explicarle a la Brigada Nocturna que ya no la tenía, pero a pesar de ello siguieron persiguiéndolo, con la intención de capturar su persistente [[Conexión]] con la Esquirla del Amanecer haciendo con él un clavo [[Hemalurgia\|hemalúrgico]], y usando la Conexión para localizar la Esquirla del Amanecer.[2] Por ello, se vio obligado a seguir huyendo de ellos durante décadas.[26] Durante este tiempo, había visitado numerosos planetas,[88][16][90][91] incluyendo [[Ashyn]] y [[Treno]].[4][92]
+
+En algún momento, llegó a un planeta cavernario de nombre desconocido huyendo de la Brigada Nocturna. Durante su estancia, robó un conjunto de ropas andrajosas antes de saltar a otro planeta.[15]
+
+![[attachments/400px-The_Sunlit_Man_by_Diego_López.jpg|En Cántico]] 
+
+### Cántico
+
+#### Llegada a Cántico
+
+Tras su visita al mundo de las cavernas, saltó a un planeta conocido como [[Cántico]]. Al poco tiempo despertó, tumbado en el barro en medio de un grupo de prisioneros. Con solo mil quinientos UEA que le quedaban, no pudo formar una [[Conexión]] con el planeta, dejándolo incapaz de entender a nadie a su alrededor.[5]
+
+Poco después de despertarse, fue visto por dos funcionarios del gobierno, que intentaron hablar con él pero no los entendía. Al final decidieron encadenarlo con el resto, dejándolo morir a la luz del sol. Nómada se resistió, intentando luchar contra ellos. Por desgracia, su tormento le impedía tocarlos, y la acción atrajo la atención de un [[Chamuscado]]. Él y Nómada lucharon, pero con el tiempo se vio abrumado cuando apareció otro como él. Tras recibir un impacto en el costado, quedó aturdido y los oficiales lo encadenaron al suelo. Mientras los habitantes de Cántico encendían sus motores, Nómada invocó a [[Auxiliar]] como palanca, rompiendo la cadena. A continuación, lo convirtió en un gancho y una cadena, atándolo a una de las motos aerodeslizadoras. Fue en este punto cuando la luz del sol llegó a él, encendiendo su piel en llamas, sin embargo, no pasó mucho tiempo en la luz del sol, ya que fue inmediatamente arrastrado fuera de la luz por el aerodeslizador.[5]
+
+Lo llevaron a la ciudad de [[Unión]].[5] Nómada fue arrastrado hacia arriba y llevado a la superficie de la ciudad, donde una multitud comenzó a reunirse a su alrededor.[4] El Rey Incandescente se fijó en él y se acercó, interrogándolo y enfadándose cuando Nómada no pudo responder, debido a que no hablaba su idioma.[4] Esto llevó al Rey Incandescente a quitarse el guante y tocar a Nómada, retrocediendo conmocionado cuando no ocurrió nada. Poco después, Nómada fue apresado por los guardias y arrastrado mientras la ciudad comenzaba a desmantelarse.[4]
+
+Le colocaron unos brazaletes dorados en los antebrazos, antes de arrastrarlo al frente, a un anillo de barro rodeado de naves situadas formando un estadio.[93] Vio que unos hombres con capas blancas llevaban prisioneros al estadio, antes de que un grupo de chamuscados se precipitara tras ellos. Nómada intentó correr, aunque el barro lo frenó en seco. Se subió a una plataforma y se enfrentó a una mujer chamuscada, y rápidamente se dio cuenta de que el Rey Incandescente esperaba que muriera allí. Al darse cuenta, huyó rápidamente e invocó su hoja esquirlada en el barro a modo de palanca, que utilizó para defenderse de la chamuscada, logrando desarmarla finalmente. Tras el desarme, Nómada huyó hacia una pila de cajas y encontró a uno de los prisioneros sentado en lo alto.[93] Desde las cajas, observó el resto del estadio.
+
+No mucho después, la hembra chamuscada se le acercó de nuevo, y él consiguió engañar a su Tormento e inmovilizarla en el suelo. Jactándose ante el Rey Incandescente de su hazaña. En consecuencia, una descarga de frío lo recorrió, originada en los brazales, que rápidamente lo dejó inconsciente.[93]
+
+#### Huida de Unión
+
+>“*Tendrías que haber seguido leyendo. No es la compasión lo que me mueve, Necio Incandescente. Ni tampoco la crueldad. De veras que lo único que quiero es marcharme. Pero hay una cosa que deberías saber sobre mi gente. Me has prometido que no habría trucos. Y nunca deberías romper el juramento que le haces a un roshariano.*”
+>\- Sigzil al Rey Incandescente
+
+Cuando Nómada despertó, se encontró maniatado a una pared en el exterior de una nave.[94] Preocupado por lo que estaba a punto de ocurrir, consideró varios métodos posibles para escapar.[94] Tras darse por vencido, decidió observar al Rey Incandescente mientras colocaba su mano contra un hombre, convirtiéndolo rápidamente en un cadáver arrugado, y poco después convirtiendo por la fuerza a una mujer en una chamuscada.[94]
+
+#### Llegada a Baliza
+
+En Baliza, Hoid se le apareció a Nómada y le pidió perdón por lo que le había hecho.[89]*[expandir]*
+
+#### Rebelión contra el Rey Incandescente
+
+Con el tiempo, Nómada comenzó a liderar una rebelión con los habitantes de Baliza para derrocar al Rey Incandescente.*[Falta cita]**[expandir]*
+
+#### Puesto de investigación scadriano
+
+>“*¿Qué más nos dan a nosotros sus problemas? Eres mercenario, roshariano. Sabes que hay decenas de planetas pequeños como este repartidos por ahí, todos con sus monarquías subdesarrolladas y sus propias maneras estúpidas de hacer las cosas. ¿Qué pasa, quieres que acojamos a todo el mundo que esté teniendo un mal día?*”
+>\- Los Decidores del Tiempo a Zellion y los balizanos
+
+Zellion utilizó la Ley de Refugiados y Expatriados Perdidos de los [[Códigos de Luzdeplata para la Conducta Interplanetaria]], solicitando asilo para obligar a los scadrianos a acogerlo en sus instalaciones como refugiado.[95] Accedieron a dejarlo entrar y negociar, con la condición de que solo llevara a tres personas.[95] Aceptó las condiciones y entró con Confianza, Contemplación y Rebeke.[95]
+
+Al entrar, se dio cuenta rápidamente de que los scadrianos eran de la facción de los [[Decidores del Tiempo]].[24] Estos empezaron a preguntarle si tenía una hoja y cuál era su papel en la política interestelar, a lo que él negó cualquier implicación, y le preguntaron cómo había llegado a Cántico, a lo que mintió y afirmó que había llegado a través de Shadesmar.[24] Rápidamente se enteró de que estaban proporcionando al Rey Incandescente tecnología y conocimientos a cambio de soles corazón, a lo que respondió con gran furia. Intentó decirles que era un tirano, a lo que ellos respondieron que no les importaba, enfureciéndolo aún más, aunque no expresó sus objeciones.[24]
+
+Confianza, Contemplación y Rebeke perdieron toda esperanza de salvación al ver rechazadas sus súplicas y abandonaron las instalaciones, diciendo amablemente a Zellion que se quedara con los suyos.[24] Agotado, Nómada se acomodó junto a una pared y empezó a descansar.[24]
 
 ### UTol
-Following his overthrow of the Cinder King, Zellion Skipped to another planet, finding himself on the planet [[UTol\|UTol]].
 
-### Space Age
-Sigzil is still around, and [[Starling\|Starling]] knows him and presumably has been in contact with him together with [[Hoid\|Hoid]].
+Tras derrocar al Rey Incandescente, Zellion saltó a otro planeta, y se encontró en [[UTol]].[96]
 
-## Relationships
-### Auxiliary
-He and Auxiliary have a very complex and ambivalent relationship that mixes amicability and judgement.
-Auxiliary is his second spren, bonded after the bond ended with his first. Auxiliary ultimately gives his life to give Sigzil a last burst of power in order to help him protect his own life and that of the Beaconites, burning away his own essence.
+## Relaciones
+
+### Auxiliar
+
+Él y Auxiliary tienen una relación muy compleja y ambivalente que mezcla la amistad con el juicio crítico.*[Falta cita]**[expandir]*
+
+Auxiliar es su segundo spren, vinculado después de que finalizara su vínculo con su primer spren.[32] Auxiliar finalmente da su vida para dar a Sigzil una última dosis de poder para ayudarlo a proteger su propia vida y la de los balizanos, quemando su propia esencia.[97][98][96]
 
 ### Vienta
-Both Sigzil and Vienta are very scholar-like. Sigzil thinks Vienta's sharp mind is brilliant, despite how other honorspren teased her for it. Sigzil can get all kinds of information in meetings or battle from her, ranging from a tidbit the Heralds mentioned about how many Fused there are, to the amount of lashings required to pierce a Focused One. After their bond was broken, Vienta did not wish to see him but understood why he did it.
 
-### Cinder King
-Sigzil has a highly antagonist relationship with the Cinder King, and led a rebellion against him during his time on Canticle. He considers him a tyrant, and considers him to have more ego than intellect.
-The Cinder King himself is facinated with Sigzil as a result of his Worldhopper status.
+Sigzil y Vienta son muy académicos. Sigzil cree que la aguda mente de Vienta es brillante, a pesar de que otros honorspren se burlaban de ella por esto.[30] Sigzil puede obtener de ella todo tipo de información en reuniones o batallas, desde un dato que mencionaron los Heraldos sobre cuántos Fusionados hay, hasta la cantidad de enlaces necesarios para perforar a un Enfocado. Después de romper su vínculo, Vienta no deseaba verlo, pero comprendía por qué lo había hecho.[86]
+
+### El Rey Incandescente
+
+Sigzil mantiene una relación altamente antagonista con el Rey Incandescente, y lideró una rebelión contra él durante su tiempo en Cántico.*[Falta cita]* Lo considera un tirano,[99][24] y opina que tiene más ego que intelecto.[99]
+
+El propio Rey Incandescente está fascinado con Sigzil debido a su condición de saltamundos.*[Falta cita]**[expandir]*
 
 ### Hoid
-Sigzil has a very strained relationship with Hoid. Before his enslavement, they have a rather amicable relationship, traveling the world and learning about different cultures. Hoid often has to help get him out of trouble, like when he is arrested three times in Babatharnam.
-Later, Sigzil hates him for abandoning him when he becomes a slave at the Shattered Plains and doing nothing to help despite knowing how much he was suffering. For a long period during his slavery, he believed that Hoid thought him dead. Despite his hatred of Hoid, he still agrees to take on the Dawnshard for him for the good of the cosmere. He also finds some degree of guidance in his teachings.
-Hoid himself feels shame at how he treated Sigzil, knowing that his lack of action was wrong.
+
+Sigzil tiene una relación muy tensa con Hoid. Antes de su esclavitud, tenían una relación bastante amistosa, viajando por el mundo y aprendiendo sobre diferentes culturas.*[Falta cita]* Hoid a menudo tiene que ayudarlo a salir de problemas, como cuando es arrestado tres veces en Babazarnam.[45]
+
+Más tarde, Sigzil lo odia por abandonarlo cuando se convierte en esclavo en las Llanuras Quebradas y no hacer nada por ayudarlo a pesar de saber lo mucho que estaba sufriendo.[89] Durante un largo periodo de su esclavitud, creyó que Hoid lo daba por muerto.[17] A pesar de su odio hacia Hoid, acepta hacerse cargo de la Esquirla del Amanecer por el bien del Cosmere.[37] También encuentra cierto grado de orientación en sus enseñanzas.[10]
+
+El propio Hoid siente vergüenza por cómo trató a Sigzil, sabiendo que su falta de acción estuvo mal.[89]
 
 ### Kaladin
-At first, Sigzil despises what Kaladin tries to do to help [[Bridge Four\|Bridge Four]], but he slowly warms up to his efforts. Eventually Sigzil looks up to [[Kaladin\|Kaladin]] and is glad to help him with the administrative side of training the [[Bridgemen\|bridgemen]] and later the [[Windrunners\|Windrunners]], though he wishes his relationship with Kaladin were more clear cut. 
-Kaladin helps Sigzil see that failing the exams in [[Azir\|Azir]] isn't such a bad thing, as he is now with a group of people who really appreciate him; Sigzil realizes that he is glad he found his way to Bridge Four. Kaladin listens when Sigzil speaks, finding himself remembering later things that Sigzil had told him about different parts of the world. He feels confident enough in Sigzil to name him one of the first lieutenants and later to transfer command of the Windrunners to him after his retirement.
-[[Odium\|Odium]] exploits Kaladin's care for Sigzil by showing him visions of Sigzil fighting other members of Bridge Four and telling him with his dying breaths that he should have let the rest of them just die on the [[Shattered Plains\|Shattered Plains]].
 
-### Zeal
-Upon initially meeting Sigzil, Zeal was extremely wary of him. While the two are first meeting with the Greater Good, Zeal keeps close watch over Nomad the entire time and keeps his hand on the device to activate Nomad's bracers. When instructed to remove the bracers, Zeal confirms the order with the Greater Good twice before complying. Slowly overtime, Sigzil gains Zeal's trust; his outlook moving from hostility, to a sarcastic contempt of Nomad's apparent ignorance, to acceptance, and finally to reliance and friendship.
+Al principio, Sigzil desprecia lo que Kaladin intenta hacer para ayudar al [[Puente Cuatro]], pero lentamente va apreciando sus esfuerzos.[46][11] Al final, Sigzil admira a [[Kaladin]] y lo ayuda gustosamente con el lado administrativo de entrenar a los [[Hombre del puente\|hombres del puente]] y más tarde a los [[Corredores del Viento]], aunque le gustaría que su relación con Kaladin fuera más clara.
 
-## Trivia
-Despite being Hoid's apprentice, Sigzil had never been brought off Roshar by Hoid, and did not leave Roshar until after the [[Night of Sorrows\|Night of Sorrows]] when he left with the [[Iriali\|Iriali]] caravan.
-The Azish word for Nomad is close to Sigzil.
-Sigzil learned how to read Alethi women's script when he was in school.
-Zellion was first revealed as the final stretch goal for the Stormlight Premium Miniatures Kickstarter run by Brotherwise Games.
-While Zellion is shown wielding a white [[Shardblade\|Shardblade]] in the Kickstarter image, this is just a placeholder commonly used in [[Ben McSweeney\|Ben McSweeney's]] concept art.
-Johnny O'Neal, the president of Brotherwise Games, had indicated that Zellion would be a new character and not an alias of an existing character. This was a misunderstanding on his own part, and what Brandon meant was it was a new addition to the minifigure collection, and not necessarily a new character in and of itself.
-Zellion shares his name with the protagonist of *[[The Sixth Incarnation of Pandora\|The Sixth Incarnation of Pandora]]*, Brandon's unpublished fifth novel. In that book, Zellion is a soldier made immortal through advanced technology which is also slowly driving him insane. Brandon has confirmed the origin of the name and stated that Zellion will "kind of" be related to the previous version of the character, but reimagined for the cosmere.
-Brandon also used the name Zellion for his character in a playthrough of the video game **.
-While on Canticle, Sigzil claims to have a card from Hoid that allows him to laugh at kings.
-Even though Sigzil did not swear the Fourth Ideal of the Windrunners, which grants access to plate, the armor spren that appear next to him in the research facility on Canticle are from both the Windrunner and the Skybreaker order.
+Kaladin ayuda a Sigzil a darse cuenta que suspender los exámenes en [[Azir]] no es una cosa tan mala, ya que ahora está con un grupo de gente que lo aprecia de verdad; Sigzil se da cuenta de que se alegra de haber encontrado su camino hasta el Puente Cuatro.[13] Kaladin escucha cuando Sigzil habla, y a veces recuerda más tarde cosas que Sigzil le cuenta sobre diferentes partes del mundo.[100] Kaladin confía lo suficiente en Sigzil para nombrarlo uno de sus primeros lugartenientes y, más tarde, transferirle el comando de los Corredores del Viento después de retirarse.[52][8]
 
+[[Odium]] se aprovecha del cariño que Kaladin siente por Sigzil al enseñarle visiones de Sigzil luchando contra otros miembros del Puente Cuatro y diciéndole con su último aliento que debería haberlos dejado morir a todos en las [[Llanuras Quebradas]].[101]
 
-https://coppermind.net/wiki/Sigzil
+### Fervor
+
+Al conocer inicialmente a Sigzil, Fervor se mostró extremadamente receloso con él.[19] Mientras ambos se encontraban por primera vez con el Bien Mayor, Fervor mantuvo una vigilancia constante sobre Nómada y mantuvo su mano sobre el dispositivo para activar los brazales de Nómada.[19][36] Cuando se le indicó retirar los brazales, Fervor confirmó la orden con el Bien Mayor dos veces antes de cumplirla.[36] Con el tiempo, Sigzil fue ganándose lentamente la confianza de Fervor; su actitud pasó de la hostilidad,[19][36] a un desprecio sarcástico ante la aparente ignorancia de Nómada,[102] luego a la aceptación,[103] y finalmente a la dependencia y amistad.[41][104][29]
+
+## Curiosidades
+
+- A pesar de ser el aprendiz de Hoid, Sigzil nunca había sido llevado fuera de Roshar, y no abandonó Roshar hasta después de la [[Noche de las Penas]] cuando partió con la caravana [[Iriali\|iriali]].[105][86]
+
+- La palabra azishiana para «nómada»" se parece a Sigzil.[6]
+
+- Sigzil aprendió a leer la escritura femenina alezi cuando estaba en la escuela.[106]
+
+- Zellion se reveló por primera vez como el objetivo final del Kickstarter de miniaturas premium de *El archivo de las tormentas* dirigido por Brotherwise Games.[107]
+
+- Aunque Zellion aparece blandiendo una [[Hoja esquirlada\|hoja esquirlada]] blanca en la imagen del Kickstarter, se trata de un simple elemento utilizado habitualmente en el arte conceptual de [[Ben McSweeney]].[108]
+
+- Johnny O'Neal, el presidente de Brotherwise Games, había indicado que Zellion sería un personaje nuevo y no un alias de un personaje existente.[108] Esto fue un malentendido por su parte, y lo que Brandon quería decir era que era una nueva adición a la colección de minifiguras, y no necesariamente un nuevo personaje en sí mismo.*[Falta cita]*
+
+- Zellion comparte nombre con el protagonista de *[[The Sixth Incarnation of Pandora]]*, la quinta novela inédita de Brandon. En ese libro, Zellion es un soldado convertido en inmortal gracias a una avanzada tecnología que también lo está volviendo loco poco a poco.[109] Brandon ha confirmado el origen del nombre y ha afirmado que Zellion estará "más o menos" relacionado con la versión anterior del personaje, pero reimaginado para el Cosmere.[110]
+
+- Brandon también utilizó el nombre de Zellion para su personaje en una partida del videojuego *Elden Ring*.[111]
+
+- Mientras está en Cántico, Sigzil afirma tener una carta de Hoid que le permite reírse de los reyes.
+
+- Aunque Sigzil no juró el Cuarto Ideal de los Corredores del Viento, que otorga acceso a la armadura, los spren de armadura que aparecen junto a él en las instalaciones de investigación de Cántico pertenecen tanto a la orden de los Corredores del Viento como a la de los Rompedores del Cielo.

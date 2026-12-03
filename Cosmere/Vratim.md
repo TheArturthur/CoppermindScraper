@@ -1,16 +1,15 @@
-|**Vratim**|
+---
+url: "https://es.coppermind.net/wiki/Vratim"
+---
+|**Vratim **||
 |-|-|
-|**Died**|ca 1176|
-|**Abilities**|[[Order of Windrunners\|Windrunner]]|
-|**Bonded With**|[[Yunfah\|Yunfah]]|
-|**Groups**|[[Knight Radiant\|Knight Radiant]] |
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Fallecido **|ca 1176|
+|**Capacidades **|[[Orden de los Corredores del Viento\|Corredor del Viento]]|
+|**Vinculado con **|[[Yunfah]]|
+|**Grupo **|[[Caballero Radiante]] ([[Orden de los Corredores del Viento\|Corredores del Viento]])|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Vratim** is a [[Windrunner\|Windrunner]] on [[Roshar\|Roshar]].
-After Vratim's death during a battle several months before the evacuation of [[Hearthstone\|Hearthstone]], their spren, [[Yunfah\|Yunfah]], was the only [[Honorspren\|honorspren]] left that was willing to bond a [[Knights Radiant\|Radiant]] but did not have a bond yet.
+**Vratim** es un [[Corredor del Viento]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Vratim
+Después de la muerte de Vratim durante una batalla varios meses antes de la evacuación de [[Piedralar]], su spren, [[Yunfah]], fue el único [[Honorspren\|honorspren]] que quedaba dispuesto a vincularse con un [[Caballero Radiante\|Radiante]] que no tubiera ya un vínculo.[1]

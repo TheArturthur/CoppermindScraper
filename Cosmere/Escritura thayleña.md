@@ -1,176 +1,99 @@
-|**Escritura thayleña**|
+---
+url: "https://es.coppermind.net/wiki/Escritura_thayleña"
+---
+|**Escritura thayleña **||
 |-|-|
-||
-|**Relacionado con**|[[Thaylenah\|Thaylenah]]|
-|**Tipo**|Language|
-|**Mundo de origen**|[[Roshar\|Roshar]]|
-|**Universo de origen**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Mapa-Tierras-Heladas.png]]||
+|**Relacionado con **|[[Thaylenah]]|
+|**Tipo **|Idiomas|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Juramentada\|Juramentada]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Juramentada]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Thaylen script** is the system of writing used by [[Thaylen\|Thaylen]] men and women. Contrary to [[Vorin\|Vorin]] tradition, Thaylen men may learn to read and write.
+La **escritura thayleña** es el sistema de escritura utilizado por los hombres y mujeres [[Thayleño\|thayleños]]. En contra de lo que dicta la tradición [[Vorin\|vorin]], los hombres thayleños pueden aprender a leer y escribir.[1]
 
-## Sumario
+## Estructura
 
-1 Structure. [[#Structure]] 
+La escritura thayleña es un abyad y por tanto no emplea vocales, lo que refleja la propensión de los thayleños a utilizar grupos consonánticos. Los caracteres utilizados en la escritura thayleña se asemejan bastante a la forma básica de los [[Glifos\|glifos]] vorin, aunque se prescinde del uso de la simetría bilateral. Se conocen trece letras del alfabeto thayleño. Al igual que la [[Escritura femenina\|escritura femenina]], la escritura thayleña es simplemente una transliteración del inglés, en la que se omiten los sonidos vocálicos. Generalmente la escritura se orienta de manera vertical, si bien a veces se le da la vuelta y se lee de izquierda a derecha. Las letras pueden distorsionarse ligeramente para que cuadren entre sí por motivos meramente estéticos.[2]
 
-1. [[#Thaylen Script Characters]] 
+### Caracteres de la escritura thayleña
 
-
-2 Examples of Thaylen script. [[#Examples of Thaylen script]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
-
-
-## Structure
-Thaylen script is an , and thus does not write vowels, which reflects the Thaylen proclivity towards consonant clusters. The characters used in Thaylen script strongly resemble the basic form of Vorin [[Glyphs\|glyphs]], though use of bilateral symmetry is neglected. There are thirteen known letters in Thaylen script. As with [[Women's script\|women's script]], Thaylen script is merely transliterated English, with vowel sounds ignored. Writing is usually oriented vertically, though the script is sometimes turned on its side and read left to right. Letters may be distorted slightly to make letters fit together, for aesthetics.
-
-### Thaylen Script Characters
-
-
-
+- ![[attachments/Thaylen_script_T.svg]] 
 
 **T**
 
-
-
-
-
+- ![[attachments/Thaylen_script_D.svg]] 
 
 **D**
 
-
-
-
-
+- ![[attachments/Thaylen_script_R.svg]] 
 
 **R**
 
-
-
-
-
+- ![[attachments/Thaylen_script_L.svg]] 
 
 **L**
 
-
-
-
-
+- ![[attachments/Thaylen_script_S.svg]] 
 
 **S**
 
-
-
-
-
+- ![[attachments/Thaylen_script_Z.svg]] 
 
 **Z**
 
+- ![[attachments/Thaylen_script_N-M.svg]] 
 
+**N y M**
 
-
-
-
-**N & M**
-
-
-
-
-
+- ![[attachments/Thaylen_script_SH.svg]] 
 
 **SH**
 
-
-
-
-
+- ![[attachments/Thaylen_script_H.svg]] 
 
 **H**
 
+- ![[attachments/Thaylen_script_P-F.svg]] 
 
+**P y F**
 
+- ![[attachments/Thaylen_script_V-W.svg]] 
 
+**V y W**
 
-
-**P & F**
-
-
-
-
-
-
-**V & W**
-
-
-
-
-
+- ![[attachments/Thaylen_script_K.svg]] 
 
 **K**
 
+- ![[attachments/Thaylen_script_J-G.svg]] 
 
+**J y G**
 
+## Ejemplos de escritura thayleña
 
+- ![[attachments/601px-Plano-Ciudad-Thaylen.png]] 
 
+Mapa de [[Ciudad Thaylen]], con letras en los bordes
 
-**J & G**
+- ![[attachments/249px-Mapa-Tierras-Heladas.png]] 
 
+Mapa de las [[Tierras Heladas]]
 
+- ![[attachments/233px-Tomadora-de-secretos.jpg]] 
 
+Página sobre [[Sja-anat]], con letras en los bordes
 
-## Examples of Thaylen script
+- ![[attachments/Thaylen_script_Winds.svg]] 
 
+«winds» («vientos» en español) en escritura thayleña
 
+## Curiosidades
 
+- La escritura thayleña y los [[Glifos\|glifos]] vorin provienen del mismo sistema de escritura antiguo, muy probablemente del [[Canto del alba\|canto del alba]].[3][4]
 
-Map of [[Thaylen City\|Thaylen City]], with script on the border
+- La escritura thayleña se descifró a partir del mapa de las [[Tierras Heladas]] meridionales por Harakeke, un miembro de 17th Shard.[2]
 
-
-
-
-
-
-Map of the [[Frostlands\|Frostlands]]
-
-
-
-
-
-
-Page on [[Sja-anat\|Sja-anat]], with script on the border
-
-
-
-
-
-
-"winds" in Thaylen script
-
-
-
-
-## Trivia
-The Thaylen script and the Vorin  are derived from the same ancient writing system, most likely the [[Dawnchant\|Dawnchant]].
-Thaylen script was deciphered from the map of the Southern [[Frostlands\|Frostlands]] by Harakeke of the 17th Shard.
-  Harakeke's original decription key
-## Notes
-
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[El archivo de las tormentas\|El archivo de las tormentas]] (**[[Roshar\|Roshar]]**)**|
-|-|-|
-|**Personajes Principales**|[[Kaladin\|Kaladin]] · [[Shallan Davar\|Shallan]] · [[Dalinar Kholin\|Dalinar]] · [[Eshonai\|Eshonai]] · [[Venli\|Venli]] · [[Szeth\|Szeth]] · [[Adolin Kholin\|Adolin]] · [[Renarin Kholin\|Renarin]] · [[Jasnah Kholin\|Jasnah]] · [[Navani Kholin\|Navani]] · [[Lift\|Lift]] · [[Moash\|Moash]] · [[Taravangian\|Taravangian]] · [[Talenel\|Taln]]|
-|**[[Spren\|Spren]]**|[[Sylphrena\|Syl]] · [[Patr%C3%B3n\|Patrón]] · [[Wyndle\|Wyndle]] · [[Glys\|Glys]] · [[Marfil\|Marfil]] · [[Timbre\|Timbre]] · [[Mayalaran\|Mayalaran]] · [[Padre Tormenta\|Padre Tormenta]] · [[Vigilante Nocturna\|Vigilante Nocturna]] · [[El Hermano\|El Hermano]] · [[Sja-anat\|Sja-anat]]|
-|**[[Caballeros Radiantes\|Caballeros Radiantes]]**|[[Orden de los Corredores del Viento\|Corredores del Viento]] · [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] · [[Orden de los Portadores del Polvo\|Portadores del Polvo]] · [[Orden de los Danzantes del Filo\|Danzantes del Filo]] · [[Orden de los Vigilantes de la Verdad\|Vigilantes de la Verdad]] · [[Orden de los Tejedores de Luz\|Tejedores de Luz]] · [[Orden de los Nominadores de lo Otro\|Nominadores de lo Otro]] · [[Orden de los Escultores de Voluntad\|Escultores de Voluntad]] · [[Orden de los Custodios de Piedra\|Custodios de Piedra]] · [[Orden de los Forjadores de V%C3%ADnculos\|Forjadores de Vínculos]]|
-|**[[Portadores del Vac%C3%ADo\|Portadores del Vacío]]**|[[Fusionado\|Fusionados]] · [[Regio\|Regios]] · [[Vac%C3%ADospren\|Vacíospren]] · [[Deshecho\|Deshechos]] · [[Tronador\|Tronadores]]|
-|**[[Esquirla\|Esquirlas]]**|[[Honor\|Honor]] · [[Cultivaci%C3%B3n\|Cultivación]] · [[Odium\|Odium]]|
-|**Magia**|[[Alta tormenta\|Alta tormenta]] · [[Tormenta eterna\|Tormenta eterna]] · [[Luces\|Luces]] ([[Luz tormentosa\|Luz tormentosa]] · [[Luz del vac%C3%ADo\|Luz del vacío]]) · [[Potenciaci%C3%B3n\|Potenciación]] · [[Potenciaci%C3%B3n del Vac%C3%ADo\|Potenciación del Vacío]] · [[Fabrial\|Fabriales]] · [[Hoja esquirlada\|Hojas esquirladas]] · [[Armadura esquirlada\|Armadura esquirlada]] · [[Puerta Jurada\|Puerta Jurada]] · [[Antigua Magia\|Antigua Magia]] · [[Esquirla del Amanecer\|Esquirla del Amanecer]]|
-|**Formas de vida**|[[Cantor\|Cantores]] · [[Insomne\|Insomnes]] · [[Siah aimiano\|Siah aimianos]] · [[Ryshadio\|Ryshadio]] · [[Larkin\|Larkin]] · [[Abismoide\|Abismoides]] · [[Grancaparaz%C3%B3n\|Grancaparazones]]|
-|**Lugares**|[[Aimia\|Aimia]] · [[Alezkar\|Alezkar]] · [[Azir\|Azir]] · [[Emul\|Emul]] · [[Iri\|Iri]] · [[Jah Keved\|Jah Keved]] · [[Kharbranth\|Kharbranth]] · [[Shinovar\|Shinovar]] · [[Thaylenah\|Thaylenah]] · [[Urithiru\|Urithiru]] · [[Picos Comecuernos\|Picos Comecuernos]] · [[Lagopuro\|Lagopuro]] · [[Subastral de Roshar\|Shadesmar]] · [[Llanuras Quebradas\|Llanuras Quebradas]]|
-|**Cultura**|[[Ojos claros\|Ojos claros]] · [[Ojos oscuros\|Ojos oscuros]] · [[Vorinismo\|Vorinismo]] · [[Fervoroso\|Fervorosos]] · [[Esferas\|Esferas]] · [[Glifos\|Glifos]] · [[Escritura femenina\|Escritura femenina]] · [[Canto del alba\|Canto del alba]]|
-|**Grupos**|[[Puente Cuatro\|Puente Cuatro]] · [[Oyente\|Oyentes]] · [[Heraldo\|Heraldos]] · [[Alto pr%C3%ADncipe\|Altos príncipes]] · [[Sangre Espectral\|Sangre Espectral]] · [[Diagrama (grupo)\|El Diagrama]] · [[Hijos de Honor\|Hijos de Honor]]|
-|**Historia**|[[Expulsi%C3%B3n\|Expulsión]] · [[Desolaci%C3%B3n\|Desolaciones]] · [[Juramento\|Juramento]] · [[%C3%9Altima Desolaci%C3%B3n\|Última Desolación]] · [[Falsa Desolaci%C3%B3n\|Falsa Desolación]] · [[D%C3%ADa de la Traici%C3%B3n\|Día de la Traición]] · [[Hierocracia\|Hierocracia]] · [[Guerra de la Venganza\|Guerra de la Venganza]] · [[Aut%C3%A9ntica Desolaci%C3%B3n\|Auténtica Desolación]]|
-
-
-
-https://es.coppermind.net/wiki/Escritura_thayle%C3%B1a
+![[attachments/400px-Thaylen_cipher.png|La clave de descifrado original de Harakeke]]

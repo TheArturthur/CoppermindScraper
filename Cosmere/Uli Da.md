@@ -1,21 +1,24 @@
-|**Uli Da**|
+---
+url: "https://es.coppermind.net/wiki/Uli_Da"
+---
+|**Uli Da **||
 |-|-|
-||
-|**Died**|Killed by [[Odium\|Odium]]|
-|**Abilities**|[[Shard\|Shard]] of [[Ambition\|Ambition]]|
-|**Titles**|[[Ambition\|Ambition]]|
-|**Species**|[[Sho Del\|Sho Del]]|
-|**Homeworld**|[[Yolen\|Yolen]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Uli_Da_by_Marie_Seeberger.jpg]]||
+|**Fallecido **|Fragmentada por [[Odium]][1][2][3]|
+|**Capacidades **|[[Esquirla]] [[Ambición]]|
+|**Títulos **|[[Ambición]]|
+|**Especie **|[[Sho del]]|
+|**Mundo natal **|[[Yolen]]|
+|**Universo **|[[Cosmere]]|
 
-**Uli Da** is the original [[Vessel\|Vessel]] of the [[Shard\|Shard]] [[Ambition\|Ambition]]. She is referred to as female in the [[/wiki/Letters#First Oathbringer Letter]] sent to [[Hoid\|Hoid]]. She is a [[Sho Del\|Sho Del]], one of three races on [[Yolen\|Yolen]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## History
- Nothing is known about Uli Da's origins and life prior to the [[Shattering\|Shattering]], other than that she came from Yolen. For unknown reasons, she and a group of others broke the [[Cosmere\|cosmere's]] creator deity, [[Adonalsium\|Adonalsium]], into sixteen pieces. Of those sixteen, she took up [[Ambition\|Ambition]], and then made her way to the [[Threnodite\|Threnodite]] system. Some of her fellow Shards immediately felt that she would be a "problem". These concerns seem to have originated primarily with her Shard's [[Intent\|Intent]].
-For subsequent events, see [[/wiki/Ambition#History]].
-Uli Da was mortally wounded by [[Odium\|Odium]] ([[Rayse\|Rayse]]) in a battle near Threnody. Ambition's power was then [[Splinter\|Splintered]] in an unknown location. The specifics of Uli Da's death and Ambition's destruction are not known, but these events had wide-ranging effects in the Threnodite system and across the cosmere.
+**Uli Da** es la [[Recipiente]] original de la [[Esquirla]] [[Ambición]].[4] Se refieren a ella en femenino en la [[Cartas\|primera carta que aparece en Juramentada]] enviada a [[Hoid]].[5]
 
+Es una [[Sho del\|sho del]], una de las tres especies de [[Yolen]],[6][7] y por lo tanto una Recipiente no humana.
 
+## Historia
 
-https://coppermind.net/wiki/Uli_Da
+![[attachments/200px-Ambition_by_zoethatcher.jpg|]] 
+No se sabe nada sobre los orígenes y la vida de Uli Da antes de la [[Fragmentación]], aparte de que procedía de [[Yolen]].[8][7] Por una razón desconocida, ella y un grupo de personas rompieron la deidad creadora del Cosmere, Adonalsium, en dieciséis pedazos.[9][10] De esos dieciséis, tomó [[Ambición]], y luego se dirigió al sistema de [[Sistema de Treno\|Treno]].[1]

@@ -1,70 +1,53 @@
-|**Fitch**|
+---
+url: "https://es.coppermind.net/wiki/Fitch"
+---
+|**Fitch **||
 |-|-|
-|**Powers**|[[Rithmatics\|Rithmatics]]|
-|**Profession**|Professor|
-|**Residence**|[[Armedius Academy\|Armedius Academy]]|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|**Poderes **|[[Rithmática]]|
+|**Oficio **|Profesor|
+|**Residencia **|[[Academia Armedius]]|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
+|**Presentado en **|*[[El rithmatista]]*|
 
->“*I just . . . well, you know how I am about confrontation.*”
-\-Fitch to Principal York[1]
+>“*I just . . . well, you know how I am about confrontation. *”
+>\- Fitch to Principal York[1]
 
+**Fitch** es un profesor de [[Rithmática\|rithmática]] en la [[Academia Armedius]]. Imparte clases de rithmática hasta que [[Nalizar]] lo vence en un duelo y ocupa su lugar, relegándolo a profesor de tutoriales.[2] Posteriormente, [[Melody Muns]] es asignada a su clase de rithmática de recuperación. El [[Thomas York\|rector York]] le encarga investigar las desapariciones de los estudiantes secuestrados por el [[Garabatos]].  [[Joel Saxon]] actúa como su asistente de investigación.[3]
 
-**Fitch** is a professor of [[Rithmatics\|Rithmatics]] at [[Armedius Academy\|Armedius Academy]]. He teaches a Rithmatics class until [[Nalizar\|Nalizar]] beats him in a duel and takes his place, relegating him to tutoring professor. Afterwards, [[Melody Muns\|Melody Muns]] is assigned to his remedial Rithmatics class. He is also tasked by [[Thomas York\|Principal York]] with investigating the disappearances of the students that the [[Scribbler\|Scribbler]] kidnapped. [[Joel Saxon\|Joel Saxon]] acts as his research assistant.
+## Apariencia y personalidad
 
-## Contents
+Fitch suele vestir un chaleco blanco, camisa y pantalones, y un tabardo rojo de estilo militar, el tabardo de un profesor de rithmática[2]. Después de intercambiar su lugar con Nalizar, lleva el tabardo gris de un profesor de tutoriales. Fitch está afligido por esto y llora hasta quedarse dormido esa noche[4]. Le encanta enseñar y no le molestan las interrupciones de los estudiantes, a menos que lo molesten temprano por la mañana o tarde por la noche. A Fitch le incomodan los duelos y las confrontaciones en general. Por ello, le cuesta concentrarse y crear sus defensas adecuadamente durante los duelos.
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+## Atributos y habilidades
 
-2. [[#Rithmatics]] 
+### Rithmática
 
+Fitch es un rithmático habilidoso, especialmente en teoría defensiva; sin embargo, las peleas reales lo ponen nervioso, lo que le hace cometer errores y trazar líneas descuidadas.[2]
 
-3 History. [[#History]] 
+## Historia
 
-3. [[#University]] 
-3. [[#At Nebrask]] 
-3. [[#Armedius Academy]] 
+### Universidad
 
-3. [[#Before Nalizar.27s Challenge]] 
-3. [[#Nalizar.27s Challenge]] 
-3. [[#After Nalizar.27s Challenge]] 
+Fitch estudió los orígenes de los poderes rithmáticos y
+su tratamiento en los inicios de la sociedad americana.[4]
 
+### En Nebrask
 
+Fitch solo sirvió unas semanas en las líneas del frente en [[Nebrask]], ya que pasó la mayor parte del tiempo en el comité de planificación defensiva de la ciudad de Denver .[4]
 
+### Academia Armedius
 
-4 Notes. [[#Notes]] 
+#### Antes del desafio de Nalizar
 
+Fitch trabajó como profesor titular en la [[Academia Armedius]] enseñando rithmática defensiva a los estudiantes de rithmática.[2]
 
-## Appearance and Personality
-Fitch typically dresses in a white vest, shirt, and trousers with the red coat with a militaristic feel, the coat of a full Rithmatic professor. After he swaps places with Nalizar he  wears the grey coat of tutoring professor. Fitch is distraught by this, and he cries himself to sleep that night. He loves teaching and doesn't mind interruptions by students unless they bother him early  in the morning or late at night. Fitch is uncomfortable about dueling, and confrontation in general. As such, it is hard for Fitch to focus and create his defenses properly while dueling.
+#### El desafio de Nalizar
 
-## Attributes and Abilities
-### Rithmatics
-Fitch is a skilled Rithmatist, particularly in defensive theory; however, actual fights make him nervous causing him to make mistakes and draw sloppy lines.
+Unos días antes del comienzo del verano, el profesor Fitch es desafiado por [[Andrew Nalizar]]. Inicialmente sorprendido por la perspectiva de un duelo, Fitch dibuja una Defensa Easton, que había estado enseñando en clase. Es una defensa deficiente para un duelo uno contra uno y el estrés hace que le tiemblen las manos y dibuje un círculo exterior torcido. Nalizar consigue derrotarlo, otorgándose a sí mismo el rango de profesor titular y degradando a Fitch a profesor de tutoriales. Toda la clase, incluido Joel Saxon, que está sentado en secreto en las escaleras, es testigo de la derrota de Fitch.[2]
 
-## History
-### University
-Fitch studied the origins of Rithmatic powers and their treatment in early American society.
+#### Luego del desafio de Nalizar
 
-### At Nebrask
-Fitch spent only a few weeks on the front line at [[Nebrask\|Nebrask]], instead spending most of his time serving on the defensive planning committee in Denver City.
+>“*You will leave them *alone*! *”
+>\- Fitch to Harding[5]
 
-### Armedius Academy
-#### Before Nalizar's Challenge
-Fitch worked as a full professor at [[Armedius Academy\|Armedius Academy]] teaching defensive Rithmatics to the Rithmatic students.
-
-#### Nalizar's Challenge
-A few days before the start of summer, Professor Fitch is challenged by [[Andrew Nalizar\|Andrew Nalizar]]. Initially stunned by the prospect of a duel, Fitch draws an Easton Defence, which he had been teaching the class. It is a poor defense for a one-on-one duel and the stress causes his hands to shake and him to draw an outer circle lopsided. Nalizar is able to defeat him in the duel, giving himself the rank of tenured professor and demoting Fitch to a tutoring professor. The whole class, including Joel Saxon, who is secretly sitting on the stairs, witnesses Fitch's defeat.
-
-#### After Nalizar's Challenge
->“*You will leave them *alone*!*”
-\-Fitch to Harding[5]
-
-
-Now working as a tutoring, Professor Fitch is assigned Melody as a remedial student and starts investigating the recent disappearances of students for Principal York, with Joel acting as his research assistant.. He is instrumental in the defeat of the Scribbler, dueling it and showing it the inside of a clock at Joel's suggestion.
-
-
-
-
-https://coppermind.net/wiki/Fitch
+Ya como profesor de tutoriales, a Fitch le asignan a Melody como alumna de refuerzo y comienza a investigar las recientes desapariciones de estudiantes para el rector York, con Joel como su asistente de investigación[3]. Desempeña un papel fundamental en la derrota del Garabatos, enfrentándose a él y mostrándole el interior de un reloj, por sugerencia de Joel.[6]

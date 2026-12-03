@@ -1,37 +1,32 @@
-|**Gennel**|
+---
+url: "https://es.coppermind.net/wiki/Gennel"
+---
+|**Gennel **||
 |-|-|
-|**Titles**|[[Lord Farmer\|Lord Farmer]]|
-|**Groups**|[[Taishin\|Taishin]], [[Field\|The Field]]|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Nationality**|[[Lossandin\|Lossandin]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Títulos **|[[Lord granjero]][1]|
+|**Grupo **|[[Taishin]]🐱︎, [[Campo\|el Campo]]|
+|**Residencia **|[[Kezare]]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Nacionalidad **|[[De Lossand\|de Lossand]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-**Gennel** is the current [[Lord Farmer\|Lord Farmer]] of [[Lossand\|Lossand]]. He is the Taisha in charge of the [[Field\|Field]]. He resides at the Farmer's Congress and leads the farming industry of Lossand.
+**Gennel** es el actual [[Lord granjero\|lord granjero]] de [[Lossand]]. Es el taisha encargado del [[Campo]]. Reside en el Congreso de Granjeros[2] y dirige la industria agrícola de Lossand.
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Quotes. [[#Quotes]] 
-4 Notes. [[#Notes]] 
+Es un hombre de hombros anchos, barba pelirroja poblada y pelo hasta los hombros.[3]
 
+## Historia
 
-## Appearance and Personality
-He is a broad-shouldered man with a full bushy red beard and shoulder length hair.
+En la primera votación del Taishin sobre el tema, Gennel votó a favor de la disolución del [[Diem]], afirmando que la [[Maestría de la arena\|maestría de la arena]] es demasiado peligrosa.[1] No estuvo disponible cuando [[N'Teese]] intentó concertar una reunión con él en nombre de [[Khriss]].[2]
 
-## History
-In the first vote of the Taishin on the subject, Gennel voted for the dissolution of the [[Diem\|Diem]], saying that [[Sand mastery\|sand mastery]] is too dangerous. He was unavailable when [[N'Teese\|N'Teese]] attempted to set up a meeting with him on behalf of [[Khriss\|Khriss]].
-When [[Kenton\|Kenton]] was searching for [[Vey\|Vey]] he visited Gennel in his home and used his sand to pull Gennel's assistant into the air and threatened to turn it on him if he wouldn't tell him where Vey went. Terrified, Gennel begged Kenton not make him tell since Vey will be very angry with him. Kenton realized he is being mean and let Gennel's assistant down. He then told Gennel that he won't force him to answer, but asked him to please tell him where Vey went. Gennel refuses and Kenton leaves.
-In the  final vote of the Taishin, Gennel voted in favor of the Diem. It is implied that this is because Gennel always listens to Vey.
+Cuando [[Kenton]] estaba buscando a [[Vey]], visitó a Gennel en su casa y utilizó su arena para lanzar al aire al ayudante de Gennel y le amenazó con volverlo contra él si no le decía adónde había ido Vey. Aterrorizado, Gennel suplicó a Kenton que no le obligara a decírselo, pues Vey se enfadaría mucho con él. Kenton se dio cuenta de que estaba siendo mezquino y dejó plantado al ayudante de Gennel. Entonces le dijo a Gennel que no le obligaría a contestar, pero le pidió que por favor le dijera adónde había ido Vey. Gennel se niega y Kenton se marcha.[3]
 
-## Quotes
->“*Vey will be very angry if I tell. I'm his... friend. Can't you ask someone else? Oh, please don't kill me!*”
-\-Gennel to Kenton[3]
+En la votación final del Taishin, Gennel votó a favor del Diem. Se da a entender que esto se debe a que Gennel siempre escucha a Vey.[4]
 
+## Citas
 
-
-
-https://coppermind.net/wiki/Gennel
+>“*Vey se enfadará mucho si hablo. ¿No podéis preguntar a nadie más? ¡Por favor, no me matéis! *”
+>\- Gennel a Kenton[3]

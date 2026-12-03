@@ -1,12 +1,12 @@
-|**Berizhet**|
+---
+url: "https://es.coppermind.net/wiki/Berizhet"
+---
+|**Berizhet **||
 |-|-|
-|**Nation**|[[Liafor\|Liafor]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Liafor]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Berizhet** is a city in eastern [[Liafor\|Liafor]] on [[Roshar\|Roshar]].
-It is located near the border with [[Tashikk\|Tashikk]], close to the head of a major river which runs to the west through Liafor to the [[Aimian Sea\|Aimian Sea]].
+**Berizhet** es una ciudad en el este de [[Liafor]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Berizhet
+Está localizado en la frontera con [[Tashikk]], cerca del nacimiento de un río principal que transcurre hacia el oeste atravesando Liafor hacia el [[Mar de Aimia]].[1]

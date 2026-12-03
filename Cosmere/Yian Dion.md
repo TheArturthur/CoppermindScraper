@@ -1,11 +1,10 @@
-|**Yian Dion**|
+---
+url: "https://es.coppermind.net/wiki/Yian_Dion"
+---
+|**Yian Dion **||
 |-|-|
-|**Nation**|[[Yulay\|Yulay]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Yulay]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Yian Dion** is a town in northern [[Yulay\|Yulay]] on [[Roshar\|Roshar]], located where a river flows into the [[Purelake\|Purelake]]. It is west of [[Domistar\|Domistar]].
-
-
-
-https://coppermind.net/wiki/Yian_Dion
+**Yian Dion** es una ciudad en el norte de [[Yulay]] en [[Roshar]], situada donde un río desemboca en el [[Lagopuro]]. Se encuentra al oeste de [[Domistar]].[1]

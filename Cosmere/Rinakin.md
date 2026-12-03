@@ -1,26 +1,28 @@
-|**Rinakin**|
+---
+url: "https://es.coppermind.net/wiki/Rinakin"
+---
+|**Rinakin **||
 |-|-|
-|**Children**|[[Inin\|Inin]]|
-|**Species**|[[UrDail\|UrDail]]|
-|**Homeworld**|[[ReDawn (planet)\|ReDawn]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[ReDawn (novella)\|ReDawn]]*|
+|**Hijos **|[[Inin]][1]|
+|**Especie **|[[UrDail]]|
+|**Mundo natal **|[[ReAlba (planeta)\|ReAlba]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[ReAlba (novella)\|ReAlba]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[ReDawn (novella)\|ReDawn]]*, *[[Evershore (novella)\|Evershore]]*, and *[[Defiant (book)\|Defiant]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[ReAlba (novella)\|ReAlba]]*, *[[Perpetua]]*, y *[[Desafiante (libro)\|Desafiante]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Rinakin** is [[Alanik\|Alanik's]] advisor in the [[Cytonics\|cytonic]] training program on [[ReDawn (planet)\|ReDawn]], and is a vocal supporter of the [[Independence\|Independence]] faction in ReDawn's government.
+**Rinakin** es el asesor de [[Alanik]] en el programa de formación [[Citónica (habilidad)\|citónico]] en [[ReAlba (planeta)\|ReAlba]], y es un firme partidario de la facción [[Independencia]] en el gobierno de ReAlba.[2]
 
-## Appearance and Personality
->“*He believed in persuading people to see reason, but he always stayed true to his principles.*”
-\-Alanik on Rinakin[3]
+## Apariencia y personalidad
 
+>“*Creía en convencer a la gente de entrar en razón, pero siempre se había mantenido fiel a sus principios. *”
+>\- Alanik sobre Rinakin[3]
 
-Rinakin is a tall UrDail with a slightly rosy skin tint, characteristics common to his ancestry from Reaching Tree.
-He is a very intense person, and follows the [[Independence\|Independence]] faction of politics. He firmly believes in debate and discussion, and supports people being given information and choosing who to follow. He is very influential and many people seriously consider the things he says.
+Rinakin es un UrDail alto con un tinte de piel ligeramente sonrosado, características comunes a su ascendencia del árbol Llegador.[2]
 
-## Attributes and Abilities
-Rinakin, though not a cytonic, helps mentor the UrDail cytonics as they begin to manifest their powers. His first lesson with Alanik was on meditation, and he took her to games to help her learn other things.
+Es una persona muy intensa, y sigue a la facción política [[Independencia]]. Cree firmemente en el debate y la discusión, y apoya que la gente reciba información y elija a quién seguir. Es muy influyente y mucha gente tiene muy en cuenta lo que dice.[3]
 
+## Atributos y habilidades
 
-
-https://coppermind.net/wiki/Rinakin
+Rinakin, aunque no es citónico, ayuda como mentor a los citónicos UrDail cuando empiezan a manifestar sus poderes. Su primera lección con Alanik fue sobre meditación, y la llevó a juegos para ayudarla a aprender otras cosas.[4][2]

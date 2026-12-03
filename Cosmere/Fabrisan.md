@@ -1,13 +1,12 @@
-|**Fabrisan**|
+---
+url: "https://es.coppermind.net/wiki/Fabrisan"
+---
+|**Fabrisan **||
 |-|-|
-|**Profession**|Scholar|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Erudito|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Fabrisan** is likely a scholar on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-Fabrisan discovered a problem that was considered to be either incredibly difficult or impossible to solve. This problem was termed **Fabrisan's Conundrum**. For some reason, a solution to Fabrisan's Conundrum had the potential to help the world. On one of King [[Taravangian\|Taravangian's]] most intelligent days, he solved Fabrisan's Conundrum. It seems that he did not share his solution.
+**Fabrisan** es probablemente un erudito de [[Roshar]] durante la [[Era de la Soledad]].[1]
 
-
-
-https://coppermind.net/wiki/Fabrisan
+Fabrisan descubrió un problema que es considerado increíblemente difícil o imposible de resolver.[1] El problema se denominó como el **Acertijo de Fabrisan**. Por algún motivo, la solución a dicho acertijo tiene el potencial de ayudar al mundo.[2] En uno de los días más inteligentes del Rey [[Taravangian]], este resolvió el acertijo. Parece que no ha compartido su solución.

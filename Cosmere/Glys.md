@@ -1,91 +1,90 @@
-|**Glys**|
+---
+url: "https://es.coppermind.net/wiki/Glys"
+---
+|**Glys **||
 |-|-|
-||
-|**Abilities**|[[Nahel bond\|Nahel bond]], [[Truthwatcher\|Truthwatcher]] magic (altered), [[Splinter\|Splinter]]|
-|**Bonded With**|[[Renarin\|Renarin]]|
-|**Species**|[[Mistspren\|Mistspren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|||
+|**Capacidades **|[[Vínculo Nahel]], magia de [[Vigilantes de la Verdad]] (alterada), [[Astilla]]|
+|**Vinculado con **|[[Renarin]]|
+|**Especie **|[[Brumaspren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*No home. No allies. We will need more. Like you and like me. Together.*”
-\-Glys[2]
+>“*Sin hogar. Sin aliados. [...] Necesitaremos más. Como tú y como yo. Juntos. *”
+>\- Glys.[1]
 
+**Glys** es un [[Brumaspren\|brumaspren]] de [[Roshar]]. Tiene la apariencia de una estructura roja y cristalina, y forma un [[Vínculo Nahel\|vínculo Nahel]] con [[Renarin Kholin]]. Esto le otorga a Renarin la habilidad de utilizar las [[Potencia\|Potencias]] asociadas a la [[Orden de los Vigilantes de la Verdad]]. Antes de formar el vínculo,[2] Glys fue corrompido por el [[Deshecho]] [[Sja-anat]].[3]
 
-**Glys** is a [[Mistspren\|mistspren]] on [[Roshar\|Roshar]]. He appears as a red crystalline structure, and forms a [[Nahel bond\|Nahel bond]] with [[Renarin Kholin\|Renarin Kholin]]. This grants Renarin the ability to use the [[Surge\|Surges]] associated with the [[Order of Truthwatchers\|Order of Truthwatchers]]. Prior to forming the bond, Glys was corrupted by the [[Unmade\|Unmade]] [[Sja-anat\|Sja-anat]].
+## Apariencia y personalidad
 
-## Contents
+![[attachments/225px-Glys_-_Marie_Seeberger.jpg|Glys en el Reino Cognitivo]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Abilities and Attributes. [[#Abilities and Attributes]] 
+>“*Mi lamento, Renarin. Te daré mi lamento. *”
+>\- Glys.[2]
 
-2. [[#Nahel bond]] 
-2. [[#Other abilities]] 
+Glys toma la forma de una estructura cristalina color rojo, parecida a un copo de nieve, que desprende y gotea luz hacia arriba.[4] Esta no es la forma habitual de los brumaspren, quienes suelen asemejarse a la luz atravesada por un cristal y reflejada en una superficie.[5][6][7] Su apariencia alterada es el resultado de la corrupción de Sja-anat,[3] y tiende a permanecer invisible y oculto a propósito dentro de Renarin.[8][1]
 
+Como [[Hoja esquirlada\|hoja esquirlada]], Glys es alargada y fina, sin apenas guarda. Hay pliegues ondulantes sobre el metal, como si hubiera sido forjada.[9]
 
-3 History. [[#History]] 
+Poco se sabe de su personalidad aparte de que es nervioso y optimista.[10][1]
 
-3. [[#Enlightening]] 
-3. [[#Bonding Renarin]] 
-3. [[#Refounding of the Knights Radiant]] 
-3. [[#Visions of the Future]] 
-3. [[#Emuli Offensive]] 
+## Atributos y habilidades
 
+![[attachments/200px-Renarin_by_Marie_Seeberger.jpg|Glys como la hoja de <<Renarin\|Renarin>>]] 
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+### Vínculo Nahel
 
+Incluso como brumaspren corrupto, Glys es capaz de concederle a Renarin acceso a las Potencias de [[Progresión]] e [[Iluminación]]. No se conocen los ideales que ha jurado Renarin pero su vínculo ha avanzado hasta el punto en el que puede invocar a Glys como hoja esquirlada.[9]
 
-## Appearance and Personality
-For more images, see [[Glys/Gallery\|/Gallery]].
-  Glys in the Cognitive realm
->“*My sorrow, Renarin. I will give you my sorrow.*”
-\-Glys[3]
+### Otras habilidades
 
+Debido a la influencia de Sja-anat, el vínculo de Glys también le otorga a Renarin la habilidad de ver visiones del futuro (una habilidad típica de Odium). Estas visiones a menudo son precisas, aunque no siempre, y aparecen como una secuencia de paneles de cristal tintado sobre paredes o suelos, a veces incluso con palabras y números en ellos. Ni Glys ni Renarin son capaces de controlar cuándo sufren estas visiones, aunque pueden capturarlas y reproducirlas con algo de esfuerzo.[2][10][1]
 
-Glys takes the form of a bright red crystalline structure, resembling a snowflake, which shimmers and drips light upwards. This is not the form of normal mistspren, who appear as light reflected through crystal on a surface. His altered appearance is the result of Sja-anat’s corruption, and he intentionally tends to stay invisible or hidden within Renarin.
-As a [[Shardblade\|Shardblade]], Glys is long and thin, with almost no crossguard. There are waving folds to the metal, like it had been forged.
-Little is known of his personality, other than that he is excitable and optimistic.
+Glys tiene la habilidad de esconderse incluso de los [[Vidente (Roshar)\|videntes]] como [[Roca]].[11]
 
-## Abilities and Attributes
-  As <<Renarin\|Renarin's>> Blade
-### Nahel bond
-Even as a corrupt mistspren, Glys is able to grant Renarin access to the Surges of [[Progression\|Progression]] and [[Illumination\|Illumination]]. It is not known how many Ideals Renarin has spoken, but their bond has progressed to the point where he is able to summon Glys as a Shardblade.
+## Historia
 
-### Other abilities
-Due to Sja-anat’s influence, the bond with Glys also gives Renarin the ability to see visions of the future (which is typically of Odium). These visions are often but not always accurate, and appear as sequences of stained glass panels on the walls or floors, sometimes with numbers or words beneath them. Neither Glys nor Renarin are able to control when these visions strike, although they can capture and replay the visions with some effort.
-Glys has the ability to hide himself, even from the [[Sighted\|Sighted]] (such as [[Rock\|Rock]]).
+![[attachments/171px-Glys_by_rspixart.jpg|Glys con la apariencia que podría adoptar en Shadesmar]] 
 
-## History
-  Glys, as he might appear in Shadesmar
-### Enlightening
-Glys was corrupted by [[Sja-anat\|Sja-anat]] before bonding Renarin, though he does not remember this event very well. Sja-anat has referred to this process as **Enlightening**.
+### Iluminación
 
-### Bonding Renarin
-Although it is unclear precisely when Glys and [[Renarin\|Renarin]] formed the Nahel bond, the process was already underway when [[Adolin\|Adolin]] gifted Renarin with the [[Shardblade\|Shardblade]] he won from [[Salinor Eved\|Salinor Eved]]. The bond was also strong enough around this time for Renarin to be able to see visions of the [[Everstorm\|Everstorm's]] imminent arrival.
-Renarin initially thought something was wrong with him when he was able to hear dead Shardblades screaming, but eventually Glys explained to him that he was a [[Truthwatcher\|Truthwatcher]].
+Glys fue corrompido por [[Sja-anat]] antes de vincularse a Renarin, aunque no recuerda este hecho muy bien.[2] Sja-anat se refiere a este proceso como **Iluminación**.[12]
 
-### Refounding of the Knights Radiant
-The bond with Glys made Renarin one of the first four members of the refounded [[Knights Radiant\|Knights Radiant]], along with [[Shallan\|Shallan]], [[Kaladin\|Kaladin]], and [[Dalinar\|Dalinar]].
-While initially Glys was unsure if it was possible, he was able to manifest as a [[Shardblade\|Shardblade]] not long after they arrived in [[Urithiru\|Urithiru]]. Renarin showed this to Adolin and returned his dead Shardblade to him. When Shallan was searching for [[Re-Shephir\|Re-Shephir]] in the library of Urithiru, Renarin and Glys accompanied her, along with Adolin and the rest of [[Bridge Four\|Bridge Four]]. Glys was frightened by the sense of wrongness and refused to speak.
+### Vínculo con Renarin
 
-  Renarin and Glys in the Temple of <<Pailiah\|Pailiah'Elin>>
-Glys also helped Renarin in discovering the [[Urithiru gem archive\|gem archive]] hidden in the library room of Urithiru. Due to their bond, Renarin was able to see visions showing him how to find the gemstones hidden in wall compartments as well as how the compartments could be opened and the gemstones accessed.
+Aunque no está claro en qué preciso momento formaron Glys y [[Renarin]] el vínculo Nahel, el proceso ya estaba en marcha para cuando [[Adolin]] le regaló a su hermano la [[Hoja esquirlada\|hoja esquirlada]] que ganó en su enfrentamiento con [[Salinor Eved]]. El vínculo era entonces lo suficientemente fuerte como para que Renarin fuera capaz de tener visiones sobre la llegada inminente de la [[Tormenta eterna\|tormenta eterna]].[9][13]
 
-### Visions of the Future
-During the [[Battle of Thaylen Field\|Battle of Thaylen Field]], [[Jasnah\|Jasnah]] tracked Renarin and Glys down at the Temple of [[Pailiah\|Pailiah'Elin]]. This was the first time that Glys was visible to someone other than Renarin. Jasnah and her spren [[Ivory\|Ivory]] were able to verify that his appearance did not match that of a normal [[Mistspren\|mistspren]], verifying that he had been corrupted. Renarin, undergoing a fit, was shown visions of what he believed to be the future. Glys feared for their safety, as both of them saw a sequence of images showing Jasnah killing Renarin with her Shardblade. During the same fit they saw Dalinar giving in to [[Odium\|Odium]] and kneeling before him. Upon seeing this, Glys expressed his sorrow to Renarin. Jasnah, however, did not kill Renarin, which brought him to the realization that the visions he and Glys saw could be wrong.
-Later in the battle, Renarin helped the [[Thaylen\|Thaylen]] [[Shardbearer\|Shardbearer]] [[Hrdalm\|Hrdalm]] fight a [[Thunderclast\|thunderclast]]. After Renarin and Hrdalm subdued it, Glys showed Renarin how to dispel it using Stormlight.
-When Renarin and Glys approached the ramp to [[Thaylen City\|Thaylen City]]’s [[Oathgate\|Oathgate]] to try and open it, another fit struck him. He and Glys were able to see in the ensuing visions that a division of Kholin troops was about to arrive through the Oathgate, activated by [[Teft\|Teft]], now a Knight Radiant.
+Renarin pensó al principio que algo iba mal en él al ser capaz de escuchar los gritos de las hojas esquirladas muertas,[9] pero Glys terminó explicándole que era un [[Vigilante de la Verdad]].[14]
 
-### Emuli Offensive
-Around a year later, Renarin and Glys accompanied the army belonging to the [[Coalition of monarchs\|coalition of monarchs]] as they marched on Odium's forces in [[Emul\|Emul]]. Dalinar sought out Renarin one evening at the Bridge Four cookfire, and they discussed a recent vision of Glys and Renarin's. Glys expressed to Renarin that he didn't think their visions were necessarily from Odium, though he admitted Odium's desires might be tainting what they saw. He was also worried by the lack of communication from Sja-anat, and he thought she was somewhere close by.
-Glys, having captured the vision as it had come to them, excitedly replayed it so Renarin could describe it to Dalinar. He made sure Renarin mentioned the blackness that showed in the stained glass so Dalinar would know that his proximity to the two of them was a protection from Odium's own future sight.
-Glys was optimistic regarding their ability to deal with the ingrained fear people had towards those who could see the future, though Renarin was less so. He also prompted Renarin to mention to Dalinar that there were other spren touched by Sja-anat that wished to bond humans, and noted that they needed more pairs like the two of them, as they existed outside of the favor of either men or singers. Glys asked Renarin if he knew of anyone who would be worthy, so Renarin asked Sja-anat to consider [[Rlain\|Rlain]]; the Unmade sent [[Tumi\|Tumi]] to evaluate him, and they eventually bonded.
+### Reinstauración de los Caballeros Radiantes
 
-## Trivia
-Glys is a full name, and not a nickname.
+Su vínculo con Glys hizo que Renarin fuera uno de los cuatro primeros miembros de los reinstaurados [[Caballeros Radiantes]] junto con [[Shallan]], [[Kaladin]], y [[Dalinar]].[14]
 
+Aunque inicialmente no sabía si sería posible, Glys fue capaz de manifestarse como [[Hoja esquirlada\|hoja esquirlada]] de Renarin poco después de su llegada a [[Urithiru]]. Renarin se lo enseñó a Adolin antes de devolverle su hoja esquirlada muerta.[9] Cuando Shallan estaba investigando a [[Re-Shephir]] en la biblioteca de Urithiru, Renarin y Glys la acompañaron junto con Adolin y el resto del [[Puente Cuatro]]. Glys estaba aterrorizado por la sensación de que algo era profundamente incorrecto y se negó a hablar.[15]
 
-https://coppermind.net/wiki/Glys
+![[attachments/200px-Renarin_and_Glys.png|Renarin y Glys en el Templo de <<Pailiah\|Pailiah>>'Elin]] 
+Glys también ayudó a Renarin a descubrir el [[Archivo de gemas de Urithiru\|archivo de gemas de Urithiru]] escondido en la biblioteca de Urithiru. Gracias a su vínculo, Renarin fue capaz de tener visiones que le mostraban cómo encontrar las gemas escondidas en los compartimentos de las paredes, al igual que cómo abrirlos y acceder a ellas.[2]
+
+### Visiones del Futuro
+
+Duante la [[Batalla de la Explanada Thayleña]], [[Jasnah]] siguió la pista de Renarin y Glys hasta el Templo de [[Pailiah\|Pailiah'Elin]]. Esta fue la primera vez que Glys se mostró a otra persona que no fuera Renarin. Jasnah y su spren [[Marfil]] verificaron que su apariencia no se correspondía con la de los [[Brumaspren\|brumaspren]] típicos, lo cual confirmaba que había sido corrompido.[4] Mientras sufría un ataque, a Renarin se le mostraron visiones de lo que creía que era el futuro. Glys temió por su seguridad mientras ambos veían la secuencia de imágenes que mostraban a Jasnah matando a Renarin con su hoja esquirlada. Durante el mismo ataque vieron a Dalinar rindiéndose ante [[Odium]] y arrodillándose ante él. Tras ver esto, Glys le expresó su pesar a Renarin.[2] Jasnah, por otro lado, no mató a Renarin, lo que le hizo darse cuenta de que las visiones que Glys y él sufrían podían equivocarse.[16]
+
+Más tarde, en la batalla, Renarin ayudó al [[Portador de esquirlada\|portador de esquirlada]] [[Thayleño\|thayleño]] [[Hrdalm]] a luchar contra un [[Tronador\|tronador]]. Tras derrotarlo juntos, Glys le enseñó a Renarin cómo deshacerlo utilizando luz tormentosa.[10]
+
+Cuando Renarin y Glys se aproximaron a la rampa de la [[Puerta Jurada]] de [[Ciudad Thaylen]] para intentar abrirla, le dio otro ataque. En esas siguientes visiones, Glys y él vieron que una división de tropas Kholin estaba a punto de llegar mediante la Puerta Jurada activada por [[Teft]], recién convertido en Caballero Radiante.[10]
+
+### Ofensiva Emuli
+
+Aproximadamente un año más tarde, Renarin y Glys acompañaron a los ejércitos de la [[Coalición de monarcas\|coalición de monarcas]] que marchaban a enfrentar las fuerzas de Odium en [[Emul]]. Dalinar buscó a Renarin una tarde alrededor de la fogata del Puente Cuatro y hablaron acerca de una visión reciente de Glys y Renarin. Glys le comentó a Renarin que no creía que las visiones provinieran necesariamente de Odium, aunque admitió que los deseos del dios podían estar influyendo en lo que veían. También estaba preocupado por la falta de comunicación de Sja-anat y pensaba que la Deshecho se encontraba en algún lugar cercano.[1]
+
+Glys, que había capturado la visión en cuanto les llegó, se la enseñó entusiasmado a Renarin para que se la pudiera describir a Dalinar. Se aseguró de que Renarin mencionara la oscuridad que tintaba el cristal en el que aparecía Dalinar para que supiera que tenerlos cerca era una protección contra las propias visiones de Odium.[1]
+
+Glys era optimista respecto a la habilidad que comparten para lidiar con supersticiosos que temen a aquellos que pueden ver el futuro, aunque Renarin no lo era tanto. También le recordó a Renarin que le mencionara a Dalinar que había más spren que habían sido tocados por Sja-anat que deseaban vincularse a humanos, y mencionó que necesitaban más parejas como ellos dos, ya que ni humanos ni cantores los aceptaban del todo.[1] Glys le preguntó a Renarin si conocía a alguien que fuese digno, así que Renarin le pidió a Sja-anat que tuviese en cuenta a [[Rlain]]; la Deshecho envió a [[Tumi]] para que lo evaluase, y al final se vincularon.[1][17]
+
+## Curiosidades
+
+- Glys es su nombre completo, no un mote.[18]

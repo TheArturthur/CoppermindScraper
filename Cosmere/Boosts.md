@@ -1,10 +1,10 @@
-|**Boosts**|
+---
+url: "https://es.coppermind.net/wiki/Boosts"
+---
+|**Boosts **||
 |-|-|
-|**Universe**|[[Wode\|Wode]] [[State\|States]]|
+|**Universo **|[[Wode]] [[State\|States]]|
 
-**Boosts** are personal enhancements. They can be mental or physical boosts.
-They are one of few out-of-time technologies allowed on specific time period based states such as [[Maltese\|Maltese]]. Other out of time objects are usually disabled by the Wode upon entry.
+**Boosts** are personal enhancements. They can be mental or physical boosts.[1]
 
-
-
-https://coppermind.net/wiki/Boosts
+They are one of few out-of-time technologies allowed on specific time period based states such as [[Maltese]]. Other out of time objects are usually disabled by the Wode upon entry.[2]

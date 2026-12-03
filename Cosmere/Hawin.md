@@ -1,13 +1,13 @@
-|**Hawin**|
+---
+url: "https://es.coppermind.net/wiki/Hawin"
+---
+|**Hawin **||
 |-|-|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Hawin** is a young woman in [[Urithiru\|Urithiru]] on [[Roshar\|Roshar]]. [[Kaladin\|Kaladin]] refers to her as a "town girl"; she is likely one of the people that was evacuated from [[Hearthstone\|Hearthstone]] during the [[Singer\|singer]] occupation. 
-She worked in [[Lirin\|Lirin's]] clinic in the tower and sometimes acted as Kaladin's assistant. She was able to read medical texts to Kaladin and perform other tasks such as fetching patients from the waiting room.
+**Hawin** es una joven de [[Urithiru]], en [[Roshar]].[1] [[Kaladin]] se refiere a ella como una «chica del pueblo»; es probable que sea una de las personas que fueron evacuadas de [[Piedralar]] durante la ocupación de los [[Cantores\|cantores]].
 
-
-
-https://coppermind.net/wiki/Hawin
+Trabajaba en la clínica de [[Lirin]] en la torre y a veces actuaba como ayudante de Kaladin. Podía leer textos médicos a Kaladin y realizar otras tareas, como ir a buscar a los pacientes a la sala de espera.[1]

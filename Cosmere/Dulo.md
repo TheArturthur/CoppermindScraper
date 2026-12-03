@@ -1,12 +1,12 @@
-|**Dulo**|
+---
+url: "https://es.coppermind.net/wiki/Dulo"
+---
+|**Dulo **||
 |-|-|
-|**Type**|Spacecraft, DDF Ships|
-|**World of Origin**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|**Tipo **|Nave espacial, nave de la FDD|
+|**Mundo de origen **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-A **Dulo** is a two seat [[Starfighter\|starfighter]] used by the [[DDF\|DDF]] on [[Detritus\|Detritus]]. It has two co-pilot seats side by side in the cockpit. The cockpit is narrow, with a fuselage only a little wider than that of a [[Largo\|Largo]] class. A Dulo is able to travel at a speed of at least Mag-9.
-[[Rodge McCaffery\|Rig]] and [[Freyja Marten\|FM]] fly together in a Dulo while experimenting with the [[Taynix\|taynix]]. During the mission to [[Evershore (planet)\|Evershore]], [[Cuna\|Cuna]] flies with FM in a Dulo.
+Un **Dulo** es un [[Caza estelar\|caza estelar]] de dos plazas utilizado por la [[FDD]] en [[Detritus]]. Tiene dos asientos de copiloto uno al lado del otro en la cabina. Esta es estrecha, con un fuselaje sólo un poco más ancho que el que tiene un clase [[Largo]]. Un Dulo es capaz de viajar a una velocidad de al menos Mag-9.[1]
 
-
-
-https://coppermind.net/wiki/Dulo
+[[Rodge McCaffery\|Gali]] y [[Freya Marten\|FM]] volaron juntos en un Dulo mientras experimentaban con los taynix.[1] Durante la misión a [[Orilla Perpetua]], [[Cuna]] vuela con FM en un Dulo.[2]

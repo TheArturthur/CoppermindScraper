@@ -1,14 +1,14 @@
-|**Alstben**|
+---
+url: "https://es.coppermind.net/wiki/Alstben"
+---
+|**Alstben **||
 |-|-|
-|**Profession**|Sailor|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\| Dawnshard]]*|
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Esquirla del Amanecer (novella)]]*|
 
-**Alstben** is a [[Thaylen\|Thaylen]] sailor on the *[[Wandersail (1174 ship)\|Wandersail]]*. He is a tall man and likes to spike his eyebrows.
-He was a crew member of the *Wandersail* for the [[Expedition to Akinah\|expedition to Akinah]]. When the ship encountered what appeared to be a dead [[Santhid\|santhid]], Alstben took it as a bad omen and wanted to abort the mission.
+**Alstben** es un marinero [[Thayleño\|thayleño]] en el *[[Vela Errante (barco año 1174)\|Vela Errante]]*. Es un hombre alto y le gusta llevar las cejas en punta.[1]
 
-
-
-https://coppermind.net/wiki/Alstben
+Fue miembro de la tripulación del *Vela Errante* en la [[Expedición a Akinah\|expedición a Akinah]]. Cuando el barco se encontró con lo que parecía ser un [[Santhid\|santhid]] muerto, Alstben lo tomó como un mal presagio y quiso abortar la misión.[1]

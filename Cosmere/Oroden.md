@@ -1,51 +1,49 @@
-|**Oroden**|
+---
+url: "https://es.coppermind.net/wiki/Oroden"
+---
+|**Oroden **||
 |-|-|
-||
-|**Family**|
-|**Parents**|[[Lirin\|Lirin]], [[Hesina\|Hesina]]|
-|**Siblings**|[[Kaladin\|Kaladin]], [[Tien\|Tien]]|
-|**Relatives**|[[Aesudan\|Aesudan]], [[Gavinor\|Gavinor]]|
-|**Born**|1172 or 1173|
-|**Birthplace**|[[Hearthstone\|Hearthstone]]|
-|**Residence**|[[Hearthstone\|Hearthstone]] , [[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Child_of_Peace_by_Vladora.png]]||
+|**Familia **||
+|**Padres **|[[Lirin]], [[Hesina]]|
+|**Hermanos **|[[Kaladin]], [[Tien]]|
+|**Parientes **|[[Aesudan]],[1] [[Gavinor]]|
+|**Nacido en **|1172 o 1173[2]|
+|**Lugar de nacimiento **|[[Piedralar]]|
+|**Residencia **|[[Piedralar]] (anteriormente), [[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Oroden** is an [[Alethi\|Alethi]] toddler on [[Roshar\|Roshar]]. He is the youngest child of [[Lirin\|Lirin]] and [[Hesina\|Hesina]] and is [[Kaladin\|Kaladin's]] baby brother.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+**Oroden** es un infante [[Alezi\|alezi]] de [[Roshar]]. Es el hijo menor de [[Lirin]] y [[Hesina]] y el hermano pequeño de [[Kaladin]].[2]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
+## Apariencia y personalidad
 
-2. [[#Hearthstone]] 
-2. [[#Urithiru]] 
+![[attachments/250px-Kaladin_and_Oroden_by_Shayndlart.jpeg|With <<Kaladin\|Kaladin>>]] 
 
+Oroden parece ser un niño feliz. Se lleva bien con Kaladin y Rlain, y disfruta con sus juguetes.[3][4]
 
-3 Notes. [[#Notes]] 
+## Historia
 
+### Piedralar
 
-## Appearance and Personality
-  With <<Kaladin\|Kaladin>>
-For more images, see [[Oroden/Gallery\|/Gallery]].
-Oroden seems to be a happy child. He takes quickly to both Kaladin and Rlain, and enjoys playing with toys.
+Oroden nació en Piedralar a finales de 1172 o principios de 1173, unos tres años después de que sus hermanos mayores Kaladin y [[Tien]] abandonaran su hogar para servir en el ejército alezi. Hesina tenía unos cuarenta años cuando dio a luz a Oroden. Su nombre significa "hijo de la paz". [2]
 
-## History
-### Hearthstone
-Oroden was born in Hearthstone in late 1172 or early 1173, around three years after his older brothers Kaladin and [[Tien\|Tien]] left home to serve in the [[Alethi\|Alethi]] armies. Hesina was around forty years old when she gave birth to Oroden. His name means 'child of peace'.
-Kaladin had very little contact with his parents after leaving home; by the time Oroden was born, they thought Kaladin was dead. He learned of Oroden's existence when he returned to Hearthstone in early 1175. Although he was somewhat shocked by his aging parents having another child, Kaladin wept upon meeting his brother, who was around a year old at the time.
-Oroden, along with the rest of the people of [[Hearthstone\|Hearthstone]], sheltered in [[Roshone\|Roshone's]] manor when the [[Everstorm\|Everstorm]] hit Hearthstone during the [[True Desolation\|True Desolation]].
+Kaladin tuvo muy poco contacto con sus padres tras abandonar su hogar; cuando Oroden nació, pensaban que Kaladin había muerto.[5] Supo de la existencia de Oroden cuando volvió a Piedralar a principios de 1175. Aunque se sintió algo conmocionado por el hecho de que sus padres, ya mayores, tuvieran otro hijo, Kaladin lloró al conocer a su hermano, que entonces tenía alrededor de un año.[2]
+
+Oroden, junto con el resto de los habitantes de [[Piedralar]], se refugió en la mansión de [[Roshone]] cuando la [[Tormenta eterna\|tormenta eterna]] azotó Piedralar durante la [[Verdadera Desolación]].[2]
 
 ### Urithiru
-  Having his height measured by <<Hesina\|Hesina>>
-Oroden remained in Hearthstone as it was occupied by [[Singer\|singer]] forces, but he and the rest of the town were soon evacuated to [[Urithiru\|Urithiru]] on the *[[Fourth Bridge\|Fourth Bridge]]*. In Urithiru, he lived on the sixth floor with his parents. His crib was in a small room that was more like a closet. He and Kaladin started to become closer, and they sometimes played together. [[Sylphrena\|Sylphrena]] always made herself visible to Oroden, and would entertain him by shapeshifting into different animals. [[Laral\|Laral]] and her governess sometimes watched Oroden alongside Laral's children.
-When Urithiru was assaulted by [[Odium\|Odium's]] forces, Oroden was initially taken care of by a 'village girl', presumably from Hearthstone. Oroden was present when soldiers came to take fallen [[Knights Radiant\|Radiants]] from Lirin's care into custody. After Kaladin killed a [[Regal\|Regal]] in protection of [[Teft\|Teft]], Oroden was heard crying, likely because the nearby commotion disturbed his sleep.
-Lirin, Hesina, and Oroden were subsequently imprisoned in the clinic, held by [[Lezian\|Lezian's]] guards, and later by [[Leshwi\|Leshwi's]] after [[Venli\|Venli]] intervened. [[Rlain\|Rlain]] made sure to ask after Oroden when he learned of Venli's actions. Venli was able to get Rlain assigned to the clinic, and he quickly developed a rapport with the family, including Oroden. The family stayed together when Lirin and Hesina began looking after the fallen Radiants.
-When [[Moash\|Moash]] came to the clinic to set a trap for Kaladin, he had Oroden, Lirin, and Hesina bound and gagged. After his plans were interrupted by Teft and [[Lift\|Lift]], Moash focused on Lirin, telling Lezian to kill him if needed in order to agitate Kaladin; Lirin was moved to a different part of the tower. Oroden and Hesina remained in the infirmary and were present during a skirmish involving singers loyal to Lezian fighting a group of humans and some singers loyal to Leshwi. Hesina survived the ordeal shaken but unharmed, and Oroden presumably did as well.
-Oroden, Kaladin and Syl played with blocks together the morning before Kaladin left for [[Shinovar\|Shinovar]]. Hesina told Syl embarrassing stories from Kaladin's childhood, and Oroden tried to comfort his older brother. Kaladin hugged Oroden, and left.
 
+![[attachments/300px-Hesina_and_Oroden_by_Elsigardor.jpg|Mientras <<Hesina\|Hesina>> le mide la estatura]] 
+Oroden permaneció en Piedralar mientras era ocupada por las fuerzas [[Cantor\|cantoras]], pero él y el resto de la ciudad fueron evacuados pronto a [[Urithiru]] en el *[[Cuarto Puente]]*.[6] En Urithiru, vivía en el sexto piso con sus padres. Su cuna estaba en una pequeña habitación que era más bien un armario. Kaladin y él empezaron a estrechar lazos, y a veces jugaban juntos.[6][3] [[Sylphrena]] siempre se hacía visible para Oroden, y lo entretenía transformándose en diferentes animales.[6] [[Laral]] y su institutriz a veces vigilaban a Oroden junto a los hijos de Laral.[7]
 
+Cuando Urithiru fue asaltada por las fuerzas de [[Odium]], Oroden fue inicialmente cuidado por una "chica de la aldea", presumiblemente de Piedralar.[8] Oroden estaba presente cuando los soldados llegaron para llevarse a los [[Caballeros Radiantes]] caídos al cuidado de Lirin. Después de que Kaladin matara a un [[Regio]] para proteger a [[Teft]], se oyó llorar a Oroden, probablemente porque el alboroto le interrumpió el sueño.[4]
 
-https://coppermind.net/wiki/Oroden
+Lirin, Hesina y Oroden fueron posteriormente encarcelados en la clínica, retenidos por los guardias de [[Lezian]] y más tarde por los de [[Leshwi]] después de que [[Venli]] interviniera.[9] [[Rlain]] se aseguró de preguntar por Oroden cuando se enteró de las acciones de Venli.[10] Ella consiguió que asignaran a Rlain a la clínica, y enseguida se hizo amigo de la familia, incluido Oroden.[11][12] La familia permaneció unida cuando Lirin y Hesina empezaron a cuidar de los Radiantes caídos.[12]
+
+Cuando [[Moash]] llegó a la clínica para tender una trampa a Kaladin, tenía a Oroden, Lirin y Hesina atados y amordazados.[13] Después de que sus planes fueran interrumpidos por Teft y [[Lift]], Moash se centró en Lirin, diciéndole a Lezian que lo matara si era necesario para provocar a Kaladin; Lirin fue trasladado a otra parte de la torre.[14] Oroden y Hesina permanecieron en la enfermería y estuvieron presentes durante un enfrentamiento entre cantores leales a Lezian que luchaban contra un grupo de humanos y algunos cantores leales a Leshwi. Hesina sobrevivió ilesa, y es de suponer que Oroden también lo hizo.[15]

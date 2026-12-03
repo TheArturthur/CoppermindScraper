@@ -1,93 +1,93 @@
-|**Iri**|
+---
+url: "https://es.coppermind.net/wiki/Iri#Religi.C3.B3n"
+aliases:
+  - "De Iri"
+  - "El Único"
+  - "Leemareas"
+---
+|**Iri **||
 |-|-|
-||
-|**Ethnicity**|[[Iriali\|Iriali]]|
-|**Era**|[[Heraldic Epochs\|Heraldic Epochs]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Iri_locator.png]]||
+|**Etnia **|[[Iriali]]|
+|**Era **|[[Épocas Heráldicas]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Oathbringer\|Oathbringer]]*, *[[Rhythm of War\|Rhythm of War]]*, and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-This article is about the nation on Roshar. For the people across the cosmere, see [[Iriali\|Iriali]].
->“*We are Iriali, and part of the Long Trail, of which this is the Fourth Land. … Eventually, all will be gathered back in—when the Seventh Land is attained—and we will once again become One.*”
-\-Ym[1]
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Juramentada]]*, *[[El ritmo de la guerra]]*, y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+>“*Somos iriali, y parte del Largo Sendero, del cual esta es la Cuarta Tierra. … Con el tiempo, todo volverá a unirse, cuando se consiga la Séptima Tierra, y una vez más nos convertiremos en Uno. *”
+>\- Ym[1]
 
-**Iri** is a kingdom in northwestern [[Roshar\|Roshar]]. Prior to the [[Recreance\|Recreance]], it was one of the [[Silver Kingdoms\|Silver Kingdoms]]. People from Iri are called Iriali. Iri is ruled by three monarchs, currently two kings and a queen. The Iriali queen has authority over foreign policy.
+**Iri** es un reino del noroeste de [[Roshar]].[2] Antes de la [[Traición]], era uno de los [[Reinos Plateados]].[3] A los habitantes de Iri se les llama Iriali. Iri está gobernada por tres monarcas, actualmente dos reyes y una reina. La reina de Iri tiene autoridad sobre la política exterior.[4]
 
-## Contents
+## Geografía y ecología
 
-1 Geography and Ecology. [[#Geography and Ecology]] 
-2 History. [[#History]] 
-3 Politics. [[#Politics]] 
+La ciudad más grande de Iri es [[Rall Elorim]],[5] la Ciudad de las sombras,[6] seguida de cerca por [[Kasitor]].[5] Muchos habitantes de Kasitor adoran a [[Cusicesh el Protector]], un [[Spren\|spren]] gigante, como deidad. En Iri también se encuentra la ciudad de [[Eila]].[2] Debido a su posición noroccidental en Roshar, Iri es más cálida que la mayoría de las demás naciones.[5]
 
-3. [[#Foreign Policy]] 
+Se sabe que tienen llanuras, denominadas simplemente llanuras de Iri.[7]
 
-3. [[#Rira]] 
+## Historia
 
+Los iriali no son nativos de [[Roshar]].[8] Creen que forman parte de algo que denominan el "Largo Sendero", una serie de siete Tierras que deben "alcanzarse" antes de que vuelvan a ser Uno. De ellas, la Cuarta Tierra es Roshar,[1] a la que emigraron desde algún lugar además de [[Ashyn]], separados del resto de la humanidad.[9] En su pasado han tenido lo que la mayoría consideraría ancestros inhumanos, dependiendo de lo que se considere humano.[10]
 
-3. [[#Military]] 
-3. [[#Economy]] 
+![[attachments/250px-SK_Iri_locator.png|Ubicación del Reino Plateado de Iri]] 
+Durante las Desolaciones se fundó el [[Reino Plateado]] de Iri. Este reino gobernaba los actuales territorios de Iri y Rira. En algún momento, el Reino se derrumbó y la parte oriental se separó, formando Rira.[2] Iri continuó reclamando a Rira como vasallo, pero esa reclamación fue cuestionada.[4]
 
+Durante la [[Verdadera Desolación]], [[Dalinar Kholin]] se acercó a los monarcas de Iri en un intento de persuadirlos para que se uniesen a la [[Coalición de monarcas\|coalición de monarcas]]. Iri afirmaba tanto que Dalinar les había robado su [[Armadura esquirlada\|armadura esquirlada]] como que [[Alezkar]] ya no era relevante como potencia mundial. Presentaron estos argumentos para no respaldar a la coalición, optando en su lugar por unirse a los [[Fusionado\|Fusionados]], quienes les ofrecieron más poder del que creían posible obtener al aliarse con los humanos. Además, el pueblo iriali buscaba la paz. Repasando sus historias, se dieron cuenta de que los humanos nunca habían probado la táctica de la capitulación como forma de evitar una [[Desolación]] y sintieron la obligación de intentarlo, ya que era una experiencia que el Uno aún no había explorado.[4]
 
-4 Culture. [[#Culture]] 
+Justo después de la [[Batalla de la Explanada Thayleña]], Iri había atacado hacia el este y, con la ayuda de las fuerzas de Odium, había capturado la mayoría de los reinos occidentales en la región de Lagopuro.[11][12] El país se convirtió tanto en un lugar de estacionamiento de tropas como en el centro al que se retiró la armada de Odium tras una derrota ante la coalición.[13][14]
 
-4. [[#People]] 
-4. [[#Fashion]] 
-4. [[#Religion]] 
+Poco antes del advenimiento de la [[Noche de las Penas]], los iriali abandonaron Roshar, viajando hacia Shadesmar a través de una perpendicularidad creada por [[Cusicesh el Protector]].[15]. Probablemente viajaron primero a Scadrial, y en un viaje posterior a Lumar.[16][17]
 
+## Política
 
-5 Notable Citizens & Visitors. [[#Notable Citizens .26 Visitors]] 
-6 Notes. [[#Notes]] 
+Los Iriali están gobernados por un triunvirato de gobernantes, conocido como el Triunvirato iriali. Aparentemente, el sexo del gobernante carece de importancia, aunque actualmente están gobernados por dos reyes y una reina. La reina tiene actualmente responsabilidades sobre la política exterior.[4]
 
+## Política Exterior
 
-## Geography and Ecology
-The largest city in Iri is [[Rall Elorim\|Rall Elorim]], the City of Shadows, followed closely by [[Kasitor\|Kasitor]]. Many people in Kasitor worship [[Cusicesh the Protector\|Cusicesh the Protector]], a giant [[Spren\|spren]], as a deity. Iri also contains the city of [[Eila\|Eila]]. Due to its northwestern position on Roshar, Iri has a warm and lush climate, more so than most other Rosharan nations.
-They are known to have plains, simply referred to as the Iri plains.
+La política exterior de Iri está supervisada y controlada por la reina de Iri.[4]
 
-## History
-The Iriali are not native to [[Roshar\|Roshar]]. They believe that they are part of something they call the "Long Trail," a series of seven Lands which all must be "attained" before they will become One again. Of these, the Fourth Land is Roshar, which they migrated to from somewhere besides [[Ashyn\|Ashyn]], separately from the rest of humanity. They have had what most would consider to be inhuman ancestry in their past, depending on what is considered human.
+### Rira
 
-  Map of the Silver Kingdom of Iri
-During the Desolations the [[Silver Kingdom\|Silver Kingdom]] of Iri was founded. It is currently unknown who founded the nation. This Kingdom ruled the current territories of Iri and Rira. The kingdom was held more often by singers than by humans. After the Iriali arrived on Roshar, they settled in Iri, slowly replacing the natives as the dominant people inside the nation. At some point the Kingdom collapsed and the eastern part split off, forming Rira. Iri continued to claim Rira as a vassal, but that claim was disputed.
-During the [[True Desolation\|True Desolation]], [[Dalinar Kholin\|Dalinar Kholin]] approached the monarchs of Iri in an attempt to persuade them to join the [[Coalition of monarchs\|coalition of monarchs]]. Iri claimed both that Dalinar had stolen their [[Shardplate\|Shardplate]] and that [[Alethkar\|Alethkar]] was no longer relevant as a world power. They gave these as reasons not to side with the coalition. Furthermore, Iriali singers who transformed into [[Mediationform\|mediationform]] sought an audience with the Iriali monarchy. They argued that the land was rightfully theirs and that the Iriali were merely visitors. Looking back at their histories, the Iriali realized that humans had never tried the tactic of capitulation as a way to avoid a [[Desolation\|Desolation]] and felt an obligation to try it, as it was an experience the [[One\|One]] had not yet explored.
-By the time just after the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Iri had struck eastward and, with the help of Odium's forces, captured most of the western kingdoms in the region of the Purelake. The country became both a stationing ground for troops and the center to which Odium's navy retreated following a defeat by the coalition.
-Shortly before the advent of the [[Night of Sorrows\|Night of Sorrows]], the Iriali left Roshar, travelling into Shadesmar through a perpendicularity created by [[Cusicesh the Protector\|Cusicesh the Protector]]. They likely travelled first to Scadrial, and on a later voyage to Lumar.
+La nación de Iri reclama autoridad sobre su "nación hermana" de Rira, pero Rira cuestiona esa reclamación.[4] A pesar de ello, en última instancia, Iri ejerce su dominio sobre Rira.[18][4] Los iriali desean atacar hacia el este y apoderarse de Rira,[11] y con el tiempo lo hacen, ocupándola.[4]
 
-## Politics
-The Iriali are ruled by a triumvirate of rulers, referred to as the Iriali Triumvirate. The gender of the ruler is apparently unimportant, though currently they are ruled by two kings and a queen. Each monarch has responsibilities over different aspects of the kingdom. The Queen currently has responsibilities over foreign policy. Iri has no [[Soulcaster\|Soulcasters]].
+## Cultura
 
-### Foreign Policy
-Foreign policy in Iri is overseen and controlled by the Iri queen.
+Los [[Iriali\|iriali]] tienen piel dorada metálica y cabello rubio dorado que se hereda siempre.[5][1] Muchos [[Alezi\|alezi]] consideran que un mechón del cabello dorado de los iriali da buena suerte.[19] Los iriali son muy exigentes con las leyes de castidad y no les gusta la desnudez en público.[5] Los hombres suelen llevar solo chalecos en los días más cálidos. Los iriali también se pintan la piel con colores y dibujos. Losiriali suelen ser menos conflictivos y remilgados que las naciones [[Vorin]]. La mayoría tienen los ojos amarillos.[20]
 
-#### Rira
-The nation of Iri claims authority over their "sister nation" of Rira, but Rira disputes that claim. Despite this, Iri does ultimately hold sway over Rira. The Iriali desire to strike eastward and take over Rira, and eventually do so, occupying it.
+Iri no tiene [[Moldeador de almas\|moldeadores de almas]].[21]
 
-### Military
-Iri has a substantial and well-trained military force. In an effort to earn more experiences for the One, each new generation that rises to military leadership intentionally revolutionizes the operations under their command. As a result, they excel at devising innovative combat objectives.
+Hay un grupo de personas en Iri conocidas como *corredores* que habitan las llanuras de Iri.[7] Se dice que sus guerras son mínimas, e incluso cuando se producen, suelen ser menos violentas que las de otras culturas. Se les considera la población indígena de Iri, por lo que potencialmente son un grupo étnico distinto de los iriali.[7]
 
-### Economy
-Farming and travel goods are major industries in Iri. Edible flowers, root vegetables, and mushrooms can be cultivated or foraged for in rural areas. Fisherfolk harvest seafood in abundance along the coast of the [[Reshi Sea\|Reshi Sea]], including saltwater cremlings, crabs, and small fish. From the body of water shared with Rira, their harvest includes large, fatty fish and a water vegetable known as dripgrass. During the Era of Solitude, ethnic Iriali people never fully embraced the Rosharan custom of exploiting enslaved singers. Older Iriali took little interest in singers, while some younger Iriali speculated singers might be part of the One and should be allowed to live more varied lives as unique contributors.
+### Religión
 
-## Culture
-### People
-The [[Iriali\|Iriali]] have metallic golden-blond skin and hair that breeds true. Many [[Alethi\|Alethi]] consider a lock of the golden hair of the Iriali to be good luck. The Iriali are particular about chastity laws, and dislike public nudity. The Iriali tend to be less quarrelsome and prudish than the [[Vorin\|Vorin]] nations. They mostly have yellow eyes. Iriali people prefer to congregate in large cities, so most settlements throughout the land are of an impressive size for such a small kingdom.
-Iri has a proud culture of exploration and movement. Social customs usually stem from the Iriali religious tradition of the Long Trail. Loved ones greet each other by asking, “How is the journey for you?” Occupations that focus on journeying are valued highly by the Iriali. Cobblers are especially beloved, as practical footwear is a hallmark of readiness. Nearly all Iriali prepare travel packs and three months of provisions so if the call comes, they’ll be ready to leave for their next world at a moment’s notice.
-There is a group of people in Iri known as *runners* who inhabit the Iri plains. They are said to have minimal wars, and even when wars occur, they tend to be less violent than wars in other cultures. They are considered the indigenous population of Iri, and thus potentially are a separate ethnic group from the Iriali. Azimir is known to have been a popular destination for Iriali tourists.
+Los iriali adoran a una fuerza o entidad que llaman «El Único», aunque no consideran que sea un dios.[1]} Según esta creencia, el Único lo sabía todo pero no había experimentado nada. Y así el Único se convirtió en Muchos para experimentar todas las cosas. Como cada experiencia es diferente, aporta plenitud al Uno. Con el tiempo, todos volverán a reunirse cuando se alcance la suma de la tierra y volverán a ser Uno. Cada persona es una mente diferente de un único ser que experimenta vidas diferentes. Como Muchos, necesitan ignorancia. Cada fragmento de la mente del Único tiene su propio cuerpo con diferentes pasiones e inclinaciones. Existen en variedad para experimentar todo tipo de pensamiento. Eso significa que algunas personas deben saber y otras no. Al igual que algunos deben ser ricos y otros pobres.
 
-### Fashion
-The Iriali paint their skin in geometric patterns with bright colors to contrast with their monochromatic features. Stylishly draped wraps in gauzy, breathable fabrics are commonly worn by all genders, styled differently depending on regional traditions. Pastel fabrics are very much in vogue and contribute to the Iriali’s ethereal reputation. Working-class men opt for smock-like garments paired with belts to allow for more mobility.
+Es probable que esta creencia sea la misma que difundió [[Arclo]].[22]
 
-### Religion
-The Iriali worship a force or entity they call "The One", though they do not consider The One to be a god. According to this belief, the One knew everything but had experienced nothing. And so the One became Many in order to experience all things. As each experience is different, it brings completeness to the One. Eventually, all will be gathered back in when the sum of land is attained and they will once again become One. Every person is a different mind of a single being experiencing different lives. As Many, they need ignorance. Each fragment of the One’s mind has its own body with different passions and inclinations. They exist in variety to experience all kinds of thought. That means some people must know and others must not. Just like some people must be rich and others poor.
-It is likely that this belief is the same one spread by [[Arclo\|Arclo]]. They do not believe in priests or preaching, seeing both as foreign ideas. The religion is at least somewhat related to the [[Shattering\|Shattering]] of [[Adonalsium\|Adonalsium]] with its philosophy of one becoming many. The Iriali religion involves somehow reading portents of the future in the waves of the ocean. Tidereaders look at the waves and use what they see to make pronouncements about the future. The Iriali queen has a tidereader in her court. The philosophy behind the One is that the [[Spiritual Realm\|Spiritual Realm]] and the [[Beyond\|Beyond]] are the same thing. When a person dies, their soul rejoins the [[Investiture\|Investiture]] of the Spiritual Realm. Most [[Cosmere\|cosmere]] philosophers disagree with this belief.
+No creen en los sacerdotes ni en la predicación, pues ven ambas cosas como ideas extrañas.[1]
 
-## Notable Citizens & Visitors
-[[Ym\|Ym]] is an Iriali cobbler and incipient [[Truthwatcher\|Truthwatcher]] who is killed by [[Nale\|Nale]].
-[[Zu (Roshar)\|Zu]] is an Iriali [[Stoneward\|Stoneward]] who is bonded to the [[Peakspren\|peakspren]] [[Ua'pam\|Ua'pam]]
-[[Wyndle\|Wyndle]] originally wants to form a bond with a distinguished Iriali matron, but the [[Ring\|Ring]] chooses for him to bond [[Lift\|Lift]] instead.
-[[Axies the Collector\|Axies the Collector]], an [[Aimian\|Aimian]], visits Iri to look for [[Spren\|spren]].
-[[Rysn\|Rysn]] and her babsk, [[Vstim\|Vstim]], visit Iri, and Rysn manages to offend the Iriali somehow.
+La religión está, al menos en cierto modo, relacionada con la [[Fragmentación]] de [[Adonalsium]], con su filosofía de que uno se convierte en muchos.[23]
 
+La religión Iriali incluye de alguna manera la lectura de presagios del futuro en las olas del océano. Los leemareas observan las olas y utilizan lo que ven para hacer pronósticos sobre el futuro. La reina Iriali tiene un lector de mareas en su corte.[4]
 
-https://coppermind.net/wiki/Iri
+La filosofía del Único es que el [[Reino Espiritual]] y el [[Más Allá]] son la misma cosa. Cuando una persona muere, su alma vuelve a unirse a la [[Investidura]] del Reino Espiritual. La mayoría de los filósofos del [[Cosmere]] no están de acuerdo con esta creencia.[24]
+
+## Ciudadanos y visitantes notables
+
+- [[Ym]] es un zapatero Iriali e incipiente [[Vigilante de la Verdad]] que es asesinado por [[Nale]].[1][25]
+
+- [[Zu (Roshar)\|Zu]] es un [[Custodio de la Piedra]] Iriali que está vinculado a la [[Cumbrespren\|cumbrespren]] [[Ua'pam]][26]
+
+- [[Wyndle]] originalmente quiere vincularse con una distinguida matrona iriali (que podría haber sido Ym), pero [[El Anillo\|el Anillo]] elige que se vincule con [[Lift]] en su lugar.[27]
+
+- [[Axies el Coleccionista]], un [[Aimiano\|aimiano]], visita Iri en busca de [[Spren\|spren]].[5]
+
+- [[Rysn]] y su babsk, [[Vstim]], visitan Iri, y Rysn se las arregla para ofender a los iriali de alguna manera.[28]
+
+## TCuriosidades
+
+- Los iriali tendrán un papel que desempeñar durante la era espacial del [[Cosmere]].[29]

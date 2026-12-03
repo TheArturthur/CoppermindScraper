@@ -1,15 +1,15 @@
-|**Bevidon**|
+---
+url: "https://es.coppermind.net/wiki/Bevidon"
+---
+|**Bevidon **||
 |-|-|
-|**Profession**|Soldier|
-|**Groups**|[[Luthadel Garrison\|Luthadel Garrison]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Oficio **|Soldado|
+|**Grupo **|[[Guarnición de Luthadel]]|
+|**Residencia **|[[Luthadel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Nacidos de la bruma (libro)\|Nacidos de la bruma]]*|
 
-**Bevidon** is a soldier on [[Scadrial\|Scadrial]]. He serves in the [[Luthadel Garrison\|Luthadel Garrison]] under the command of captain [[Sertes\|Sertes]].
-He was acquainted with [[Ham\|Ham]], and he was on guard when Ham and [[Vin\|Vin]] visited the garrison shortly before they departed for [[Holstep\|Holstep]].
+**Bevidon** es un soldado en [[Scadrial]]. Sirve en la [[Guarnición de Luthadel]] bajo las órdenes del capitán [[Sertes]].[1]
 
-
-
-https://coppermind.net/wiki/Bevidon
+Conoce a [[Ham]], y se encuentra de guardia en el momento en que Ham y [[Vin]] visitan la guarnición, poco antes de partir hacia [[Holstep]].[1]

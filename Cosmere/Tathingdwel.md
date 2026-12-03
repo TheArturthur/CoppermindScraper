@@ -1,12 +1,14 @@
-|**Tathingdwel**|
+---
+url: "https://es.coppermind.net/wiki/Tathingdwel"
+---
+|**Tathingdwel **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Tathingdwel** is a city in the [[Elendel Basin\|Elendel Basin]]. It is south of the [[Channerel Range\|Channerel Range]], and is presumably named after [[Tathingdwen\|Tathingdwen]]. The city is inhabited predominantly by [[Terris\|Terris]] people. The city operates under the authority of their Synod.
-[[Steris Harms\|Steris Harms]] commented that if one wished to sell metals in Tathingdwel, one would need to pass through [[Elendel\|Elendel]]. She used this to drive home a point that some outside Elendel think that Elendel has too much power in the [[Elendel Basin\|Basin]]. Her comment might imply that Tathingdwel has a large market for metals, perhaps due to its Terris population, which could require metals for use in [[Feruchemy\|Feruchemy]].
+**Tathingdwel** es una ciudad en la [[Cuenca de Elendel]].[1] Está al sur de la [[Cordillera de Channerel\|cordillera de Channerel]], probablemente esté nombrada así en honor a [[Tathingdwen]].
 
+Puede ser un hogar popular para los descendientes del pueblo [[Terris]].
 
-
-https://coppermind.net/wiki/Tathingdwel
+[[Steris Harms]] comentó que si alguien quisiese vender metales en Tathingdwel, tendría que pasar por [[Elendel]].[2] Ella usó esto para enfatizar el punto de vista de que algunos fuera de Elendel piensan que Elendel tiene demasiado poder en la [[Cuenca de Elendel\|Cuenca]]. La afirmación de Marasi podría implicar que Tathingdwel tiene un gran mercado para los metales, quizás debido a su población terris, que podría requerir metales para usar en la [[Feruquimia\|feruquimia]].

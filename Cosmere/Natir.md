@@ -1,26 +1,29 @@
-|**Natir**|
+---
+url: "https://es.coppermind.net/wiki/Natir"
+---
+|**Natir **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Alaxia\|Alaxia]]|
-|**Profession**|Head steward|
-|**Birthplace**|[[Dalilak\|Dalilak]]|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Ethnicity**|[[Alethi\|Alethi]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Familia **||
+|**Cónyuge **|[[Alaxia]]|
+|**Oficio **|Mayordomo jefe|
+|**Lugar de nacimiento **|[[Dalilak]]|
+|**Residencia **|[[Piedralar]]|
+|**Etnia **|[[De Alezkar\|de Alezkar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Natir** is an [[Alethi\|Alethi]] steward on [[Roshar\|Roshar]].
+**Natir** es un mayordomo [[Alezi\|alezi]] en [[Roshar]].[1]
 
-## Appearance and Personality
-He is tall and has slender hands. He wears a long black coat and a purple cravat.
+## Apariencia y personalidad
 
-## History
-Natir hails from [[Dalilak\|Dalilak]] in the far north of Alethkar. He is married to a stern-looking woman named [[Alaxia\|Alaxia]].
-In 1168, he was hired as the head steward of Citylord [[Roshone\|Roshone]] in [[Hearthstone\|Hearthstone]]. Natir was brought in due to [[Miliv\|Miliv's]] death.
-Natir was present when [[Amaram\|Amaram]] visited Hearthstone seeking new soldiers for his army.
+Es alto y tiene las manos delgadas.[1][2] Lleva un abrigo largo negro y un corbatón morado.[1]
 
+## Historia
 
+Natir es originario de [[Dalilak]], en el extremo norte de Alezkar.[1] Está casado con una mujer de aspecto severo llamada [[Alaxia]].[2]
 
-https://coppermind.net/wiki/Natir
+En 1168, fue contratado como mayordomo jefe del consistor [[Roshone]] en [[Piedralar]].[1] Natir fue traído debido a la muerte de [[Miliv]].[1]
+
+Natir estaba presente cuando [[Amaram]] visitó Piedralar en busca de nuevos soldados para su ejército.[2]

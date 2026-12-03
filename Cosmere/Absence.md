@@ -1,12 +1,10 @@
-|**Absence**|
+---
+url: "https://es.coppermind.net/wiki/Absence"
+---
+|**Absence **||
 |-|-|
-|**Powers**|[[Epic\|Epic]]|
-|**Homeworld**|[[Earth (Reckoners)\|Earth (Reckoners)]]|
-|**Introduced In**|*[[Steelheart\|Steelheart]]*|
+|**Poderes **|[[Épico]]|
+|**Mundo natal **|[[Tierra (Reckoners)]]|
+|**Presentado en **|*[[Steelheart]]*|
 
-**Absence** is an [[Epic\|Epic]] killed by the [[Reckoners\|Reckoners]] one year before they killed [[Steelheart (Epic)\|Steelheart]]. His blood was sampled and used as payment for weapons bought off [[Diamond\|Diamond]].
-
-
-
-
-https://coppermind.net/wiki/Absence
+**Absence** is an Epic killed by the [[Reckoners]] one year before they killed Steelheart. His blood was sampled and used as payment for weapons bought off [[Diamond]].[1]

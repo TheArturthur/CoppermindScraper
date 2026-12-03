@@ -1,11 +1,10 @@
-|**Drenya**|
+---
+url: "https://es.coppermind.net/wiki/Drenya"
+---
+|**Drenya **||
 |-|-|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Drenya** is a woman kidnapped by the [[Set\|Set]] on [[Scadrial\|Scadrial]]. She would end up living in the [[Community\|Community]] project. When [[Marasi\|Marasi]] arrives, Drenya is one of the people to gather at [[Armal\|Armal]]’s house to greet her. She was likely freed with the others after the draining of the [[Perpendicularity\|perpendicularity]].
-
-
-
-https://coppermind.net/wiki/Drenya
+**Drenya** es una mujer secuestrada por [[El Grupo\|el Grupo]] en [[Scadrial]]. Acabaría viviendo en el proyecto de [[La Comunidad\|la Comunidad]]. Cuando [[Marasi]] llega, Drenya es una de las personas que se reúnen en casa de [[Armal]] para recibirla.[1] Probablemente fue liberada con los demás tras el drenaje de la [[Perpendicularidad\|perpendicularidad]].[2]

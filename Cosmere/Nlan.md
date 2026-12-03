@@ -1,14 +1,13 @@
-|**Nlan**|
+---
+url: "https://es.coppermind.net/wiki/Nlan"
+---
+|**Nlan **||
 |-|-|
-|**Profession**|Sailor|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\|Dawnshard]]*|
+|**Oficio **|Marinero|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Nlan** is a [[Thaylen\|Thaylen]] sailor on [[Roshar\|Roshar]] employed as a cook on the *[[Wandersail (1174 ship)\|Wandersail]]*.
-He was one of three crewmembers that accepted [[Rysn\|Rysn's]] offer to stay ashore during the [[Expedition to Akinah\|expedition to Akinah]]. [[Cord\|Cord]] replaced him as the ship's cook during the expedition.
+**Nlan** es un marinero [[Thayleño\|thayleño]] en [[Roshar]] empleado como cocinero en el *[[Vela Errante (barco año 1174)\|Vela Errante]]*.[1]
 
-
-
-https://coppermind.net/wiki/Nlan
+Fue uno de los tres tripulantes que aceptaron la oferta de [[Rysn]] de quedarse en tierra durante la [[Expedición a Akinah\|expedición a Akinah]]. [[Cuerda]] lo sustituyó como cocinera del barco durante la expedición.[1]

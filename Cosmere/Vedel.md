@@ -1,74 +1,80 @@
-|**Vedel**|
+---
+url: "https://es.coppermind.net/wiki/Vedel"
+aliases:
+  - "Vedeledev"
+---
+|**Vedel **||
 |-|-|
-||
-|**Abilities**|[[Cognitive Shadow\|Cognitive Shadow]], [[Shardbearer\|Shardbearer]]|
-|**Titles**|[[Herald\|Herald]] of the [[Almighty\|Almighty]], Patron of the [[Order of Edgedancers\|Edgedancers]], Herald of Healing, Keeper of the Keys|
-|**Aliases**|Vedeledev, Vev|
-|**Homeworld**|[[Ashyn\|Ashyn]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Vedel_Endpage.jpg]]||
+|**Capacidades **|[[Sombra cognitiva]], [[Portador de esquirlada]]|
+|**Títulos **|[[Heraldo]] del [[Todopoderoso]], Patrona de los [[Orden de los Danzantes del Filo\|Danzante del Filo]], Heraldo de la Sanación[1], Guardiana de las Llaves[2]|
+|**Apodos **|Vedeledev, Vev|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Vedel**, also known as **Vedeledev** in [[Vorinism\|Vorinism]], is one of the ten [[Herald\|Heralds]] of the [[Almighty\|Almighty]] on [[Roshar\|Roshar]], and the patron Herald of the [[Order of Edgedancers\|Order of Edgedancers]]. Like the other Heralds, Vedel protected mankind during the Cycle of [[Desolation\|Desolations]] before abandoning them at [[Aharietiam\|Aharietiam]].
+**Vedel**, también conocida como **Vedeledev** en el [[Vorinismo]], es una de los diez [[Heraldo\|Heraldos]] del [[Todopoderoso]] en [[Roshar]] y Heraldo patrón de la [[Orden de los Danzantes del Filo]].[3] Como los otros Heraldos, Vedel protegió a la humanidad durante el Ciclo de [[Desolación\|Desolaciones]] antes de abandonarla en el [[Aharietiam]].[4]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+![[attachments/200px-Vedel_by_Esther_Schrader.jpg|]] 
 
-3. [[#Life on Alaswha]] 
-3. [[#Herald of the Almighty]] 
-3. [[#Aharietiam]] 
-3. [[#Reforging of the Oathpact]] 
+Vedel les parecería [[Alezi\|alezi]] o [[Veden\|veden]] a los rosharianos modernos, aunque su piel parece más pálida que la media de dichos grupos étnicos, y algunos interpretarían que procede de los [[Picos Comecuernos]].[2][5] Tiene el pelo largo y oscuro, ligeramente rizado.[2]
 
+## Atributos y Habilidades
 
-4 Culture. [[#Culture]] 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+![[attachments/200px-Vedel_by_Caio_Santos.jpg|]] 
 
+Vedel es una [[Heraldo]], lo que la convierte en una [[Sombra cognitiva\|sombra cognitiva]] y, por tanto, inmortal. Cuando muere, vuelve a [[Braize]] para ser torturada.[6][7] Hasta el [[Aharietiam]], portó una [[Hoja de Honor\|hoja de Honor]], que le dio acceso a las [[Potencia\|Potencias]] de [[Abrasión]] y [[Progresión]], siendo una hábil espadachina.
 
-## Appearance and Personality
- 
-For more images, see [[Vedel/Gallery\|/Gallery]].
-Vedel would appear as [[Alethi\|Alethi]] or [[Veden\|Veden]] to modern Rosharans, though her skin appears paler than average of said ethnic groups, and some would interpret her as being from the [[Horneater Peaks\|Horneater Peaks]]. Her hair is long and dark, with slight curl.
+Tras perder a su gente, y antes de convertirse en Heraldo, trabajó como sanadora. Posee un gran conocimiento médico y entrenaba a nuevos cirujanos antes de una Desolación.[8] Es probable que muchas de las enseñanzas de los Heraldos respecto a la medicina, como la obligación de lavarse siempre las manos antes de una operación, viniesen de ella.[9]
 
-## Attributes and Abilities
- 
-For more information about Heralds' powers, see [[/wiki/Herald#Abilities]].
-Vedel is a [[Herald\|Herald]], making her a [[Cognitive Shadow\|Cognitive Shadow]] and thus immortal. When she dies, she returns to [[Braize\|Braize]] to be tortured. Until [[Aharietiam\|Aharietiam]], she wielded a [[Honorblade\|Honorblade]], which gave her access to the [[Surge\|Surges]] of [[Abrasion\|Abrasion]] and [[Progression\|Progression]], and she was a capable swordswoman.
-After losing her people, and before becoming a Herald, she served as a healer. She possesses vast medical knowledge, and trained new surgeons before a Desolation. It's likely that a lot of the Heralds' teachings regarding medicine -- such as the mandate to always wash hands before an operation -- came from her.
-By using the Herald's Connection to Honor, she was able to tap into the constantly rejuvenating Investiture of the Spiritual Realm, allowing it to flow into the Heralds and seal their souls at their current age, thus granting them immortality. This includes herself, thus granting herself eternal life.
+Al utilizar la Conexión con Honor de los Heraldos, fue capaz de acceder a la constantemente rejuvenecedora Investidura del Reino Espiritual, permitiendo que fluyera hacia los Heraldos y preservara sus almas en su edad actual, otorgándoles así la inmortalidad. Esto la incluye a ella misma, lo que le otorga la vida eterna.[10][11]
 
-## History
-### Life on Alaswha
-She was born on Alaswha and became the queen of a city-state on the war-torn planet. She appears to have been given Surges before the scouring, given to her by Odium. These Surges slowed down her rate of aging. She fought for [[Odium's empire\|Odium's empire]] to expand its hegemony.
-At the time of the scouring of Ashyn, seven thousand one hundred years before the [[Night of Sorrows\|Night of Sorrows]], she was visiting Odium's empire. It appears her entire nation died in the scouring, though she survived by passing through an Elsegate to [[Roshar\|Roshar]]. Following the loss of her people, she became a skilled healer.
+## Historia
 
-### Herald of the Almighty
-Along with the others that would come to be Heralds, she approached [[Honor\|Honor]] and formed the [[Oathpact\|Oathpact]]. She somehow sealed the immortality of the Heralds, granting them a constant influx of Investiture from Honor through their Connection to him. Whenever a Desolation ended, she'd travel along with them to [[Braize\|Braize]], where she suffered torture until one of them broke. She broke at least once, starting a new Desolation.
-While on Roshar, she trained surgeons in anticipation of the upcoming Desolation. Once the [[Knights Radiant\|Knights Radiant]] formed, she admitted patronage of the [[Order of Edgedancers\|Order of Edgedancers]].
-Over time, she would begin to draw upon the powers of Roshar itself. What this means, however, is currently unknown.
+### Vida en Alaswha
+
+Nació en Alaswha y se convirtió en la reina de una ciudad-estado del planeta devastado por la guerra. Aparentemente, Odium le otorgó potencias antes de la devastación.[12] Estas potencias ralentizaron su ritmo de envejecimiento.[12] Luchó por el [[Imperio de Odium\|imperio de Odium]] para expandir su hegemonía.[12]
+
+En el momento de la devastación de Ashyn, siete mil cien años antes de la [[Noche de las Penas]], estaba visitando el imperio de Odium.[13] Al parecer, toda su nación murió en la devastación, aunque ella sobrevivió al pasar por una Puerta de lo Otro a [[Roshar]].[13] Tras la pérdida de su pueblo, se convirtió en una experta sanadora.[13]
+
+### Heraldo del Todopoderoso
+
+Junto a los demás que se convertirían en Heraldos, se acercó a [[Honor]] y formó el [[Juramento]]. De algún modo, selló la inmortalidad de los Heraldos, otorgándoles un flujo constante de Investidura de Honor a través de su Conexión con él.[11] Cada vez que terminaba una Desolación, viajaba con ellos a [[Braize]], donde sufría torturas hasta que uno de ellos se quebraba. Ella se quebró al menos una vez, comenzando una nueva Desolación.[7]
+
+Mientras estuvo en Roshar, formó a cirujanos en previsión de la siguiente Desolación.[14] Una vez que se formaron los [[Caballeros Radiantes]], admitió el patrocinio de la [[Orden de los Danzantes del Filo]].
+
+Con el tiempo, empezó a utilizar los poderes de Roshar. Sin embargo, por el momento se desconoce qué significa esto.[15]
 
 ### Aharietiam
-At the time of the [[Last Desolation\|Last Desolation]], four thousand five hundred years before the Night of Sorrows, Vedel decided with the other Heralds to give up the Oathpact and leave [[Taln\|Taln]] alone on Braize.
 
-### Reforging of the Oathpact
-She returned to the Heralds for the making of the new Oathpact. When creating this new Oathpact, Ishar claimed that he was using her method, involving Surgebinding from before Honor's restrictions and Stormlight itself.
+En la época de la [[Última Desolación]], cuatro mil quinientos años antes de la Noche de las Penas, Vedel decidió con los demás Heraldos renunciar al Juramento y dejar a [[Taln]] solo en Braize.[7]
 
-## Culture
-  Vedel's chapter icon
-Like all the Heralds, Vedel's name has become part of culture. In [[Vorinism\|Vorinism]], she is called **Vedeledev**, and swearing by Vedeledev's golden keys is used to express astonishment. "Vedeledev knows" is also used. The name is sometimes shortened to **Vev** -- this is used both as an expression of its own, and as the Vorin number 4. Names [[Vedelliar\|Vedelliar]] and [[Vevidar\|Vevidar]] are probably derived from Vedel.
-She is named the Herald of Healing, who is a master of the mind and soul and held the keys of immortality.
-Within the context of the [[Ten Essences\|Ten Essences]], Vedel is traditionally associated with the Loving and Healing Divine Attributes, the [[Polestone\|gemstone]] diamond, and the Essence of lucentia.
-The golden keys that people swear by and that are present in some artwork of her are derived from a Rosharan myth; though they have really existed, they are more symbolic than actually imbued with any power. This myth calls them the "keys of immortality."
+### Reforjamiento del Juramento
 
-## Trivia
-Three of the [[Death Rattle\|Death Rattle]] epigraphs in *[[The Way of Kings\|The Way of Kings]]* are from the month of Vev, one in 1172 and two in 1173.
-Vedel is featured as one of the *[[Oathbringer\|Oathbringer]]* endpapers.
-Brandon has compared the golden keys to the Biblical flaming sword that's said to protect the passage to the tree of life in the Garden of Eden. It's uncertain whether the two serve similar purposes, or if they're both simply mythological artifacts.
-Vedel's portrait used in the chapter arches is called the Healer by the [[Dragonsteel Entertainment\|Dragonsteel Entertainment]] staff.
+Volvió junto a los Heraldos para la creación del nuevo Juramento.[16] Al crear este nuevo Juramento, Ishar afirmó que estaba usando el método de ella, que incluía la potenciación anterior a las restricciones de Honor y la propia luz tormentosa.[16]
 
+## Cultura
 
-https://coppermind.net/wiki/Vedel
+![[attachments/150px-Vedel.jpg|Icono de capítulo de Vedel]] 
+Como todos los Heraldos, el nombre de Vedel se ha convertido en parte de la cultura. En el [[Vorinismo]], se la llama **Vedeledev**, y jurar por las llaves doradas de Vedeledev se usa como una expresión de asombro.[17] "Vedeledev sabe" también se usa.[18] El nombre a veces se abrevia como **Vev**; esto se usa tanto como expresión en sí misma como para el número 4 vorin.[19] Nombres como [[Vedelliar]] y [[Vevidar]] probablemente derivan de Vedel.
+
+Se la llama Heraldo de la Curación, maestra de la mente y el alma, y guardiana las llaves de la inmortalidad.[1][2]
+
+En el contexto de las [[Diez Esencias]], Vedel es asociada tradiconalmente con los atributos divinos de amar y curar, la [[Piedrabase\|gema]] diamante y la Esencia de lucentia.[20]
+
+Las llaves doradas por las que la gente jura y que están presentes en algunas obras de arte sobre ella[21] derivan de un mito roshariano; aunque existieron realmente, son más un símbolo que algo imbuido con algún poder.[22] Este mito las llama las «llaves de la inmortalidad».[1][2]
+
+## Curiosidades
+
+- Tres de los [[Susurro de Muerte\|susurros de muerte]] de los epígrafes en *[[El camino de los reyes]]* son del mes de Vev, uno en 1172[23] y dos en 1173.[24][25]
+
+- Vedel aparece en una de las guardas de *[[Juramentada]]*.[21]
+
+- Brandon ha comparado las llaves doradas con la espada llameante bíblica de la que se dice que protege el pasaje al árbol de la vida en el Jardín del Edén.[22] No se sabe si ambos sirven a un propósito similar o si simplemente son artefactos mitológicos.
+
+- El retrato de Vedel usado en los arcos de los capítulos es llamado la Sanadora por el equipo de [[Dragonsteel Entertainment]].[26]

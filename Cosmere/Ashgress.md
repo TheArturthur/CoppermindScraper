@@ -1,17 +1,17 @@
-|**Ashgress**|
+---
+url: "https://es.coppermind.net/wiki/Ashgress"
+---
+|**Ashgress **||
 |-|-|
-|**Profession**|Ambassador|
-|**Nationality**|[[Fjordell\|Fjordell]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Oficio **|Embajador|
+|**Nacionalidad **|[[De Fjorden\|de Fjorden]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Ashgress** is the Fjordell ambassador to [[Teod\|Teod]] during the [[Late Era\|Late Era]] on [[Sel\|Sel]].
+**Ashgress** es el embajador de Fjorden en [[Teod]] durante la [[Época tardía]] en [[Sel]].[1]
 
-## History
-Just before the [[Invasion of Arelon\|invasion of Arelon]], Ashgress was recalled to the [[Fjordell Empire\|Fjordell Empire]], despite the fact that the Fjordell had worked hard to get an ambassador in the Teo court. Ashgress took his entire entourage with him, and left the country after one final speech on the docks of [[Teoras\|Teoras]]. Ashgress was likely recalled on the direct orders of [[Wyrn (title)\|Wyrn]] [[Wulfden the Fourth\|Wulfden the Fourth]] himself.
-This action made [[Eventeo\|Eventeo]], the king of [[Teod\|Teod]] very nervous about Fjordell intentions for Teod. His daughter [[Sarene\|Sarene]] worried that Ashgress's retreat was a sign that the Fjordell Empire had given up entirely on the idea of converting Teod to [[Shu-Dereth\|Shu-Dereth]].
+## Historia
 
+Justo antes de la [[Invasión de Arelon\|invasión de Arelon]], Ashgress fue llamado al [[Imperio Fjordell]], a pesar de que los fjordell habían trabajado duro para conseguir un embajador en la corte de Teod.[1] Ashgress se llevó consigo a todo su séquito, y abandonó el país tras un último discurso en los muelles de [[Teoras]]. Es probable que Ashgress fuera destituido por orden directa del [[Wyrn (título)\|Wyrn]] [[Wulfden IV]].
 
-
-https://coppermind.net/wiki/Ashgress
+Esta acción hizo que [[Eventeo]], el rey de [[Teod]] se pusiera muy nervioso por las intenciones fjordell para con Teod.[1] A su hija [[Sarene]] le preocupaba que la retirada de Ashgress fuera una señal de que el Imperio Fjordell había abandonado por completo la idea de convertir Teod al [[Shu-Dereth]].

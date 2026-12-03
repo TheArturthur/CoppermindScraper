@@ -1,15 +1,15 @@
-|**Alvettaren**|
+---
+url: "https://es.coppermind.net/wiki/Alvettaren"
+---
+|**Alvettaren **||
 |-|-|
-|**Abilities**|[[Splinter\|Splinter]] of [[Honor\|Honor]]|
-|**Species**|[[Honorspren\|Honorspren]]|
-|**Residence**|[[Lasting Integrity\|Lasting Integrity]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Astilla]] de [[Honor]]|
+|**Especie **|[[Honorspren]]|
+|**Residencia **|[[Integridad Duradera]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Alvettaren** is an [[Honorspren\|honorspren]] guard in [[Lasting Integrity\|Lasting Integrity]] on [[Roshar\|Roshar]]. She chooses to manifest a breastplate and a steel cap over close-cropped hair, all formed from her substance.
-When [[Adolin Kholin\|Adolin Kholin]] offered to stand trial for humanity in an attempt to convince the honorspren to [[Nahel bond\|bond]] with humans and create new [[Windrunners\|Windrunners]], Alvettaren was assigned to guard him. She did not usually say anything, preferring to let [[Vaiu\|Vaiu]] or the others converse with Adolin.
+**Alvettaren** es una guardia [[Honorspren\|honorspren]] de [[Integridad Duradera]] en [[Roshar]]. Elige manifestar una coraza y un gorro de acero sobre su pelo cortado, todo ello formado a partir de su sustancia.[1]
 
-
-
-https://coppermind.net/wiki/Alvettaren
+Cuando [[Adolin Kholin]] se ofreció a ser juzgado por la humanidad en un intento de convencer a los honorspren para que se [[Vínculo Nahel\|vincularan]] con los humanos y crearan nuevos [[Corredores del Viento]], Alvettaren fue asignada para custodiarlo. No solía decir nada, prefiriendo dejar que [[Vaiu]] o los demás conversaran con Adolin.[1]

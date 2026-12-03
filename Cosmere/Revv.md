@@ -1,14 +1,14 @@
-|**Revv**|
+---
+url: "https://es.coppermind.net/wiki/Revv"
+---
+|**Revv **||
 |-|-|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Revv** was a historical  on [[Roshar\|Roshar]] during the [[Heraldic Epochs\|Heraldic Epochs]].
-Revv is mentioned in *[[Words of Radiance (in-world)\|Words of Radiance]]* as the location of some disturbances which were quelled at the time of [[Nalan\|Nalan's]] acceptance of the [[Skybreakers\|Skybreakers']] patronage.
+**Revv** fue una toparquía histórica en [[Roshar]] durante las [[Épocas Heráldicas]].
 
->“*And thus were the disturbances in the Revv toparchy quieted, when, upon their ceasing to prosecute their civil dissensions, Nalan'Elin betook himself to finally accept the Skybreakers who had named him their master, when initially he had spurned their advances and, in his own interests, refused to countenance that which he deemed a pursuit of vanity and annoyance; this was the last of the [[Herald\|Heralds]] to admit to such patronage.*”
-\-Words of Radiance - chapter 5, page 17
+Se hace mención a Revv en *[[Palabras radiantes (in-world)\|Palabras radiantes]]* como el lugar donde ocurrieron algunos disturbios que fueron apaciguados cuando [[Nalan]] aceptó ser el patrón de los [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]].[1]
 
-
-
-https://coppermind.net/wiki/Revv
+>“*Y así se calmaron las perturbaciones en la toparquía Revv, cuando, después de cesar de perseguir sus disensiones civiles, Nalan’Elin se dispuso a aceptar finalmente a los Rompedores del Cielo que le habían nombrado su maestro, pese a que inicialmente él había rechazado sus avances y, en su propio interés, se había negado a permitir lo que consideraba una búsqueda de la vanidad y el incordio; este fue el último de los [[Heraldo\|Heraldos]] en admitir ese apadrinamiento. *”
+>\- Palabras radiantes - Capítulo 5, página 17

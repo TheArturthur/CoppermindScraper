@@ -1,12 +1,11 @@
-|**Abri**|
+---
+url: "https://es.coppermind.net/wiki/Abri"
+---
+|**Abri **||
 |-|-|
-|**Type**|Island|
-|**Region**|[[Reshi Isles\|The Reshi Isles]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Island|
+|**Región **|[[Islas Reshi\|Las islas Reshi]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Abri** is one of the largest [[Reshi Isles\|Reshi Isles]] in northern [[Roshar\|Roshar]]. It lies within the archipelago that separates the [[Reshi Sea\|Reshi Sea]] from the [[Northern Depths\|Northern Depths]]. It is east of [[Quili\|Quili]] and west of [[Kadrix\|Kadrix]].
-
-
-
-https://coppermind.net/wiki/Abri
+**Abri** es una de las mayores [[Islas Reshi]] del norte de [[Roshar]]. Se encuentra dentro del archipiélago que separa el [[Mar Reshi\|mar Reshi]] de las [[Profundidades Septentrionales]]. Está al este de [[Quili]] y al oeste de [[Kadrix]].[1]

@@ -1,16 +1,16 @@
-|**Estnatil**|
+---
+url: "https://es.coppermind.net/wiki/Estnatil"
+---
+|**Estnatil **||
 |-|-|
-|**Died**|[[Battle of Thaylen Field\|Battle of Thaylen Field]]|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Nationality**|[[Thaylen\|Thaylen]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|[[Batalla de la Explanada Thayleña]][1]|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Nacionalidad **|[[De Thaylenah\|de Thaylenah]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Estnatil** is a [[Thaylen\|Thaylen]] [[Shardbearer\|Shardbearer]] and a highguard who lived in [[Thaylen City\|Thaylen City]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-Estnatil possesses a [[Shardblade\|Shardblade]] and as such is a member of one of the eight Thaylen houses to own Shards. 
-Estnatil likely received his Shard from his father in his youth.  After receiving his Shard, he served as a member of the highguard, protecting the Thaylen throne. During the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Estnatil was standing on the city wall when the [[Thunderclast\|thunderclast]] [[Kai-garnis\|Kai-garnis]] broke it. He was killed and he and his Shardblade were buried beneath the rubble of the wall. After patching the city wall, [[Jasnah Kholin\|Jasnah Kholin]] detected his [[Shardblade\|Shardblade]] and [[Soulcast\|Soulcast]] the rubble covering it to smoke. [[Adolin Kholin\|Adolin Kholin]] gave Estnatil's Blade to Fen's son [[Kdralk\|Kdralk]], ordering him to gather men and attempt to hold the Low Ward of Thaylen City.
+**Estnatil** es un [[Portador de esquirlada\|portador de esquirlada]] [[Thayleño\|thayleño]] y guardia de palacio que vivía en [[Ciudad Thaylen]], en [[Roshar]], durante la [[Era de la Soledad]].[1]
 
+Estnatil posee una [[Hoja esquirlada\|hoja esquirlada]] y como tal, es miembro de una de las ocho casas thayleñas que poseen esquirladas.
 
-
-https://coppermind.net/wiki/Estnatil
+Es probable que Estnatil haya recibido la esquirla de su padre en su juventud.[1] Después de recibir su esquirla, sirvió como miembro de la Guardia de Palacio, protegiendo el trono thayleño. Durante la [[Batalla de la Explanada Thayleña]], Estnatil estaba en la muralla de la ciudad[1] cuando el [[Tronador\|tronador]] [[Kai-garnis]] la rompió.[2] Fue asesinado y él, junto con su esquirla, fueron enterrados bajo los escombros de la muralla.[1] Después de reparar la muralla de la ciudad, [[Jasnah Kholin]] detectó su [[Hoja esquirlada\|hoja esquirlada]] y [[Moldear almas\|moldeó]] los escombros que lo cubrían en humo. [[Adolin Kholin]] dio la espada de Estnatilal hijo de Fen, [[Kdralk]], ordenándole reunir hombres e intentar mantener a la Guardia de la Muralla de la Ciudad Thaylen.

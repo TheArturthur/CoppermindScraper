@@ -1,19 +1,21 @@
-|**Kyndlip Ternavyl**|
+---
+url: "https://es.coppermind.net/wiki/Kyndlip_Ternavyl"
+---
+|**Kyndlip Ternavyl **||
 |-|-|
-|**Profession**|Editor, Proprietor of [[The Two Seasons\|The Two Seasons]]|
-|**Residence**|[[Bilming\|Bilming]]|
-|**Ethnicity**|[[Terris\|Terris]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Oficio **|Directora, Propietaria de [[Las Dos Estaciones]]|
+|**Residencia **|[[Bilming]]|
+|**Etnia **|[[De Terris\|de Terris]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
->“*No smarter, less attractive, and unable to keep from rolling around in every mire he comes across.*”
-\-Kyndlip's comparison between Gave Entrone and a boar[1]
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
+>“*Verraco irascible, aunque no tan listo, menos atractivo e incapaz de contenerse cuando ve un lodazal donde revolcarse. *”
+>\- Comparación de Kyndlip entre Gave Entrone and un jabalí[1]
 
-**Kyndlip Ternavyl** is a resident of [[Bilming\|Bilming]] on [[Scadrial\|Scadrial]]. She is the owner and editor of *[[The Two Seasons\|The Two Seasons]]* broadsheet. She is of [[Terris\|Terris]] heritage, giving her darker skin and kinky hair.
-At some point, Kyndlip married and had children. She either started *The Two Seasons* or became its proprietor some years prior to the [[Set\|Set's]] endeavor to impress [[Autonomy\|Autonomy]]; being sympathetic to [[Elendel\|Elendel]] interests, she sent staff to Elendel on at least one occasion and interviewed [[Marasi Colms\|Marasi Colms]]. In 348 [[Catacendre\|PC]], Kyndlip made a comment unfavorably comparing Bilming's mayor [[Gave Entrone\|Gave Entrone]] to a boar. She was subsequently kidnapped by the Set, taken to the caverns underneath Bilming, and placed with other political dissidents. This prompted her family to search for her, appealing to the mayor himself in their efforts, and to publish a notice about her disappearance in the *Seasons*. While in captivity, Kyndlip took notes on the things she saw and heard. Giving her notebook to Marasi when she, [[Moonlight\|Moonlight]], and [[TwinSoul\|TwinSoul]] discovered and freed the group of captives, Kyndlip urgently warned them about the existence of an army put together by the Set and directed them to find the [[Community\|Community]]. TwinSoul took the group of former captives and guided them back to Bilming. It is likely that Kyndlip later gave evidence against Gave Entrone.
+**Kyndlip Ternavyl** es una ciudadana de [[Bilming]] en [[Scadrial]]. Ella es la propietaria y directora del periódico [[Las Dos Estaciones]].[1][2] Es de ascendencia [[Terris\|terrisana]], lo que le confiere una piel más oscura y un cabello rizado.[2]
 
-
-
-https://coppermind.net/wiki/Kyndlip_Ternavyl
+En algún momento, Kyndlip se casó y tuvo hijos.[1] O bien fundó *Las Dos Estaciones* o se convirtió en su propietaria unos años antes de que [[El Grupo\|el Grupo]] intentara impresionar a [[Autonomía]]; simpatizando con los intereses de [[Elendel]], envió personal a la ciudad al menos en una ocasión y entrevistó a [[Marasi Colms]].[2] En 348 [[Catacendro\|PC]], Kyndlip hizo un comentario en el que comparaba desfavorablemente al alcalde de Bilming [[Gave Entrone]] con un jabalí.[1] Posteriormente fue secuestrada por el Grupo, llevada a las cavernas bajo Bilming y colocada junto a otros disidentes políticos.[2] Esto llevó a su familia a buscarla, recurriendo al propio alcalde, y a publicar una noticia sobre su desaparición en el periódico *Las Dos Estaciones*.[1] Durante su cautiverio, Kyndlip tomó notas de las cosas que veía y oía. Al entregar su cuaderno a Marasi cuando ella, [[Luzdeluna]] y [[AlmaDoble]] descubrieron y liberaron al grupo de cautivos, Kyndlip les advirtió urgentemente de la existencia de un ejército formado por el Grupo y les ordenó que encontraran [[La Comunidad\|la Comunidad]].[2] AlmaDoble se llevó al grupo de antiguos cautivos y los guio de vuelta a Bilming.[3] Es probable que Kyndlip testificara más tarde contra Gave Entrone.[4]

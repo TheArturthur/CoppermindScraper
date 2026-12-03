@@ -1,115 +1,103 @@
-|**Tanavast**|
+---
+url: "https://es.coppermind.net/wiki/Tanavast"
+---
+|**Tanavast **||
 |-|-|
-||
-|**Died**|Splintering of Honor, killed by Odium|
-|**Abilities**|[[Shard\|Shard]] of [[Honor\|Honor]] , [[Sliver\|Sliver]]|
-|**Titles**|[[Honor\|Honor]], The Almighty, God|
-|**Aliases**|Elithanathile, Tavast, Tanner |
-|**Homeworld**|[[Yolen\|Yolen]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Honor_Endsheet.jpeg]]||
+|**Fallecido **|Astillamiento de Honor,[1] asesinado por Odium[2]|
+|**Capacidades **|[[Esquirla]] [[Honor]] (anteriormente), [[Lasca]]|
+|**Títulos **|[[Honor]], el Todopoderoso, Dios|
+|**Apodos **|Elithanathile,[3] Tavast,[4] Curtidor (por Rayse)[5]|
+|**Mundo natal **|[[Yolen]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*Tanavast was a fine enough fellow - bought me drinks once - but he was **not** God.*”
-\-Hoid on Tanavast[6]
+>“*Tanavast era un buen tipo (me invitó a beber una vez), pero *no era* Dios. *”
+>\- Hoid sobre Tanavast.[6]
 
+**Tanavast** fue el Recipiente original de la [[Esquirla]] [[Honor]].[7][8][7] Antes de su Ascensión, fue un curtidor [[Yolen\|yoleño]].[5]
 
-**Tanavast** was the original Vessel of the [[Shard\|Shard]] [[Honor\|Honor]]. Before his Ascension, he was a [[Yolen\|Yolish]] tanner.
+## Apariencia y personalidad
 
-## Contents
+![[attachments/150px-Honor_by_Kyle_Pearson.jpg|]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+>“*Amaba a la humanidad. Murió defendiéndola. *”
+>\- El Padre Tormenta sobre Tanavast.[9]
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+### Apariencia
 
-1. [[#Mortal]] 
-1. [[#Vessel]] 
+Se desconoce la verdadera apariencia de Tanavast cuando todavía era un mortal, y se sabe que intensificó y cambió algunos de sus rasgos al transformarse en Esquirla. Tras Ascender, Tanavast se aparecía a los humanos como un hombre señorial de piel oscura, pelo blanco que le llegaba más allá de los hombros y constitución alta y musculosa. Un abrigo dorado por la cintura y pantalones anchos le dotaban de más grandeza.[10]
 
+### Personalidad
 
-
-
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-
-3. [[#Before the Shattering]] 
-3. [[#The Shattering]] 
-
-
-4 Relationships. [[#Relationships]] 
-
-4. [[#The Vessels]] 
-
-4. [[#Aona]] 
-4. [[#Koravellium Avast]] 
-4. [[#Rayse]] 
-
-
-4. [[#The Wind]] 
-
-
-5 Notes. [[#Notes]] 
-
-
-## Appearance and Personality
- 
-For more images, see [[Tanavast/Gallery\|/Gallery]].
->“*He loved humankind. He died defending you.*”
-\-The Stormfather on Tanavast[9]
-
-
-### Appearance
-Nothing is known of how Tanavast really looked back when he was still a mortal, and he is known to have amplified and changed some of his features when he became a shard. After ascending, Tanavast appeared to humans as a stately man with rich umber skin, white hair that fell past his shoulders, and a tall, muscular build. A golden cropped coat and billowing trousers added to his grandeur.
-
-### Personality
 #### Mortal
-Little is known about Tanavast as a person before he became a Vessel, but the people who met him have an excellent opinion of him. He seems to be the only original Vessel with whom [[Hoid\|Hoid]] has a good relationship, and is, aside from [[Ati\|Ati]], the only one Hoid ever praises, calling him a decent person.
-Tanavast was fond of dogs, and this love would continue even after his Ascension.
-He was not prejudiced against [[Dragon (cosmere)\|dragons]], taking [[Koravellium Avast\|Koravellium Avast]], a dragon, as his lover following his Ascension.
-He believed that Adonalsium needed to be Shattered for its own good, this belief was strong enough he would eventually join in the conspiracy to Shatter it. In time, Tanavast came to see his, and the other Vessels', decision to Shatter Adonalsium as a terrible one. His personality was not well aligned with the Shard of Honor, which he would come to take up.
 
-#### Vessel
-After becoming a [[Vessel\|Vessel]], despite the initial opposition of his personality and the [[Shard\|Shard's]] Intent, his personality started to align with the [[Intent\|Intent]] of [[Honor\|Honor]]. This led him to fixate more on oaths themselves than their actual meanings, resulting in the Shard eventually abandoning him. 
-He appears to have loved mankind from the start, convincing the [[Dawnsingers\|Dawnsingers]] to give mankind a home after they fled from Ashyn following its destruction. For unknown reasons, he even turned against the Singers, becoming the god of humanity and abandoning his former followers. The [[Stormfather\|Stormfather]] insists that Tanavast did love mankind, even dying to defend them. Tanavast himself seems to have been highly dedicated to his role as a deity and protective of humanity, even apologizing in visions for getting himself killed.
-Whenever mankind discovered the truth of the Desolations, he would comfort them and convince them that their fight was still justified. Arguing that it doesn't matter what their ancestors did, only that they were defending themselves against a present enemy.
-Late in his life, as his death grew near, he began to go insane, raving about how humanity was like unto Dawnshards and telling them that they would destroy Roshar like they destroyed Ashyn before. He also came to care more about oaths themselves, rather than the meaning behind it. This insanity directly led to the [[Recreance\|Recreance]]. Yet, despite his madness, he died defending humanity.
+Se sabe poco de Tanavast como persona, pero la gente que lo conoció tiene una excelente opinión de él. Parece ser el único Recipiente con el que [[Hoid]] tiene una buena relación, y es, aparte de [[Ati]], el único al que Hoid elogia, llamándolo una persona decente.[6]
 
->“*I, God, found a world unmanaged.*”
-\-Honor[7]
+Tanavast era aficionado a los perros, y este amor continuaría incluso después de su Ascensión.[11]
 
-He came to love the mathematics and equations intrinsic in nature, finding Honor in them. Much like nature, he believed that oaths were also expressible as equations.
-After Ascension, he quickly came to view himself as God, beginning to do so shortly after the Shattering. and he tried to supplant himself as the god of the Singers upon arriving at Roshar, and over time, this belief in his Godhood became increasingly engrained in his psyche. Despite this, he knew deep within himself he was ultimately the same person as he had always been.
-He is shown to believe in a singular universal Truth to the [[Cosmere\|cosmere]]. What this Truth is, and whether it actually exists or is merely part of a philosophical structure, is currently unknown.
+No tenía prejuicios contra los [[Dragón (Cosmere)\|dragones]], y tomó a [[Koravellium Avast]], una dragona, como amante tras su Ascensión.[12][13][14][15]
 
-## Attributes and Abilities
-As a Vessel, Tanavast originally held as much power as his peers. At some point, however, he was weakened enough that, even with [[Cultivation\|Cultivation's]] assistance, [[Odium\|Odium]] was able to kill him. Like other [[Vessel\|Vessels]], he had Shardic future sight, though it was not as strong as that of Cultivation.
+Creía que Adonalsium debía ser Fragmentado por su propio bien, y esta creencia era tan fuerte que con el tiempo se uniría a la conspiración para hacerlo. A la larga, Tanavast llegó a ver su decisión, y la de los demás Recipientes, de Fragmentar a Adonalsium como una decisión terrible.[16] Su personalidad no encajaba bien con la Esquirla Honor, que llegaría a tomar.[17]
 
- 
-## History
-### Before the Shattering
-Tanavast was born and spent his early life on Yolen over ten-thousand years before the [[Night of Sorrows\|Night of Sorrows]]. He was a regular mortal before he Ascended.
-On Yolen, he lived his life as a tanner, and at some point made a belt for [[Rayse\|Rayse]]. As a mortal, he also developed a fondness for dogs. He and Rayse would come to become rivals in their mortal lives.
-At some point in the past, likely prior to the [[Shattering\|Shattering]], Tanavast met [[Hoid\|Hoid]], and left a good impression on him. Prior to the Shattering, he came to believe that Adonalsium needed to be Shattered for its own good. This belief was strong enough that he would eventually join in a conspiracy to kill the entity.
+#### Recipiente
 
-### The Shattering
-Tanavast was one of the seventeen people who shattered [[Adonalsium\|Adonalsium]], after which he Ascended as the Shard of Honor. After the Shattering, Tanavast and his lover, Koravellium Avast, moved to [[Roshar\|Roshar]], and both Shards Invested equally in the planet.
+Después de convertirse en [[Recipiente]], y a pesar de la oposición inicial entre su personalidad y la Intención de la [[Esquirla]], su personalidad empezó a alinearse con la [[Intención]] de [[Honor]]. Esto le llevó a obsesionarse más con los juramentos como tal que con sus significados, lo cual llevó a que la Esquirla acabara abandonándole.*[Falta cita]*
 
-For subsequent events, see [[/wiki/Honor#History]].
-## Relationships
-### The Vessels
+Parece haber amado a la humanidad desde el principio, convenciendo a los [[Cantores del alba\|cantores del alba]] para que le dieran un hogar después de que huyeran de Ashyn tras su destrucción. Por razones desconocidas, incluso se volvió contra los cantores, convirtiéndose en el dios de la humanidad y abandonando a sus antiguos seguidores.[18][19] El [[Padre Tormenta]] insiste en que Tanavast sí amaba a la humanidad, e incluso murió para defenderla.[9] El propio Tanavast parece haber estado muy dedicado a su papel como deidad y protector de la humanidad, incluso disculpándose en visiones por hacerse matar.[2]
+
+Cada vez que la humanidad descubría la verdad de las Desolaciones, él la consolaba y la convencía de que su lucha seguía estando justificada. Argumentaba que no importaba lo que acababan de hacer sus antepasados, sólo que se estaban defendiendo de un enemigo presente.[20]
+
+Al final de su vida, cuando su muerte se acercaba, empezó a volverse loco, desvariando sobre cómo la humanidad era como las Esquirlas del Amanecer y diciéndoles que destruirían Roshar como antes destruyeron Ashyn.[20][21]  También llegó a preocuparse más por los juramentos en sí, que por el significado que había detrás de ellos.[9] Esta locura le llevó directamente a la [[Traición]].*[Falta cita]* Sin embargo, a pesar de su locura, murió defendiendo a la humanidad.[9]
+
+>“*Yo, Dios, encontré un mundo sin dominar*”
+>\- Honor[8]
+
+Llegó a amar las matemáticas y las ecuaciones intrínsecas en la naturaleza, encontrando Honor en ellas.[8][5] Al igual que la naturaleza, creía que los juramentos también podían expresarse como ecuaciones.[5]
+
+Tras Ascender, no tardó en considerarse a sí mismo como Dios, empezando a hacerlo poco después de la Fragmentación. Intentó imponerse como dios de los cantores al llegar a Roshar y, con el tiempo, esta creencia en su divinidad se fue arraigando cada vez más en su psique. A pesar de ello, en el fondo sabía que era la misma persona que siempre había sido.[17][16]
+
+Se ha demostrado que cree en una Verdad universal única para el [[Cosmere]]. Lo que esta verdad es, y si realmente existe o es simplemente parte de una estructura filosófica, es actualmente desconocido.[22]
+
+## Atributos y habilidades
+
+Como Recipiente, Tanavast tenía inicialmente tanto poder como sus compañeros.[23] Sin embargo, en algún momento se debilitó lo suficiente como para que, incluso con la ayuda de la [[Cultivación]], [[Odium]] fuera capaz de matarlo.[24] Al igual que otros [[Recipiente\|Recipientes]], tenía visión futura por su condición de Esquirla, aunque no era tan fuerte como la de Cultivación.[2]
+
+![[attachments/200px-Tanavast_by_Diego_López.jpg|]] 
+
+## Historia
+
+### Antes de la Fragmentación
+
+Tanavast nació y pasó sus primeros años de vida en Yolen, más de diez mil años antes de la [[Noche de las Penas]].[8][25][26] Era un mortal normal antes de ascender.[27]
+
+En Yolen, vivió su vida como curtidor, y en algún momento hizo un cinturón para [[Rayse]].[5] Como mortal, también desarrolló una afición por los perros.[11] Él y Rayse llegarían a ser rivales en sus vidas mortales.[5]
+
+En algún momento del pasado, probablemente antes de la [[Fragmentación]], Tanavast conoció a [[Hoid]], y le causó una buena impresión.[6] Antes de la Fragmentación, llegó a creer que Adonalsium necesitaba ser Fragmentado por su propio bien. Esta creencia era tan fuerte que con el tiempo se uniría a una conspiración para matar a la entidad.[8]
+
+### La Fragmentación
+
+Tanavast fue una de las diecisiete personas que fragmentaron a [[Adonalsium]], tras lo cual ascendió como la Esquirla Honor.[28][7] Tras la Fragmentación, Tanavast y su amante, Koravellium Avast,[12] se trasladaron a [[Roshar]],[29] y ambas Esquirlas invistieron por igual el planeta.[30]
+
+## Relaciones
+
+### Los Recipientes
+
 #### Aona
-Aona always treated Tanavast with great kindness, thus he felt an attachment to her and was deeply hurt by her death.
+
+Aona siempre trató a Tanavast con gran amabilidad, por lo que éste sintió apego por ella y le dolió profundamente su muerte.[17]
 
 #### Koravellium Avast
-He claims to have loved Koravellium Avast even as a mortal, and lamented that they could never truly be together.
+
+Afirma haber amado a Koravellium Avast incluso como mortal, y lamentó que nunca pudieran estar juntos de verdad.[8]*[expandir]*
 
 #### Rayse
-Tanavast and Rayse were rivals in their mortal life, this rivalry would continue after their Ascension. Their opinions for each other were such that Tanavast despised Rayse.
 
-### The Wind
-The [[Wind\|Wind]] deeply resonated with his soul and sung to him, leading him to feel a deep connection to it, though he didn't understand why.
+Tanavast y Rayse fueron rivales en su vida mortal, esta rivalidad continuaría después de su Ascensión. Sus opiniones mutuas eran tales que Tanavast despreciaba a Rayse.[5]*[expandir]*
 
+### Viento
 
-
-https://coppermind.net/wiki/Tanavast
+[[Viento]] sonaba profundamente en su alma y le cantaba, haciéndole sentir una profunda conexión con él, aunque no entendía por qué.[8]

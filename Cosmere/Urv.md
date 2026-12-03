@@ -1,36 +1,31 @@
-|**Urv**|
+---
+url: "https://es.coppermind.net/wiki/Urv"
+---
+|**Urv **||
 |-|-|
-||
-|**Profession**|[[Ardent\|Ardent]] in the Devotary of the Mind|
-|**Religion**|Vorinism|
-|**Residence**|[[Jokasha Monastery\|Jokasha Monastery]]|
-|**Ethnicity**|[[Siln\|Siln]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Urv_Portrait_by_Dragontrill.jpg]]||
+|**Oficio **|[[Fervoroso]] en el Devotario de la Mente|
+|**Religión **|Vorinismo|
+|**Residencia **|[[Monasterio de Jokasha]]|
+|**Etnia **|[[De Silnasen\|de Silnasen]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Urv** is a [[Siln\|Siln]] [[Ardent\|ardent]] at [[Jokasha Monastery\|Jokasha Monastery]] in [[Jah Keved\|Jah Keved]] on [[Roshar\|Roshar]].
+**Urv** es un [[Fervoroso\|fervoroso]] [[Siln\|siln]] en el [[Monasterio de Jokasha]] en [[Jah Keved]], [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Urv es joven, alto y desgarbado. [[Ellista]] lo describe como detestablemente ruidoso, pero ha demostrado la capacidad de permanecer callado cuando lo desea. Le gustan las epopeyas alezi y ha leído tanto *[[Una virtuosa rendición de cuentas]]* como su secuela, lo que sorprende a Ellista. Parece tener una faceta traviesa, provocando intencionadamente a Ellista en relación con el libro.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Urv is young, tall, and gangly. [[Ellista\|Ellista]] describes him as obnoxiously loud, but he has shown the ability to remain quiet when he chooses. He enjoys [[Alethi\|Alethi]] epics and has read both *[[An Accountability of Virtue\|An Accountability of Virtue]]* and its sequel, surprising Ellista. He appears to have a mischievous streak, intentionally provoking Ellista regarding the book.
+Urv sigue la fe [[Vorin\|vorin]]. Es un erudito culto y competente, aunque no tan ingenioso como Ellista.[1]
 
-## Attributes and Abilities
-Urv follows the [[Vorin\|Vorin]] faith. He is a well-read, knowledgeable, and competent scholar, although he is not quite as ingenious as Ellista.
+## Historia
 
-## History
- 
-After [[Navani Kholin\|Navani Kholin]] released information about the [[Dawnchant\|Dawnchant]], Urv was one of several ardents at Jokasha Monastery who worked on translating [[Bendthel\|Bendthel's]] collection of Dawnchant works, although he made less progress than Ellista. He had also gotten stuck working on the [[Covad Fragment\|Covad Fragment]], but reviewing Ellista's work helped him realize that not all literature that appeared to be written in Dawnchant had actually originated in that language. Because Dawnchant was the codified written language across Roshar for many centuries, there was a period of time where people continued to use Dawnchant characters to phonetically transcribe other spoken languages, rather than switch to a different writing system.
-He offered to lend Ellista the sequel to *An Accountability of Virtue* in exchange for her help translating a section of Dawnchant for a very demanding unnamed patron. The assignment was likely the translation of the [[Eila Stele\|Eila Stele]] in order to aid with [[Taravangian\|Taravangian's]] plotting.
+![[attachments/200px-Urv_by_Dragontrill.jpg|]] 
+Después de que [[Navani Kholin]] publicase información sobre el [[Canto del alba]], Urv fue uno de los varios fervorosos del monasterio de Jokasha que trabajaron en la traducción de la colección de obras del Canto del alba de [[Bendthel]], aunque avanzó menos que Ellista. También se había atascado trabajando en el [[Fragmento de Covad]], pero revisar la obra de Ellista lo ayudó a darse cuenta de que no toda la literatura que parecía escrita en Canto del Alba se había originado realmente en esa lengua. Como el Canto del Alba fue la lengua escrita oficial en Roshar durante siglos, hubo un tiempo en el que la gente continuó utilizando sus caracteres para transcribir fonéticamente otros idiomas hablados, en lugar de adoptar un nuevo sistema de escritura.[1]
 
-
-
-https://coppermind.net/wiki/Urv
+Se ofreció a prestarle a Ellista la continuación de *Una virtuosa rendición de cuentas* a cambio de su ayuda para traducir una sección del Canto del Alba para un mecenas anónimo muy exigente.[1] El encargo era probablemente la traducción del [[Eila Stele]] para ayudar en la conspiración de [[Taravangian]].[2]

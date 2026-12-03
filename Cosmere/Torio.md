@@ -1,96 +1,109 @@
-|**Torio**|
+---
+url: "https://es.coppermind.net/wiki/Torio"
+aliases:
+  - "De Torio"
+---
+|**Torio **||
 |-|-|
-|**World**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Komashi]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Torio** is a kingdom on [[Komashi\|Komashi]] that was destroyed by the [[Father machine\|father machine]]; it continued to exist as a simulation made from Investiture in several localized areas to serve as prisons for the [[Yoki-hijo\|yoki-hijo]] who survived the great reaping of souls that occurred upon the machine's activation. It is relatively small by modern [[Cosmere\|cosmere]] standards, measuring less than fifty miles across.
+**Torio** es un reino en [[Komashi]][1] que fue destruido por la [[Máquina padre\|máquina padre]];[2] continuó existiendo como una simulación hecha de Investidura en varias áreas localizadas para servir como prisiones para las [[Yoki-haijo\|yoki-haijo]] que sobrevivieron a la gran cosecha de almas que tuvo lugar tras la activación de la máquina.[3] Es relativamente pequeño para los estándares modernos del [[Cosmere]], ya que mide menos de ochenta kilómetros de diámetro.[4]
 
-## Contents
+## Geografía y ecología
 
-1 Geography and Ecology. [[#Geography and Ecology]] 
+### Medio ambiente
 
-1. [[#Environment]] 
-1. [[#Location]] 
-1. [[#Cities]] 
+>“*Las plantas del mundo de Yumi en realidad no desafían a la física, sino que más bien se cuelan por detrás mientras la física está distraída mirando una buena serie en el visor. Supongo que algo relacionado con péndulos. A la física le encantan esas cosas*”
+>\- Hoid discutiendo el descubrimiento de Pintor de que los árboles son más ligeros de lo que deberían ser.[5]
 
+El entorno de Torio se caracteriza por el calor extremo que emana del suelo.[6][7] El agua no escasea allí, pero se concentra en unos pocos lugares.[7] Las aldeas suelen construirse en torno a un pozo de vapor, que sirve como fuente de humedad y agua.[7] El suelo cerca de una aldea es lo suficientemente caliente como para herir pero no es letal, mientras que los páramos circundantes (denominados los yermos ardientes) son lo suficientemente calientes como para prender fuego a los zuecos de madera.[7] Aun así, estas tierras pueden recorrerse de noche en carromatos suspendidos tirados por artefactos voladores.[7] El calor extremo del suelo también provoca corrientes térmicas ascendentes en toda la región.[7] En lo alto, más allá de los yermos ardientes, existen los páramos fríos,[7] donde la piedra da paso a la tierra.[8]
 
-2 History. [[#History]] 
-3 Culture. [[#Culture]] 
+La vida vegetal se ha adaptado a estas condiciones flotando en las corrientes térmicas ascendentes.[6] Las flores pequeñas poseen hojas anchas para recolectar la lluvia y aprovechar las corrientes térmicas, junto con finas raíces colgantes para absorber la humedad del aire.[6] Árboles robustos, que miden aproximadamente 2 metros y medio desde la base de sus anchas raíces palmeadas hasta sus copas, son frecuentemente encadenados fuera de las viviendas en los pueblos.[7] Otros árboles tienen raíces rizadas, como dedos, en la parte inferior.[9] Compuestos de madera densa, estos árboles dependen de adaptaciones locales[7] que de alguna manera los hacen lo suficientemente ligeros como para flotar en las corrientes térmicas.[5] En Torio también hay plantas de tierra, como el bambú, que crecen en los páramos fríos o cerca de manantiales fríos.[8]
 
-3. [[#Peoples]] 
-3. [[#Religion]] 
-3. [[#Language]] 
-3. [[#Economy]] 
+La vida animal en Torio incluye a los ratones de campo que habitan en las plantas flotantes,[5] cuervos gigantes, de una envergadura comparable a la de un niño de siete u ocho años, que son cuidados por los corvíderos,[10] y halcones gigantes,[5] los más grandes de los cuales alcanzan una envergadura de aproximadamente 4,5 metros.[11]
 
+### Ubicación
 
-4 Notable Citizens. [[#Notable Citizens]] 
-5 See Also. [[#See Also]] 
-6 Notes. [[#Notes]] 
+Torio se encuentra en algún lugar del planeta [[Komashi]] en el [[Sistema UTol\|sistema UTol]] en el [[Cosmere]].[1] Con un diámetro de menos de ochenta kilómetros, su tamaño está principalmente limitado por la dispersión de los pozos de vapor.[4] Se desconoce si existen otras naciones cerca de Torio.
 
+### Ciudades
 
-## Geography and Ecology
-### Environment
->“*Plants on Yumi’s world don’t really defy physics so much as they sneak past while physics is distracted by a nice drama on the viewer. Probably something involving pendulums. Physics loves those things.*”
-\-Hoid discussing Painter's discovery that the trees are lighter than they should be.[5]
+- [[Ciudad Torio]]
 
-Torio’s environment is characterized by extreme heat emanating from the ground. Water is not rare there, but it is concentrated in only a few locations. Villages are often built around a steamwell, which serves as a source of humidity and water. The ground near a village is hot enough to hurt but not lethal, whereas the surrounding wastelands--referred to as the searing barrens--are hot enough to ignite wooden clogs. Still, these lands can be traversed at night in hovering wagons pulled by flying devices. The extreme ground heat also causes thermal updrafts throughout the region. Up high, beyond the scorching barrens, there exist cold wastes, where stone gives way to soil.
-Plant life has adapted to these conditions by floating on thermal updrafts. Small flowers have wide leaves to collect rain and ride the thermals, with fine dangling roots to absorb humidity from the air. Stocky trees--measuring about eight feet from the bottom of their wide, webbed roots to their tops--are often chained outside homes in villages. Other trees have curled, finger-like roots at the bottom. Made of heavy wood, these trees rely on local adaptations that somehow render them light enough to float on the thermals. Soil-bound plants such as bamboo also exist in Torio, growing in the cold wastes or near cold springs.
-Animal life in Torio includes field mice that inhabit floating plants, giant crows roughly the size of a seven- or eight-year-old child–looked after by [[Corvider\|corviders]]–and giant hawks, the largest of which can be fifteen feet across.
+- [[Pueblo de Gongsha]]
 
-### Location
-Torio is located somewhere on the planet [[Komashi\|Komashi]] in the [[UTol system\|UTol system]] in the [[Cosmere\|cosmere]]. Being less than fifty miles across, its size is primarily limited by the dispersal of the steamwells. It is unknown if there are other nations near Torio.
+- [[Ihosen]]
 
-### Cities
-[[Torio City\|Torio City]]
-[[Gongsha Town\|Gongsha Town]]
-[[Ihosen\|Ihosen]]
-## History
->“*One thousand seven hundred and sixty-three years. Yes…festival day. The day we would create power for our people from the spirits themselves.*”
-\-One of the Torish scholars from the Institute of Mechanical Solutions discussing the day the father machine was activated.[3]
+## Historia
 
-It is unknown how long the kingdom of Torio existed prior to its destruction. The yoki-hijo reform movement is a couple of hundred years old by the time the father machine is activated, and the kingdom has an established monarchy with the capital, [[Torio City\|Torio City]], serving as seat of the queen. The [[Yoki-hijo\|yoki-hijo's]] art is ancient, though this does not necessarily mean that the kingdom of Torio is also ancient.
-Torio was destroyed by the father machine during the annual [[Festival of Reveals\|Festival of Reveals]] in Torio City, where scholars intended to demonstrate a revolutionary means of harnessing spiritual power. Upon its activation, due to poorly created [[Command\|Commands]], it conflated [[Hijo\|hijo]] and the souls of men, absorbing both all across the planet and leading to the genocide of all of Torio, as well as the creation of the [[Shroud\|shroud]] covering all of Komashi. The only survivors were the nomads who lived at the edge of civilization and a few yoki-hijo, who were too heavily Invested to be controlled by the machine.
-The father machine's genocide ended all rule in Torio and left only small groups of survivors. For the next one-thousand seven-hundred and sixty-three years, the kingdom continued to exist in some sense as Investiture-based simulations in localized areas hidden in the shroud, where the yoki-hijo were made to repeat the same day ad infinitum, constantly having their memory of the day erased. The destruction of the father machine and removal of the shroud reveals that crumbling ruins are all that remain of the kingdom of Torio.
+>“*Mil setecientos sesenta y tres años. Sí… el día del festival. El día en que íbamos a crear energía para nuestro pueblo a partir de los mismísimos espíritus.*”
+>\- Uno de los becarios toreses del Instituto de Soluciones Mecánicas hablando del día en que se activó la máquina padre.[3]
 
-## Culture
-### Peoples
->“*I consider myself a reasonably adroit person, but Torish clogs--they call them getuk--feel like bricks tied to my feet. They aren’t necessarily hard to balance in--they’re only six inches tall--but they grant most outsiders the graceful poise of a drunk chull.*”
-\-Hoid discussing Torish clogs from an off-worlder's perspective.[6]
+Se desconoce cuánto tiempo existió el reino de Torio antes de su destrucción. El movimiento para la reforma de las yoki-haijo tiene un par de cientos de años cuando se activa la máquina padre,[12] y el reino tiene una monarquía establecida con la capital, [[Ciudad Torio]], como sede de la reina. El arte de las [[Yoki-haijo\|yoki-haijo]] es antiguo,[7] aunque esto no significa necesariamente que el reino de Torio sea también antiguo.
 
-The people of Torio wear bright clothing similar in color to the formal dresses and wraps worn at weddings in modern [[Nagadan\|Nagadan]]. These outfits can be quite bulky, especially for women, who often wear bell-shaped dresses designed to avoid rising too high when caught in the thermal updrafts common to the region. Men's attire is loose and baggy--often pastel in color with a soft, watercolor style--and tied closed at the ankles. They will occasionally accent their outfits with black hats, and often wear short, neat beards.
-All genders wear clogs known as getuk--wooden footwear about six inches tall--designed to keep their feet high enough off the ground to prevent burning. While locals grow adept at walking in them, off-worlders find the clogs difficult to move in, comparable to having bricks tied to their feet.
-Food in Torio can be cooked directly on the ground, and is served with spoons and maipon sticks. The Torish diet includes stews and a deep blue-purple grain called mingo, similar to [[Scadrian\|Scadrian]] rice. Nuts are harvested in orchards of floating trees. Meals can be accompanied by smaller bowls of savory sides, each containing only a bite or two.
-Torish people bathe at cool springs--typically located in high ground--or in bathhouses if their town does not have a spring.
-Weeks in Torio are eleven days long, and it is common to mark out lengths of time in these eleven-day “weeks.”
+Torio fue destruido por la máquina padre durante el [[Festival de las Revelaciones]] que se realizaba anualmente en Ciudad Torio, donde los eruditos pretendían demostrar un medio revolucionario de aprovechar el poder espiritual.[3] Tras su activación, debido a [[Mandato\|Mandatos]] mal diseñados, confundió a las [[Haijo\|haijo]] con las almas de los hombres, absorbiendo a ambos en todo el planeta y provocando el genocidio de toda Torio, así como la creación de la [[Mortaja\|mortaja]] que cubre toda Komashi.[2] Los únicos supervivientes fueron los nómadas que vivían al borde de la civilización[2] y unas pocas yoki-haijo, que estaban demasiado investidas para ser controladas por la máquina.[3]
 
-### Religion
->“*Each yoki-hijo trained in an ancient and powerful art. A deliberate, wondrous artistry requiring the full synergy of body and mind. Geological reorganization on the microscale, requiring acute understanding of gravitational equilibrium.In other words, they stacked rocks.*”
-\-Hoid explaining the yoki-hijo's art to his listeners.[7]
+El genocidio de la máquina padre acabó con todo el gobierno en Torio y solo dejó pequeños grupos de supervivientes.[2] Durante los siguientes mil setecientos sesenta y tres años,[3] el reino siguió existiendo en cierto sentido como simulaciones basadas en la Investidura en zonas localizadas ocultas en la mortaja,[3] donde se obligaba a las yoki-haijo a repetir el mismo día hasta el infinito, borrándoles constantemente la memoria de ese día.[13] La destrucción de la máquina padre y la retirada de la mortaja revelan que unas ruinas maltrechas son todo lo que queda del reino de Torio.[14][15]
 
-Religious devotion in Torio centers on the [[Hijo\|Hijo]]--spirits (or [[Splinter\|Splinters]] left behind by [[Virtuosity\|Virtuosity]]) that naturally reside underground. Torish people will pray to these spirits, and build dedicated shrines in their villages where they can seek the spirits' blessings. They also believe in an afterlife, holding that the souls of the unworthy drift in the cold sky--forever forbidden the warmth of the ground.
-At the heart of Torish religion are the yoki-hijo, which translates to "Girl of Commanding Primal Spirits." These individuals are chosen at birth and highly Invested by the spirits, marked by the appearance of a falling star in the sky. They travel among Torio's villages, summoning spirits through the creation of sophisticated sculptures of stacked rocks. Once summoned, the spirits willingly transform into devices--ranging from simple lights to repelling pairs that can lift objects or entire buildings--in exchange for receiving the gift of the sculpture.
-Torish culture deeply values the role of the yoki-hijo, as they provide many essential devices for survival and prosperity. They are also regarded as major religious figures and are deeply revered by the people.
-In the final two hundred years of Torio's society, a schism arises among the yoki-hijo. By the time of Torio's destruction, twelve out of the fourteen active yoki-hijo have adopted a reform movement, opting for more personal freedom by easing strict traditions and rituals tied to their station. These reformed yoki-hijo feed and dress themselves and take days off when they feel it necessary, yet they have not abandoned their station; even the most liberal among them continues serving the people. Both of the remaining orthodox yoki-hijo remain unaware of the reform movement.
+## Cultura
 
-### Language
-No curses or swears exist in Torio’s language. Instead, to convey derision or praise, speakers will add modifiers to words or conjugate their sentences in higher or lower forms. Torio's language shares a common root with that of Nagadan, and its script appears familiar to modern Nagadan citizens; however, it remains unintelligible to them in practice.
+### Gentes
 
-### Economy
-Little is known about the economic system of Torio outside of how it relates to the spirits. Many devices necessary for daily life come from spirits summoned by the yoki-hijo and are distributed according to need. Other necessities--such as water for cooking and bathing--appear to be communal. Water that does not escape as steam from the town geysers is collected by concentric rings of bronze plates. Even so, typical Torish citizens do use money to buy other goods.
+>“*Yo me considero una persona bastante hábil, pero los zuecos toreses, llamados getuk, son como ladrillos atados a los pies. No es que cueste equilibrarse en ellos, porque solo tienen quince centímetros de altura, pero confieren a la mayoría de los forasteros la grácil desenvoltura de un chull borracho.*”
+>\- Hoid discutiendo sobre los zuecos de Torio desde la perspectiva de un forastero.[6]
 
-## Notable Citizens
-For a list of all Torish citizens, see Category:Torish.
-[[Yumi\|Yumi]]
-[[Liyun\|Liyun]]
-[[Gyundok\|Gyundok]]
-[[Honam\|Honam]]
-[[Sunjun\|Sunjun]]
-[[Samjae\|Samjae]]
-[[Dwookim\|Dwookim]]
-[[Chaeyung\|Chaeyung]]
-[[Hwanji\|Hwanji]]
-## See Also
-[[Nagadan\|Nagadan]]
+Los habitantes de Torio visten ropas de colores vivos, similares en tonalidad a los vestidos y mantos formales usados en bodas en el [[Nagadan]] moderno.[16] Estos conjuntos pueden ser bastante voluminosos, sobre todo para las mujeres, que suelen llevar vestidos acampanados[16] diseñados para evitar elevarse demasiado cuando se ven envueltos en las corrientes térmicas ascendentes habituales en la región.[6] La vestimenta masculina es holgada y amplia, a menudo de tonos pastel con un estilo suave de acuarela, y se ata a la altura de los tobillos.[16] Ocasionalmente acentúan sus atuendos con sombreros negros y suelen llevar barbas cortas y cuidadas.[16]
 
+Todos los géneros visten zuecos conocidos como getuk, calzado de madera de aproximadamente quince centímetros de altura, diseñados para mantener los pies elevados del suelo y prevenir quemaduras.[6][16] Mientras que los lugareños se vuelven adeptos a caminar con ellos, a los extranjeros les resulta difícil moverse con los zuecos, comparable a tener ladrillos atados a los pies.[6]
 
-https://coppermind.net/wiki/Torio
+La comida en Torio puede cocinarse directamente en el suelo, y se sirve con cucharas y palillos maipon.[6][17] La dieta toresa incluye guisos[6] y un grano de color azul púrpura intenso llamado mingo, similar al arroz [[Scadriano\|scadriano]].[10] Los frutos secos se recolectan en huertos de árboles flotantes.[5] Las comidas pueden ir acompañadas de pequeños cuencos de guarniciones saladas, cada uno conteniendo solo uno o dos bocados.[12]
+
+Los toreses se bañan en manantiales fríos, normalmente situados en zonas elevadas[6] o en casas de baños si su ciudad no dispone de manantial.[18]
+
+Las semanas en Torio duran once días, y es habitual marcar períodos de tiempo en estas «semanas» de once días.[19]
+
+### Religión
+
+>“*Una destreza deliberada y extraordinaria que requería una sinergia absoluta de cuerpo y mente. Una reorganización geológica a microescala que exigía una fina comprensión del equilibrio gravitacional. En otras palabras, apilaban piedras.*”
+>\- Hoid explicando el arte de las yoki-haijo a sus oyentes.[7]
+
+La devoción religiosa en Torio se centra en los [[Haijo\|haijo]], espíritus (o [[Astilla\|Astillas]] dejadas por [[Virtuosismo]]) que residen naturalmente bajo tierra.[20] Los toreses rezán a estos espíritus,[13] y construyen santuarios en sus aldeas para pedir la bendición de los espíritus.[6] También creen en una vida después de la muerte, y sostienen que las almas de los indignos van a la deriva en el frío cielo, prohibiéndoles para siempre el calor de la tierra.[17]
+
+En el corazón de la religión toresa están las yoki-haijo, que se traduce como «chica que daba órdenes a los espíritus primordiales».[6] Estas personas son elegidas al nacer y son altamente investidas por los espíritus,[2] marcadas por la aparición de una estrella fugaz en el cielo.[6] Viajan entre los pueblos de Torio, invocando a los espíritus mediante la creación de sofisticadas esculturas de rocas apiladas.[7] Una vez invocados, los espíritus se transforman voluntariamente en dispositivos, que van desde simples luces hasta pares repulsores capaces de elevar objetos o edificios enteros, a cambio de recibir el regalo de la escultura.[7]
+
+La cultura toresa valora profundamente el papel de las yoki-haijo, ya que proporcionan muchos dispositivos esenciales para la supervivencia y la prosperidad.[6][7] También se las considera importantes figuras religiosas y son profundamente veneradas por el pueblo.[7]
+
+En los últimos doscientos años de la sociedad de Torio, surge un cisma entre las yoki-haijo.[12] En el momento de la destrucción de Torio, doce de las catorce yoki-haijo en activo han adoptado un movimiento reformista, optando por una mayor libertad personal al suavizar las estrictas tradiciones y rituales ligados a su puesto.[12] Estas yoki-haijo reformistas se alimentan y visten solas y se toman días libres cuando lo consideran necesario,[12] sin embargo, no han abandonado su puesto; incluso la más liberal de ellas sigue sirviendo al pueblo.[5] Las dos yoki-haijo ortodoxas restantes permanecen ajenas al movimiento reformista.[12]
+
+### Idioma
+
+En el lenguaje de Torio no existen maldiciones ni palabrotas.[6] En lugar de ello, para expresar desdén o elogio, los hablantes añaden modificadores a las palabras o conjugan sus oraciones en formas superiores o inferiores.[6] La lengua de Torio comparte una raíz común con la de Nagadan,[6] y su escritura parece familiar a los ciudadanos modernos de Nagadan;[21] sin embargo, en la práctica les resulta ininteligible.[22]
+
+### Economía
+
+Se sabe poco del sistema económico de Torio, aparte de su relación con los espíritus. Muchos artefactos necesarios para la vida cotidiana proceden de espíritus invocados por la yoki-haijo y se distribuyen según las necesidades.[7] Otras necesidades, como el agua para cocinar y bañarse, parecen ser comunes.[7] El agua que no escapa en forma de vapor de los géiseres de la ciudad es recolectada por anillos concéntricos de placas de bronce.[7] Aun así, los ciudadanos comunes toreses utilizan el dinero para comprar otros bienes.[23]
+
+## Ciudadanos destacados
+
+- [[Yumi]]
+
+- [[Liyun]]
+
+- [[Gyundok]]
+
+- [[Honam]]
+
+- [[Sunjun]]
+
+- [[Samjae]]
+
+- [[Dwookim]]
+
+- [[Chaeyung]]
+
+- [[Hwanji]]
+
+## Ver también
+
+- [[Nagadan]]

@@ -1,60 +1,56 @@
-|**General Khal**|
+---
+url: "https://es.coppermind.net/wiki/General_Khal"
+---
+|**General Khal **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Teshav\|Teshav]]|
-|**Children**|[[Halam\|Halam]], [[Aratin\|Aratin]], [[Meleran\|Meleran]]|
-|**Relatives**|[[Idani\|Idani]]|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Profession**|Military officer|
-|**Groups**|Kholin army|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Khal_by_Dragontrill.jpg]]||
+|**Familia **||
+|**Cónyuge **|[[Teshav]]|
+|**Hijos **|[[Halam]], [[Aratin]], [[Meleran]]|
+|**Parientes **|[[Idani]]|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Oficio **|Oficial militar|
+|**Grupo **|Ejército de Kholin|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**General Khal** is the highest ranking general in the Kholin army on [[Roshar\|Roshar]].
+El **general Khal** es el general de mayor rango del ejército de Kholin en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+El general Khal tiene ojos amarillos y mantiene la espalda recta.[1] Es calvo y de apariencia ágil. Khal es un hombre cauto que tiene dudas acerca de la fuerza del trono alezi. Como veterano de combate, comprende cómo los conflictos y las situaciones terribles pueden unir a los hombres.[2] Siendo también un comandante versado, Khal tiene experiencia en cuestiones bélicas y aconseja a Dalinar en una variedad de otros temas también.[1][2] Como general, Khal es del tercer [[Dahn\|dahn]], que es el más alto que puede alcanzar un hombre sin ser de la realeza ni estar emparentado con un alto príncipe.[3]
 
-3. [[#Early Life]] 
-3. [[#Head of the Kholin Army]] 
-3. [[#Expedition to Narak]] 
-3. [[#In Urithiru]] 
+## Atributos y habilidades
 
+El general Khal es uno de los pocos alezi que tiene tanto [[Armadura esquirlada\|armadura esquirlada]] como [[Hoja esquirlada\|hoja esquirlada]].[4] Como portador completo, la efectividad de Khal en el campo de batalla no puede igualarse por la de ningún soldado común, y, cuando usa sus esquirlas, es casi imparable en combate.[5] Aunque la habilidad del general Khal con una espada no se menciona, es probablemente un maestro, pues es elegido para liderar el equipo de asalto que protege a los altos príncipes durante sus reuniones.[6]
 
-4 Notes. [[#Notes]] 
+Sin embargo, su mayor contribución en el campo de batalla puede ser en realidad su experiencia como general.[7] Dalinar confía en él como en ningún otro comandante, sabiendo que será capaz de aconsejar a Adolin en cualquier situación que surja. Khal siempre está en el centro de la tienda de mando, movilizando tropas y discutiendo la estrategia más efectiva con Dalinar.[8] Cuando Dalinar no puede participar en combate, a menudo deja al general Khal solo al cargo de los ejércitos.[9]
 
+## Historia
 
-## Appearance and Personality
-General Khal has yellow eyes and stands with a straight back. He is bald and appears limber. Khal is a cautious man and has his doubts about the strength of the Alethi throne. As a veteran of combat, he has an understanding of how conflict and terrible situations can unite men. Also a seasoned commander, Khal is experienced in matters of war and advises Dalinar on a variety of other issues as well. As a general, Khal is of the third [[Dahn\|dahn]], which is the highest a man can achieve without being royalty or related to a highprince.
+### Vida temprana
 
-## Attributes and Abilities
-General Khal is one of the few Alethi to own both [[Shardplate\|Shardplate]] and a [[Shardblade\|Shardblade]]. As a full Shardbearer, Khal's effectiveness on the battlefield is unmatched by any common soldier, and when using his Shards, he is nigh-unstoppable in combat. While General Khal's skill with a Blade is unmentioned, he is likely a master, as he is chosen to lead the strike team that guards the highprinces during their meeting.
-However, his greatest contribution to the battlefield may in fact be his experience as a general. Dalinar trusts him as he trusts no other commander, knowing that he will be able to advise Adolin in any situation that could arise. Khal is always at the center of the command tent, moving troops around and discussing the most effective strategy with Dalinar. When Dalinar cannot participate in combat, he often leaves General Khal alone in charge of the armies.
+No se conoce nada  de la vida temprana del general Khal ni de cómo ascendió a su puesto actual. En algún punto durante su vida, Khal se casó con una mujer llamada [[Teshav]],[1] que dio a luz a sus tres hijos varones: [[Halam]], [[Aratin]], y [[Meleran]].[8][10] Sirvió como general en el ejército de Kholin durante la [[Guerra de la Venganza\|guerra de la Venganza]] en las [[Llanuras Quebradas]]. El general Khal estaba al cargo de todas las patrullas del territorio [[Alezi\|alezi]] en las Llanuras Quebradas. No está claro si participó o no en la [[Batalla de la Torre\|batalla de la Torre]], pero tras ella era el general más antiguo del ejército de Dalinar. Como resultado, las responsabilidades de patrulla de Khal fueron entregadas a [[Kaladin]] y sus hombres, y Khal pasó a deberes mayores.[1]
 
-## History
-### Early Life
-Nothing is known of General Khal's early life or how he ascended to his current rank. At some point during his life, Khal married a woman named [[Teshav\|Teshav]], who gave birth to their three boys: [[Halam\|Halam]], [[Aratin\|Aratin]], and [[Meleran\|Meleran]]. He served as a general in the Kholin army during the [[War of Reckoning\|War of Reckoning]] on the [[Shattered Plains\|Shattered Plains]]. General Khal was in charge of all of the patrols of the [[Alethi\|Alethi]] territory in the Shattered Plains. It is uncertain whether or not he participated in the [[Battle of the Tower\|Battle of the Tower]], but afterwards he was the seniormost commander remaining in all of Dalinar's army. As a result, Khal's patrol responsibilities were given to [[Kaladin\|Kaladin]] and his men, and Khal moved on to more pressing duties.
+### Líder del ejército de Kholin
 
-### Head of the Kholin Army
-For the rest of the war, General Khal served as one of Dalinar's most trusted advisors. He and his wife attended Dalinar's meeting with King [[Elhokar Kholin\|Elhokar Kholin]], where they plotted their plan to discredit Highprince [[Torol Sadeas\|Torol Sadeas]] and remove him from power. Khal counseled against directly opposing the other highprinces, believing they had enough strength to ignore the authority of the throne. He also worried that the highprinces would refuse the dueling challenges and that Adolin might lose the fights. Khal felt that the plan was too chaotic and had too many ways it could possibly fail. Despite Khal's urging, Dalinar went ahead with his plan.
-As Dalinar settled into his role as [[Highprince of War\|Highprince of War]], he moved away from directly commanding armies, choosing rather to send his elder son [[Adolin\|Adolin]] to lead them with the aid of General Khal. After the attempt on Dalinar's life by the [[Assassin in White\|Assassin in White]], Khal guarded the room in which the highprinces met to discuss the attack. He wore Adolin's [[Shardplate\|Shardplate]] and had command of a strike force that was prepared to enter the meeting room at any moment to dispatch the assassin.
-As the war dragged on, Khal continued to advise Dalinar in matters of both war and politics, including during Adolin's meeting with a [[Parshendi\|Parshendi]] Shardbearer, [[Eshonai\|Eshonai]]. When Adolin successfully dueled four Shardbearers at once with the help of [[Renarin Kholin\|Renarin Kholin]] and Kaladin, General Khal received both Plate and a [[Shardblade\|Blade]]. As a Shardbearer, Khal was able to join the ranks of the high nobility and attended the feast at which Sadeas leaked copies of [[Dalinar's visions\|Dalinar's visions]].
+Durante el resto de la guerra, el general Khal sirvió como uno de los consejeros de mayor confianza de Dalinar. Él y su esposa asistieron a la reunión de Dalinar con el rey [[Elhokar Kholin]], n la que urdieron un plan para desacreditar al alto príncipe [[Torol Sadeas]] y retirarlo del poder. Khal desaconsejó oponerse directamente a otros altos príncipes, creyendo que tenían suficiente fuerza para oponerse a la autoridad del trono. También le preocupaba que los altos príncipes pudieran rechazar los desafíos de duelo y que Adolin podría perder los combates. Khal sentía que el plan era demasiado caótico y que podía fallar de demasiadas maneras. A pesar de la insistencia de Khal, Dalinar continuó con su plan.[1]
 
-### Expedition to Narak
-General Khal accompanied Dalinar when he chose to lead a war party onto the Plains themselves. As the number of skirmishes with the Parshendi increased during the trip, General Khal predicted that they were attempting to draw the armies off-course. When they reached [[Narak\|Narak]] and realized the threat that they faced now consisted of [[Stormform\|stormforms]] summoning the [[Everstorm\|Everstorm]], General Khal helped Dalinar lead the armies from the command tent. He lent his Shards to his [[Halam Khal\|son]], now a captain, to bolster the troops fighting on [[Roion\|Roion's]] front. Khal helped to direct the armies to the [[Oathgate\|Oathgate]] when the armies evacuated to [[Urithiru\|Urithiru]] at the conclusion of the [[Battle of Narak\|battle]]. The general was wounded during the course of the battle, but he kept the fact a secret until the retreat was complete. He was placed on leave until he recuperated.
+Cuando Dalinar se asentó en su papel de [[Alto Príncipe de la Guerra]], dejó de comandar directamente sus ejércitos, eligiendo en su lugar enviar a su hijo [[Adolin]] para liderarlos con la ayuda del general Khal.[7] Tras el atentado contra la vida de Dalinar llevado a acabo por el [[Szeth\|asesino de blanco]], Khal protegía la habitación en la que los altos príncipes se reunieron para discutir el ataque. Llevaba la [[Armadura esquirlada\|armadura esquirlada]] de Adolin y tenía el mando de un equipo de asalto preparado para entrar en la habitación en cualquier momento y deshacerse del asesino.[6]
 
-### In Urithiru
-As the Alethi established themselves in Urithiru, [[Kaladin\|Kaladin]] asked General Khal to send the most likely members of the army to [[Bridge Four\|Bridge Four]] to screen them as possible [[Knights Radiant\|Radiant]] [[Squire\|squires]].
-He was present while they awaited news from the [[Siege of Kholinar\|Siege of Kholinar]] and discussed tactics with [[Aladar\|Aladar]].
-General Khal also accompanied the group that went to [[Thaylen City\|Thaylen City]] ahead of the [[Battle of Thaylen Field\|Battle of Thaylen Field]] and discussed a potential union of his son [[Halam\|Halam]] with the princess of [[Yezier\|Yezier]]. Just prior to the battle itself, Dalinar heard him shouting for runners for more troops from [[Urithiru\|Urithiru]]. After going back to [[Urithiru\|Urithiru]] to collect more troops with his son, a surprise attack hit Urithiru and delayed their return to [[Thaylen City\|Thaylen City]]. They eventually returned with the rest of [[Bridge Four\|Bridge Four]] along with two thousand soldiers; upon their arrival, [[Renarin\|Renarin]] attempted to catch the general up.
+Con el transcurso de la guerra, Khal continuó aconsejando a Dalinar en cuestiones de guerra y política, incluyendo durante la reunión de Adolin con la Portadora [[Parshendi\|parshendi]], [[Eshonai]].[2] Cuando Adolin se enfrentó con éxito en duelo a cuatro portadores a la vez con la ayuda de [[Renarin Kholin]] y Kaladin, el general Khal recibió tanto la armadura como la [[Hoja esquirlada\|espada]].[4] Como portador, Khal pudo unirse a la alta nobleza y atender a la fiesta en la que  Sadeas filtró copias de las visiones de [[Visiones de Dalinar\|visiones de Dalinar]].[11]
 
+### Expedición a Narak
 
+El general Khal acompañó a Dalinar cuando eligió liderar una partida de guerra a las propias Llanuras. Cuando el número de escaramuzas con los parshendi aumentó durante su viaje, el general Khal predijo que trataban de sacar a los ejércitos del camino.[12] Cuando llegaron a [[Narak]] y se dieron cuenta de que ahora la amenaza consistía en los [[Forma tormenta\|forma tormenta]] invocando la [[Tormenta eterna\|tormenta eterna]], el general Khal ayudó a Dalinar a liderar los ejércitos desde la tienda de mando.[8] Dejó sus esquirlas a su [[Halam Khal\| hijo]], ahora un capitán, para apoyar a las tropas que luchaban en el frente de [[Roion]].[13] Khal ayudó a dirigir a los ejércitos a la [[Puerta Jurada]] cuando se retiraron a [[Urithiru]] al final de la [[Batalla de Narak\|batalla]].[9] El general fue herido durante la batalla, pero lo mantuvo en secreto hasta que completaron la retirada. Estuvo de permiso hasta que se recuperó.[14]
 
-https://coppermind.net/wiki/General_Khal
+### En Urithiru
+
+Cuando los alezi se asentaron en Urithiru, [[Kaladin]] le pidió al general Khal a los miembros más parecidos del ejército al [[Puente Cuatro]] para evaluarlos como posibles  [[Escudero\|escuderos]] [[Caballeros Radiantes\|Radiantes]].[15]
+
+Estaba presente mientras esperaban noticias del [[Asedio a Kholinar\|asedio a Kholinar]] y discutió tácticas con [[Aladar]].[16]
+
+El general Khal también acompañó al grupo que fue a [[Ciudad Thaylen]] antes de la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]] y discutió una posible unión de su hijo [[Halam]] con la princesa de [[Yezier]].[17] Justo antes de la propia batalla, Dalinar pidiendo a gritos más tropas de [[Urithiru]].[18] Tras volver a [[Urithiru]] para reunir más tropas con su hijo, un ataque sorpresa golpeó Urithiru y retrasó su regreso a [[Ciudad Thaylen]].[19] Finalmente se reunieron con el resto del [[Puente Cuatro]] junto con dos mil soldados; tras su llegada, [[Renarin]] trató de llegar hasta el general.[19]

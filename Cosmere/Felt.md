@@ -1,74 +1,73 @@
-|**Felt**|
+---
+url: "https://es.coppermind.net/wiki/Felt"
+---
+|**Felt **||
 |-|-|
-|**Spouse**|[[Malli\|Malli]]|
-|**Abilities**|[[Awakener\|Awakener]], [[Worldhopper\|Worldhopper]]|
-|**Profession**|Spy, military scout|
-|**Groups**|Venture army, [[Originators\|Originators]], [[Ghostbloods\|Ghostbloods]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Cónyuge **|[[Malli]][1]|
+|**Capacidades **|[[Despertante]], [[Saltamundos]][2]|
+|**Oficio **|Espía, explorador militar|
+|**Grupo **|Ejército de Venture, [[Originadores]]🐱︎, [[Los Sangre Espectral\|los Sangre Espectral]]🐱︎|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*Nacidos de la bruma: El Imperio Final*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Felt** is a [[Scadrian\|Scadrian]] [[Worldhopper\|worldhopper]]. He is on Scadrial during the end of the [[Final Empire\|Final Empire]], and on [[Roshar\|Roshar]] during the [[War of Reckoning\|War of Reckoning]] and the [[True Desolation\|True Desolation]].
+**Felt** es un [[Saltamundos\|saltamundos]] de [[Scadrial]],[3] que  se encuentra en este planeta durante la caída del [[Imperio Final]], y en [[Roshar]] durante la [[Guerra de la Venganza]] y la [[Verdadera Desolación]].[2][3]
 
-## Contents
+## Apariencia y Personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
+Felt tiene la piel pálida, cara afilada, y un bigote que cae a los lados.[1][4] Es considerado un hombre bajo incluso en su Scadrial natal[4], y en [[Roshar]], donde la gente es más alta en general,[5] se le describe como diminuto.[1] Como scadriano, los ojos de Felt no tienen la forma típica alezi, y se parecen más a los ojos [[Shinovar\|shin]].  Esto implica la ausencia de pliegues epicánticos.[1] Los [[Alezi\|alezi]] le consideran [[Ojos oscuros\|ojos oscuros]], y piensan que parece «extranjero».[6] Hereda un sombrero marrón y flexible muy distintivo cuando [[Bashin]] se retira, y lo suele llevar como recuerdo.[7]
 
-3. [[#On Scadrial]] 
-3. [[#On Roshar]] 
+Es una persona segura, lógica y con recursos, y proporciona estabilidad durante sus misiones.[4][7] También es pensativo y observador, lo que le hace muy buen espía.[8][4] Su competencia y personalidad agradable le permiten algo más de libertad que a otros soldados sobre algunas normas y reglas.[7] A diferencia de muchos [[Noble\|nobles]] destacados, Felt tiene una ética de trabajo sólida.[9] Parece ser leal a quienes sirve, y disfruta encargándose de cualquier tarea que le asignen.[4]
 
+## Atributos y Habilidades
 
-4 Relationships. [[#Relationships]] 
+Felt es un [[Despertante\|despertante]] y saltamundos, y ha sido miembro de varios grupos a lo largo de los años.[10][11] Sus motivaciones y lealtades han cambiado a lo largo de su vida, y ha sido un “agente encubierto” en el [[Cosmere\|cosmere]].[12] Ha sido consciente del cosmere desde su época en Scadrial, y también estaba el tanto del comercio interplanetario que ocurría en los [[Pozos de Hathsin]], aunque eso no implica que necesariamente estuviera involucrado en ello.[13][14][11]
 
-4. [[#Malli]] 
-4. [[#Elend Venture]] 
-4. [[#Kholin Family]] 
+Es notablemente ágil y hábil.[8][1] Durante la [[Verdadera Desolación]] es un  hombre mayor.[6] No es tan vivaz como lo era en su juventud, aunque sigue conservando suficiente agilidad como para escalar sobre salientes rocosos o realizar tareas de exploración sin problemas.[7] Tiene entrenamiento como explorador militar,[6] y es capaz de sobrevivir a la intemperie y liderar grupos de soldados.[1] Su habilidad y experiencia como saltamundos podrían contribuir a su extraña habilidad para viajar a lugares desconocidos.[7]
 
+## Historia
 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+### En Scadrial
 
+Felt nació como el tercer hijo de un noble menor durante el [[Imperio Final]], poco antes de que este cayera, y estaba acostumbrado a trabajar para ganarse la vida.[9][14]
 
-## Appearance and Personality
-Felt has pale skin, a hawkish face, and a drooping mustache. He is considered a short man even on his native [[Scadrial\|Scadrial]]; on [[Roshar\|Roshar]], where people are naturally taller, he is described as diminutive. As a Scadrian, Felt's eyes are not shaped like those of eastern Rosharans, and are closer to the round eyes of the [[Shin\|Shin]]. This implies the lack of epicanthic folds. [[Alethi\|Alethi]] people consider him [[Darkeyes\|darkeyed]], and think that he looks "foreign". He inherits a distinctive floppy brown hat when [[Bashin\|Bashin]] retires, and he often wears it as a memento.
-He is reliable, logical, and resourceful, and he provides a stable presence during missions. He is also thoughtful and observant, making him a very good spy. His competence and agreeable personality allow him a bit more liberty than other soldiers with regard to some rules and regulations. Unlike many prominent [[Noble\|nobles]], Felt has a solid work ethic. He appears to be loyal to the lords that he serves, and enjoys taking on any tasks that he is assigned.
+Era uno de los espías principales de la [[Casa Venture]]. Trabajaba para [[Straff Venture]] antes de que este huyera de [[Luthadel]], y posteriormente trabajó para su hijo, [[Elend Venture]].[9] Espió el escondite del [[Banda de Kelsier\|grupo de Kelsier]] e informó a Elend de que eran una competente banda de ladrones [[Skaa\|skaa]], con una buena financiación.[8] Su información hizo que Elend se diera cuenta de que [[Valette Renoux]] no era lo que parecía ser.[8]
 
-## Attributes and Abilities
-Felt is an [[Awakener\|Awakener]] and worldhopper, and has been a member of various groups over the years. His motivations and allegiances have shifted at different points of his life, and he has sometimes been a "rogue agent" in the [[Cosmere\|cosmere]]. He has been cosmere-aware since his time on [[Scadrial\|Scadrial]], and was aware of interplanetary trade that occurred in the [[Pits of Hathsin\|Pits of Hathsin]], though he was not necessarily directly involved.
-He is noticeably lithe and nimble. By the time of the [[True Desolation\|True Desolation]], he is an older man; he is not quite as spry as he was in his youth, although he retains enough agility to climb outcroppings and perform other scouting duties without issue. He is also trained as a military scout; he is capable of surviving outdoors and leading groups of soldiers. His skills and his experiences as a worldhopper likely contribute to his uncanny knack for traveling through unknown places.
+Durante el [[Asedio de Luthadel\|asedio de Luthadel]], Felt se encargó de averiguar quién se había infiltrado en la ciudad para envenenar la comida. Interrogó a los refugiados que entraban en la ciudad y a las personas que dirigían las murallas de [[Luthadel]], pero no obtuvo demasiada información. Siguiendo una corazonada, hizo que sus hombres registraran el río y descubrió que alguien había levantado las rejillas de drenaje para crear su propia entrada. Elend quedó satisfecho con el desempeño de Felt, y además se dio cuenta de que este disfrutaba realizando su trabajo, por lo que decidió valerse más a menudo de él, incluyendo la tarea de encontrar un espía [[Kandra\|kandra]].[4]
 
-## History
-### On Scadrial
-Felt was born the third son of a minor nobleman during the [[Final Empire\|Final Empire]] not long before its fall, and was used to working for a living.
-He was one of the main spies for [[House Venture\|House Venture]]. He used this position to access [[Ruin\|Ruin]]’s [[Perpendicularity\|Perpendicularity]] within the [[Pits of Hathsin\|Pits of Hathsin]]. He worked for [[Straff Venture\|Straff Venture]] before the latter fled [[Luthadel\|Luthadel]], and he subsequently worked for his son, [[Elend Venture\|Elend Venture]]. He spied on [[Kelsier's crew\|Kelsier's crew's]] hideout and reported to Elend that they were a well-funded, competent [[Skaa\|skaa]] thieving crew. His information caused Elend to realize that [[Valette Renoux\|Valette Renoux]] was not what she seemed.
-During the [[Siege of Luthadel\|Siege of Luthadel]], Felt was tasked with figuring out how the city was being infiltrated by someone who was poisoning food. He interrogated the refugees entering the city and the people running the [[Luthadel\|Luthadel]] passwalls, but did not get very far. On a hunch, he had his men search the river and determined that someone had pried some drain grates free to create their own entrance into the city. Elend was pleased with Felt's competence and noticed that he took pleasure in his work. He resolved to utilize Felt's skills more often, including a possible assignment to find a [[Kandra\|kandra]] spy.
-Elend later noted that Felt was assigned to watch the [[Lord Ruler\|Lord Ruler's]] [[Storage cavern\|storage cavern]] in [[Statlin City\|Statlin City]] while Vin and Elend claimed the other caverns.
+Más tarde, durante el [[Asedio de Ciudad Fadrex\|asedio de Ciudad Fadrex]], Elend se da cuenta de que Felt había sido asignado a vigilar la [[Caverna de suministros\|caverna de suministros]] del [[Lord Legislador\|lord Legislador]] que se encontraba en [[Ciudad Statlin]] mientras Vin y Elend reclamaban las otras cavernas.[15]
 
-### On Roshar
-  Felt leading <<Dalinar\|Dalinar>> to the <<Valley\|Valley>>
-Felt was with Highprince [[Dalinar Kholin\|Dalinar Kholin]] when he visited the [[Nightwatcher\|Nightwatcher]] not long after the [[Assassination of Gavilar\|assassination of Gavilar]]. Dalinar trusted him, as Felt was one of only a few people that knew of the visit. Felt seemed to have some insight into the effects of the Nightwatcher, and cautioned Dalinar about visiting her. Felt had visited the Nightwatcher prior to his trip with Dalinar, but she did not show herself; he believed that this was because she did not like foreigners, especially someone as "foreign" as he was. He also chuckled at Dalinar's lack of knowledge regarding birds (or "chickens", as Dalinar called them). Felt was the first person to say [[Evi\|Evi's]] name to Dalinar after [[Cultivation\|Cultivation's]] [[Old Magic\|Old Magic]] took effect.
-He took part in the [[War of Reckoning\|War of Reckoning]], acting as an [[Alethi\|Alethi]] scout on the [[Shattered Plains\|Shattered Plains]] who reported to [[Lyn\|Lyn]] during the [[Battle of Narak\|Battle of Narak]]. He and [[Shim\|Shim]] were sent to scout the plateaus surrounding [[Narak\|Narak]] prior to the battle.
-Felt remained loyal to [[House Kholin\|House Kholin]] during the [[True Desolation\|True Desolation]], and was chosen to accompany Highprince [[Adolin Kholin\|Adolin Kholin]] and [[Shallan Davar\|Shallan Davar]] on their journey through [[Shadesmar\|Shadesmar]] to [[Lasting Integrity\|Lasting Integrity]]. Adolin considered Felt's even temperament and scouting skills invaluable. Felt monitored the movements of a group of [[Tukar\|Tukari]] that were following the expedition, reporting on them to Adolin. He was surprised to see the intelligence exhibited by [[Gallant\|Gallant]] when Adolin needed assistance. When Adolin was put on trial, Felt did not return to [[Urithiru\|Urithiru]], instead staying in a camp near Lasting Integrity as part of Adolin's small support team.
-Felt was sent by the [[Ghostbloods\|Ghostbloods]] to capture and interrogate [[Kalak\|Kalak]] after [[Shallan\|Shallan]] set him free. He also was sent to recuperate the [[Seon\|seon]] Shallan had been unknowingly using. He informs Mraize of his capture of Kalak, which is when Shallan is undercover infiltrating the Ghostblood hideout, so she discovers he is a Ghostblood. After the [[Night of Sorrows\|Night of Sorrows]], Felt makes his way to [[Cultivation's Perpendicularity\|Cultivation's Perpendicularity]], and Shallan confronts him, asking to see [[Thaidakar\|Thaidakar]]. After she speaks with Thaidakar, she receives the seon, [[Ala\|Ala]], and Felt remarks that with Dalinar and [[Mraize\|Mraize]] dead, he and his wife [[Malli\|Malli]] will have to serve someone else.
+### En Roshar
 
-## Relationships
+![[attachments/350px-Entering_the_Valley_by_Marie_Seeberger.jpg|Felt guiando a <<Dalinar\|Dalinar>> hacia el <<Valle\|Valle>>]] 
+Felt acompañaba al alto príncipe [[Dalinar Kholin]] cuando este visitó a la [[Vigilante Nocturna]], poco después del [[Asesinato de Gavilar\|asesinato de Gavilar]]. Dalinar parece confiar en él, como demuestra el hecho de que era de los pocos que conocían esta visita. El scradriano parece saber las consecuencias de hablar con la spren, y advierte a Dalinar sobre ir a verla. Felt había visitado a la Vigilante Nocturna antes de su viaje con Dalinar, pero ella no se reveló. Felt cree que ello se debió a que no le gustan los extranjeros, especialmente alguien tan “extranjero” como él. También se ríe del desconocimiento de Dalinar sobre los pájaros (o pollos, como les llama Dalinar). Felt estaba presente cuando Dalinar recibió su bendición y su maldición, y fue la primera persona en decirle el nombre de [[Evi]] después de que la [[Antigua Magia]] de [[Cultivación]] tuviera efecto.[1]
+
+Formó parte de la [[Guerra de la Venganza]], actuando como un explorador [[Alezi\|alezi]] en las [[Llanuras Quebradas]] que avisó a [[Lyn]] durante la [[Batalla de Narak\|batalla de Narak]]. [[Shim]] y él fueron enviados como exploradores a las mesetas de los alrededores de [[Narak]] antes de la batalla.[16]
+
+Felt se mantuvo leal a la [[Casa Kholin\|casa Kholin]] durante la [[Verdadera Desolación]], y fue escogido para acompañar al alto príncipe [[Adolin Kholin]] y a [[Shallan Davar]] en su viaje por [[Shadesmar]] a [[Integridad Duradera]]. Adolin le describe como uno de los mejores hombres de los Kholin.[6] Felt detectó el movimiento de un grupo de [[Tukar\|tukari]] que estaban siguiendo a su expedición, y reportó la información a Adolin. Le sorprendió la inteligencia demostrada por [[Galante]] cuando Adolin necesitaba ayuda.[7] Cuando Adolin fue llevado a juicio, Felt no volvió a [[Urithiru]], sino que montó un campamento cerca de Integridad Duradera como pequeño grupo de apoyo.[17]
+
+Felt fue enviado por los [[Sangre Espectral]] para capturar e interrogar a [[Kalak]] después de que [[Shallan]] lo liberara. También fue enviado para recuperar los [[Seon\|seones]] que Shallan había estado usando sin saberlo.[10] Informa a Mraize de su captura de Kalak, que es cuando Shallan está infiltrada en el escondite de los Sangre Espectral, por lo que descubre que es uno de los miembros.[18] Tras la [[Noche de las Penas]], Felt se dirige a la [[Perpendicularidad de Cultivación]], y Shallan se enfrenta a él, pidiendo ver a [[Thaidakar]]. Tras hablar con él, recibe el seon [[Ala]], y Felt comenta que, con Dalinar y [[Mraize]] muertos, él y su esposa [[Malli]] tendrán que servir a otra persona.[19]
+
+## Relaciones
+
 ### Malli
-Felt's wife [[Malli\|Malli]] has been present with him during several important events, including his visit to the [[Valley\|Valley]] with [[Dalinar\|Dalinar]] and the expedition to [[Lasting Integrity\|Lasting Integrity]]. Malli is able to use a [[Spanreed\|spanreed]] and write in [[Women's script\|women's script]], and can fulfill the role of a scribe on Felt's missions. Felt and Malli have only been seen together on [[Roshar\|Roshar]], and it is not known if she is a worldhopper or if she is even aware of Felt's abilities.
+
+[[Malli]], la esposa de Felt, también estaba presente durante eventos importantes, como la visita al [[Valle]] con [[Dalinar]] o la expedición a [[Integridad Duradera]]. Es capaz de usar [[Vinculacañas\|vinculacañas]] y escribir en la [[Escritura femenina\|escritura femenina]], y hace de escriba en las misiones de Felt.[1][6] Felt y Malli solo han sido vistos juntos en [[Roshar]], por lo que se desconoce si ella es una saltamundos o si es consciente siquiera de las habilidades de Felt.
 
 ### Elend Venture
-Despite the fact that Felt originally worked for his father, Elend respects him and his opinions. Because of the existence of [[Kandra\|kandra]] on Scadrial, it is difficult for Elend to fully trust anyone, but he has a very high level of confidence in Felt and gives him several important tasks.
 
-### Kholin Family
-It is not clear how Felt came to know Dalinar, but by 1168, he was one of the Blackthorn's most trusted associates. Like Elend, Dalinar respects Felt and seeks his counsel despite Felt's relatively low social status. Felt's skillset and personality have kept him close to Dalinar and his family, and he is considered a friend rather than just a subordinate. Adolin respects Felt in the same way that his father does.
+A pesar de que Felt originalmente trabajaba para su padre, Elend le respeta y respeta sus opiniones.[8] Debido a la existencia de [[Kandra\|kandras]] en Scadrial, a Elend le cuesta confiar en alguien completamente, pero tiene un nivel de confianza bastante elevado en Felt y le encarga tareas importantes.[4][15]
 
-## Trivia
-Felt is not "currently" part of the [[Seventeenth Shard\|Seventeenth Shard]].
-Felt would still have an idea of how to get [[Atium\|atium]], but would probably not be able to pull it off.
+### Familia Kholin
 
+No está claro cómo Felt llegó a conocer a Dalinar, pero en 1168, era uno de los asociados en el que más confiaba el Espina Negra. Como Elend, Dalinar respeta a Felt y busca su consejo a pesar del relativamente bajo estatus social de este.[1] Sus habilidades y personalidad le han mantenido cerca de Dalinar y su familia, y este le considera un amigo más que un subordinado. Adolin respeta a Felt de la misma manera que su padre.[6]
 
-https://coppermind.net/wiki/Felt
+## Curiosidades
+
+- Felt no forma parte de la [[Decimoséptima Esquirla]] «actualmente».[11]
+
+- Felt podría tener una idea de como conseguir [[Atium\|atium]], pero probablemente no sería capaz de llevarla a cabo.[20]

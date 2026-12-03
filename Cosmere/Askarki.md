@@ -1,17 +1,16 @@
-|**Askarki**|
+---
+url: "https://es.coppermind.net/wiki/Askarki"
+---
+|**Askarki **||
 |-|-|
-|**Species**|Human|
-|**Region**|[[Makabakam\|Makabakam]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Especie **|Humana|
+|**Región **|[[Makabakam]]🐱︎|
+|**Mundo de origen **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
->“*The Emuli are a certain tribe of the **Askarki** people, and they're ethnically Makabaki--dark-skinned, like myself.*”
-\-Sigzil on Emul[1]
+>“*Los emuli son una tribu de los **askarki**, y pertenecen a la etnia makabaki: oscuros de piel, como yo mismo. *”
+>\- Sigzil sobre Emul[1]
 
+Los **askarki** son un grupo de humanos de [[Roshar]]. Se dice que los [[Emuli]] son una «tribu» de los askarki, pero los emuli también son étnicamente [[Makabaki\|makabaki]]. Esto podría sugerir que los askarki no son una etnia.[1]
 
-The **Askarki** are a group of humans on [[Roshar\|Roshar]]. The [[Emuli\|Emuli]] are said to be a "tribe" of the Askarki, but the Emuli are also ethnically [[Makabaki\|Makabaki]]. This could suggest that the Askarki are not an ethnicity.
-The origin of the Askarki people are unknown. It is unclear if they are an ancient group who have carried through to modern day, a purely modern group, or an ancient group who have faded from existence. It is unclear what the Askarki people's relationship has been with [[Makabakam\|Makabakam]] and its people historically.
-
-
-
-https://coppermind.net/wiki/Askarki
+El origen de los askarki se desconoce. No está claro si son un grupo antiguo de gente que ha llegado hasta la actualidad, un grupo puramente moderno o un grupo antiguo desvanecido de la existencia. No está claro cual ha sido la relación de los askarki con [[Makabakam]] y su gente históricamente.[1]

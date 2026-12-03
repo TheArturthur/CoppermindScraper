@@ -1,17 +1,20 @@
-|**I-nah**|
+---
+url: "https://es.coppermind.net/wiki/I-nah"
+---
+|**I-nah **||
 |-|-|
-|**Native to**|[[Reshi Sea\|Reshi Sea]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nativo de **|[[Reshi Sea]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**I-nah** are a type of tree native to the [[Reshi Sea\|Reshi Sea]] on [[Roshar\|Roshar]].
+Los **i-nah** son un tipo de árbol nativo del [[Mar Reshi\|mar Reshi]], en [[Roshar]].[1]
 
-## Appearance and Habitat
-The i-nah grow along the bottom of the Reshi Sea and are dozens of feet tall, with bark that is made of stone. The branches of the i-nah occasionally break the surface of the sea, but many are submerged just beneath the seawater.
-As the branches are stone, they form shoals, which can easily slice the hulls of the longboats common in the Reshi Sea. Guides such as [[Gu\|Gu]] are used to navigate around them, and even know how to steer clear of the underwater branches which are almost invisible from above the surface of the sea.
+## Apariencia y hábitat
 
-## Trivia
-I-nah means bad in the language of the Reshi.
+Los i-nah crecen en el fondo del mar Reshi y tienen decenas de metros de altura, con corteza de piedra.[1] Las ramas del i-nah rompen ocasionalmente la superficie del mar, pero muchas están sumergidas justo debajo del agua marina.
 
+Como las ramas son de piedra, forman arrecifes que pueden rebanar fácilmente los cascos de las embarcaciones de gran eslora habituales en el mar Reshi.[1] Guías como [[Gu]] están acostumbrados a navegar alrededor de ellos, e incluso saben cómo esquivar las ramas submarinas que son casi invisibles desde la superficie del mar.
 
-https://coppermind.net/wiki/I-nah
+## Curiosidades
+
+- I-nah significa «malo» en la lengua de los Reshi.[1]

@@ -1,37 +1,35 @@
-|**Matisse**|
+---
+url: "https://es.coppermind.net/wiki/Matisse"
+---
+|**Matisse **||
 |-|-|
-|**Family**|
-|**Parents**|[[Dashe\|Dashe]]|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Bonded With**|[[Aeo\|Aeo]]|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hope of Elantris\|The Hope of Elantris]]*|
+|**Familia **||
+|**Padres **|[[Dashe]]|
+|**Capacidades **|[[Elantrino]]|
+|**Vinculado con **|[[Aeo]]|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[La esperanza de Elantris]]*|
 
-**Matisse** is an [[Elantrian\|Elantrian]].
-She looks after the children of [[/wiki/Elantris (city)#New Elantris]], keeping them safe during the [[Invasion of Arelon\|Invasion of Arelon]]. [[Dashe\|Dashe]] has become her adoptive father.
+**Matisse** es una [[Elantrino\|elantrina]].
 
-## Contents
+Cuida de los niños de [[Elantris (ciudad)\|Nueva Elantris]], manteniéndolos a salvo durante la [[Invasión de Arelon\|invasión de Arelon]].[1] [[Dashe]] se ha convertido en su padre adoptivo.
 
-1 History. [[#History]] 
-2 Appearance. [[#Appearance]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+## Historia
 
+Tras ser tamada por el Reod, Matisse es llevada al palacio de Karata por Dashe. Una vez allí se le encarga el cuidado de los niños. Cuando [[Raoden]] funda [[Nueva Elantris]] y se hace amigo de [[Karata]], Matisse se hace cargo oficialmente del [[Nido]], la guardería de Nueva Elantris.
 
-## History
-After being taken by the [[Reod\|Reod]], Matisse is taken to [[Karata\|Karata's]] palace by [[Dashe\|Dashe]]. Once there she is tasked with looking after the children. Once [[Raoden\|Raoden]] founds [[New Elantris\|New Elantris]] and befriends Karata, Matisse is given official charge of the [[Roost\|Roost]], New Elantris' nursery. 
-During the [[Invasion of Arelon\|Invasion of Arelon]] she leads the children away from New Elantris and towards the Library, then she distracts the soldiers which pursue her by drawing [[/wiki/Aon#Ashe]] to entice them and then blind them. She runs away from the temporarily blinded soldiers but is trapped, though Dashe also runs in to her and fends off the soldiers for a short time before being impaled on one of their swords.
-After the healing of Elantris, she is recaptured by the soldiers until Dashe kills them with the sword he was impaled upon.
+Durante la [[Invasión de Arelon\|invasión de Arelon]] aleja a los niños de Nueva Elantris y los conduce hacia la biblioteca. Luego distrae a los soldados que la persiguen dibujando un [[Aon\|aon Ashe]] para atraerlos y cegarlos. Huye de los soldados temporalmente deslumbrados, pero queda atrapada, aunque Dashe también corre hacia ella y se defiende de los soldados durante un breve espacio de tiempo antes de ser atravesado por una de sus espadas.
 
-## Appearance
-She has a cut on her cheek which she sustained shortly after the Reod took her. After [[Raoden\|Raoden]] adds the Chasm Line to Elantris' foundation Aon, the cut is healed along with the rest of her wounds.
+Tras la recuperación de Elantris, es recapturada por los soldados hasta que Dashe los mata con la espada con la que fue empalado.
 
-## Trivia
-[[Brandon\|Brandon]] chose the name Matisse from the name of a girl in his now-wife Emily's 8th grade class who created an intricate book report on *[[Elantris (book)\|Elantris]]*.
+## Apariencia
 
+Tiene un corte en la mejilla que se hizo poco después de que el Reod se apoderara de ella. Después de que [[Raoden]] añadiera la línea del Abismo al aon básico de Elantris, el corte se curó junto con el resto de sus heridas.
 
-https://coppermind.net/wiki/Matisse
+## Curiosidades
+
+- [[Brandon]] eligió el nombre Matisse de una niña en la clase de 8º grado de su ahora esposa Emily que creó un intrincado trabajo sobre el libro de *[[Elantris (libro)\|Elantris]]*.[2]

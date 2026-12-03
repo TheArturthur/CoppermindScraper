@@ -1,47 +1,38 @@
-|**Adin**|
+---
+url: "https://es.coppermind.net/wiki/Adin"
+---
+|**Adin **||
 |-|-|
-|**Parents**|[[Alalan\|Alalan]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Padres **|[[Alalan]]|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Adin** is a [[Darkeyed\|darkeyed]] boy living in [[Urithiru\|Urithiru]] on [[Roshar\|Roshar]].
+**Adin** es un chico [[Ojos oscuros\|ojos oscuros]] que vive en [[Urithiru]] en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Relationships. [[#Relationships]] 
+Adin es un chico ojos oscuros de trece años. Es muy valiente y arriesga su vida en la lucha por escapar de [[Urithiru]]. Espera que su valentía atraiga a un [[Honorspren\|honorspren]] y le permita unirse a los [[Corredores del Viento]]. Esta creencia le llevó a mirar de reojo a los [[Regio\|Regios]] que pasaban por allí durante la ocupación de Urithiru, aunque no cuando le observaban. Se siente aliviado cuando puede caminar sin cojear después de lastimarse el tobillo, ya que cree que un signo de debilidad podría ahuyentar a un potencial vínculo [[Vínculo Nahel\|Radiante]].[2]
 
-3. [[#Alalan]] 
-3. [[#Kaladin]] 
-3. [[#Shar]] 
-3. [[#Master Liganor]] 
+## Historia
 
+Adin era un residente de [[Urithiru]] durante la [[Verdadera Desolación]]. Trabajaba para su padre, un alfarero llamado [[Alalan]], aunque los cuencos que hacía solían estar torcidos. En algún momento antes de la invasión de la torre por [[Rabeniel]], se cayó por las escaleras mientras fingía ser un [[Corredor del Viento]], tras lo cual [[Kaladin]] le vendó el tobillo.[1] Su tobillo mejoró más adelante, así que cuando su padre quiso ver una batalla en Urithitu, Adin lo siguió para ayudarlo y ganarse su propio [[Spren\|spren]].[2] Cuando los humanos protegieron a los [[Caballeros Radiantes\|Radiantes]] caidos, al principio, Adin intentó esconderse y sólo se unió a la lucha más tarde, cuando su padre ya estaba herido. Durante la batalla, Adin temió por su vida, pero tanto él como su padre sobrevivieron ya que fueron salvados por [[Dabbid]] y Kaladin, que acababa de obtener su [[Armadura esquirlada\|armadura esquirlada]].[3]
 
-4 Notes. [[#Notes]] 
+## Relaciones
 
-
-## Appearance and Personality
-Adin is a thirteen-year-old darkeyed boy. He is very brave, risking his life in the fight to escape [[Urithiru\|Urithiru]]. He hopes that his bravery will attract an [[Honorspren\|honorspren]] and allow him to join the [[Windrunners\|Windrunners]]. This belief caused him to glare at passing [[Regals\|Regals]] during the occupation of Urithiru, though not when they were watching. He is relieved when he can walk without a limp after hurting his ankle, as he believes that a sign of weakness might scare off a potential [[Nahel bond\|Radiant bond]].
-
-## History
-Adin was a resident of [[Urithiru\|Urithiru]] during the [[True Desolation\|True Desolation]]. He worked for his father, a potter named [[Alalan\|Alalan]], though the bowls he made were often lopsided. Sometime before [[Raboniel\|Raboniel's]] invasion of the tower, he fell down the stairs while pretending to be a [[Windrunner\|Windrunner]], after which [[Kaladin\|Kaladin]] bandaged his ankle and told him to walk with a crutch. His ankle got better later on, so when his father wanted to watch a battle in Urithitu, Adin followed to help and earn his own [[Spren\|spren]]. When the humans protected the fallen [[Knights Radiant\|Radiants]], Adin first tried to hide and only joined the fight later on when his father was already wounded. During the battle, Adin feared for his life, but both he and his father survived as they were saved by [[Dabbid\|Dabbid]] and Kaladin, who had just earned his [[Shardplate\|Shardplate]].
-
-## Relationships
 ### Alalan
-Adin's father. When [[Alalan\|Alalan]] catches Adin glaring at the [[Regals\|Regals]], he warns him to keep his eyes down, lest he is caught and killed. Adin views his father as extremely brave for tending the fallen radiants directly beneath the gaze of the [[Fused\|Fused]].
+
+El padre de Adin. Cuando [[Alalan]] sorprende a Adin mirando a los [[Regio\|Regios]], le advierte que mantenga la mirada baja, no sea que lo atrapen y lo maten. Adin considera a su padre extremadamente valiente por atender a los Radiantes caídos directamente bajo la mirada de los [[Fusionado\|Fusionados]].[2]
 
 ### Kaladin
-Adin respects and reveres [[Kaladin\|Kaladin]], viewing him with a sense of awe. He is embarrassed that he missed seeing Kaladin fight for the well node, an event that he napped through.
+
+Adin respeta y reverencia a [[Kaladin]], y lo ve con una sensación de asombro. Se siente avergonzado por no haber podido ver a Kaladin luchar por el nodo del pozo, un acontecimiento durante el cual estuvo durmiendo la siesta.[2]
 
 ### Shar
-[[Shar\|Shar]] is the daughter of a seamstress in [[Urithiru\|Urithiru]] which Adin doesn't particularly like. According to him, she is bossy enough that one would think she is [[Lighteyed\|lighteyed]]. Her uncle is a [[Windrunner\|Windrunner]]. When Adin catches her glaring at [[Warform\|warform]] [[Singer\|singers]] he thinks that she is trying to attract her own [[Honorspren\|honorspren]].
 
-### Master Liganor
-Master [[Liganor\|Liganor]] is the lighteyed owner of the pottery Adin's father is working at. Adin thinks he is nice and appreciates the bravery of keeping the shop open during the occupation, though he did close the shop when a fight broke out.
+[[Shar]] es una compañera de [[Urithiru]] que a Adin no le gusta especialmente. Piensa que es lo suficientemente mandona como para pensar que es [[Ojos claros\|ojos claros]]. Su tío es un [[Corredor del Viento]]. Cuando Adin la ve mirando a los [[Cantor\|cantores]] en [[Forma de guerra\|forma de guerra]], piensa que está intentando atraer a su propio [[Honorspren\|honorspren]].[2]
 
+### Maese Liganor
 
-
-https://coppermind.net/wiki/Adin
+Maese [[Liganor]] es el dueño ojos claros de la alfarería en la que trabaja el padre de Adin. Adin piensa que el es bueno y aprecia la valentía de mantener abierta la tienda durante la ocupación, aunque cerró la tienda cuando estalló una pelea.[2]

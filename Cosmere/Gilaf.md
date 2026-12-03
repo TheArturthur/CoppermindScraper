@@ -1,22 +1,22 @@
-|**Gilaf**|
+---
+url: "https://es.coppermind.net/wiki/Gilaf"
+---
+|**Gilaf **||
 |-|-|
-|**Family**|
-|**Siblings**|[[Alanik\|Alanik]]|
-|**Species**|[[UrDail\|UrDail]]|
-|**Homeworld**|[[ReDawn (planet)\|ReDawn]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[ReDawn (novella)\|ReDawn]]*|
+|**Familia **||
+|**Hermanos **|[[Alanik]]|
+|**Especie **|[[UrDail]]|
+|**Mundo natal **|[[ReAlba (planeta)\|ReAlba]]|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[ReAlba (novella)\|ReAlba]]*|
 
-> [!warning] This page or section contains spoilers for *[[Blightfall (book)\|Blightfall]]*!This may include worldbuilding details or key plot elements from this book. If you don't want to see this information, consider using the Time Machine.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[ReAlba (novella)\|ReAlba]]* y *[[Perpetua]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-> [!info] This page or section needs to be updated with new information for *[[ReDawn (novella)\|ReDawn]]*, *[[Evershore (novella)\|Evershore]]*, and *[[Blightfall (book)\|Blightfall]]*!Be aware that in its current state, it may not include all additional content yet.
+**Gilaf** es un piloto [[UrDail]] de [[ReAlba (planeta)\|ReAlba]]. Es hermano de [[Alanik]] y miembro de la facción Independencia.
 
-**Gilaf** is an [[UrDail\|UrDail]] pilot from [[ReDawn (planet)\|ReDawn]]. He is the brother of [[Alanik\|Alanik]], and a member of the Independence faction. 
+## Historia
 
-## History
-Gilaf was stationed at Hollow, and he and his flightmates helped supervise the lumberwork there. He, along with many other members of the Independence faction, were captured by Unity and the Superiority. Alanik and [[Skyward Flight\|Skyward Flight]] rescued him and his companions, and he and his fellow pilots got into their fighters to help fight the force that Unity sent against them. He and the others fought well against the Unity pilots and held their own, but soon Unity reinforcements arrived and they were forced to retreat.
-Alanik decided that they should retreat to [[Wandering Leaf\|Wandering Leaf]], though Gilaf expressed doubt at the idea. The members of Skyward Flight used their [[Taynix\|taynix]] to teleport themselves and the Independence pilots close to Wandering Leaf and underneath its turrets, taking several trips. Gilaf and the others entered inside the platform, and were soon joined by Alanik. Though he was slightly alarmed at the presence of the human pilots, he soon got over it.
+Gilaf fue destinado a Hueco, y él y sus compañeros de escuadrón ayudaron a supervisar el trabajo maderero allí.[1] Él, junto con muchos otros miembros de la facción Independencia, fueron capturados por Unidad y la Supremacía. Alanik y el [[Escuadrón Cielo]] lo rescataron a él y a sus compañeros, y todos ellos se subieron a sus cazas para ayudar a luchar contra la fuerza que Unidad envió contra ellos. Lucharon bien y resistieron, pero pronto llegaron refuerzos de Unidad y se vieron obligados a retirarse.[2]
 
-
-
-https://coppermind.net/wiki/Gilaf
+Alanik decidió que debían retirarse a [[Hoja Errante]], aunque Gilaf expresó sus dudas ante la idea. Los miembros del Escuadrón Cielo utilizaron sus [[Taynix\|taynix]] para teletransportarse a sí mismos y a los pilotos de Independencia cerca de Hoja Errante y por debajo de sus torretas, realizando varios viajes.[2] Gilaf y los demás entraron en el interior de la plataforma, y pronto se les unió Alanik. Aunque se alarmó un poco ante la presencia de los pilotos humanos, pronto se le pasó.[3]

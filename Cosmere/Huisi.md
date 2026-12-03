@@ -1,13 +1,13 @@
-|**Huisi**|
+---
+url: "https://es.coppermind.net/wiki/Huisi"
+---
+|**Huisi **||
 |-|-|
-|**Residence**|[[Yeddaw\|Yeddaw]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Edgedancer (novella)\|Edgedancer]]*|
+|**Residencia **|[[Yeddaw]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Danzante del Filo (novella)\|Danzante del Filo]]*|
 
-**Huisi** is an orphaned urchin on [[Roshar\|Roshar]]. She lives in the [[Stump\|Stump's]] care at [[Tashi's Light Orphanage\|Tashi's Light Orphanage]] in [[Yeddaw\|Yeddaw]].
-She has trouble speaking. [[Lift\|Lift]] implies that she once blamed Huisi for some missing cookies because Huisi has a tendency to snore.
+**Huisi** es una niña huérfana en [[Roshar]]. Vive al cuidado de la [[Tocón]] en el [[Orfanato Luz de Tashi]] de [[Yeddaw]].[1]
 
-
-
-https://coppermind.net/wiki/Huisi
+Tiene dificultades para hablar.[1] [[Lift]] da a entender que una vez culpó a Huisi de unas galletas perdidas porque esta tiene tendencia a roncar.[1]

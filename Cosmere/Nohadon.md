@@ -1,93 +1,99 @@
-|**Nohadon**|
+---
+url: "https://es.coppermind.net/wiki/Nohadon"
+---
+|**Nohadon **||
 |-|-|
-||
-|**Died**|*Unknown*|
-|**Abilities**|[[Surgebinder\|Surgebinder]]|
-|**Titles**|King of [[Alethela\|Alethela]] Nohadon the wise|
-|**Aliases**|Bajerden, Behardan|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Nohadon_Concept.jpg]]||
+|**Fallecido **|*Desconocido*|
+|**Capacidades **|[[Potenciador]]🐱︎[1]|
+|**Títulos **|Rey de [[Alezela]][2][3] Nohadon el sabio[4]|
+|**Apodos **|Bajerden, Behardan|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*I think life **is** fair. It's merely that often, you can’t immediately see what balances it.*”
-\-Nohadon in Dalinar's vision[5]
+>“*Personalmente, creo que la vida **es** justa. Lo que pasa es que muchas veces no ves de inmediato con qué se equilibra. *”
+>\- Nohadon en una visión de Dalinar[5]
 
+**Nohadon** es un histórico rey de [[Roshar]] y [[Potenciación\|potenciador]] temprano que vivió durante las [[Épocas Heráldicas]]. Es famoso por ser el autor de [[El camino de los reyes (in-world)\|El camino de los reyes]], un tratado filosófico en forma de colección de historias.[6]
 
-**Nohadon** is a historic [[Roshar\|Rosharan]] king and early [[Surgebinder\|Surgebinder]] who lived during the [[Heraldic Epochs\|Heraldic Epochs]]. He is most famous as the author of [[The Way of Kings (in-world)\|The Way of Kings]], a philosophical treatise in the form of a collection of stories.
+## Nombre
 
-## Contents
+>“*Bueno, en realidad me pusieron Bajerden al nacer, pero parece que ese nombre no le gusta a nadie. *”
+>\- Nohadon en la visión de Dalinar[7]
 
-1 Name. [[#Name]] 
-2 Appearance and Personality. [[#Appearance and Personality]] 
-3 Attributes and Abilities. [[#Attributes and Abilities]] 
-4 History. [[#History]] 
+El nombre de pila de Nohadon era «Bajerden».[7] "Nohadon" no es su nombre real, se trata de un nombre honorífico y sagrado que le dieron los [[Vorinismo\|fervorosos]] [[Vorin\|vorin]] miles de años después de su muerte[8] (según las reglas vorin, donde la “h” puede representar cualquier letra, “Nohadon” es perfectamente simétrico y, por tanto, sagrado).[9] Las historias a veces lo llaman «Behardan».[10][8]
 
-4. [[#Life]] 
-4. [[#In Visions]] 
+## Apariencia y personalidad
 
+En su juventud, Nohadon tenía el pelo oscuro que llevaba recogido en una trenza y una barba corta terminada en punta.[8] Puede suponerse que era un [[Ojos claros\|ojos claros]].[11] A medida que se hizo mayor, su pelo se volvió canoso y le aparecieron numerosas arrugas, pero la barba puntiaguda permaneció.[5] Cuando se vestía como un rey, llevaba trenzados en el pelo hilos de oro que se unían en su frente formando el símbolo de los [[Caballeros Radiantes]], y vestía túnicas blancas y doradas con mangas voluminosas.[8]
 
-5 Legacy. [[#Legacy]] 
-6 Trivia. [[#Trivia]] 
-7 Notes. [[#Notes]] 
+[[Dalinar Kholin]] pensaba que el [[Heraldo]] [[Ishar]] tendría un aspecto similar al de Nohadon, aunque resultó no ser así.[12]
 
+>“*Él comprendió que la gente no podía seguir dependiendo de los Heraldos. Fue en su época cuando los poderes llegaron a las personas normales, no solo a sus semidioses. Él fue quien cayó en la cuenta de que, sin cambio, seguirían cayendo cada vez que se marcharan los Heraldos. Porque los Heraldos no siempre podían proteger a la gente.*”
+>\- Hoid hablando sobre Nohadon[4]
 
-## Name
->“*"Well, I was born with the name Bajerden, but no one seems to like that one."*”
-\-Nohadon in Dalinar's vision[7]
+El joven Nohadon era un hombre enfadado y exhausto, probablemente debido a que acababa de sufrir una guerra. No estaba seguro de sí mismo ni de sus objetivos y buscaba el consejo de sus asesores sobre el arte de gobernar. En algún momento, incluso consideró abdicar. No obstante, tenía una visión clara de lo que quería conseguir: que los [[Potenciación\|potenciadores]] estuvieran al servicio de la gente en lugar de gobernarlos. Creía que tenía que hacer cumplir de alguna forma este pensamiento, incluso si ello implicaba ir a la guerra.[8] También se percató de que la humanidad nonca podría poner fin al ciclo de Desolaciones y ganar la guerra mientras confían en que los Heraldos luchen por ellos.[4]
 
+En su vejez, Nohadon se volvió mucho más elocuente, extravagante y afable, habiendo madurado mucho a lo largo de las décadas. Tenía un sentido del humor irónico, incluso sarcástico, y una naturaleza caritativa, ya que se detenía a charlar con los ciudadanos corrientes y daba comida a los más pobres. Disfrutaba de los placeres más sencillos de la vida, como hablar con la gente o hacer la compra. No dudaba en usar sus poderes para las acciones más banales, como por ejemplo saltar varios pisos por la ventana en lugar de bajar por las escaleras. De hecho era muy despreocupado en cuanto a su seguridad ya que nunca llevaba guardias, ni en las ocasiones que abandonaba el palacio. A pesar de todo ello, se mostró serio al recordar los acontecimientos más oscuros del pasado y no tuvo ningún problema en ofrecer a los demás la sabiduría que había acumulado a lo largo de los años.[5]
 
-Nohadon's given name was **Bajerden**. "Nohadon" is not his real name, but rather a holy honorific given to him by the [[Vorin\|Vorin]] [[Ardent\|ardents]] thousands of years after his death (under Vorin rules, the letter "h" can stand in for any other letter, making "Nohadon" perfectly symmetrical and thus holy). Histories occasionally call him **Behardan**.
+## Características y habilidades
 
-## Appearance and Personality
-In his youth, Nohadon had dark hair, which he wore pulled back into a braid, and a short, pointy beard. It can be presumed he was [[Lighteyes\|lighteyed]]. As he got older, his hair went gray and he gained numerous wrinkles, but the pointy beard remained. When dressed as a king, he had golden threads winding through his hair, coming together on his forehead in the shape of the [[Knights Radiant\|Knights Radiant]] symbol, and wore white-and-gold robes with voluminous sleeves.
-[[Dalinar Kholin\|Dalinar Kholin]] thought that the [[Herald\|Herald]] [[Ishar\|Ishar]] would look similar to Nohadon, though that turned out not to be the case.
+> [!info] Esta página o sección usa información basada en teorías y especulaciones
+Se recomienda leer con cuidado y teniendo en cuenta que la información no es necesariamente canon
 
->“*He realized that people couldn't continue to lean on the Heralds. His was the era where powers came to the ordinary people, not just their demigods. He was the one who realized that without change, they'd always fall once the Heralds left. Because the Heralds couldn’t always protect the people.*”
-\-Hoid talking about Nohadon[4]
+Se sobreentiende que Nohadon fue un monarca absoluto.[13] Su capacidad de reconstruir completamente un reino devastado durante varias décadas pone de manifiesto su considerable talento administrativo. Además, fue capaz de extender su poder militar a través de grandes distancias, ya que pudo llevar un gran grupo de exploradores hasta la ladera de las [[Montañas Brumosas\|montañas Brumosas]], en el lado opuesto del continente.[5]
 
-Young Nohadon was an angry, exhausted man, likely due to having just suffered through a war. He was uncertain of himself and his goals, and sought advice on statecraft from his advisors. At some point, he even considered abdicating the throne. Nonetheless, he had a clear vision of what he wanted to accomplish: to have the [[Surgebinder\|Surgebinders]] serve people, rather than rule over them. He believed that he had to enforce this, even if he had to go to war to do so. He also realized that humankind could never end the cycle of Desolations and win the war while relying on the Heralds to fight for them.
-In his older age, Nohadon became significantly more glib, whimsical, and better-natured, having greatly matured over the decades. He had a wry, somewhat sarcastic sense of humor, and a charitable nature, chatting with common citizens and giving food out to the poor. He enjoyed the simple pleasures of life, like chatting with his people or shopping. He didn't hesitate to use his powers for the most banal things, like jumping several stories out the window rather than climbing down the stairs. He was, in fact, very cavalier with his safety, never taking guards with him even when going out of the palace. Nonetheless, he was somber when recalling the dark events of the past, and had no problem dispensing wisdom he had gathered over the years.
+Fue [[Potenciación\|potenciador]] desde muy joven,[8] y se decía que era uno especial entre ellos,[14] por lo que podría haber sido un [[Forjador de Vínculos]].[15] Tenía la habilidad suficiente como para sobrevivir a un salto desde una altura considerable. Además, parecía tener cierto conocimiento sobre la [[Teoría Realmática]], ya que en una visión instruye al alto príncipe [[Dalinar Kholin]] sobre la existencia y la naturaleza de los [[Reino Físico\|Reinos Físico]], [[Reino Cognitivo\|Cognitivo]] y [[Reino Espiritual\|Espiritual]].[5]
 
-## Attributes and Abilities
-> [!info] This page or section deals with theories or speculation.Please read carefully and note that this is not necessarily canonical.
+Nohadon era más conocido por ser un rey filósofo. Su obra más famosa es [[El camino de los reyes (in-world)\|El camino de los reyes]], pero se da a entender que escribió otros textos sobre lógica y filosofía.[16]
 
-Nohadon is implied to have been an absolute monarch. His ability to completely rebuild a ruined kingdom over several decades implies considerable amount of administrative talent. Additionally, he was capable of projecting military power across vast distances, being able to take a large scout group all the way to the foothills of the [[Misted Mountains\|Misted Mountains]], on the opposite side of the continent.
-He was a [[Surgebinder\|Surgebinder]] from a young age, and was said to be considered special among them, suggesting that he may have been a [[Bondsmith\|Bondsmith]]. Nonetheless, he possessed enough ability to easily survive a jump from a considerable height. He also appears to have had some knowledge of [[Realmatic Theory\|Realmatic Theory]], as he educates Highprince [[Dalinar Kholin\|Dalinar Kholin]] on the existence and nature of [[Physical Realm\|Physical]], [[Cognitive Realm\|Cognitive]] and [[Spiritual Realm\|Spiritual Realms]] in a vision.
-Most famously, Nohadon was a philosopher-king. His best-known work is *[[The Way of Kings (in-world)\| The Way of Kings]]*, but it is implied that he wrote several other texts on logic and philosophy.
-He was also a gifted haggler, and knew how to make [[Shin\|Shin]] loaf bread, both of which were apparently his hobbies.
-Due to his persistence in the Spiritual Realm (which is shown to be different than the fabrications of historical figures in Dalinar's visions, as he is able to reference Dalinar Kholin directly and answer questions outside of the script), it has been theorized that he is a highly Invested being, his actions being most similar to [[Hoid\|Hoid]] and the [[Dragon (cosmere)\|dragons]], who are both seen to be able to communicate through the Spiritual Realm. This combined with his attitude toward the [[Shard\|Shard]] [[Honor\|Honor]] make a convincing case that Nohadon is more on the level of the Shards than [[Knights Radiant\|Knights Radiant]].
+Fue también un regateador muy hábil y sabía como hacer pan [[Shin\|shin]]. Aparentemente las dos cosas figuraban entre sus aficiones.[5]
 
-## History
-### Life
-Nohadon was a king of one of the [[Silver Kingdom\|Silver Kingdoms]], [[Alethela\|Alethela]], some time prior to year 31 of the Sixth Epoch. He became a [[Surgebinder\|Surgebinder]] early in his life, and took the throne young, during a [[Desolation\|Desolation]] that lasted for eleven years, killing nine out of ten of his subjects. This, and a prior conflict with another Surgebinder named [[Alakavish\|Alakavish]] who also started the conflict, left his kingdom in ruins and him jaded to the point where he considered abdicating. He eventually attempted to unite other Surgebinders by force, but failed. This forced him to find a different, more peaceful path.
-As decades passed, Nohadon rebuilt his kingdom, until eventually it became a bustling, colorful place. At some point, he went to war over access to trade routes of [[Makabak\|Makabak]], which took him near the border of [[Shin Kak Nish\|Shin Kak Nish]]. He would stay there for a long time, in a house of a woman who would later meet a tragic fate. It was then that he learned to bake [[Shin\|Shin]] bread, a habit he enjoyed during later years of his life.
-Around that time, Nohadon started a family and made his famous journey from [[Abamabar\|Abamabar]] to [[Urithiru\|Urithiru]]. He walked alone, without any guards or attendants, and no money, instead making a living through singing and manual labor. The trip took a very long time -- the lowest number given is sixty days, and that was when he was still within his own lands -- and when he eventually made it to Urithiru's gates, he was all but unrecognizable.
-In his old age, Nohadon remained in his capital, the city now known as [[Kholinar\|Kholinar]]. He would often take walks outside of his palace, shopping and haggling without any guards.
+Debido a su persistencia en el Reino Espiritual (que se muestra como algo diferente a las figuras históricas falsificadas de las visiones de Dalinar) y a su capacidad de dirigirse a [[Dalinar Kholin]] directamente y responder preguntas fuera del guion, se ha teorizado que pueda tratarse de un ser altamente Investido (ya que sus acciones son muy similares a las de [[Hoid]] y los dragones, ambos capaces de comunicarse mediante el Reino Espiritual). Esto, junto con su actitud hacia la Esquirla [[Honor]], son argumentos a favor de que Nohadon esté más al nivel de las [[Esquirla\|Esquirlas]] que los [[Caballero Radiante\|Caballeros Radiantes]].
 
-### In Visions
-  In a vision with <<Dalinar Kholin\|Dalinar Kholin>> and the nascent personality of the <<Shard\|Shard>> <<Honor\|Honor>>
-For more information about [[Dalinar Kholin\|Dalinar Kholin's]] visions, see [[Dalinar's visions\|Dalinar's visions]].
->“*Sometimes, a hypocrite is nothing more than a man who is in the process of changing.*”
-\-Nohadon to Dalinar[5]
+## Historia
 
+### Vida
 
-Nohadon appeared in three of Dalinar Kholin's visions. The first vision was one of the regular ones, sent by the [[Stormfather\|Stormfather]] during a [[Highstorm\|highstorm]], and cast Dalinar in the role of [[Karm\|Karm]], an advisor to the king. In it, Nohadon shared his anxieties about ruling, and his frustration with other [[Surgebinder\|Surgebinders]]. The vision was important mainly thanks to the very last thing Dalinar said in it, which was a sentence [[Navani\|Navani]] recognized, allowing her to begin the translation of [[Dawnchant\|Dawnchant]]. Later, Dalinar brought [[Venli\|Venli]] into the same vision in an attempt to parlay with her.
-The second vision was far stranger, occurring without the Stormfather's input while Dalinar was asleep. In it, Dalinar spoke with older Nohadon, and walked through the city with him. Unlike the regular visions, here Nohadon was keenly aware who he was speaking to, and referenced things that had happened to Dalinar before. While this, as well as the vision's dramatic end, imply that this was a nightmare, Nohadon talked about things Dalinar didn't know at the time, such as the [[Realmatic Theory\|three Realms]] or the ancient conflict near Shin Kak Nish, suggesting that this might've been the real Nohadon, or some preserved memory of him.
-The third one happened just after Dalinar Ascended and became Honor's Vessel. After an initial confrontation between [[Odium\|Odium]] and Honor following the Ascension, Dalinar found himself inside a vision once again. On this occasion, Nohadon talked to Dalinar as if he were an old friend and commented on events that happened the last time they met, showing that he remembered the events of the last vision. Dalinar began to question Nohadon, trying to find a way to win against Odium, realizing how a direct confrontation would just rend the world asunder. While he was discussing with Nohadon about what victory looked like to him and what could be the best possible outcome, the power of the Shard of Honor that had become self-aware, joined in the conversation. The vision was important because it let Dalinar know that even the power of the Shards, same as people and [[Spren\|spren]], could learn and change, which helped him make the difficult choice that followed it.
+Nohadon fue el rey de uno de los [[Reinos Plateados]], [[Alezela]], en algún momento anterior al año 31 de la Sexta Época.[3][17][18] Se convirtió en [[Potenciación\|potenciador]] en su juventud y ascendió al trono muy joven, durante una [[Desolación]] que duró once años y en la que murieron nueve de cada diez de los súbditos. Esto, junto con un conflicto posterior con otro potenciador llamado [[Alakavish]], dejó a su reino en ruinas y acabó tan exhausto que consideró la opción de abdicar.[8] Intentó unir a otros potenciadores mediante la fuerza, pero fracasó. Se vio obligado a encontrar un camino diferente y más pacífico.[5]
 
-## Legacy
- 
-For Nohadon's famous book, see [[The Way of Kings (in-world)\|The Way of Kings (in-world)]].
-*[[The Way of Kings (in-world)\|The Way of Kings]]* is the oldest preserved text in [[Roshar\|Roshar's]] human history. Among others, [[Gavilar\|Gavilar]] and Dalinar Kholin were heavily impacted by it in their middle age, as it led them to rethink their life philosophy and, in Dalinar's case, led to him becoming a [[Bondsmith\|Bondsmith]]. Nohadon's influence, however, spreads far beyond [[Alethi\|Alethi]] royalty. He's one of the most influential writers in the history of Roshar, with his texts being read and analyzed by scholars to this very day. His name is immediately recognizable for people who study ancient history, logic and philosophy.
-It's highly possible that Nohadon had a hand in organizing the Surgebinders into the [[Knights Radiant\|Knights Radiant]], as the ancient Knights were said to have based their philosophies and ideals off *The Way of Kings*.
-He is one of the few people to ever be praised by the [[Stormfather\|Stormfather]], with the great spren considering him to have been "a good man."
+Con el paso de las décadas, Nohadon reconstruyó su reino hasta que se convirtió en un lugar animado y colorido. En algún momento acudió a la guerra por el acceso a las rutas comerciales de [[Makabak]], que lo llevó cerca de la frontera de [[Shin Kak Nish]]. Allí permaneció bastante tiempo, en la casa de una mujer que más adelante tuvo un destino trágico. Fue entonces cuando aprendió a hacer pan [[Shin\|shin]], un hábito que siguió disfrutando los últimos años de su vida.[5]
 
-## Trivia
-The idea that Nohadon was one of the [[Herald\|Heralds]] has been directly debunked.
-In [[The Way of Kings Prime\|The Way of Kings Prime]], Nohadon was known only by his alternative name of Bajerdan, with *The Way of Kings* being a far more revered book that served as a general rulebook for monarchs.
-Nohadon was based on , a figure from the Book of Mormon.
+Durante esa época, Nohadon formó una familia y se embarcó en su famoso viaje desde [[Abamabar]] hasta [[Urithiru]]. Caminó solo, sin guardias ni asistentes, y sin dinero, ya que se ganaba la vida cantando y trabajando.[10] El viaje le llevó mucho tiempo, el número más bajo que se contempla son sesenta días, y eso era cuando aún estaba en sus propias tierras, y cuando consiguió llegar a las puertas de Urithiru estaba irreconocible.[19][10]
 
+Durante su vejez, Nohadon permaneció en su capital, la ciudad hoy conocida como [[Kholinar]]. A menudo salía a pasear fuera de su palacio, haciendo compras y regateando sin guardias que lo acompañaran.[5]
 
-https://coppermind.net/wiki/Nohadon
+### En las visiones
+
+![[attachments/350px-Dalinar's_final_vision_by_Palomaloid.jpg|En una visión con <<Dalinar Kholin\|Dalinar Kholin>> y la personalidad naciente de la <<Esquirla\|Esquirla>> <<Honor\|Honor>>]] 
+
+>“*A veces, un hipócrita no es más que una persona en proceso de cambio. *”
+>\- Nohadon a Dalinar[5]
+
+Nohadon aparece en tres de las visiones de [[Dalinar Kholin]]. La primera vez fue en una de las visiones normales, de las enviadas por el [[Padre Tormenta]] durante una [[Alta tormenta\|alta tormenta]] y éste le asignó a Dalinar el papel de [[Karm]], un consejero del rey. En la visión, Nohadon compartió sus preocupaciones acerca de gobernar y la frustración que sentía con otros [[Potenciación\|potenciadores]]. La visión fue importante sobre todo por lo último que dijo Dalinar, una frase que [[Navani]] reconoció y que le permitió empezar a traducir el [[Canto del alba\|canto del alba]].[8] Más tarde, Dalinar llevó a [[Venli]] a la misma visión con el objetivo de hablar con ella.[20]
+
+La segunda visión en la que aparece fue mucho más extraña y tuvo lugar sin la intervención del Padre Tormenta cuando Dalinar estaba dormido. En ella, Dalinar habló con un Nohadon mucho más mayor y caminó por la ciudad con él. A diferencia de las visiones normales, aquí Nohadon era muy consciente de con quién estaba hablando y hacía referencia a cosas que le habían sucedido a Dalinar con anterioridad. Si bien esta circunstancia, junto al final dramático de la visión, implican que todo era una pesadilla, Nohadon habló de cosas que Dalinar no sabía en ese momento, como la referencia a los [[Teoría Realmática\|tres Reinos]] o el antiguo conflicto cerca de [[Shin Kak Nish]], lo que sugiere que podría tratarse del verdadero Nohadon o algún recuerdo que se hubiera conservado de él.[5]
+
+La tercera ocurrió justo después de que [[Dalinar]] Ascendiera y se convirtiera en el Recipiente de [[Honor]]. Tras un enfrentamiento inicial entre [[Odium]] y Honor después de la Ascensión, Dalinar se encontró de nuevo dentro de una visión. En esta ocasión, Nohadon habló con Dalinar como si se tratara de un viejo amigo y comentó los sucesos ocurridos la última vez que se vieron, demostrando que recordaba los acontecimientos de la última visión. Dalinar comenzó a interrogar a Nohadon, tratando de encontrar una forma de vencer a Odium, dándose cuenta de que un enfrentamiento directo acabaría por destrozar el mundo. Mientras discutía con Nohadon sobre qué le parecía la victoria y cuál podría ser el mejor resultado posible, el poder de la Esquirla Honor que se había vuelto autoconsciente, se unió a la conversación. La visión fue importante porque hizo saber a Dalinar que incluso el poder de las Esquirlas, al igual que las personas y los [[Spren\|spren]], podía aprender y cambiar, lo que le ayudó a tomar la difícil decisión que le vino después.[7]
+
+## Legado
+
+![[attachments/200px-Inspiration_by_botanicaxu.jpg|]] 
+
+[[El camino de los reyes (in-world)\|El camino de los reyes]] es el texto más antiguo que se conserva en la historia humana de [[Roshar]]. Entre otros, el texto impactó considerablemente a [[Gavilar]] y [[Dalinar Kholin]] en su madurez, ya que los llevó a replantearse su filosofía de vida y, en el caso de Dalinar, lo llevó a convertirse en un [[Orden de los Forjadores de Vínculos\|Forjador de Vínculos]].[10][21] Pero la influencia de Nohadon se extiende más allá de la realeza [[Alezkar\|alezi]]. Es uno de los escritores más influyentes de la historia de Roshar, y sus textos son leídos y analizados por los eruditos de la actualidad. Su nombre es inmediatamente reconocido por aquellos que estudian historia antigua, lógica y filosofía.[22][16][1]
+
+Es muy posible que Nohadon tuviera alguna participación en la organización de los [[Potenciación\|potenciadores]] en [[Caballeros Radiantes]], ya que se decía que los antiguos Caballeros habían basado sus filosofías y sus ideales en *El camino de los reyes*.[1]
+
+Es una de las pocas personas a las que el [[Padre Tormenta]] ha dedicado un elogio, ya que el gran spren considera que fue «un buen hombre».[19]
+
+## Curiosidades
+
+- La idea de que Nohadon fuera uno de los [[Heraldo\|Heraldos]] ha sido desmentida de forma directa.[14]
+
+- En [[El camino de los reyes Prime]], Nohadon era solo conocido por otro de sus nombres, Bajerdan, donde *El camino de los reyes* era un libro mucho más venerado y que servía como un libro de reglas general para los monarcas.
+
+- Nohadon está inspirado en el rey Benjamin, una figura de «El libro de Mormón».[23]

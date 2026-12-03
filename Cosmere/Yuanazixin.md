@@ -1,10 +1,9 @@
-|**Yuanazixin**|
+---
+url: "https://es.coppermind.net/wiki/Yuanazixin"
+---
+|**Yuanazixin **||
 |-|-|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-The **Imperial Yuanazixin** is a hat with sweeping sides worn by the [[Azish\|Azish]] [[Prime Aqasix\|Prime Aqasix]]. [[Yanagawn\|Yanagawn]] finds its weight to be a burden, but uses it to provide himself with some extra authority when necessary.
-
-
-
-https://coppermind.net/wiki/Yuanazixin
+El **Yuanazixin Imperial** es un sombrero de alas amplias usado por el [[Aqasix Supremo]] [[Azishiano\|azishiano]]. [[Yanagawn]] considera que su peso es una carga, pero lo utiliza para conferirse autoridad adicional cuando es necesario.[1]

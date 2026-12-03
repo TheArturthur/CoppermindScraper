@@ -1,15 +1,15 @@
-|**Korater**|
+---
+url: "https://es.coppermind.net/wiki/Korater"
+---
+|**Korater **||
 |-|-|
-|**Died**|Ishi 1172|
-|**Profession**|Soldier|
-|**Groups**|Amaram's army, [[Kaladin's squad\|Kaladin's squad]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Ishi 1172[1]|
+|**Oficio **|Soldado|
+|**Grupo **|Ejército de Amaram, [[Escuadrón de Kaladin]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Korater** is a soldier in [[Amaram\|Amaram's]] army on [[Roshar\|Roshar]].
-During a border skirmish in 1172, [[Kaladin\|Kaladin]] told Korater and [[Cyn\|Cyn]] to escort the wounded [[Cenn\|Cenn]] to a medic, but [[Helaran Davar\|Helaran Davar]] attacked the group with his [[Shardblade\|Shardblade]]. Korater then joined [[Kaladin's squad\|the squad]] in an ill-advised assault on Helaran; he was not one of the few survivors.
+**Korater** es un soldado del ejército de [[Amaram]], en [[Roshar]].[2]
 
-
-
-https://coppermind.net/wiki/Korater
+Durante una escaramuza fronteriza en 1172, [[Kaladin]] dijo a Korater y [[Cyn]] que escoltasen al herido [[Cenn]] hasta un médico,[2] pero [[Helaran Davar]][3] atacó al grupo con su [[Hoja esquirlada\|hoja esquirlada]]. Korater se unió entonces al [[Escuadrón de Kaladin\|escuadrón de Kaladin]] en un desacertado asalto a Helaran;[1] no fue uno de los pocos supervivientes.[4]

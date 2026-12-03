@@ -1,93 +1,97 @@
-
-
-|**Bronce**|
+---
+url: "https://es.coppermind.net/wiki/Bronce"
+aliases:
+  - "Buscador"
+---
+|**Bronce **||
 |-|-|
+|![[attachments/Bronze.svg]]|![[attachments/Bronze_(Feruchemy).svg]]|
 |||
-||
-|**[[Alomancia\|Alomancia]]**|
-|**Poder**|Detecta [[Investidura\|Investidura]] cinética|
-|**Tipo**|Interno, de empuje, mental|
-|**Brumoso**|Buscador|
-|**[[Feruquimia\|Feruquimia]]**|
-|**Poder**|Almacena desvelo|
-|**Tipo**|Cognitivo|
-|**Ferrin**|Centinela|
-|**[[Hemalurgia\|Hemalurgia]]**|
-|**Poder**|Roba poderes alománticos mentales|
-|**Tipo**|Mental|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**[[Alomancia]] **||
+|**Poder **|Detecta [[Investidura]] cinética|
+|**Tipo **|Interno, de empuje, mental|
+|**Brumoso **|Buscador|
+|**[[Feruquimia]] **||
+|**Poder **|Almacena desvelo|
+|**Tipo **|Cognitivo|
+|**Ferrin **|Centinela|
+|**[[Hemalurgia]] **||
+|**Poder **|Roba poderes alománticos mentales|
+|**Tipo **|Mental|
+|**Universe **|[[Cosmere]]|
+
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Islas de la Ascuaoscura]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
 El **bronce** es el metal de empuje mental interno. Un alomante que quema bronce es capaz de detectar la presencia de alomancia en las cercanías, sonando como golpes de tambor para los oídos del buscador. Los feruquimistas pueden usar el bronce para almacenar la capacidad de desvelarse y mantenerse de esa forma despiertos, cuando se usa como clavo hemalúrgico, el bronce roba los poderes alománticos mentales.
+
 El bronce es la aleación pareja del [[Cobre\|cobre]] en las Artes Metálicas.
 
-## Sumario
-
-1 Uso alomántico. [[#Uso alom.C3.A1ntico]] 
-
-1. [[#Savantismo]] 
-1. [[#Detecci.C3.B3n de investidura]] 
-
-
-2 Uso feruquímico. [[#Uso feruqu.C3.ADmico]] 
-
-2. [[#Composici.C3.B3n]] 
-
-
-3 Uso hemalúrgico. [[#Uso hemal.C3.BArgico]] 
-4 Uso en fabriales. [[#Uso en fabriales]] 
-5 Notes. [[#Notes]] 
-
-
 ## Uso alomántico
-Un [[Brumoso\|brumoso]] de bronce se conoce como **buscador**. Cuando un buscador quema bronce, puede detectar el uso cercano de alomancia o feruquimia, o cualquier forma de [[Investidura\|Investidura cinética]]. El buscador siente pulsos, como los golpes de un tambor, que emanan de la persona que quema un metal. Los metales se agrupan en rápido(externos) y lento(internos), empujando y tirando, y tienen un patrón característico propio (físico, mental, temporal y mejora). Así es como se sabe que el bronce es un metal de empuje, mientras que el cobre es de tirón .
-Es más fácil sentir a un alomante encendiendo su metal . Un buscador con habilidad puede detectar qué partes de las emociones de una persona está intentando influenciar un [[Aplacador\|aplacador]] o un [[Encendedor\|encendedor]] y quién es su objetivo.  También podría decir cuando alguien está avivando su metal o se está quedando sin ellos.
-Los pulsos detectados por un buscador están relacionados con el [[Ritmo\|tono]] de [[Conservaci%C3%B3n\|Conservación]]. Si un [[Cantor\|cantor]] se convirtiera en un buscador o un nacido de bruma, encontraría los pulsos de bronce familiares, aunque extraños.
-Es posible que un buscador suficientemente hábil detecte el uso de la feruquimia, aunque se trata de una habilidad que los usuarios raramente tienen acceso. La razón de esto se debe a que la feruquimia es mucho más interna que la alomancia, y por lo tanto los pulsos son más difíciles de detectar y leer, y requiere un ajuste especial para poder hacerlo.
+
+Un [[Brumoso\|brumoso]] de bronce se conoce como **buscador**. Cuando un buscador quema bronce, puede detectar el uso cercano de alomancia o cualquier forma de [[Investidura\|Investidura cinética]].[1][2] El buscador siente pulsos, como los golpes de un tambor, que emanan de la persona que quema un metal. Estos pulsos alománticos están relacionados con el [[Ritmo\|tono]] de [[Conservación]],[3] y le resultarían familiares, aunque extraños, a un [[Cantor\|cantor]] que quema bronce.[4]
+
+Con la práctica, un buscador puede distinguir los metales entre sí por la longitud del pulso (pulsos largos para metales internos, cortos para metales externos), si los latidos parecen «empujar» o «tirar» del buscador, y por un patrón distintivo de los pulsos característico de su cuadrante (Físico / Mental / Temporal / Mejora).[5] Así es como se sabe que el estaño es un metal de atracción, mientras que el peltre es de empuje.[5]
+
+Es más difícil distinguir las diferencias de longitud de los pulsos (internos frente a externos) que otros aspectos; Marsh dice que le llevó seis meses de práctica adquirir la habilidad.[5] Además, determinar el origen de los pulsos requiere cierta práctica, aunque [[Vin]] fue capaz de hacerlo instintivamente.[5]
+
+Un buscador con talento puede obtener información adicional a partir de cambios minúsculos en los pulsos alománticos, como:
+
+- A quién está apuntando un [[Aplacador\|aplacador]] o [[Encendedor\|encendedor]] y qué emociones pretenden influir.[6][5]
+
+- Si un alomante está quemando sus metales.[5]
+
+- Si un alomante se está quedando sin metales (aunque esto es muy difícil).[5]
+
+Por lo general, cuanto más fuerte y rápido se quema un metal, más fácil es detectarlo. Por ejemplo, los pulsos de los metales avivados son más perceptibles, y un buscador que normalmente no podría perforar [[Cobre\|nubes de cobre]] puede ser capaz de detectar un metal quemado que se ha mejorado con [[Duraluminio\|duraluminio]] o [[Nicrosil\|nicrosil]] a través de una.[7]
 
 ### Savantismo
-Si alguien pudiera quemar la cantidad de bronce necesaria para convertirse en un [[Sabio\|sabio]] con el metal, su alcance se expandirá  y podría perforar [[Cobre\|nubes de cobre]] dependiendo de su fuerza relativa.  Un sabio alomante también sería capaz de distinguir entre la alomancia regular y la [[Composici%C3%B3n\|composición]]. Debido a la tendencia de los buscadores de quemar constantemente el metal, muchos se han convertido en sabios alomantes sin saberlo.
 
-### Detección de investidura
-Teóricamente es posible que el bronce detecte cualquier [[Investidura\|investidura]] cinética, aunque tiene problemas para encontrar pozos de energía inactivos. El bronce puede detectar;
+Si alguien pudiera quemar la cantidad de bronce necesaria para convertirse en un [[Sabio\|sabio]] con el metal, su alcance se expandirá[8] y podría perforar nubes de cobre dependiendo de su fuerza relativa.[9] Un sabio alomante también sería capaz de distinguir entre la alomancia regular y la [[Composición\|composición]].[10] Debido a la tendencia de los buscadores de quemar constantemente el metal, muchos se han convertido en sabios alomantes sin saberlo.[8]
 
-Feruquimia 
-[[Potenciaci%C3%B3n\|Potenciación]], incluida la capacidad de diferenciar entre [[Potencia\|Potencias]] 
-El [[AonDor\|AonDor]] 
-[[Despertar\|Despertar]] 
-Los ritmos de [[Roshar\|Roshar]] 
-Espadas esquirladas cuando son invocadas 
+### Detección de otras Investiduras
+
+Es posible que un nuscador lo suficientemente hábil detecte el uso de la [[Feruquimia\|feruquimia]], aunque hacerlo es extremadamente difícil y requiere un ajuste particular.[11][12][2] Esto se debe a que la feruquimia es mucho más interna que la alomancia, que se basa en el poder externo de [[Conservación]].[13]
+
+De hecho, es teóricamente posible que la alomancia de bronce detecte cualquier [[Investidura\|Investidura cinética]],[14][15][2] si bien la Investidura estática es difícil de detectar.[16] Entre otras cosas, el bronce puede detectar:
+
+- [[Potenciación]], incluida la capacidad de diferenciar entre [[Potencia\|Potencias]][17]
+
+- [[Hoja esquirlada\|Espadas esquirladas]] cuando son invocadas[18]
+
+- [[Luz tormentosa]] utilizada por un potenciador[19]
+
+- Los [[Ritmo\|ritmos]] de [[Roshar]][20]
+
+- El [[AonDor]][21]
+
+- [[Despertar]][21]
+
+- [[Esquirla\|Esquirlas]] o [[Perpendicularidad\|perpendicularidades]][22][23]
+
+- El [[Gran Redoble]][24]
+
 ## Uso feruquímico
-Un [[Ferrin\|ferrin]] de bronce se conoce como *centinela*. El bronce se usa para almacenar desvelo. Lo que permite al centinela permanecer despierto durante períodos prolongados de tiempo o aumentar la conciencia. Un centinela que llena una mente de bronce se vuelve somnoliento, y podría dormir en un trance parecido al coma. Es el único tipo de mente metálica que un feruquimista puede almacenar mientras duerme. La cafeína se puede usar para genera desvelo extra pero se sentiría de forma diferente cuando lo decante. 
+
+Un [[Ferrin\|ferrin]] de bronce se conoce como *centinela*. El bronce se usa para almacenar desvelo. Lo que permite al centinela permanecer despierto durante períodos prolongados de tiempo o aumentar la conciencia. Un centinela que llena una mente de bronce se vuelve somnoliento, y podría dormir en un trance parecido al coma.[1][23] Es el único tipo de mente metálica que un feruquimista puede almacenar mientras duerme.[25] La cafeína se puede usar para genera desvelo extra pero se sentiría de forma diferente cuando lo decante. [26]
 
 ### Composición
-La [[Composici%C3%B3n\|composición]] con bronce permitiría un suministro casi infinito de una buena noche de sueño y, por lo tanto, nunca se necesitaría dormir. 
+
+La [[Composición\|composición]] con bronce permitiría un suministro casi infinito de una buena noche de sueño y, por lo tanto, nunca se necesitaría dormir. [27]
 
 ## Uso hemalúrgico
-Cuando se usa como un clavo hemalúrgico, el bronce roba poderes alománticos mentales ([[Cinc\|cinc]], [[Lat%C3%B3n\|latón]], [[Cobre\|cobre]] y bronce).
+
+Cuando se usa como un clavo hemalúrgico, el bronce roba poderes alománticos mentales ([[Cinc\|cinc]], [[Latón\|latón]], [[Cobre\|cobre]] y bronce).[28]
+
+### Puntos de anclaje
+
+- Cinc alomántico: Se puede robar el cinc alomántico colocando un clavo hemalúrgico de bronce entre dos costillas.[29]
+
+- Latón alomántico: Se puede robar el latón alomántico colocando un clavo hemalúrgico de bronce entre dos costillas.[29]
+
+- Cobre alomántico: Se puede robar el latón alomántico colocando un clavo hemalúrgico de bronce entre dos costillas,[29] o a través del corazón.[30]
+
+- Bronce alomántico: Se puede robar el latón alomántico colocando un clavo hemalúrgico de bronce entre dos costillas,[29] a través del lóbulo de la oreja izquierda,[31][32] o a través de la parte superior del brazo.[33]
 
 ## Uso en fabriales
-Un [[Fabrial\|fabrial]] con una jaula de bronce creará un fabrial de advertencia.
 
-## Notes
-
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[Artes met%C3%A1licas\|Artes metálicas]]**|
-|-|-|
-|**Artes**|[[Alomancia\|Alomancia]] · [[Feruquimia\|Feruquimia]] · [[Hemalurgia\|Hemalurgia]]|
-|**Conceptos**|[[Nacido del metal\|Nacido del metal]] · [[Romper\|Romper]] · [[Sabio\|Sabios]] · [[Mente de metal\|Mentes de metal]] · [[Nacidoble\|Nacidoble]] · [[Composici%C3%B3n\|Composición]] · [[Bendici%C3%B3n\|Bendiciones]]|
-|**Constructos**|[[Inquisidor de acero\|Inquisidores de Acero]] · [[Koloss\|Koloss]] · [[Kandra\|Kandra]] · [[Quimera hemal%C3%BArgica\|Quimera]]|
-|**Metales básicos**|[[Hierro\|Hierro]] · [[Acero\|Acero]] · [[Esta%C3%B1o\|Estaño]] · [[Peltre\|Peltre]] · [[Cinc\|Cinc]] · [[Lat%C3%B3n\|Latón]] · [[Cobre\|Cobre]] ·  · [[Cadmio\|Cadmio]] · [[Bendaleo\|Bendaleo]] · [[Oro\|Oro]] · [[Electro\|Electro]] · [[Cromo\|Cromo]] · [[Nicrosil\|Nicrosil]] · [[Aluminio\|Aluminio]] · [[Duraluminio\|Duraluminio]]|
-|**Metales divinos**|[[Atium\|Atium]] ([[Malatium\|Malatium]]) · [[Lerasium\|Lerasium]] · [[Ettmetal\|Ettmetal]] · [[Trellium\|Trellium]]|
-
-|**[[Nacidos de la bruma (saga)\|Nacidos de la bruma]] ([[Scadrial\|Scadrial]])**|
-|-|-|
-|**Libros [[/wiki/Nacidos de la bruma#Era 1]]**|[[El Imperio Final (libro)\| El Imperio Final]] · [[El Pozo de la Ascensi%C3%B3n (libro)\| El Pozo de la Ascensión]] · [[El H%C3%A9roe de las Eras\|El Héroe de las Eras]] |
-|**Libros [[/wiki/Nacidos de la bruma#Era 2]]**|[[Aleaci%C3%B3n de ley\|Aleación de ley]] · [[Sombras de identidad\|Sombras de identidad]] · [[Brazales de Duelo (libro)\| Brazales de Duelo]] · [[El metal perdido\|El metal perdido]]  |
-|**[[Esquirla\|Esquirlas]]**|[[Conservaci%C3%B3n\|Conservación]] · [[Ruina\|Ruina]] · [[Armon%C3%ADa\|Armonía]]|
-|**Historia**|[[Scadrial cl%C3%A1sico\|Scadrial clásico]] · [[El Imperio Final (in-world)\| El Imperio Final]] · [[Catacendro\|Catacendro]] · [[Elendel\|Elendel]] · [[Scadriano del sur\|Scadriano del sur]]|
-|**Magia**|[[Artes met%C3%A1licas\|Artes metálicas]] ([[Alomancia\|Alomancia]], [[Feruquimia\|Feruquimia]], [[Hemalurgia\|Hemalurgia]]) · [[Nacido del metal\|Nacido del metal]] · [[/wiki/Alomancia#Nacido de la bruma]] · [[Brumoso\|Brumoso]] · [[Sabio\|Sabio]] · [[Ferrin\|Ferrin]] · [[Nacidoble\|Nacidoble]] · [[Composici%C3%B3n\|Composición]] · [[Atium\|Atium]] · [[Lerasium\|Lerasium]] · [[Armonium\|Armonium]] · [[Trellium\|Trellium]]|
-|**Multimedia**|[[Mistborn Adventure Game\|Mistborn Adventure Game‎‎]] · Mistborn: Birthright · [[Pel%C3%ADcula de Nacidos de la bruma\|Película de Nacidos de la bruma]] · Mistborn: House War|
-
-
-
-https://es.coppermind.net/wiki/Bronce
+Un [[Fabrial\|fabrial]] con una jaula de bronce creará un fabrial de advertencia.[34]

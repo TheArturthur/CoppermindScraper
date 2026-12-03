@@ -1,16 +1,15 @@
-|**Inis Julien**|
+---
+url: "https://es.coppermind.net/wiki/Inis_Julien"
+---
+|**Inis Julien **||
 |-|-|
-|**Profession**|Senator|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Oficio **|Senador|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Inis Julien** is a senator from [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]].
+**Inis Julien** es un senador de [[Elendel]] en [[Scadrial]].[1]
 
-## History
-In 342 [[Catacendre\|PC]], Julien was part of a delegation from Elendel that was invited to [[Bilming\|Bilming]] to view the unveiling of new warships known as "[[Pewternaut\|Pewternauts]]". The ships were personally developed by the mayor of Bilming, Lord [[Bastien Severington\|Bastien Severington]]. Julien was subsequently quoted on the front page of *[[The New Ascendancy\|The New Ascendancy]]* mocking the ships, which he believed to be superfluous. Julien's comments may have contributed to the resentment of Elendel that Severington later displayed during a speech at [[Kelesina Shores's party\|Kelesina Shores's party]].
+## Historia
 
-
-
-https://coppermind.net/wiki/Inis_Julien
+En el año 342 [[Catacendro\|PC]], Julien formaba parte de la delegación de Elendel que fue invitada a [[Bilming]] para presenciar la inauguración de los nuevos buques de guerra conocidos como "[[Peltrenauta\|Peltrenautas]]". Estas embarcaciones habían sido desarrolladas personalmente por el alcalde de Bilming, lord [[Bastien Severington]]. Julien fue citado posteriormente en la portada de *[[El Nuevo Ascendiente]]* burlándose de los barcos, que él creía que eran innecesarios.[1] Los comentarios de Julien pudieron haber contribuido al resentimiento por Elendel que Severington mostró más tarde en el discurso que dio en la [[Fiesta de Kelesina Shores\|fiesta de Kelesina Shores]].[2]

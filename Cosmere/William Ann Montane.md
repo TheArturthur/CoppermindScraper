@@ -1,25 +1,30 @@
-|**William Ann Montane**|
+---
+url: "https://es.coppermind.net/wiki/William_Ann_Montane"
+aliases:
+  - "William Ann"
+---
+|**William Ann Montane **||
 |-|-|
-||
-|**Family**|
-|**Parents**|[[Silence Montane\|Silence Montane]], [[William Montane\|William Montane]]|
-|**Siblings**|[[Sebruki\|Sebruki]]|
-|**Ancestors**|[[Silence's grandmother\|Silence's grandmother]], [[Silence's grandfather\|Silence's grandfather]]|
-|**Residence**|[[Forests of Hell\|The Forests of Hell]]|
-|**Homeworld**|[[Threnody\|Threnody]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows for Silence in the Forests of Hell\|Shadows for Silence in the Forests of Hell]]*|
+|![[attachments/200px-Silence_Shuravf.jpg]]||
+|**Familia **||
+|**Padres **|[[Silencio Montane]], [[William Montane]]|
+|**Hermanos **|[[Sebruki]]|
+|**Ancestros **|[[Abuela de Silencio]], [[Abuelo de Silencio\|abuelo de Silencio]]|
+|**Residencia **|[[Bosques del infierno\|Los bosques del infierno]]|
+|**Mundo natal **|[[Treno]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras por Silencio en los bosques del infierno]]*|
 
-**William Ann Montane** is the fourteen year-old daughter of [[Silence Montane\|Silence Montane]], who lives with and helps her mother in the running of a [[Silence's waystop\|waystop]] in the [[Forests of Hell\|Forests of Hell]].
+**William Ann Montane** es la hija de catorce años de [[Silencio Montane]], con quien convive y a quien ayuda en la gestión de una [[Posada de Silencio\|posada]] en los [[Bosques del infierno\|bosques del infierno]].[1]
 
-  In the <<Forests of Hell\|Forests>> with her mother
-## Appearance & Personality
-William Ann takes after her father in appearance, and is already taller than her mother by fourteen. She often complains of awkwardness or being too tall, but Silence thinks that these attributes imply that William Ann will be beautiful.
+![[attachments/250px-Forests_of_Hell_by_Marie_Seeberger.jpg|En los <<Bosques del infierno\|bosques>> con su madre]] 
 
-## History
-On the night [[Silence Montane\|Silence]] spotted [[Chesterton Divide\|Chesterton Divide]] in her waystop, William Ann prepared a half dose of [[Fenweed\|fenweed]] for the men, and convinced her mother to let her come along to track them down. She helped her mother to kill Chesterton and his men for their bounty, and to recover the body from [[Red Young\|Red Young]], who later cut them off at the [[Old Bridge\|Old Bridge]] and took her hostage. She was pushed through a [[Shade\|shade]] by Red after he drew her blood.
-Silence rushed her to the waystop and saved William Ann's life--stopping her from being turned into a Shade--by pouring a mixture of powdered [[Silver\|silver]] and water down her throat and on her face. However, her left side was blackened in the process, leaving her hand and some of her toes in need of amputation.
+## Apariencia y personalidad
 
+William Ann se parece a su padre en su aspecto, y a los catorce años ya es más alta que su madre. A menudo se queja de torpeza o de ser demasiado alta, pero Silencio piensa que estos atributos implican que William Ann será hermosa.[1]
 
+## Historia
 
-https://coppermind.net/wiki/William_Ann_Montane
+La noche en que [[Silencio Montane\|Silencio]] avistó a [[Chesterton Divide]] en su posada, William Ann preparó media dosis de [[Pantanoja\|pantanoja]] para los hombres y convenció a su madre para que la dejara acompañarla a localizarlos. Ayudó a su madre a matar a Chesterton y a sus hombres por su recompensa, y a recuperar el cadáver de manos de [[Joven Rojo]], que más tarde les cortó el paso en el [[Puente Viejo]] y la tomó como rehén. Rojo la empujó a través de una [[Umbra\|umbra]] después de extraerle sangre.[1]
+
+Silencio se apresuró a llevarla a la posada y salvó la vida de William Ann -evitando que se convirtiera en una umbra- vertiéndole una mezcla de [[Plata\|plata]] en polvo y agua por la garganta y la cara. Sin embargo, su lado izquierdo quedó ennegrecido en el proceso, lo que le obligó a amputarse la mano y algunos dedos de los pies.[1]

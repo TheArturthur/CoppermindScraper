@@ -1,12 +1,12 @@
-|**BasMardin**|
+---
+url: "https://es.coppermind.net/wiki/BasMardin"
+---
+|**BasMardin **||
 |-|-|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**BasMardin** is a city on [[Scadrial\|Scadrial]] where [[House Hasting\|House Hasting]] was settled.
-House Hasting fled there after the death of the [[Lord Ruler\|Lord Ruler]], but the house's heir, [[Telden Hasting\|Telden Hasting]], didn't stay in BasMardin because he feared for his safety because of [[Koloss\|koloss]] activities in that area and hence moved to [[Fadrex City\|Fadrex City]].
+**BasMardin** es una ciudad de [[Scadrial]] donde la [[Casa Hasting\|casa Hasting]] se asentó.
 
-
-
-https://coppermind.net/wiki/BasMardin
+La casa Hasting huyó allí tras la muerte del [[Lord Legislador\|lord Legislador]], pero el heredero de la casa, [[Telden Hasting]], no se quedó en BasMardin porque temía por su seguridad debido a las actividades de los [[Koloss\|koloss]] en la zona, sino lo que se mudó a [[Ciudad Fadrex]].[1]

@@ -1,12 +1,12 @@
-|**Tlmko**|
+---
+url: "https://es.coppermind.net/wiki/Tlmko"
+---
+|**Tlmko **||
 |-|-|
-|**Type**|Garment|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Prenda|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-A **tlmko** is a form of [[Thaylen\|Thaylen]] outfit.
-[[Adolin\|Adolin]] notices a spren in [[Celebrant\|Celebrant]] wearing an almost complete assemblage of a tlmko, though missing boots.
+Un **tlmko** es un atuendo [[Thayleño\|thayleño]].
 
-
-
-https://coppermind.net/wiki/Tlmko
+[[Adolin]] se fija en un spren en [[Celebrant]] que lleva un conjunto casi completo de tlmko, aunque le faltan las botas.[1]

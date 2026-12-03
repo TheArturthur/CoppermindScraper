@@ -1,20 +1,21 @@
-|**Sullik**|
+---
+url: "https://es.coppermind.net/wiki/Sullik"
+---
+|**Sullik **||
 |-|-|
-|**Profession**|Bartender|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Tabernero|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“*I’ve seen your type, with that haunted look. You’ll get yourself drunk, then pick a fight. I don’t care what it is you want to forget; go find some other place to do it.*”
-\-Sullik to Veil when he cuts off her alcohol[1]
+>“*Me conozco vuestra forma de ser, con esa mirada perdida. Te emborracharás y buscarás bronca. Me da igual lo que quieras olvidar; búscate otro sitio para hacerlo. *”
+>\- Sullik a Velo cuando le prohíbe seguir bebiendo alcohol[1]
 
+**Sullik** es el propietario y tabernero de la taberna [[Callejón de Todos]] en [[El Apartado\|el Apartado]] de [[Urithiru]].[1] Es un hombre gordo que podría o no ser [[Ojos claros\|ojos claros]] y viste una [[Takama\|takama]]. Ha contratado a unos cuantos matones ojos claros de bajo rango, incluyendo a [[Betha]] y [[Ur (personaje)\|Ur]], para que protejan su local.[1]
 
-**Sullik** is the owner and bartender of the bar [[All's Alley\|All's Alley]] in the [[Urithiru\|Urithiru]] [[Breakaway\|breakaway]]. He is a larger man, who may or may not be [[Lighteyes\|lighteyes]] and who wears a [[Takama\|takama]].  He has hired a number of lower class lighteyed thugs, including [[Betha\|Betha]] and [[Ur (character)\|Ur]], to provide protection for his bar.
-He is aware of the [[Rem\|murders]] that occurred near the bar and is wary of authority figures looking into the incident out of fear that they would shut down the bar.
-He keeps [[Horneater white\|Horneater white]] at the bar as a joke. He does not know what the liquor is made from, however, knows that it works well as paint stripper. He knows when to cut patrons off and has little tolerance for people who are likely to cause trouble in his bar.
-When [[Shallan\|Shallan]] questioned him about the murders that occurred, he refused to tell her details and instead pointed her in the direction of his hired thugs.
+Sabe de los [[Rem\|asesinatos]] ocurridos cerca de la taberna the bar y se muestra receloso con las figuras de autoridad que investigan el incidente por miedo a que le cierren el bar.[1]
 
+Tiene un [[Blanco comecuernos\|blanco comecuernos]] en la taberna a modo de broma.[1] No sabe cómo está fermentada la bebida, aunque sí que funciona bien para quitar la pintura.[1] Sabe cuándo dejar de servir alcohol a sus clientes y tiene poca tolerancia a quienes es más probable que causen problemas en su local.[1]
 
-
-https://coppermind.net/wiki/Sullik
+Cuando [[Shallan]] le interrogó acerca de los asesinados, Sullik se negó a darle detalles; en su lugar, la guio hacia los matones que tenía contratados.[1]

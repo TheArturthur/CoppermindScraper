@@ -1,13 +1,12 @@
-|**Seland**|
+---
+url: "https://es.coppermind.net/wiki/Seland"
+---
+|**Seland **||
 |-|-|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Residencia **|[[Kholinar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Seland** is a woman who lives in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. During the [[Siege of Kholinar\|Siege of Kholinar]], she was one of the impoverished people that [[Shallan Davar\|Shallan Davar]] (as Veil) attempted to supply with food. She and [[Ma\|Ma]] had been squatting in a decrepit building with [[Grund\|Grund]] before they suddenly moved away, possibly due to a fear of the [[Grips\|Grips]].
-
-
-
-https://coppermind.net/wiki/Seland
+**Seland** es una mujer que vive en [[Alezkar]], [[Roshar]]. Durante el [[Asedio a Kholinar]], fue una de las personas necesitadas a las que [[Shallan Davar]] (como Velo) intentó suministrar alimentos.[1] Ella y [[Ma]] habían estado ocupando un edificio en ruinas con [[Grund]] antes de que se trasladasen repentinamente,[2][1] posiblemente por miedo a los [[Agarrones]].

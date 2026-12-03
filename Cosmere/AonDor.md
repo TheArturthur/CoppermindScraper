@@ -1,105 +1,115 @@
-|**AonDor**|
+---
+url: "https://es.coppermind.net/wiki/AonDor"
+---
+|**AonDor **||
 |-|-|
-||
-|**Related to**|[[Devotion\|Devotion]], [[Dominion\|Dominion]]|
-|**Prerequisites**|The [[Shaod\|Shaod]]|
-|**Type**|End-Positive|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/Aon_Aon.svg]]||
+|**Relacionado con **|[[Devoción]], [[Dominio]][1][2]|
+|**Prerrequisitos **|La [[Shaod]]|
+|**Tipo **|Fin-positivo|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[The Lost Metal\|The Lost Metal]]* and *[[Tress of the Emerald Sea\|Tress of the Emerald Sea]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Islas de la Ascuaoscura]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-**AonDor** is a manifestation of [[Investiture\|Investiture]] located on the [[/wiki/Cosmere#Planets]] [[Sel\|Sel]] that is used by the [[Elantrian\|Elantrians]]. It involves the use of variously shaped [[Aon\|Aons]], which draw energy from the [[Dor\|Dor]] and must be fine-tuned to the landscape.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]* y *[[Trenza del mar Esmeralda]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Contents
+El **AonDor** es una de las manifestaciones de [[Investidura]] que se localizan en el [[Cosmere\|planeta]] [[Sel]] y es utilizada por los [[Elantrino\|Elantrinos]].[3] Este sistema implica el uso de los [[Aon\|aones]], variados en su forma, los cuales extraen la energía del [[Dor]] y que son una representación esquemática del paisaje.
 
-1 Prerequisites. [[#Prerequisites]] 
-2 Drawing Aons. [[#Drawing Aons]] 
-3 Aon Modifiers. [[#Aon Modifiers]] 
+## Prerrequisitos
 
-3. [[#Types of Modifiers]] 
+Solo un [[Elantrino]] posee la capacidad para extraer poder del [[Dor]] utilizando los [[Aon\|aones]].[4] Esto significa que para poder utilizar el AonDor, la persona debe ser inicialmente de ascendencia [[Aónico\|aónica]].[5] A continuación, dicha persona debe ser escogida por la [[Shaod]]. Su piel brillará, su cabello se volverá blanco, y adquirirá la habilidad para dibujar Aones que canalicen el Dor.[3]
 
+También es posible formar esta Conexión siendo invitado a ciertos grupos (seguramente grupos Elantrinos, como los [[Ire]]), aunque la mecánica exacta de esto aún no se conoce.[6] Alguien puede utilizar un [[Falsificación\|sello de almas]] para covnertirse en Elantrino.[7]
 
-4 Aon Equations. [[#Aon Equations]] 
+## Dibujando aones
 
-4. [[#Curses]] 
+A la hora de dibujar un Aon funcional, el Elantrino que lo dibuja debe de tener la intención de querer hacerlo, o por el contrario las líneas relucientes que se utilizan para trazar el Aon no aparecerán.[4] Los Elantrinos pueden usar sus dedos para dibujar los Aones, pudiendo dar a las líneas diferentes anchuras con cada dedo. Se pueden utilizar otros objetos para trazar los Aones, tales como una pluma o un palo.[8] Además, los Elantrinos pueden crear los Aones a partir de otros materiales, como el alambre, la piedra o la [[Luces\|luz]].[9] De este modo pueden crear amuletos, y objetos parecidos, que proporcionen un efecto mágico propiamente dicho.[10] Parece que una tecnología similar a esta, de origen aónico, se ha abierto camino en la Era Espacial del Cosmere.[11] Si no se termina de dibujar un Aon por completo, al poco tiempo desaparecerá sin producir efecto alguno.[12]
 
+Cada Aon posee un efecto único que está determinado por su forma. El Aon «Aon» es el punto de partida para el resto de los Aones.[13] Según parece, la energía solo puede canalizarse al [[Reino Físico]] en un pulso concreto, con ciertas longitudes y frecuencias asociadas, por lo que la forma de un Aon solo permite que escape una frecuencia concreta, que producirá un efecto específico.[14] Si la forma de un Aon se traza de modo erróneo, lo más probable es que no suceda nada, el Aon resplandecerá una vez y se desvanecerá.[12] Un aon dibujado incorrectamente con la omisión de una o varias líneas básicas comenzará su proceso para funcionar pero se detendrá a la mitad del mismo debido a la falta de energía procedente del Dor.[13] En algunas ocasiones cuando el objetivo del Aon es una persona o un grupo de gente, puede provocar que este o estos adquieran el aspecto de un Elantrino que ha sufrido el Reod.[15] El tamaño del Aon puede afectar a su poder.[16] Los Aones se pueden combinar entre sí.[17] También a los Aones se les puede otorgar más control o fuerza cuando la amplitud de las líneas se corresponde de manera más precisa con las correspondientes localizaciones dentro de [[Arelon]].[8]
 
-5 Relationship To Arelon. [[#Relationship To Arelon]] 
-6 History. [[#History]] 
+Solo un Elantrino puede destruir un Aon y si no es destruido, el Aon continuará funcionando incluso aunque se raye o se borre.[18] Es posible negar los efectos otorgados por la magia [[Dakhor]] utilizando el AonDor.[19]
 
-6. [[#The First Elantrians]] 
-6. [[#The Reod]] 
-6. [[#Restoration of Elantris]] 
-6. [[#The Sorceress of Lumar]] 
+## Modificadores al Aon
 
+Aunque los Aones son sin lugar a dudas poderosos, a la hora de especificar ciertas características (como cuánto durará una columna de fuego creada con el Aon Ehe o a dónde te llevará el Aon Tia) es necesario añadir nuevas líneas en torno al Aon central para modificar sus efectos.[10][13]
 
-7 Known Elantrians. [[#Known Elantrians]] 
-8 Notes. [[#Notes]] 
+### Tipos de modificadores
 
+- Los enlaces entre Aones. Cuando se vinculan subsecciones de Aones listados entre sí y poder así controlar en qué momento se producirá el efecto de cada Aon.[13][20]
 
-## Prerequisites
-Only an [[Elantrian\|Elantrian]] can use the [[Aon\|Aons]] to draw power from the [[Dor\|Dor]]. This means that to use AonDor, a person must originally be of [[Aonic\|Aonic]] descent. The person must then be chosen by the [[Shaod\|Shaod]]. Their skin will glow, their hair will turn white, and they gain the ability to draw Aons that channel the Dor.
-It is also possible to form this Connection by being invited into specific groups (presumably Elantrian groups, such as the [[Ire\|Ire]]), though the exact mechanics of this are not yet known. Someone can also [[Forgery\|stamp]] themselves to become an Elantrian.
+- Los que sirven para activar diferentes cadenas de Aones.[21]
 
-## Drawing Aons
-In order to draw a functional Aon, the Elantrian drawing it must intend to do so, or else the glowing lines used to draw the Aon won’t appear. Elantrians can use their fingers to draw Aons, with each finger giving the lines different widths. Other objects like a quill or stick can also be used to draw Aons. Aons can also be crafted out of other materials by Elantrians, like stone, wire, or [[Light\|Light]]. In this way they can make amulets and the like, that have an actual magical effect. It seems like some technology similar to this, Aonic in origin, has made its way into the Space Age of the cosmere. Leaving an Aon alone for a short time without completing it will cause it to disappear with no effects.
-Each Aon has a unique effect, which is determined by its shape. The Aon "Aon" is the starting point for every other Aon. It appears that the energy can only get to the [[Physical Realm\|Physical Realm]] in certain pulse lengths and frequencies, so an Aon’s shape only allows for a certain frequency to escape, which has a specific effect. If an Aon is the wrong shape, it may do nothing, and the Aon will flash once and fade away. An Aon drawn incorrectly with an omission of basic lines would begin the process of the Aon, but stop in the middle of the process due to not having enough energy from the Dor. Sometimes if it is targeted at a person or group of people, it could cause them to appear like a Reod Elantrian. The size of an Aon can affect its power. Aons can also be combined together. Aons can be given more control or strength when the width of the lines match the proper locations that correspond with [[Arelon\|Arelon]].
-Aons can only be destroyed by an Elantrian. Unless destroyed by an Elantrian an Aon will continue to function even if it is scuffed or erased. It is possible for AonDor to negate effects granted by [[Dakhor\|Dakhor]].
+- Los que sirven para modificar los niveles de poderes en los efectos de un Aon.[8]
 
-## Aon Modifiers
-While Aons are undoubtedly powerful, in order to specify certain traits, like how long a column of fire from an Aon Ehe will last, or where an Aon Tia will take you, additional lines must be drawn around the central Aon to modify its effects.
+- Los que sirven para modificar el alcance de los Aones.[22]
 
-### Types of Modifiers
-Linking Aons - used to link subsections of Aon lists together, it controls the timing of when other Aons take effect.
-Setting off different chains of Aons.
-Modifying power levels of Aon effects.
-Modifying the range of Aons.
-## Aon Equations
-  <<Hoid\|Hoid>> and <<Riina\|Riina>> drawing Aon Equations
-In extremely advanced uses of AonDor, multiple Aons can be used in conjunction to modify each other in Aon equations. These are used to channel the Dor in the most specific ways allowed by AonDor. With it, Elantrians could fabricate any object out of nothing, although the sheer skill and practice required makes Elantrians who can do this extremely rare. In addition to its regular effect, it appears that each Aon has a secondary effect that can be used in the Aon equations. Almost any effect in the cosmere can be replicated with the right equation, though AonDor struggles to fully imitate the effects of persistent bonds or [[Anti-Investiture\|Anti-Investiture]].
+## Ecuaciones de aones
 
-### Curses
-It is possible through complex Aon Equations to lay complex curses upon people with specific effects and conditions, even to the point of transforming someone into a completely different species. They can also completely change one's personality, limit their intelligence, and forbid one from being able to speak of their curse or how to break it.
-The only known way to break a curse is to fulfill the conditions of the curse. These curses are difficult to break in any other way, even by the one who created it. Though it is possible to do so through unknown methods or editing the parameters of the conditions.
-Cursed individuals have a ring of Aons surrounding them, which describes and makes up their curse. These appear to be difficult or impossible to see by those without access to AonDor.
+![[attachments/329px-BattleOfWits.jpg|<<Hoid\|Hoid>> y <<Riina\|Riina>> dibujando ecuaciones de aones.]] 
+En niveles de uso extremadamente avanzado del AonDor, múltiples Aones se puede usar en conjunción para modificarse entre sí en lo que se denominan ecuaciones de Aones.[23] Estas se utilizan para canalizar el Dor de las maneras más específicas que permite el AonDor. Gracias a esto, los Elantrinos pueden fabricar cualquier objeto de la nada, aunque esto requiere de pura habilidad y práctica, y los Elantrinos capaces de hacer esto son extremadamente raros.[23] Además de su efecto principal, parece que cada Aon cuenta con un efecto secundario que puede utilizarse en las ecuaciones de Aones. Casi cualquier efecto en el Cosmere puede ser replicado con la ecuación correcta.[24]
 
-## Relationship To Arelon
-AonDor has a specific tie to the land of Arelon. The base Aon Aon is shaped like the land of Arelon, with its lines and dot representing the coast, Atad Mountains, and Lake Alonoe. Every Aon reflects some trait of the land, such as the Dii, the Aon for wood, contain circles where the forests of Arelon fall. This is a very fluid relationship; as the land changes so do the Aons. When an earthquake created a chasm in the south of Arelon, a new line was required in every Aon to make it functional. AonDor's power will diminish the further an Elantrian travels from the city of [[Elantris (city)\|Elantris]].
-It is possible to create another city similar to Elantris in other locations on Sel. The [[Ire\|Ire]] created a base similar to it in the [[Cognitive Realm\|Cognitive Realm]] of [[Scadrial\|Scadrial]], though in order for this to work, Investiture from Sel needs to be piped to it. There are, however, other ways to achieve the same effect.
-AonDor will not normally work on planets other than [[Sel\|Sel]], but it is possible to hack the magic system and get it to work on other planets. A Full [[Feruchemist\|Feruchemist]] could use [[/wiki/Nicrosil#Feruchemical Use]] to create an [[Unsealed metalminds\|unsealed]] [[/wiki/Duralumin#Feruchemical Use]] [[/wiki/Southern Scadrian#Technology]] that allows an Elantrian to store their [[Connection\|Connection]] to Elantris for magic to work at full potential far from Elantris.
+### Maldiciones
 
-## History
-### The First Elantrians
-King [[Raoshem\|Rhashm]] led his people from other lands to Arelon, discovering the city of Elantris completely abandoned. Despite superstition about Elantris being haunted, Rhashm made it his capital. After a few decades, Princess [[Elashe\|Elashe]], one of his descendants, was the first Aonic person to be taken by the Shaod to become an Elantrian.
+A través de complejas ecuaciones de Aones, es posible lanzar complejas maldiciones sobre las personas con efectos y condiciones específicos, hasta el punto de transformar a alguien en una especie completamente diferente. También pueden cambiar completamente la personalidad de una persona,[25] limitar su inteligencia,[26] y prohibir que uno pueda hablar de su maldición o de cómo romperla.[26][27]
 
-### The Reod
-For centuries, AonDor functioned fine, Elantrians ruling Arelon from Elantris. However, when the earthquake caused the Chasm, the Elantrians became the target of the now malformed Rao that made up Elantris and the Outer Cities. This caused them to become cursed and foul looking, as well as robbing them of their access to the magic system. They didn’t know where the new line was, so they couldn’t use the magic. Most were slaughtered mercilessly by the terrified citizenry.
+La única forma conocida de romper una maldición es cumplir las condiciones de la misma.[6] Estas maldiciones son difíciles de romper de cualquier otra forma, incluso por quien la creó. Aunque es posible hacerlo a través de métodos desconocidos o editando los parámetros de las condiciones.[28][6]
 
-### Restoration of Elantris
-[[Raoden\|Raoden]] managed to discover what was wrong with the AonDor during his imprisonment in the city, and he repaired the Rao and restored the city to its former glory. He, an Elantrian, took his place as king of Arelon, ruling from the city of Elantris.
+Los individuos malditos tienen un anillo de Aones a su alrededor, que describe y compone su maldición.[6] Estos parecen ser difíciles o imposibles de ver por aquellos que no tienen acceso al AonDor.
 
-### The Sorceress of Lumar
-At some point in the future, [[Riina\|Riina]] settled on [[Lumar\|Lumar]] and became feared as the Sorceress. One source of her infamy as her various curses, which she laid upon people using complex AonDor arrays.
+## Relación con Arelon
 
-## Known Elantrians
-For more information, see :Category: Elantrians.
+El AonDor tiene una conexión especial con la tierra de Arelon.[5] El primer Aon, el Aon Aon, posee una forma similar esquemática a la de la tierra de Arelon, siendo sus líneas y el punto que contiene representativos de la costa, las montañas Atad y el lago Alonoe.[12] Cada uno de los Aones reflejan alguna de las características de la tierra, como [[Aon\|Dii]], el Aon para la «madera», el cual contiene círculos que representan el lugar donde estarían los bosques de Arelon.[8] Esta relación con Arelon es muy fluida, pues si la tierra cambia así lo harán también los Aones. Cuando un terremoto creó un abismo en el sur de Arelon, provocó que en todos los Aones se requiriese una nueva línea para mantener su funcionalidad.[8] A medida que un Elantrino se desplaza lejos de la ciudad de [[Elantris (ciudad)\|Elantris]], el poder de los Aones se ve reducido de manera proporcional; a mayor distancia, mayor es la reducción.[10][29]
 
-[[Raoden\|Raoden]]
-[[Galladon\|Galladon]]
-[[Karata\|Karata]]
-[[Adien\|Adien]]
-[[Alonoe\|Alonoe]]
-[[Riino\|Riino]]
-[[Riina\|Riina]]
-[[Matisse\|Matisse]]
-[[Elrao\|Elrao]]
-[[Hoid\|Hoid]]
-[[Dashe\|Dashe]]
-[[Loren\|Loren]]
-[[Shaor\|Shaor]]
-[[Taan\|Taan]]
+Sería posible crear otra ciudad similar a Elantris en otras localizaciones de Sel.[30] Los [[Ire]] crearon una base similar a ella en el [[Reino Cognitivo]] de [[Scadrial]], aunque para que esto les funcione deben debe canalizar Investidura desde Sel a través de tuberías.[31] Existen, no obstante, otros modos para conseguir el mismo efecto.[32]
 
+Debido a las particularidades del Dor, el AonDor no funcionará fuera de [[Sel]] en otros planetas de manera general,[33][34] sin embargo, es posible hackear el sistema de magia y hacer que funcione en otros mundos.[6][35][7] Por ejemplo, un [[Feruquimia\|feruquimista]] completo podría utilizar [[Nicrosil\|nicrosil]] para crear un [[Scadriano del sur\|medallón]] [[Duraluminio\|mente de duraluminio]] [[Feruquimia\|liberado]] que permitiese a un Elantrino almacenar su [[Conexión]] con Elantris para así conseguir que su magia funcione a pleno potencial lejos de Elantris.[36]
 
+## Historia
 
-https://coppermind.net/wiki/AonDor
+### Los primeros Elantrinos
+
+Hace mucho tiempo, el rey [[Raoshem\|Rhashm]] condujo a su pueblo desde otra tierra hasta Arelon, descubriendo la ciudad de Elantris completamente abandonada. Pese a la superstición que rodeaba Elantris que decía que estaba encantada, Rhashm hizo de ella su capital. Tras unas pocas décadas, la princesa [[Elashe]], una de sus descendientes, fue la primera persona aónica en ser tomada por la Shaod y convertirse así en Elantrina.[37]
+
+### El Reod
+
+Durante siglos, el AonDor funcionó sin problemas, con los Elantrinos gobernando Arelon desde Elantris.[38] Sin embargo, cuando un terremoto provocó la aparación del Abismo, los Elantrinos se convirtieron en el objetivo del ahora imperfecto Aon Rao, el cual formaba parte de Elantris y las ciudades exteriores. Esto provocó que a partir de entonces estuveran malditos y su apariencia se tornase repugnante, además de privarles de su acceso al sistema de magia.[8] Al no saber dónde debía estar la nueva línea que representase el Abismo no podían usar la magia. La mayoría de los Elantrinos fueron asesinados sin clemencia por ciudadanos aterrorizados.[39]
+
+### La restauración de Elantris
+
+[[Raoden]] se las arregló para descubrir que funcionaba mal con el AonDor mientras estuvo encerrado en la ciudad, reparando entonces el Aon Rao y restaurando así la ciudad a su antigua gloria.[40] Él, como Elantrino, tomo así su lugar como rey de Arelon, gobernando desde la ciudad de Elantris.[21]
+
+### La hechicera de Lumar
+
+En algún momento del futuro, [[Riina]] se asentó en [[Lumar]] y llegó a ser temida bajo el nombre de la hechicera. Una de las fuentes de su infamia fueron sus diversas maldiciones, que lanzaba a la gente usando complejas series de AonDor.[25][6][41]
+
+## Elantrinos conocidos
+
+- [[Raoden]]
+
+- [[Galladon]]
+
+- [[Karata]]
+
+- [[Adien]]
+
+- [[Alonoe]]
+
+- [[Riino]]
+
+- [[Riina]]
+
+- [[Matisse]]
+
+- [[Elrao]]
+
+- [[Hoid]]
+
+- [[Dashe]]
+
+- [[Loren]]
+
+- [[Shaor]]
+
+- [[Taan]]

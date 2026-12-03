@@ -1,21 +1,25 @@
-|**Mitchell and Young**|
+---
+url: "https://es.coppermind.net/wiki/Mitchell_and_Young"
+---
+|**Mitchell and Young **||
 |-|-|
-|**Services**|Law Firm|
-|**City**|New York|
-|**World of Origin**|[[Earth (Dark One)\|Earth (Dark One)]]|
+|**Servicios **|Law Firm|
+|**Ciudad **|New York|
+|**Mundo de origen **|[[Tierra (Dark One)]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Dark One Book 1\|Dark One Book 1]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Dark One Libro 1]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Mitchell and Young** is a law firm based in New York City. Notably, [[Lin Yang-Tanasin\|Lin Yang-Tanasin]] works here and represents [[Malmahan\|Mr. Caligo]] before they disappear to [[Mirandus\|Mirandus]]. The partners of the firm push Lin for a plea deal in Mr. Caligo's case, not wanting a fight with the governor due to the public reception around the case.
+**Mitchell and Young** is a law firm based in New York City.[1] Notably, [[Lin Yang-Tanasin]] works here and represents [[Malmahan\|Mr. Caligo]] before they disappear to [[Mirandus]].[2][3][4] The partners of the firm push Lin for a plea deal in Mr. Caligo's case, not wanting a fight with the governor due to the public reception around the case.[1]
 
 ## Partners
-[[Illarion\|Geoffrey Mitchell]]
+
+- [[Illarion\|Geoffrey Mitchell]]
+
 ## Employees
-Lin Yang-Tanasin
-[[Rebecca\|Rebecca]]
-[[Marcy\|Marcy]]
 
+- Lin Yang-Tanasin
 
+- [[Rebecca]]
 
-
-https://coppermind.net/wiki/Mitchell_and_Young
+- [[Marcy]]

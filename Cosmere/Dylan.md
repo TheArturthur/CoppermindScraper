@@ -1,11 +1,11 @@
-|**Dylan**|
+---
+url: "https://es.coppermind.net/wiki/Dylan"
+---
+|**Dylan **||
 |-|-|
-|**Groups**|[[Aspect\|Aspect]]|
-|**Homeworld**|[[Earth (Legion)\|Earth (Legion)]]|
+|**Grupos **|[[Aspecto\|Aspectos]]|
+|**Mundo natal **|[[Tierra (Legión)]]|
 
-**Dylan** is one of [[Stephen Leeds\|Stephen Leeds']] [[Aspect\|aspects]].
-While working in the [[White Room\|White Room]], Stephen notes that they pace while they work.
+**Dylan** is one of [[Stephen Leeds]]' aspects.[1]
 
-
-
-https://coppermind.net/wiki/Dylan
+While working in the White Room, Stephen notes that they pace while they work.

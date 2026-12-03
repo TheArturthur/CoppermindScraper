@@ -1,17 +1,16 @@
-|**Modicarm**|
+---
+url: "https://es.coppermind.net/wiki/Modicarm"
+---
+|**Modicarm **||
 |-|-|
-|**Profession**|Professor|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Oficio **|Profesor|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*Obvious visual tells must be assiduously avoided by a practitioner of the law, lest he inadvertently give criminals an insight into his emotional state.*”
-\-Professor Modicarm[1]
+>“*Las pistas visuales obvias deben ser evitadas por el agente de la ley, no vaya a ofrecer de manera inadvertida una pista sobre su estado emocional*”
+>\- Profesor Modicarm[1]
 
-Professor **Modicarm** is an instructor at the university in [[Elendel\|Elendel]].
-Professor Modicarm likely taught on the subject of criminal behavioristics or legal justice. Lady [[Marasi Colms\|Marasi Colms]] was one of his students at the university, and often thought over quotes from him and her other professors when she was nervous.
+El profesor **Modicarm** es un docente en la universidad en [[Elendel]].[1]
 
-
-
-https://coppermind.net/wiki/Modicarm
+Es probable que el profesor Modicarm haya enseñado sobre el tema de la conducta criminal o la justicia legal.[1] Lady [[Marasi Colms]] fue una de sus estudiantes en la universidad, y a menudo reflexionaba sobre sus citas y de otros profesores cuando estaba nerviosa.

@@ -1,13 +1,11 @@
-|**Vormel**|
+---
+url: "https://es.coppermind.net/wiki/Vormel"
+---
+|**Vormel **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Nuluba\|Nuluba]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Cytonic\|Cytonic]]*|
+|**Familia **||
+|**Cónyuge **|[[Nuluba]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
 
-**Vormel** is [[Nuluba\|Nuluba's]] mate. He doesn't get to see Nuluba before she is thrown into the [[Nowhere\|nowhere]] as punishment for asking too many questions. Nuluba doesn't know what the [[Superiority\|Superiority]] told him.
-
-
-
-https://coppermind.net/wiki/Vormel
+**Vormel** es el compañero de [[Nuluba]]. No llega a ver a Nuluba antes de que la arrojen a la [[Ninguna-parte\|ninguna-parte]] como castigo por hacer demasiadas preguntas. Nuluba no sabe lo que la [[Supremacía]] le dijo.[1]

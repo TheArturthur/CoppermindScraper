@@ -1,14 +1,14 @@
-|**Goshel**|
+---
+url: "https://es.coppermind.net/wiki/Goshel"
+---
+|**Goshel **||
 |-|-|
-|**Died**|c. 1172|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|c. 1172|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Goshel** was a slave on [[Roshar\|Roshar]] that died in a revolt led by [[Kaladin\|Kaladin]].
-Kaladin led Goshel and the other slaves in a revolt against their masters one night. Goshel and all the other slaves except Kaladin were slaughtered. This final defeat led Kaladin to finally give up on trying to escape slavery. Even months later, Kaladin thought of Goshel often, and believed that he had failed him.
-[[Kaladin\|Kaladin]] remembers him, [[Malop\|Malop]], [[Jaks\|Jaks]], [[Beld\|Beld]], [[Pedin\|Pedin]], [[Rod (Roshar)\|Rod]], [[Mart\|Mart]], [[Nalma\|Nalma]], [[Dallet\|Dallet]] and the squad, and [[Tien\|Tien]] whilst trying to say the fourth Ideal of the [[Windrunners\|Windrunners]].
+**Goshel** era un esclavo en [[Roshar]] que murió en una revuelta liderada por [[Kaladin]].[1]
 
+Kaladin lideró a Goshel y a los otros esclavos en una revuelta contra sus amos una noche.[1] Goshel y todos los demás esclavos excepto Kaladin fueron masacrados. Esta derrota llevó a Kaladin a finalmente renunciar a intentar escapar de la esclavitud. Incluso meses después, Kaladin pensaba en Goshel a menudo,[2][3] y creyó que le había fallado.[1][4]
 
-
-https://coppermind.net/wiki/Goshel
+[[Kaladin]] lo recuerda a él, [[Malop]], [[Jaks]], [[Beld]], [[Pedin]], [[Rod (Roshar)\|Rod]], [[Mart]], [[Nalma]], [[Dallet]] y al pelotón, y a [[Tien]] mientras intenta decir el Cuarto Ideal de los [[Orden de los Corredores del Viento\|Corredores del Viento]].[5]

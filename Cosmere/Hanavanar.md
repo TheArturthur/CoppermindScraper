@@ -1,29 +1,33 @@
-|**Hanavanar**|
+---
+url: "https://es.coppermind.net/wiki/Hanavanar"
+---
+|**Hanavanar **||
 |-|-|
-|**Died**|Tanatesev 1173|
-|**Abilities**|[[Shardbearer\|Shardbearer]]|
-|**Titles**|King of [[Jah Keved\|Jah Keved]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Tanatesev 1173[1][2]|
+|**Capacidades **|[[Portador de esquirlada]]|
+|**Títulos **|Rey de [[Jah Keved]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*"What are you?"*
-\-"Death."
+>“*"¿Qué eres?"  *
+>\- "La muerte."
 
+**Hanavanar** es el rey de [[Jah Keved]].[3] Fue asesinado por [[Szeth]] el Tanatesev 1173[1][2] bajo las órdenes[4] del rey [[Taravangian]] de [[Kharbranth]] con intención de causar inestabilidad política.[5]
 
-**Hanavanar** is the king of [[Jah Keved\|Jah Keved]]. He is assassinated by [[Szeth\|Szeth]] on Tanatesev 1173 on the orders of King [[Taravangian\|Taravangian]] of [[Kharbranth\|Kharbranth]] in order to cause political instability.
-Hanavanar is on good enough terms with the rulers of [[Alethkar\|Alethkar]] that [[Balat\|Balat]] believes that discovery of [[Shallan\|Shallan's]] theft of [[Jasnah\|Jasnah's]] [[Soulcaster\|Soulcaster]] would cause Hanavanar to turn [[House Davar\|House Davar]] over to the Alethi for execution. However, he and most other Vedens hold a personal grudge against [[Dalinar Kholin\|Dalinar Kholin]].
+Hanavanar está en tan buenos términos con los gobernantes de [[Alezkar]] que [[Balat]] cree que, si se descubriera que [[Shallan]] fue la responsable del robo del [[Moldeador de almas\|moldeador de almas]] de [[Jasnah]], el rey entregaría a la [[Casa Davar]] a los alezi para que estos los ejecutaran.[3] No obstante, tanto él como la mayoría de veden guardan rencor a [[Dalinar Kholin]].[6]
 
-## Appearance and Personality
-Hanavanar has a square brown beard and a prominent nose. A thick man, he has a wide waist and shoulders.
-Hanavanar is a rather clever man, smart enough to realize that he could be a potential target for Szeth and wily enough to keep his [[Shardblade\|Shardblade]] a secret. However, he severely underestimates Szeth's abilities to the point of arrogance, even after hearing of his other kills. Hanavanar also seems not to value the lives of his subjects and peers above his own; he sets a trap for an assassin known for committing massacres during a dinner party. He is also somewhat paranoid.
+## Apariencia y personalidad
 
-## History
-King Hanavanar spent years of his reign setting his highprinces against each other. He bonded a [[Shardblade\|Shardblade]] secretly at some point, and although he never admitted to it, some rumors of his Blade leaked out. When his highprinces began dying at [[Szeth\|Szeth's]] hands, he realized he might be the assassin's next target and devised a trap for him at one of his feasts.
-On Tanatesev 1173, during the feast, Hanavanar hid two [[Shardbearer\|Shardbearers]] under his table, counting on them plus his own Blade to be enough to defeat Szeth. He also outfitted dozens of his soldiers with [[Half-shard\|half-shards]], but Szeth forewent his [[Honorblade\|Honorblade]] for a while and used the martial art of [[Kammar\|kammar]] to incapacitate the soldiers in various ways. Hanavanar dodged a table knife that was [[Lashing\|Lashed]] towards him, then stood his ground behind his Shardbearers. He finally ran from Szeth after his Shardbearers fell, but Szeth pursued him, beat down his [[Half-shard\|half-shard]] shield, and killed him.
-Following King Hanavanar's death, the [[Lighteyes\|lighteyes]] of [[Jah Keved\|Jah Keved]] began fighting a succession war until [[Valam\|Valam]] took the throne. His death also inadvertently contributed to the formation of the [[Coalition of monarchs\|coalition of monarchs]] with [[Taravangian\|Taravangian]], who was willing to work with [[Dalinar\|Dalinar]], as Jah Keved's king.
+Hanavanar tiene la barba marrón cuadrada y una nariz prominente. De complexión gruesa, tiene una cintura y unos hombros amplios.[1]
 
+Hanavanar es un hombre bastante inteligente, lo suficiente como para darse cuenta de que podría potencialmente ser un objetivo de Szeth, y astuto al mantener en secreto su [[Hoja esquirlada\|hoja esquirlada]]. Aun así, subestimó gravemente las habilidades de Szeth por exceso de arrogancia a pesar de saber de sus otros asesinatos. Hanavanar tampoco parece valorar las vidas de sus súbditos e iguales; tanto es así que tiende una trampa durante un banquete a un asesino conocido precisamente por sus masacres.[1] También es algo paranoico.[6]
 
+## Historia
 
-https://coppermind.net/wiki/Hanavanar
+El rey Hanavanar pasó varios años de su reinado poniendo a sus altos príncipes en contra unos de otros.[6] Se vinculó a una [[Hoja esquirlada\|hoja esquirlada]] en secreto en algún momento y, aunque nunca admitió tenerla, sí corrieron rumores de dicha hoja. Cuando sus altos príncipes empezaron a morir a manos de [[Szeth]], Hanavanar se percató de que bien podría ser el siguiente y planeó una trampa para el asesino durante uno de sus banquetes.[1]
+
+El Tanatesev 1173,[2] durante el festín, Hanavanar escondió a dos [[Portador de esquirlada\|portadores de esquirlada]] completos bajo su mesa, contando con que tanto ellos como su propia hoja bastarían para derrotar a Szeth. Además, equipó a docenas de sus soldados con [[Semiesquirla\|semiesquirlas]], pero Szeth prescindió de su [[Hoja de Honor\|hoja de Honor]] durante un rato y empleó las artes marciales de [[Kammar\|kammar]] para incapacitar de diversas maneras a sus adversarios. Hanavanar esquivó un cuchillo que fue [[Enlace\|enlazado]] hacia él y luego mantuvo su posición tras sus portadores de esquirlada. Finalmente huyó de Szeth tras la caída de sus portadores, pero el asesino lo persiguió, quebró su escudo [[Semiesquirla\|semiesquirlado]] y lo mató.[1]
+
+Tras la muerte del rey Hanavanar, los [[Ojos claros\|ojos claros]] de [[Jah Keved]] comenzaron una guerra de sucesión hasta que [[Valam]] se hizo con el trono.[7][8] Su muerte contribuyó accidentalmente, además, a la formación de la [[Coalición de monarcas\|coalición de monarcas]] con [[Taravangian]], que estaba dispuesto, como rey de Jah Keved, a colaborar con [[Dalinar]].[6]

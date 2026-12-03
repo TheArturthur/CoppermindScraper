@@ -1,92 +1,88 @@
-|**Marat**|
+---
+url: "https://es.coppermind.net/wiki/Marat"
+aliases:
+  - "Marati"
+---
+|**Marat **||
 |-|-|
-||
-|**Occupied by**|[[Singer\|Singers]]|
-|**Region**|[[Makabak\|Makabak]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Marat_locator.png]]||
+|**Ocupado por **|[[Cantor\|Cantores]]|
+|**Región **|[[Makabak]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*Szeth knew that Marat was rich in culture, full of people as proud as you’d find in any nation—but of almost no value on the political scale.*”
-\-Szeth thinking about Marat[1]
+>“*Szeth sabía que Marat tenía una cultura rica y un pueblo más orgulloso que pudiera encontrarse en cualquier nación, pero un valor casi nulo en el terreno político. *”
+>\- Szeth pensando sobre Marat[1]
 
+**Marat** es un pequeño reino en el sur de [[Roshar]].[2] Forma parte de la región de [[Makabak]].[3]
 
-**Marat** is a small kingdom in southern [[Roshar\|Roshar]]. It is part of the [[Makabak\|Makabak]] region.
+## Geografía y ecología
 
-## Contents
+Marat limita al sur con las [[Profundidades Meridionales]], al oeste con [[Tukar]], al noroeste con [[Emul]] y al este con [[Gran Hexi]]. La parte más septentrional de Marat incluye la parte más meridional de la cadena montañosa del centro del continente. Un río separa la frontera entre Marat y Tukar.[2] En Marat crece un grano parecido al trigo que se introduce en las cavidades. Criaturas parecidas a discos con garras se comen el grano y dejan excrementos con semillas al este. Las semillas se convierten en pólipos y vuelven al oeste para convertirse en grano.[1]
 
-1 Geography and Ecology. [[#Geography and Ecology]] 
-2 History. [[#History]] 
+A pesar de su escasa población,[4] Marat cuenta con algunos asentamientos notables. A lo largo de las Profundidades Meridionales se encuentra la ciudad de [[Rossen Dar]] y las ciudades de [[Jabom]] y [[Ja Dran]]. Cerca de la frontera de Tukar, se encuentra la ciudad de [[Khrisji]], y cerca de Hexi está la ciudad de [[Mikhan]].[5]
 
-2. [[#Silver Kingdoms Period]] 
-2. [[#Age of Solitude]] 
-2. [[#True Desolation]] 
+El sur de Marat tiene una población notablemente baja, incluso en comparación con el resto de la zona.[4]
 
+Tiene una superficie de unos  524 000 km2.[6]
 
-3 Politics. [[#Politics]] 
+## Historia
 
-3. [[#International Relationships]] 
+### Período de los Reinos Plateados
 
-3. [[#Alethkar]] 
-3. [[#Tukar]] 
+Durante el período de los Reinos Plateados de Roshar, el territorio que llegaría a conocerse como Marat formaba parte de [[Makabakam]].
 
+Con el tiempo, Makabakam se derrumbó y, en un momento desconocido, Marat se formó dentro de su antiguo territorio.
 
+### Era de la Soledad
 
+Durante la Era de la Soledad, Marat se hizo famosa por sus muebles, alfombras y bazares. Debido a ello, se convirtió en un centro de comercio lucrativo y solía exportar sus productos a naciones de todo Roshar, incluida Alezkar.[7][8][9]{[10]
 
-4 Culture. [[#Culture]] 
+[[Szeth]] visitó el país durante su exilio.[1]
 
-4. [[#People]] 
-4. [[#Economy]] 
+### Verdadera Desolación
 
+Durante la [[Verdadera Desolación]], uno de los primeros movimientos de los [[Fusionado\|Fusionados]] fue reunir una gran fuerza de [[Cantores\|cantores]] en el sur de Marat.[4] Durante su conquista, los cantores obligaron a los supervivientes a trabajar en los muelles, pero les permitieron quemar a sus muertos.[1] Los Fusionados amasaron una gran flota naval de más de cien barcos en los puertos y calas de Marat, preparándose para lanzar un ataque contra [[Ciudad Thaylen]].[11][12] La semana anterior al asalto, [[Venli]] vivía en una cueva y contaba la historia de los [[Oyentes\|oyentess]] a los cantores para prepararlos para la lucha.[9] La flota partió hacia Ciudad Thaylen durante la inesperada [[Tormenta eterna\|tormenta eterna]] y regresó tras la derrota de Odium.[13]
 
-5 Settlements. [[#Settlements]] 
-6 Notes. [[#Notes]] 
+[[Nale]] llevó allí a [[Szeth]] y a los demás [[Rompedores del Cielo]] para contarles la verdad de la [[Primera Desolación]].[1]
 
+## Política
 
-## Geography and Ecology
-Marat borders the [[Southern Depths\|Southern Depths]] to the south, [[Tukar\|Tukar]] to the west, [[Emul\|Emul]] to the northwest, and [[Greater Hexi\|Greater Hexi]] to the east. The northernmost part of Marat includes the southernmost part of mountain range in the center of the continent. A river separates the border between Marat and Tukar. A grain similar to wheat that pulls down into burrows grows in Marat. Disc-like creatures with claws eat the grain then leave droppings with seeds to the east. The seeds grow into polyps, then blow back west to grow into grain.
-Despite its low population, Marat has a few notable settlements. Along the Southern Depths is the city of [[Rossen Dar\|Rossen Dar]] and the towns of [[Jabom\|Jabom]] and [[Ja Dran\|Ja Dran]]. Near Tukar's border, there is the town of [[Khrishji\|Khrishji]], and close to Hexi there is the town of [[Mikhan\|Mikhan]].
-Southern Marat has a notably low population, even compared to the rest of the area.
-It has an area of around 524,000km.
+Marat es una nación tribal. Cada ciudad del país está dirigida por un líder denominado hermano mayor, análogo a los [[Alto príncipe\|altos príncipes]] de las naciones orientales. La única contribución de Marat en la política mundial es su papel como punto de paso entre los reinos [[Vorin\|vorin]] y [[Makabaki]].[1] Marat tiene poca población en comparación con otros países, especialmente en su parte meridional..[4] Algunas personas en el este, entre ellos [[Taravangian]], consideran bárbaros a los marati.[14]
 
-## History
-### Silver Kingdoms Period
-During the Silver Kingdoms period of Roshar, the territory that would come to be known as Marat was part of [[Makabakam\|Makabakam]].
-Eventually, Makabakam collapsed and, at an unknown point, Marat formed within its former territory.  
+### Relaciones internacionales
 
-### Age of Solitude
-Over the Age of Solitude, Marat became famous for its furniture, rugs, and bazaars. Due to this, they became a center of lucrative trade and commonly exported their products to nations across Roshar, including Alethkar.
-[[Szeth\|Szeth]] visited the country during his exile.
+#### Alezkar
 
-### True Desolation
-During the [[True Desolation\|True Desolation]], one of the first moves of the [[Fused\|Fused]] was to gather a large force of [[Singer\|singers]] in southern Marat. During their conquest, the singers pressed any survivors into labor at docks but allowed them to burn their dead. The Fused amassed a large naval fleet of over a hundred ships in the Marat ports and coves in preparation to launch an attack at [[Thaylen City\|Thaylen City]]. In the week before the assault, [[Venli\|Venli]] lived in a cave and told the story of the [[Listener\|listeners]] to the singers to prepare them to fight. The fleet left for Thaylen City during the surprise [[Everstorm\|Everstorm]] and returned after Odium's defeat.
-[[Nale\|Nale]] brought [[Szeth\|Szeth]] and the other [[Skybreakers\|Skybreakers]] there to tell them the truth of the [[First Desolation\|First Desolation]].
-
-## Politics
-Marat is a tribal nation. Each city in the country is run by a leader referred to as elder brother, analogous to the [[Highprince\|highprinces]] of eastern nations. Marat's only contribution in global politics is its role as a waystop between [[Vorin\|Vorin]] and [[Makabaki\|Makabaki]] kingdoms. Marat has a low population compared to other countries, especially in its southern reaches. Some people in the east, including [[Taravangian\|Taravangian]], consider the Marati people to be barbarians.
-
-### International Relationships
-#### Alethkar
-The Marati people have a stable trade relationship with Alethkar, exporting furniture and rugs.
+El pueblo marati mantiene una relación comercial estable con Alezkar, a la que exporta muebles y alfombras.[8][9][10]
 
 #### Tukar
-They appear to have a tense relationship with Tukar, with [[Szeth\|Szeth]] speculating that the Tukari might abandon their war on [[Emul\|Emul]] to attack Marat. The nature of this relationship, beyond the tension within it, is currently unknown.
 
-## Culture
-### People
-West of Marat, women's hands are not covered for modesty. Their clothes have colours similar to Azish patterns. The cloth is thicker and coarser then Azish clothing. Their outfits are also more enveloping then Azish clothing and have braided tassels that hang low from the waist. This style is common in southeastern Makabak.
-The Marati are described as a rather proud people, like you would find in any other nation across Roshar. Marati people are typically brown-skinned with black hair, much like the nearby Tukari. They have many customs, some of which are tribe- specific, while others are universal.
+Parece que mantienen una relación tensa con Tukar, y [[Szeth]] especula con la posibilidad de que los tukari abandonen su guerra contra [[Emul]] para atacar Marat.[1] Actualmente se desconoce la naturaleza de esta relación, más allá de la tensión que existe en ella.
 
-### Economy
-Marat has grand bazaars that attract merchants looking for lucrative trade. Some of Marat's exports are fine textiles fine furniture and rugs. [[Highprince\|Highprince]] [[Dalinar Kholin\|Dalinar Kholin]] used some to decorate his barracks. [[Queen Fen\|Queen Fen]] gave [[Shallan\|Shallan]] a fine Marati rug as a wedding gift. [[Mraize\|Mraize]] owns rugs from Marat. Families pass down auspicious patterns that become more intricate with each generation. If a family includes rugmakers or carpenters, they integrate their ancestral pattern into each piece they make.
+## Cultura
 
-## Settlements
-[[Rossen Dar\|Rossen Dar]]
-[[Khrishji\|Khrishji]]
-[[Jabom\|Jabom]]
-[[Mikhan\|Mikhan]]
-[[Ja Dran\|Ja Dran]]
+### Población
 
+Al oeste de Marat, las mujeres no se cubren las manos por pudor.[15] Sus ropas tienen colores similares a los de los azishianos aunque la tela es más gruesa y basta que la de estos. Sus atuendos son más envolventes que los de los azishianos y llevan flecos trenzados que cuelgan de la cintura. Este estilo es común en el sureste de Makabak.[16]
 
-https://coppermind.net/wiki/Marat
+Los marati se describen como un pueblo bastante orgulloso, como el que encontrarías en cualquier otra nación de Roshar.[1] La población suele tener la piel morena y el pelo negro, como los cercanos tukari.[4][16] Tienen muchas costumbres, algunas específicas de cada tribu, mientras que otras son universales.[17]
+
+### Economía
+
+Marat cuenta con grandes bazares que atraen a mercaderes en busca de un comercio lucrativo.[7] Algunas de las exportaciones de Marat son muebles y telas de alta calidad y alfombras.[17][8][9][10] El [[Alto príncipe\|alto príncipe]] [[Dalinar Kholin]] usó algunos para decorar sus barracones.[8] La [[Reina Fen]] le dio a [[Shallan]] una magnífica alfombra marati como regalo de bodas.[10] [[Mraize]] owns rugs from Marat.[9] Las familias transmiten diseños de buen augurio que se vuelven más complejos con cada generación. Si una familia incluye fabricantes de alfombras o carpinteros, integran sus patrones ancestrales en cada pieza que crean.[17]
+
+## Asentamientos
+
+- [[Rossen Dar]]
+
+- [[Khrisji]]
+
+- [[Jabom]]
+
+- [[Mikhan]]
+
+- [[Ja Dran]]

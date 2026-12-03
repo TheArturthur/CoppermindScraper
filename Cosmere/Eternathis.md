@@ -1,15 +1,14 @@
-
-
-|**Eternathis**|
+---
+url: "https://es.coppermind.net/wiki/Eternathis"
+---
+|**Eternathis **||
 |-|-|
-|**Type**|History|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Historia|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-***Eternathis*** is a written history of eastern [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]]. The author is unknown.
-*Eternathis* is a philosophical book that discusses the history of Roshar since the fall of the [[Hierocracy\|Hierocracy]]. It focuses solely on the interactions between the five [[Vorin\|Vorin]] kingdoms ([[Kharbranth\|Kharbranth]], [[Natanatan\|Natanatan]], [[Alethkar\|Alethkar]], [[Jah Keved\|Jah Keved]], and [[Thaylenah\|Thaylenah]]), and is therefore an exhaustive treatment of its subject.
-In 1173, Brightness [[Shallan Davar\|Shallan Davar]] bought a copy of *Eternathis* in four blue-gray volumes from the merchant [[Artmyrn\|Artmyrn]] in [[Kharbranth\|Kharbranth]] so that she could study history. Princess [[Jasnah Kholin\|Jasnah Kholin]] was pleased by her choice.
+***Eternathis*** es una historia escrita del este de [[Roshar]] durante la [[Era de la Soledad]].[1] Es de autor desconocido.
 
+*Eternathis* es un libro filosófico que discute la historia de Roshar desde la caída de la [[Hierocracia]].[1] Se centra únicamente en las interacciones entre los cinco reinos [[Vorin]]: ([[Kharbranth]], [[Natanatan]], [[Alezkar]], [[Jah Keved]], y [[Thaylenah]]), y, por lo tanto, trata de forma exhaustiva sobre el tema.[1]
 
-
-https://coppermind.net/wiki/Eternathis
+En 1173, la brillante [[Shallan Davar]] compró una copia de *Eternathis* en cuatro volúmenes azul grisesaceo del comerciante [[Artmyrn]] en [[Kharbranth]] para que pudiese estudiar historia. La princesa [[Jasnah Kholin]] estaba contenta por su elección.[1]

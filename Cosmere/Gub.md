@@ -1,14 +1,13 @@
-|**Gub**|
+---
+url: "https://es.coppermind.net/wiki/Gub"
+---
+|**Gub **||
 |-|-|
-|**Profession**|Potter|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|Alfarero|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Gub** is a journeyman potter in [[Urithiru\|Urithiru]] on [[Roshar\|Roshar]].
-He works alongside [[Alalan\|Alalan]] in Master [[Liganor\|Liganor's]] pottery store. Liganor once handled all the glaze work, but now Gub does it in his place.
+**Gub** es un alfarero jornalero en [[Urithiru]], en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Gub
+Trabaja junto a [[Alalan]] en la alfarería del maestro [[Liganor]]. Antes, Liganor se encargaba de todo el trabajo de vidriado, pero ahora Gub lo hace en su lugar.[1]

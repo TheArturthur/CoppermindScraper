@@ -1,38 +1,38 @@
-|**Mellis**|
+---
+url: "https://es.coppermind.net/wiki/Mellis"
+---
+|**Mellis **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Ais\|Ais]]|
-|**Children**|[[Melloni\|Melloni]]|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Nationality**|[[Lossandin\|Lossandin]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Familia **||
+|**Cónyuge **|[[Ais]]|
+|**Hijos **|[[Melloni]]|
+|**Residencia **|[[Kezare]]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Nacionalidad **|[[De Lossand\|de Lossand]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-**Mellis** is a [[Dayside\|Daysider]] who lives in [[Kezare\|Kezare]], the capital of [[Lossand\|Lossand]] on [[Taldain\|Taldain]]. He is the husband of Senior [[Trackt\|Trackt]] [[Ais\|Ais]] and the father of [[Melloni\|Melloni]].
+**Mellis** es un [[Diurnense\|diurnense]] que vive en [[Kezare]], la capital de [[Lossand]] en [[Taldain]].[1] Es el marido de la [[Trackt\|trackt]] superior [[Ais]] y padre de [[Melloni]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Mellis tiene el pelo castaño y la piel morena. Es de estatura media y complexión atlética. Parece apoyar a Ais en su trabajo como [[Trackt\|trackt]], pero le pone nervioso el peligro que supone para su familia.[2][1] Mellis es lossandino, a diferencia de su esposa Ais, que es [[Kerzta\|kerztiana]].[3]
 
+## Historia
 
-## Appearance and Personality
-Mellis has brown hair and tan skin. He is of average height, with an athletic build. He seems to support Ais in her work as a [[Trackt\|trackt]], but is nervous about the danger it creates for their family. Mellis is Lossandin, unlike his wife Ais,  who is [[Kerztian\|Kerztian]].
+Mellis vivía en Lossand con Ais y Melloni. Debido a los largos e irregulares horarios de Ais, él se ocupaba de la casa, realizando tareas como cocinar y cuidar de Melloni.[2][1]
 
-## History
-Mellis lived in Lossand with Ais and Melloni. Due to Ais's long and irregular hours, he would take care of the household, performing tasks such as cooking meals and caring for Melloni.
-After Ais apprehended [[Lokmlen\|Lokmlen]], she returned home and was greeted by Mellis and Melloni. After Melloni went to bed, Ais told Mellis that [[Jedan\|Jedan]] had been killed during the pursuit. Mellis was empathetic, but he also showed Ais a note threatening her family that was left at their home. Ais believed the note to be an idle threat from [[Sharezan\|Sharezan]], but Mellis was worried.
-Ais became increasingly conflicted about her assignment as a bodyguard for [[Kenton\|Kenton]] and found herself in highly dangerous situations. At the same time, she came to believe that Sharezan was more powerful than she first thought, and she became worried about her family's safety. She told Mellis to take Melloni to an undisclosed location south of [[Kezare\|Kezare]] to seek sanctuary until Sharezan was caught. Mellis was hesitant since that meant the family might not be together for months. Ais was insistent, but Mellis stayed anyway.
-Ais checked in with Mellis on her way to meet with [[Raagent\|Raagent]].
-Sharezan went to Ais's house to try to kill Mellis and Melloni as revenge on Ais but [[Kenton\|Kenton]], who happened to have been there, saved their lives by using his [[Sand mastery\|sand]] to throw Sharezan through a wall. Mellis expressed regret for not leaving the city, as Ais had suggested.
-When Ais told Mellis that she was going on a trip to the [[A'kar\|A'kar]] for spiritual guidance, he insisted on going with her even though Lossandins were not welcome in [[Ker Kedasha\|Ker Kedasha]].
+Tras detener a [[Lokmlen]], Ais volvió a casa y fue recibida por Mellis y Melloni. Cuando la niña se fue a dormir, Ais le contó a Mellis que [[Jedan]] había muerto durante la persecución.[2] Mellis se mostró comprensivo, pero también le enseñó a Ais una nota en la que se amenazaba a su familia y que habían dejado en su casa. Ais creyó que la nota era una amenaza vana de [[Sharezan]], pero Mellis estaba preocupado.[2]
 
-## Trivia
-In the unpublished [[White Sand (prose)\|prose version of White Sand]], Ais was male, and Mellis was his wife.
+Ais estaba cada vez más preocupada por su misión como guardaespaldas de [[Kenton]][4][5] y se vio envuelta en situaciones muy peligrosas. Al mismo tiempo, llegó a creer que Sharezan era más poderoso de lo que pensaba, y empezó a preocuparse por la seguridad de su familia. Le dijo a Mellis que llevara a Melloni a un lugar desconocido al sur de [[Kezare]] para buscar refugio hasta que atraparan a Sharezan. Mellis dudaba, ya que eso significaba que la familia podría no estar junta durante meses. Ais insistió, pero Mellis se quedó de todos modos.[1]
 
+Ais visitó a Mellis de camino a reunirse con [[Raagent]].[6]
 
-https://coppermind.net/wiki/Mellis
+Sharezan fue a casa de Ais para intentar matar a Mellis y Melloni como venganza contra Ais, pero [[Kenton]], que casualmente se encontraba allí, les salvó la vida utilizando su [[Maestría de la arena\|arena]] arrojando a Sharezan a través de una pared. Mellis expresó su arrepentimiento por no haber abandonado la ciudad, como había sugerido Ais.[7]
+
+Cuando Ais le dijo a Mellis que se iba de viaje a ver al A'Kar en busca de orientación espiritual, él insistió en acompañarla a pesar de que los lossandinos no eran bienvenidos en [[Ker Kedasha]].[3]
+
+## Curiosidades
+
+- En la versión no publicada [[Arena Blanca (prosa)\| de Arena Blanca en prosa]], Ais era varón y Mellis era su esposa.

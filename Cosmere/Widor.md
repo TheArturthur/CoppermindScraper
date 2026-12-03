@@ -1,15 +1,18 @@
-|**Widor**|
+---
+url: "https://es.coppermind.net/wiki/Widor"
+---
+|**Widor **||
 |-|-|
-|**Nation**|[[Fjorden\|Fjorden]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Fjorden]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Widor** is the capital city of [[Fjorden\|Fjorden]] on [[Sel\|Sel]], and by extension, the entire [[Fjordell Empire\|Fjordell Empire]].
-It contains the [[Wyrn (title)\|Wyrn's]] palace, [[Zigareth\|Zigareth]]. A sword thought to be the mythical [[Gretgor\|Gretgor]] is enshrined somewhere in the city.
+**Widor** es la capital de [[Fjorden]] en [[Sel]] y, por extensión, de todo el [[Imperio Fjordell]].[1]
 
-## Trivia
-*Widor* could be the title of a future [[Elantris sequel\|Elantris sequel]], however, this is subject to change as Brandon has yet to canonize the name of this book. Because the city may be very prominent in the sequel, Brandon has considered changing the name from Widor.
-Widor is not named on the map of Sycla in the 10th anniversary edition of *Elantris*, but it is presumably the city in northern Fjorden labeled as "Wyrn's Seat".
+Contiene el palacio del [[Wyrn (título)\|Wyrn]], [[Zigareth]].[2] Se dice que en algún lugar de la ciudad está enclaustrada la mítica espada [[Gretgor]].[3]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Widor
+- *Widor* podría ser el título de una futura [[Secuela de Elantris\|secuela de Elantris]], aunque esto está sujeto a cambios, ya que Brandon aún no ha canonizado el título de ese libro.[4] Debido a que la ciudad podría ser muy importante en la secuela, Brandon ha considerado cambiar el nombre de Widor.[5][4]
+
+- Widor no aparece en el mapa de Sycla en la edición décimo aniversario de *Elantris*, pero se supone que es la ciudad en el norte de Fjorden etiquetada como «Silla del Wyrn».[6]

@@ -1,19 +1,21 @@
-|**Melali**|
+---
+url: "https://es.coppermind.net/wiki/Melali"
+---
+|**Melali **||
 |-|-|
-|**Religion**|[[Vorinism\|Vorinism]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Religión **|[[Vorinismo]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Melali** is a brighteyed lady on the [[Shattered Plains\|Shattered Plains]].
+**Melali** es una dama de ojos claros de las [[Llanuras Quebradas]].[1]
 
-## Appearance and Personality
-Adolin considers her to be quite pretty. She wears a traditional Vorin [[Havah\|havah]] with her hair in complex braids, including hairspikes.
+## Apariencia y personalidad
 
-## History
-Melali and [[Adolin\|Adolin]] courted at one point, but Adolin did something, that he does not remember, that annoyed her, which lead to the end of their relationship.
-She is present with [[Relis Ruthar\|Relis Ruthar]] when [[Adolin\|Adolin]] challenges him for his [[Shardblade\|Shardblade]]. Melali is quite bitter towards Adolin, and insults him and [[Dalinar Kholin\|Dalinar Kholin]], saying that she was surprised Dalinar let him finally duel, as he might hurt himself. Adolin jokes that it is nice to see her too, and asks how Melali's sister is. Melali tartly responds that her sister is off limits, and Adolin remembers that her sister was the reason why Melali despised him so, presumably because Adolin flirted with her sister.
+Adolin la considera bastante guapa. Lleva una [[Havah\|havah]] tradicional vorin con el pelo recogido en complejas trenzas, que incluyen horquillas.[1]
 
+## Historia
 
+Melali y [[Adolin]] se cortejaron en un momento dado, pero Adolin hizo algo, que él no recuerda, que la molestó, lo que llevó al fin de su relación.
 
-https://coppermind.net/wiki/Melali
+Está presente con [[Relis Ruthar]] cuando [[Adolin]] lo desafía para conseguir su [[Hoja esquirlada\|hoja esquirlada]]. Melali está bastante resentida con Adolin, y lo insulta a él y a [[Dalinar Kholin]], diciendo que le sorprendió que Dalinar le dejase finalmente batirse en duelo, ya que podría hacerse daño.[1] Adolin bromea diciendo que también se alegra de verla y le pregunta cómo está su hermana. Melali responde bruscamente que su hermana está totalmente prohibida, y Adolin recuerda que su hermana era la razón por la que Melali lo despreciaba tanto, presumiblemente porque Adolin flirteaba con ella.[1]

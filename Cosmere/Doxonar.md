@@ -1,13 +1,12 @@
-|**Doxonar**|
+---
+url: "https://es.coppermind.net/wiki/Doxonar"
+---
+|**Doxonar **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-This article deals with the city in the [[Elendel Basin\|Elendel Basin]]. For the cigar brand, see [[Doxonar (brand)\|Doxonar (brand)]].
-**Doxonar** is a city in the [[Elendel Basin\|Elendel Basin]]. It is south of [[Elendel\|Elendel]], and is named after [[Dockson\|Dockson]].
-[[House Tekiel\|House Tekiel]] sent shipments along the railways towards Doxonar.
+**Doxonar** es una ciudad en la [[Cuenca de Elendel\|cuenca de Elendel]].[1] Se encuentra al sur de [[Elendel]], y se le dio ese nombre en referencia a [[Dockson]].
 
-
-
-https://coppermind.net/wiki/Doxonar
+La [[Casa Tekiel\|casa Tekiel]] envía cargamentos por la vía férrea hacia Doxonar.[2]

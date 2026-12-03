@@ -1,41 +1,39 @@
-|**Gave Entrone**|
+---
+url: "https://es.coppermind.net/wiki/Gave_Entrone"
+---
+|**Gave Entrone **||
 |-|-|
-|**[[House Entrone\|House Entrone]]**|
-|**Relatives**|[[Valette Entrone\|Valette Entrone]]|
-|**Ancestors**|[[Charrs Entrone\|Charrs Entrone]]|
-|**Abilities**|[[Hemalurgy\|Hemalurgist]]|
-|**Religion**|[[Survivorism\|Survivorism]]|
-|**Groups**|[[Set\|Set]]|
-|**Birthplace**|[[New Seran\|New Seran]]|
-|**Residence**|[[Bilming\|Bilming]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**[[Casa Entrone]] **||
+|**Parientes **|[[Valette Entrone]]|
+|**Ancestros **|[[Charrs Entrone]]|
+|**Capacidades **|[[Hemalurgia\|Hemalurgo]][1]|
+|**Religión **|[[Supervivencialismo]]|
+|**Grupo **|[[El Grupo]]🐱︎|
+|**Lugar de nacimiento **|[[Nueva Seran]]|
+|**Residencia **|[[Bilming]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Brazales de Duelo]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Lost Metal\|The Lost Metal]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El metal perdido]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-Lord **Gave Entrone** is an amateur archaeologist in [[New Seran\|New Seran]] and, later, the mayor of [[Bilming\|Bilming]]. He is a member of the [[Set\|Set]].
+Lord **Gave Entrone** es un arqueólogo amateur en [[Nueva Seran]] y, más tarde, el alcalde de [[Bilming]].[2]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Se caracteriza por su omnipresente sonrisa de suficiencia, su barbilla afilada y su pelo negro, que lleva peinado hacia atrás. Viste de etiqueta y lleva gemelos de diamantes.[2] Tiene fama de ser enérgico y, en general, estaba bien considerado antes de ser alcalde.[3]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-Characterized by an ubiquitous smug smile, Gave sports a sharp chin and black hair, which he wears slicked back. He dresses for his job in formalwear and diamond cufflinks. He has a reputation for being dynamic and is overall well-regarded before his tenure as mayor.
+Gave es un [[Hemalurgia\|hemalurgo]], lo que le otorga el poder de un [[Hierro\|atraedor]], [[Acero\|lanzamonedas]], [[Peltre\|brazo de peltre]] y [[Oro\|hacedor de sangre]].[4][5]
 
-## Attributes and Abilities
-Gave is a [[Hemalurgy\|Hemalurgist]], granting him the power of a [[Iron\|Lurcher]], [[Steel\|Coinshot]], [[Pewter\|Pewterarm]], and [[Gold\|Bloodmaker]].
+## Historia
 
-## History
-Gave was born and raised in [[New Seran\|New Seran]]. He got into textiles and at one point did some business with [[House Ladrian\|House Ladrian]]. In 342 [[Catacendre\|PC]], he bought a few of the medallions recovered from the [[Southern Scadrian\|Southern Scadrian]] airship *[[Brunstell\|Brunstell]]*.
-The same year, Gave attended [[Kelesina Shores\|Kelesina Shores']] [[Kelesina Shores' party\|party]]. [[Waxillium Ladrian\|Waxillium Ladrian]] wished to avoid him since he once dated Gave's cousin, [[Valette Entrone\|Valette Entrone]], but [[Steris\|Steris]] pointed out that Gave was one of their best options to talk to, as he was on a list of people possibly connected to the [[Bands of Mourning\|Bands of Mourning]] in [[ReLuur\|ReLuur's]] notebook. When Wax began asking him about archaeology, Gave insulted Wax in order to provoke a reaction and get an excuse to leave the conversation. After that didn't work, he instead insulted Steris, which caused Wax to snap in anger and instinctively reach for his gun.
-He was elected mayor of [[Bilming\|Bilming]] in 346 [[Catacendre\|PC]] and became a figurehead for the Outer Cities. During his tenure, the city grew incredibly in terms of size and was remodeled. He moved to ban [[Noseball\|noseball]], but the ban was not enforced by the local constables.
-Although Gave was an ally to the [[Set\|Set's]] presence in the city, he enacted a plan to take [[Telsin\|Telsin's]] place should she fail to take control of the Basin as proof to [[Autonomy\|Autonomy]] that she could rule Scadrial. He kidnapped people in Bilming who opposed his politics, including [[Kyndlip Ternavyl\|Kyndlip Ternavyl]] and [[Pielle Fromed\|Pielle Fromed]], and performed [[Hemalurgy\|Hemalurgic]] experiments on them in an attempt to find a way to create Metalborn in large numbers. When Autonomy's [[Men of gold and red\|army]] began to appear, he ordered an end to the project and retreated to the [[Community\|Community]] with those loyal to him. However, the [[Ghostbloods\|Ghostbloods]] and [[Marasi\|Marasi]] rescued the captives, and several likely gave evidence against him at a later date.
+Gave nació y creció en [[Nueva Seran]].[2] Se dedicó a la industria textil y, en un momento dado, hizo algunos negocios con la [[Casa Ladrian]].[3] En 342 [[Catacendro\|PC]], compró algunos de los medallones recuperados de la aeronave de los [[Scadrianos del sur\|scadrianos del sur]], el *[[Brunstell]]*.[6]
 
+Ese mismo año, Gave asistió a la [[Fiesta de Kelesina Shores\|fiesta]] de [[Kelesina Shores]]. [[Waxillium Ladrian]] deseaba evitarle ya que una vez salió con la prima de Gave, [[Valette Entrone]], pero [[Steris]] señaló que era una de sus mejores opciones para hablar, ya que estaba en una lista de personas posiblemente relacionadas con los [[Brazales de Duelo (in-world)\|Brazales de Duelo]] en el cuaderno de [[ReLuur]]. Cuando Wax empezó a preguntarle sobre arqueología, Gave le insultó para provocar una reacción y conseguir una excusa para poder abandonar la conversación. Cuando esto no funcionó, en su lugar insultó a Steris, lo que provocó que Wax estallara de ira e instintivamente echara mano a su pistola.[3]
 
+Fue elegido alcalde de [[Bilming]] en 346 [[Catacendro\|PC]] y se convirtió en una figura emblemática de las Ciudades Exteriores. Durante su mandato, la ciudad creció increíblemente en tamaño y fue remodelada.[2] Prohibió el [[Balonmorro\|balonmorro]], pero los alguaciles locales no hicieron cumplir la prohibición.[7]
 
-https://coppermind.net/wiki/Gave_Entrone
+Aunque Gave era un aliado de la presencia del [[El Grupo\|Grupo]] en la ciudad, puso en marcha un plan para ocupar el lugar de [[Telsin]] en caso de que ésta no lograra hacerse con el control de la Cuenca como prueba para [[Autonomía]] de que podía gobernar Scadrial. Secuestró a personas en Bilming que se oponían a su política, incluidos [[Kyndlip Ternavyl]] y [[Pielle Fromed]], y realizó experimentos [[Hemalurgia\|hemalúrgicos]] con ellos en un intento de encontrar una forma de crear nacidos del metal en grandes cantidades.[8][9] Cuando los [[Hombres de dorado y rojo\|ejército]] de Autonomía comenzaron a aparecer, ordenó poner fin al proyecto y se retiró a [[La Comunidad\|la Comunidad]] con aquellos que le eran leales.[8] Sin embargo, los [[Sangre Espectral]] y [[Marasi]] rescataron a los cautivos, y es probable que varios de ellos testificaran contra él más adelante.[9][10]

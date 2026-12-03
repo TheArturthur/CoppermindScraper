@@ -1,39 +1,29 @@
-|**Spears**|
+---
+url: "https://es.coppermind.net/wiki/Spears"
+---
+|**Spears **||
 |-|-|
-|**Abilities**|[[Cytonics\|Cytonics]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Capacidades **|[[Citónica (habilidad)\|Citónicas]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
 
->“*Lie low, M-Bot. Take stock, don’t get into any fights, and wait for me here.*”
-\-Commander Spears' final orders to M-Bot[1]
+>“*Quédate en la sombra, M-Bot. Estudia la situación, no te metas en peleas y espérame aquí *”
+>\- Órdenes finales del comandante Spears a M-Bot[1]
 
+El comandante **Spears** es el anterior piloto de [[M-Bot]], y un [[Citónica (habilidad)\|citónico]]. Tiene la habilidad de extender su vida usando la citónica, y probablemente tenga otras habilidades también. Sin embargo, no puede realizar hipersaltos.[2]
 
-Commander **Spears** is [[M-Bot\|M-Bot's]] previous pilot, and a [[Cytonics\|cytonic]]. He has the ability to extend his life using cytonics, and likely had other abilities as well. However, he cannot hyperjump.
+## Apariencia y personalidad
 
-## Contents
+En la proyección de [[M-Bot]], Spears aparece como un hombre pulcro y de aspecto joven con la piel bronceada, y viste un uniforme impecable que [[Spensa]] no reconoce.[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Relationships. [[#Relationships]] 
+Es probable que Spears fuera muy consciente de los peligros asociados a la inteligencia artificial, ya que M-Bot supone que fue Spears quien limitó severamente sus funciones y capacidades.[3]
 
-3. [[#M-Bot]] 
+## Historia
 
+Ciento setenta y dos años antes de que [[Spensa]] encuentre a [[M-Bot]], el comandante Spears viajó a [[Detritus]] en busca de babosas taynix donde,[4] por alguna razón, desactivó a M-Bot.[1] Desapareció en la [[Ninguna-parte\|ninguna-parte]] en algún momento después. Vivió allí durante cientos de años, utilizando sus habilidades citónicas para prolongar su vida. Intentó escapar a través del estallido de luz, pero no tenía práctica con sus poderes y los [[Zapador\|zapadores]] lo destruyeron. Después, el zapador conocido como [[Chet]] se hizo un cuerpo basado en su forma para disfrazarse de humano.[2]
 
-4 Notes. [[#Notes]] 
+## Relaciones
 
-
-## Appearance and Personality
-In [[M-Bot\|M-Bot's]] projection, Spears appears as a clean-cut, young-looking man with tan skin, and wears a crisp uniform [[Spensa\|Spensa]] doesn't recognize.
-Spears was likely acutely aware of the dangers associated with artificial intelligence, as M-Bot assumes Spears to be the one who severely limited his functions and capabilities.
-
-## History
-One hundred and seventy two years before [[M-Bot\|M-Bot]] is found by [[Spensa\|Spensa]], Commander Spears traveled to [[Detritus\|Detritus]] in search of taynix slugs where, for some reason, he deactivated M-Bot. He disappeared into the [[Nowhere\|nowhere]] at some point after. He lived in the nowhere for hundreds of years, using his cytonic abilities to extend his life. He tried to escape through the lightburst, but he was unpracticed with his powers and the [[Delver\|delvers]] destroyed him. Afterward, the delver known as [[Chet\|Chet]] made a body based off of his form to disguise himself as a human.
-
-## Relationships
 ### M-Bot
-Due to his damaged memory banks, [[M-Bot\|M-Bot]] remembers nothing of Spears or their history together, besides his name, appearance, and final command. As [[M-Bot\|M-Bot]] has no knowledge of the [[KRELL\|Krell]], it seems likely that neither did Spears, however, Spears was likely aware of the [[Superiority\|Superiority]]. 
 
-
-
-https://coppermind.net/wiki/Spears
+Debido a sus bancos de memoria dañados, [[M-Bot]] no recuerda nada de Spears ni de su historia juntos, aparte de su nombre, aspecto y órdenes finales.[1] Como [[M-Bot]] no conoce a los [[KRELL\|krell]], parece probable que Spears tampoco,[1] sin embargo, es probable que Spears sí conociera a la [[Supremacía]].

@@ -1,24 +1,32 @@
-|**Tierra (Reckoners)**|
+---
+url: "https://es.coppermind.net/wiki/Tierra_(Reckoners)"
+aliases:
+  - "Estados Fracturados"
+  - "Portland"
+---
+|**Tierra (Reckoners) **||
 |-|-|
-|**Universo**||
+|**Universo **|Reckoners Multiverse|
 
-The setting of  series is a twenty-first century alternate . Visible in the sky is a large red object called  (a high-powered Gifting Epic), which appeared twelve years before the events of Steelheart. One year after the emergence of Calamity, the , super-powered humans, appeared.
-At the start of *[[Steelheart\|Steelheart]]*, the High Epics, with their prime invincibility and incredible superpowers, are the de-facto rulers of humanity.
-It is a Core Possibility in the .
+The setting of The Reckoners series is a twenty-first century alternate Earth. Visible in the sky is a large red object called Calamity (a high-powered Gifting Epic), which appeared twelve years before the events of Steelheart. One year after the emergence of Calamity, the Epics, super-powered humans, appeared.
+
+At the start of *[[Steelheart]]*, the High Epics, with their prime invincibility and incredible superpowers, are the de-facto rulers of humanity.[1]
+
+It is a Core Possibility in the Reckoners Multiverse.
 
 ## Fractured States
 
-## Notes
-
-Este artículo es muy corto. Por favor, ayuda a The Coppermind .
-|**[[Los Reckoners\|Los Reckoners]]**|
-|-|-|
-|**Personajes**|[[David Charleston\|David Charleston]] · [[Megan Tarash\|Megan Tarash]] · [[Jonathan Phaedrus\|Jonathan Phaedrus]][[Jax (Reckoners)\|Jax]] · [[Paige\|Paige]]|
-|**Lugares**| · [[Babilar\|Babilar]] · [[Ildithia\|Ildithia]][[Lux (ciudad)\|Lux]]|
-|**[[Reckoners\|Reckoners]]**|[[Abraham\|Abraham]] · [[Cody\|Cody]] · [[Exel\|Exel]] · [[Missouri Williams\|Mizzy]] · [[Tia\|Tia]] · [[Valentine\|Valentine]] · [[Sam (Reckoner)\|Sam]][[Abigail Casey\|Abigail]] · [[Briggen\|Briggen]] · [[Hershel Black\|Hershel]] · [[Wade\|Wade]] · [[Zeff\|Zeff]]|
-|**[[%C3%89pico\|Épicos]]**| · [[Conflux\|Conflux]] · [[Faultline\|Faultline]] ·  · [[Fortuity\|Fortuity]] · [[Nightwielder\|Nightwielder]] · [[Obliteration\|Obliteration]] · [[Regalia\|Regalia]] · [[Steelheart (%C3%89pico)\|Steelheart]] · [[Loophole\|Loophole]][[Cloudbreaker\|Cloudbreaker]] · [[Languish\|Languish]] · [[Lifeforce\|Lifeforce]] · [[Lovestruck\|Lovestruck]] · [[Wingflare\|Wingflare]]|
-|**Otros**| ·  · [[Deathrise\|Deathrise]]|
-
-
-
-https://es.coppermind.net/wiki/Tierra_(Reckoners)
+[[Babilar]]
+New York City
+Newcago
+Chicago
+Portland
+Portland was destroyed by a band of Epics. It is now a wasteland. [[Megan Tarash]] is from Portland.
+[[Ildithia]]
+Atlanta; ruled by the Coven.
+Nashville
+Ruled by the Coven.
+Lux
+Sugarland, Texas; ruled by [[Lifeforce]].
+Hell’s Crater
+An Epic ruled city.

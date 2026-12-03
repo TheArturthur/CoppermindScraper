@@ -1,13 +1,14 @@
-|**Tougier**|
+---
+url: "https://es.coppermind.net/wiki/Tougier"
+---
+|**Tougier **||
 |-|-|
-|**Nation**|[[Final Empire\|Final Empire]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Imperio Final]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Tougier** is the location of a failed [[Skaa\|skaa]] rebellion.
-Approximately three hundred years before the death of the [[Lord Ruler\|Lord Ruler]], seven thousand skaa were killed, in an event referred to as the **Massacre of Tougier**.
-[[Kelsier\|Kelsier]] mentions the Massacre to [[Yeden\|Yeden]] to convince Yeden to join Kelsier's operation that eventually leads to the death of the [[Lord Ruler\|Lord Ruler]].
+**Tougier** es la ubicación de una rebelión [[Skaa\|skaa]] fallida.[1]
 
+Aproximadamente trescientos años antes de la muerte del [[Lord Legislador\|lord Legislador]], siete mil skaa fueron asesinados, en un evento conocido como **La Masacre de Tougier**.[1]
 
-
-https://coppermind.net/wiki/Tougier
+[[Kelsier]] menciona la masacre a [[Yeden]] para convencerlo de unirse a la operación de Kelsier que finalmente conduciría a la muerte del lord Legislador.[1]

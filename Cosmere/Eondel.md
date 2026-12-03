@@ -1,23 +1,26 @@
-|**Eondel**|
+---
+url: "https://es.coppermind.net/wiki/Eondel"
+---
+|**Eondel **||
 |-|-|
-|**Died**|In the Attack on [[Telrii\|Telrii]]|
-|**Titles**|Count of [[Eon Plantation\|Eon Plantation]]|
-|**Profession**|Soldier |
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Fallecido **|En el ataque a [[Telrii]]|
+|**Títulos **|Conde de la [[Plantación de Eon]]|
+|**Oficio **|Soldado (antiguamente)|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Elantris (libro)\|Elantris]]*|
 
-**Eondel** is the Count of [[Eon Plantation\|Eon Plantation]] in [[Arelon\|Arelon]] on [[Sel\|Sel]].
+**Eondel** es el conde de la [[Plantación de Eon]] en [[Arelon]] en [[Sel]].[1]
 
-## Attributes and Abilities
-Eondel is a capable commander and instructor with his own private army, as well as a skilled swordsman.
+## Atributos y habilidades
 
-## History
-Before Raoden was taken by the [[Shaod\|Shaod]] and thrown into [[Elantris (city)\|Elantris]], Eondel supported his movements and taught him fencing. When [[Sarene\|Sarene]] came to [[Kae\|Kae]], he supported her in her plan to overthrow King [[Iadon\|Iadon]]. He helped Sarene give fencing lessons to the noble ladies. He also helped her take supplies into Elantris for her Widow's Trial and saved her from being killed by one of [[Shaor\|Shaor's]] men.
-Eondel had a personal army, which was accepted to be the most effective fighting force in Arelon.
-After Sarene's plans were foiled by [[Hrathen\|Hrathen]] and Duke [[Telrii\|Telrii]] became king, Count [[Ahan\|Ahan]] betrayed the group, causing Telrii to attack them. [[Roial\|Roial]] was killed in the assault, causing the returned Raoden to reveal himself and Telrii to flee with his men. Later, Eondel led his men to an attack on the palace in order to avenge Roial and retake the throne for Raoden. He personally slew Telrii but then died from previously received wounds. He was buried in one of the graves dedicated to those who had fought for Arelon alongside [[Saolin\|Saolin]], [[Karata\|Karata]], [[Roial\|Roial]], and [[Hrathen\|Hrathen]].
+Eondel es un comandante e instructor capacitado con su propio ejército privado, además de un hábil espadachín.[2]
 
+## Historia
 
+Antes de que Raoden fuera tomado por la Shaod y arrojado a [[Elantris (ciudad)\|Elantris]], Eondel apoyó sus movimientos y le enseñó esgrima. Cuando [[Sarene]] llegó a [[Kae]], la apoyó en su plan para derrocar al rey [[Iadon]].[1] Ayudó a Sarene a dar lecciones de esgrima a las damas nobles. También la ayudó a llevar suministros a Elantris para su Prueba de Viudedad y la salvó de ser asesinada por uno de los hombres de [[Shaor]].[3][4]
 
-https://coppermind.net/wiki/Eondel
+Eondel disponía de un ejército personal, considerado la fuerza de combate más eficaz de Arelon.[1]
+
+Después de que los planes de Sarene fueran frustrados por [[Hrathen]] y el duque [[Telrii]] se convirtiera en rey, el conde [[Ahan]] traicionó al grupo, provocando que Telrii los atacara. [[Roial]] murió en el asalto, provocando que Raoden, que había regresado, se revelara y que Telrii huyera con sus hombres.[5] Más tarde, Eondel dirigió a sus hombres a un ataque contra el palacio con el fin de vengar a Roial y retomar el trono para Raoden. Mató personalmente a Telrii, pero luego murió a causa de las heridas recibidas previamente.[2][6] Fue enterrado en una de las tumbas dedicadas a los que habían luchado por Arelon junto a [[Saolin]], [[Karata]], [[Roial]] y [[Hrathen]].[7]

@@ -1,12 +1,15 @@
-|**Kelzi**|
+---
+url: "https://es.coppermind.net/wiki/Kelzi"
+aliases:
+  - "Kelzin"
+---
+|**Kelzi **||
 |-|-|
-|**World of Origin**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Taldain]]|
+|**Universo de origen **|[[Cosmere]]|
 
-A **Kelzi** is a wealthy landowner on the [[Dayside\|Dayside]] of [[Taldain\|Taldain]].
-The Kelzin form the upper class in [[Lossand\|Lossand]], and were partially responsible for encouraging the [[Taishin\|Taishin]] to disband the [[Diem\|Diem]].
-[[Trell (Taldain)\|Trell's]] boss is a Kelzi named [[Karmat\|Karmat]].
+Un **kelzi** es un rico terrateniente del [[Lado Diurno]] de [[Taldain]].[1]
 
+Los kelzin forman la clase alta de [[Lossand]], y fueron parcialmente responsables de animar al [[Taishin]] a disolver el [[Diem]].[1]
 
-
-https://coppermind.net/wiki/Kelzi
+El jefe de [[Trell (Taldain)\|Trell]] es un kelzi llamado [[Kar (Taldain)\|Kar]].[2]

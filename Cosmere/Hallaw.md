@@ -1,18 +1,19 @@
-|**Hallaw**|
+---
+url: "https://es.coppermind.net/wiki/Hallaw"
+---
+|**Hallaw **||
 |-|-|
-|**Profession**|Military commander|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Comandante militar|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Hallaw** is a high-ranking [[Alethi\|Alethi]] [[Lighteyes\|lighteyes]] on [[Roshar\|Roshar]]. He is a military commander and titled landowner, presumably in the princedom of either [[Vamah\|Vamah]] or [[Aladar\|Aladar]].
+**Hallaw** es un [[Ojos claros\|ojos claros]] [[Alezi\|alezi]] de alto rango en [[Roshar]].[1] Es comandante militar y terrateniente con título, presumiblemente en el principado de [[Vamah]] o [[Aladar]].[2]
 
-## History
-Hallaw's officers were battalionlords, implying that he was likely a general of the third [[Dahn\|dahn]] who reported directly to his highprince.
-In 1169, Hallaw fielded an army in a border skirmish against [[Meridas Amaram\|Meridas Amaram]], a fellow Alethi who was ostensibly defending the lands of the [[Sadeas princedom\|Sadeas princedom]]. In [[Kaladin\|Kaladin's]] third battle after leaving [[Hearthstone\|Hearthstone]], he faced Hallaw's army as part of a squad in [[Tashlin\|Tashlin's]] company. After losing the rest of his squad, he searched out [[Tien\|Tien]] in [[Sheler\|Sheler's]] company, only to see him killed by the sword of one of Hallaw's lighteyes. This battle was burned into Kaladin's memory and soul.
-Kaladin became familiar with Hallaw's tactics, noting that he was fond of long arrow volleys. During his last engagement as part of Amaram's army in 1172, Kaladin sought to kill one of Hallaw's battalionlords, partly as potential vengeance for Tien, but also in hopes of gaining notoriety and a transfer to the [[Shattered Plains\|Shattered Plains]]. Amaram's forces were winning the battle, but the [[Shardbearer\|Shardbearer]] [[Helaran Davar\|Helaran Davar]] appeared on the battlefield for reasons that remain unclear, killing many of Amaram's men. Kaladin fought and killed Helaran but did not take up his Shards; Amaram seized them instead. Hallaw presumably lost the battle, and his subsequent fate is unknown.
+## Historia
 
+Los oficiales de Hallaw eran jefes de pelotón, lo que implica que probablemente era un general del tercer [[Dahn\|dahn]] que dependía directamente de su alto príncipe.[2]
 
+En 1169, Hallaw movilizó un ejército en una escaramuza fronteriza contra [[Meridas Amaram]], un compatriota alezi que defendía ostensiblemente las tierras del [[Principado Sadeas\|principado Sadeas]]. En la tercera batalla de [[Kaladin]] tras abandonar [[Piedralar]], se enfrentó al ejército de Hallaw como parte de un escuadrón de la compañía de [[Tashlin]]. Tras perder al resto de su escuadrón, buscó a [[Tien]] en compañía de [[Sheler]], sólo para verlo morir por la espada de uno de los ojos claros de Hallaw.[3] Esta batalla quedó grabada a fuego en la memoria y el alma de Kaladin.[1]
 
-https://coppermind.net/wiki/Hallaw
+Kaladin se familiarizó con las tácticas de Hallaw, observando que era aficionado a las largas descargas de flechas. Durante su último combate como parte del ejército de Amaram en 1172, Kaladin intentó matar a uno de los jefes de pelotón de Hallaw, en parte como posible venganza por Tien, pero también con la esperanza de ganar notoriedad y un traslado a las [[Llanuras Quebradas]]. Las fuerzas de Amaram estaban ganando la batalla, pero el [[Portador de esquirlada\|portador de esquirlada]] [[Helaran Davar]] apareció en el campo de batalla por razones que siguen sin estar claras, matando a muchos de los hombres de este.[1][4] Kaladin luchó y mató a Helaran pero no tomó sus esquirlas;[1] Amaram se apoderó de ellas en su lugar.[5] Hallaw presumiblemente perdió la batalla y se desconoce su destino posterior.

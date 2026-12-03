@@ -1,60 +1,57 @@
-|**Huio**|
+---
+url: "https://es.coppermind.net/wiki/Huio"
+---
+|**Huio **||
 |-|-|
-|**[[Lopen's family\|Lopen's family]]**|
-|**Relatives**|[[Lopen\|Lopen]]|
-|**Abilities**|[[Order of Windrunners\|Windrunner]], [[Shardbearer\|Shardbearer]], [[Worldhopper\|Worldhopper]]|
-|**Bonded With**|[[Caelinora\|Caelinora]]|
-|**Profession**|[[Arcanist\|Arcanist]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] , [[Bridge Four\|Bridge Four]], Kholin army|
-|**Nationality**|[[Herdazian\|Herdazian]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**[[Familia de Lopen]] **||
+|**Parientes **|[[Lopen]]|
+|**Capacidades **|[[Orden de los Corredores del Viento\|Corredor del Viento]], [[Portador de esquirlada]]🐱︎, [[Saltamundos]]|
+|**Vinculado con **|[[Caelinora]]|
+|**Oficio **|Arcanista|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Corredor del Viento]]), [[Puente Cuatro]]🐱︎, Ejército de Kholin|
+|**Nacionalidad **|[[De Herdaz\|de Herdaz]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
->“*Is not my recipe. Huio has changed this thing. I now have to either promote him or push him off side of plateau.*”
-\-Lunamor serving shiki to Kaladin[1]
+>“*Receta no es mía. Huio ha cambiado esa cosa. Ahora no sé si ascenderlo o tirarlo por el borde de meseta. *”
+>\- Lunamor sirviendo shiki a Kaladin[1]
 
+**Huio** es un miembro herdaziano del [[Puente Cuatro]] en [[Roshar]] durante la [[Era de la Soledad]] y un [[Corredor del Viento]] del Tercer Ideal.[2]
 
-**Huio** is a [[Herdazian\|Herdazian]] member of [[Bridge Four\|Bridge Four]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]] and a [[Windrunner\|Windrunner]] of the Third Ideal.
+## Apariencia y personalidad
 
-## Contents
+>“*¿Chistes de bajitos? Da gracias que mal genio bajito.*”
+>\- Huio a Lopen[3]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Abilities and Attributes. [[#Abilities and Attributes]] 
-3 History. [[#History]] 
+Huio es uno de los primos de [[Lopen]]. Es un hombre bajo,[3] calvo,[4] fornido y de brazos gruesos.[2] Es conocido entre el Puente Cuatro por su propensión a visitar prostitutas.[5] Su falta de fluidez en el alezi es una fuente de vergüenza para él,[6] aunque obtiene un sentido de satisfacción y orgullo por su habilidad en la cocina.[1] Le gusta comer sándwiches con el pan en el medio.[7] Es una persona curiosa y de mentalidad científica, y le gusta desmontar fabriales para experimentar con ellos y entender mejor cómo funcionan, aunque esto a menudo hace que rompa el fabrial sin posibilidad de repararlo.[8]
 
-3. [[#Expedition to Aimia]] 
-3. [[#After the Expedition]] 
+## Habilidades y atributos
 
+Huio es un [[Corredor del Viento]] que aprende rápidamente a absorber luz tormentosa. Esto le permite utilizarla y acceder a las potencias de [[Gravitación]] y [[Adhesión]]. También es bastante hábil en medicina de campo (más que [[Teft]], por lo menos) y un cocinero más que experto.[9][1] Después de que Huio jurara el Tercer Ideal de los Corredores del Viento, su spren, [[Caelinora]], adquirió la capacidad de convertirse en una [[Hoja esquirlada\|hoja esquirlada]], que puede ser invocada en la forma que él elija, incluyendo un martillo.[10] Junto con [[Roca]] y [[Lopen]], Huio es uno de los pocos miembros del Puente Cuatro que sabe nadar.[11] Es un arcanista y está familiarizado con el iriali antiguo.[12]
 
-4 Notes. [[#Notes]] 
+## Historia
 
+A finales de 1173, Lopen llevó a Huio y a otro de sus primos, [[Rod (Roshar)\|Rod]], a unirse al Puente Cuatro.[2] Acabó estando a menudo de guardia en la cocina con [[Roca]], solicitando el servicio cada vez más a medida que los otros se convertían en escuderos. En una ocasión, Huio añadió un puñado de [[Lazbo\|lazbo]] a un [[Shiki\|shiki]] que estaba removiendo para Roca, para horror de éste. Sin embargo, cuando Roca lo probó, se dio cuenta de que Huio había mejorado la receta original. Incluso empezó a pedirle consejo a Huio sobre algunas recetas.[1] Por ello, era uno de los miembros del Puente Cuatro más capacitados para ayudar a Roca cuando cocinaba.[13]
 
-## Appearance and Personality
->“*Short joke? Be glad not short temper.*”
-\-Huio to Lopen[3]
+Huio también hizo turnos para vigilar a los Kholin con el resto del Puente Cuatro.[14] Formó parte del grupo que fue con [[Dalinar]] a [[Ciudad Thaylen]] para comprobar los progresos de [[Amaram]] ayudando a reconstruir la ciudad de los daños de la [[Tormenta eterna\|tormenta eterna]] y para asistir a una conferencia con la reina [[Fen]] y los otros monarcas que se habían unido a su coalición. Los soldados del Puente Cuatro estaban con Dalinar en la conferencia, por lo que escucharon la traducción del [[Eila Stele]]; esto desmoralizó al grupo lo suficiente como para que dejaran atrás a Dalinar y regresaran a [[Urithiru]] por su cuenta.[3] Cuando regresaron al cuartel del Puente Cuatro, descubrieron las secuelas del complot de [[Taravangian]] para robar de nuevo la [[Hoja de Honor\|hoja de Honor]] de [[Jezrien]]: Roca y [[Bisig]] estaban gravemente heridos, y [[Eth]] estaba muerto. Huio, el mejor médico de campo presente, atendió a Roca hasta que pudieron llevarlo a [[Renarin]].[15]
 
-Huio is one of [[Lopen\|Lopen's]] cousins. He is a short, bald, beefy man with thick arms. He is known among Bridge Four for his propensity to visit prostitutes. His lack of fluency in Alethi is a source of embarrassment to him, though he gets a sense of satisfaction and pride out of his cooking skill. He enjoys eating sandwiches with the bread in the middle. He is a curious and scientifically minded person, and has a fondness for taking apart fabrials to experiment with them and better understand how they work, though this frequently results in him breaking the fabrial beyond repair.
+Cuando comenzó a ganar un estipendio como Radiante, envió la mayor parte a su familia para ayudar a los primos más pobres. Una gran parte fue para la familia de [[Rod (Roshar)\|Rod]].[8]
 
-## Abilities and Attributes
-Huio is a [[Windrunner\|Windrunner]], quick to pick up on how to draw in [[Stormlight\|Stormlight]]. This allows him to use Stormlight and access the [[Surge\|Surges]] of [[/wiki/Surgebinding#Gravitation]] and [[/wiki/Surgebinding#Adhesion]]. He is also fairly skilled in field medicine--at least, more so than [[Teft\|Teft]]--and a more than adept cook. After Huio swore the Third Ideal of the Windrunners, his spren [[Caelinora\|Caelinora]] gained the ability to become a [[Shardblade\|Shardblade]], which can be summoned in the form that he chooses, including a hammer. Along with [[Rock\|Rock]] and [[Lopen\|Lopen]], Huio is one of the only members of Bridge Four that can swim. He is an [[Arcanist\|arcanist]] and familiar with Old Iriali.
+### Expedición a Aimia
 
-## History
-Late in 1173, Lopen brought Huio and another of his cousins, [[Rod (Roshar)\|Rod]], to join Bridge Four. He ended up often being on kitchen duty with [[Rock\|Rock]], requesting the duty more and more as the others became squires. Huio once added a handful of [[Lazbo\|lazbo]] to some [[Shiki\|shiki]] he was stirring for Rock, much to Rock's horror. When Rock tasted it, however, he realized Huio had improved on the original recipe. He even began to ask Huio's advice on some recipes. Because of this, he was one of the most capable members of Bridge Four to help Rock when cooking.
-Huio also pulled shifts guarding the Kholins with the rest of Bridge Four. He was part of the group that went with [[Dalinar\|Dalinar]] to [[Thaylen City\|Thaylen City]] to check on [[Amaram\|Amaram's]] progress helping rebuild the city from the damage from the [[Everstorm\|Everstorm]] and to attend a conference with Queen [[Fen\|Fen]] and the other monarchs who had joined their coalition. The soldiers from Bridge Four were with Dalinar in the conference, so they heard the translation of the [[Eila Stele\|Eila Stele]]; this demoralized the group enough that they left Dalinar behind and returned to [[Urithiru\|Urithiru]] on their own. When they returned to the Bridge Four barracks, they discovered the aftermath of [[Taravangian\|Taravangian's]] plot to steal back [[Jezrien\|Jezrien's]] [[Honorblade\|Honorblade]]: Rock and [[Bisig\|Bisig]] were gravely injured, and [[Eth\|Eth]] was dead. Huio, the best field medic present, attended to Rock until they could get him to [[Renarin\|Renarin]].
-When he began earning a stipend as a Radiant, he sent most of it to his family to help out the poorer cousins. A large part of this went to [[Rod (Roshar)\|Rod's]] family.
+Unos meses después de la [[Batalla de la Explanada Thayleña]], Lopen y Huio fueron elegidos por [[Kaladin]] para unirse a la [[Expedición a Akinah\|expedición a Akinah]] thayleña a bordo del *[[Vela Errante (barco año 1174)\|Vela Errante]]* ya que eran capaces de nadar,[16] y aún no tenían sus espadas.[17] Huio pasó las primeras partes del viaje ayudando a la tripulación con las tareas de a bordo.[7] Debido a las dificultades de Huio con el alezi, Lopen a menudo involucraba a su primo en las conversaciones para traducir los chistes. Huio jugó con la vinculacañas de Rushu y el papel de aluminio - una actividad que finalmente resultó en el descubrimiento de [[Fabrial\|fabriales]] modificados con aluminio.[8]
 
-### Expedition to Aimia
-A few months after the [[Battle of Thaylen Field\|Battle of Thaylen Field]], Lopen and Huio were chosen by [[Kaladin\|Kaladin]] to join the Thaylen [[Expedition to Akinah\|expedition to Akinah]] aboard the *[[Wandersail (1174 ship)\|Wandersail]]* as they were capable of swimming, and did not yet have their Blades. Huio spent the early portions of the trip assisting the crew with shipboard duties. Because of Huio's struggles with Alethi, Lopen frequently pulled his cousin into conversations to translate jokes. Huio tinkered with Rushu's spanreed and the aluminum foil - an activity that ultimately resulted in the discovery of aluminum-modified [[Fabrial\|fabrials]].
-After discovering [[Nikli\|Nikli's]] plot to sabotage the expedition, Lopen and Huio were tasked with flying the porter to shore for incarceration.
-At some point during Lopen's absence, Huio began fighting the large Yu-thorak that was attacking the *Wandersail*. Lopen arrived just in time to rescue Huio from its jaws. The two fought the creature to give the crew time to escape. After Lopen fell to the ground injured when his assault failed, Huio swore the Third Ideal to save Lopen and summoned [[Caelinora\|Caelinora]] as a Shardhammer to shatter the monster’s arm. Shortly after, Huio killed it with a Shardspear through the head. The two escaped while [[Rysn Ftori\|Rysn's]] negotiation continued underground.
-Back at the ship, Lopen and Huio discussed the Third Ideal. Lopen congratulated his cousin on beating him to the ideal, although struggled to do so as he had an inkling that Huio's oath had been related to him and thought Huio might harbor ill will for him. Huio, however, explained that he did not hate Lopen and that the Third Ideal didn't have to involve hatred - although the constant ribbing and teasing from his cousin could be a bit much.
+Tras descubrir el complot de [[Nikli]] para sabotear la expedición, Lopen y Huio recibieron el encargo de llevar al porteador a la costa para encarcelarlo.[18]
 
-### After the Expedition
-Following Kaladin's retirement, Huio and a majority of the Bridge Four Windrunners joined Dalinar's forces on the battlefield in [[Emul\|Emul]]. Huio played cards with his cousin, Lopen, while not in combat. Huio, along with the rest of Bridge Four, later gathered together for [[Teft\|Teft's]] funeral.
-At some point after returning from the expedition to Aimia, Huio went into business with Rysn. Together, they registered a Thaylen patent for aluminum-modified fabrial technology.
-Many years later, Huio becomes associated with a number of [[Arcanist\|arcanists]] at the [[Silverlight\|Silverlight]] university. He, [[Argent\|Argent]], and [[Jess (Silverlight)\|Jess]] are mentioned by [[Eddlin\|Eddlin]] when looking to verify an ancient Iriali map.
+En algún momento durante la ausencia de Lopen, Huio comenzó a luchar contra el Yu-thorak que estaba atacando al *Vela Errante*. Lopen llegó justo a tiempo para rescatar a Huio de sus fauces. Los dos lucharon contra la criatura para dar tiempo a la tripulación a escapar. Después de que Lopen cayera al suelo herido al fracasar su asalto, Huio juró el Tercer Ideal para salvar a Lopen e invocó a [[Caelinora]] como martillo esquirlado para destrozar el brazo del monstruo. Poco después, Huio lo mató con una lanza esquirlada que le atravesó la cabeza. Los dos escaparon mientras la negociación de [[Rysn Ftori\|Rysn]] continuaba bajo tierra.[19]
 
+De vuelta al barco, Lopen y Huio discutieron sobre el Tercer Ideal. Lopen felicitó a su primo por haberle superado en el ideal, aunque le costó hacerlo, ya que tenía el presentimiento de que el juramento de Huio había estado relacionado con él y pensó que Huio podría albergar mala voluntad hacia él. Sin embargo, Huio le explicó que no odiaba a Lopen y que el Tercer Ideal no tenía por qué implicar odio, aunque las constantes burlas de su primo podían resultar un poco pesadas.
 
+### Tras la expedición
 
-https://coppermind.net/wiki/Huio
+Tras el retiro de Kaladin,  Huio y la mayor parte de los Corredores del Viento del Puente Cuatro se unen a las fuerzas de Dalinar en el campo de batalla de [[Emul]][20] Se dedica a jugar a las cartas con su primo Lopen mientras no están luchando.[21] Huio, junto con el resto de los miembros del Puente Cuatro, se reúnen para celebrar el funeral de [[Teft]].[22]
+
+En algún momento después de regresar de la expedición a Aimia, Huio empezó a hacer negocios con Rysn. Juntos, registraron una patente de Thaylen para la tecnología de fabriales modificada con aluminio.[23]
+
+Muchos años más tarde, Huio se codea con varios arcanistas en la universidad de [[Luzdeplata]]. Tanto él como [[Argent]] y [[Jess (Luzdeplata)\|Jess]] son mencionados por [[Eddlin]] cuando quieren constatar la autenticidad de un antiguo mapa iriali.[12]

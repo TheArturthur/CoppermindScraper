@@ -1,10 +1,9 @@
-|**Hazzel**|
+---
+url: "https://es.coppermind.net/wiki/Hazzel"
+---
+|**Hazzel **||
 |-|-|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Hazzel** is a town in the mountains separating western [[Azir\|Azir]] and western [[Yulay\|Yulay]] on [[Roshar\|Roshar]], and is north of the Azish settlement of [[Mazzu\|Mazzu]]. It is unclear if Hazzel is under Azir's or Yulay's control, or is politically independent.
-
-
-
-https://coppermind.net/wiki/Hazzel
+**Hazzel** es una ciudad situada en las montañas que separan el oeste de [[Azir]] y el oeste de [[Yulay]] en [[Roshar]], y se encuentra al norte del asentamiento azishiano de [[Mazzu]]. No está claro si Hazzel está bajo el control de Azir o Yulay, o si es políticamente independiente.[1]

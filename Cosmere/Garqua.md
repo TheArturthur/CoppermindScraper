@@ -1,12 +1,13 @@
-|**Garqua**|
+---
+url: "https://es.coppermind.net/wiki/Garqua"
+---
+|**Garqua **||
 |-|-|
-|**Type**|Animal|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|**Tipo **|Animal|
+|**Universo **|[[Citoverso]]|
 
-The **garqua** is a water-dwelling creature that comes from [[Monrome\|Monrome]]. They look similar to snakes, and are as thick as a man’s thigh. They have little flippered legs and a very long body, which they sometimes keep partially coiled. They are blue, with serpentine heads. They are very strong swimmers, capable of towing a raft with two full sized humans on it. They are not dangerous, and like to eat fruit. Though they come from Monrome, the [[Dione\|diones]] have colonized nearly a hundred planets and import their wildlife, such as the garqua, to those other planets after exterminating the local species for being too aggressive.
+El **garqua** es una criatura que vive en el agua y procede de [[Monrome]]. Tienen un aspecto similar al de las serpientes y son tan gruesas como el muslo de un hombre. Tienen pequeñas patas con aletas y un cuerpo muy largo, que a veces mantienen parcialmente enrollado. Son azules y tienen la cabeza en forma de serpiente. Son nadadores muy fuertes, capaces de remolcar una balsa con dos humanos de tamaño normal. No son peligrosos y les gusta comer fruta. Aunque proceden de Monrome, les [[Dione\|dione]] han colonizado casi un centenar de planetas e importan su fauna, como los garqua, a esos otros planetas tras exterminar a las especies locales por ser demasiado agresivas.[1]
 
-## Notable Garqua
-[[Gnash the Slaughterer\|Gnash the Slaughterer]]
+## Garqua destacada
 
-
-https://coppermind.net/wiki/Garqua
+- [[Rechinadientes la Exterminadora]]

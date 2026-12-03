@@ -1,14 +1,13 @@
-|**Donny**|
+---
+url: "https://es.coppermind.net/wiki/Donny"
+---
+|**Donny **||
 |-|-|
-|**Groups**|[[Nightstreet Gang\|Nightstreet Gang]]|
-|**Ethnicity**|[[Koloss\|Koloss]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Grupo **|[[Banda de los Nocturnos]]|
+|**Etnia **|[[Koloss]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Donny** is a [[/wiki/Koloss#After the Ascension]] on [[Scadrial\|Scadrial]]. Constable [[Matieu\|Matieu]] of [[Ironstand\|Ironstand]] describes him as "little and feisty."
-By 342 [[Catacendre\|PC]], he was the leader of the [[Nightstreet Gang\|Nightstreet Gang]], though he either did not participate in the gang's attack on [[Waxillium Ladrian\|Waxillium Ladrian's]] train to [[New Seran\|New Seran]] or escaped without encountering Wax. After the attack, Constable Matieu was planning on chasing down him and the rest of the gang with a posse.
+**Donny** es un humano [[Koloss\|con sangre koloss]] en [[Scadrial]]. El alguacil [[Matieu]] de [[Pie de Hierro]] lo describe como "menudo y jovial".[1]
 
-
-
-https://coppermind.net/wiki/Donny
+En el año 342 [[Catacendro\|PC]], era el lider de la [[Banda de los Nocturnos]], pese a que no participó en el ataque de la banda al tren de [[Waxillium Ladrian]] a [[Nueva Seran]] o al menos escapó sin que Wax lo viera. Tras el ataque, el alguacil Matieu decidió perseguirlo junto al resto de la banda con una batida.[1]

@@ -1,12 +1,12 @@
-|**Kuma**|
+---
+url: "https://es.coppermind.net/wiki/Kuma"
+---
+|**Kuma **||
 |-|-|
-|**Ingredients**|Crushed [[Lavis\|lavis]], spices|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Ingredientes **|[[Lavis\|lavis]] machacado, especias|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Kuma** is a foodstuff on [[Roshar\|Roshar]] in the [[Era of Solitude\|Era of Solitude]].
-It is made of crushed [[Lavis\|lavis]] and spices, and is sometimes served in flatbread. After the [[Battle of Thaylen Field\|Battle of Thaylen Field]], [[Bridge Four\|Bridge Four]] ate a meal of flatbread with kuma.
+**Kuma** es un alimento en [[Roshar]] en la [[Era de la Soledad]].[1]
 
-
-
-https://coppermind.net/wiki/Kuma
+Está hecha de [[Lavis\|lavis]] machacado y especias, y a veces se sirve en pan ácimo. Tras la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]], el [[Puente Cuatro]] comió pan ácimo con kuma.[1]

@@ -1,15 +1,15 @@
-|**Shim**|
+---
+url: "https://es.coppermind.net/wiki/Shim"
+---
+|**Shim **||
 |-|-|
-|**Profession**|Military scout|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Explorador militar|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Shim** is a scout for the [[Alethi\|Alethi]] armies on the [[Shattered Plains\|Shattered Plains]].
-During the [[Battle of Narak\|Battle of Narak]], Shim, [[Felt\|Felt]], and [[Lyn\|Lyn]] were among the scouts sent to survey plateaus and report back to Alethi leadership.
+**Shim** es un explorador que sirve en los ejércitos [[Alezi\|alezi]] en las [[Llanuras Quebradas]].[1]
 
-
-
-https://coppermind.net/wiki/Shim
+Durante la [[Batalla de Narak\|batalla de Narak]], Shim, [[Felt]] y [[Lyn]] formaban parte de los grupos de exploradores que se habían enviado a cartografiar las mesetas e informar a los líderes alezi.[1]

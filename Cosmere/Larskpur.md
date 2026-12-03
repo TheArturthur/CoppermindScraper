@@ -1,33 +1,30 @@
-|**Larskpur**|
+---
+url: "https://es.coppermind.net/wiki/Larskpur"
+---
+|**Larskpur **||
 |-|-|
-|**Died**|342 [[Catacendre\|PC]]|
-|**Profession**|Priest|
-|**Religion**|[[Pathism\|Pathism]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Fallecido **|342 [[Catacendro\|PC]][1]|
+|**Oficio **|Sacerdote|
+|**Religión **|[[Caminismo]]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-**Larskpur** is a [[Pathian\|Pathian]] missionary from [[Elendel\|Elendel]] on [[Scadrial\|Scadrial]]. He is killed by [[Paalm\|Paalm]] so that she could impersonate him and implicate him in the killing of [[Father Bin\|Father Bin]], a [[Survivorist\|Survivorist]] priest.
+**Larskpur** es un misionero [[Caminismo\|caminante]] de [[Elendel]] en [[Scadrial]].[2] Es asesinado por [[Paalm]] de forma que ella pudo hacerse pasar por él e implicarlo en la muerte del [[Padre Bin]], un sacerdote [[Supervivencialismo\|supervivencialista]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Se describe a Larskpur como a un hombre raquítico que "no le da el cuerpo para llenar la sotana".[2] Viste un manto simple de estilo caminante.[2]
 
+## Historia
 
-## Appearance and Personality
-Larskpur is described as a small man who "barely fit his robes". He wears a simple smock in the Pathian style.
+Larskpur solía aparecer en funciones comunitarias como representante del Caminismo, incluso aunque la mayor parte de la gente en estos eventos era normalmente [[Iglesia del Superviviente\|supervivencialistas]].[2]
 
-## History
-Larskpur tended to show up at community functions to represent Pathism, even though the majority of the people at the events were usually [[Church of the Survivor\|Survivorists]].
-He showed up at a chapel in Elendel that had around a thousand attendees, and walked up to the dais to give a shocking speech blaspheming the [[Survivor\|Survivor]] and his actions. The attendees eventually realized that his hands were covered in blood, and he dropped a curtain to reveal the corpse of Father Bin nailed to the wall with spikes through the eyes. Larskpur slipped away while the crowd was horrified.
-As [[Wax\|Wax]] and [[Marasi\|Marasi]] investigated the murder, they theorized that the [[Kandra\|kandra]] known as "Bleeder" was trying to drive a wedge between the Pathians and Survivorists. Wax later confirmed that Bleeder had posed as Larskpur and committed the murder. After escaping the chapel, Bleeder rode in a coach driven by [[Chapaou\|Chapaou]] and transformed out of her guise as Larskpur, leaving a pile of bones on the seat. She had presumably killed Larskpur at some point before her appearance in the chapel in order to use his bones to impersonate him.
+Se presentó en una capilla en Elendel que tenía alrededor de mil asistentes, y subió al púlpito para dar un discurso impactante blasfemando sobre el [[Superviviente]] y sus acciones.[2] Los asistentes después se dieron cuenta de que sus manos estaban cubiertas de sangre y él dejó caer una cortina para revelar el cadáver del padre Bin clavado en la pared con clavos a través de los ojos.[2] Larskpur se escapó mientras la multitud estaba horrorizada.[1]
 
-## Trivia
-Brandon once interacted with fan and author V. M. Jaskiernia on Reddit after reading a portion of her unpublished novel titled *Larkspur, or A Necromancer's Romance*. She received positive feedback from Brandon and later published the book, at one point accidentally spelling the title "Larskpur" in a Reddit thread. This interaction occurred before the publication of *[[Shadows of Self\|Shadows of Self]]*, and it is possible that the character name Larskpur was intended as a cameo.
+Mientras [[Wax]] y [[Marasi]] investigaban el asesinato, teorizaron que la [[Kandra\|kandra]] conocida como "Sangradora" estaba tratando de crear una división entre los caminantes y los supervivencialistas.[2] Más tarde, Wax confirmó que sangradora había tomado el cuerpo de Larskpur y cometido el asesinato.[1] Tras escapar de la capilla, Sangradora montó en un carruaje conducido por Chapaou y se transformó abandonando su disfraz como Larskpur, dejando un montón de huesos en el asiento.[1] Probablemente había matado a Larskpur en algún momento antes de su aparición en la capilla para poder usar sus huesos para hacerse pasar por él.
 
+## Curiosidades
 
-https://coppermind.net/wiki/Larskpur
+- Brandon interactuó una vez con la fan y autora V. M. Jaskiernia en Reddit después de leer una parte de su novela inédita titulada *Larkspur, or A Necromancer's Romance*.[3] Ella recibió comentarios positivos de Brandon y posteriormente publicó el libro, en algún momento, por error, escribiendo el título como "Larskpur" en un hilo de Reddit.[4] Esto ocurrió antes de la publicación de *[[Sombras de identidad]]*, así que es posible que el personaje de Larskpur sea un cameo intencionado.

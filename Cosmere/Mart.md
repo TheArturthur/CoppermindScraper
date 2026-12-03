@@ -1,26 +1,34 @@
-|**Mart**|
+---
+url: "https://es.coppermind.net/wiki/Mart"
+---
+|**Mart **||
 |-|-|
-|**Siblings**|[[Eth\|Eth]]|
-|**Died**|[[Battle of Narak\|Battle of Narak]] killed by [[Szeth\|Szeth]]|
-|**Profession**|Guard|
-|**Groups**|[[Bridge Four\|Bridge Four]], Sadeas army , Kholin army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Hermanos **|[[Eth]]|
+|**Fallecido **|[[Batalla de Narak]][1] asesinado por [[Szeth]]|
+|**Oficio **|Guardia|
+|**Grupo **|[[Puente Cuatro]]🐱︎, Ejército de Sadeas (anteriormente), Ejército de Kholin|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-**Mart** is a member of [[Bridge Four\|Bridge Four]].
-[[Eth\|Eth]] is his brother.
+**Mart** es un miembro del [[Puente Cuatro]].[2]
 
-## History
-Mart and Eth were caught planning to desert, and they were sent to the [[Bridge crew\|bridge crews]] as punishment.
-[[Kaladin\|Kaladin]] took Mart, Eth, [[Moash\|Moash]] and [[Drehy\|Drehy]] to relieve [[Skar\|Skar]] and his unit after listening to the King's proclamation on the collection of [[Gemheart\|gemhearts]]. Before leaving, Kaladin asked [[Rock\|Rock]] to start making good food for the bridge crews, and Mart made a remark about not including shells in the food. They went to guard [[Dalinar\|Dalinar]] and the king at the [[Pinnacle\|Pinnacle]] during a meeting, and Kaladin assigned Eth and Mart to guard the door, telling them to stop anyone but a Highprince from entering without permission from within. After the meeting, Moash, Eth, and Mart followed Dalinar out.
-He and [[Natam\|Natam]] were assigned to guard [[Navani\|Navani]] while Kaladin confronted Dalinar about [[Amaram\|Amaram]].
-When [[Szeth\|Szeth]] attacked Dalinar, Mart and Eth were assigned to guard the king. After the attack, Mart and Moash guarded the door to the king's chambers.
-Eth and Mart were guarding Adolin during one of Kaladin's [[Shardblade\|Shardblade]] training sessions.
-Both Mart and [[Pedin\|Pedin]] were killed by Szeth during the [[Battle of Narak\|Battle of Narak]].
-[[Kaladin\|Kaladin]] remembered him, [[Jaks\|Jaks]], [[Beld\|Beld]], [[Pedin\|Pedin]], [[Rod (Roshar)\|Rod]], [[Goshel\|Goshel]], [[Nalma\|Nalma]], [[Dallet\|Dallet]] and the squad, and [[Tien\|Tien]] while trying to say the Fourth Ideal of the [[Windrunners\|Windrunners]].
-Kaladin remembers Mart again as he holds Moash at spearpoint in [[Hearthstone\|Hearthstone]] and thinks the he failed Moash as much he failed Mart, [[Dunny\|Dunny]], and [[Jaks\|Jaks]]. But failing Moash hurt the most.
+[[Eth]] es su hermano.[3]
 
+## Historia
 
+Mart y Eth fueron sorprendidos planeando desertar, y fueron enviados a las [[Cuadrilla del puente\|cuadrillas de los puentes]] como castigo.[4]
 
-https://coppermind.net/wiki/Mart
+[[Kaladin]] llevó a Mart, Eth, [[Moash]] y [[Drehy]] a relevar a [[Cikatriz]] y su unidad tras escuchar la proclama del rey sobre la recolección de [[Gema corazón\|gemas corazón]]. Antes de irse, Kaladin le pidió a [[Roca]] que empezase a preparar buena comida para las cuadrillas de los puentes y Mart hizo un comentario sobre no incluir conchas en la comida. Fueron a vigilar a [[Dalinar]] y al rey en el [[Pináculo]] durante una reunión y Kaladin asignó a Eth y Mart la vigilancia de la puerta, diciéndoles que impidiesen la entrada a cualquiera que no fuese un alto príncipe que no tuviese permiso desde dentro. Tras la reunión, Moash, Eth y Mart siguieron a Dalinar a la salida.[2]
+
+Él y [[Natam]] fueron asignados para vigilar a [[Navani]] mientras Kaladin se enfrentaba a Dalinar por [[Amaram]].[5]
+
+Cuando [[Szeth]] atacó a Dalinar, Mart y Eth fueron asignados para custodiar al rey.[3] Tras el ataque, Mart y Moash custodiaron la puerta de sus aposentos.[6]
+
+Eth y Mart custodiaban a Adolin durante una de las sesiones de entrenamiento con [[Hoja esquirlada\|hoja esquirlada]] de Kaladin.[7]
+
+Tanto Mart como [[Pedin]] fueron asesinados por Szeth durante la [[Batalla de Narak\|batalla de Narak]].[1]
+
+[[Kaladin]] se acordó de él, [[Jaks]], [[Beld]], [[Pedin]], [[Rod (Roshar)\|Rod]], [[Goshel]], [[Nalma]], [[Dallet]] y el escuadrón, además de [[Tien]] mientras intentaba decir el Cuarto Ideal de los [[Corredores del Viento]].[8]
+
+Kaladin vuelve a recordar a Mart mientras sujeta a Moash a punta de lanza en [[Piedralar]] y piensa que le falló a Moash tanto como a Mart, [[Dunny]] y [[Jaks]]. Pero fallarle a Moash fue lo que más le dolió.[9]

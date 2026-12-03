@@ -1,11 +1,10 @@
-|**Mycondwel**|
+---
+url: "https://es.coppermind.net/wiki/Mycondwel"
+---
+|**Mycondwel **||
 |-|-|
-|**Region**|[[Elendel Basin\|Elendel Basin]]|
-|**World**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Cuenca de Elendel]]🐱︎|
+|**Mundo **|[[Scadrial]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Mycondwel** is a city in the northwestern edge of the [[Elendel Basin\|Elendel Basin]]. It is along the [[Channerel Range\|Channerel Range]]. Mycondwel is ruled by its own Synod.
-
-
-
-https://coppermind.net/wiki/Mycondwel
+**Mycondwel** es una ciudad en el borde noroeste de la [[Cuenca de Elendel]].[1] Está junto a la [[Cordillera de Channerel\|cordillera de Channerel]].

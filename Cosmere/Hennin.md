@@ -1,27 +1,26 @@
-|**Hennin**|
+---
+url: "https://es.coppermind.net/wiki/Hennin"
+---
+|**Hennin **||
 |-|-|
-|**Died**||
-|**Titles**|[[Lord Merchant\|Lord Merchant]]|
-|**Groups**|[[Taishin\|Taishin]], [[Guild\|The Guild]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Fallecido **|[1]|
+|**Títulos **|[[Lord mercader]][1]|
+|**Grupo **|[[Taishin]]🐱︎, The Guild|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
->“*His name was Hennin. An idiot of a Lord Merchant who acquired the position unearned after two relatives died and left him separate fortunes!*”
-\-Vey[1]
+>“*El lord mercader Hennin, para ser exactos. Un idiota que llegó al puesto después de heredar dos fortunas distintas, sin saber nada de negocios. *”
+>\- Vey[1]
 
+**Hennin** fue un histórico [[Taishin\|lord mercader]] siglos antes de [[Vey]].
 
-**Hennin** was a historical [[Taishin\|Lord Merchant]] centuries before [[Vey\|Vey]]. 
+## Historia
 
-## History
-Hennin became Lord Merchant when two of his relatives died leaving him two separate fortunes. The [[/wiki/Taishin#The Lord Mastrell]] of his time started a personal account with Hennin, and told Hennin to put the [[Diem\|Diem's]] tribute money into the account. Hennin ruled for a long time until he lost his fortune and with it his position.
+Hennin se convirtió en lord mercader cuando dos de sus parientes murieron, dejándole dos fortunas distintas. El [[Taishin\|lord mastrell]] de su época abrió una cuenta personal con Hennin, y le dijo que ingresara en ella el dinero del tributo del [[Diem]]. Hennin gobernó durante mucho tiempo, hasta que perdió su fortuna y con ella su posición.
 
->“*Thus each Quarter the Lord Merchant sends two thousand [[Lak\|lak]] of his personal fortune to the Diem which the Lord Mastrell returns with instructions that it be deposited in the private account, adding to the blasted debt.*”
-\-Vey[1]
+>“*Y por eso cada trimestre el lord mercader sigue enviando su tributo… que el lord mastrell, a su vez, deposita en la cuenta de ahorro, que sigue acumulando interés e incrementando la condenada deuda.*”
+>\- Vey[1]
 
-When the next Lord Merchant took over he discovered that a vast sum was now owed to the Diem, the original tributes and a large amount of interest, and since a new Lord Merchant inherits all of the incumbent's debts as well as his fortune, the debt has increased to the point where it is impossible to pay back.
-The Lord Mastrell was willing to keep the debt secret so long as the Lord Merchant kept paying the tribute. The [[Lady Judge\|Lady Judge's]] predecessor knew about the debt and ruled that the Lord Merchant must pay the debt in full when the Lord Mastrell asks for it. Instead of demanding that Vey pay the debt, [[Kenton\|Kenton]] forgave the debt, earning Vey's respect and causing him to vote for the Diem. 
+Cuando el siguiente lord mercader asumió el poder, descubrió que ahora se debía una enorme suma al Diem, los tributos originales y una gran cantidad de intereses, y puesto que un nuevo lord mercader hereda todas las deudas del titular, así como su fortuna, la deuda ha aumentado hasta el punto de que es imposible devolverla.[1]
 
-
-
-https://coppermind.net/wiki/Hennin
+El lord mastrell estaba dispuesto a mantener la deuda en secreto mientras el lord mercader siguiera pagando el tributo. La predecesora de la [[Jueza suprema\|jueza suprema]] conocía la deuda y dictaminó que el lord mercader debía pagarla íntegramente cuando el lord mastrell se lo pidiera. En lugar de exigir a Vey que pagara la deuda, [[Kenton]] se la perdonó, ganándose el respeto de Vey y haciendo que votara a favor del Diem.

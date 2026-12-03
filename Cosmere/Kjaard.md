@@ -1,12 +1,12 @@
-|**Kjaard**|
+---
+url: "https://es.coppermind.net/wiki/Kjaard"
+---
+|**Kjaard **||
 |-|-|
-|**Nation**|[[Jaador\|Jaador]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Jaador]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Kjaard** is a city in [[Jaador\|Jaador]]. It is located close to border with [[Fjorden\|Fjorden]].
-It is possibly Jaador's capital.
+**Kjaard** es una ciudad de [[Jaador]].[1] Se encuentra cerca de la frontera con [[Fjorden]].
 
-
-
-https://coppermind.net/wiki/Kjaard
+Es posiblemente la capital de Jaador.

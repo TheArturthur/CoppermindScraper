@@ -1,58 +1,59 @@
-|**Iriali**|
+---
+url: "https://es.coppermind.net/wiki/Iriali"
+aliases:
+  - "Largo Sendero"
+---
+|**Iriali **||
 |-|-|
-|**Location**|[[Iri\|Iri]] (on Roshar)|
-|**World of Origin**|Unknown|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Lugar **|[[Iri]] (en Roshar)|
+|**Mundo de origen **|Desconocido|
+|**Universo **|[[Cosmere]]|
 
-This page is about the people across the cosmere. For their nation on Roshar, see [[Iri\|Iri]].
-The **Iriali** are an ethnicity of people in the [[Cosmere\|cosmere]].
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Islas de la Ascuaoscura]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-## Contents
+Los **iriali** son una etnia de habitantes del [[Cosmere]].[1]
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
-2 Culture. [[#Culture]] 
+## Apariencia y anatomía
 
-2. [[#Clothing]] 
-2. [[#Religion]] 
-2. [[#Language]] 
-2. [[#Long Trail Tapestries]] 
+Los Iriali tienen la piel y el pelo de color rubio-dorado metálico, algo que indica pureza.[2][1][3] La mayoría tienen ojos amarillos.[4] Han tenido lo que muchos considerarían ancestros inhumanos, dependiendo de lo que se considere humano.[5]
 
+## Cultura
 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+![[attachments/220px-Salute_by_Ernanda_Souza.jpg|<<Nómada\|Nómada>> que lleva un chal iriali improvisado hecho con un saco viejo[6][7]]] 
+En Roshar, los iriali son muy exigentes con las leyes de castidad y no les gusta la desnudez pública. [2] Suelen ser menos pendencieros y mojigatos que las naciones [[Vorin\|vorin]]. Muchos iriali tienen preparadas mochilas de viaje para cuando deban partir hacia la próxima Tierra del Largo Sendero.[8]
 
+### Ropa
 
-## Appearance and Anatomy
-The Iriali have metallic golden-blond skin and hair that breeds true. They mostly have yellow eyes. They have had what most would consider to be inhuman ancestry, depending on what is considered human.
+Los hombres suelen vestir solo de cintura para abajo en los días más cálidos.[6][7] También son conocidos por pintarse la piel con colores y patrones.[9]
 
-## Culture
-  <<Nomad\|Nomad>> wearing an improvised Iriali wrap made from an old sack
-The Iriali, while on Roshar, are particular about chastity laws, and dislike public nudity. They tend to be less quarrelsome and prudish than the [[Vorin\|Vorin]] nations. Many Iriali keep travel packs ready for when they must leave for the next Land on the Long Trail.
+### Religión
 
-### Clothing
-Iriali men often wear only waist wraps on warmer days. Iriali people are known to paint their skin with colors and patterns.
+Los iriali adoran a un dios al que llaman "Uno". Según esta creencia, el Único lo sabía todo pero no había experimentado nada. Así que el Único se convirtió en Muchos para poder experimentar todas las cosas. Como cada experiencia es diferente, le aporta plenitud al Uno. Con el tiempo, todos volverán a reunirse cuando se alcance la séptima tierra y volverán a ser Uno.[1] Cada persona es una mente diferente de un único ser que experimenta diferentes vidas. Como Muchos, necesitan la ignorancia. Cada fragmento de la mente del Único tiene su propio cuerpo con diferentes pasiones e inclinaciones. Existen en variedad para experimentar todo tipo de pensamientos. Eso significa que algunos deben saber y otros no. Al igual que algunas personas deben ser ricas y otras pobres.[1] Los segmentos más religiosos de los iriali en Roshar aprobarían la homosexualidad, porque creen que la vida se trata de nuevas experiencias. Sin embargo, actualmente se desconoce la opinión general de los iriali al respecto.[10]
 
-### Religion
-The Iriali worship a god they call "One". According to this belief, the One knew everything but had experienced nothing. And so the One became Many in order to experience all things. As each experience is different, it brings completeness to the One. Eventually, all will be gathered back in when the seventh land is attained and they will once again become One. Every person is a different mind of a single being experiencing different lives. As Many, they need ignorance. Each fragment of the One’s mind has its own body with different passions and inclinations. They exist in variety to experience all kinds of thought. That means some people must know and others must not. Just like some people must be rich and others poor. The more religious segments of the Iriali on Roshar would approve of homosexuality, because they believe life is about new experiences. The general view of the Iriali on it, however, is currently unknown.
-This religion and its philosophy of one becoming many may be slightly influenced by the [[Shattering\|Shattering]] of [[Adonalsium\|Adonalsium]]. The philosophy behind the One is that the [[Spiritual Realm\|Spiritual Realm]] and the [[Beyond\|Beyond]] are the same thing and that, when a person dies, their soul goes with their [[Investiture\|Investiture]] to the Spiritual Realm. Most [[Cosmere\|cosmere]] philosophers disagree with this belief.
-Some Iriali in [[Kasitor\|Kasitor]] have come to see [[Cusicesh\|Cusicesh]] as a god, though most only see it as a natural part of the city, and use it as a system of timekeeping. The Iriali name for the [[Herald\|Herald]] [[Pralla\|Pralla]] is Pala.
+Esta religión y su filosofía de uno convirtiéndose en muchos puede estar ligeramente influenciada por la [[Fragmentación]] de [[Adonalsium]].[11] La filosofía detrás del Único es que el [[Reino Espiritual]] y el [[Más Allá]] son la misma cosa y que, cuando una persona muere, su alma va con su [[Investidura]] al Reino Espiritual. La mayoría de los filósofos del [[Cosmere]] no están de acuerdo con esta creencia.[12]
 
-### Language
-The Iriali script represents numbers using the same characters as they do their letters. Due to Middle-old Iriali experiencing a letter shift in the 3rd millennium some conversion needs to happen to be correctly understood in modern Iriali.
-They speak a language related to the Riran and Reshi languages. On Lumar, and likely other planets on their Path, they developed a written script that was written vertically, from top to bottom. While the language is no longer spoken on Lumar after the exodus of the Iriali, it is still known and taught to noblemen.
+Algunos iriali de [[Kasitor]] han llegado a ver a [[Cusicesh]] como un dios, aunque la mayoría sólo lo ve como una parte natural de la ciudad, y lo utiliza como sistema de medida del tiempo.[2] El nombre iriali de la [[Heraldo]] [[Pralla]] es Pala.[13]
 
-### Long Trail Tapestries
-During their many travels, the Iriali created various tapestries. These are woven from their golden hair, with ink writing on them. At least one tapestry is from the ‘forty-seventh count’. Some Iriali households are said to have them, but they generally don’t share them with outsiders. All of the Long Trail tapestries have the same information; records of visits to various planets the Iriali investigated as potential homelands. Most of them were deemed unsuitable, and many are thought to be mythological. Navigating using such a tapestry as a guide can be difficult, as while the Iriali used the Current to navigate, they had their own landmarks. Some of the tapestries use Silverlight as a prime reference point however. By Silverlight law, the Iriali tapestries belong to the Iriali themselves unless directly gifted. Any sale or transfer to another is forbidden. By the Space Age, most of the tapestries were missing or destroyed.
+### Idioma
 
-## History
-As part of their worship of One, the Iriali believe that they are part of something they call the "Long Trail," a series of seven Lands which all must be "attained" before they will become One again. The Fourth Land is [[Roshar\|Roshar]], which they arrived on from somewhere besides [[Ashyn\|Ashyn]] and separately from the rest of humanity. The Iriali traveled the cosmere as early as the third millennium in the Silverlight calendar.
-Shortly before the advent of the [[Night of Sorrows\|Night of Sorrows]], the Iriali left Roshar, traveling into [[Shadesmar\|Shadesmar]] through [[Perpendicularity\|perpendicularities]] created by [[Cusicesh the Protector\|Cusicesh the Protector]]. The land subsequently after [[Roshar\|Roshar]] may have been [[Scadrial\|Scadrial]], where there is a population of golden haired "fairy people" according to [[Maraga Dulcet\|Maraga Dulcet]].
-One of the subsequent lands is [[Lumar\|Lumar]], which they seemingly vanished from overnight about three hundred years before [[Hoid\|Hoid]] gained access to [[AonDor\|AonDor]] from [[Riina\|Riina]]. Their leaving the system had some kind of connection with the arrival of [[Xisis\|Xisis]] around the same time. During the Space Age, Iriali lived all over the cosmere, including in [[Zidorna\|Zidorna]] and [[Silverlight\|Silverlight]].
+La escritura iriali representa los números con los mismos caracteres que las letras. Debido al cambio que experimentaron las letras del iriali medio tardío en el tercer milenio,[fn 1] se debe llevar a cabo una conversión para comprenderlo correctamente según el iriali moderno.[14]
 
-## Trivia
-The Iriali will have a role to play during the space age of the [[Cosmere\|cosmere]]. Additionally Brandon has plans for stories that specifically expand on the Iriali but is unsure if he will ever get to them.
-A [[Spiritual Realm\|Spiritual Realm]] construct of Hoid, upon becoming self-aware of his own artificial nature, compared it to the Iriali experience, describing it as being "a puppet for raw [[Investiture\|Investiture]], propped up and speaking like the sock on a child’s hand." It is unknown whether this is commentary on the literal physical nature of the Iriali, or simply their philosophy/religious beliefs.
+Hablan una lengua emparentada con las lenguas de Rira y Reshi.[15] En Lumar, y probablemente en otros planetas de su Sendero, desarrollaron una escritura que se escribía verticalmente, de arriba abajo.[3] Aunque la lengua ya no se habla en Lumar tras el éxodo de los iriali, aún se conoce y se enseña a los nobles.[3]
 
+### Tapices del Largo Sendero
 
-https://coppermind.net/wiki/Iriali
+Durante sus numerosos viajes, los iriali crearon varios tapices. Están tejidos con su cabello dorado y tienen escritos de tinta. Al menos un tapiz es de la «cuadragesimoséptima cuenta». Se dice que algunos hogares iriali los tienen, pero no suelen compartirlos con extraños. Todos los tapices del Largo Sendero contienen la misma información: informes de visitas a varios planetas que los iriali investigaron como hogares potenciales. La mayoría fueron marcados como no aptos, y se cree que muchos son mitológicos. Navegar usando uno de estos tapices como guía puede ser complicado, dado que, aunque los iriali empleaban la Corriente para navegar, tenían sus propios puntos de referencia. Algunos de los tapices, sin embargo, usan Luzdeplata como punto de referencia principal. Según las leyes de Luzdeplata, estos tapices pertenecen a los iriali a menos que ellos mismos los regalen expresamente. Cualquier compra o transferencia a otros está prohibida. Para la Era Espacial, la mayoría de tapices habían desaparecido o sido destruidos.[14]
+
+## Historia
+
+Como parte de su culto al Uno, los iriali creen que forman parte de algo que llaman el «Largo Sendero», una serie de siete tierras que todos deben «alcanzar» antes de volver a ser Uno. La Cuarta Tierra es [[Roshar]],[1] a la que llegaron desde algún lugar aparte de [[Ashyn]] y por separado del resto de la humanidad.[16][17] La travesía de los iriali por el Cosmere se remonta al tercer milenio en el calendario de Luzdeplata.[14]
+
+Poco antes de la llegada de la [[Noche de las Penas]], los iriali abandonaron Roshar, viajando a [[Shadesmar]] a través de [[Perpendicularidad\|perpendicularidades]] creadas por [[Cusicesh el Protector]].[18] La tierra posteriormente después de [[Roshar]] puede haber sido [[Scadrial]], donde hay una población de «gente hada» de pelo dorado según [[Maraga Dulcet]].[19]
+
+Uno de los lugares posteriores[Nota 1] es [[Lumar]], de la que aparentemente desaparecieron de la noche a la mañana unos trescientos años antes de que [[Hoid]] accediera al [[AonDor]] a través de [[Riina]].[3] Su salida del sistema tuvo algún tipo de conexión con la llegada de [[Xisis]] por la misma época.[20] Durante la Era Espacial, los iriali vivían por todo el Cosmere, incluyendo [[Zidorna]] y [[Silverlight]].[21][14]
+
+## Curiosidades
+
+- Los iriali tendrán un papel que desempeñar durante la era espacial del [[Cosmere]].[22] Además, Brandon tiene planes para historias que expanden las de los iriali en concreto, aunque no está seguro de si llegará a escribirlas.[23]
+
+- Tras volverse consciente de su propia naturaleza artificial, un constructo de Hoid del [[Reino Espiritual]] la comparó con la experiencia iriali, describiéndola como «una marioneta de la [[Investidura]] en crudo, que se sostiene en pie y habla como el calcetín en la mano de un crío».[24] Se desconoce si este comentario se refiere a la naturaleza física de los iriali o simplemente a sus creencias filosóficas y religiosas.

@@ -1,14 +1,16 @@
-|**Sigo**|
+---
+url: "https://es.coppermind.net/wiki/Sigo"
+---
+|**Sigo **||
 |-|-|
-|**Type**|Spacecraft, DDF Ships|
-|**World of Origin**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|**Tipo **|Nave espacial, nave de la FDD|
+|**Mundo de origen **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
-The **Sigo** is a [[Starfighter\|starfighter]] used by the [[DDF\|DDF]].
-[[Nightstorm Flight\|Nightstorm Flight]] uses Sigo-fighters that are branded with the flight's logo. Two members of Nightstorm Flight, Callsign [[Vent (Skyward)\|Vent]], and [[Nightstorm pilot seven\|his brother]] fly blue fighters.
-Vent and his brother died during the fight at the shipyard, and the ships were presumably destroyed.
-[[Jeshua Weight\|Jeshua Weight]] used to fly a Sigo and, after retiring from the DDF, kept a pewter figure of a Sigo in the center of the glass case with her medals; [[Jorgen Weight\|Jorgen]] notes she was very protective of it. As a kid, Jorgen would stare at the model for hours and think about the glory of being a pilot.
+El **Sigo** es un [[Caza estelar\|caza estelar]] utilizada por la [[FDD]].[1]
 
+El [[Escuadrón Tormenta Nocturna]] utiliza cazas Sigo que llevan el logotipo del escuadrón. Dos miembros del escuadrón, identificador [[Conducto (Escuadrón)\|Conducto]], y [[Tormenta Nocturna Siete\|su hermano]] pilotan cazas azules.[2]
 
+Conducto y su hermano murieron durante la lucha en el astillero, y las naves fueron presumiblemente destruidas.[2]
 
-https://coppermind.net/wiki/Sigo
+[[Jeshua Weight]] solía pilotar un Sigo y, tras retirarse de la FDD, guardaba una figura de peltre de un Sigo en el centro de la vitrina con sus medallas; [[Jorgen Weight\|Jorgen]] señala que era muy protectora con ella. De niño, Jorgen se quedaba mirando el modelo durante horas y pensaba en la gloria de ser piloto.[3]

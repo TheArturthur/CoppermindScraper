@@ -1,31 +1,26 @@
-|**Rothan**|
+---
+url: "https://es.coppermind.net/wiki/Rothan"
+---
+|**Rothan **||
 |-|-|
-|**Abilities**|[[Regal\|Forms of Power]]|
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Regio\|Formas de poder]]|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Rothan** is a [[Singer\|singer]] on [[Roshar\|Roshar]] who wears [[Stormform\|stormform]] and leads Lady [[Leshwi\|Leshwi's]] soldiers during the [[True Desolation\|True Desolation]].
+**Rothan** es una [[Cantor\|cantora]] de [[Roshar]] en [[Forma tormenta\|forma tormenta]] y dirige a los soldados de lady [[Leshwi]] durante la [[Verdadera Desolación]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Con la forma tormenta, Rothan tiene una poderosa constitución. Parece que restalla con energía, y sus ojos rojos destellan chispas ocasionalmente. Normalmente, no busca entablar conversación; simplemente dice lo que piensa y espera que los demás lo entiendan. Se preocupa por [[Venli]] debido al aprecio que le tiene Leshwi.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-While in stormform, Rothan is powerfully built. He seems to crackle with energy, and his red eyes occasionally flash with sparks. He does not typically crave conversation; he simply speaks his mind and expects that others understand him. He cares about [[Venli\|Venli]] because of Leshwi's regard for her.
+El uso que Rothan hace de la forma tormenta indica que es una [[Regio\|Regia]] y que está vinculado a un [[Tormentaspren\|tormentaspren]].[2] La forma tormenta otorga varios poderes sobrenaturales, incluyendo fuerza y agilidad aumentadas y la habilidad de lanzar relámpagos rojos.[3][4] Es una soldado leal y bien entrenada.[5]
 
-## Attributes and Abilities
-Rothan's use of stormform indicates that he is a [[Regal\|Regal]] and that he is bonded to a [[Stormspren\|stormspren]]. Stormform grants several supernatural powers, including enhanced strength and agility and the ability to shoot red lightning. He is a loyal and well-trained soldier.
+## Historia
 
-## History
-Rothan, as head of her soldiers, accompanied [[Leshwi\|Leshwi]] and her entourage when she joined [[Raboniel\|Raboniel]] in capturing [[Urithiru\|Urithiru]]. Leshwi sent Rothan to be part of the group that made the first contact with humans in the tunnels under Urithiru while infiltrating the tower.
-When the [[Pursuer\|Pursuer's]] soldiers began attacking the humans in an effort to get to the infirmary and slaughter the unconscious [[Knights Radiant\|Knights Radiant]], Rothan's temperament and training held him and the rest of Leshwi's soldiers back from joining the fray, presumably until Leshwi herself began fighting.
+Rothan, como jefa de sus soldados, acompañó a [[Leshwi]] y su séquito cuando se unió a [[Rabeniel]] en la toma de [[Urithiru]].[6][7] Leshwi envió a Rothan para que formase parte del grupo que tendría el primer contacto con humanos en los túneles de debajo de Urithiru mientras se infiltraban en la torre.[7]
 
-
-
-https://coppermind.net/wiki/Rothan
+Cuando los soldados del [[Perseguidor]] empezaron a atacar a los humanos en un intento de llegar a la enfermería y asesinar a los [[Caballeros Radiantes]] inconscientes, el temperamento y el entrenamiento de Rothan la contuvieron a ella y al resto de los soldados de Leshwi de unirse a la refriega,[5] posiblemente esperando a que Leswhi en persona empezase a combatir.[8]

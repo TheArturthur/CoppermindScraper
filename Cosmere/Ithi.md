@@ -1,34 +1,29 @@
-|**Ithi**|
+---
+url: "https://es.coppermind.net/wiki/Ithi"
+---
+|**Ithi **||
 |-|-|
-|**Abilities**|[[Soulcaster\|Soulcaster]] |
-|**Profession**|[[Ardent\|Ardent]]|
-|**Religion**|[[Vorinism\|Vorinism]]|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Moldeador de almas]] ([[Sabio]])|
+|**Oficio **|[[Fervoroso]]|
+|**Religión **|[[Vorinismo]]🐱︎|
+|**Residencia **|[[Kholinar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Ithi** is a [[Soulcaster\|Soulcaster]] in [[Kholinar\|Kholinar]] on [[Roshar\|Roshar]]. She and her sister are tasked by [[Azure\|Azure]] with secretly feeding the [[Kholinar Wall Guard\|Kholinar Wall Guard]] by Soulcasting stone into food.
+**Ithi** es una [[Moldeador de almas\|moldeadora de almas]] en [[Kholinar]], en [[Roshar]]. [[Celeste]] les encarga a ella y a su hermana que alimenten en secreto a la [[Guardia de la Muralla de Kholinar]] moldeando piedra en comida.[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Abilities. [[#Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Ithi es una mujer de mediana o avanzada edad. Como resultado de ser una [[Sabio\|sabia]] del moldeado de almas, parece que le crecen enredaderas bajo la piel, por los ojos y por la cara.[1][2] Lleva en la mano un [[Fabrial\|fabrial]] moldeador de almas, alimentado por [[Luz tormentosa\|luz tormentosa]] contenida en grandes esmeraldas.[1] Como la mayoría de moldeadores de almas [[Alezi\|alezi]], es una [[Fervoroso\|fervorosa]] de la iglesia [[Vorin]].[1]
 
+## Habilidades
 
-## Appearance and Personality
-Ithi is a middle-aged or elderly woman. As a result of being a Soulcasting [[Savant\|savant]], she has vines seemingly growing underneath her skin, out of her eyes, and down her face. She wears a Soulcasting [[Fabrial\|fabrial]] on her hand that is powered by [[Stormlight\|Stormlight]] contained in large emeralds. Like most [[Alethi\|Alethi]] Soulcasters, she is an [[Ardent\|ardent]] of the [[Vorin\|Vorin]] church.
+Ithi es experta en el uso de su [[Fabrial\|fabrial]] moldeador de almas. Aunque ella y su hermana no son lo bastante poderosas como para alimentar a toda la ciudad, son capaces de mantener a toda la [[Guardia de la Muralla de Kholinar]] abastecida de comida en abundancia, incluso con "algo de sobra".[1] Comparte el fabrial con su hermana y así pueden seguir moldeando almas "sin descanso".[1]
 
-## Abilities
-Ithi is skilled in the use of her Soulcaster [[Fabrial\|fabrial]]. Although she and her sister are not powerful enough to feed the entire city, they are able to keep the entire [[Kholinar Wall Guard\|Kholinar Wall Guard]] supplied with plenty of food, with "some to spare". She shares the fabrial with her sister and they are therefore able to keep Soulcasting "nonstop".
+## Historia
 
-## History
-During the [[Siege of Kholinar\|Siege of Kholinar]], Highmarshal [[Azure\|Azure]] led the [[Kholinar Wall Guard\|Kholinar Wall Guard]] in defending the city against the [[Voidbringer\|Voidbringers]]. Food was very scarce in the city during the siege; the Voidbringers intentionally allowed refugees from the surrounding areas to enter the city and drain its resources. Under normal circumstances, the city's Soulcasters would have been able to make Soulcast food to sustain the populace for quite some time, but the invading army controlled [[Voidspren\|Voidspren]] known as "screamers" that could detect most uses of [[Stormlight\|Stormlight]], including fabrials, and alert the [[Fused\|Fused]].
-[[Kaladin\|Kaladin]] noticed that Azure seemed to control an unusual amount of food, and even used it to recruit people into her army. Azure eventually revealed a hidden series of chambers in the walls of the city. Azure entered the tunnels every night to cut out blocks of stone with her [[Shardblade\|Shardblade]] that Ithi and her sister would Soulcast into food. They avoided detection by the screamers by lining the room with [[Aluminum\|aluminum]] panels given to Azure by [[Hoid\|Hoid]].
+Durante el [[Asedio a Kholinar\|asedio a Kholinar]], la alta mariscal [[Celeste]] dirigió a la [[Guardia de la Muralla de Kholinar]] en la defensa de la ciudad contra los [[Portadores del Vacío]].[3] Durante el asedio, la comida escaseó en la ciudad; los Portadores del Vacío permitieron intencionadamente que los refugiados de los alrededores entrasen en la ciudad y agotasen sus recursos.[4] En circunstancias normales, los moldeadores de almas de la ciudad habrían sido capaces de hacer comida moldeada para mantener a la población durante bastante tiempo,[5] pero el ejército invasor controlaba [[Vacíospren\|vacíospren]] conocidos como "chillones" que podían detectar la mayoría de usos de [[Luz tormentosa\|luz tormentosa]], incluidos los fabriales, y alertar a los [[Fusionado\|Fusionados]].[3]
 
-
-
-https://coppermind.net/wiki/Ithi
+[[Kaladin]] se dio cuenta de que Celeste parecía controlar una cantidad inusual de comida, e incluso la utilizaba para reclutar gente en su ejército.[3] Esta acabó revelando una serie de cámaras ocultas en las murallas de la ciudad.[1] Celeste entraba en los túneles cada noche para cortar bloques de piedra con su [[Hoja esquirlada\|hoja esquirlada]] que Ithi y su hermana convertirían en comida.[1] Evitaron ser detectadas por los chillones forrando la habitación con paneles de [[Aluminio\|aluminio]] que [[Hoid]] le había dado a Celeste.[6][1]

@@ -1,20 +1,21 @@
-|**Yis**|
+---
+url: "https://es.coppermind.net/wiki/Yis"
+---
+|**Yis **||
 |-|-|
-|**Profession**|Leatherworker|
-|**Residence**|[[Warcamp\|The Alethi warcamps]]|
-|**Nationality**|[[Iriali\|Iriali]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|Peletero|
+|**Residencia **|[[Campamento de guerra\|Los campamentos de guerra alezi]]|
+|**Nacionalidad **|[[De Iri\|de Iri]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Yis** is an [[Iriali\|Iriali]] leatherworker on [[Roshar\|Roshar]]. He works in the warcamps on the [[Shattered Plains\|Shattered Plains]] during the [[War of Reckoning\|War of Reckoning]].
+**Yis** es un peletero [[Iriali\|iriali]] en [[Roshar]]. Trabaja en los campamentos de guerra de las [[Llanuras Quebradas]] durante la [[Guerra de la Venganza]].[1]
 
-## Appearance and Personality
-He has yellow eyes and golden hair with a metallic sheen. He wears his hair short and covers it with a cap to avoid attention. He seems to have some level of education, as he exhibits a relatively large vocabulary.
+## Apariencia y personalidad
 
-## History
-He was one of the lead leatherworkers in [[Dalinar Kholin\|Dalinar Kholin's]] warcamp. [[Adolin\|Adolin]] consulted Yis and his colleague, [[Avaran\|Avaran]], during the investigation into [[Elhokar\|Elhokar's]] broken saddle strap. Adolin showed Yis and Avaran the strap, and they agreed that it was sliced rather than torn. [[Janala\|Janala]] briefly interrupted, later calling the leatherworking shop "stinky". Yis and Avaran did not confirm Elhokar's theory that someone cut the strap intentionally, since they had seen similar cuts caused by loose buckles or improper storage. Adolin later visited more leatherworkers, and most of them agreed with Yis and Avaran's findings.
+Tiene los ojos amarillos y el pelo dorado con un brillo metálico. Lleva el pelo corto y lo cubre con un gorro para evitar llamar la atención. Parece tener cierto nivel de educación, ya que exhibe un vocabulario relativamente amplio.[1]
 
+## Historia
 
-
-https://coppermind.net/wiki/Yis
+Era uno de los principales peleteros del campamento de guerra de [[Dalinar Kholin]]. [[Adolin]] consultó a Yis y a su colega, [[Avaran]], durante la investigación de la correa rota de la silla de montar de [[Elhokar]]. Adolin mostró la correa a Yis y Avaran, y coincidieron en que estaba cortada en lugar de desgarrada. [[Janala]] interrumpió brevemente, llamando después «apestoso» al taller de peletería. Yis y Avaran no confirmaron la teoría de Elhokar de que alguien había cortado la correa intencionadamente, ya que habían visto cortes similares causados por hebillas sueltas o un almacenamiento inadecuado.[1] Más tarde, Adolin visitó a más curtidores y la mayoría coincidió con las conclusiones de Yis y Avaran.[2]

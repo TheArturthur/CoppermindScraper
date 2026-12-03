@@ -1,23 +1,25 @@
-|**Kurshina**|
+---
+url: "https://es.coppermind.net/wiki/Kurshina"
+---
+|**Kurshina **||
 |-|-|
-|**Spouse**|[[Ashravan\|Ashravan]]|
-|**Died**||
-|**Titles**|Empress of the [[Rose Empire\|Rose Empire]]|
-|**Nationality**|[[Grand\|Grand]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Emperor's Soul\|The Emperor's Soul]]*|
+|**Cónyuge **|[[Ashravan]]|
+|**Fallecido **|[1]|
+|**Títulos **|Emperatriz del [[Imperio Rosa]]|
+|**Nacionalidad **|[[Grande]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Kurshina** is the former Empress of the [[Rose Empire\|Rose Empire]] on [[Sel\|Sel]].
+**Kurshina** es la antigua emperatriz del [[Imperio Rosa]] de [[Sel]].[2]
 
-## Appearance and Personality
-Kurshina has red hair. Little else is known about her, but she is likely close in age to her husband, Emperor Ashravan, who is forty.
+## Apariencia y personalidad
 
-## History
-During an assassination attempt against Ashravan by the [[Glory Faction\|Glory Faction]], Kurshina was killed and Ashravan sustained a brain injury that put him in a vegetative state. Kurshina's death allowed the [[Arbiter\|arbiters]] from the [[Heritage Faction\|Heritage Faction]] to keep Ashravan's condition secret from the empire, since tradition allowed him to have a mourning period of one hundred days. The arbiters publicly claimed that Ashravan had sequestered himself while he mourned, enlisting [[Shai\|Shai]] to try to make an [[Essence Mark\|Essence Mark]] and fix Ashravan's mind before the end of the mourning period.
-During Shai's detailed research into Ashravan's life, she discovered that Ashravan's first love from a storybook had red hair; Shai believed that this subconsciously drew him to Kurshina. She also discovered that Ashravan once nearly had an affair.
-After Ashravan was stamped with Shai's Essence Mark and woke up, he remembered Kurshina's death. Shai could see that this caused him intense grief, although he hid it quickly. He later vowed to punish his wife's murderers.
+Kurshina tiene el pelo rojo.[3] Poco más se sabe sobre ella, aunque es probable que tenga una edad similar a la de su esposo, el emperador Ashravan, que tiene cuarenta años.[1]
 
+## Historia
 
+Durante un intento de asesinato contra Ashravan por parte de la [[Facción Gloria]], Kurshina es asesinada y Ashravan sufre una lesión cerebral que lo deja en estado vegetativo.[1] La muerte de Kurshina permite a los [[Árbitro\|árbitros]] de la [[Facción de la Herencia]] ocultar al imperio el estado de Ashravan, ya que la tradición le permite realizar un periodo de luto de cien días.[1] Los árbitros proclaman públicamente que Ashravan se ha recluido durante el luto, y contratan a [[Shai]] para intentar crear una [[Marca de Esencia]] y arreglar la mente de Ashravan antes de que termine el periodo de luto.[1]
 
-https://coppermind.net/wiki/Kurshina
+Durante la detallada investigación de Shai sobre la vida de Ashravan, descubre que el primer amor de Ashravan, sacado de un cuento, tenía el pelo rojo. Shai cree que esto atrajo a Ashravan inconscientemente hacia Kurshina.[3] También descubre que estuvo cerca de tener una aventura amorosa.[3]
+
+Ashravan, tras ser estampado con la Marca de Esencia de Shai y despertar, recuerda la muerte de Kurshina. Shai puede observar que este hecho le causa un dolor intenso, aunque lo oculta rápidamente.[2] Más tarde jura castigar a los asesinos de su esposa.[4]

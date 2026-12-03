@@ -1,21 +1,23 @@
-|**Sani**|
+---
+url: "https://es.coppermind.net/wiki/Sani"
+---
+|**Sani **||
 |-|-|
-|**Born**|c. 1148|
-|**Residence**|[[Hearthstone\|Hearthstone]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Nacido en **|c. 1148[1]|
+|**Residencia **|[[Piedralar]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Sani** is a girl from [[Hearthstone\|Hearthstone]] in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]].
+**Sani** es una chica de [[Piedralar]] en [[Alethkar]], [[Roshar]].[1]
 
-## Appearance and Personality
-She is a beautiful [[Darkeyed\|darkeyed]] girl with pure black hair. After suffering an injury, she only has four fingers on her left hand.
+## Apariencia y personalidad
 
-## History
-Around the year 1163, when she was fifteen years old, Sani suffered a serious hand injury. She was treated by [[Lirin\|Lirin]] and a ten-year-old [[Kaladin\|Kaladin]], who was in training to be a surgeon. Kaladin showed up late and Lirin had already anesthetized Sani with [[Winterwort\|winterwort]], putting her to sleep while they worked on her hand. Sani's injury was to her safehand and she was only dressed in a shift, but Kaladin did not care, unlike some of his friends. He tried to stay calm and focused.
-Sani's injury was not life-threatening, but her hand was mangled; her broken fingers had not been set properly, and the wound was poorly cleaned and bandaged. Lirin was proud that Kaladin correctly discerned that one of the fingers, which had a compound fracture, would need to be removed. Lirin amputated Sani's finger, set the other broken fingers with splints, sutured the wound, and disinfected her hand with [[Lister's oil\|lister's oil]]. Kaladin noted that her family would probably be angry at Lirin since he could not save the finger, even though there was nothing he could have done. However, they would still make a donation that would help his parents buy food.
+Es una hermosa muchacha [[Ojos oscuros\|ojos oscuros]] de pelo negro puro. Solo tiene cuatro dedos en la mano izquierda tras sufrir una herida.[1]
 
+## Historia
 
+En torno al año 1163, cuando tenía quince años, Sani sufrió una grave lesión en la mano. Fue tratada por [[Lirin]] y [[Kaladin]] cuando tenía diez años y se estaba formando para ser cirujano. Kaladin llegó tarde y Lirin ya había anestesiado a Sani con [[Hierba de invierno\|hierba de invierno]], durmiéndola mientras trabajaban en su mano. La herida de Sani era en la mano segura y solo iba vestida con un camisón, pero a Kaladin no le importaba, a diferencia de algunos de sus amigos. Intentó mantener la calma y la concentración.[1]
 
-https://coppermind.net/wiki/Sani
+La herida de Sani no ponía en peligro su vida, pero tenía la mano destrozada; los dedos rotos no se habían colocado correctamente y la herida estaba mal limpiada y vendada. Lirin se sintió orgullosa de que Kaladin discerniera correctamente que uno de los dedos, que tenía una fractura compuesta, tendría que ser extirpado. Lirin amputó el dedo de Sani, entablilló los otros dedos rotos, suturó la herida y desinfectó su mano con [[Aceite de lister\|aceite de lister]]. Kaladin señaló que su familia probablemente estaría enfadada con Lirin, ya que él no pudo salvar el dedo, aunque no hubo nada que pudiese haber hecho. Sin embargo, aún así harían una donación que ayudaría a sus padres a comprar comida.[1]

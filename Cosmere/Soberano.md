@@ -1,10 +1,12 @@
-**The Sovereign** is a historical figure in .
-He helps the southern society recover from the [[Catacendre\|Ice Death]] by gifting them  that enabled those touching them to tap [[Brass\|Feruchemical heat]]. He becomes their leader, both socially and spiritually, and later travels with some of his priests to a [[Sovereign's temple\|temple]] in the  of [[Elendel Basin\|Elendel Basin]] where he stores the [[Bands of Mourning\|Bands of Mourning]].
+---
+url: "https://es.coppermind.net/wiki/Soberano"
+---
+**El Soberano** es una figura histórica en el [[Scadrial del sur]] responsable de la creación de los [[Brazales de Duelo (in-world)\|Brazales de Duelo]].
 
-## Spoiler Warning
-The following link contains major spoilers for the **. Please be very sure you have either read the book or are happy to be spoiled on some major points of the story.
+Ayudó a la sociedad sureña a recuperarse de la [[Catacendro\|Muerte de Hielo]] obsequiándoles [[Mente de metal liberada\|medallones]] que permitían a quienes los tocaban decantar [[Latón\|calor feruquímico]]. Se convirtió en su líder, tanto social como espiritualmente, y más tarde viajó con algunos de sus sacerdotes a un [[Templo del Soberano\|templo]] en la [[Cordillera de Seran\|cordillera de Seran]] de la [[Cuenca de Elendel]], donde almacenó los Brazales de Duelo.
+
+## Advertencia de spoiler
+
+El siguiente enlace contiene spoilers importantes de la [[Mistborn (saga)\|saga Mistborn]]. Asegúrate de haber leído los libros o de que no te importa que te desvelen algunos de los puntos principales de la historia.
 
 [[Kelsier\|SPOILERS AHEAD]]
-
-
-https://es.coppermind.net/wiki/Soberano

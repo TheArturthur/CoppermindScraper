@@ -1,33 +1,34 @@
-|**Tomor**|
+---
+url: "https://es.coppermind.net/wiki/Tomor"
+---
+|**Tomor **||
 |-|-|
-|**Relatives**|[[Falilar\|Falilar]] |
-|**Skills**|[[Artifabrian\|Artifabrian]]|
-|**Profession**|[[Ardent\|Ardent]]|
-|**Religion**|[[Vorin\|Vorinism]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Parientes **|[[Falilar]] (tío)|
+|**Habilidades **|[[Artifabriano]]|
+|**Oficio **|[[Fervoroso]]|
+|**Religión **|[[Vorinismo]]|
+|**Residencia **|[[Urithiru]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*A Radiant still fights, Tomor, and he needs your device to climb between floors.*”
-\-Navani[1]
+>“*Todavía queda un Radiante luchando, Tomor, y necesita tu dispositivo para moverse de planta a planta. *”
+>\- Navani[1]
 
+**Tomor** es un [[Fervoroso\|fervoroso]] que trabaja como ingeniero junior/[[Artifabriano\|artifabriano]] en [[Roshar]]. Es sobrino de [[Falilar]].[2]
 
-**Tomor** is an [[Ardent\|ardent]] who serves as a junior engineer/[[Artifabrian\|artifabrian]] on [[Roshar\|Roshar]]. He is the nephew of [[Falilar\|Falilar]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Tomor is a bald, darkeyed youth. He is enthusiastic about his engineering projects.
+Tomor es un joven calvo ojos oscuros.[2] Es un entusiasta de sus proyectos de ingeniería.[3]
 
-## History
-At [[Urithiru\|Urithiru]], [[Navani\|Navani]] asked Tomor and [[Falilar\|Falilar]] to work on a new set of lift [[Fabrial\|fabrials]] working on the same principles as the *[[Fourth Bridge\|Fourth Bridge]]*. In the process of their design work, they created a prototype that was a wrist-mounted personal lifting fabrial which enabled the bearer to engage and disengage the conjoined rubies, moving in whichever direction they desired for a short period of time. Navani tested the device, then gave Tomor the go-ahead to continue work on the personal fabrial idea.
+## Historia
 
->“*Walking outside the tower, and don't want to go all the way to the central shaft to catch a lift? No problem. Zip! All the way up high.*”
-\-Tomor[3]
+En [[Urithiru]], [[Navani]] pidió a Tomor y [[Falilar]] que trabajasen en un nuevo conjunto de [[Fabrial\|fabriales]] elevadores que funcionasen con los mismos principios que el *[[Cuarto Puente]]*. En el proceso de su trabajo de diseño, crearon un prototipo que era un fabrial de elevación personal montado en la muñeca que permitía al portador enganchar y desenganchar los rubíes unidos, moviéndose en la dirección que desease durante un breve periodo de tiempo. Navani probó el dispositivo y dio luz verde a Tomor para que siguiese trabajando en la idea del fabrial personal.[2]
 
-After working on the design, Tomor presented Navani with an updated version of the personal fabrial built into a leather glove. He excitedly explained to her how it worked as he tied it onto her arm, then insisted that she try it. Reluctantly—and to the delight of the room's other occupants—she did so, then gave Tomor suggestions as to how to improve the design.
-After the occupation of Urithiru by the [[Fused\|Fused]] and Navani's subsequent agreement to continue her scholarship under [[Raboniel\|Raboniel's]] supervision, Tomor was set to work recalculating the math on certain schematics. Realizing that he was junior enough not to be escorted in and out of the work area, Navani requested that Tomor sneak his glove prototype to [[Kaladin\|Kaladin]]. Including a map to the weights on the twentieth floor with the device, Tomor managed to hide the fabrial from the Fused; the [[Sibling\|Sibling]] later led [[Dabbid\|Dabbid]] to its location.
+>“*¿Que está fuera de la torre y no quiere caminar hasta el hueco central para subir a un elevador? No hay problema. ¡Zas! Ya está arriba del todo.*”
+>\- Tomor[3]
 
+Tras trabajar en el diseño, Tomor presentó a Navani una versión actualizada del fabrial personal integrado en un guante de cuero. Le explicó con entusiasmo cómo funcionaba mientras se lo ataba al brazo e insistió en que lo probase. A regañadientes (y para regocijo de los demás ocupantes de la sala) así lo hizo, y luego dio a Tomor sugerencias sobre cómo mejorar el diseño.[3]
 
-
-https://coppermind.net/wiki/Tomor
+Tras la ocupación de Urithiru por los [[Fusionado\|Fusionados]] y el posterior acuerdo de Navani para continuar su formación bajo la supervisión de [[Rabeniel]], Tomor se puso manos a la obra para recalcular las matemáticas de ciertos esquemas. Al darse cuenta de que era lo suficientemente joven como para no ser escoltado dentro y fuera del área de trabajo, Navani pidió a Tomor que le pasase a hurtadillas su prototipo de guante a [[Kaladin]]. Incluyendo un mapa de las pesas de la vigésima planta con el dispositivo, Tomor consiguió esconder el fabrial de los ojos del Fusionado; más tarde, el [[Hermano]] condujo a [[Dabbid]] hasta su ubicación.[1][4]

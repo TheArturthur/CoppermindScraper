@@ -1,14 +1,14 @@
-|**Cali**|
+---
+url: "https://es.coppermind.net/wiki/Cali"
+---
+|**Cali **||
 |-|-|
-|**Abilities**|[[/wiki/Knights Radiant#Squires]] for [[Order of Skybreakers\|Order of Skybreakers]]|
-|**Groups**|[[Order of Skybreakers\|Skybreaker]] squire|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Caballeros Radiantes\|Escudero Radiante]] de la [[Orden de los Rompedores del Cielo]]|
+|**Grupo **|Escudera de [[Orden de los Rompedores del Cielo\|Rompedor del Cielo]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Cali** is a [[Skybreaker\|Skybreaker]] squire under Skybreaker masters, [[Ki\|Ki]] and [[Warren\|Warren]].
-She competes against [[Szeth\|Szeth]] in a martial competence test over the [[Purelake\|Purelake]], to test their ability with their [[Surge\|surges]]. The squires have to throw bags of coloured powder at each other and avoid being hit. During the test Szeth bends a pole out of Cali's reach preventing her from  getting a bag.
+**Cali** es una escudera de [[Orden de los Rompedores del Cielo\|Rompedor del cielo]] bajo enseñanza de los maestros Rompedores del Cielo [[Ki]] y [[Warren]].
 
-
-
-https://coppermind.net/wiki/Cali
+Ella compite contra [[Szeth]] en una prueba de competencia marcial sobre el [[Lagopuro]], para probar su habilidad con las [[Potencia\|potencias]]. Los escuderos tienen que arrojar bolsas rellenas de polvo de color a los demás y evitar ser golpeados. Durante la prueba Szeth dobla un poste fuera del alcance de Cali evitando que consiga una bolsa.[1]

@@ -1,13 +1,14 @@
-|**Kammar**|
+---
+url: "https://es.coppermind.net/wiki/Kammar"
+---
+|**Kammar **||
 |-|-|
-|**Related to**|Szeth|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Relacionado con **|Szeth|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Kammar** is an ancient fighting stance developed on [[Roshar\|Roshar]].
-Kammar is designed to defeat enemies without harming them, and so is considered a peaceful form. It focuses on grabbing people and immobilizing them by using their own weight against them. Only the hands are  used in kammar.
-[[Szeth\|Szeth]] is trained in kammar, so it is possible that this is a [[Shin\|Shin]]-specific art. The grabbing motions are ideal for [[Surgebinding\|infusing]] people with [[Stormlight\|Stormlight]], so Szeth is dangerous even with it alone, and without a [[Shardblade\|Shardblade]].
+**Kammar** es una antigua postura de combate desarrollada en [[Roshar]].[1]
 
+Kammar está diseñado para derrotar a los enemigos sin hacerles daño, por lo que se considera una forma pacífica.[1] Se centra en agarrar a las personas e inmovilizarlas utilizando su propio peso contra ellas. Realizando el kammar sólo se utilizan las manos.
 
-
-https://coppermind.net/wiki/Kammar
+[[Szeth]] está adiestrado en kammar,[2] por lo que es posible que se trate de un arte específico [[Shin\|shin]]. Los movimientos de agarre son ideales para [[Potenciación\|infundir]] a la gente con [[Luz tormentosa\|luz tormentosa]],[1] por lo que Szeth es peligroso incluso usando únicamente la postura, sin una [[Hoja esquirlada\|hoja esquirlada]].[2]

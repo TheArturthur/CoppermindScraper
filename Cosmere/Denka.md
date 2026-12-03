@@ -1,12 +1,12 @@
-|**Denka**|
+---
+url: "https://es.coppermind.net/wiki/Denka"
+---
+|**Denka **||
 |-|-|
-|**Region**|[[Dayside\|Dayside]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Lado Diurno]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Denka** is a nation on the Dayside of [[Taldain\|Taldain]].
-Denka is located on the northeast edge of the Dayside continent. It is bordered by [[Deep sand\|deep sand]] to the west, [[Seevis\|Seevis]] to the south, and the northern [[Border Ocean\|Border Ocean]] to the north.
+**Denka** es una nación del Lado Diurno de [[Taldain]].
 
-
-
-https://coppermind.net/wiki/Denka
+Denka se encuentra en el extremo noreste del continente del Lado Diurno. Limita al oeste con la [[Arena profunda\|arena profunda]], al sur con [[Seevis]] y al norte con el [[Océano Limítrofe\|océano Limítrofe]].[1]

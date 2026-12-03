@@ -1,18 +1,16 @@
-|**Callins Geffenry**|
+---
+url: "https://es.coppermind.net/wiki/Callins_Geffenry"
+---
+|**Callins Geffenry **||
 |-|-|
-|**[[House Geffenry\|House Geffenry]]**|
-|**Siblings**|[[Ardous Geffenry\|Ardous]]|
-|**Relatives**|[[Crews Geffenry\|Crews]]|
-|**Died**|1022 [[Final Empire\|FE]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**[[Casa Geffenry]] **||
+|**Hermanos **|[[Ardous Geffenry\|Ardous]]|
+|**Parientes **|[[Crews Geffenry\|Crews]]|
+|**Fallecido **|1022 [[Imperio Final\|IF]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-For the resident of [[Hearthstone\|Hearthstone]] on [[Roshar\|Roshar]], see [[Callins\|Callins]].
-**Callins Geffenry** is a [[Noble\|noble]] of [[House Geffenry\|House Geffenry]] in the [[Final Empire\|Final Empire]].
-He and his brother [[Ardous Geffenry\|Ardous]] were killed in retaliation to the murder of [[Charrs Entrone\|Charrs Entrone]], although they were both innocent.
+**Callins Geffenry** es un [[Noble\|noble]] de la [[Casa Geffenry]] en el [[Imperio Final]].
 
-
-
-https://coppermind.net/wiki/Callins_Geffenry
+Él y su hermano [[Ardous Geffenry\|Ardous]] fueron asesinados en respuesta por el asesinato de [[Charrs Entrone]], aunque ambos eran inocentes.[1]

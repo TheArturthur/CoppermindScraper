@@ -1,19 +1,20 @@
-|**Dob**|
+---
+url: "https://es.coppermind.net/wiki/Dob"
+---
+|**Dob **||
 |-|-|
-|**Profession**|Stable hand|
-|**Homeworld**|[[Threnody\|Threnody]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows for Silence in the Forests of Hell\|Shadows for Silence in the Forests of Hell]]*|
+|**Oficio **|Mozo de cuadra|
+|**Mundo natal **|[[Treno]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras por Silencio en los bosques del infierno]]*|
 
->“* I'm an idiot, mam. Not a fool.*”
-\- Dob[1]
+>“* Soy idiota, señora mía, pero no tonto. *”
+>\- Dob[1]
 
+**Dob** es un anciano mozo de cuadra de la [[Posada de Silencio\|posada de Silencio]] en los [[Bosques del infierno\|bosques del infierno]] de [[Treno]].[1]
 
-**Dob** is an elderly stable hand at [[Silence's waystop\|Silence's waystop]] in the [[Forests of Hell\|Forests of Hell]] on [[Threnody\|Threnody]].
-Dob takes care of the horses of people who stay at the waystop. He is under standing orders to leave watering for last, in case Silence wants to add [[Wetleek\|wetleek]] sap to their water in order to track bounties. He sleeps in the stable with the horses.
-Dob has worked at the waystop since before [[William Montane\|William Montane's]] death; he is a loyal man. However, Dob is not terribly intelligent, and [[Silence Montane\|Silence Montane]] thinks that he has no idea that she is the White Fox. On the contrary, Dob is fully aware of her secret identity. When Silence returns from hunting [[Chesterton Divide\|Chesterton Divide]], carrying [[William Ann\|William Ann]], both injured from the withering touch of shades, Dob pours silver dust on the two of them to save their lives.
-After his chores are done, Dob likes to smoke his pipe on the waystop's porch.
+Dob cuida de los caballos de la gente que se aloja en la posada.[1] Tiene órdenes permanentes de dejar el abrevado para el final, por si Silencio quiere añadir savia de [[Puerromojado\|puerromojado]] a su agua para rastrear recompensas. Duerme en el establo con los caballos.
 
+Dob trabaja en la posada desde antes de la muerte de [[William Montane]]; es un hombre leal.[1] Sin embargo, Dob no es muy inteligente, y [[Silencio Montane]] cree que no tiene ni idea de que ella es el Zorro Blanco. Por el contrario, Dob es plenamente consciente de su identidad secreta. Cuando Silencio regresa de la cacería de [[Chesterton Divide]], llevando consigo a [[William Ann]], ambas heridas por el toque fulminante de las umbras, Dob vierte polvo de plata sobre las dos para salvarles la vida.
 
-
-https://coppermind.net/wiki/Dob
+Cuando termina sus tareas, a Dob le gusta fumar su pipa en el porche de la posada.[1]

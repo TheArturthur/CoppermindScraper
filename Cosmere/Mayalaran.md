@@ -1,110 +1,106 @@
-|**Mayalaran**|
+---
+url: "https://es.coppermind.net/wiki/Mayalaran"
+aliases:
+  - "Maya"
+---
+|**Mayalaran **||
 |-|-|
-||
-|**Abilities**|[[Nahel bond\|Nahel bond]], [[Order of Edgedancers\|Edgedancer]] magic, [[Splinter\|Splinter]] of [[Cultivation\|Cultivation]]|
-|**Aliases**|Maya|
-|**Groups**|[[Unoathed\|Unoathed]]|
-|**Species**|[[Cultivationspren\|Cultivationspren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|![[attachments/200px-Mayalaran_Portrait_by_Nozomi.jpg]]||
+|**Capacidades **|[[Vínculo Nahel]], magia [[Orden de los Danzantes del Filo\|Danzante del Filo]], [[Astilla]] de [[Cultivación]]|
+|**Apodos **|Maya|
+|**Grupo **|[[Injuramentados]]|
+|**Especie **|[[Cultivacispren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
->“*We! CHOSE!*”
-\-Mayalaran[1]
+>“*¡NOSOTROS! ¡ESCOGIMOS! *”
+>\- Mayalaran[1]
 
+**Mayalaran** es una [[Cultivacispren\|cultivacispren]] [[Ojomuerto\|ojomuerta]][2] que estuvo vinculada con un [[Danzante del Filo]] antes de la [[Traición]].[3] Actualmente es la [[Hoja esquirlada\|hoja esquirlada]] de [[Adolin Kholin]], que la llama **Maya**.[4]
 
-**Mayalaran** is a [[Deadeye\|deadeye]] [[Cultivationspren\|cultivationspren]] who was bonded to an [[Order of Edgedancers\|Edgedancer]] before the [[Recreance\|Recreance]]. She is currently the [[Shardblade\|Shardblade]] of [[Adolin Kholin\|Adolin Kholin]], who nicknames her **Maya**.
+## Apariencia y personalidad
 
-## Contents
+![[attachments/250px-Maya.jpg|]] 
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
+### Apariencia
 
-1. [[#Appearance]] 
-1. [[#Personality]] 
+El aspecto de Maya en [[Shadesmar]] es el de una mujer con arañazos alrededor de los ojos, como cicatrices descoloridas.[5] Antes de la liberación de [[Ba-Ado-Mishram]], no tenía ojos, y parecía un cuadro con los rasgos arañados en lugar de simples cuencas vacías.[6][7] Sus rasgos parecen hechos de cordeles tensos, cenicientos, del grosor de un pelo,[6] lo que le da a su piel la apariencia de tela basta[7], cuerda[8] o enredaderas marrones.[9] Tiene las manos de cristal y las uñas largas.[9][2]
 
+En el [[Reino Físico]], Maya se manifiesta como una hoja esquirlada. Su forma es como una versión más grande de una espada larga normal, y guarda cierto parecido con los enormes mandobles que tradicionalmente empuñan los [[Comecuernos\|comecuernos]]. Su superficie es austeramente lisa, sinuosa como una anguila, con promontorios en la parte trasera como cristales crecientes.[10] Cuando es invocada, la bruma que desprende tiene la forma de enredaderas.[3]
 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
+### Personalidad
 
-2. [[#Bond to Adolin]] 
+>“*Soy una soldado. Sé qué cosas inspiran a los soldados. Tienes buen aspecto. *”
+>\- Maya a Adolin[11]
 
+Como [[Ojomuerto\|ojomuerto]], Maya no hablaba y casi no expresaba su personalidad.[7][9][4] Su personalidad comenzó a resurgir lentamente después del juicio en [[Integridad Duradera]],[1][12] y luego comenzó a volver con fuerza después de visitar la renacida [[Urithiru]].[11]Tiene una sólida comprensión de las tácticas y el pensamiento estratégico, y pensar en ello la ayuda a concentrarse. Está chapada a la antigua y se considera una soldado.[11][13]
 
-3 History. [[#History]] 
+A diferencia de [[Spren\|spren]] como [[Syl]] o [[Patrón]], que son «inocentes en lo que respecta al romance y la intimidad», ella ha vivido su vida rodeada de soldados, por lo que disfruta con las bromas groseras, incluyendo burlarse de [[Adolin]] llamándole zorrón y utilizando jerga táctica como indirectas.[14] Apoya mucho a Adolin y le anima a buscar la ayuda que necesita. Desafía sus ideas autodestructivas y trata de empujarlo a curarse, porque está agradecida por la curación que él le ayudó a encontrar.[13][15] Está familiarizada con los [[Fusionado\|Fusionados]] por su tiempo con anteriores [[Caballeros Radiantes\|Radiantes]], siendo capaz de identificar a [[Abidi\|Abidi el Monarca]] cuando aparece en la [[Puerta Jurada]] de Puerta JAzir.[16]
 
-3. [[#The Recreance]] 
-3. [[#The War of Reckoning .281167-1174.29]] 
-3. [[#The True Desolation .281174-.29]] 
-3. [[#Resurrection]] 
-3. [[#Battle of Azimir]] 
-3. [[#Post-Stormfall]] 
+Como muchos de los [[Spren\|spren verdaderos]], Maya considera que los [[Honorspren\|honorspren]] son estirados y aburridos.[17]
 
+Adolin se siente aliviado al oír su risa en Azimir antes de la ocupación.[14]
 
-4 Notes. [[#Notes]] 
+## Atributos y habilidades
 
+### Vínculo con Adolin
 
-## Appearance and Personality
- 
-### Appearance
-For more images, see [[Mayalaran/Gallery\|/Gallery]].
-Maya's appearance in [[Shadesmar\|Shadesmar]] is that of a woman with scratches around her eyes like faded scars. Previous to [[Ba-Ado-Mishram\|Ba-Ado-Mishram]]’s release, she had no eyes, and looked like a painting with the features scratched out rather than simply empty sockets. Her features seem to be made of ashen brown cords the thickness of hair, giving her skin the appearance of rough cloth, string or brown vines. She has crystalline hands with long nails.
-In the [[Physical Realm\|Physical Realm]], Maya appears as a Shardblade. The blade itself is shaped like a larger version of a standard longsword, and bears some resemblance to the enormous two-handed broadswords traditionally wielded by the [[Horneater\|Horneaters]]. The cutting edge is smooth and sinuous, like an eel, while the back has ridges of crystal. When summoned, the mist it forms from is in the shape of vines.
+Maya y [[Adolin]] tienen un vínculo único de naturaleza desconocida. No otorga a Adolin [[Potenciación\|potenciación]] y él no hace [[Ideales\|juramentos]], pero ha revivido a Maya de su estado de [[Ojomuerto\|ojomuerto]], devolviéndole la capacidad de comunicarse. A partir de *[[Viento y verdad]]*, puede hablar mentalmente con Adolin.[11] Su comunicación funciona incluso a grandes distancias, aunque se limita a sentimientos y palabras sueltas.[18][19] Adolin puede ver a través de sus ojos en [[Shadesmar]],[17] y puede invocarla sin la espera estándar de diez latidos.[15] Puede cambiar de forma, pero no tanto como un [[Spren\|spren Radiante]].[20]
 
-### Personality
->“*I am a soldier. I know what inspires soldiers. You look good. *”
-\-Maya to Adolin[11]
+Como todos los [[Injuramentados]], puede ser invocada como una espada. Tras la creación de [[Represalia]], se trata de un rasgo único entre los [[Spren\|spren]] sin vínculo y los [[Ojomuerto\|ojomuertos]]. Según Maya, es un efecto secundario del Juramento reforjado. También puede viajar a [[Shadesmar]], incluso después de [[Caetormenta]], que es una habilidad única para ella.[5] Es capaz de nadar a través de las cuentas para viajar rápidamente por Shadesmar, como todos los [[Ojomuerto\|ojomuertos]].[15] Es capaz de comunicarse con otros ojomuertos, incluso reclutarlos y pedirles ayuda. Durante la [[Batalla de Azimir\|batalla por la Puerta Jurada]] que precedió al [duelo de campeones]], utilizó estas habilidades para reunir a unos cincuenta ojomuertos, nueve de los cuales trabajaron con ella para formar los [[Injuramentados]].[17]
 
+## Historia
 
-As a [[Deadeye\|deadeye]], Maya was non-verbal and expressed almost no personality. Her personality began to slowly reemerge after the trial at [[Lasting Integrity\|Lasting Integrity]], and then truly began to return in force after visiting the reawakened [[Urithiru\|Urithiru]].She has a solid grasp on tactics and strategic thinking, and thinking about it helps her focus. She is old-fashioned, and considers herself a soldier.
-Unlike [[Spren\|spren]] like [[Syl\|Syl]] or [[Pattern\|Pattern]], who are “innocent in the ways of romance and intimacy,” she has lived her life around soldiers, and so enjoys crass jokes, including teasing [[Adolin\|Adolin]] by calling him a slut and using tactical lingo as innuendo. She supports Adolin very much, and encourages him to seek the help he needs. She challenges his self-defeating ideas and tries to push him to heal, because she is grateful for the healing he helped her find. She is familiar with the [[Fused\|Fused]] from her time with previous [[Knight Radiant\|Radiants]], being able to identify [[Abidi\|Abidi the Monarch]] when he appears at the [[Azir\|Azish]] [[Oathgate\|Oathgate]].
-Like many of the [[/wiki/Spren#True Spren]], Maya considers the [[Honorspren\|honorspren]] to be stuffy and boring.
-Adolin is relieved to hear her laugh in Azimir before the occupation.
+### La Traición
 
-## Attributes and Abilities
-### Bond to Adolin
-Maya and [[Adolin\|Adolin]] have a unique bond of an unknown nature. It does not grant Adolin [[Surgebinding\|surgebinding]] and he does not swear [[Ideals\|oaths]], but it has revived Maya from her [[Deadeye\|deadeye]] state, restoring her ability to communicate. As of [[Wind and Truth\|Wind and Truth]], she can speak mentally with Adolin. Their communication works even across great distances, though it becomes limited to feelings and individual words. Adolin can see through her eyes in [[Shadesmar\|Shadesmar]], and he can summon her without the standard ten heartbeat wait. She can change her shape, but not nearly to the extent of a [[/wiki/Spren#True Spren 2]].
-Like all the [[Unoathed\|Unoathed]], she can be summoned as a blade. After [[Retribution\|Retribution]]’s creation, this is a unique trait among unbonded [[Spren\|spren]] and [[Deadeye\|deadeyes]]. According to Maya, this is a side-effect of the reforged Oathpact. She can also travel to [[Shadesmar\|Shadesmar]], even after [[Stormfall\|Stormfall]], which is an ability unique to her.She is able to swim through the beads to quickly travel Shadesmar, like all [[Deadeye\|deadeyes]]. She is able to communicate with other deadeyes, including recruiting them and asking them for help. During the [[Battle of Azimir\|battle for the Azish Oathgate]] leading up to the [[Contest of champions\|contest of champions]], she used these abilities to gather around fifty deadeyes, nine of whom worked with her to form the [[Unoathed\|Unoathed]].
+Mayalaran fue asesinada por el Danzante del Filo con el que estaba vinculada cuando abandonó sus juramentos, al creer que el [[Vínculo Nahel\|vínculo Nahel]] traería la destrucción a [[Roshar]] de la misma forma que fue destruida la tierra natal de los humanos, [[Ashyn]].[21] Durante el juicio de Adolin, Maya revela que ella, junto con el resto de ojomuertos, eligieron sacrificarse a través de la Traición: fueron compañeros fieles hasta el final de los Caballeros Radiantes.[1]
 
-## History
-### The Recreance
-Mayalaran was killed by her bonded Edgedancer when they abandoned their oaths, believing that the [[Nahel bond\|Nahel bond]] would bring about the destruction of [[Roshar\|Roshar]] the way it had for humanity's homeworld, [[Ashyn\|Ashyn]]. During Adolin's trial, she reveals that she, along with all the other deadeyes, had chosen to sacrifice themselves through the Recreance: they were willing partners to the end of the Knights Radiant.
-At some point before the [[War of Reckoning\|War of Reckoning]], [[Adolin\|Adolin]] dueled a [[Lighteyes\|lighteyes]] named [[Tinalar\|Tinalar]]. Against everyone's expectations, he won the duel and secured Maya as his own. At the time, her name was unknown to anyone living. Believing it to be pretentious to give her one that wasn't hers, Adolin left her unnamed.
+En algún momento anterior a la [[Guerra de la Venganza]], [[Adolin]] se batió en duelo con un [[Ojos claros\|ojos claros]] llamado [[Tinalar]]. Contrario a lo que todos pensaban, ganó el duelo y se quedó con Maya. En aquel entonces, su nombre era desconocido para cualquier persona viva. Pensando que sería pretencioso darle un nombre que no fuera el de la espada, Adolin la dejó sin nombre.[10]
 
-### The War of Reckoning (1167-1174)
-  Adolin holding Maya in Shardblade form
-Adolin often spoke to Maya and imagined that she listened to him. He believed that something that seemed like an extension of the soul itself was impossible to wield without feeling as though it too was alive. This in turn may account for some of the differences in the relationship between Adolin and Mayalaran in regards to other deadeye spren.
-Maya was one of the shards placed on the line in Adolin and Dalinar's dueling campaign to disarm the [[Shardbearer\|Shardbearers]] of the [[Highprince\|Highprinces]]. The most important duel of these was the one against [[Relis\|Relis]], [[Elit Ruthar\|Elit]], [[Abrobadar\|Abrobadar]] and [[Jakamav\|Jakamav]]. She was also present in many battles, including the [[Battle of the Tower\|Battle of the Tower]] and the [[Battle of Narak\|Battle of Narak]].
+### La Guerra de la Venganza (1167-1174)
 
-### The True Desolation (1174-)
->“*Hmmm. She is quite dead.*”
-\-Pattern upon seeing Maya[7]
+![[attachments/200px-Adolin_by_Marie_Seeberger.jpg|Adolin sosteniendo a Maya en forma de hoja esquirlada]] 
+A menudo, Adolin hablaba con Maya y se imaginaba que ella le escuchaba. Creía que era imposible manejar lo que parecía una extensión del alma sin sentir que también estaba viva.[10] Este hecho puede ser la explicación a algunas de las diferencias en la relación entre Adolin y Mayalaran respecto a otros spren ojomuertos.
 
+Maya fue una de las hojas esquirladas apostadas en la campaña de Adolin y Dalinar para desarmar a los [[Portador de esquirlada\|portadores de esquirlada]] de los [[Alto príncipe\|altos príncipes]].[22] De todos ellos, el duelo más importante fue contra [[Relis]], [[Elit Ruthar\|Elit]], [[Abrobadar]] y [[Jakamav]].[23] También estuvo presente en muchas batallas, como la [[Batalla de la Torre\|batalla de la Torre]][24] y la [[Batalla de Narak\|batalla de Narak]].[25]
 
-Adolin talked with Maya before he, [[Kaladin\|Kaladin]], [[Shallan\|Shallan]], and [[Elhokar\|Elhokar]] stormed [[Kholinar Palace\|Kholinar Palace]]. He acknowledged that she was a dead spren and that he was sorry there was nothing he could do to fix that. He thanked her for all the years they've fought together and promised to try and use her only to do good.
-Maya and Adolin met for the first time when he crossed over into [[Shadesmar\|Shadesmar]] with [[Shallan\|Shallan]], [[Kaladin\|Kaladin]], [[Vivenna\|Vivenna]], [[Pattern\|Pattern]] and [[Sylphrena\|Sylphrena]] from the corrupted [[Oathgate\|Oathgate]] in [[Kholinar\|Kholinar]]. Pattern informed them all that Maya is quite dead. Usually, she trailed after Adolin, but when he didn't move, she remained motionless, and to go elsewhere she had to be led by the hand.
-When traveling with the [[Reacher\|Reachers]], Maya was locked in a small room in the cargo hold by Captain [[Ico\|Ico]], who introduced the term "deadeye" to the group. He told Adolin that deadeyes wouldn't watch where they're going, which is why he couldn't have her on deck. He wasn't happy with Adolin's attitude towards her, telling him that he should not pretend Maya is his friend, and that she was only a tool to him.
+### La Verdadera Desolación (1174-)
 
-  Held by the <<Honorspren\|honorspren>>
-At the [[Thaylen City\|Thaylen City]] Oathgate in Shadesmar, Maya protected Adolin from one of the [[Fused\|Fused]] without prompting and as a result she was stabbed with a sword, but didn't react beyond screeching. Later, once they reached Thaylen City proper, she and Adolin faced the [[Thunderclast\|thunderclast]]. Adolin believed she was made to fight them, being overly long for dueling, and that she wanted to fight because it reminded her of when she was alive. In response, she told him her name. During their fight, Adolin was able to summon her in only seven heartbeats after he pled with her to appear before the thunderclast caught him. After being too injured to continue, he loaned Maya to [[Hrdalm\|Hrdalm]], to which she responded with a sense of resigned agreement.
+>“*Hum. Está bastante muerta. *”
+>\- Patrón al ver a Maya[7]
 
-### Resurrection
->“*She was the only judge who ever mattered, and today was her chance to offer judgment. You passed.*”
-\-Blended to Adolin[1]
+Adolin habló a Maya antes de que él, [[Kaladin]], [[Shallan]] y [[Elhokar]] irrumpieran en el [[Palacio de Kholinar]]. Reconoció que era una spren muerta y que lamentaba no poder hacer nada para arreglar esa circunstancia. Le dio las gracias por todos los años que habían peleado juntos y prometió usarla solo para hacer el bien.[26]
 
+Maya y Adolin se vieron por primera vez cuando él cruzó a [[Shadesmar]][6] con [[Shallan]], [[Kaladin]], [[Vivenna]], [[Patrón]] y [[Sylphrena]] a través de la [[Puerta Jurada]] corrupta de [[Kholinar]].[27] Patrón les informó de que Maya estaba bastante muerta. Por norma general, seguía a Adolin, pero cuando él no se movía, ella también permanecía quieta,[7][28] y para llevarla a otro lugar tenían que conducirla de la mano.[2]
 
-Maya has been at least partially revived. She regains consciousness during Adolin's trial by witness in [[Lasting Integrity\|Lasting Integrity]] while under physical restraint and emotional stress, in order to prevent the honorspren judge from using her as a witness to condemn Adolin for the [[Recreance\|Recreance]]. Maya explains that she willingly took that risk, knowing that it was possible that the spren would die when their Radiants forsook their oaths. She did not know that she would become a deadeye, but did accept the possibility of death.
-Once partially revived, Maya did not return fully to her pre-deadeye form. Her eyes remain scratched out, but she is able to speak and converse. Her thoughts and speech seem slightly slow or off, although that may simply be due to being newly revived and overwhelmed. Being revived did not create a [[Nahel bond\|Nahel bond]] between Adolin and Maya, though Adolin notes that he can sense her emotions and awareness, which is not part of a Nahel bond.
-Upon their return to [[Urithiru\|Urithiru]], Maya began to change relatively quickly, having been reinvigorated by the light of the tower. This is when she and Adolin developed the ability to speak into each other’s minds and see through each other’s eyes.
+Cuando viajaban con los [[Alcanzadores]], Maya fue encerrada en una pequeña habitación del barco, retenida por el capitán [[Ico]], quien introdujo el término “ojomuerto” al grupo. Le dijo a Adolin que los ojomuertos no miran por donde van y por ello no quería tenerla en la cubierta. No estaba muy contento con la actitud de Adolin hacia ella, llegando a decirle que no tenía que pretender que Maya era su amiga y que no era más que una herramienta para él.[8]
 
-### Battle of Azimir
-[[Adolin\|Adolin]] brought Maya with him to the [[Battle of Azimir\|Battle of Azimir]] on the third of the final ten days. They talked about strategy together, and Maya explained doing so helped her focus. She, from [[Shadesmar\|Shadesmar]], scouted out the enemy forces and reported on them to him. He fought the first waves of the siege using her. During the fight, Maya demonstrated the ability to change shape and be summoned instantaneously, like a living Radiant [[Shardblade\|Shardblade]]. After the battle, Adolin asked if she wanted to give his soldiers a chance to feel what it was like to hold a Shardblade. She wanted to join the men's celebrations, so she dulled her edge so that they could safely hold her.
-The night of the third day, Maya spoke with Adolin, worrying that their reinforcements might be blocked by the [[Fused\|Fused]]. She suggested that she go through Shadesmar to recruit [[Spren\|spren]], insisting that they could be helpful. Adolin agreed, and so she left. As she traveled, she could communicate a limited amount with Adolin, but only feelings of reassurance and then singular words. She continued to travel and find [[Deadeye\|deadeyes]] for five days, and by the ninth day, she had gotten close enough to returning to be able to communicate more. On the night of the ninth day, Adolin was fighting on the front lines of the siege, and began to lose hope. Maya spoke to his mind, encouraging him and reassuring him that she was almost back.
+![[attachments/250px-Mayalaran_by_Nozomi.jpg|En poder de los <<Honorspren\|honorspren>>]] 
+En la Puerta Jurada de [[Ciudad Thaylen]] en Shadesmar, Maya protegió a Adolin de un [[Fusionado]] sin que se lo dijera nadie y por ello acabó atravesada por una espada, pero solo reaccionó chillando.[9] Más tarde, y ya en Ciudad Thaylen, ella y Adolin se enfrentaron al [[Tronador\|tronador]]. Adolin pensó que Maya estaba diseñada para luchar contra ellos, siendo demasiado larga para los duelos, y por el hecho de que ella quería luchar porque le recordaba a cuando estaba viva. Como respuesta, Maya le dijo su nombre.[4] Durante la pelea, Adolin fue capaz de invocarla en tan solo siete latidos después de que le rogara que apareciera antes de que el tronador lo alcanzara.[4] Después, estando demasiado herido para continuar, le prestó a Maya a [[Hrdalm]], a lo que ella respondió con un sentimiento resignado de aceptación.[4]
 
-  As a Blade with <<Adolin\|Adolin>> and the Shards of the first <<Unoathed\|Unoathed>>
-On the morning of the tenth day, as Adolin was fighting [[Abidi\|Abidi the Monarch]], she finally arrived back at Azir. She brought around fifty [[Deadeye\|deadeyes]] with her, and nine of them, together with Maya herself, formed the [[Unoathed\|Unoathed]]. The Unoathed were able to hold the throne room until the deadline arrived, ending the conflict officially, with [[Azimir\|Azimir]], and by extension the entire country of [[Azir\|Azir]], safe.
+### Resurrección
 
-### Post-Stormfall
-After [[Stormfall\|Stormfall]], Maya traveled to [[Urithiru\|Urithiru]] through [[Shadesmar\|Shadesmar]]. As [[Knights Radiant\|Radiants]] could no longer use their powers, and the [[Oathgates\|Oathgates]] no longer functioned, this was the only way they had to reach Urithiru. She returned to report to Adolin and the other leaders at [[Azimir\|Azimir]] that [[Dalinar\|Dalinar]] was dead and that Urithiru had been surrounded by “a strange glass bubble” which prevented people traveling to or from it in the [[Physical Realm\|Physical Realm]]. She also relayed the fact that Radiants at Urithiru could still use their powers, and that [[Ba-Ado-Mishram\|Ba-Ado-Mishram]] had been freed.
-Ba-Ado-Mishram’s liberation began healing all [[Deadeye\|deadeyes]] across [[Roshar\|Roshar]]. For Maya, this included the return of her eyes, which until that point, had been scratched out.
+>“*Ella era la única jueza que importaba desde el principio, y hoy ha sido su oportunidad de dictar sentencia. *”
+>\- Mezcla a Adolin[1]
 
+Maya ha sido, al menos en parte, revivida.[1] Recupera la conciencia durante el juicio por testimonio de Adolin en [[Integridad Duradera]] cuando estaba bajo restricción física y con mucho estrés emocional, para evitar que el juez honorspren la utilice como testigo para condenar a Adolin por la [[Traición]].[1] Maya explica que asumió el riesgo voluntariamente, sabiendo que existía la posibilidad de que los spren muriesen cuando sus Radiantes abandonaran los juramentos. No sabía que se convertiría en una ojomuerta, pero aceptó la posibilidad de morir.
 
+Cuando revive parcialmente, Maya no lo hizo completamente y con su forma anterior a su muerte. Sus ojos siguen raspados, pero puede hablar y conversar. Sus pensamientos y su forma de hablar parecen lentos o dispersos, aunque esto puede ser por estar recién revivida y sobrecogida por ello. Su resurrección no ha establecido un [[Vínculo Nahel\|vínculo Nahel]] entre Adolin y Maya, aunque Adolin es capaz de sentir sus emociones y su consciencia, lo que no es parte del vínculo Nahel.[1]
 
-https://coppermind.net/wiki/Mayalaran
+A su regreso a [[Urithiru]], Maya comenzó a cambiar con relativa rapidez, habiendo sido revigorizada por la luz de torre. Fue entonces cuando ella y Adolin desarrollaron la capacidad de hablar en la mente del otro y ver a través de sus ojos.[11]
+
+### Batalla de Azimir
+
+[[Adolin]] llevó a Maya con él a la [[Batalla de Azimir\|batalla de Azimir]] el tercero de los diez días finales.[11] Hablaron juntos de estrategia, y Maya explicó que hacerlo la ayudaba a concentrarse. Ella, desde [[Shadesmar]], exploró las fuerzas enemigas y le informó sobre ellas.[13] Él combatió las primeras oleadas del asedio usándola a ella. Durante la batalla, Maya demostró la capacidad de cambiar de forma y ser invocada de manera instantánea, como una [[Hoja esquirlada\|hoja esquirlada]] de un Radiante vivo.[16] Tras la batalla, Adolin le preguntó si quería dar a sus soldados la oportunidad de sentir lo que era empuñar una [[Hoja esquirlada\|hoja esquirlada]]. Ella quiso unirse a las celebraciones de los hombres, así que aceptó y embozó su filo para que pudieran sujetarla con seguridad.[15]
+
+La noche del tercer día, Maya habló con Adolin, preocupada por la posibilidad de que sus refuerzos fueran bloqueados por los [[Fusionado\|Fusionados]]. Sugirió atravesar Shadesmar para reclutar [[Spren\|spren]], insistiendo en que podrían serles útiles. Adolin aceptó, y ella partió.[15] Mientras viajaba, pudo comunicarse de forma limitada con Adolin, pero sólo con sentimientos de tranquilidad[18][29] y luego con palabras sueltas.[19] Continuó viajando y encontrando [[Ojomuerto\|ojomuertos]] durante cinco días, y al noveno se había acercado lo suficiente a regresar como para poder comunicarse más.[30] En la noche del noveno día, Adolin luchaba en primera línea del asedio y empezó a perder la esperanza. Maya habló a su mente, animándole y asegurándole que ya casi estaba de vuelta.[31][32]
+
+![[attachments/400px-Founding_of_the_Unoathed_by_Gar_leyva.jpg|Como espada junto a <<Adolin\|Adolin>> y las esquirladas de los primeros <<Injuramentados\|Injuramentados>>]] 
+En la mañana del décimo día, mientras Adolin luchaba contra [[Abidi\|Abidi el Monarca]], ella llegó finalmente de vuelta a Azir. Trajo consigo a unos cincuenta [[Ojomuerto\|ojomuertos]], y nueve de ellos, junto con la propia Maya, formaron los [[Injuramentados]].[17] Estos fueron capaces de mantener la sala del trono hasta que llegó la hora límite, poniendo fin al conflicto oficialmente, con [[Azimir]], y por extensión todo el país de [[Azir]], a salvo.[33]
+
+### Post-Caetormenta
+
+Después de [[Caetormenta]], Maya viajó a [[Urithiru]] a través de [[Shadesmar]]. Como los [[Caballeros Radiantes\|Radiantes]] ya no podían usar sus poderes, y las [[Puertas Juradas]] ya no funcionaban, esta era la única forma que tenían de llegar a Urithiru. Volvió para informar a Adolin y a los demás líderes en [[Azimir]] de que [[Dalinar]] estaba muerto y que Urithiru había sido rodeado por «una extraña burbuja de cristal» que impedía a la gente viajar hacia o desde él en el [[Reino Físico]]. También transmitió el hecho de que los Radiantes en Urithiru aún podían usar sus poderes, y que [[Ba-Ado-Mishram]] había sido liberada.[5]
+
+La liberación de Ba-Ado-Mishram comenzó a curar a todos los [[Ojomuerto\|ojomuertos]] de [[Roshar]]. Para Maya, esto incluyó la vuelta de sus ojos, que hasta ese momento, habían estado raspados.[5]

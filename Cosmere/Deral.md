@@ -1,18 +1,18 @@
-|**Deral**|
+---
+url: "https://es.coppermind.net/wiki/Deral"
+---
+|**Deral **||
 |-|-|
-|**Died**|Killed by [[Baon\|Baon]]|
-|**Ethnicity**|[[Darksider\|Darksider]]|
-|**Nationality**|[[Elisian\|Elisian]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Fallecido **|Asesinado por [[Baon]][1]|
+|**Etnia **|[[Del Lado Oscuro\|del Lado Oscuro]]|
+|**Nacionalidad **|[[De Elis\|de Elis]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
 
-**Captain Deral** was an [[Elisian\|Elisian]] man who traveled with Duchess [[Khrissalla\|Khrissalla]] and her party to [[Dayside\|Dayside]].
+El **capitán Deral** era un hombre [[Elisano\|elisano]] que viajó con la duquesa [[Khrissalla]] y su grupo al [[Lado Diurno]].[2]
 
-## History
- and his lieutenant were killed by [[Baon\|Baon]] while on the journey from Elis, while the three were scouting ahead. Baon lied about the incident to Khriss, saying that the border patrol had killed the two men while giving the three of them chase. [[Jon Acron\|Jon Acron]] confessed apparent inconsistencies in Baon's tale to Khriss, and Baon later confessed to killing them when Khriss observed that the two pistols he carried were taken from Deral and his lieutetnant.
-Later, when Acron is revealed as an assassin from [[Skathan\|Skathan]], Baon returns and explains what really happened. He says that Deral was a fool, and that he was planning on selling Khriss to the [[Dynasty\|Dynastic]] border patrol. Baon says that he took no pleasure in doing so, but was forced to kill them in order to ensure the safety of his and Khriss' missions.
+## Historia
 
+Deral y su lugarteniente fueron asesinados por [[Baon]] en el viaje desde Elis, mientras los tres exploraban el camino. Baon mintió sobre el incidente a Khriss, diciendo que la patrulla fronteriza había matado a los dos hombres mientras los perseguía a los tres.[2] [[Jon Acron]] confesó a Khriss las aparentes incoherencias del relato de Baon, y éste confesó más tarde que los había matado cuando Khriss observó que las dos pistolas que llevaba se las había quitado a Deral y a su lugarteniente.[2][3]
 
-
-https://coppermind.net/wiki/Deral
+Más tarde, cuando Acron se revela como un asesino de [[Skathan]], Baon vuelve y explica lo que ocurrió realmente. Dice que Deral era un tonto y que planeaba vender a Khriss a la patrulla fronteriza de la [[Dinastía]]. Baon dice que no sintió ningún placer al hacerlo, pero que se vio obligado a matarlos para garantizar la seguridad de su misión y la de Khriss.[1]

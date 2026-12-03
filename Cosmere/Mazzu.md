@@ -1,11 +1,10 @@
-|**Mazzu**|
+---
+url: "https://es.coppermind.net/wiki/Mazzu"
+---
+|**Mazzu **||
 |-|-|
-|**Nation**|[[Azir\|Azir]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Azir]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Mazzu** is a town in northwestern [[Azir\|Azir]] on [[Roshar\|Roshar]], south of the mountains that separate Azir and [[Yulay\|Yulay]], and south of the mountain settlement [[Hazzel\|Hazzel]]. Mazzu appears to be near Azir's border with [[Desh\|Desh]].
-
-
-
-https://coppermind.net/wiki/Mazzu
+**Mazzu** es una ciudad en el noroeste de [[Azir]] en [[Roshar]], al sur de las montañas que separan Azir y [[Yulay]], y al sur del asentamiento montañoso de [[Hazzel]].[1] Mazzu parece estar cerca de la frontera de Azir con [[Desh]].[2]

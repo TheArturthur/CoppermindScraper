@@ -1,13 +1,12 @@
-|**Tren-Pedri Delouse**|
+---
+url: "https://es.coppermind.net/wiki/Tren-Pedri_Delouse"
+---
+|**Tren-Pedri Delouse **||
 |-|-|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Lady **Tren-Pedri Delouse** is a [[Noble\|noble]] in [[Luthadel\|Luthadel]].
-Her father wished to form an alliance with [[House Aime\|House Aime]] by marrying her off to one of the head of House Aime's sons. [[Vin\|Vin]] spread rumors through [[Kliss\|Kliss]] that Tren-Pedri's hesitance was because of Aime's ties to [[House Hasting\|House Hasting]], and with Hasting's fictitious withdrawal from [[Luthadel\|Luthadel]], Tren-Pedri wouldn't want to associate with them.
+Lady **Tren-Pedri Delouse** es una [[Noble\|noble]] en [[Luthadel]].[1]
 
-
-
-https://coppermind.net/wiki/Tren-Pedri_Delouse
+Su padre quería formar una alianza con la [[Casa Aime]] casándola con uno de los hijos del cabeza de la Casa. [[Vin]] difundió rumores a través de [[Kliss]] que decían que la indecisión de Tren-Pedri se debía a las conexiones de Aime con la [[Casa Hasting]], y con la ficticia retirada de Hasting de [[Luthadel]], Tren-Pedri no querría asociarse con ellos.[1]

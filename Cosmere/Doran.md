@@ -1,12 +1,10 @@
-|**Doran**|
+---
+url: "https://es.coppermind.net/wiki/Doran"
+---
+|**Doran **||
 |-|-|
-|**Groups**|[[Phone Company\|Phone Company]]|
-|**Homeworld**|[[Earth (Cytoverse)\|Earth (Cytoverse)]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Defending Elysium\|Defending Elysium]]*|
+|**Grupo **|[[Compañía Telefónica]]|
+|**Mundo natal **|[[Tierra (Escuadrón)]]|
+|**Universo **|[[Citoverso]]|
 
-**Doran** is an operative in the [[Phone Company\|Phone Company]]. When [[Jason Write\|Jason Write]] travels to [[Evensong\|Evensong]] to retrieve [[Denise Carlson\|Denise Carlson]], he asks [[Lanna Write\|Lanna Write]] if Doran is available as a support operative instead of her as part of his act to hide his relationship with Lanna from the [[United Intelligence Bureau\|United Intelligence Bureau]]. At the time, Doran was unavailable as she was on maternity leave.
-
-
-
-https://coppermind.net/wiki/Doran
+**Doran** es un operativo de la [[Compañía Telefónica]]. Cuando [[Jason Write]] viaja a [[Vísperas]] para recuperar a [[Denise Carlson]], le pregunta a [[Lanna Write]] si Doran está disponible como operativo de apoyo en lugar de ella como parte de su acto para ocultar su relación a la [[Oficina de Inteligencia de Gobiernos Unidos]]. En ese momento, Doran no estaba disponible ya que se encontraba de baja por maternidad.[1]

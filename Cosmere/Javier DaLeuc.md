@@ -1,13 +1,12 @@
-|**Javier DaLeuc**|
+---
+url: "https://es.coppermind.net/wiki/Javier_DaLeuc"
+---
+|**Javier DaLeuc **||
 |-|-|
-|**Profession**|Actor|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Bands of Mourning\|The Bands of Mourning]]*|
+|**Oficio **|Actor|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Javier DaLeuc** is an actor on [[Scadrial\|Scadrial]].
-In Cladence and the following month of 342 [[Catacendre\|PC]], he starred in a run of *[[The Den of the Survivor\|The Den of the Survivor]]*, a play about the overthrow of the [[Final Empire\|Final Empire]] that was being shown at the [[Uptown Trio Theater\|Uptown Trio Theater]] in [[New Seran\|New Seran]]. Along with his co-star, [[Penelope Portreau\|Penelope Portreau]], he was mentioned in an advertisement for the performances in *[[The New Ascendancy\|The New Ascendancy]]*.
+**Javier DaLeuc** es un actor en [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Javier_DaLeuc
+Durante cladence y el siguiente mes del año 342 [[Catacendro\|PC]], fue protagonista de *[[La guarida del Superviviente]]*, una obra sobre el derrocamiento del [[Imperio Final]] que se exhibía en el [[Teatro Trío del Centro]] en [[Nueva Seran]]. Junto a su co-protagonista, [[Penelope Portreau]], fue mencionado en un anuncio de la obra en *[[El Nuevo Ascendiente]]*.[1]

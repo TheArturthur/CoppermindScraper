@@ -1,12 +1,10 @@
-|**Mikaff**|
+---
+url: "https://es.coppermind.net/wiki/Mikaff"
+---
+|**Mikaff **||
 |-|-|
-|**Died**|Unknown date|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Allomancer Jak and the Pits of Eltania\|Allomancer Jak and the Pits of Eltania]]*|
+|**Fallecido **|Fecha desconocida|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Mikaff** is a deceased friend of [[Jak\|Jak]] that had a dying wish to recover the [[Survivor's Treasure\|Survivor's Treasure]] within the [[Pits of Eltania\|Pits of Eltania]].
-
-
-
-https://coppermind.net/wiki/Mikaff
+**Mikaff** es un amigo fallecido de [[Jak]] que tenía el deseo de recuperar el [[Tesoro del Superviviente]] dentro de los [[Pozos de Eltania]] antes de morir.[1]

@@ -1,13 +1,14 @@
-|**Skrip**|
+---
+url: "https://es.coppermind.net/wiki/Skrip"
+---
+|**Skrip **||
 |-|-|
-|**Type**|[[Cremling\|Cremling]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|[[Cremlino]]🐱︎|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-A **skrip** is a species of [[Cremling\|cremling]] on [[Roshar\|Roshar]].
-Skirps have flat tails, two large claws, and long antennae.
-When [[Shallan\|Shallan]] meets [[Wit\|Wit]] in [[Kholinar\|Kholinar]], they visit a tavern where Wit is meant to be entertaining, and are served [[Soulcast\|soulcast]] grain cakes each topped with a steamed skrip. Shallan describes the dish as "not terrible", and ends up eating Wit's food in addition to her own.
+Un **skrip** es una especie de [[Cremlino\|cremlino]] en [[Roshar]].
 
+Los skirps tienen cola plana, dos grandes garras y largas antenas.[1]
 
-
-https://coppermind.net/wiki/Skrip
+Cuando [[Shallan]] conoce a [[Sagaz]] en [[Kholinar]], visitan una taberna donde se supone que Sagaz ameniza la velada y les sirven pasteles de grano [[Moldear\|moldeado]] coronados cada uno con un skrip al vapor.[1] Shallan describe el plato como «no tan terrible» y acaba comiendo la comida de Sagaz además de la suya propia.[1]

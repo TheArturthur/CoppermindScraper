@@ -1,12 +1,12 @@
-|**Bookers**|
+---
+url: "https://es.coppermind.net/wiki/Bookers"
+---
+|**Bookers **||
 |-|-|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Sombras de identidad]]*|
 
-**Lord Bookers** is a nobleman on [[Scadrial\|Scadrial]].
-In 342 [[Catacendre\|PC]], he attended [[Lady ZoBell's party\|Lady ZoBell's party]] at [[ZoBell Tower\|ZoBell Tower]] in [[Elendel\|Elendel]]. [[Steris\|Steris]] informed [[Wax\|Wax]] that they needed to avoid Bookers, as she found him dreadfully boring.
+**Lord Bookers** es un noble de [[Scadrial]].[1]
 
-
-
-https://coppermind.net/wiki/Bookers
+En 342 [[Catacendro\|PC]], asistió a la [[Fiesta de lady ZoBell\|fiesta de lady ZoBell]] en la [[Torre ZoBell]] en [[Elendel]]. [[Steris]] informó a [[Wax]] de que debían evitar a Bookers, pues lo encontraba tremendamente aburrido.[1]

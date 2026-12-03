@@ -1,15 +1,14 @@
-|**Neshan**|
+---
+url: "https://es.coppermind.net/wiki/Neshan"
+---
+|**Neshan **||
 |-|-|
-|**Died**|Vev 1175, [[Singer\|singer]] invasion of [[Urithiru\|Urithiru]]|
-|**Profession**|[[Artifabrian\|Artifabrian]]|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Fallecido **|Vev 1175, invasión de [[Urithiru]] por los [[Cantor\|cantores]]|
+|**Oficio **|[[Artifabriano]]|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Neshan** is a scholar and [[Artifabrian\|artifabrian]] on [[Roshar\|Roshar]].
-They worked in [[Urithiru\|Urithiru]] under [[Navani Kholin\|Navani Kholin's]] direction, and were in the room containing the [[Sibling\|Sibling's]] pillar when [[Raboniel\|Raboniel's]] forces invaded the tower. Neshan and both of their wards were killed in the fighting, to Navani's dismay.
+**Neshan** es un/a erudito/a y [[Artifabriano\|artifabriano/a]] de [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Neshan
+Trabajó en [[Urithiru]] a las órdenes de [[Navani Kholin]], y estuvo en la sala del pilar del [[El Hermano\|Hermano]] cuando las fuerzas de [[Rabeniel]] invaden la torre. Neshan y sus dos pupilas mueren en la batalla, lo que causa aflicción a Navani.[1]

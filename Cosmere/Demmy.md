@@ -1,16 +1,14 @@
-|**Demmy**|
+---
+url: "https://es.coppermind.net/wiki/Demmy"
+---
+|**Demmy **||
 |-|-|
-|**Residence**|[[Tinweight Settlement\|Tinweight Settlement]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Residencia **|[[Asentamiento Pesoestaño]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
->“*He talked? Rust that rustin' bastard!*”
-\-Wayne[1]
+{{quote	
+|¿Se ha chivado?. ¡A la herrumbre con ese mamón herrumbroso!
+|[[Wayne]][1]
 
-
-**Demmy** is a resident of [[Tinweight Settlement\|Tinweight Settlement]] on [[Scadrial\|Scadrial]]. In 319 [[Catacendre\|PC]], [[Wayne\|Wayne]] stole his pocketknife, and Demmy informed [[Wayne's mother\|Wayne's mother]] of the incident. Wayne felt bad about the theft when his mother confronted him.
-
-
-
-https://coppermind.net/wiki/Demmy
+**Demmy** es un residente en el [[Asentamiento Pesoestaño\|asentamiento Pesoestaño]] en [[Scadrial]].En 319 [[Catacendro\|PC]], [[Wayne]] le robó su navaja, y Demmy informó a la [[Madre de Wayne\|madre de Wayne]] del incidente. Wayne se sintió mal por el robo cuando su madre se lo echó en cara.[1]

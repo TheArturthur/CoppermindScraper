@@ -1,14 +1,14 @@
-|**Fari**|
+---
+url: "https://es.coppermind.net/wiki/Fari"
+---
+|**Fari **||
 |-|-|
-|**Abilities**|[[/wiki/Knights Radiant#Squires]] for [[Order of Skybreakers\|Order of Skybreakers]]|
-|**Groups**|[[Order of Skybreakers\|Skybreaker]] squire|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Capacidades **|[[Caballeros Radiantes\|Escudero Radiante]] de la [[Orden de los Rompedores del Cielo]]|
+|**Grupo **|Escudero de [[Orden de los Rompedores del Cielo\|Rompedor del Cielo]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Fari** is a [[Skybreaker\|Skybreaker]] squire of the Second Ideal under the Skybreaker masters [[Ki\|Ki]] and [[Warren\|Warren]].
-He competes against [[Szeth\|Szeth]] in a martial competence test over the [[Purelake\|Purelake]], to test their ability with their [[Surge\|Surges]]. The squires have to throw bags of colored powder at each other and avoid being hit. At one point Fari was hoarding all pouches of one color.
+**Fari** es un escudero [[Rompedor del Cielo]] del Segundo Ideal bajo la tutela de los maestros Rompedores del Cielo [[Ki]] y [[Warren]].
 
-
-
-https://coppermind.net/wiki/Fari
+Compite contra [[Szeth]] en una prueba de competencia marcial por encima del [[Lagopuro]], para medir su abilidad con las [[Potencias]]. Los escuderos tienen que tirarse bolsas de polvo coloreado el uno al otro mientras evitan ser golpeados por las del oponente. En algun momento, Fari tenía todas las bolsas de un color en particular.[1]

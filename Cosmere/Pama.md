@@ -1,13 +1,13 @@
-|**Pama**|
+---
+url: "https://es.coppermind.net/wiki/Pama"
+---
+|**Pama **||
 |-|-|
-|**Groups**|[[Sons of Honor\|Sons of Honor]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Grupo **|[[Hijos de Honor]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-**Pama** is a carriage driver used by [[Amaram\|Amaram]] and a member of the [[Sons of Honor\|Sons of Honor]].
-She drives the carriage taking Amaram and [[Talenelat\|Talenelat]] away from the warcamps after the [[Battle of Narak\|Battle of Narak]]. Amaram writes a letter to [[Restares\|Restares]] about the return of the [[Voidbringer\|Voidbringers]], and the success of their organization. Amaram gives the letter to Pama to send via spanreed, which she would use when they stopped moving. She would later destroy the letter.
+**Pama** es una conductora de carruajes empleada por [[Amaram]] y miembro de los [[Hijos de Honor]].[1]
 
-
-
-https://coppermind.net/wiki/Pama
+Conduce el carruaje que aleja a Amaram y [[Talenelat]] de los campos de guerra tras la [[Batalla de Narak\|batalla de Narak]]. Amaram escribe una carta a [[Restares]] sobre el regreso de los [[Portadores del Vacío]] y el éxito de su organización. Amaram le da la carta a Pama para que la envíe a través de la vinculacañas, que ella utilizaría cuando dejasen de moverse. Más tarde destruiría la carta.[1]

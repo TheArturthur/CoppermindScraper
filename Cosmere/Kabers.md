@@ -1,16 +1,15 @@
-|**Kabers**|
+---
+url: "https://es.coppermind.net/wiki/Kabers"
+---
+|**Kabers **||
 |-|-|
-|**Type**|Game|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Juego|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo de origen **|[[Cosmere]]|
 
-**Kabers** is a card game on [[Roshar\|Roshar]] that involves wagering.
-[[Yalb\|Yalb]] played kabers with four guards outside of the [[Palanaeum\|Palanaeum]] in [[Kharbranth\|Kharbranth]] while waiting for [[Shallan Davar\|Shallan Davar]] to finish her meeting with [[Jasnah Kholin\|Jasnah Kholin]]. He won around eighty [[Sphere\|chips]] of various gemstones from the guards by cheating, despite the fact that they were watching him with suspicion.
+**Kabers** es un juego de cartas en [[Roshar]] que implica apuestas.[1]
 
->“*[Cheating's] what they right expected from me. Watched me like handlers of poisonous skyeels, they did. The game wasn't about the cards—it was about them trying to figure how I was cheating and me trying to figure how to keep them from hauling me off. I think I might not have managed to walk away with my skin if you hadn't arrived!*”
-\- Yalb discussing the ethics of his cheating with Shallan[1]
+[[Yalb]] jugó con cuatro guardias fuera del [[Palaneo]] en [[Kharbranth]] mientras esperaba a que [[Shallan Davar]] terminara su reunión con [[Jasnah Kholin]]. Ganó alrededor de ochenta [[Esferas\|chips]] de varias gemas a los guardias haciendo trampas, a pesar de que le observaban con recelo.[1]
 
-
-
-
-https://coppermind.net/wiki/Kabers
+>“*Lo es si tu profesión es la de marinero, joven señora. Es lo que esperaban de mí. Me vigilaron como si fueran cuidadores de anguilas aéreas venenosas, eso hicieron. El juego no estaba en las cartas: estaba en ellos intentando averiguar cómo les estaba engañando, y en mí intentando pensar cómo evitar que me pillaran. ¡Creo que no habría conseguido escapar con la piel intacta si no hubieras llegado! *”
+>\- Yalb discutiendo la ética de su engaño con Shallan[1]

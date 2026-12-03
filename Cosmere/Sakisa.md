@@ -1,12 +1,11 @@
-|**Sakisa**|
+---
+url: "https://es.coppermind.net/wiki/Sakisa"
+---
+|**Sakisa **||
 |-|-|
-|**Species**|[[Axehound\|Axehound]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Especie **|[[Sabueso-hacha]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-**Sakisa** is an [[Axehound\|axehound]] owned by [[Wikim Davar\|Wikim Davar]]. She enjoys playing catch with a cloth wrapped ball.
-
-
-
-https://coppermind.net/wiki/Sakisa
+**Sakisa** es una [[Sabueso-hacha\|sabueso-hacha]] propiedad de [[Wikim Davar]]. Le gusta jugar a la pelota con un paño enrollado hecho bola.[1]

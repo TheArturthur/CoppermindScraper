@@ -1,39 +1,39 @@
-|**Skaze**|
+---
+url: "https://es.coppermind.net/wiki/Skaze"
+---
+|**Skaze **||
 |-|-|
-|**Type**|[[Splinter\|Splinter]]s of [[Dominion\|Dominion]]|
-|**Sapient**|Yes|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|[[Astilla]]s de [[Dominio]]|
+|**Racional **|Sí|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-The **skaze** are [[Splinter\|Splinters]] of [[Dominion\|Dominion]] that live on [[Sel\|Sel]]. The skaze have many similarities to the [[Seon\|seons]] that also live on Sel. Like the seons, they appear as sapient floating spheres of energy that can converse with humans. Unlike the seons, however, the skaze are very rarely seen or discussed in [[Arelon\|Arelon]].
+Los **skaze** son [[Astilla\|Astillas]] de [[Dominio]] que viven en [[Sel]].[1][2] Los skaze tienen muchas similitudes con los [[Seon\|seones]] que también viven allí. Al igual que estos, aparecen como esferas flotantes de energía sapientes que pueden conversar con los humanos. Sin embargo, a diferencia de los seones, los skaze rara vez se ven o se habla de ellos en [[Arelon]].
 
-## Contents
+## Apariencia y características
 
-1 Appearance and Characteristics. [[#Appearance and Characteristics]] 
-2 Powers and Abilities. [[#Powers and Abilities]] 
-3 Similarities to spren. [[#Similarities to spren]] 
-4 History. [[#History]] 
-5 Trivia. [[#Trivia]] 
-6 Notes. [[#Notes]] 
+Mientras que los seones brillan con luz y tienen un [[Aon\|aon]] en su centro, los skaze son descritos como oscuros, parecen absorber la luz a su alrededor, con bordes indistintos que se mezclan con el aire.[3] Los skaze también tienen un aro alrededor de su esfera con "un anillo de símbolos nebulosos".[3] Los skaze están relacionados y pueden haber sido nombrados por el nombre del [[Recipiente]] de Dominio, [[Skai]].[4] Esto es similar a la relación de los seones con la Recipiente de [[Devoción]], [[Aona]].[5]
 
+## Temperamento
 
-## Appearance and Characteristics
-While the seons glow with light and have an [[Aon\|Aon]] at their center, the skaze are described as dark, seeming to suck in the light around them, with indistinct edges that blend into the air. Skaze also have a ring around their sphere with a "pattern of misty symbols". The skaze have some relationship to and may be named after Dominion's [[Vessel\|Vessel]] [[Skai\|Skai]]. This is similar to the relationship of seons to [[Devotion\|Devotion's]] Vessel, [[Aona\|Aona]].
-Most likely due to Dominion's Intent, the skaze have a thirst for power. The skaze are "reliant upon humankind", but it is not known if they have masters like the seons. It is also unknown if the skaze were affected by the [[Reod\|Reod]].
+Probablemente debido a la Intención de Dominio, los skaze tienen "sed de poder".[6] Los skaze son "dependientes de la humanidad",[3] pero no se sabe si tienen amos como los seones. También se desconoce si los skaze se vieron afectados por el [[Reod]].
 
-## Powers and Abilities
-Skaze can form bonds with individual humans, similar to the [[Nahel bond\|Nahel bond]].
+## Poderes y habilidades
 
-## Similarities to spren
-Skaze have many similarities to the [[Spren\|spren]] that live on [[Roshar\|Roshar]]. Like spren, skaze can turn into [[Shardblade\|Shardblades]] if they have something to pull them more into the [[Physical Realm\|Physical Realm]]. Skaze can also be used to build a [[Fabrial\|fabrial]].
+Los skaze pueden vincularse con humanos individuales, similares al [[Vínculo Nahel\|vínculo Nahel]].[7]
 
-## History
-The skaze had a large amount of influence in the politics of [[Fjordell\|Fjordell]] and had a particularly strong influence on the monks of the [[Dakhor Monastery\|Dakhor Monastery]]. [[Dilaf\|Dilaf]], the leader of the Dakhor, learned that [[Elantrian\|Elantrians]] were not indestructible from the skaze.
-[[Hoid\|Hoid]] made some kind of agreement with a group of skaze in which he promised to become an [[Elantrian\|Elantrian]]. The partnership between them was fairly loose. When he discovered that he had failed in his initial attempts, he was in the company of a skaze who displayed a surprising level of emotion and humor, causing him to reflect on the fact that the skaze had a wide range of individual personalities.
-Hoid later succeeded at becoming an Elantrian, but it is not known if the skaze are aware of this development or if it has affected their relationship.
+## Similitudes con los spren
 
-## Trivia
-Brandon has referred to them as "evil seons".
+Los skaze tienen muchas similitudes con los [[Spren\|spren]] que viven en [[Roshar]]. Al igual que estos, los skaze pueden convertirse en [[Hoja esquirlada\|hoja esquirlada]] si tienen algo que los atraiga más hacia el [[Reino Físico]].[8] Los skaze también pueden utilizarse para construir un [[Fabrial\|fabrial]].[9]
 
+## Historia
 
-https://coppermind.net/wiki/Skaze
+Tienen una gran influencia en la política de [[Fjordell]][10] y tienen una influencia particularmente fuerte en los monjes del [[Monasterio Dakhor\|monasterio Dakhor]].[11] [[Dilaf]], el líder de los dahkor, aprendió que los [[Elantrinos\|elantrinos]] no eran indestructibles de los skaze.[12]
+
+[[Hoid]] llegó a una especie de acuerdo con un grupo de skaze en el que prometía convertirse en un [[Elantrino\|elantrino]], pero no lo consiguió.[3] La asociación entre ellos era bastante informal.[13] Cuando descubrió que había fracasado en sus primeros intentos, se encontraba en compañía de un skaze que mostraba un sorprendente nivel de emoción y humor, lo que le hizo reflexionar sobre el hecho de que los skaze tenían una amplia gama de personalidades individuales.[3]
+
+Hoid tuvo éxito al final en convertirse en elantrino, pero no se sabe si los skaze son conscientes de dicho evento o si esto ha afectado a su relación. [14]
+
+## Curiosidades
+
+- Brandon se ha referido a ellos como "seones malvados".[15][4]

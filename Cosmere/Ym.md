@@ -1,51 +1,47 @@
-|**Ym**|
+---
+url: "https://es.coppermind.net/wiki/Ym"
+---
+|**Ym **||
 |-|-|
-||
-|**Family**|
-|**Children**|[[Dyel's mother\|Daughter]]|
-|**Descendants**|[[Dyel\|Dyel]]|
-|**Died**|Killed by [[Nale\|Nale]], 1173|
-|**Abilities**|[[Order of Truthwatchers\|Truthwatcher]]|
-|**Bonded With**|[[Uma\|Uma]]|
-|**Profession**|Cobbler|
-|**Religion**|[[/wiki/Iriali#Religion]]|
-|**Nationality**|[[Iriali\|Iriali]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|![[attachments/200px-Ym_by_botanicaxu.jpeg]]||
+|**Familia **||
+|**Hijos **|[[Madre de Dyel\|Hija]]|
+|**Descendientes **|[[Dyel]]|
+|**Fallecido **|Asesinado por [[Nale]], 1173[1]|
+|**Capacidades **|[[Orden de los Vigilantes de la Verdad\|Vigilante de la Verdad]]|
+|**Vinculado con **|[[Uma]]|
+|**Oficio **|Zapatero|
+|**Religión **|[[Iriali\|El Único]]|
+|**Nacionalidad **|[[De Iri\|de Iri]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras Radiantes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
->“*You are an interesting experience, my friend, one in which I’m honored to participate.*”
-\-Ym to his spren[1]
+>“*Eres una experiencia interesante, amiga mía. Una experiencia en la que me siento honrado de participar. *”
+>\- Ym a su spren[1]
 
+**Ym** es un zapatero [[Iriali\|iriali]], que posee su propia tienda, en [[Roshar]]. Proporciona zapatos gratis a los vagabundos que los necesitan, pidiendo solo que le cuenten sus historias a cambio.[1]
 
-**Ym** is an [[Iriali\|Iriali]] cobbler, who owns his own shop, on [[Roshar\|Roshar]]. He provides free shoes to street urchins who need them, asking only that they tell him their stories in return.
+## Apariencia y personalidad
 
-## Contents
+>“*¿Va a darme de verdad un par de zapatos? —dijo el pillastre—. ¿Por nada?  Por nada más que tu historia... Porque tú y yo somos Uno." *”
+>\- Ym a un niño mendigo[1]
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Lleva anteojos.[1]
 
+Ym es un hombre bondadoso y desinteresado. A diferencia de algunos de sus colegas, prefiere elaborar él mismo las hormas de madera para sus zapatos. Considera que, dado que se ha procedido así durante siglos, probablemente exista una razón válida para ello. Cura a los niños de la calle que acuden a su taller, los reconforta y se asegura de que tengan un buen par de zapatos. Es un hombre religioso y sigue al dios [[Iriali\|iriali]] conocido como el [[Iri\|Único]]. Sus creencias religiosas influyen en la gestión de su negocio, por lo que no cobra por los zapatos que fabrica, sino que solicita a sus clientes que compartan sus experiencias vitales con él.[1]
 
-## Appearance and Personality
->“*"You're really gonna give me a pair of shoes," the urchin said. "For nothin’ ?" "Nothing but your story... Because, you and I are One."*”
-\-Ym to an urchin boy[1]
+## Atributos y habilidades
 
-He wears spectacles.
-Ym is a kind and selfless man. Unlike some of his colleagues, he prefers to make the wooden forms of his shoes by himself. He thinks since it has been done that way for centuries, there is probably a good reason for it. He heals the urchins that come to his shop, comforts them and makes sure they have a good pair of shoes. He is religious and follows the [[Iriali\|Iriali]] god known as the [[/wiki/Iri#Religion]]. His religious beliefs influence how he runs his business and as such he does not charge for the shoes he makes, instead asking for his customers to share their life experiences with him.
+Ym es un [[Potenciador]] y se ha vinculado a un [[Brumaspren\|brumaspren]]. Como tal, tiene acceso a las Potencias de [[Progresión]] e [[Iluminación]].[2]
 
-## Attributes and Abilities
-Ym is a [[Surgebinder\|Surgebinder]] and has bonded a [[Mistspren\|mistspren]]. As such, he has access to the Surges of [[Progression\|Progression]] and [[Illumination\|Illumination]].
-[[Wyndle\|Wyndle]] implied that the [[Cultivationspren\|cultivationspren]] considered bonding Ym, which would have allowed him access to the [[Surge\|Surges]] of [[Progression\|Progression]] and [[Abrasion\|Abrasion]].
+[[Wyndle]] dio a entender que el [[Cultivacispren\|cultivacispren]] consideró la posibilidad de vincular a Ym, lo que le habría permitido acceder a las [[Potencia\|Potencias]] de [[Progresión]] y [[Abrasión]].[3]
 
-## History
-In his youth, he lived on the streets although he was apparently born to a family of means. He unwittingly killed a woman. He was told to deliver a bottle of wine to a woman and that the vintage was a message she would recognize. The wine, however, was poisoned and the woman died. Regretful of his actions, Ym went on to live a life free of crime. Eventually, he opened up a cobbler shop where he would often make shoes for the street urchins.
-He was killed by [[Nale\|Nale]] in his attempt of stopping the [[True Desolation\|True Desolation]] by killing new [[Knights Radiant\|Radiants]].
-He was survived by his [[Dyel's mother\|daughter]] and [[Dyel\|granddaughter]]; they moved into his shop, and his daughter would bond [[Uma\|his mistspren]].
+## Historia
 
+En su juventud, vivió en las calles, a pesar de haber nacido, aparentemente, en una familia acomodada. Causó la muerte de una mujer, sin saberlo. Se le encomendó entregar una botella de vino a una dama, asegurándole que la añada contenía un mensaje que ella reconocería. Sin embargo, el vino estaba envenenado y la mujer falleció. Arrepentido de sus actos, Ym decidió llevar una vida alejada del crimen. Con el tiempo, abrió una zapatería donde solía fabricar zapatos para los niños de la calle.[1]
 
-
-https://coppermind.net/wiki/Ym
+Fue asesinado por [[Nale]] en su intento de detener la [[Verdadera Desolación]] matando a los nuevos [[Caballeros Radiantes\|Radiantes]].[1]

@@ -1,22 +1,25 @@
-|**Hwanji**|
+---
+url: "https://es.coppermind.net/wiki/Hwanji"
+---
+|**Hwanji **||
 |-|-|
-|**Died**||
-|**Abilities**|[[Nightmare\|Nightmare]]|
-|**Nationality**|[[Torish\|Torish]]|
-|**Homeworld**|[[Komashi\|Komashi]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Yumi and the Nightmare Painter\|Yumi and the Nightmare Painter]]*|
+|**Fallecido **|[1]|
+|**Capacidades **|[[Pesadilla]]|
+|**Nacionalidad **|[[De Torio\|de Torio]]|
+|**Mundo natal **|[[Komashi]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Yumi y el pintor de pesadillas]]*|
 
-**Hwanji** is a young [[Torish\|Torish]] woman who works as an attendant to the [[Yoki-hijo\|yoki-hijo]], [[Yumi\|Yumi]].
+**Hwanji** es una joven de [[Torio]] que trabaja como asistente de la [[Yoki-haijo\|yoki-haijo]], [[Yumi]].[2]
 
-## Appearance and Personality
-Hwanji appears to be in her twenties. She has a short, plump figure and a notably pale complexion. Her face is round, and she wears her hair in a bun.
-Hwanji likes to hum while assisting Yumi.
+## Apariencia y personalidad
 
-## History
-Hwanji is from a village in Torio. At some point in time, scholars from the university in [[Torio City\|Torio City]] came to her village and helped with crop diseases. She eventually became an attendant to yoki-hijo [[Dwookim\|Dwookim]], who was very local in the [[Reform movement\|reform movement]]. After Dwookim's retirement, Hwanji became an attendant of Yumi, under [[Liyun\|Liyun]]. Her duties included feeding, bathing, and dressing Yumi, as well as escorting her, fetching needs such as water, and performing various other acts of service. Following the activation of the [[Machine\|machine]], Hwanji was turned into a [[Nightmare\|nightmare]].
-Hwanji continued to attend Yumi over the centuries that followed, at the direction of the machine, until the time of Yumi and [[Nikaro\|Nikaro's]] bond. When Nikaro, in Yumi's body, began painting during the time of ritual prayer, Hwanji was the first subject he used. Hwanji became fearful that Liyun would assume she was responsible for encouraging Yumi's rebellious actions. She confronted Yumi about this concern, and reluctantly but respectfully explained the reform movement after realizing the yoki-hijo was entirely unaware of the movement. When Nikaro and Yumi decided to confront the scholars, Hwanji excitedly grabbed Nikaro's arm and expressed a distrust of the scholars currently in the village. Hwanji was the final nightmare that Nikaro painted during the [[Battle of Kilahito\|battle of Kilahito]].
+Hwanji parece tener unos veinte años. Es bajita, regordeta y de tez muy pálida. Tiene la cara redonda y lleva el pelo recogido en un moño.[3][4]
 
+A Hwanji le gusta tararear mientras asiste a Yumi.[5]
 
+## Historia
 
-https://coppermind.net/wiki/Hwanji
+Hwanji es de una aldea de Torio. En algún momento, académicos de la universidad de [[Ciudad Torio]] acudieron a su aldea y la ayudaron con las enfermedades de los cultivos.[6] Con el tiempo se convirtió en asistente de la yoki-haijo [[Dwookim]], que era muy partidaria del [[Movimiento reformista\|movimiento reformista]]. Tras la jubilación de Dwookim, Hwanji se convirtió en asistente de Yumi, a las órdenes de [[Liyun]]. Sus deberes incluían alimentar, bañar y vestir a Yumi, así como escoltarla, satisfacer necesidades como llevarle agua y realizar otros actos de servicio. Tras la activación de la [[Máquina\|máquina]], Hwanji se convirtió en una [[Pesadilla\|pesadilla]].[6]
+
+Hwanji siguió atendiendo a Yumi durante los siglos siguientes, bajo la dirección de la máquina, hasta el momento en que Yumi y [[Nikaro]] se vincularon. Hwanji fue el primer sujeto que Nikaro utilizó cuando empezó a pintar durante la oración ritual mientras ocupaba el cuerpo de Yumi.[7] Hwanji empezó a temer que Liyun asumiese que era responsable de alentar las acciones rebeldes de Yumi. Habló con Yumi sobre esta preocupación y, a regañadientes pero con respeto, le explicó el movimiento reformista tras darse cuenta de que la yoki-haijo desconocía por completo el movimiento.[7] Cuando Nikaro y Yumi decidieron enfrentarse a los académicos, Hwanji agarró con entusiasmo el brazo de Nikaro y expresó su desconfianza hacia estos que se encontraban actualmente en la aldea.[6] Hwanji fue la última pesadilla que Nikaro pintó durante la [[Batalla de Kilahito\|batalla de Kilahito]].[8]

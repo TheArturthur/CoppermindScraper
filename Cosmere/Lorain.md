@@ -1,31 +1,25 @@
-|**Lorain**|
+---
+url: "https://es.coppermind.net/wiki/Lorain"
+---
+|**Lorain **||
 |-|-|
-|**Abilities**|[[Order of Edgedancers\|Edgedancer]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] |
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Orden de los Danzantes del Filo\|Danzante del Filo]]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Danzantes del Filo\|Danzantes del Filo]])|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Lorain** is an [[Order of Edgedancers\|Edgedancer]] on [[Roshar\|Roshar]].
+**Lorain** es una [[Orden de los Danzantes del Filo\|Danzantes del Filo]] en [[Roshar]].[1]
 
-## Contents
+## Apariencia y personalidad
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 Attributes and Abilities. [[#Attributes and Abilities]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+Es bajita y lleva el pelo teñido.[1]
 
+## Atributos y habilidades
 
-## Appearance and Personality
-She is short, and has dyed hair.
+Lorain comparte un [[Vínculo Nahel\|vínculo Nahel]] con un [[Cultivacispren\|cultivacispren]] del que no se sabe el nombre. Utiliza la [[Potencia]] de [[Progresión]] para curar a la gente.[1]
 
-## Attributes and Abilities
-Lorain shares a [[Nahel bond\|Nahel bond]] with an unknown [[Cultivationspren\|cultivationspren]]. She uses the [[Surge\|Surge]] of [[Progression\|Progression]] to heal people.
+## Historia
 
-## History
-Lorain worked in a medical clinic in the [[Urithiru\|Urithiru]] markets with other Edgedancers and nurses. When [[Raboniel\|Raboniel]] attacked [[Urithiru\|Urithiru]] and reversed the effects of the [[Sibling\|Sibling's]] protection [[Fabrial\|fabrial]] to interfere with [[Knights Radiant\|Radiant]] powers, Lorain and another Edgedancer fell unconscious. Lorain hit her head, causing some bleeding. A nurse that was working in the clinic attended to her wound and was confused by what had happened; when [[Kaladin\|Kaladin]] came to investigate, the nurse theorized that there may have been a [[Dazewater\|dazewater]] leak.
-
-
-
-https://coppermind.net/wiki/Lorain
+Lorain trabajaba en una clínica médica en los mercados de [[Urithiru]] con otros Danzantes del Filo y enfermeras. Cuando [[Rabeniel]] atacó [[Urithiru]] e invirtió los efectos del [[Fabrial\|fabrial]] de protección de [[Hermano]] para interferir con los poderes de los [[Caballeros Radiantes\|Radiantes]], Lorain y otro Danzante del Filo cayeron inconscientes. Lorain se golpeó la cabeza, provocando una hemorragia. Una enfermera que trabajaba en la clínica atendió su herida y se mostró confusa por lo que había sucedido; cuando [[Kaladin]] acudió a investigar, la enfermera teorizó que podría haberse producido una fuga de [[Aturdeagua\|aturdeagua]].[1]

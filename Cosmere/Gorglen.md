@@ -1,12 +1,11 @@
-|**Gorglen**|
+---
+url: "https://es.coppermind.net/wiki/Gorglen"
+---
+|**Gorglen **||
 |-|-|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Gorglen** is a member of the [[Elendel\|Elendel]] constabulary on [[Scadrial\|Scadrial]]. He was a previous partner of [[Marasi\|Marasi]] before Wayne. By 348 [[Catacendre\|PC]] he was being impersonated by the [[Kandra\|kandra]] [[TenSoon\|TenSoon]], indicating he had likely died some time prior. [[Wayne\|Wayne]] believed that he was a giraffe.
-
-
-
-https://coppermind.net/wiki/Gorglen
+**Gorglen** es un miembro de la policía de [[Elendel]] en [[Scadrial]]. Fue compañero de [[Marasi]] antes de Wayne.[1] Para 348 [[Catacendro\|PC]] estaba siendo suplantado por el [[Kandra\|kandra]] [[TenSoon]], lo que indica que probablemente había muerto tiempo antes. [[Wayne]] creía que era una jirafa.[2][3]

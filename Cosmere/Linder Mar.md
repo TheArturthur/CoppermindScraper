@@ -1,11 +1,10 @@
-|**Linder Mar**|
+---
+url: "https://es.coppermind.net/wiki/Linder_Mar"
+---
+|**Linder Mar **||
 |-|-|
-|**Nation**|[[Tukar\|Tukar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Tukar]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Linder Mar** is a town in southern [[Tukar\|Tukar]] on [[Roshar\|Roshar]], located along the coast of the [[Southern Depths\|Southern Depths]]. It is east of [[Riqu Mar\|Riqu Mar]].
-
-
-
-https://coppermind.net/wiki/Linder_Mar
+**Linder Mar** es una localidad del sur de [[Tukar]] en [[Roshar]], situada a lo largo de la costa de las [[Profundidades Meridionales]]. Está al este de [[Riqu Mar]]..[1]

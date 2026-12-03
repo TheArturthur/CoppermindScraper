@@ -1,19 +1,21 @@
-|**Zyardil**|
+---
+url: "https://es.coppermind.net/wiki/Zyardil"
+---
+|**Zyardil **||
 |-|-|
-|**Species**|[[Sleepless\|Sleepless]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Dawnshard (novella)\|Dawnshard]]*|
+|**Especie **|[[Insomne]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Esquirla del Amanecer (novella)\| Esquirla del Amanecer]]*|
 
-**Zyardil** is a [[Sleepless\|Sleepless]] living on [[Roshar\|Roshar]].
+**Zyardil** es un [[Insomne]] que vive en [[Roshar]].[1]
 
-## Attributes and Abilities
-Like other Sleepless, Zyardil is made up of a swarm of small creatures known as hordelings that share a hive mind, making its consciousness effectively immortal. The hordelings can be selectively bred to provide the swarm with enhanced abilities. Zyardil seems to be one of the older swarms on Roshar, and is likely thousands of years old. It communicates with other swarms using a sharp, punctuated buzz. It is extremely knowledgeable about both the past and present of Roshar.
+## Atributos y habilidades
 
-## History
-Zyardil was one of the swarms that remained loyal to [[Yelamaiszin\|Yelamaiszin]], the First swarm. It was therefore involved in protecting [[Akinah\|Akinah]] after the [[Scouring of Aimia\|Scouring of Aimia]], and participated in votes held among the twenty loyal swarms regarding important decisions.
-During the  *[[Wandersail (1174 ship)\|Wandersail]]*'s [[Expedition to Akinah\|expedition to Akinah]], Zyardil was involved in a discussion with some of the other swarms about how to stop the humans. It expressed disappointment that the discovery of the *[[First Dreams\|First Dreams]]* had renewed interest in [[Aimia\|Aimia]]. Unlike Yelamaiszin, it did not believe that [[Dalinar\|Dalinar]] would destroy the Sleepless because he had made the decision of [[Honor\|Honor]]. Zyardil believed that killing the crew of the *Wandersail* was a bad idea since they were on an exploratory mission; it believed their deaths would result in more expeditions to the islands. It encouraged Yelamaiszin to listen to younger swarms like [[Nikliasorm\|Nikliasorm]] regarding the best way to deal with the humans.
+Como otros Insomnes, Zyardil está hecho de un enjambre de pequeñas criaturas llamadas hordinos que comparten una mente colmena, lo que vuelve a su conciencia inmortal.[2] Los hordinos se pueden criar selectivamente para proporcionar al enjambre habilidades mejoradas.[3] Zyardil parece ser uno de los enjambres más antiguos de Roshar y probablemente tenga miles de años. Se comunica con otros enjambres mediante un zumbido agudo y puntuado. Tiene un gran conocimiento tanto del pasado como del presente de Roshar.[1]
 
+## Historia
 
+Zyardil es uno de los enjambres que permanecen leales a [[Yelamaiszin]], el Primer enjambre. Estaba entre los Insomnes que participaron en la protección de [[Akinah]] después de [[La destrucción de Aimia\|la destrucción de Aimia]] y participó en votaciones celebradas entre los veinte enjambres leales sobre decisiones importantes.[1]
 
-https://coppermind.net/wiki/Zyardil
+Durante la [[Expedición a Akinah\|expedición a Akinah]] del *[[Vela Errante (barco año 1174)\|Vela Errante]]*, Zyardil estuvo involucrado en una discusión con algunos de los otros enjambres sobre cómo detener a los humanos. Expresó su decepción porque el descubrimiento del *[[Primeros Sueños]]* había renovado el interés en [[Aimia]]. A diferencia de Yelamaiszin, no creía que [[Dalinar]] destruiría a los Insomnes porque había tomado el bando de [[Honor]]. Zyardil creía que matar a la tripulación del *Vela Errante* era una mala idea ya que estaban en una misión exploratoria; creía que sus muertes darían lugar a más expediciones a las islas. Esto alentó a Yelamaiszin a escuchar a enjambres más jóvenes como [[Nikliasorm]] sobre la mejor manera de tratar con los humanos.[1]

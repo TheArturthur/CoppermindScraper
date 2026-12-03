@@ -1,44 +1,38 @@
-|**Kasitor**|
+---
+url: "https://es.coppermind.net/wiki/Kasitor"
+---
+|**Kasitor **||
 |-|-|
-|**Nation**|[[Iri\|Iri]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Iri]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Kasitor** is a coastal city in [[Iri\|Iri]] on [[Roshar\|Roshar]] and the home of a notable "[[Spren\|spren]]" known as [[Cusicesh\|Cusicesh]], the Protector.
+**Kasitor** es una ciudad costera de [[Iri]], en [[Roshar]][1], y el hogar de un célebre «[[Spren\|spren]]» conocido como [[Cusicesh]] el Protector.[2]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 Landmarks. [[#Landmarks]] 
-3 Culture. [[#Culture]] 
-4 History. [[#History]] 
+Kasitor se encuentra en el centro de Iri, en el extremo noroeste del continente de Roshar. La ciudad está situada en una bahía y no dista mucho de una pequeña cadena montañosa. El clima en Kasitor, como en la mayor parte de Iri, es muy cálido. Es la segunda ciudad iriali más poblada; tiene menos habitantes que [[Rall Elorim]], pero más que [[Eila]].[2]
 
-4. [[#Long Trail]] 
+## Lugares de interés
 
+![[attachments/400px-Cusicesh_the_Protector_by_Jordi_Rapture.jpeg|<<Cusicesh\|Cusicesh>> sobre el puerto]] 
 
-5 Notes. [[#Notes]] 
+La característica más conocida de Kasitor es una enorme entidad única y mágica conocida como Cusicesh el Protector. Cusicesh reside en la bahía de la ciudad; aunque los locales se refieren a él como spren, en realidad es un tipo distinto de [[Astilla]].[3]. En el muelle hay un mirador para acoger a las grandes multitudes que se congregan a diario para observar a Cusicesh emergiendo del agua, exactamente a las siete y cuarenta y seis de la mañana. También hay cuatro pedestales dorados en la bahía donde los brazos del spren caen al mar.[2]
 
+## Cultura
 
-## Geography
-Kasitor is located in central Iri, in the northwest corner of the Rosharan continent. The city is situated on a bay, and it is not far from a small mountain range. The climate in Kasitor, like most of Iri, is very warm. It is the second most populous Iriali city—it has fewer residents than [[Rall Elorim\|Rall Elorim]], but more than [[Eila\|Eila]].
+Los habitantes de Kasitor suelen tener el pelo largo y dorado, símbolo de la sangre pura iriali. Llevan poca ropa debido al clima cálido, y se pintan la piel expuesta de varios colores y dibujos. Aunque no son mojigatos, son muy exigentes con sus leyes de castidad. En general, son un pueblo pacífico.[2]
 
-## Landmarks
-  <<Cusicesh\|Cusicesh>> above the harbor
-For more information, see [[Cusicesh\|Cusicesh]].
-Kasitor's most well-known feature is a massive, unique magical entity known as Cusicesh, the Protector. Cusicesh resides in the city's bay; although he is called a spren in local parlance, he is actually a different type of [[Splinter\|Splinter]]. There is a viewing platform at the docks to accommodate the large crowds which congregate daily to observe Cusicesh emerging from the water, occuring at precisely seven forty-six in the morning. Four golden pedestals are also located in the bay where the spren's arms fall into the sea.
+En los muelles de Kasitor hay grandes barcos, lo que indica que el mercantilismo probablemente forme parte de la economía local. Los edificios de Kasitor suelen ser de ladrillo.[2]
 
-## Culture
-The residents of Kasitor generally have long, golden hair that signifies pure Iriali blood. They wear minimal clothing due to the warm climate, and paint their exposed skin in various colors and patterns. Although they are not prudish, they are very particular about their chastity laws. They are generally a peaceful people.
-The docks in Kasitor contain large ships, indicating that mercantilism is likely part of the local economy. Buildings in Kasitor are often made of bricks.
-Cusicesh's presence has an influence on Kasitor's culture. Locals use Cusicesh's daily emergence to adjust their clocks. Though some worship Cusicesh as a god, most simply consider him to be a part of the city. [[Axies the Collector\|Axies the Collector]] notes that Cusicesh commonly has a "draining" effect on people.
+La presencia de Cusicesh influye en la cultura de Kasitor. Los lugareños utilizan la emersión diaria de Cusicesh para ajustar sus relojes. Aunque algunos veneran a Cusicesh como a un dios, la mayoría simplemente lo considera parte de la ciudad. [[Axies el Coleccionista]] señala que Cusicesh suele tener un efecto «drenante» en las personas.[2]
 
-## History
-Around 1172, the [[Siah Aimian\|Siah Aimian]] known as Axies the Collector visited Kasitor as part of his efforts to research and observe spren. He intentionally got drunk while researching [[Alespren\|alespren]] and was beaten and robbed. He woke up nude in an alleyway next to a rather eccentric [[Beggar (Kasitor)\|beggar]]. Axies wrapped himself in a blanket while observing Cusicesh, but that too was stolen, and he was taken to the city's dungeons by some guards. He eventually escaped or was released.
+## Historia
 
-### Long Trail
-Shortly before [[Stormfall\|Stormfall]] in 1175, Cusicesh appeared at a different time than usual, faced his palms towards the city, and spoke directly to the Iriali in a sonorous voice. This appeared to be the first time he had exhibited any of these behaviors in the history of Iri, which by that point had existed for at least several millennia. He informed them that he would be the guide for the Fifth Journey in the [[Long Trail\|Long Trail]], a reference to the Iriali belief that their people would need to visit seven lands before becoming [[One\|One]].
-Through unknown means, he opened a [[Perpendicularity\|perpendicularity]] that looked like a column of light; [[Dyel's mother\|Dyel's mother]] referred to it as "[[Honor's Perpendicularity\|Honor's Gateway]]". Cusicesh instructed the denizens of Kasitor that it was time to seek the Fifth Land, and the Iriali quickly prepared to leave Roshar forever. The specific results of Cusicesh's actions are unknown, but Kasitor presumably became deserted at this point. It is unclear if Iriali from other cities were able to enter the perpendicularity.
+En torno a 1172, el [[Siah aimiano\|siah aimiano]] conocido como Axies el Coleccionista visitó Kasitor como parte de sus esfuerzos por investigar y observar [[Spren\|spren]].[2] Se emborrachó a propósito mientras investigaba [[Cervespren\|cervespren]] y fue golpeado y robado. Despertó desnudo en un callejón junto a un [[Mendigo (Kasitor)\|mendigo]] bastante excéntrico. Axies se envolvió en una manta mientras observaba a Cusicesh, pero también se la robaron y unos guardias lo llevaron a las mazmorras de la ciudad.[2] Acabó escapando o siendo liberado.[4]
 
+### El Largo Sendero
 
+Poco antes del [[Caetormenta]] en 1175, Cusicesh apareció a una hora diferente a la normal, encaró las palmas hacia la ciudad y habló directamente a los iriali con voz sonora. Esta parecía ser la primera vez en la historia de Iri (que, para entonces, ya había durado varios milenios por lo menos) que se comportaba de este modo. Cusicesh les informó de que sería su guía para el Quinto Viaje en el [[Largo Sendero]], una referencia a la creencia iriali de que su gente tendría que visitar siete tierras antes de convertirse en [[Iri\|Uno]].[5]
 
-https://coppermind.net/wiki/Kasitor
+Empleando medios desconocidos, abrió una [[Perpendicularidad\|perpendicularidad]] que parecía una columna de luz; la [[Madre de Dyel\|madre de Dyel]] se refirió a ella como «[[Perpendicularidad de Honor\|el portal de Honor]]». Cusicesh explicó a los habitantes de Kasitor que era hora de encontrar la Quinta Tierra, y rápidamente se prepararon los iriali para abandonar Roshar para siempre.[5] El resultado concreto de las acciones de Cusicesh se desconoce, pero es posible que, a partir de entonces, Kasitor se quedara deshabitada. No está claro si los iriali de otras ciudades fueron capaces de cruzar la perpendicularidad.

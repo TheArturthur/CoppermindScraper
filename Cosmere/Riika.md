@@ -1,16 +1,16 @@
-|**Riika**|
+---
+url: "https://es.coppermind.net/wiki/Riika"
+---
+|**Riika **||
 |-|-|
-|**Abilities**|[[Elantrian\|Elantrian]]|
-|**Bonded With**|[[Mai\|Mai]]|
-|**Residence**|[[Elantris (city)\|Elantris]]|
-|**Ethnicity**|[[Aonic\|Aonic]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Hope of Elantris\|The Hope of Elantris]]*|
+|**Capacidades **|[[Elantrino]]|
+|**Vinculado con **|[[Mai]]|
+|**Residencia **|[[Elantris (ciudad)\|Elantris]]|
+|**Etnia **|[[Aónico]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[La esperanza de Elantris]]*|
 
-**Riika** is a young [[Elantrian\|Elantrian]] child.
-She is bonded to [[Mai\|Mai]], who helped her get to sleep with stories. After she is taken by the [[Reod\|Reod]] she struggles to sleep as Mai has gone crazy and no one to tells her bedtime stories. During the [[Invasion of Arelon\|Invasion of Arelon]] Riika cannot sleep, so [[Matisse\|Matisse]] asks [[Ashe\|Ashe]] to tell her a story which puts her and all the other children to sleep.
+**Riika** es una joven niña [[Elantrino\|elantrina]].[1]
 
-
-
-https://coppermind.net/wiki/Riika
+Está vinculada con [[Mai]], que la ayudada a conciliar el sueño con cuentos. Tras ser tomada por el [[Reod]], le cuesta conciliar el sueño, ya que Mai se ha vuelto loca y nadie le cuenta historias para que se duerma. Durante la [[Invasión de Arelon\|invasión de Arelon]] Riika no puede dormir, así que [[Matisse]] le pide a [[Ashe]] que le cuente un cuento que la duerma a ella y a todos los demás niños.[1]

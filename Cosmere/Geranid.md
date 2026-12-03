@@ -1,20 +1,27 @@
-|**Geranid**|
+---
+url: "https://es.coppermind.net/wiki/Geranid"
+---
+|**Geranid **||
 |-|-|
-|**Profession**|[[Ardent\|Ardent]]|
-|**Residence**|[[Reshi Isles\|The Reshi Isles]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Oficio **|[[Fervoroso]]|
+|**Residencia **|[[Islas Reshi\|Las islas Reshi]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!warning] ¡Esta página o sección contiene spoilers de *[[Viento y verdad]]*!Esto puede incluir detalles del mundo o elementos clave de la trama de este liro. Si no te interesa ver esta información, puedes considerar utilizar la Máquina del tiempo
 
-**Geranid** is an [[Ardent\|ardent]], scientist, and philosopher on [[Roshar\|Roshar]].
-She lives with [[Ashir\|Ashir]] on a small [[Reshi\|Reshi]] island.
-She spends her time studying [[Spren\|spren]] and finds that the act of writing down the dimensions of a [[/wiki/Spren#Flamespren]] at any particular time causes the spren to stop altering in shape, a behavior inspired by .
-Later on her findings are being read through by the ardent [[Rushu\|Rushu]], who thinks they are important and suggests them to [[Navani Kholin\|Navani Kholin]].
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-## Trivia
-The phrase "Starlight" has so far only been used by Geranid.
+**Geranid** es una [[Fervoroso\|fervorosa]] científica y filósofa en [[Roshar]].
 
+Vive con [[Ashir]] es una pequeña isla [[Reshi\|reshi]].[1]
 
-https://coppermind.net/wiki/Geranid
+Pasa su tiempo estudiando los [[Spren\|spren]] y descubre que el acto de escribir las dimensiones de un [[Spren\|llamaspren]] en cualquier momento concreto hace que el spren deje de alterar su forma, un comportamiento inspirado por la mecánica cuántica.[2]
+
+Más tarde, sus hallazgos son leídos por la fervorosa [[Rushu]], que los considera importantes y se los sugiere a [[Navani Kholin]].[3]
+
+## Curiosidades
+
+- La frase hecha "luz de las estrellas" hasta ahora solo ha sido utilizada por Geranid.[1]

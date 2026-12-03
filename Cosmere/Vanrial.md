@@ -1,17 +1,17 @@
-|**Vanrial**|
+---
+url: "https://es.coppermind.net/wiki/Vanrial"
+---
+|**Vanrial **||
 |-|-|
-|**Headquarters**|[[Silent Mount\|The Silent Mount]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Cuartel General **|[[Monte del Silencio\|El Monte del Silencio]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“* Anak malah kaf, del makian habin yah*”
-\- A line from the Dawnchant, meaning, "To be human is to want that which we cannot have."[1]
+>“* Anak malah kaf, del makian habin yah *”
+>\- Un verso del canto del alba, que significa: «Ser humano es querer lo que no podemos tener».[1]
 
+Los **vanrial** eran una orden de artistas de [[Roshar]] que vivían en las laderas del [[Monte del Silencio]] en [[Jah Keved]].[1] Siglo tras siglo habían cantado una canción en una lengua cuyo significado se había perdido. Los vanrial sostenían que la canción se les había sido otorgada por parte de los [[Heraldo\|Heraldos]]. Algunas fuentes sugieren que la letra en sí misma formaba parte del [[Canto del alba\|canto del alba]].
 
-The **Vanrial** were an order of artists on [[Roshar\|Roshar]] who lived on the slopes of the [[Silent Mount\|Silent Mount]] in [[Jah Keved\|Jah Keved]]. For centuries they sang a song in a language whose meaning had been lost. The Vanrial claimed that the song had been given to them by the [[Herald\|Heralds]]. Some evidence suggested that the lyrics themselves were in the [[Dawnchant\|Dawnchant]].
-There is also a theory that was known as the **Vanrial Hypothesis**; what it postulates is unknown.
-The Vanrial were also responsible for preserving the full text of [[The Way of Kings (in-world)\|The Way of Kings]] from earlier times in Roshar's history when many other classical works were lost.
+También existe una teoría conocida como la **Hipótesis Vanrial**, cuyos postulados se desconocen.[1]
 
-
-
-https://coppermind.net/wiki/Vanrial
+Los vanrial también son los responsables de conservar en su totalidad la obra conocida como [[El camino de los reyes (in-world)\|El camino de los reyes]] de épocas anteriores en la historia de Roshar en las que muchas otras obras clásicas se perdieron.[2]

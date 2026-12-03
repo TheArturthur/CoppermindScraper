@@ -1,19 +1,19 @@
-|**Reendel**|
+---
+url: "https://es.coppermind.net/wiki/Reendel"
+---
+|**Reendel **||
 |-|-|
-|**Family**|
-|**Parents**|[[Keshdel\|Keshdel]]|
-|**Abilities**|[[Sand mastery\|Sand master]]|
-|**Titles**|Lestrell|
-|**Groups**|[[Diem\|Diem]]|
-|**Residence**|[[Kezare\|Kezare]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Familia **||
+|**Padres **|[[Keshdel]]|
+|**Capacidades **|[[Maestría de la arena\|Maestro de la arena]]|
+|**Títulos **|Lestrell|
+|**Grupo **|[[Diem]]🐱︎|
+|**Residencia **|[[Kezare]]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-Lestrell **Reendel** is a [[Sand mastery\|sand master]] on [[Taldain\|Taldain]]. 
-Reendel was present during the advancement ceremony prior to the [[Kerztian\|Kerztian]] surprise attack, where he was advanced to the rank of lestrell. He is the son of the craftsman [[Keshdel\|Keshdel]]. His survival following the attack by the Kerztians is unknown.
+El lestrell **Reendel** es un [[Maestro de la arena\|maestro de la arena]] en [[Taldain]].
 
-
-
-https://coppermind.net/wiki/Reendel
+Reendel estuvo presente durante la Ceremonia de la Ascensión previa al ataque sorpresa de los [[Kerztiano\|kerztianos]], en la que fue ascendido al rango de lestrell. Es hijo del artesano [[Keshdel]].[1] Se desconoce su supervivencia tras el ataque de los kerztianos.

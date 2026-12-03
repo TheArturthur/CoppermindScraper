@@ -1,16 +1,16 @@
-|**Acis**|
+---
+url: "https://es.coppermind.net/wiki/Acis"
+---
+|**Acis **||
 |-|-|
-|**Died**|Ishi 1172|
-|**Profession**|Member of Kaladin's squad in Amaram's army|
-|**Groups**|Amaram's army, [[Kaladin's squad\|Kaladin's squad]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Ishi 1172[1]|
+|**Oficio **|Miembro del escuadrón de Kaladin en el ejercito de Amaram|
+|**Grupo **|Ejército de Amaram, [[Escuadrón de Kaladin]]🐱︎|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Acis** is an [[Alethi\|Alethi]] soldier in Highmarshal [[Meridas Amaram\|Meridas Amaram's]] army.
-Acis was a member of [[Kaladin's squad\|Kaladin's squad]], fighting with them in border skirmishes against Brightlord [[Hallaw\|Hallaw]]. He was killed during the attempt on Amaram's life by [[Helaran Davar\|Helaran Davar]], along with [[Toorim\|Toorim]], [[Hamel\|Hamel]], [[Raksha\|Raksha]], [[Navar\|Navar]] and eleven other members of [[Kaladin\|Kaladin's]] squad.
+**Acis** es un soldado [[Alezi\|alezi]] del ejército del alto mariscal [[Meridas Amaram]].[1]
 
-
-
-https://coppermind.net/wiki/Acis
+Acis era miembro del [[Escuadrón de Kaladin\|escuadrón de Kaladin]] y luchó con ellos en las escaramuzas fronterizas contra el brillante señor [[Hallaw]].[1] Murió durante el atentado contra Amaram perpetrado por [[Helaran Davar]], junto con [[Toorim]], [[Hamel]], [[Raksha]], [[Navar]] y otros once miembros del escuadrón de [[Kaladin]].

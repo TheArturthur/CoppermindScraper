@@ -1,86 +1,72 @@
-|**Sela Tales**|
+---
+url: "https://es.coppermind.net/wiki/Sela_Tales"
+aliases:
+  - "Selay"
+---
+|**Sela Tales **||
 |-|-|
-||
-|**Era**|[[Heraldic Epochs\|Heraldic Epochs]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-SK_Sela_Tales_locator.png]]||
+|**Era **|[[Épocas Heráldicas]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Sela Tales** was one of the [[Silver Kingdoms\|Silver Kingdoms]] on [[Roshar\|Roshar]]. It was a monarchy that claimed the [[Purelake\|Purelake]], [[Marabethia\|Marabethia]], [[Babatharnam\|Babatharnam]], [[Yulay\|Yulay]] and tiny portions of [[Tu Bayla\|Tu Bayla]] and [[Rira (country)\|Rira]] as part of its territory.
+**Sela Tales** era uno de los [[Reinos Plateados]] de [[Roshar]].[1] Era una monarquía cuyo territorio abarcaba el [[Lagopuro]], [[Marabezia]], [[Babazarnam]], [[Yulay]] y pequeñas zonas de [[Tu Bayla]] y [[Rira (país)\|Rira]].[2][3]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
+### Territorios y accidentes geográficos
 
-1. [[#Territories and Features]] 
+#### Territorios
 
-1. [[#Territories]] 
-1. [[#Geographic Features]] 
+Sela Tales se sitúa en medio de [[Roshar]] y se extiende desde las [[Montañas Brumosas]] al oeste hasta las llanuras de [[Valhav]] al este. Por el este limita con [[Valhav]], mientras que por el norte limita con el [[Mar Reshi\|mar Reshi]]. También colinda con [[Makabakam]] al sur. Se ubica muy cerca de varias islas que pertenecen a [[Rishir]]. Además, limita con [[Shin Kak Nish]] e [[Iri]] al oeste y al noroeste respectivamente. Además de la parte continental, el pueblo selay controlaba varios territorios cercanos a la costa. Todas estas islas se ubican en el [[Mar Reshi\|mar Reshi]].[1]
 
+#### Accidentes geográficos
 
+En Sela Tales se localiza el [[Lagopuro]], un lago poco profundo que se extiende cientos de kilómetros.[4] El reino mantiene el control sobre casi la totalidad de la costa de este lago, aunque [[Valhav]] controla la zona más oriental. A través de Sela Tales también discurren varios ríos de gran tamaño, la mayoría de los cuales desembocan en el mar Reshi o el Lagopuro.[3][1]
 
+## Cultura
 
-2 Culture. [[#Culture]] 
+#### Etnias y pueblos
 
-2. [[#Ethnicity and People]] 
-2. [[#Writing and language]] 
+A los habitantes de Sela Tales se les llama selay. El pueblo selay tiene piel broncínea y pelo oscuro,[5] y también son conocidos por los característicos patrones ondulados en la piel.[6] Al igual que la mayoría de rosharianos, también tienen pliegue epicántico.[7] Tras el colapso del reino, algunos selay eran gobernados por gerontarcas, lo cual es probablemente un remanente cultural de Sela Tales, aunque esto no significa que el rey selay también fuera un gerontarca.[8]
 
+#### Escritura y lengua
 
-3 History. [[#History]] 
+Los selay hablaban una versión antigua de la lengua selay.[9] Este idioma pertenece a la familia de lenguas [[Iri\|iriali]], que, junto con el selay, también consta de las lenguas de los iriali, los [[Rira (país)\|riranos]] y los [[Reshi\|reshi]].[10][4] Los distintos dialectos del [[Lagopuro]], y otras lenguas cercanas, también formaban parte de esta familia de lenguas.[11] El pueblo de Sela Tales escribió utilizando el [[Canto del alba\|canto del alba]].[12]
 
-3. [[#Creation of Roshar]] 
-3. [[#Pre-Human Arrival]] 
-3. [[#The Establishment of Sela Tales]] 
+## Historia
 
-3. [[#Further Desolations]] 
-3. [[#The Last Desolation .28c.-3332.29]] 
-3. [[#After Aharietiam]] 
+### Creación de Roshar
 
+La tierra que llegaría a ser conocida como Sela Tales fue creada por [[Adonalsium]] en algún momento desconocido previo a la [[Fragmentación]], junto con el resto de Roshar y el supercontinente roshariano más de diez mil años antes del año 1174 según el calendario vorin.[13][14][15][16] No está claro cuánto ha cambiado la geografía de Sela Tales en comparación con el territorio existente en el momento de su creación.
 
+### Anterior a la llegada de los humanos
 
+Antes de que la humanidad llegase a Roshar desde Ashyn, la tierra que llegaría a ser conocida como Sela Tales estaba habitada por [[Cantor\|cantores]].[17]
 
-4 Notes. [[#Notes]] 
+Alrededor del año -5825 según el calendario vorin,[18][19] la humanidad llegó a Roshar tras huir de Ashyn y se le concedió la tierra que se convertiría en [[Shin Kak Nish]]. Antes de que pasase una generación,[20] encabezaron una invasión, masacraron a algunos grupos de cantores y los expulsaron de sus tierras, las cuales reclamaron como propias, entre ellas la tierra que llegaría a ser conocida como Sela Tales.[17] Con el tiempo, los humanos olvidaron esta historia hasta el hallazgo del *[[Eila Stele]]*.[17]
 
+### La fundación de Sela Tales
 
-## Geography
-### Territories and Features
-#### Territories
-Sela Tales lies in the middle of [[Roshar\|Roshar]], stretching from the [[Misted Mountains\|Misted Mountains]] in the west to the plains of [[Valhav\|Valhav]] in the east. To the east, it borders [[Valhav\|Valhav]] while to the north, it borders the [[Reshi Sea\|Reshi Sea]] It also lies next to [[Makabakam\|Makabakam]] in the south. It is located very close to a number of islands belonging to [[Rishir\|Rishir]]. It also borders [[Shin Kak Nish\|Shin Kak Nish]] and [[Iri\|Iri]] respectively in the west and north-west. Besides the mainland, the Selay people governed a number of territories off the coast. These islands are all located on the [[Reshi Sea\|Reshi Sea]].
+  Mapa de los Reinos Plateados
+Sela Tales se fundó durante la época de los [[Reinos Plateados]]. A causa de las Desolaciones, los selay regresaban continuamente a niveles tempranos de desarrollo tecnológico, y a menudo llegaban al extremo de tener que emplear herramientas de piedra. A pesar de esto, tras cada Desolación iban avanzando con la ayuda de los Heraldos en el momento de su retorno, y solían recibir dicha ayuda de parte de [[Kalak]] y sus [[Escultores de Voluntad]].[21][22][23][24] Algunos manuscritos antiguos y textos que se remontan a esta época hacen mención de enfermedades que se propagaban con rapidez en el este y que mataron a decenas de miles de personas. Es probable que al menos algunas de estas enfermedades se propagasen a Sela Tales.[25]
 
-#### Geographic Features
-Sela Tales is home to the [[Purelake\|Purelake]], a shallow lake that extends for hundreds of miles. It controls nearly the entire coast of this lake, but [[Valhav\|Valhav]] controls the easternmost portion. Sela Tales also has a number of great rivers running through it, most of which end in either the Reshi sea or the Purelake.
+Durante los inicios de la historia de la nación, se creó la ciudad de [[Panazam]] y se convirtió en su capital. Con el tiempo, Panazam se convirtió en la ubicación de la Puerta Jurada selay.[26]
 
-## Culture
-#### Ethnicity and People
-The people of Sela Tales are called Selay. The Selay people have bronze skin and dark hair, and they are also known for their distinctive ripple patterns on their skin. They, like most other Rosharans, also have epicanthic folds. After the kingdom’s collapse, some of the Selay were ruled by gerontarchs which is likely a cultural remnant of Sela Tales, although this does not mean that the Selay king was also a gerontarch.
+#### Más Desolaciones
 
-#### Writing and language
-The Selay spoke an ancient form of the Selay language. This language belongs to the The [[Iri\|Iri]] language family, which, alongside Selay, also contains the languages of the Iriali, [[Riran\|Rirans]] and the [[Reshi\|Reshi]]. The various [[Purelake\|Purelake]] dialects, and some other surrounding languages, were also part of this language family. The people of Sela Tales wrote in the [[Dawnchant\|Dawnchant]].
+La Sexta Época duró al menos treinta y un años, probablemente bastante más, antes de que llegara la Desolación.[27]
 
-## History
-### Creation of Roshar
-The land that would become known as Sela Tales was created at an unknown point before the [[Shattering\|Shattering]] by [[Adonalsium\|Adonalsium]], along with the rest of Roshar and the Rosharan supercontinent over ten-thousand years prior to Vorin year 1174. It is unclear how much the geography of Sela Tales has changed compared to the land at creation.
+Una de las muchas Desolaciones que azotó a la nación, junto con el resto de Roshar, se produjo en el año 337 de la Octava Época. El inicio de esta Desolación fue la liberación de [[Esencia de Medianoche]] en un pequeño asentamiento de [[Natanatan]].[28] Se desconoce cuánto duró esta Desolación. Durante las Desolaciones, los selay emprendieron una serie de proyectos para construir grandes edificios y fortificaciones, y al menos una gran fortaleza de piedra ubicada en el Lagopuro era mantenida por Sela Tales.[9]
 
-### Pre-Human Arrival
-Before humanity arrived on Roshar from Ashyn, the land that would come to be known as Sela Tales was inhabited by [[Singers\|Singers]].
-Circa -5825 in the Vorin calendar, humanity arrived on Roshar after fleeing Ashyn and were granted the land that would become [[Shin Kak Nish\|Shin Kak Nish]]. After less than a generation, they headed an invasion, slaughtering some of the Singers and expelling them from their land, claiming it as their own, this included the land that would come to be known as Sela Tales. This history was lost to man until the discovery of the [[Eila Stele\|Eila Stele]].
+Más tarde sobrevino otra Desolación, que terminó alrededor del año -3333, durante una época desconocida. A raíz de esto, la sociedad quedó herida y débil, por lo que se vieron forzados a entrar en un periodo de recuperación.[22]
 
-### The Establishment of Sela Tales
-  Map of the Silver Kingdoms
- was founded in the [[Silver Kingdoms\|Silver Kingdoms]] Epoch. Due to the Desolations, the Selay were constantly returned back to early technological levels, often to the point of having to make use of stone tools. Though they advanced each time with the help of the Heralds whenever they returned, often receiving this assistance from [[Kalak\|Kalak]] and his [[Willshapers\|Willshapers]]. Old manuscripts and texts dating back to these times mention quick-spreading diseases in the east that killed tens of thousands, and it is likely that at least some of these diseases spread to Sela Tales.
-Very early in the nation's history, the city of [[Panatham\|Panatham]] was created and made into its capital. Panatham was eventually made into the home of the Selay Oathgate.
+#### La Última Desolación (c.-3332)
 
-#### Further Desolations
-The Sixth Epoch lasted at least thirty-one years, and likely significantly longer, before its Desolation arrived.
-One of the many Desolations that struck the nation, along with the rest of Roshar, arrived in the year 337 of the Eighth Epoch. This Desolation was heralded by the release of [[Midnight Essence\|Midnight Essence]] in a small settlement in [[Natanatan\|Natanatan]]. The length of this Desolation is unknown. During the Desolations, the Selay undertook a number of large building and fortification projects, and atleast one large stone fortress located on the Purelake was maintained by Sela Tales.
-Another Desolation occurred later and ended circa -3333, during an unknown Epoch. This left society wounded and weak, forcing them into a period of recovery.
+La Última Desolación fue una Desolación a gran escala que tuvo lugar alrededor del año -3332, aproximadamente 4500 años antes de la [[Verdadera Desolación]]. Esta Desolación fue particularmente devastadora debido a que sucedió tan solo un año después de la anterior, por lo que la sociedad aún estaba debilitada y seguía recuperándose. Cansados de las Desolaciones y de la tortura a la que estaban sometidos en Braize, los nueve Heraldos que aún permanecían en Roshar se negaron a volver a Braize, dejando a Taln como el único Heraldo en el planeta durante milenios.[29][30]
 
-#### The Last Desolation (c.-3332)
-The Last Desolation was a large scale Desolation which occurred circa -3332, around 4500 years before the [[True Desolation\|True Desolation]]. This Desolation was particularly devasting due to the fact that it happened only a year after the previous Desolation, and thus society was weakened and still recovering. Tired of the Desolations and their torture on Braize, the nine Heralds still on Roshar refused to return to Braize, leaving Taln as the sole Herald on the planet for millennia.
-After the Last Desolation, Desolations ceased to ravage the nation. Due to this, society was able to advance much further than ever before, giving them the strength to potentially resist any potential Desolation without complete societal collapse. The era heralded by the Last Desolation came to be known as the Era of Solitude.
+Tras la Última Desolación, las Desolaciones dejaron de arrasar la nación. Gracias a esto, la sociedad fue capaz de avanzar mucho más que nunca, lo que les dio la fuerza suficiente para resistir cualquier potencial Desolación sin sufrir un colapso completo.[31] La era que siguió a la Última Desolación pasó a ser conocida como la Era de la Soledad.[32]
 
-#### After Aharietiam
-At some unknown point in history, after Aharietiam, Sela Tales collapsed. 4500 years after the Last Desolation, the area that was Sela Tales had fractured into multiple kingdoms, and some regions like the Purelake were ungoverned. These kingdoms still had many shared cultural aspects though, and the area in which they lay was still called Sela Tales, after the silver kingdom. The peoples were also grouped together, under the name Selay. After the Recreance, the Selay acquired several sets of [[Shardblade\|Shardblades]] and [[Shardplate\|Shardplate]].
+#### Tras Aharietiam
 
-
-
-https://coppermind.net/wiki/Sela_Tales
+En algún momento desconocido de la historia, tras Aharietiam, Sela Tales sufrió un colapso. 4500 años después de la Última Desolación, el área que comprendía Sela Tales se había fracturado en varios reinos, y algunas regiones como el Lagopuro carecían de gobierno. Sin embargo, estos reinos aún compartían muchos aspectos culturales entre sí, y al área en la que se ubican aún se la llamaba Sela Tales, como el Reino Plateado.[3] Sus pueblos también se agruparon, bajo el nombre de selay.[6] Tras la Traición, los selay adquirieron varios sets de [[Hoja esquirlada\|hojas]] y [[Armadura esquirlada\|armaduras esquirladas]].[33]

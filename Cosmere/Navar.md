@@ -1,15 +1,15 @@
-|**Navar**|
+---
+url: "https://es.coppermind.net/wiki/Navar"
+---
+|**Navar **||
 |-|-|
-|**Died**|Ishi 1172|
-|**Profession**|Member of Kaladin's squad in Amaram's army|
-|**Groups**|Amaram's army, [[Kaladin's squad\|Kaladin's squad]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|Ishi 1172[1]|
+|**Oficio **|Miembro del escuadrón de Kaladin en el ejército de Amaram|
+|**Grupo **|Ejército de Amaram, [[Escuadrón de Kaladin]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El camino de los reyes]]*|
 
-**Navar** was a soldier in [[Amaram\|Amaram's]] army in [[Alethkar\|Alethkar]] on [[Roshar\|Roshar]]. He was a member of [[Kaladin\|Kaladin's]] squad.
-An unknown [[Veden\|Veden]] [[Shardbearer\|Shardbearer]] killed Navar, along with [[Toorim\|Toorim]], [[Hamel\|Hamel]], [[Raksha\|Raksha]], [[Acis\|Acis]] and eleven other members of [[Kaladin\|Kaladin's]] squad. It was later discovered by [[Shallan Davar\|Shallan Davar]] by identification of his [[Shardblade\|shardblade]], in the current possession of [[Amaram\|Amaram]], that the Veden Shardbearer was [[Helaran Davar\|Helaran Davar]].
+**Navar** era un soldado del ejército de [[Amaram]] en [[Alezkar]], [[Roshar]].[1] Era miembro del escuadrón de [[Kaladin]].
 
-
-
-https://coppermind.net/wiki/Navar
+Un desconocido [[Portador de esquirlada\|portador de esquirlada]] [[Veden\|veden]] mató a Navar, junto con [[Toorim]], [[Hamel]], [[Raksha]], [[Acis]] y otros once miembros del escuadrón de [[Kaladin]]. Más tarde, [[Shallan Davar]] descubrió mediante la identificación de su [[Hoja esquirlada\|hoja esquirlada]], en posesión actual de [[Amaram]], que el portador de esquirlada veden era [[Helaran Davar]].[2]

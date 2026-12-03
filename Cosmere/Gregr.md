@@ -1,16 +1,16 @@
-|**Gregr**|
+---
+url: "https://es.coppermind.net/wiki/Gregr"
+---
+|**Gregr **||
 |-|-|
-|**Relatives**|[[Wayne\|Wayne]]|
-|**Died**|Mining accident, prior to 319 [[Catacendre\|PC]]|
-|**Profession**|Miner|
-|**Residence**|[[Tinweight Settlement\|Tinweight Settlement]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Parientes **|[[Wayne]]|
+|**Fallecido **|Accidente minero, antes de 319 [[Catacendro\|PC]][1]|
+|**Oficio **|Minero|
+|**Residencia **|[[Asentamiento Pesoestaño]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Gregr** is a miner on [[Scadrial\|Scadrial]]. He is [[Wayne\|Wayne's]] uncle; it is unclear which of Wayne's parents is his sibling. During Wayne's childhood, Gregr lived with his family in their one-window home  next to a mine in [[Tinweight Settlement\|Tinweight Settlement]]. It is possible that he moved in after the death of Wayne's father in a mining accident, but the specific timeline is unclear. 
-Wayne felt that Gregr did not care about him or [[Wayne's mother\|his mother]], and implied that Gregr was abusive. Gregr died in a mining accident at some point before 319 [[Catacendre\|PC]], being crushed by a number of rocks. After Gregr's death, Wayne sometimes kicked a table that Gregr had built for the nearly unfurnished home, hoping to spite him in case he was watching from the afterlife.
+**Gregr** es un minero de [[Scadrial]]. Es tío de [[Wayne]], pero no está claro cuál de los padres es su hermano. Durante la infancia de Wayne, Gregr vivió con su familia en su casa de una sola ventana, junto a una mina en el [[Asentamiento Pesoestaño]].[1] Es posible que se mudara allí tras la muerte del padre de Wayne en un accidente minero, pero la cronología concreta no está clara.
 
-
-
-https://coppermind.net/wiki/Gregr
+Wayne creía que Gregr no se preocupaba por él ni por [[Madre de Wayne\|su madre]], y daba a entender que Gregr era un maltratador. Gregr murió en un accidente minero en algún momento antes de 319 [[Catacendro\|PC]], aplastado por varias rocas. Tras la muerte de Gregr, Wayne a veces daba patadas a una mesa que este había construido para la casa casi sin amueblar, con la esperanza de fastidiarle en caso de que estuviera observando desde el más allá.[1]

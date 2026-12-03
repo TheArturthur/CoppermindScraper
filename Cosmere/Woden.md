@@ -1,36 +1,36 @@
-|**Woden**|
+---
+url: "https://es.coppermind.net/wiki/Woden"
+---
+|**Woden **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Friag\|Friag]]|
-|**Children**|[[Thunor\|Thunor]]|
-|**Siblings**|[[Logna\|Logna]]|
-|**Homeworld**|[[Earth (Frugal Wizard)\|Earth (Frugal Wizard)]]|
-|**Introduced In**|*[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*|
+|**Familia **||
+|**Cónyuge **|[[Friag]]|
+|**Hijos **|[[Thunor]]|
+|**Hermanos **|[[Logna]]|
+|**Mundo natal **|[[Tierra (Mago frugal)]]|
+|**Presentado en **|*[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Woden** is a deity worshiped by the [[Weswarans\|Weswarans]] and [[Hordamen\|Hordamen]]. He is said to be the father of [[Thunor\|Thunor]], the husband of [[Friag\|Friag]], and the brother of [[Logna\|Logna]]. [[John West\|John West]] recognizes the name as equivalent to Odin.
-The birthmarks of a [[Skop\|skop]] are said to be a sign of being chosen by Woden.
-Wodensday is the local equivalent of Wednesday.
+**Woden** es una deidad adorada por los [[Weswaranos\|weswaranos]] y los [[Hordaleses\|hordaleses]]. Se dice que es el padre de [[Thunor]], el esposo de [[Friag]][1] y el hermano de [[Logna]][2]. [[John West]] reconoce el nombre como el equivalente a Odín[1].
 
-## Contents
+Se dice que las marcas de nacimiento de un [[Skop\|skop]] son una señal de haber sido elegido por Woden[3].
 
-1 Appearance and Personality. [[#Appearance and Personality]] 
-2 History. [[#History]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Wodensday es el equivalente local del miércoles.
 
+## Apariencia y personalidad
 
-## Appearance and Personality
-[[Sefawynn\|Sefawynn]] says that Woden demands sacrifice, and [[Ealstan\|Ealstan]] says he rewards blood offerings, but Logna says that this is wrong and Woden only ever cared about victory. According to Logna, Woden hates losing and fears pain and the thought that he will someday die. 
-Ealstan says that Woden does not care about being worshipped so long as he is obeyed and feared.
+[[Sefawynn]] dice que Woden exige sacrificios[1], y [[Ealstan]] dice que recompensa las ofrendas de sangre[4], pero Logna afirma que esto es incorrecto y que a Woden lo único que siempre le ha importado es la victoria[2]. Según Logna, Woden odia perder[2] y teme al dolor y a la idea de que algún día morirá[5].
 
-## History
-In response to Friag's death at the [[Battle of Badon\|battle of Badon]],Woden forbade humans to use writing (which had been Friag's invention).
-By the time John West arrives, Woden has abandoned the Weswarans in favor of the Hordamen. Ultimately, Woden inspires a major invasion of Hordamen intended to destroy the Weswarans in order to eliminate the "outsiders" from another dimension and to serve as an example to intimidate his other worshippers. When that invasion is defeated, Weswarans begin to see Woden as an enemy god.
+Ealstan dice que a Woden no le importa ser adorado, siempre y cuando sea obedecido y temido[6].
+
+## Historia
+
+En respuesta a la muerte de Friag en la [[Batalla de Badon\|batalla de Badon]][3], Woden prohibió a los humanos el uso de la escritura (que había sido inventada por Friag)[1].
+
+Para cuando llega John West, Woden ha abandonado a los weswaranos a favor de los hordaleses[7]. En última instancia, Woden inspira una gran invasión de hordaleses destinada a destruir a los weswaranos[4] con el fin de eliminar a los "forasteros" de otra dimensión[2] y para servir de ejemplo con el que intimidar a sus otros adoradores[5]. Cuando esa invasión es derrotada, los weswaranos empiezan a considerar a Woden como un dios enemigo[8].
 
 ## Trivia
-In real-world mythology and religion, Woden is the Old English equivalent of the Norse Odin. The name is the source of modern English Wednesday ("Woden's day").
 
-
-https://coppermind.net/wiki/Woden
+En la mitología y la religión del mundo real, Woden es el equivalente en inglés antiguo del Odín nórdico. El nombre es el origen de la palabra en inglés moderno para el miércoles, Wednesday («el día de Woden»).[9]

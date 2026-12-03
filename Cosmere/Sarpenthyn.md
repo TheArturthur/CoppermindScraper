@@ -1,39 +1,36 @@
-> [!info] It has been suggested that this page be moved to .Please discuss the proposed move on the article's talk page.
+---
+url: "https://es.coppermind.net/wiki/Sarpenthyn"
+---
+> [!info] Se ha sugerido mover esta página a Sarpenth.
+Puedes discutir el movimiento propuesto en la página de debate.
 
-|**Sarpenthyn**|
+|**Sarpenthyn **||
 |-|-|
-||
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Sarpenthyn.png]]||
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Sarpenthyn** are a family of animals on [[Roshar\|Roshar]].
+Los **sarpenthyn** son una familia de animales en [[Roshar]].[1]
 
-## Contents
+## Apariencia y anatomía
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
-2 Ecology. [[#Ecology]] 
-3 History. [[#History]] 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+Los sarpenthyn parecen bultos viscosos de carne con dos ojos bulbosos y cuatro largos tentáculos. Su cuerpo es similar al de los [[Hasper\|haspers]], moluscos parecidos a las almejas, pero los sarpenthyn no tienen concha. Aunque los sarpenthyn parecen invertebrados, son de sangre caliente. Las diferentes especies varían de tamaño, probablemente en función de su hábitat. Si se ven amenazados, los sarpenthyn son capaces de inflar sus cuerpos y elevar sus tentáculos por encima de sus cabezas para intentar ahuyentar a sus enemigos.[1]
 
+## Etología
 
-## Appearance and Anatomy
-Sarpenthyn resemble slimy lumps of flesh with two bulbous eyes and four long tentacles. Their bodies are similar in appearance to the bodies of [[Hasper\|haspers]], a clam-like mollusk, but sarpenthyn do not have shells. Although sarpenthyn appear to be invertebrates, they are warm-blooded. Different species vary in size, likely depending on their habitat. If threatened, sarpenthyn are able to inflate their bodies and raise their tentacles above their heads to try and scare off enemies.
+Los sarpenthyn suelen encontrarse en el centro o el oeste de Roshar. Aunque son capaces de aplastar sus cuerpos en grietas para refugiarse de las [[Alta tormenta\|altas tormentas]], esta estrategia es presumiblemente ineficaz en el este, donde las tormentas son más fuertes. Son lo bastante raros en [[Alezkar]] y las [[Llanuras Quebradas]] como para que [[Adolin Kholin]] nunca haya visto uno. Se pueden encontrar especies más pequeñas en [[Jah Keved]], y ejemplares más grandes en [[Marabezia]]. Su aspecto viscoso implica que viven en zonas húmedas, posiblemente cuevas.[1]
 
-## Ecology
-Sarpenthyn are generally found in central or western Roshar. Although they are able to squish their bodies into cracks to shelter from [[Highstorm\|highstorms]], this strategy is presumably ineffective in the east where the storms are stronger. They are rare enough in [[Alethkar\|Alethkar]] and the [[Shattered Plains\|Shattered Plains]] that [[Adolin Kholin\|Adolin Kholin]] has never seen one before. Smaller species can be found in [[Jah Keved\|Jah Keved]], with larger examples found in [[Marabethia\|Marabethia]]. Their slimy appearance implies that they live in moist areas, possibly caves.
+## Historia
 
-## History
-[[Shallan\|Shallan]], Adolin, and [[Kaladin\|Kaladin]] saw an example of a Marabethian specimen in a menagerie in the warcamps. It was kept in a cage styled to look like a cave. Shallan was fascinated by its size compared to Veden examples. She touched it to confirm that it was warm-blooded, causing it to react defensively. She was unfamiliar with the larger species, and planned to sketch it. Adolin, who found the creature disgusting, was horrified. A plaque on the cage gave the animal's nickname as the "Devil Rock" and noted a Marabethian superstition that sarpenthyn were the result of murdered children being resurrected.
+[[Shallan]], Adolin y [[Kaladin]] vieron un ejemplar marabezio en una casa de colección de animales en los campos de guerra. Estaba encerrado en una jaula con aspecto de cueva. Shallan quedó fascinada por su tamaño en comparación con los ejemplares veden. Lo tocó para confirmar que era de sangre caliente, lo que hizo que reaccionara a la defensiva. No estaba familiarizada con esta especie mayor, y planeaba esbozarla. Adolin, que encontraba repugnante a la criatura, se horrorizó. Una placa en la jaula daba al animal el sobrenombre de «roca diablo» y señalaba una superstición marabezia según la cual los sarpenthyn eran el resultado de la resurrección de niños asesinados.[1]
 
->“*Devil Rock captured in Marabethia. The locals claim it is the reborn vengeful spirit of a child who was murdered.*”
-\-A plaque on a sarpenthyn cage[1]
+>“*«Roca diablo capturado en Marabethia. Los lugareños dicen que es el espíritu vengativo renacido de un niño que fue asesinado» *”
+>\- Una placa en una jaula de sarpenthyn[1]
 
+Mientras viajaba como la [[Alta tormenta\|alta tormenta]] para investigar el estado de [[Urithiru]], [[Dalinar Kholin]] vio a un grupo de criaturas que parecían sarpenthyn colándose por agujeros en la maleza para esconderse de la tormenta en algún lugar de [[Triax]] o [[Tu Fallia]]. Sin embargo, no los reconoció, y cuando trató de dedicar tiempo a observar uno en detalle el [[Padre Tormenta]] le dijo que tenían que seguir moviéndose.[2]
 
-While traveling as the [[Highstorm\|highstorm]] to investigate the status of [[Urithiru\|Urithiru]], [[Dalinar Kholin\|Dalinar Kholin]] saw a group of creatures that look like sarpenthyn squeezing through holes in the underbrush to hide from the highstorm somewhere in [[Triax\|Triax]] or [[Tu Fallia\|Tu Fallia]]. He did not recognize them, however, and when he tried to take time to look at one in detail the [[Stormfather\|Stormfather]] told him that they had to keep moving.
+## Curiosidades
 
-## Trivia
-The singular form of "sarpenthyn" is "sarpenth".
+- El término en singular de «sarpenthyn» es «sarpenth».[NdT 1][3]
 
-
-https://coppermind.net/wiki/Sarpenthyn
+## Notas del traductor

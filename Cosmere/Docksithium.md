@@ -1,12 +1,12 @@
-|**Docksithium**|
+---
+url: "https://es.coppermind.net/wiki/Docksithium"
+---
+|**Docksithium **||
 |-|-|
-|**Author**|[[Dockson\|Dockson]] |
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Autor **|[[Dockson]] (Supuestamente)|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-The **Docksithium** is a document on post-[[Catacendre\|Catacendre]] [[Scadrial\|Scadrial]]. It was allegedly written by one of the [[Preservers\|Preservers]], [[Dockson\|Dockson]], but is considered apocryphal, likely because Dockson died before the Catacendre. There is at least one copy stored in a room of the museum underneath the [[Field of Rebirth\|Field of Rebirth]].
-[[Wax\|Wax]] tried to read it once and found it very dull.
+El **Docksithium** es un documento de [[Scadrial]] tras el [[Catacendro]]. Fue escrito presuntamente por uno de los [[Preservadores\|preservadores]], [[Dockson]], pero se lo considera apócrifo, probablemente porque Dockson murió antes del Catacendro. Hay al menos una copia guardada en una sala del museo de debajo del [[Campo del Renacimiento]].[1][2]
 
-
-
-https://coppermind.net/wiki/Docksithium
+[[Wax]] intentó leerlo una vez y le pareció muy aburrido.[1]

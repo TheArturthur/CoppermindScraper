@@ -1,20 +1,21 @@
-|**Teven Renoux**|
+---
+url: "https://es.coppermind.net/wiki/Teven_Renoux"
+aliases:
+  - "Renoux"
+---
+|**Teven Renoux **||
 |-|-|
-||
-|**Family**|[[House Renoux\|House Renoux]]|
-|**Died**||
-|**Residence**|[[Fellise\|Fellise]]|
-|**Ethnicity**|[[Noble\|Noble]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*Mistborn: The Final Empire*|
+|![[attachments/200px-Renoux_by_Noutsa.kh.webp.png]]||
+|**Familia **|[[Casa Renoux]]|
+|**Fallecido **|[1]|
+|**Residencia **|[[Fellise]]|
+|**Etnia **|[[Noble]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-Lord **Teven Renoux** is a [[Noble\|nobleman]] from the [[Final Empire\|Final Empire]].
-He is replaced by the [[Kandra\|kandra]] [[OreSeur\|OreSeur]] at [[Kelsier\|Kelsier's]] orders. OreSeur appears as thin and aging but dignified, with a sparse grey mustache; he wears a rich suit and aristocratic spectacles, and doesn't require a cane.
+Lord **Teven Renoux**[2] es un [[Noble\|noble]] del [[Imperio Final]].
 
- 
-He is a prominent noble from the [[Farmost Dominance\|Farmost Dominance]], but sets himself up in [[Fellise\|Fellise]] under the guise of elevating his family's status. He plans to construct a prominent trade route for weapons made in the south to be sold in the north.
+Es reemplazado por el [[Kandra\|kandra]] [[OreSeur]] por orden de [[Kelsier]].[1] OreSeur aparece igual de delgado y envejecido pero digno, con un bigote gris escaso, un traje rico y anteojos aristocráticos, y sin necesitar bastón.[2]
 
-
-
-https://coppermind.net/wiki/Teven_Renoux
+![[attachments/200px-House_War_-_Lord_Renoux.jpg|]] 
+Es un noble destacable del [[Dominio Lejano]], pero se establece en [[Fellise]] bajo el pretexto de elevar el estatus de su familia. Planea construir una ruta comercial importante para que las armas hechas en el sur sean vendidas en el norte.

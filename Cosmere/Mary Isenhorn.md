@@ -1,13 +1,12 @@
-|**Mary Isenhorn**|
+---
+url: "https://es.coppermind.net/wiki/Mary_Isenhorn"
+---
+|**Mary Isenhorn **||
 |-|-|
-|**Profession**|Student|
-|**Residence**|[[Armedius Academy\|Armedius Academy]]|
-|**Homeworld**|[[Earth (Rithmatist)\|Earth (Rithmatist)]]|
-|**Introduced In**|*[[The Rithmatist\|The Rithmatist]]*|
+|**Oficio **|Estudiante|
+|**Residencia **|[[Academia Armedius]]|
+|**Mundo natal **|[[Tierra (El rithmatista)]]|
 
-**Mary Isenhorn** is a student of [[Armedius Academy\|Armedius Academy]]. Her father is the owner of a major [[Springwork\|springworks]].
-At one point, [[Michael\|Michael]] flirts with Mary.
+**Mary Isenhorn** is a student of Armedius Academy.[1] Her father is the owner of a major springworks.
 
-
-
-https://coppermind.net/wiki/Mary_Isenhorn
+At one point, [[Michael]] flirts with Mary.[1]

@@ -1,30 +1,24 @@
-|**Jella**|
+---
+url: "https://es.coppermind.net/wiki/Jella"
+---
+|**Jella **||
 |-|-|
-||
-|**Type**|Plant, Tree|
-|**Native to**|[[Jah Keved\|Jah Keved]]|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-JisForJella.png]]||
+|**Tipo **|Tree|
+|**Nativo de **|[[Jah Keved]]|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-The **jella tree** is a species of tree native to [[Roshar\|Roshar]].
+El árbol **jella** es una especie de árbol nativo de [[Roshar]].[1]
 
-## Contents
+## Apariencia y anatomía
 
-1 Appearance and Anatomy. [[#Appearance and Anatomy]] 
-2 Ecology. [[#Ecology]] 
-3 Uses. [[#Uses]] 
-4 Notes. [[#Notes]] 
+El árbol de la jella es capaz de absorber [[Crem\|crem]] y utilizarlo para reforzar su madera. El crem le confiere su color marrón claro y su textura rocosa. Son árboles relativamente altos y tienen ramas especialmente fuertes. Las hojas del árbol son largas y finas, con aspecto de aguja. Las hojas son de vivos colores amarillos, rojos, rosas y naranjas, como explosiones de color. Como muchas otras plantas de Roshar, las hojas son retráctiles para protegerse de las [[Alta tormenta\|altas tormentas]].[1]
 
+## Ecología
 
-## Appearance and Anatomy
-The jella tree is able to absorb [[Crem\|crem]] and use it to reinforce its wood. The crem gives the tree its light brown color and rocklike texture. They are relatively tall trees, and they have particularly strong branches. The leaves of the tree are long and thin, with a needle-like appearance. The leaves are brightly colored in yellow, red, pink, and orange, resembling fiery explosions of color. Like many other plants on Roshar, the leaves are retractable for protection from [[Highstorm\|highstorms]].
+Se sabe que los árboles jella crecen en [[Jah Keved]]. Abundan en las cuencas parcialmente protegidas de las altas tormentas y crecen densamente en sus laderas.[1]
 
-## Ecology
-Jella trees are known to grow in [[Jah Keved\|Jah Keved]]. They are abundant in basins that are partially sheltered from the highstorms and grow densely on their slopes.
+## Usos
 
-## Uses
-Because jella trees are quite strong, they can be used to support large canopies for events such as outdoor festivals. Despite their strength, the trees can be felled, if needed. Their branches can support the weight of a person, and [[Hoid\|Hoid]] once sat in a jella tree while speaking to [[Shallan\|Shallan]].
-
-
-
-https://coppermind.net/wiki/Jella
+Como los árboles jella son bastante fuertes, pueden utilizarse para sostener grandes toldos en eventos como festivales al aire libre. A pesar de su fuerza, los árboles pueden talarse si es necesario. Sus ramas pueden soportar el peso de una persona. [[Hoid]] se sentó una vez en un árbol jella mientras hablaba con [[Shallan]].[1]

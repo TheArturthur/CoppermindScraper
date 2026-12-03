@@ -1,20 +1,20 @@
-|**Replar Innate**|
+---
+url: "https://es.coppermind.net/wiki/Replar_Innate"
+---
+|**Replar Innate **||
 |-|-|
-|**[[House Innate\|House Innate]]**|
-|**Spouse**|[[Allri Innate\|Allri Innate]]|
-|**Siblings**|[[Winsting Innate\|Winsting Innate]]|
-|**Died**|342 [[Catacendre\|PC]]|
-|**Titles**|Governor|
-|**Profession**|Governor of [[Elendel\|Elendel]] |
-|**Religion**|[[The Path\|The Path]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**[[Casa Innate]] **||
+|**Cónyuge **|[[Allri Innate]]|
+|**Hermanos **|[[Winsting Innate]]|
+|**Fallecido **|342 [[Catacendro\|PC]]|
+|**Títulos **|Governor|
+|**Oficio **|Gobernador de [[Elendel]] (antiguamente)|
+|**Religión **|[[El Camino]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Replar Innate** was a corrupt Governor of [[Elendel\|Elendel]]. At some point before the events of [[Shadows of Self\|Shadows of Self]], he was murdered by the [[Kandra\|kandra]] [[Paalm\|Paalm]] and impersonated by her. Paalm used his noble likeness to sow unrest in the city's working class. When his brother [[Winsting Innate\|Winsting Innate]], a member of the Elendel senate, was killed in his own mansion by [[Paalm\|Paalm]], riots broke out in the already-tense streets of Elendel. 
-During the hunt for Paalm, [[Waxillium Ladrian\|Waxillium Ladrian]] forced her to abandon Innate's bones. [[MeLaan\|MeLaan]] then took his bones and attempted to quell the riots in a speech in front of the Governor's Mansion. During the speech constable [[Claude Aradel\|Claude Aradel]] placed the impersonated Innate under arrest for corruption. MeLaan then staged a suicide of Innate while in jail.
-Innate was succeeded by [[Aradel\|Aradel]] as Elendel Governor.
+**Replar Innate** era el gobernador corrupto de [[Elendel]].[1] En un momento previo a los acontecimientos de [[Sombras de identidad]], fue asesinado por la [[Kandra\|kandra]] [[Paalm]] y fue suplantado por ella. Paalm usó su apariencia noble para sembrar la inquietud en la clase trabajadora de la ciudad. Cuando su hermano [[Winsting Innate]], un miembro del senado de Elendel, fue asesinado en su propia mansión por [[Paalm]],[2] estallaron disturbios en las ya tensas calles de Elendel.
 
+Durante la búsqueda de Paalm, [[Waxillium Ladrian]] la obligó a abandonar los huesos de Innate. [[MeLaan]] luego tomó sus huesos e intentó calmar los disturbios en un discurso frente a la mansión del Gobernador. Durante el discurso, el alguacil [[Claude Aradel]] puso al Innate suplantado bajo arresto por corrupción.[3] Melaan luego organizó el suicidio de Innate mientras estaba en la cárcel.[4]
 
-
-https://coppermind.net/wiki/Replar_Innate
+Innate fue sucedido por [[Aradel]] como gobernador de Elendel.

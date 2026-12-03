@@ -1,17 +1,18 @@
-|**Badali**|
+---
+url: "https://es.coppermind.net/wiki/Badali"
+---
+|**Badali **||
 |-|-|
-|**Abilities**|[[Order of Stonewards\|Stoneward]]|
-|**Groups**|[[Knights Radiant\|Knights Radiant]] |
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Capacidades **|[[Orden de los Custodios de la Piedra\|Custodio de la Piedra]]|
+|**Grupo **|[[Caballeros Radiantes]]🐱︎ ([[Orden de los Custodios de la Piedra\|Custodio de la Piedra]])|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
-**Badali** is a [[Order of Stonewards\|Stoneward]] on [[Roshar\|Roshar]]. He is an affable older man with a powdery beard and a cheerful expression.
-When [[Navani\|Navani's]] scholars found a room in [[Urithiru\|Urithiru]] with no doors but a large exterior window, Badali used his powers to create an entrance and then guarded the location at least until Navani arrived.
+**Badali** es un [[Orden de los Custodios de la Piedra\|Custodio de la Piedra]] en [[Roshar]]. Es un hombre mayor, afable y de barba fina con una expresión alegre.[1]
 
-## Trivia
-Badali's name is a reference to , which makes licensed cosmere jewelry, in addition to other fantasy properties. 
+Cuando los eruditos de [[Navani]] encontraron una sala en [[Urithiru]] sin puertas pero con un gran ventanal exterior, Badali utilizó sus poderes para crear una entrada y luego vigiló el acceso al menos hasta la llegada de Navani.[1]
 
+## Curiosidades
 
-
-https://coppermind.net/wiki/Badali
+El nombre de Badali es una referencia a Badali Jewelry, empresa que produce joyas del Cosmere con licencia, además de joyas de otros mundos de fantasía.

@@ -1,18 +1,18 @@
-|**Gremm**|
+---
+url: "https://es.coppermind.net/wiki/Gremm"
+---
+|**Gremm **||
 |-|-|
-|**Family**|
-|**Parents**|[[Peg\|Peg]]|
-|**Siblings**|[[Semm\|Semm]]|
-|**Profession**|Pirate|
-|**Species**|[[Tenasi\|Tenasi]]|
-|**Homeworld**|*Unknown*|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Cytonic (book)\|Cytonic]]*|
+|**Familia **||
+|**Padres **|[[Palo (Escuadrón)\|Palo]]|
+|**Hermanos **|[[Semm]]|
+|**Oficio **|Pirata|
+|**Especie **|[[Tenasi]]|
+|**Mundo natal **|*Desconocido*|
+|**Universo **|[[Citoverso]]|
+|**Presentado en **|*[[Citónica (libro)\|Citónica ]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[Cytonic (book)\|Cytonic]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Citónica (libro)\|Citónica]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Gremm** is a [[Tenasi\|tenasi]] pirate in the [[Belt\|belt]] of the [[Nowhere\|nowhere]]. He is the eldest son of [[Peg\|Peg]].
-
-
-
-https://coppermind.net/wiki/Gremm
+**Gremm** es un pirata [[Tenasi\|tenasi]] del [[Cinturón\|cinturón]] de la [[Ninguna-parte\|ninguna-parte]]. Es el hijo mayor de [[Palo (Escuadrón)\|Palo]].[1]

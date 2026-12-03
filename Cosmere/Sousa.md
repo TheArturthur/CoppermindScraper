@@ -1,19 +1,18 @@
-|**Sousa**|
+---
+url: "https://es.coppermind.net/wiki/Sousa"
+---
+|**Sousa **||
 |-|-|
-|**Died**|73 , [[Battle of Alta\|Battle of Alta]]|
-|**Profession**|DDF pilots|
-|**Homeworld**|[[Detritus\|Detritus]]|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
-|**Introduced In**|*[[Skyward\|Skyward]]*|
+|**Fallecido **|73 , [[Batalla de Alta]][1]|
+|**Oficio **|Piloto de la FDD|
+|**Mundo natal **|[[Detritus]]|
+|**Universo **|[[Citoverso]]|
 
->“* I'm not sure I'd wish this command on them, not even the ones I hated.*”
-\- Ironsides when asked by Cobb if she wished someone else had survived[1]
+>“* No sé si les desearía este mando. Ni siquiera a los que odiaba. *”
+>\- Férrea, cuando Cobb le pregunta si desearía que otra persona hubiera sobrevivido.[1]
 
+**Sousa** es un piloto de la [[FDD]] en [[Detritus]]. No está claro si es un identificador o el nombre de este piloto.
 
-**Sousa** is a pilot in the [[DDF\|DDF]] on [[Detritus\|Detritus]]. It is unclear whether Sousa is a callsign or this pilot's name.
-Sousa fought against the [[Varvax\|Krell]] in the [[Battle of Alta\|Battle of Alta]] and did not survive the battle, however, if they did, they would be considered a [[First Citizen\|First Citizen]]. It is unclear which flight Sousa belonged to or how they died, however, it is possible that they were a part of [[Hope Flight\|Hope Flight]].
-[[Ironsides\|Ironsides]] may have greatly disliked Sousa, however, it is unclear.
+Sousa luchó contra los [[Varvax\|krell]] en la [[Batalla de Alta]] y no sobrevivió, sin embargo, si lo hubiera hecho, sería considerado un [[Primer Ciudadano]]. No está claro a qué escuadrón pertenecía Sousa ni cómo murió, sin embargo, es posible que formaran parte del [[Escuadrón Esperanza]].[1]
 
-
-
-https://coppermind.net/wiki/Sousa
+Es posible que a [[Férrea]] no le cayera bien, pero no está claro.[1]

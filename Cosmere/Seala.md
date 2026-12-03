@@ -1,32 +1,28 @@
-|**Seala**|
+---
+url: "https://es.coppermind.net/wiki/Seala"
+---
+|**Seala **||
 |-|-|
-|**Spouse**|[[Dilaf\|Dilaf]]|
-|**Died**|Ten years prior to the [[Reod\|Reod]]|
-|**Nationality**|[[Arelene\|Arelene]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Elantris (book)\|Elantris]]*|
+|**Cónyuge **|[[Dilaf]]|
+|**Fallecido **|Diez años antes del [[Reod]][1]|
+|**Nacionalidad **|[[De Arelon\|de Arelon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**Seala** is a young [[Arelene\|Arelene]] woman from [[Sel\|Sel]] and the former wife of [[Dilaf\|Dilaf]].
+**Seala** es una joven [[Arelon\|arelena]][2] de [[Sel]] y antigua esposa de [[Dilaf]].[1]
 
-## Contents
+## Historia
 
-1 History. [[#History]] 
-2 Legacy. [[#Legacy]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Dilaf, un [[Gragdet\|gragdet]] [[Derethi\|derethi]] de [[Fjorden]], en algún momento se transformó físicamente para parecerse a un joven [[Areleno\|areleno]] utilizando la magia [[Dakhor\|dakhor]].[1] Su intención era infiltrarse en [[Arelon]],[3] que era la única nación que quedaba en [[Opelon]] que no estaba bajo el control de Fjorden.[4] Seala conoció a Dilaf después de su transformación; a pesar de la aversión de él por su nuevo cuerpo, lo encontró increíblemente guapo.[1] Dilaf dejó a un lado su aversión por los [[Aónico\|aónicos]] y con el tiempo se casaron.[5]
 
+Diez años antes del [[Reod]], Seala enfermó de una grave parálisis[6] y [[Dilaf]] la llevó a regañadientes a [[Elantris (ciudad)\|Elantris]] para que la curaran a pesar de su desconfianza hacia su magia.[1] Un [[Elantrino\|elantrino]] usó un [[Aon\|aon Ien]] para curarla, pero el símbolo se dibujó mal y parpadeó y funcionó mal, dejándola 'maldita'.[6] Se le cayó el pelo, su piel se ennegreció y experimentó un dolor increíble que nunca remitió, similar al de los elantrinos caídos tras el Reod.[6][1] Con el tiempo, el dolor fue tan intenso que se convirtió en [[Hoed\|hoed]][7] y se suicidó saltando desde los muros de Elantris.[6][1] Dilaf la encontró aún viva y gritando, y quemó su cuerpo destrozado.[1] Se arrepintió de haber traído a Seala a los elantrinos y deseó que la hubieran dejado morir.[1]
 
-## History
-Dilaf, a [[Derethi\|Derethi]] [[Gragdet\|gragdet]] from [[Fjorden\|Fjorden]], was at some point physically transformed to look like a young [[Arelene\|Arelene]] man using the magic of [[Dakhor\|Dakhor]]. His intent was to infiltrate [[Arelon\|Arelon]], which was the only remaining nation in [[Opelon\|Opelon]] not under Fjordell control. Seala met Dilaf after his transformation; despite his own distaste for his new body, she found him incredibly handsome. Dilaf set aside his aversion to [[Aonic\|Aonic]] people and they were eventually married.
-Ten years prior to the [[Reod\|Reod]], Seala fell ill with a serious palsy and [[Dilaf\|Dilaf]] grudgingly took her to [[Elantris (city)\|Elantris]] to be healed despite his distrust of their magic. An [[Elantrian\|Elantrian]] used [[/wiki/Aon#Ien]] to heal her, but the symbol was drawn incorrectly and it flashed and malfunctioned, leaving her 'cursed'. Her hair fell out, her skin turned black, and she experienced incredible amounts of pain that never subsided, similar to fallen Elantrians after the Reod. Eventually, the pain was so intense that she effectively became [[Hoed\|Hoed]] and committed suicide by jumping from the walls of Elantris. Dilaf found her still alive and screaming, and he burned her broken body. He regretted ever bringing Seala to the Elantrians and wished they would have let her die.
+## Legado
 
-## Legacy
-Seala's death fuels Dilaf's intense hatred of Elantrians and causes him to become mentally unstable. Dilaf believes that the unnamed Elantrian healer knew of his origins and intentionally botched the Aon, but this is not confirmed. He sees the [[Invasion of Arelon\|invasion of Arelon]] as vengeance for Seala.
-Raoden learns of Seala's case in a book about unusual occurrences with [[AonDor\|AonDor]]. Her case gives him some clues about the nature of fallen Elantrians and the corruption of their magic.
+La muerte de Seala alimenta el intenso odio de Dilaf hacia los elantrinos[5] y le provoca inestabilidad mental.[7] Dilaf cree que el curandero elantrino sin nombre conocía sus orígenes y estropeó intencionadamente el aon,[1] pero esto no está confirmado.[8] Ve la [[Invasión de Arelon\|invasión de Arelon]] como una venganza por Seala.[9]
 
-## Trivia
-Her name is based on [[/wiki/Aon#Sea]], which means "chastity or faithfulness".
+Raoden se entera del caso de Seala en un libro sobre sucesos inusuales con el [[AonDor]].[10][6] Su caso le da algunas pistas sobre la naturaleza de los elantrinos caídos y la corrupción de su magia.[6]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Seala
+- Su nombre se basa en el [[Aon\|aon Sea]], que significa "castidad o fidelidad".

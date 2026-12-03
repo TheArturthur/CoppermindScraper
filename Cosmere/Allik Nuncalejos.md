@@ -1,120 +1,110 @@
-
-
-|**Allik Nuncalejos**|
+---
+url: "https://es.coppermind.net/wiki/Allik_Nuncalejos"
+aliases:
+  - "Allik"
+---
+|**Allik Nuncalejos **||
 |-|-|
-||
-|**Etnia**|[[De Scadrial del Sur\|de Scadrial del Sur]]|
-|**Nacionalidad**|[[Malwish\|Malwish]]|
-|**Mundo natal**|[[Scadrial\|Scadrial]]|
-|**Universo**|[[Cosmere\|Cosmere]]|
-|**Presentado en**|*[[Brazales de Duelo\|Brazales de Duelo]]*|
+|![[attachments/200px-Allik_Neverfar-MotP.png]]||
+|**Etnia **|[[De Scadrial del sur\|de Scadrial del sur]]|
+|**Nacionalidad **|[[Malwish]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Brazales de Duelo]]*|
 
-> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Brazales de Duelo (libro)\|Brazales de Duelo (libro)]]* y *[[El metal perdido\|El metal perdido]]*!¡Ten cuidado! Es posible que en su estado, no contenga toda la información adicional todavía.
+>“*Dioses. Es muy temperamental. *”
+>\- Allik[1]
 
->“*Dioses. Es muy temperamental.*”
-\-Allik[1]
-
-
-
-**Allik Nuncalejos** es un [[Scadrial del sur\|scadriano del sur]], miembro de la tripulación de la aeronave *[[Brunstell\|Brunstell]]*, que fue capturada por [[El Grupo\|el Grupo]] en el año 342 d.C. Tras ser rescatado por [[Marasi Colms\|Marasi Colms]] y [[MeLaan\|MeLaan]], se une a su empresa para recuperar los [[Brazales de Duelo\|Brazales de Duelo]].
-
-
-## Sumario
-
-1 Apariencia y Personalidad. [[#Apariencia y Personalidad]] 
-2 Atributos y habilidades. [[#Atributos y habilidades]] 
-3 Historia. [[#Historia]] 
-4 Relaciones. [[#Relaciones]] 
-
-4. [[#Marasi]] 
-4. [[#Wax]] 
-
-4. [[#Lista de t.C3.ADtulos usados con Wax]] 
-
-
-
-
-5 Notas. [[#Notas]] 
-
+**Allik Nuncalejos** es un [[Scadrial del sur\|scadriano del sur]], miembro de la tripulación de la aeronave *[[Brunstell]]*, que fue capturada por [[El Grupo\|el Grupo]] en el año 342 d.C. Tras ser rescatado por [[Marasi Colms]] y [[MeLaan]], se une a su empresa para recuperar los [[Brazales de Duelo]].
 
 ## Apariencia y Personalidad
- 
-Para más imágenes, ver [[Allik Nuncalejos/Galer%C3%ADa\|/Galería]].
-Allik tiene veintidós años, una barba y un bigote ralos, lo que le hace parecer más joven de lo que es. Como todos los [[Malwish\|malwish]], lleva una máscara roja y negra que cubre su cara en todo momento.
-Allik actúa un poco como un alma libre y no teme decir cualquier cosa que se pase por su cabeza. Él es el que se encuentra más a gusto cuando habla con los habitantes del norte de Scadrial de toda la tripulación del *Bruntsell*, y no parece que le disturbe tanto la carencia de máscaras de los demás, como pasa con el resto de sureños.
-Allik acepta las costumbres de su pueblo respecto al trato con alomantes, aunque algunos de los títulos con los que trata a Wax, como “Oh, Impetuoso” y “Poco Observador Amo”, no siempre son los más respetuosos.
+
+![[attachments/191px-Allik_Neverfar_by_jurassicpencil.jpg|]] 
+
+Allik tiene veintidós años, una barba y un bigote ralos, lo que le hace parecer más joven de lo que es.[2] Como todos los [[Malwish\|malwish]], lleva una máscara que cubre su cara en todo momento, aunque la máscara en cuestión pueda cambiar. Allik es relativamente bajo, tiene una figura espigada y también se le ven muchos los dientes al sonreír.[3]
+
+Allik actúa un poco como un alma libre y no teme decir cualquier cosa que se pase por su cabeza. Él es el que se encuentra más a gusto cuando habla con los habitantes del norte de Scadrial de toda la tripulación del *Bruntsell*, y no parece que le disturbe tanto la carencia de máscaras de los demás, como pasa con el resto de sureños. Durante el 348 [[Catacendro\|PC]], Allik llevaba una máscara de rojo brillante, la cual estaba decorada con copos de pintura amarilla que irradiaban desde el centro.[3]
+
+Allik acepta las costumbres de su pueblo respecto al trato con alomantes, aunque algunos de los títulos con los que trata a Wax, como “Oh, Impetuoso” y “Poco Observador Amo”, no siempre son los más respetuosos.[4][5]
 
 ## Atributos y habilidades
- 
->“*Hace falta ser un poquito más especial que eso si quieres volar. Se espera de nosotros que nos comportemos como lores y damas. Más de uno ha acabado saltando por la borda por no saberse los pasos de un baile.*”
-\-Allik a Marasi[5]
 
+![[attachments/174px-Allik_Neverfar_by_Laurys_L.jpg|]] 
 
-Allik no posee habilidades [[Alomancia\|alománticas]] o [[Feruquimia\|feruquímicas]] pero es capaz de usar las [[Artes Met%C3%A1licas\|Artes Metálicas]] gracias a los [[/wiki/Feruquimia#Mentes de metal liberadas]] que produce su gente. Ha mostrado un amplio conocimiento de algunas de las Artes Metálicas, como cuando fue capaz de saber cuáles son las habilidades de Wax en un instante. Aún así, parece estar menos familiarizado con la alomancia temporal, ya que no se dio cuenta de que [[Marasi\|Marasi]] y [[Wayne\|Wayne]] eran alomantes.
-A Allik no se le da lo suficientemente bien bailar como para impresionar a su capitán.
+>“*Hace falta ser un poquito más especial que eso si quieres volar. Se espera de nosotros que nos comportemos como lores y damas. Más de uno ha acabado saltando por la borda por no saberse los pasos de un baile. *”
+>\- Allik a Marasi[6]
+
+Allik no posee habilidades [[Alomancia\|alománticas]] o [[Feruquimia\|feruquímicas]] pero es capaz de usar las [[Artes Metálicas]] gracias a los [[Feruquimia\|medallones]] que produce su gente. Ha mostrado un amplio conocimiento de algunas de las Artes Metálicas, como cuando fue capaz de saber cuáles son las habilidades de Wax en un instante.[1] Aún así, parece estar menos familiarizado con la alomancia temporal, ya que no se dio cuenta de que [[Marasi]] y [[Wayne]] eran alomantes.
+
+A Allik no se le da lo suficientemente bien bailar como para impresionar a su capitán.[7] Allik es un excelente panadero. Es también un "Embajador asociado de buena voluntad" en la Cuenca de Elendel, un título adquirido durante 346 [[Catacendro\|PC]] al estar dispuesto en ocupar una residencia semipermanente en Elendel.[3] Allik además tiene conocimientos sobre la política Malwish.[8]
 
 ## Historia
-  Encarcelado en la jaula
-Allik creció en el polo sur de [[Scadrial\|Scadrial]], como parte de la nación malwish en una ciudad llamada [[Wiestlow\|Wiestlow]]. Voló hasta el norte en la aeronave *Bruntsell* bajo el mando del Capitán [[Jordis\|Jordis]] como piloto del deslizador *[[Wilg\|Wilg]]*. Tras el derribo de la nave en la [[Cordillera de Seran\|cordillera de Seran]], Allik fue capturado por el Grupo junto con el resto de su equipo.
-Cuando los compañeros de [[Wax\|Wax]] se infiltraron en la base del Grupo a las afueras de [[Nueva Seran\|Nueva Seran]], [[Marasi\|Marasi]] y [[MeLaan\|MeLaan]] liberaron a Allik de su encarcelamiento. Tras descubrir los restos de algunos de sus compañeros, éste les ayudó a escapar del Grupo pilotando la Wilg y las guió hasta el templo del [[Soberano\|Soberano]] para encontrar los legendarios [[Brazales de Duelo\|Brazales de Duelo]], a por los cuales su tripulación había ido a buscar. Allik entró en el templo junto con el resto y le sorprendió enormemente la falta de cuidado por parte de MeLaan al acercarse a las trampas. Se internó en el templo, pasando las trampas ya activadas previamente por MeLaan. Fue tomado prisionero por el Grupo junto con Marasi y Steris, donde casi muere de congelación ya que los secuestradores le quitaron su medallón de calor. Cuando Marasi usa la punta de lanza que eran los Brazales de Duelo para luchar contra el Grupo, Steris le da a Allik un medallón que había escondido dentro de un cuaderno, salvándole de la hipotermia. Él consigue apoderarse de más medallones y dárselos a lo que queda de la tripulación de scadrianos del sur, liberándolos y ayudando a derrotar al Grupo. Allil regresa con sus compañeros a su tierra natal, tras darle a Marasi su vieja y agrietada máscara.
+
+![[attachments/250px-Allik_caged_by_zoethatcher_art.jpg|Encarcelado en la jaula]] 
+Allik creció en el polo sur de [[Scadrial]], como parte de la nación malwish en una ciudad llamada [[Wiestlow]].[6] Voló hasta el norte en la aeronave *Bruntsell* bajo el mando del Capitán [[Jordis]] como piloto del deslizador *[[Wilg]]*. Tras el derribo de la nave en la [[Cordillera de Seran\|cordillera de Seran]], Allik fue capturado por el Grupo junto con el resto de su equipo.
+
+Cuando los compañeros de [[Wax]] se infiltraron en la base del Grupo a las afueras de [[Nueva Seran]], [[Marasi]] y [[MeLaan]] liberaron a Allik de su encarcelamiento.[2] Tras descubrir los restos de algunos de sus compañeros, éste les ayudó a escapar del Grupo pilotando la Wilg[1] y las guió hasta el templo del [[Soberano]] para encontrar los legendarios [[Brazales de Duelo]], a por los cuales su tripulación había ido a buscar.[9] Allik entró en el templo junto con el resto y le sorprendió enormemente la falta de cuidado por parte de MeLaan al acercarse a las trampas.[4] Se internó en el templo, pasando las trampas ya activadas previamente por MeLaan.[5] Fue tomado prisionero por el Grupo junto con Marasi y [[Steris]],[10] donde casi muere de congelación ya que los secuestradores le quitaron su medallón de calor.[11] Cuando Marasi usa la punta de lanza que eran los Brazales de Duelo para luchar contra el Grupo, Steris le da a Allik un medallón que había escondido dentro de un cuaderno, salvándole de la hipotermia.[12] Él consigue apoderarse de más medallones y dárselos a lo que queda de la tripulación de scadrianos del sur, liberándolos y ayudando a derrotar al Grupo.[7] Allik regresa con sus compañeros a su tierra natal, tras darle a Marasi su vieja y agrietada máscara.
+
+Durante los siguientes 4 años, Allik hace numerosos viajes al norte para ver a [[Marasi]], y para el 346 [[Catacendro\|PC]] se le nombra embajador asociado de buena voluntad, permitiéndole la estancia en la Cuenca de forma permanente. Durante 346 [[Catacendro\|PC]], también empieza a salir con Marasi formalmente. Después de os dos años de noviazgo formal, Wax supuso que ambos continuaban actuando como adolescentes, Waxillium y Steris, habiéndose reubicado en el [[Torre Ahlstrom\|ático Ahlstrom]], permiten a Allik residir en su mansión.[3] Después de que Marasi descubriera el plan del Grupo para hacer explotar Elendel, ella envía un mensaje a Allik, diciéndole que se marchara de la ciudad.[13] Tras oír que la ciudad estaba a salvo, Allik rápidamente vuelve, encontrándose con Marasi en la estación de tren de Elendel, después de que ella llegara desde Bilming.[14]
 
 ## Relaciones
+
 ### Marasi
-Marasi encuentra a Allik en una celda, capturado por el Grupo junto con sus compañeros y es quien le libera. También le consuela después de que descubra el horrible lugar en el que el Grupo torturó a sus compañeros. Allik entrega a Marasi su máscara antes de que el *Bruntsell* abandone [[Elendel\|Elendel]], lo que lleva a Wayne a comentar que Allik podría sentirse atraído por Marasi.
+
+Marasi encuentra a Allik en una celda, capturado por el Grupo junto con sus compañeros y es quien le libera. También le consuela después de que descubra el horrible lugar en el que el Grupo torturó a sus compañeros.[2] Allik entrega a Marasi su máscara antes de que el *Bruntsell* abandone [[Elendel]], lo que lleva a Wayne a comentar que Allik podría sentirse atraído por Marasi.[15] Durante los siguientes dos años se ve como ambos lentamente se enamoran, y cuando Allik consigue el puesto de embajador asociado de buena voluntad, permitiéndole quedarse en la Cuenca de forma permanente, empiezan un noviazgo formal. Después de dos años de este noviazgo formal, los dos continuan actuando algunas veces como jóvenes enamorados.[3]
 
 ### Wax
-Debido a que fue criado para reverenciar a cualquier [[Nacido del metal\|nacido del metal]], Allik trata a Wax con respeto. Wax encuentra esta actitud molesta y a menudo le dice que se detenga.
+
+Debido a que fue criado para reverenciar a cualquier [[Nacido del metal\|nacido del metal]], Allik trata a Wax con respeto. Wax encuentra esta actitud molesta y a menudo le dice que se detenga. Wax eventualmente consigue que Allik para con lo de los títulos, aunque algunas veces se le escapen sus antiguos hábitos. Wax también deja a Allik que resida en la Mansion Ladrian, ya que cree que sus pasteles son excelentes.[3]
 
 #### Lista de títulos usados con Wax
+
 Allik se refiere a Wax con cantidad de títulos diferentes durante su tiempo juntos.
 
+- Metálico[1]
 
-Metálico
-Gran Metálico
-Divino
-Gran Ser de Metales
-Metabólico
-Magnificencia
-Elevado
-Notable
-Persistente
-Blasfemo
-Misterioso
-Gran Sabio
-Maravilloso
-Su Adormilada Grandeza
-Observa- (es cortado por Wax)
-Desconcertante… esto… (Allik se detuvo ya que Wax le acababa de decir que parase)
-Decidido
-Gran Destructor Metálico
-Impetuoso
-Grande
-Pensativo
-Poco Observador Amo
-Hambriento
-Adjetivador
+- Gran Metálico[1]
 
-## Notas
+- Divino[9]
 
-A este artículo le falta información. Por favor, ayuda a The Coppermind .
-|**[[Nacidos de la bruma Era 2\|Nacidos de la bruma Era 2]]**|
-|-|-|
-|**Personajes**|[[Waxillium Ladrian\|Waxillium Ladrian]] · [[Wayne\|Wayne]] · [[Marasi Colms\|Marasi Colms]] · [[Steris Harms\|Steris Harms]] · [[MeLaan\|MeLaan]] · [[Miles Dagouter\|Miles Dagouter]] · [[Ranette\|Ranette]] · [[Edwarn Ladrian\|Edwarn Ladrian]] · [[Paalm\|Sangradora]] · [[Claude Aradel\|Claude Aradel]] · [[Telsin Ladrian\|Telsin Ladrian]]|
-|**Lugares**|[[Elendel\|Elendel]] · [[Cuenca de Elendel\|Cuenca de Elendel]] · [[Los %C3%81ridos\|Los Áridos]] · [[Nueva Seran\|Nueva Seran]] · [[Bilming\|Bilming]] · [[Consorcio Malwish\|Consorcio Malwish]]|
-|**Cultura**|[[Iglesia del Superviviente\|Supervivencialismo]] · [[El Camino\|El Camino]] · [[Lasquismo\|Lasquismo]] · [[Trell (trellismo)\|Trellismo]]|
-|**Organizaciones**|[[El Grupo\|El Grupo]] · [[Desvanecedores\|Desvanecedores]] · [[Sangre Espectral\|Sangre Espectral]]|
-|**Periódicos**|[[El Diario de Elendel\|El Diario de Elendel]] · [[El Archivo Local\|El Archivo Local]] · [[El Nuevo Ascendiente\|El Nuevo Ascendiente]]|
-|**Otros**|[[Alto Imperial\|Alto Imperial]] · [[Acuerdo Alom%C3%A1ntico del 94\|El Acuerdo Alomántico del 94]]|
+- Gran Ser de Metales[9]
 
-|**[[Nacidos de la bruma (saga)\|Nacidos de la bruma]] ([[Scadrial\|Scadrial]])**|
-|-|-|
-|**Libros [[/wiki/Nacidos de la bruma#Era 1]]**|[[El Imperio Final (libro)\| El Imperio Final]] · [[El Pozo de la Ascensi%C3%B3n (libro)\| El Pozo de la Ascensión]] · [[El H%C3%A9roe de las Eras\|El Héroe de las Eras]] |
-|**Libros [[/wiki/Nacidos de la bruma#Era 2]]**|[[Aleaci%C3%B3n de ley\|Aleación de ley]] · [[Sombras de identidad\|Sombras de identidad]] · [[Brazales de Duelo (libro)\| Brazales de Duelo]] · [[El metal perdido\|El metal perdido]]  |
-|**[[Esquirla\|Esquirlas]]**|[[Conservaci%C3%B3n\|Conservación]] · [[Ruina\|Ruina]] · [[Armon%C3%ADa\|Armonía]]|
-|**Historia**|[[Scadrial cl%C3%A1sico\|Scadrial clásico]] · [[El Imperio Final (in-world)\| El Imperio Final]] · [[Catacendro\|Catacendro]] · [[Elendel\|Elendel]] · [[Scadriano del sur\|Scadriano del sur]]|
-|**Magia**|[[Artes met%C3%A1licas\|Artes metálicas]] ([[Alomancia\|Alomancia]], [[Feruquimia\|Feruquimia]], [[Hemalurgia\|Hemalurgia]]) · [[Nacido del metal\|Nacido del metal]] · [[/wiki/Alomancia#Nacido de la bruma]] · [[Brumoso\|Brumoso]] · [[Sabio\|Sabio]] · [[Ferrin\|Ferrin]] · [[Nacidoble\|Nacidoble]] · [[Composici%C3%B3n\|Composición]] · [[Atium\|Atium]] · [[Lerasium\|Lerasium]] · [[Armonium\|Armonium]] · [[Trellium\|Trellium]]|
-|**Multimedia**|[[Mistborn Adventure Game\|Mistborn Adventure Game‎‎]] · Mistborn: Birthright · [[Pel%C3%ADcula de Nacidos de la bruma\|Película de Nacidos de la bruma]] · Mistborn: House War|
+- Metabólico[9]
 
+- Magnificencia[9]
 
+- Elevado[9]
 
-https://es.coppermind.net/wiki/Allik_Nuncalejos
+- Notable[9]
+
+- Persistente[9]
+
+- Blasfemo[9]
+
+- Misterioso[9]
+
+- Gran Sabio[9]
+
+- Maravilloso[9]
+
+- Su Adormilada Grandeza[6]
+
+- Observa- (es cortado por Wax)[6]
+
+- Desconcertante… esto… (Allik se detuvo ya que Wax le acababa de decir que parase)[6]
+
+- Decidido[4]
+
+- Gran Destructor Metálico[4]
+
+- Impetuoso[4]
+
+- Grande[4][16]
+
+- Pensativo[5]
+
+- Poco Observador Amo[5]
+
+- Hambriento[3]
+
+- Adjetivador[8]

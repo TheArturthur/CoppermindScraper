@@ -1,21 +1,23 @@
-|**Tigzikk**|
+---
+url: "https://es.coppermind.net/wiki/Tigzikk"
+---
+|**Tigzikk **||
 |-|-|
-|**Profession**|Thief|
-|**Groups**|Huqin's crew|
-|**Nationality**|[[Azish\|Azish]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Oficio **|Ladrón|
+|**Grupo **|Banda de Huqin|
+|**Nacionalidad **|[[De Azir\|de Azir]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Tigzikk** is a thief on [[Roshar\|Roshar]] who attempted to rob the [[Bronze Palace\|Bronze Palace]]. He is also known as "Tig" to [[Lift\|Lift]], who is unable to properly pronounce his name.
+**Tigzikk** es un ladrón de [[Roshar]] que intentó atracar el [[Palacio de Bronce]].[1] [[Lift]], que es incapaz de pronunciar su nombre correctamente, también le conoce como «Tig».
 
-## Appearance and Personality
-Tigzikk is an aging [[Makabaki\|Makabaki]] man with dark hair and skin. During the Bronze Palace heist, he wears fancy clothing made to imitate that of [[Azir\|Azish]] civil servants.
-He's considered scholarly within [[Huqin\|Huqin's]] crew for being able to curse in three languages. He's also cautious, and serves as a voice of reason for the group, discussing whether or not they should rob the Palace.
+## Apariencia y personalidad
 
-## History
-Tigzikk was the only one in Huqin's crew who knew [[Lift\|Lift]] well, and he vouched for her capabilities. Lift mentioned helping the crew because she "owed" Tigzikk, although she did not say why. Tigzikk found out about the ongoing [[Prime Aqasix\|Prime Aqasix]] election in 1173, which allowed easier access into the Bronze Palace, and proposed the plan to rob it. During the theft, he and fellow crew member [[Maxin\|Maxin]] infiltrated the Palace garden to mingle with the bureaucrats there, the plan being that they would alert the rest if an alarm was raised.
+Tigzikk es un hombre mayor [[Makabaki\|makabaki]] de piel y cabello oscuros. Durante el robo en el Palacio de Bronce, va vestido con ropa elegante para imitar el estilo de los funcionarios [[Azir\|azishianos]].[1]
 
+En la banda de Huqin se le considera alguien culto debido a su capacidad de maldecir en tres idiomas. También es cauto, y cumple la función de voz de la razón para el resto del grupo, siendo él quien abre el debate de si deberían atracar el Palacio o no.[1]
 
+## Historia
 
-https://coppermind.net/wiki/Tigzikk
+Tigzikk era el único miembro de la banda de Huqin que conocía bien a [[Lift]], y el que daba fe de sus capacidades. Lift dijo estar ayudando a la banda porque se lo «debía» a Tigzikk, aunque no aclara el porqué.[1] Tigzikk se enteró de la elección del [[Aqasix Supremo]] en curso en el 1173, lo que facilitó el acceso al Palacio de Bronce, y propuso el plan de atracarlo. Durante el robo, él y [[Maxin]], un compañero de la banda, se infiltraron en el jardín del Palacio para mezclarse con los burócratas, y así poder avisar al resto si se daba la alarma.[1]

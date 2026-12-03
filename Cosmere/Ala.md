@@ -1,28 +1,31 @@
-|**Ala**|
+---
+url: "https://es.coppermind.net/wiki/Ala"
+---
+|**Ala **||
 |-|-|
-||
-|**Abilities**|[[Splinter\|Splinter]] of [[Devotion\|Devotion]], [[Worldhopper\|Worldhopper]]|
-|**Groups**|[[Ghostbloods\|Ghostbloods]]|
-|**Species**|[[Seon\|Seon]]|
-|**Homeworld**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|![[attachments/200px-Seon_Box_and_Ala_by_Connor_Chamberlain.jpg]]||
+|**Capacidades **|[[Astilla]] de [[Devoción]], [[Saltamundos]]|
+|**Grupo **|[[Los Sangre Espectral]]🐱︎|
+|**Especie **|[[Seon]]|
+|**Mundo natal **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*Domi! If I had to listen to *one more* lovers' spat between those two—let alone one more makeup session—I would *grow a stomach* so I could *vomit*.*”
-\-Ala to Felt, regarding Shallan and Adolin[1]
+>“*¡Domi! Si hubiera tenido que escuchar otra pelea de enamorados entre esos dos, y no digamos ya una reconciliación más, habría creado un estómago para poder vomitar. *”
+>\- Ala a Felt, con respecto a Shallan y Adolin[1]
 
+**Ala** es un [[Seon\|seon]] en [[Roshar]].[2]
 
-**Ala** is a [[Seon\|seon]] on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Like all seons, Ala appears as a glowing ball of light, with her namesake [[/wiki/Aon#Ala]] at the center.
-Upon being released from [[Mraize\|Mraize's]] communication cube, she initially acts like an abused child, as if traumatized by the [[Ghostbloods\|Ghostbloods]]. She is reluctant to come out of the cube or speak to anyone and shows a dim light and flickering Aon. However, that is a ploy to hide the fact that she is working with the Ghostbloods. Once the deception is over, Ala restores her light and Aon to full brightness and displays disgust and derision about having had to be around [[Shallan\|Shallan]] and [[Adolin\|Adolin]].
+Como todos los seones, Ala aparece como una bola de luz brillante, con su homónimo [[Aon]] en el centro.[3]
 
-## History
-[[Mraize\|Mraize]] sent Ala, hidden in a metal cube, to [[Shallan\|Shallan]] for use as a cross-realm communication device during the [[/wiki/Lasting Integrity#Urithiru Emissary Delegation .281175.29]]. In order to prevent Shallan from learning the true nature of the communication device, Mraize instructed her not to open the box. During the trip, Shallan spoke to Mraize through Ala, updating him on the status of the mission. Meanwhile, [[Pattern\|Pattern]] was secretly using Ala to speak to [[Hoid\|Hoid]] via another seon, probably [[Olo\|Olo]]; Shallan noticed that someone was moving the cube, becoming paranoid about a spy on the mission until Pattern revealed everything to her. Ala was also spying on Shallan's other conversations during the trip, which allowed [[Iyatil\|Iyatil]] to later imitate [[Formless\|Formless]] to surreptitiously follow Shallan in the [[Spiritual Realm\|Spiritual Realm]].
-After Shallan officially broke off ties with the Ghostbloods, she and [[Kalak\|Kalak]] were able to free Ala from the cube without harming her. Ala acted as if she had been abused by the Ghostbloods to gain the sympathy of Shallan and the others. Shallan used Ala one last time to speak to Hoid, then left her behind with Kalak at Lasting Integrity. Kalak held on to Ala and the cube until [[Felt\|Felt]] arrived to capture him, at which point Ala revealed her true allegiance. She was in favor of killing Kalak immediately so she could leave [[Roshar\|Roshar]], but Felt convinced her to hold off so they could extract more information from Kalak, which they reported back to Mraize through another seon the next day.
-Some months after [[Stormfall\|Stormfall]], Ala and Felt were camped out near [[Haka'alaku\|Haka'alaku]]. Shallan tracked them down and demanded that [[Thaidakar\|Thaidakar]], speaking through Ala, send Ala to work with her as recompense for what the Ghostbloods had done to her; Thaidakar and Ala agreed, as long as Ala could send reports back to Thaidakar. Shallan's first request of Ala was to contact Olo, with whom Ala had already been chatting, to ask him to go to [[Azimir\|Azimir]] and make contact with Adolin.
+Al ser liberada del cubo de comunicación de [[Mraize]], inicialmente actúa como una niña maltratada, como si estuviera traumatizada por los [[Sangre Espectral]]. Se muestra reacia a salir del cubo o a hablar con nadie y muestra una luz tenue y un aon parpadeante.[2] Sin embargo, eso es una estratagema para ocultar el hecho de que está trabajando con los Sangre Espectral. Una vez que el engaño ha terminado, Ala restaura su luz y el aon a pleno brillo y muestra disgusto y burla por haber tenido que estar cerca de [[Shallan]] y [[Adolin]].[1]
 
+## Historia
 
+[[Mraize]] envió a Ala, escondida en un cubo de metal, a [[Shallan]] para que la utilizara como dispositivo de comunicación entre Reinos durante la [[Integridad Duradera\|expedición a Integridad Duradera]]. Para evitar que Shallan descubriera la verdadera naturaleza del dispositivo de comunicación, Mraize le dio instrucciones de no abrir la caja.[4] Durante el viaje, Shallan habló con Mraize a través de Ala, poniéndole al día sobre el estado de la misión.[5][6] Mientras tanto, [[Patrón]] la estaba usando para hablar con [[Hoid]] a través de otro seon, probablemente [[Olo]]; Shallan se dio cuenta de que alguien estaba moviendo el cubo, volviéndose paranoica con la idea de que había un espía en la misión[7][6] hasta que Patrón se lo reveló todo.[8][9] Ala también espiaba las otras conversaciones de Shallan durante el viaje, lo que permitió a [[Iyatil]] imitar más tarde a [[Sinforma]] para seguir a escondidas a Shallan en el [[Reino Espiritual]].[10][11]
 
-https://coppermind.net/wiki/Ala
+Después de que Shallan rompiera oficialmente sus lazos con los Sangre Espectral, ella y [[Kalak]] pudieron liberar a Ala del cubo sin hacerle daño. Ala actuó como si los Sangre Espectral la hubieran maltratado para ganarse la simpatía de Shallan y los demás.[2] Shallan utilizó a Ala por última vez para hablar con Hoid,[3] y luego la dejó con Kalak en Integridad Duradera.[12] Kalak conservó a Ala y el cubo hasta que [[Felt]] llegó para capturarlo, momento en el que Ala reveló su verdadera lealtad. Estaba a favor de matar a Kalak inmediatamente para poder irse de [[Roshar]], pero Felt la convenció de que esperara para poder extraerle más información, lo que le comunicaron a Mraize a través de otro seon al día siguiente.[1][13]
+
+Algunos meses después de [[Caetormenta]], Ala y Felt acamparon cerca de [[Haka-alaku]]. Shallan los localizó y exigió que [[Thaidakar]], hablando a través de Ala, la enviara a trabajar con ella como recompensa por lo que los Sangre Espectral le habían hecho; Thaidakar y Ala aceptaron, siempre y cuando Ala pudiera enviarle informes a él. La primera petición de Shallan a Ala fue que se pusiera en contacto con Olo, con quien Ala ya había estado charlando, para pedirle que fuera a [[Azimir]] y se pusiera en contacto con Adolin.[14]

@@ -1,12 +1,12 @@
-|**Makam**|
+---
+url: "https://es.coppermind.net/wiki/Makam"
+---
+|**Makam **||
 |-|-|
-|**Type**|Tree|
-|**World of Origin**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Tipo **|Árbol|
+|**Mundo de origen **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Makam** are a type of tree native to [[Roshar\|Roshar]].
-Makam have a sap with a strong musky odor. It is a dark brown hardwood, with grain that is barely visible. Makam is a strong and light wood. All mobile bridges are made of makam as it is light enough to be carried by the bridgemen, but strong enough to stand a heavy cavalry charge.
+Los **makam** son un tipo de árbol nativo de [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Makam
+El makam tiene una savia con un fuerte olor a almizcle.[1] Es una madera dura de color marrón oscuro, con vetas apenas visibles. El makam es una madera fuerte y ligera. Todos los puentes móviles están hechos de makam, ya que es lo bastante ligero como para que lo lleven los hombres del puente, pero lo bastante resistente como para soportar una carga pesada de caballería.

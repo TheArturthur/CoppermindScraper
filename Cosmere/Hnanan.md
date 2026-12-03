@@ -1,24 +1,24 @@
-|**Hnanan**|
+---
+url: "https://es.coppermind.net/wiki/Hnanan"
+---
+|**Hnanan **||
 |-|-|
-||
-|**Abilities**|[[Fused\|Fused]] |
-|**Species**|[[Singer\|Singer]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Fallen_from_Grace_by_Soph_P.jpg]]||
+|**Capacidades **|[[Fusionado]] ([[Shanay-im]])|
+|**Especie **|[[Cantor]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
->“*You have killed a king. Would you do the same to a god?*”
-\-Hnanan to Moash[1]
+>“*Has matado a un rey. ¿Harías lo mismo a un dios? *”
+>\- Hnanan a Moash[1]
 
+**Hnanan** es una [[Fusionado\|Fusionada]] *[[Shanay-im\|shanay-im]]* en [[Roshar]]. Le da a [[Moash]] el [[Cuchillo de Vyre\|cuchillo]] que usa para matar a [[Jezrien]].[1]
 
-**Hnanan** is a *[[Shanay-im\|shanay-im]]* [[Fused\|Fused]] on [[Roshar\|Roshar]]. She gives [[Moash\|Moash]] the [[Vyre's knife\|knife]] he uses to kill [[Jezrien\|Jezrien]].
+## Apariencia y habilidades
 
-## Appearance and Abilities
-Hnanan's name is less a word and more of a humming sound. She is referred to as **Ancient Singer**. Hnanan wears robes with a long train and speaks Alethi with a strong accent. As one of the Heavenly Ones, Hnanan has access to the [[Surge\|Surge]] of [[/wiki/Surgebinding#Gravitation]] the ability to make use of [[Voidlight\|Voidlight]], as well as the ability to be reborn in the bodies of other singers. Due to this ability, Hnanan rarely sets foot on the ground, preferring to hover like other Fused with the same ability.
+El nombre de Hnanan no es tanto una palabra como un sonido tarareado.[1] Se le denomina como **antigua cantora**. Hnanan viste túnicas con una larga cola y habla alezi con un fuerte acento. Como una de los Celestiales, Hnanan tiene acceso a la [[Potencia]] de [[Potenciación\|Gravitación]], la capacidad de utilizar la [[Luz del vacío\|luz del vacío]], así como la habilidad de renacer en los cuerpos de otros cantores. Debido a esta habilidad, Hnanan rara vez pone un pie en el suelo, prefiriendo flotar como otros Fusionados con la misma capacidad.
 
-## History
-Millenia ago, Hnanan was made into one of the Fused by [[Odium\|Odium]], granted powers and the ability to be reincarnated in another singer's body. She fought in the [[Desolation\|Desolations]] against humankind, returning to [[Braize\|Braize]] with the other Fused at the end of each Desolation. Hnanan served as one of the leaders of the Fused, ranked similarly to a highprince. She may have two siblings, a brother and a sister. If so, it is possible that [[Leshwi\|Leshwi]] is the sister. As of the [[True Desolation\|True Desolation]], In 1174, Hnanan was reincarnated and took up residence in the king's chambers of [[Kholinar Palace\|Kholinar Palace]] after the city fell to the Voidbringers. Odium spoke to Hnanan, instructing her to command [[Moash\|Moash]] to kill [[Jezrien\|Jezrien]]. Hnanan sent [[Leshwi\|Leshwi]] to bring him to her rooms. She met him on the balcony, hovering over the edge looking at the city. She gave Moash a [[Vyre's knife\|yellow-white knife]] and sent him to murder Jezrien in the [[Beggars' Porch\|Beggars' Porch]].
+## Historia
 
-
-
-https://coppermind.net/wiki/Hnanan
+Hace milenios, [[Odium]] convirtió a Hnanan en una de las Fusionadas,[1] dándole poderes y la capacidad de reencarnarse en el cuerpo de otro cantor.[2] Luchó en las [[Desolación\|Desolaciones]] contra la humanidad, regresando a [[Braize]] con los demás Fusionados al final de cada Desolación. Hnanan era una de las líderes de los Fusionados, con un rango similar al de un alto príncipe.[1] Puede tener un hermano y una hermana. Si es así, es posible que [[Leshwi]] sea la hermana. A partir de la [[Verdadera Desolación]], en 1174, Hnanan se reencarnó y fijó su residencia en los aposentos del rey del [[Palacio de Kholinar]] después de que la ciudad cayese en manos de los portadores del vacío. Odium habló con Hnanan y le ordenó a [[Moash]] que matase a [[Jezrien]]. Hnanan envió a [[Leshwi]] para llevarlo a sus aposentos. Se reunió con él en el balcón, asomada al borde mirando la ciudad. Le da a [[Moash]] un [[Cuchillo de Vyre\|cuchillo amarillo blanquecino]] y lo envió a asesinar a Jezrien en el [[Pórtico de los Mendigos]].

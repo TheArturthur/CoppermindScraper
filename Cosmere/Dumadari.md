@@ -1,15 +1,16 @@
-|**Dumadari**|
+---
+url: "https://es.coppermind.net/wiki/Dumadari"
+---
+|**Dumadari **||
 |-|-|
-||
-|**Region**|Border between [[Jah Keved\|Jah Keved]] & [[Alethkar\|Alethkar]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Dumadari_locator.png]]||
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Dumadari** is a city on [[Roshar\|Roshar]] at the border of [[Jah Keved\|Jah Keved]] and [[Alethkar\|Alethkar]].
-In 1168, shortly after the death of [[Gavilar Kholin\|Gavilar Kholin]], [[Dalinar\|Dalinar]] plans to take an army via Dumadari and sail to [[New Natanan\|New Natanan]] to set up a base on the [[Shattered Plains\|Shattered Plains]] before the rest of the [[Alethi\|Alethi]] armies arrive. He uses the journey as a cover for visiting the [[Nightwatcher\|Nightwatcher]].
-In 1173, Princess [[Jasnah Kholin\|Jasnah Kholin]] visited Dumadari, likely while doing research of some sort. When Brightness [[Shallan Davar\|Shallan Davar]] wrote to Jasnah requesting to become her ward, Jasnah invited her to come to Dumadari in two weeks for consideration. Jasnah did not believe that Shallan would arrive in Dumadari before she herself had left, but she did not know where she would be traveling next. Shallan was shocked that Jasnah had responded, but she arrived in Dumadari after Jasnah's departure. However, Jasnah had left a note in Dumadari requesting that Shallan follow Jasnah to her next destination.
-During a strategy meeting before the [[Battle of Thaylen Field\|Battle of Thaylen Field]], [[Fen\|Fen]] reminds Dalinar that the enemy fleet is dangerous to leave unchallenged, for it can easily attack many ports, including [[Kharbranth\|Kharbranth]] or Dumadari.
+**Dumadari** es una ciudad en [[Roshar]] en la frontera entre [[Jah Keved]] y [[Alezkar]].[1]
 
+En 1168, poco después de la muerte de [[Gavilar Kholin]], [[Dalinar]] planea llevar un ejército a través de Dumadari y navegar hacia [[Nueva Natanan]] para establecer una base en las [[Llanuras Quebradas]] antes de que lleguen el resto de los ejércitos [[Alezi\|alezi]]. Utiliza el viaje como una tapadera para visitar a la [[Vigilante Nocturna]].[2]
 
+En 1173, la princesa [[Jasnah Kholin]] visitó Dumadari, probablemente mientras realizaba investigaciones de algún tipo.[3] Cuando la brillante [[Shallan Davar]] escribió a Jasnah solicitando convertirse en su pupila, Jasnah la invitó a ir a Dumadari en dos semanas para su consideración. Jasnah no creía que Shallan fuese a llegar a Dumadari antes de que ella misma se marchara, pero no sabía a dónde se dirigiría a continuación.[4] Shallan se sorprendió al recibir la respuesta de Jasnah, pero llegó a Dumadari después de la partida de esta. Sin embargo, Jasnah dejó una nota en Dumadari pidiendo a Shallan que la siguiese a su próximo destino.
 
-https://coppermind.net/wiki/Dumadari
+Durante una reunión estratégica antes de la [[Batalla de la Explanada Thayleña]], [[Fen]] le recuerda a Dalinar que la flota enemiga podría ser peligrosa si se deja sin desafiar, ya que puede atacar fácilmente muchos puertos, incluyendo [[Kharbranth]] o Dumadari.[5]

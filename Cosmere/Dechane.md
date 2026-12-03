@@ -1,14 +1,15 @@
-|**Dechane**|
+---
+url: "https://es.coppermind.net/wiki/Dechane"
+aliases:
+  - "Los Horribles"
+---
+|**Dechane **||
 |-|-|
-|**Profession**|Author|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows of Self\|Shadows of Self]]*|
+|**Oficio **|Autor|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Dechane** is a novelist on [[Scadrial\|Scadrial]] who wrote ***The Horribles***.
-[[Calour Publications\|Calour Publications]] advertised in *[[The House Record\|The House Record]]* looking to buy novels which were similar to Dechane's and [[Ausdenec\|Ausdenec's]] works.
+**Dechane** es un novelista de [[Scadrial]] que escribió ***Los Horribles***.[1]
 
-
-
-https://coppermind.net/wiki/Dechane
+[[Ediciones Calour]] se anunciaba en *[[El Archivo Local]]* buscando comprar novelas que fueran similares a las obras de Dechane y [[Ausdenec]].[1]

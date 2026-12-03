@@ -1,20 +1,19 @@
-|**William Montane**|
+---
+url: "https://es.coppermind.net/wiki/William_Montane"
+---
+|**William Montane **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Silence Montane\|Silence Forescout]]|
-|**Children**|[[William Ann Montane\|William Ann Montane]]|
-|**Died**||
-|**Profession**|Unknown, possibly innkeeper|
-|**Residence**|[[Forests of Hell\|The Forests of Hell]]|
-|**Homeworld**|[[Threnody\|Threnody]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Shadows for Silence in the Forests of Hell\|Shadows for Silence in the Forests of Hell]]*|
+|**Familia **||
+|**Cónyuge **|[[Silencio Montane\|Silencio Pionero]]|
+|**Hijos **|[[William Ann Montane]]|
+|**Fallecido **|*Desconocido*|
+|**Oficio **|Posiblemente posadero|
+|**Residencia **|[[Bosques del infierno\|Los bosques del infierno]]|
+|**Mundo natal **|[[Treno]]|
+|**Universo **|[[Cosmere]]|
 
-**William Montane** is the late partner of [[Silence Montane\|Silence (Forescout) Montane]] and the father of [[William Ann Montane\|William Ann Montane]].
-Little is known about William Montane. [[Silence's grandmother\|Silence's grandmother]] is familiar with him, and it is possible that William worked at [[Silence's waystop\|the Forescout waystop]] when she was running it. Silence's grandmother considers him to be a fool and an idiot, and she believes that Silence is better off after his death. It is implied that William and Silence may have shared some opinions about the [[God Beyond\|God Beyond]] that her grandmother considered blasphemous.
-Silence becomes pregnant by William shortly before his death, although it is uncertain how he died. Silence assumes that her grandmother will condemn the pregnancy, although she seems to take it in stride. When Silence gives birth to her daughter, she names the girl William Ann after her father. William Ann is tall, slender, and pretty; she is said to take after her father in appearance. There is no record of William and Silence being legally married. Nevertheless, Silence takes his surname, possibly in an attempt to protect William Ann from the social stigma of being born out of wedlock.
-After William's death, his shade is said to guard Silence's waystop against enemies, although it is possible that this legend was started by Silence herself.
+**William Montane** es el difunto marido de [[Silencio Montane]], y padre de [[William Ann Montane]].[1]
 
+Poco se sabe de William Montane.[1] Parece probable que trabajase en la [[Posada de Silencio\|posada de Silencio]] cuando la regentaba la [[Abuela de Silencio\|abuela de Silencio]]. Silencio se queda embarazada de William poco antes de su muerte, aunque no se sabe con certeza cómo murió. También parece que él y Silencio nunca se casaron legalmente, aunque ella adopta su apellido. La abuela de Silencio lo consideraba un tonto y un idiota por creer que las [[Umbra\|umbras]] y la [[Maldad]] son castigos del [[Dios del Más Allá]]. Cuando Silencio da a luz a su hija, la llama William Ann, en honor a su padre. William Ann se parece a su padre.
 
-
-https://coppermind.net/wiki/William_Montane
+Tras la muerte de William, se dice que su umbra guarda la posada de Silencio de los enemigos, aunque es posible que esta leyenda la iniciara la propia Silencio.[1]

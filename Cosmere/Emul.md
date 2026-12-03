@@ -1,115 +1,126 @@
-|**Emul**|
+---
+url: "https://es.coppermind.net/wiki/Emul"
+aliases:
+  - "De Emul"
+  - "Emuli"
+---
+|**Emul **||
 |-|-|
-||
-|**Ethnicity**|Emuli|
-|**Capital**|[[Sesemalex Dar\|Sesemalex Dar]]|
-|**Ruled by**|Prime [[Vexil\|Vexil the Wise]]|
-|**Region**|[[Makabak\|Makabak]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Emul_locator.png]]||
+|**Etnia **|de Emul|
+|**Capital **|[[Sesemalex Dar]]|
+|**Gobernado por **|Supremo [[Vexil\|Vexil el Sabio]]|
+|**Región **|[[Makabak]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Rhythm of War\|Rhythm of War]]* and *[[Wind and Truth\|Wind and Truth]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[El ritmo de la guerra]]* y *[[Viento y verdad]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Emul** is a [[Makabaki\|Makabaki]] kingdom located in southwestern [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]]. The citizens of Emul are referred to as Emuli. Traditionally a rather independent kingdom, the Desolation and war with [[Tukar\|Tukar]] has greatly weakened Emul and left it dependent on others for aid.
+**Emul** es un reino [[Makabakam\|makabaki]] localizado en el suroeste de [[Roshar]] durante la [[Era de la Soledad]].[1] Los ciudadanos de Emul se llaman emuli.[2] Aunque tradicionalmente han sido un reino bastante independiente, la Desolación y la guerra con [[Tukar]] han debilitado mucho Emul y lo han convertido en dependiente de la ayuda de otros.
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
+Emul se encuentra en la zona sudeste de la cuenca makabaki, que se encuentra en la parte suroeste de Roshar. Prácticamente no tiene costa, tan solo es fronterizo con una bahía de las [[Profundidades Meridionales]] por su lado oeste.[3] [[Tukar]] se encuentra al sur, [[Marat]] al sudeste, [[Tashikk]] al noroeste y [[Azir]] al norte.[4] En la frontera este de Emul se encuentra una cordillera que contiene el [[Valle]], hogar de la [[Vigilante Nocturna]], y un paso hacia [[Gran Hexi]]. La mayoría de los viajeros extranjeros que se dirigen a la Vigilante Nocturna pasan por Emul.[5] La ciudad de Urithiru se encuentra en estas montañas del este. La capital de la Emul, Sesemalex Dar, se encuentra en la costa oeste cerca de la frontera con Tukar. La ciudad es el mejor puerto de Emul y rica en comercio.[4] Tras la guerra con Tukar, el reino quedó dividido, aunque todavía parecen mantener el control de la capital.[2]
 
-1. [[#Settlements]] 
+Una gran parte del país, principalmente en el sur y a través de las fronteras meridionales, se encuentra en la [[Cuenca del Drunmu\|cuenca del Drunmu]].[6] La cuenca es amplia y llana, con algunas pequeñas colinas y laderas. En esta zona florecen las [[Pilavid\|pilavides]], que crecen bastante altas, y la cuenca está cubierta de hierba roshariana.[7] Carece de grandes núcleos de población.[6]
 
+Emul tiene un área de aproximadamente 596,000 km2.[8]
 
-2 Culture. [[#Culture]] 
+#### Asentamientos
 
-2. [[#People]] 
-2. [[#Religion]] 
+- [[Sesemalex Dar]] - Capital
 
+- [[Laqqi]]
 
-3 Politics. [[#Politics]] 
+- [[Holiqqil]]
 
-3. [[#Government]] 
-3. [[#Military]] 
-3. [[#Foreign Policy]] 
+## Cultura
 
+>“*Su sistema legal es muy tolerante con los extranjeros. Un hombre que no tiene su nacionalidad no puede poseer una casa o una tienda, pero cuando visitas te tratan como «a un pariente que ha venido de lejos, para recibir todas las amabilidades y atenciones». Un extranjero puede cenar en cualquier residencia que visite, siempre que sea respetuoso y ofrezca frutas como regalo. Ese pueblo está muy interesado en las frutas exóticas. Adoran a Jezrien, aunque no lo aceptan como una figura de la religión vorin. Lo consideran el único dios. *”
+>\- Sigzil
 
-4 Economy. [[#Economy]] 
-5 History. [[#History]] 
+### Habitantes
 
-5. [[#Founding]] 
-5. [[#War and Famine .28.7E1153-1174.29]] 
-5. [[#Lead-up to the True Desolation .281174-present.29]] 
+Los habitantes de Emul son técnicamente una tribu de los [[Askarki\|askarki]],[1] y su etnia es [[Makabaki\|makabaki]] con la piel marrón y pelo negro, y poseen pliegues epicánticos como la mayoría de los pueblos rosharianos.[9] Se desconoce su idioma concreto, pero seguramente pertenezca a la familia de lenguas makabaki[10] y hablan con un suave acento.[9]
 
+Suelen ser muy hospitalarios y amables con los extranjeros, tratándolos como si fueran parientes que vienen de visita desde lejos.[9] A menudo invitan a los extranjeros a cenar a cambio de frutas como regalo, en particular frutas exóticas. También son muy reacios a ofender a los demás, incluso para ser un reino makabaki.[11] En Emul, incluso los desconocidos se saludan con cálidas palabras.[5]
 
-6 Notable Emuli. [[#Notable Emuli]] 
-7 Trivia. [[#Trivia]] 
-8 Notes. [[#Notes]] 
+Los emuli también tienen un estilo específico de vestimenta. Los hombres suelen llevar túnicas,[9] mientras que tanto hombres como mujeres llevan tocados.[12] Las mujeres emuli suelen llevar vestidos largos y fluidos.[9] Tanto hombres como mujeres llevan elaborados tocados en las bodas.[12] Los emuli saludan tradicionalmente a sus viejos amigos llevando el dedo índice izquierdo a la frente e inclinándose respetuosamente.[9] Su cocina suele ser bastante salada.[9] Destacan por su fantástica cerámica crem, muy popular en el extranjero.[9]
 
+### Religión
 
-## Geography
-Emul is located in the southeastern portion of the Makabaki basin, which is itself located within southwestern Roshar. It is a mostly landlocked country, bordering an inlet of the [[Southern Depths\|Southern Depths]] along its western border. [[Tukar\|Tukar]] is located to the south, [[Marat\|Marat]] to the southeast, [[Tashikk\|Tashikk]] to the northwest, and [[Azir\|Azir]] to the north. The eastern border of Emul borders a mountain range that contains the [[Valley\|Valley]], home of the [[Nightwatcher\|Nightwatcher]], and a pass to [[Greater Hexi\|Greater Hexi]]. Most foreign travelers heading to the Nightwatcher go through Emul. The city of Urithiru is located in these eastern mountains. The capital city of Emul, Sesemalex Dar, is located on the western coast near the border with Tukar. This city is the best port in Emul and rich in trade. Following the war with Tukar, the kingdom was broken into pieces, although they seem to have retained control of the capital.
-A large part of the country, primarily in the south and across the southern borders, is in the [[Drunmu Basin\|Drunmu Basin]]. The basin is wide and flat, with a few small hills and slopes. [[Pilevine\|Pilevines]] flourish in this area, growing quite tall, and the basin is covered in rosharan grass. It lacks major population centers.
-Emul has an area of around 596,000 km.
+Los emuli rechazan al [[Honor\|Todopoderoso]], creyendo que [[Jezrien]] es el único dios.[9] Según la mitología, Jezrien nombró tanto el reino como la capital, Sesemalex Dar. Se refieren a él como el Primer Kadasix, y rezan por su favor.[13]
 
-#### Settlements
-[[Sesemalex Dar\|Sesemalex Dar]] - Capital city
-[[Laqqi\|Laqqi]]
-[[Holiqqil\|Holiqqil]]
-## Culture
->“*Their legal system is very lenient toward foreigners. A man who is not of their nationality cannot own a home or shop, but when you visit, you are treated as a 'relative who has traveled from afar, to be shown all kindness and leniency.' A foreigner can take dinner at any residence he calls upon, assuming he is respectful and offers a gift of fruit. The people are most interested in exotic fruits. They worship Jezrien, though they don’t accept him as a figure from the Vorin religion. They name him the only god.*”
-\-Sigzil
+Parecen considerar sagrados también a los demás Heraldos, como [[Shalash\|Epan, la Dama de los Sueños]], refiriéndose a ellos como Kadasix. De hecho, las personas con riqueza tienen en sus casas un lugar llamado el Salón Sagrado, donde colocan imágenes de los Kadasix para rezar.[13]
 
-### People
-The Emuli people are technically a tribe of the Askarki people, and are ethnically [[Makabaki\|Makabaki]] with dark brown skin and black hair, and possess epicanthic folds like most Rosharan peoples. Their specific language is unknown, but it is likely a part of the Makabaki language family, and they speak with a smooth accent.
-They are very accommodating and kindly towards foreigners, treating them as relatives that are visiting from afar. They often host foreign strangers for dinner, in exchange for a gift of fruit, particularly those of exotic variety. They are also very reluctant to give offense to others, even for a Makabaki kingdom. In Emul, even strangers greet one another with warm salutations.
-The Emuli have a specific style of dress as well. Men typically wear robes, while people of both genders wear headdresses. The Emuli women often wear flowing gowns. Both men and women wear elaborate headdresses at weddings. The Emuli traditionally greet old friends by holding their left forefinger to their forehead and bowing respectfully. Their cuisine is typically rather salty in flavor. They are notable for having fantastic crem pottery, which is popular abroad.
+Parecen considerar sagrados también a los demás Heraldos, como [[Shalash\|Epan, la Dama de los Sueños]], a los que se refieren como Kadasix. De hecho, las personas adineradas tienen en sus casas un lugar llamado Salón Sagrado, donde guardan imágenes de los Kadasix para venerarlos.[13] Sus rezos empiezan casi siempre con un «Si el Primer Kadasix lo quiere», continúan con la oración, y termina con un «Gracias». Un ejemplo de estos es «Si el Primer Kadasix lo quiere, sería muy agradable saber qué hacer. Gracias.»[13]
 
-### Religion
-Rejecting the [[Honor\|Almighty]], the Emuli believe [[Jezrien\|Jezrien]] to be the only god. According to their mythology, Jezrien named both their kingdom and their capital, Sesemalex Dar. They refer to him as the Prime Kadasix, praying to him for his favor.
-They seem to hold the other Heralds sacred as well, such as [[Shalash\|Epan the Lady of Dreams]], referring to them as Kadasixes. In fact, wealthy people keep a place in their homes called the Hallowed Hall, where they keep images of the Kadasixes for reverence. Their Prayers almost always begin with ‘If the Prime Kadasix may/could provide’ then your prayer follows, and then it ends with ‘thank you’. An example of this is ‘If the Prime Kadasix could provide, it would be very nice if I could know the right thing to do. Thank you.’
-The city of Sesemalex Dar is also important in their religion; it is considered to be the Emuli's ancestral homeland, a gift to them from the Heralds. The pattern of the city is also sacred to them and central to their religion, which is one of the reasons they are so desperate to retain control it. The Emuli religion can be described as splinter religion of Vorinism, although which branch is the original is subject to some debate. However, the Vorin peoples to the east believe the Emuli to be pagans, despite the similarities between their faiths.
+La ciudad de Sesemalex Dar también es importante en su religión; es considerada el hogar ancestral de los emuli, un regalo hecho para ellos de parte de los Heraldos.[4] El patrón de la ciudad también es sagrado para ellos y central en su religión, que es uno de los motivos por los que están tan desesperados por recuperar el control de la ciudad. La religión emuli puede ser descrita como una rama del vorinismo, aunque qué rama es la original es una cuestión sujeta a debate.[9] Sin embargo, los pueblos vorin del este creen que los emuli son paganos, a pesar de las similitudes entre sus creencias.[4]
 
-## Politics
-### Government
-Similar to the culturally dominant [[Azish\|Azish]], Emul is led by a leader known as a Prime. As of 1174, the Prime of Emul was [[Vexil\|Vexil the Wise]]. It is unknown how the title of Prime is passed, it may be inherited or chosen from among the people, such as done with the Azish Prime Aqasix. The Emuli Prime is often referred to as simply Emul.
-Despite the fact that Emul is mostly an autonomous kingdom, they still owe some level of deference to the Azish. For instance the Prime of Emul cannot marry the head monarch of another Makabaki kingdom without the permission of the Prime Aqasix. Emul is traditionally rather independent of Azir compared to the other Makabaki kingdoms, making agreements with other nations on their own, but they have become increasingly weakened as their war with the Tukari drags on. They still often follow Azish lead in matters of global import, such as joining Dalinar's coalition. 
-Emul's legal system shows much leniency towards foreigners, although they lack rights such as the ability to own property or a shop in Emul. Emul controls at least a few [[Soulcaster\|Soulcasters]].
+Sin embargo, los vorin del este piensan que los emuli son unos paganos pese a las semejanzas en sus religiones.
 
-### Military
-Emul does have a military, but they are not particularly skilled, and are considered to be less capable than Tukari soldiers, one potential reason the Emuli have been losing their war. The Emuli military has a high percentage of drafted soldiers, most of these drafted soldiers are men who are normally farmers.
-The Emuli view warfare in a unique way; they consider it crass to directly strike another warrior, preferring to do damage from a distance. Accordingly, the bow and arrow is the favored weapon of leaders, then spears, halberds, and finally swords, which are the typical weapons of regular soldiers. The Tukari know this and have adjusted their assault strategy to force the Emuli into close combat. Emuli cavalry were once renowned, wielding curved [[Kusu\|kusu]] blades from horseback, but most of their steeds have been lost in the war. Highprince [[Aladar\|Aladar]] has begun advising the princedom on defensive tactics, which may help the army improve. Emuli soldiers often wear practical headbands.
-Certain leaders of the Emuli army are involved in the command of the campaign when the [[Coalition of monarchs\|coalition of monarchs]] launches a mission to retake the Emuli homeland.
+## Política
 
-### Foreign Policy
-There are rules and regulations about passing the border into Emul, and people who pass the border illegally are subject to legal punishment.
+### Gobierno
 
-## Economy
-Emul is still largely agrarian with many people working as farmers, reliant on crops such as [[Tallew\|tallew]] and [[Lurnip\|lurnips]] for survival. The war with Tukar has not been good for the Emuli economy, forcing many farmers to take up arms to repel invaders. This has left their fields vulnerable to raids by people looking to sell the crops for an easy profit. Some Emuli also make a living working as mercenaries in other kingdoms. The southwest coast of Roshar is rich in trade, and Emul's capital Sesemalex Dar is a fantastic port and a major trade waypoint in the area. The city is also renown for its fantastic crem pottery.
+Parecido a la culturalmente dominante [[Azir]], Emul está dirigida por un líder conocido como el Supremo.[2] Desde el 1174, el Supremo de Emul es [[Vexil\|Vexil el Sabio]]. Se desconoce cómo se pasa el título de Supremo; puede ser hereditario o elegido por el pueblo, como se hace en Azir con el Aqasix Supremo. El Supremo emuli a menudo es llamado simplemente Emul.[2]
 
-## History
-### Founding
-During the [[Silver Kingdoms\|Silver Kingdoms]] Era, Emul was a part of the kingdom of Makabakam. Some time after the collapse of Makabakam, Emul formed its own kingdom with the [[Dawncity\|Dawncity]] of [[Sesemalex Dar\|Sesemalex Dar]] as its capital. They were largely made up of a tribe of Askarki people.
-It eventually, centuries before the Night of Sorrows, became subject to the [[Azir\|Azish]] Empire but in reality often acted independently. However, the Emuli people felt dominated by Azish imperial authority over these centuries as part of the empire.
+Pese a que Emul es en su mayoría un reino autónomo, sigue debiéndole cierta deferencia a los azishianos. Por ejemplo, el Supremo de Emul no puede casarse con otro líder de un reino makabaki sin el permiso del Aqasix Supremo.[14] Emul es tradicionalmente bastante más independiente que otros reinos makabaki,[2]pudiendo llegar a acuerdos con otras naciones por sí mismos,[11] aunque cada vez se encuentran más debilitados por las consecuencias de la guerra con los tukari.[2] A menudo siguen el ejemplo de Azir en decisiones sobre temas de importancia global, como unirse a la coalición de Dalinar.
 
-### War and Famine (~1153-1174)
-A few decades before 1173, Emul was struck by a [[Lurnip\|lurnip]] famine, and widespread starvation ensued. [[Ashno\|Ashno of Sages]] served for a time as one of the greatest Emuli Primes but was replaced by [[Vexil\|Vexil the Wise]]. Emul and Tukar had a longstanding feud over the city of Sesemalex Dar, the Emuli capital. The religious significance of the city, as well as its status as an excellent port, made Sesemalex Dar a valuable prize. Since 1167, the two kingdoms have been embroiled in the [[Eighty's War\|Eighty's War]], the most recent iteration of a religious conflict over control of the city. The Emuli remained in control, but as the war pressed on the fighting went increasingly poorly for the Emuli, with refugees fleeing into the neighboring Tukar.
+El sistema legal emuli se muestra muy tolerante con los extranjeros, aunque carecen de derechos como el derecho a poseer tierras o una tienda en Emul.[9] El país controla al menos unos pocos [[Moldeador de almas\|moldeadores de almas]].[15]
 
-### Lead-up to the True Desolation (1174-present)
-  Map of the war in Emul
->“*We must reclaim my nation from the hands of the traitor parshmen; then we must conquer Tukar. It is completely unreasonable to allow this insane man, who claims to be a god, to continue bereaving the glorious Azish Empire.*”
-\-Vexil trying to convince coalition leaders to reclaim Emul[2]
+### Ejército
 
+Emul dispone de un ejército, pero no están muy entrenados y se les considera menos capaces que a los soldados tukari,[16] siendo éste uno de los posibles motivos por los que los emuli puedan estar perdiendo la guerra. El ejército de emuli tiene un alto porcentaje de soldados reclutados,[5] la mayoría de los cuales son hombres que normalmente se dedican a la agricultura.[17]
 
-Emul was fragmented into pieces by the war with Tukar and the Voidbringer assaults during the True Desolation, leaving them in no position to stand on their own.
-In 1174 after the rediscovery of [[Urithiru\|Urithiru]], [[Bondsmith\|Bondsmith]] [[Dalinar Kholin\|Dalinar Kholin]] sent entreaties to all the Makabaki kingdoms, attempting to convince them to join his [[Coalition of monarchs\|alliance]] against the Voidbringers. The Alethi realized that with Emul and Tukar at war, they could only hope to convince one or the other. After [[Tezim\|Tezim's]] rejection of their offer, they chose to focus on convincing Emul. The Emuli were initially hesitant to involve themselves, still locked in their conflict with the Tukari. However, as the singers moved to muster in Marat, they conquered their way across Emul. Between the loss of territory to both the Voidbringers and the Tukari, much of Emul went up in flames and the princedom was reduced to a fraction of its former size. After this devastating blow to the kingdom, as well as the Azish decision to join the coalition, the Emuli were convinced as well. Vexil the Wise and Ashno of Sages traveled to [[Azimir\|Azimir]] and took the [[Oathgate\|Oathgate]] to Urithiru to treat with the Alethi. They advocated strongly for aid to Emul in retaking their lands from the Tukari, but the other members of the coalition came to the conclusion that this was not a valid use of resources. [[Highprince\|Highprince]] [[Aladar\|Aladar]] and some of his scribes helped to advise Vexil on fortifying his remaining lands to ensure no further loss of territory.
-The following year had the war effort in Emul reach a stand still with multiple skirmishes and attacks by the [[Skybreakers\|Skybreakers]] against coalition forces. The position of the coalition later changed in 1175, when it was agreed unanimously to push into and defeat the singer forces. This effort was ultimately successful.
-However, on Palahanes 1175, Emul, along with Tashikk, seceded from the Azish empire to join with Odium's forces. They were likely motivated by centuries of oppression and domination under Azish rule. The Azish themselves felt deeply betrayed by this change in allegiances, especially after the campaign in Emul not long prior to the secession.
+Los emuli tienen una perspectiva única de la guerra; consideran bárbaro enfrentarse directamente con otro guerrero, y prefieren hacerlo desde la distancia. Debido a esto, el arco y la flecha son las armas favoritas de los líderes, luego las lanzas, alabardas y, finalmente, espadas, que son las armas típicas de los soldados comunes.[9] Los tukari lo saben y han ajustado su estrategia de ataque para obligar a los emuli a entrar en combate cuerpo a cuerpo. La caballería emuli fue en su día famosa por empuñar espadas curvas [[Kusu\|kusu]] a lomos de sus caballos, pero la mayoría de sus monturas se han perdido en la guerra.[5] El alto príncipe [[Aladar]] ha comenzado a asesorar al principado en tácticas defensivas, lo cual posiblemente ayude a mejorar el ejército.[18] Los soldados emuli suelen llevar diademas.[12]
 
-## Notable Emuli
-[[Vexil\|Vexil the Wise]] - Current Emuli Prime
-[[Ashno\|Ashno of Sages]] - Former Emuli Prime, considered to be one of the best of all time
-[[Baxil\|Baxil]] and [[Av\|Av]] - two criminals who helped [[Shalash\|Shalash]] destroy art for a time
-## Trivia
-At around 596,000 km, it is only a little smaller than .
+Algunos líderes del ejército del país están involucrados en el mando de la campaña que lanza la [[Coalición de monarcas\|coalición de monarcas]] con la misión de reconquistar las tierras de Emul.[19]
 
+### Política exterior
 
-https://coppermind.net/wiki/Emul
+Existen normas y reglamentos sobre el paso de la frontera a Emul, y las personas que lo hacen ilegalmente están expuestas a castigos legales.[17]
+
+## Economía
+
+Emul es principalmente agrícola y la mayoría de sus habitantes son granjeros que dependen de las plantaciones de [[Taliú\|taliú]][17] y [[Lurnip\|lurnip]] para sobrevivir.[13] La guerra con Tukar no ha sido nada buena para la economía emuli, forzando a muchos granjeros a las armas para repeler a los invasores.[17] Esto ha hecho que muchos campos se vuelvan vulnerables a los saqueos de gente cuyo propósito es obtener un beneficio rápido y fácil de vender las cosechas. Algunos emuli también se ganan la vida trabajando como mercenarios en otros reinos.[20] La costa suroeste de Roshar es rica en comercio, y la capital de Emul, Sesemalex Dar, es un puerto fantástico y un punto de paso principal en la zona.[4] La ciudad también tiene fama por su fantástica cerámica de crem.[9]
+
+## Historia
+
+### Fundación
+
+Durante la Era de los [[Reinos Plateados]], Emul era parte del reino Makabakam.[21] Pasado un tiempo tras el colapso de Makabakam, Emul formó su propio país con la [[Ciudad del Alba]] de [[Sesemalex Dar]] como su capital.[4] Estaban formados en gran parte por una tribu de askarki.[9]
+
+Con el tiempo, siglos antes de la Noche de las Penas,[22] se sometió al imperio [[Azir\|azishiano]][23][24], aunque en realidad actuaba a menudo de forma independiente.[11] Sin embargo, el pueblo emulí se sintió dominado por la autoridad imperial azishiana durante estos siglos como parte del imperio.[22]
+
+### Guerra y hambruna (~1153-1174)
+
+Unas décadas antes del 1173, Emul fue golpeada por una escasez de [[Lurnip\|lurnip]] que degeneró en una hambruna en el territorio.[13] [[Ashno\|Ashno de Sages]] sirvió como uno de los mejores Supremos de Emul pero fue reemplazado por [[Vexil\|Vexil el Sabio]]. Emul y Tukar mantuvieron una larga contienda sobre la ciudad Sesemalex Dar, la capital emuli.[4] La importancia religiosa de la ciudad, así como su estatus de excelente puerto, hicieron de Sesemalex Dar un codiciado premio. Desde 1167, ambos reinos se han visto envueltos en [[La Guerra de los Ochenta\|la Guerra de los Ochenta]], la versión más reciente del conflicto religioso por el control de la ciudad.[15] Los emuli mantuvieron el control,[4] pero a medida que aumentaba la presión, los esfuerzos bélicos fueron yendo a peor para Emul, cuyos refugiados huían a la vecina Tukar.[17]
+
+### Antes de la Verdadera Desolación (1174-presente)
+
+![[attachments/250px-Mapa-Makabak-Oriental.png|Mapa de la guerra en Emul]] 
+
+>“*Debemos recuperar mi nación de los traidores parshmenios, y después conquistar Tukar. Es irracional del todo permitir que ese demente que afirma ser un dios siga saqueando el glorioso Imperio azishiano. *”
+>\- Vexil intentando convencer a la coalición de líderes de que reclamen Emul[2]
+
+Emul fue fragmentada a causa de la guerra contra Tukar y los asaltos de los Portadores del Vasío durante la Verdadera Desolación, dejandoles sin capacidad para mantenerse por sí mismos.[2]
+
+En 1174 tras el redescubrimiento de [[Urithiru]], el [[Orden de los Forjadores de Vínculos\|Forjador de Vínculos]] [[Dalinar Kholin]] envió peticiones a todos los reinos makabaki con la intención de que se unieran a su [[Coalición de monarcas\|alianza]] contra los Portadores del Vacío. Los alezi se percataron de que, teniendo a Emul y Tukar en guerra,[23]tan solo podían esperar convencer a uno de los dos.[11] Tras el rechazo de la petición por parte de [[Ishar\|Tezim]], decidieron centrarse en convencer a Emul.[16] Los emuli se mostraron al principio reacios a involucrarse, ya que seguían manteniendo el conflicto con los tukari. Sin embargo, conforme los cantores avanzaban para concentrarse en Marat, conquistaron Emul.[25] Entre la pérdida de territorio tanto ante Portadores del Vacío como tukari, la mayor parte del país acabó en llamas y el principado quedó reducido a una fracción de su antiguo tamaño.[24] Tras este devastador golpe al reino, así como la decisión de los azishianos de unirse a la coalición, los emuli quedaron convencidos. Vexil el Sabio y Ashno de Sages se trasladaron hasta [[Azimir]] y viajaron mediante la [[Puerta Jurada]] para tratar con los alezi. Plantearon firmemente la idea de ayudar a Emul a reconquistar sus tierras de manos de los tukari, aunque los miembros de la coalición llegaron a la conclusión de que no era un uso válido de sus recursos. El [[Alto príncipe\|alto príncipe]] [[Aladar]] y algunas de sus escribas ofrecieron consejo a Vexil acerca de fortificar el territorio restante para evitar más pérdidas de terreno.[2]
+
+Al año siguiente, los esfuerzos bélicos habían llegado a un punto muerto con multitud de escaramuzas y ataques de los [[Orden de los Rompedores del Cielo\|Rompedores del Cielo]] contra las fuerzas de la alianza.[26] La posición de la coalición cambió más tarde en 1175, donde se acordó por unanimidad presionar y derrotar a los cantores.[27] Esta estrategia terminó siendo un éxito.[28]
+
+Sin embargo, en Palahanes 1175, Emul, junto con Taskikk, se separó del imperio azishiano para unirse a las fuerzas de Odium.[29] Seguramente los motivó los siglos de opresión y dominio por parte de Azir.[22] Los propios azishianos se sintieron profundamente traicionados por este cambio de lealtades, especialmente tras la campaña en Emul poco antes de la secesión.[29][22]
+
+## Emulis destacados
+
+- [[Vexil\|Vexil el Sabio]] - Actual Supremo emuli[2]
+
+- [[Ashno\|Ashno de Sages]] - Supremo emuli anterior, considerado uno de los mejores de todos los tiempos[30]
+
+- [[Baxil]] y [[Av]] - Dos criminales que ayudaron a [[Shalash]] a destruir arte durante una temporada[13]
+
+## Curiosidades
+
+- Con unos 596.000 km2, es sólo un poco más pequeño que Ucrania.[8]

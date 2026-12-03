@@ -1,12 +1,12 @@
-|**Seraven**|
+---
+url: "https://es.coppermind.net/wiki/Seraven"
+---
+|**Seraven **||
 |-|-|
-|**Nation**|[[Svorden\|Svorden]]|
-|**World**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Svorden]]🐱︎|
+|**Mundo **|[[Sel]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Seraven** is the capital of [[Svorden\|Svorden]] during the [[Late Era\|Late Era]] on [[Sel\|Sel]]. It is located on a peninsula in the northeast of Svorden on the coast of the [[Sea of Fjorden\|Sea of Fjorden]], and is the northernmost point in the [[Fjorden\|Fjordell Empire]].
-[[Sarene\|Sarene]] has traveled there as an ambassador of [[Teod\|Teod]].
+**Seraven** es la capital de [[Svorden]] durante la [[Época tardía\|época tardía]] en [[Sel]].[1] Está situada en una península al noreste de Svorden, en la costa del [[Mar de Fjorden\|mar de Fjorden]], y es el punto [[Imperio Fjordell\|fjordell]] más septentrional.[2]
 
-
-
-https://coppermind.net/wiki/Seraven
+[[Sarene]] ha viajado hasta allí como embajadora de [[Teod]].[3]

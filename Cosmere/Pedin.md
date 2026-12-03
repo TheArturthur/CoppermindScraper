@@ -1,15 +1,15 @@
-|**Pedin**|
+---
+url: "https://es.coppermind.net/wiki/Pedin"
+---
+|**Pedin **||
 |-|-|
-|**Died**|[[Battle of Narak\|Battle of Narak]]|
-|**Groups**|[[Bridge Four\|Bridge Four]], Sadeas army , Kholin army|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Fallecido **|[[Batalla de Narak]][1]|
+|**Grupo **|[[Puente Cuatro]]🐱︎, Ejército de Sadeas (anteriormente), Ejército de Kholin|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Pedin** is a member of [[Bridge Four\|Bridge Four]].
-He and [[Mart\|Mart]] are killed by [[Szeth\|Szeth]] at the [[Battle of Narak\|Battle of Narak]].
-In 1174, as [[Kaladin\|Kaladin]] tries to get to the [[Battle of Thaylen Field\|Battle of Thaylen Field]] from [[Shadesmar\|Shadesmar]], Kaladin fights the [[Fused\|Fused]] and remembers Pedin, alongside [[Malop\|Malop]], [[Jaks\|Jaks]], [[Beld\|Beld]], [[Rod (Roshar)\|Rod]], [[Mart\|Mart]], [[Goshel\|Goshel]], [[Nalma\|Nalma]], [[Dallet\|Dallet]] and his squad, and [[Tien\|Tien]], in an attempt to say his next oath, but he fails to.
+**Pedin** es un miembro del [[Puente Cuatro]].[1]
 
+Él y [[Mart]] son asesinados por [[Szeth]] en la [[Batalla de Narak\|batalla de Narak]]..[1]
 
-
-https://coppermind.net/wiki/Pedin
+En 1174, mientras [[Kaladin]] intenta llegar a la [[Batalla de la Explanada Thayleña\|batalla de la Explanada Thayleña]] desde [[Shadesmar]], Kaladin lucha contra los [[Fusionado\|Fusionados]] y recuerda a Pedin, junto a [[Malop]], [[Jaks]], [[Beld]], [[Rod (Roshar)\|Rod]], [[Mart]], [[Goshel]], [[Nalma]], [[Dallet]] y su escuadrón, y [[Tien]], en un intento de decir su siguiente juramento, pero no lo consigue.[2]

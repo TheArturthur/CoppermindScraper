@@ -1,18 +1,16 @@
-|**Jaxy**|
+---
+url: "https://es.coppermind.net/wiki/Jaxy"
+---
+|**Jaxy **||
 |-|-|
-||
-|**Family**|
-|**Spouse**|[[Ranette\|Ranette]]|
-|**Residence**|[[Elendel\|Elendel]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|![[attachments/200px-Jaxy_by_Runmien.jpg]]||
+|**Familia **||
+|**Cónyuge **|[[Ranette]][1]|
+|**Residencia **|[[Elendel]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El metal perdido]]*|
 
-**Jaxy** is a woman on [[Scadrial\|Scadrial]]. She has short, tightly curled white-blonde hair. She is married to [[Ranette\|Ranette]]. When eating at the [[Drunken Spur\|Drunken Spur]] with [[Wayne\|Wayne]] and [[Ranette\|Ranette]], Jaxy wore a white dress and diamond barrettes in her hair. According to Wayne, she likes sparkles.
+**Jaxy** es una mujer de [[Scadrial]]. Tiene el pelo corto, rizado y rubio.[2] Está casada con [[Ranette]].[1] Cuando comía en [[La Espuela Borracha\|la Espuela Borracha]] con [[Wayne]] y [[Ranette]], Jaxy llevaba un vestido blanco y pasadores de diamantes en el pelo. Según Wayne, le gustan los brillantes.
 
-  With <<Ranette\|Ranette>>
-Jaxy is kind and light-hearted, and humors Ranette's grouchy attitude. She is sympathetic and comforting to Wayne, especially in the aftermath of his breakup with [[MeLaan\|MeLaan]], and gently points out to him that his relationship with [[Allriandre\|Allriandre]] is unhealthy. She prides Wayne on his ability to understand other people. After Wayne's death, Jaxy coordinates the renovation of Ranette's workshop with the money Wayne gifted to Ranette. She and Ranette go on a honeymoon to [[Southern Scadrial\|Southern Scadrial]], and although Ranette pretends to be grouchy about the forced relaxation, Jaxy knows that she had fun and teases her about it.
-
-
-
-https://coppermind.net/wiki/Jaxy
+Jaxy es amable y desenfadada, y le sigue la corriente a la actitud gruñona de Ranette. Se muestra comprensiva y reconfortante con Wayne, especialmente tras su ruptura con [[MeLaan]], y le señala con delicadeza que su relación con [[Allriandre]] no es sana. Ella elogia a Wayne por su capacidad para comprender a los demás.[2] Tras la muerte de Wayne, Jaxy coordina la renovación del taller de Ranette con el dinero que este regaló a su mujer. Ambas se van de luna de miel a [[Scadriano del sur\|Scadrial del sur]], y aunque Ranette finge estar de mal humor por el descanso forzado, Jaxy sabe que se divirtió y se burla de ella por ello.[1]

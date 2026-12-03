@@ -1,15 +1,15 @@
-|**Abrial**|
+---
+url: "https://es.coppermind.net/wiki/Abrial"
+---
+|**Abrial **||
 |-|-|
-|**Died**|Likely 1173|
-|**Titles**|[[Highprince\|Highprince]] of [[Jah Keved\|Jah Keved]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Fallecido **|Probablemente 1173[1]|
+|**Títulos **|[[Alto príncipe]] de [[Jah Keved]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Palabras radiantes]]*|
 
-**Abrial** is a [[Highprince\|Highprince]] of [[Jah Keved\|Jah Keved]].
-In 1173, Abrial attended one of King [[Hanavanar\|Hanavanar's]] feasts in [[Vedenar\|Vedenar]]. During the feast, [[Szeth\|Szeth]] attempted to assassinate the king on [[Taravangian\|Taravangian's]] orders. During the fighting, Abrial was likely killed along with several other Veden highprinces, although reports of his death were at least initially unconfirmed.
+**Abrial** es un [[Alto príncipe\|alto príncipe]] de [[Jah Keved]].[1]
 
-
-
-https://coppermind.net/wiki/Abrial
+En 1173, Abrial asistió a una de las fiestas del rey [[Hanavanar]] en [[Vedenar]]. Durante la fiesta, [[Szeth]] intentó asesinar al rey bajo ordenes de [[Taravangian]]. Durante la pelea, Abrial fue probablemente asesinado junto con otros altos príncipes veden, aunque los informes de su muerte no fueron confirmados al menos inicialmente.

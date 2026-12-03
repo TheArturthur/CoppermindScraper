@@ -1,16 +1,21 @@
-|**Detritus**|
+---
+url: "https://es.coppermind.net/wiki/Detritus"
+---
+|**Detritus **||
 |-|-|
-|**Universe**|[[Cytoverse\|Cytoverse]]|
+|**Universo **|[[Citoverso]]|
 
-> [!info] This page or section needs to be updated with new information for *[[Starsight\|Starsight]]*, *[[Sunreach\|Sunreach]]*, *[[Cytonic (book)\|Cytonic]]*, *[[Evershore (novella)\|Evershore]]*, and *[[Defiant (book)\|Defiant]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[Estelar]]*, *[[Solar]]*, *[[Citónica (libro)\|Citónica]]*, *[[Perpetua]]*, y *[[Desafiante (libro)\|Desafiante]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Detritus** is a once-abandoned planet surrounded in a multi-layer artificial defense grid. It is home to the descendants of the crew of the [[Defiant (starship)\|Defiant]], one of the last surviving human spaceships. Chased through space by the alliance of aliens opposed to human conquest, [[Spensa's great-grandmother\|Spensa's great-grandmother]] guided the Defiant onto Detritus as her dying act. Since landing, the planet has become a prison for humans. The population of the *Defiant* and its fleet have been trapped on the planet for seventy five years. Most of the population is gathered in the caverns near the initial landing site of the fleet, though there are enclaves all over the planet.
-Detritus's debris field has old guns that are still functional and will shoot down any large ship that gets too close, making it so that only small, maneuverable ships can get through. The shielding was known to interfere with communication, though it is unknown if this refers to [[Cytonics\|cytonic]] messages or normal radio signals, as well.
-The planet was inhabited by other humans before, though it wasn't called Detritus during that time. Later on, the planet was known about but avoided.
-Detritus is smaller than Earth. It is a blue-grey color. The planet does not have any oceans.
-The rats inhabiting the caverns are not native, and were there before the Defiants crashed on it.
-According to M-Bot, the shipyards that can be found in Detritus's atmosphere were previously used to manufacture starships.
+**Detritus** es un planeta una vez abandonado rodeado por una red de defensa artificial de varias capas. Es el hogar de los descendientes de la tripulación de la [[Desafiante (nave)\|Desafiante]], una de las últimas naves espaciales humanas supervivientes. Perseguida a través del espacio por la alianza de alienígenas opuestos a la conquista humana, la [[Bisabuela de Spensa\|bisabuela de Spensa]] guió a la Desafiante hasta Detritus en su último esfuerzo.[1] Desde su aterrizaje, el planeta se ha convertido en una prisión para los humanos.[2] La población de la *Desafiante* y su flota llevan atrapados en el planeta setenta y cinco años.[3] La mayor parte de la población se concentra en las cavernas cercanas al lugar de aterrizaje inicial de la flota, aunque hay enclaves por todo el planeta.[4]
 
+El campo de escombros de Detritus tiene viejos cañones que aún son funcionales y derriban cualquier nave grande que se acerque demasiado, haciendo que sólo las naves pequeñas y maniobrables puedan atravesarlo. El blindaje se sabe que interfiere con la comunicación, aunque se desconoce si esto se refiere a mensajes [[Citónica (habilidad)\| citónicos]] o señales de radio normales también.[5]
 
+El planeta fue habitado por otros humanos antes, aunque no se llamaba Detritus durante ese tiempo.[6] Más tarde, el planeta fue conocido pero evitado.[5]
 
-https://coppermind.net/wiki/Detritus
+Detritus es más pequeño que la Tierra.[4] Es de color gris azulado.[7] El planeta no tiene océanos.[8]
+
+Las ratas que habitan las cavernas no son nativas, y estaban allí antes de que los Desafiantes se estrellaran en ella.[6]
+
+Según M-Bot, los astilleros que se pueden encontrar en la atmósfera de Detritus se utilizaban anteriormente para fabricar naves estelares.[9]

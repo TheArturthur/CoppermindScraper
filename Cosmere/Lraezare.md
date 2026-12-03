@@ -1,29 +1,24 @@
-|**Lraezare**|
+---
+url: "https://es.coppermind.net/wiki/Lraezare"
+---
+|**Lraezare **||
 |-|-|
-|**Nation**|[[Lossand\|Lossand]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Lossand]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Lraezare** is a city in [[Lossand\|Lossand]] on the Dayside of [[Taldain\|Taldain]].
+**Lraezare** es una ciudad de [[Lossand]] en el Lado Diurno de [[Taldain]].[1]
 
-## Contents
+## Geografía
 
-1 Geography. [[#Geography]] 
-2 Economy. [[#Economy]] 
-3 History. [[#History]] 
-4 Notes. [[#Notes]] 
+La ciudad está situada en el delta del [[Río Ry'DoAli\|río Ry'DoAli]], donde entra en el [[Océano Limítrofe\|océano Limítrofe del sur]].[1] Está a unos tres días de viaje de ida y vuelta desde [[Kezare]]. Aparentemente tiene un clima relativamente árido, y presenta colinas escarpadas cerca de la orilla del agua.[2]
 
+## Economía
 
-## Geography
-The city is located on the delta of the [[Ry'DoAli River\|Ry'DoAli River]], where it enters the [[Border Ocean\|Southern Border Ocean]]. It is about a three-day round trip from [[Kezare\|Kezare]]. It appears to have a relatively arid climate, and it has steep hills near the water's edge.
+Es uno de los mayores puertos al sur de Kezare. El Círculo de Navieros, el consejo de gobierno del [[Timón]], tiene su sede en Lraezare. También es la residencia del [[Lord almirante\|lord almirante]] [[Lokkall]].[2]
 
-## Economy
-It is one of the largest ports south of Kezare. The Shipowners' Circle, the ruling council of the [[Helm\|Helm]], is located in Lraezare. It is also the residence of [[Lord Admiral\|Lord Admiral]] [[Lokkall\|Lokkall]].
+## Historia
 
-## History
-When [[Kenton\|Kenton]] was trying to gain support for the [[Taisha\|Taisha]] vote regarding the [[Diem\|Diem]], [[Vey\|Vey]] disappeared, hoping to avoid him. [[Khrissalla\|Khrissalla]] was able to learn that he was in Lraezare. [[Naimeer\|Naimeer]], the dockmaster in Kezare and Vey's nephew, tried to prevent Kenton from sailing out of Kezare, but then-Lord Admiral [[Delius\|Delius]] intervened on Kenton's behalf and joined his party for the journey.
-In Lraezare, Kenton was able to confront Vey with the knowledge of his debt to the Diem, securing his vote. Delius was also able to manipulate the Helm into replacing him as Lord Admiral, restoring his ability to own property, including a large fleet of ships. His regained mercantile power allowed him to threaten Lokkall into giving the Diem his vote. Delius, Kenton, and their team then quickly departed for Kezare.
+Cuando [[Kenton]] intentaba obtener el apoyo de los [[Taisha\|taisha]]  para la votación sobre el [[Diem]], [[Vey]] desapareció, esperando evitarle. [[Khrissalla]] pudo saber que se encontraba en Lraezare. [[Naimeer]], el jefe del puerto de Kezare y sobrino de Vey, intentó impedir que Kenton zarpara de Kezare, pero el entonces lord almirante [[Delius]] intervino en favor de Kenton y se unió a su grupo para el viaje.[2]
 
-
-
-https://coppermind.net/wiki/Lraezare
+En Lraezare, Kenton pudo enfrentarse a Vey al conocer su deuda con el Diem, asegurándose su voto. Delius también pudo manipular al Timón para que le sustituyera como lord almirante, lo que le devolvió la capacidad de poseer propiedades, incluida una gran flota de barcos. Su recuperado poder mercantil le permitió amenazar a Lokkall para que diera su voto al Diem. Delius, Kenton y su equipo partieron rápidamente hacia Kezare.[2]

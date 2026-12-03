@@ -1,19 +1,28 @@
-|**Iiaria**|
+---
+url: "https://es.coppermind.net/wiki/Iiaria"
+aliases:
+  - "De Iiaria"
+---
+|**Iiaria **||
 |-|-|
-|**Region**|[[Darkside\|Darkside]]|
-|**World**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Región **|[[Lado Oscuro]]🐱︎|
+|**Mundo **|[[Taldain]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Iiaria** is a nation in the northern end of [[Darkside\|Darkside]] on the planet [[Taldain\|Taldain]]. It is the home of [[Skathan\|Skathan]], Darkside's emperor, and serves as the seat of power of the [[Dynasty\|Dynasty]].
-Iiarians typically have dark brown skin, brown eyes, and dark hair. They have an identifiable accent when speaking the Dynastic language. [[Jon Acron\|Jon Acron]] considers Iiarians to be quite superstitious
-Few specifics are known about Iiaria, but it is presumably the base of operations for the Dynasty's significant military strength, including a powerful navy and a [[Starcarved\|Starcarved]] army. Emperor Skathan also suppresses the spread of knowledge and technology within the Dynasty and strictly controls travel between nations, using an extensive network of assassins and spies to do so. Skathan himself has several magical abilities that are not well-understood.
+**Iiaria** es una nación en el extremo norte de [[Lado Oscuro]] en el planeta [[Taldain]]. Es el hogar de [[Skathan]], el emperador del Lado Oscuro, y sirve como sede del poder de la [[Dinastía]].[1][2]
 
-## Known Iiarians
-[[Baon\|Baon]]
-[[Loaten\|Loaten]]
-[[Skathan\|Skathan]]
-## Trivia
-In the original version of *[[White Sand\|White Sand Volume 1]]*, Khriss mentioned "Irarians" when describing the people living in [[Lonzare\|Lonzare]]. This was presumably a typo, as the dialogue was changed for the omnibus edition.
+Los iiarianos suelen tener la piel morena, los ojos marrones y el pelo oscuro.[2] Tienen un acento identificable cuando hablan la lengua dinástica.[3] [[Jon Acron]] considera que los iiarianos son bastante supersticiosos.[1]
 
+Se conocen pocos detalles sobre Iiaria, pero se supone que es la base de operaciones de la importante fuerza militar de la Dinastía, que incluye una poderosa armada y un ejército de [[Tallado por las estrellas\|tallados por las estrellas]].[1][4] El emperador Skathan también reprime la difusión del conocimiento y la tecnología dentro de la Dinastía y controla estrictamente los viajes entre naciones, utilizando para ello una extensa red de asesinos y espías.[5][1][3] El propio Skathan tiene varias habilidades mágicas que no se comprenden bien.[6][2]
 
-https://coppermind.net/wiki/Iiaria
+## Iiarianos conocidos
+
+- [[Baon]]
+
+- [[Loaten]]
+
+- [[Skathan]]
+
+## Curiosidades
+
+- En la versión original de *[[Arena Blanca\|Arena Blanca Volumen 1]]*, Khriss mencionaba a los "iirarianos" al describir a los habitantes de [[Lonzare]]. Es de suponer que se trataba de un error tipográfico, ya que el diálogo se cambió para la edición ómnibus.[7]

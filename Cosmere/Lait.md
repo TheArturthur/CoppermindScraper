@@ -1,31 +1,26 @@
-|**Lait**|
+---
+url: "https://es.coppermind.net/wiki/Lait"
+---
+|**Lait **||
 |-|-|
-||
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Lait.jpeg]]||
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Laits** are areas of [[Roshar\|Roshar]] that are protected from [[Highstorm\|highstorms]] by rock cliffs or outcroppings.
+Un **lait** es una zona que está protegida de las [[Alta tormenta\|altas tormentas]] por acantilados o afloramientos rocosos en [[Roshar]].[1]
 
-## Contents
+## Características
 
-1 Characteristics. [[#Characteristics]] 
-2 Use. [[#Use]] 
-3 Trivia. [[#Trivia]] 
-4 Notes. [[#Notes]] 
+Los verdaderos laits no son susceptibles de erosión rápida y duran muchos años.[2] Aunque los laits varían mucho en tamaño, las formaciones rocosas de la cima deben tener un cierto ángulo para proporcionar un refugio eficaz.[3] La acumulación de [[Crem\|crem]] puede aumentar la eficacia de un lait.[4] También tienen un buen drenaje que evita las inundaciones de las tormentas.[5] La flora y la fauna suelen ser abundantes en ellos, debido a la protección que ofrecen.[6][3][7] Los laits están todos orientados en la misma dirección debido a la trayectoria constante de las altas tormentas; Kaladin se da cuenta de que esta fortaleza es en realidad una debilidad frente a la [[Tormenta eterna\|tormenta eterna]].[8]
 
+## Uso
 
-## Characteristics
-True laits are not susceptible to rapid erosion and last for many years. Although laits vary widely in size, the rock formations at the top must be at a certain angle to provide effective shelter. [[Crem\|Crem]] buildup may actually increase the effectiveness of a lait. Laits have good drainage that prevent flooding from storms. Flora and fauna tend to be abundant in laits, due to the protection that they provide. Laits all face in the same direction due to the consistent path of highstorms; Kaladin realizes that this strength is actually a weakness in the face of the [[Everstorm\|Everstorm]].
+Muchos asentamientos se construyen al amparo de enormes laits, entre ellos [[Kharbranth]] y [[Aguanatal]].[6][1] Los laits son lugares atractivos para vivir, y a veces atraen a residentes adinerados.[9] Se han utilizado como refugio natural durante muchos milenios; la ciudad donde vivieron [[Heb]] y su familia durante las [[Épocas Heráldicas]] estaba situada en un lait.[10]
 
-## Use
-Many settlements are built in the protection of massive laits, including [[Kharbranth\|Kharbranth]] and [[Bornwater\|Bornwater]]. Laits are desirable places to live, and sometimes attract wealthy residents. Laits have been used as natural shelter for many millenia; the town where [[Heb\|Heb]] and his family lived during the [[Heraldic Epochs\|Heraldic Epochs]] was situated in a lait.
-Legend holds that Kharbranth's bells were first erected to alert people to the arrival of a highstorm because the city's lait provides such effective shelter. [[Szeth\|Szeth]] remarks that people from eastern Roshar engineer their houses to deflect highstorms out of habit, even within a lait.
-The *[[Fourth Bridge\|Fourth Bridge]]* took shelter in large laits during breaks in its endurance testing over the [[Steamwater Ocean\|Steamwater Ocean]].
+Según la leyenda, las campanas de Kharbranth se erigieron por primera vez para alertar a la población de la llegada de una alta tormenta, ya que el lait de la ciudad proporciona un abrigo muy eficaz.[6] [[Szeth]] comenta que la gente del este de Roshar diseña sus casas para desviar las altas tormentas por costumbre, incluso dentro de un lait.[1]
 
-## Trivia
-The term "lait" is a transliteration, rather than translation, of the Rosharan name for a place where the storms are blocked. Lait is also presumably used as a transliteration from the [[Listener\|Listener]] language, as [[Eshonai\|Eshonai]] uses the same term.
+El *[[Cuarto Puente]]* se refugiaba en grandes laits durante las pausas de sus pruebas de resistencia sobre el [[Océano de las Aguas Hirvientes\|océano de las Aguas Hirvientes]].[11]
 
+## Curiosidades
 
-
-
-https://coppermind.net/wiki/Lait
+- El término "lait" es una transliteración, más que una traducción, del nombre roshariano de un lugar donde se bloquean las tormentas.[12] Lait también se utiliza presumiblemente como transliteración de la lengua [[Oyente\|oyente]], ya que [[Eshonai]] utiliza el mismo término.[7]

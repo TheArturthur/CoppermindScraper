@@ -1,17 +1,18 @@
-|**Torkel**|
+---
+url: "https://es.coppermind.net/wiki/Torkel"
+---
+|**Torkel **||
 |-|-|
-|**Groups**|[[Guild\|The Guild]]|
-|**Ethnicity**|[[Daysider\|Daysider]]|
-|**Homeworld**|[[Taldain\|Taldain]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[White Sand\|White Sand]]*|
+|**Grupo **|[[Gremio\|El Gremio]]|
+|**Etnia **|[[Del Lado Diurno\|del Lado Diurno]]|
+|**Mundo natal **|[[Taldain]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Arena Blanca]]*|
 
-**Torkel** is a [[Dayside\|Daysider]] from [[Taldain\|Taldain]] and a former advisor to Lord Merchant [[Vey\|Vey]].
+**Torkel** es un [[Diurnense\|diurnense]] de [[Taldain]] y antiguo consejero del lord mercader [[Vey]].[1]
 
-## History
-Torkel worked as an advisor to Vey, a powerful member of the [[Taishin\|Taishin]]. Torkel and his family went missing in a boating accident about a year before the arrest of [[Sharezan\|Sharezan]] and were presumed dead. The accident had a high profile, as both [[Ais\|Ais]] and one of her [[Trackt\|trackts]] remembered Torkel's name.
-Ais and some other trackts discovered Torkel alive in a hidden closet after they apprehended [[Lokmlen\|Lokmlen]] in [[Kezare\|Kezare]]. The corpses of his family members were also found in the closet, and Torkel was suicidal and in very poor health. He told Ais that he and his family were imprisoned by Sharezan after he tried to back out of a secret deal, likely related to his access to Vey.
+## Historia
 
+Torkel trabajaba como asesor de Vey, un poderoso miembro del [[Taishin]]. Torkel y su familia desaparecieron en un accidente de barco aproximadamente un año antes de la detención de [[Sharezan]] y se les dio por muertos. El accidente tuvo una gran repercusión, ya que tanto [[Ais]] como uno de sus [[Trackt\|trackts]] recordaban el nombre de Torkel.[1]
 
-
-https://coppermind.net/wiki/Torkel
+Ais y otros trackts descubrieron a Torkel vivo en un armario oculto tras apresar a [[Lokmlen]] en [[Kezare]]. En el armario también se encontraron los cadáveres de los miembros de su familia, y Torkel tenía tendencias suicidas y una salud muy precaria. Le dijo a Ais que él y su familia fueron encarcelados por Sharezan después de que éste intentara echarse atrás en un trato secreto, probablemente relacionado con su acceso a Vey.[1]

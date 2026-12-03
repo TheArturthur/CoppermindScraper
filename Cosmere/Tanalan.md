@@ -1,46 +1,37 @@
-|**Tanalan**|
+---
+url: "https://es.coppermind.net/wiki/Tanalan"
+---
+|**Tanalan **||
 |-|-|
-||
-|**Parents**|[[Tanalan's father\|Father]], [[Tanalan's mother\|Mother]]|
-|**Born**|1135|
-|**Died**|1163|
-|**Residence**|[[Rathalas\|Rathalas]]|
-|**Nationality**|[[Alethi\|Alethi]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|![[attachments/200px-Act_of_Mercy_by_Xabi_Gaztelua.jpg]]||
+|**Padres **|[[Padre de Tanalan\|Padre]], [[Madre de Tanalan\|Madre]]|
+|**Nacido en **|1135[1]|
+|**Fallecido **|1163[2]|
+|**Residencia **|[[Rathalas]]|
+|**Nacionalidad **|[[De Alezkar\|de Alezkar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-For the previous lord of [[Rathalas\|Rathalas]], see [[Tanalan's father\|Tanalan's father]].
-**Tanalan** was the lord of [[Rathalas\|Rathalas]] (also known as the Rift). He had violet eyes and a nasally accent that is typical for the region. Tanalan held an intense hatred for Dalinar due to the death of his father.
+**Tanalan** era el señor de [[Rathalas]] (también conocida como la Grieta). Tenía los ojos violeta y un acento nasal típico de la región.[3] Tanalan sentía un odio intenso hacia Dalinar debido a la muerte de su padre.[3]
 
-## Contents
+## Historia
 
-1 History. [[#History]] 
+### Infancia
 
-1. [[#Childhood]] 
-1. [[#Return of the Heir and Rathalas Rebellion]] 
-1. [[#Battle at the Rift .281163.29]] 
+>“*Papá decía... que luchamos contra monstruos. Y que si tenemos fe, ganaremos... *”
+>\- Tanalan de niño[1]
 
+A la edad de siete años, Tanalan fue testigo de la muerte de su [[Padre de Tanalan\|padre]] a manos de [[Dalinar]] Kholin.[1] A la llegada de los ejércitos de [[Gavilar]] Kholin y [[Torol Sadeas]], Tanalan y su [[Madre de Tanalan\|madre]] fueron enviados a esconderse en una habitación secreta, situada dentro de la roca y oculta tras una puerta cubierta de [[Crem\|crem]].[1] Después de que el padre de Tanalan resultase gravemente herido durante la batalla contra Dalinar, sus guardias intentaron esconderlo en la misma cámara oculta; sin embargo, fueron perseguidos por el Espina Negra. Cuando Dalinar llegó, encontró al padre de Tanalan muerto y a Tanalan intentando defender a sus padres usando la [[Hoja esquirlada\|hoja esquirlada]] [[Juramentada (hoja esquirlada)\|Juramentada]].[1] A pesar de las órdenes de matar a Tanalan, Dalinar permitió que él y su madre escapasen.[4]
 
-2 Notes. [[#Notes]] 
+### El retorno del heredero y la rebelión de Rathalas
 
+Nueve años después, Tanalan regresó a [[Rathalas]] para ocupar su lugar como señor de la ciudad y exigió la devolución de la [[Hoja esquirlada\|hoja esquirlada]] de su padre.[4] Su regreso sumió a la región en el caos, aunque la rebelión abierta no se produjo hasta al menos un año después.[5]  Gavilar no respondió con la fuerza, sino con diplomacia, esperando cortar de raíz el asunto con la política.[4] Durante ese tiempo, Tanalan ganó apoyo y empezó a trabajar en secreto con al menos uno de los otros [[Alto príncipe\|altos príncipes]].[5]
 
-## History
-### Childhood
->“*You can't have my daddy. Daddy said... we fight monsters. And with faith, we will win...*”
-\-Child Tanalan[1]
+### Batalla de la Grieta (1163)
 
+Tras fracasar en su intento de asegurar Rathalas por medios políticos, Gavilar ordenó a Dalinar y Sadeas que regresasen a la Grieta y se enfrentasen directamente a Tanalan para sofocar la rebelión.[6] El ejército Kholin llegó antes que el de Sadeas y, poco antes de la llegada de Dalinar al campo de batalla, un convoy armado abandonó la ciudad en dirección sureste. Se cree que el convoy pertenecía a un gran príncipe que se había vuelto traidor; fue vigilado, pero no perseguido de inmediato.[3]
 
-At the age of seven Tanalan witnessed his [[Tanalan's father\|father]] die at the hands of [[Dalinar\|Dalinar]] Kholin. At the arrival of [[Gavilar\|Gavilar]] Kholin's and [[Torol Sadeas\|Torol Sadeas']] armies, Tanalan and his [[Tanalan's mother\|mother]] were sent to hide within a secret room, set within the rock and hidden behind a [[Crem\|crem]]-covered door. After Tanalan's father was gravely injured during battle with Dalinar, his guards attempted to hide him within the same hidden chamber; however, they were pursued by the Blackthorn. When Dalinar arrived, he found Tanalan's father dead and Tanalan attempting to defend his parents using the [[Shardblade\|Shardblade]] [[Oathbringer (Shardblade)\|Oathbringer]]. Despite orders to kill Tanalan, Dalinar allowed him and his mother to escape.
+Dalinar, ante la petición de clemencia de su esposa, se reunió con Tanalan en el campo de batalla, ofreciéndole una última oportunidad de someterse al rey y salvar su ciudad de la destrucción. Tanalan aparentemente aceptó la oferta de Dalinar, eligiendo fingir que estaba colaborando con Dalinar y el rey desde el principio para descubrir la traición entre los grandes príncipes. Señaló a Sadeas como el traidor.[3] Sin embargo, cuando Dalinar persiguió a la caravana en fuga, descubrió que había sido traicionado no por Sadeas, sino por Tanalan, que esperaba alejar a Dalinar de la ciudad y asesinarlo. Consumido por la rabia y [[La Emoción\|la Emoción]], Dalinar regresó al campamento para encontrar al recién llegado Sadeas preparándose para bloquear la ciudad.[7]
 
-### Return of the Heir and Rathalas Rebellion
-Nine years later, Tanalan returned to [[Rathalas\|Rathalas]] to take his place as city lord and demanded the return of his father's [[Shardblade\|Shardblade]]. His return threw the region into chaos, though open rebellion did not occur for at least another year.  Gavilar responded not with force but with diplomacy, hoping to nip the issue in the bud with politics. During that time, Tanalan gained support and began working in secret with at least one of the other [[Highprince\|highprinces]].
-
-### Battle at the Rift (1163)
-After failing to secure Rathalas through political means, Gavilar ordered Dalinar and Sadeas to return to the Rift and confront Tanalan directly to quell the rebellion. The Kholin army arrived before that of Sadeas, and shortly before Dalinar's arrival on the battlefield, an armed convoy left the city heading southeast. Presumed to be from a highprince turned traitor, the convoy was tailed but not initially pursued.
-Dalinar, at his wife's request for mercy, met Tanalan on the battlefield, offering him a final chance to submit to the King and save his city from destruction. Tanalan seemingly accepted Dalinar's offer, choosing to pretend he was working with Dalinar and the King from the beginning in order to root out betrayal among the highprinces. He named Sadeas as the traitor. However, when Dalinar pursued the escaping caravan, he found he had been betrayed not by Sadeas, but by Tanalan, who had hoped to draw Dalinar away from the city and assassinate him. Consumed by rage and the [[Thrill\|Thrill]], Dalinar returned to the camp to find the newly arrived Sadeas preparing to blockade the city.
-Tanalan sent an envoy to negotiate with the armies after [[Evi\|Evi]] Kholin stole into the city to attempt to convince him to surrender. The messengers were killed before they arrived at the camp, and Dalinar ordered the gates breached and the city burned to the ground. Tanalan was pulled from the burning city by Dalinar's men as he attempted to reach his trapped family, who shortly afterwards were killed when the palace collapsed. Tanalan died by asphyxiation after telling Dalinar that Evi had been imprisoned in the hidden room that had housed him and his mother all those years ago; Dalinar thus realized that she was dead by his own hand.
-
-
-
-https://coppermind.net/wiki/Tanalan
+Tanalan envió a un enviado a negociar con los ejércitos después de que [[Evi]] Kholin entrase en la ciudad para intentar convencerlo de que se rindiese. Los mensajeros fueron asesinados antes de llegar al campamento, y Dalinar ordenó abrir una brecha en las puertas y quemar la ciudad hasta los cimientos. Tanalan fue sacado de la ciudad en llamas por los hombres de Dalinar mientras intentaba alcanzar a su familia atrapada, que poco después murió al derrumbarse el palacio. Tanalan murió ahogado tras contarle a Dalinar que Evi había sido encarcelada en la habitación oculta que les había albergado a él y a su madre todos aquellos años; Dalinar se dio cuenta así de que había muerto por su propia mano.[2]

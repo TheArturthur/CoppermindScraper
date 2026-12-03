@@ -1,42 +1,36 @@
-|**Da**|
+---
+url: "https://es.coppermind.net/wiki/Da"
+---
+|**Da **||
 |-|-|
-|**Family**|
-|**Spouse**|[[Ana\|Ana]]|
-|**Descendants**|[[Moash\|Moash]] (grandson)|
-|**Born**|c. 1091|
-|**Died**|c. 1166|
-|**Profession**|Silversmith|
-|**Residence**|[[Kholinar\|Kholinar]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Familia **||
+|**Cónyuge **|[[Ana]]|
+|**Descendientes **|[[Moash]] (nieto)|
+|**Nacido en **|c. 1091[1]|
+|**Fallecido **|c. 1166[1]|
+|**Oficio **|Platero|
+|**Residencia **|[[Kholinar]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“*You should know about ... why I am the way I am. My grandparents were the only family I ever knew. Parents died when I was a child. Ana and Da, they raised me. The king ... he killed them.*”
-\-Moash, to Kaladin[1]
+>“*Deberías saber... por qué soy como soy. Mis abuelos fueron la única familia que conocí. Mis padres murieron cuando era niño. Ana y Da me criaron. El rey... los mató. *”
+>\- Moash a Kaladin[1]
 
+**Da** es un [[Plata\|platero]] de [[Kholinar]] en [[Roshar]]. Es el abuelo de [[Moash]].[1]
 
-**Da** is a [[Silver\|silversmith]] from [[Kholinar\|Kholinar]] on [[Roshar\|Roshar]]. He is [[Moash\|Moash's]] grandfather.
+## Atributos y habilidades
 
-## Contents
+![[attachments/300px-Ana_Da_and_Moash_by_Starling_Illu.jpg|Da y Ana con Moash de bebé]] 
+Da y su esposa [[Ana]] eran del segundo [[Nahn\|nahn]], un rango alto en el sistema de castas de los [[Ojos oscuros\|ojos oscuros]]. Tenían su propia tienda de plata en Kholinar,[2][3] y eran considerados importantes entre los ojos oscuros.[1] No está claro si Da era su nombre de pila o un apodo utilizado por Moash.
 
-1 Attributes and Abilities. [[#Attributes and Abilities]] 
-2 History. [[#History]] 
-3 Legacy. [[#Legacy]] 
-4 Notes. [[#Notes]] 
+## Historia
 
+Poco después del nacimiento del nieto de Ana y Da, sus padres murieron. Ana y Da lo acogieron y lo criaron; Da le dio el nombre de Moash.[1][4] El nombre de "Moash" tiene su origen en los [[Cantor\|cantores]] antiguos, pero no se sabe si Da era consciente de este hecho.[4] Moash se convirtió en un joven grande y confiado. Llegó a sentirse fuera de lugar en Kholinar y no le interesaba aprender el oficio de platero; su pasión por los viajes lo llevó a dejar la ciudad para trabajar en caravanas.[1][5] Ana y Da animaron a Moash a buscar su propio camino.[5]
 
-## Attributes and Abilities
-  Da and Ana with baby Moash
-Da and his wife [[Ana\|Ana]] were of the second [[Nahn\|nahn]], a high ranking in the caste systems of [[Darkeyes\|darkeyes]]. They ran their own silversmith shop in Kholinar, and were considered important among darkeyes. It is unclear if Da was his given name or a nickname used by Moash.
+Alrededor del 1166, mientras Moash estaba fuera, un arrogante [[Ojos claros\|ojos claros]] llamado [[Toralin Roshone]] se sintió frustrado porque la platería de Ana y Da competía con una de sus propias tiendas. Roshone tenía relación con el heredero al trono, el principe [[Elhokar Kholin]] y solicitó su "favor".[2] Con [[Gavilar]] y [[Dalinar]] fuera, en las [[Llanuras Quebradas]], Elhokar accedió tontamente a la petición de su amigo e hizo encarcelar a la pareja por cargos falsos. Sin embargo, Elhokar no se dio cuenta de que los ojos oscuros de alto rango eran ciudadanos de pleno derecho con derecho a juicio. Sabía que si el caso llegaba a los magistrados, su acto corrupto quedaría al descubierto, por lo que los dejó en el calabozo e ignoró intencionalmente su papeleo. Ana y Da, que en ese momento tenían alrededor de setenta y cinco años, murieron en los calabozos del palacio aún en espera de juicio. Moash no se enteró de sus muertes hasta que regresó de su caravana meses después.[1]
 
-## History
-Shortly after Ana and Da's grandson was born, both of his parents died. Ana and Da took him in and raised him; Da gave him the name Moash. The name "Moash" originated with ancient [[Singer\|singers]], although it is unclear if Da was aware of the name's history. Moash grew into a large, confident youth. He came to feel out of place in Kholinar and he did not care to learn the silversmithing trade; his wanderlust led him to leave the city to work in caravans. Ana and Da encouraged Moash to find his own way.
-Around 1166, while Moash was away, an imperious [[Lighteyes\|lighteyes]] named [[Toralin Roshone\|Toralin Roshone]] became frustrated that Ana and Da's silversmith shop provided competition to one of his own shops. Roshone had connections to then-crown prince [[Elhokar Kholin\|Elhokar Kholin]] and appealed to him for a "favor". With [[Gavilar\|Gavilar]] and [[Dalinar\|Dalinar]] away at the [[Shattered Plains\|Shattered Plains]], Elhokar foolishly acquiesced to his friends's request and had the couple jailed on trumped-up charges. However, Elhokar did not realize that high-ranking darkeyes were full citizens with a right to trial. He knew that if the case moved forward to the magistrates, his corrupt act would be exposed, so he left them in the dungeon and intentionally ignored their paperwork. Ana and Da, who were around seventy-five years old at the time, died in the palace dungeons still awaiting trial. Moash did not learn of their deaths until he returned from his caravan months later.
+## Legado
 
-## Legacy
-When Dalinar returned from the Plains, he learned that Ana and Da had died because of Elhokar and Roshone's actions in what became a scandal known as the "Roshone affair". Dalinar argued for a relatively severe punishment, but Elhokar appealed to Gavilar for mercy, and Roshone was instead exiled from Kholinar to become the citylord of [[Hearthstone\|Hearthstone]]. Although Roshone was sent away so he "couldn't do any more harm", he antagonized the citizens of his new town, including [[Kaladin\|Kaladin's]] family. Kaladin was outraged when he learned of the circumstances of Roshone's exile.
-Moash considered Ana and Da to be his only family, and believed their kindness got them killed. The pain of losing them shaped his personality and changed the trajectory of his life. Rumors about the Roshone affair spread, and Moash directly blamed Elhokar for his grandparents' deaths. His hatred of Elhokar caused him to participate in an assassination attempt that was narrowly thwarted by Kaladin. He eventually took his vengeance on Elhokar, killing him during the [[Siege of Kholinar\|Siege of Kholinar]]. Moash also knew of Roshone's involvement in imprisoning his grandparents, and later killed him as well. Although Kaladin vehemently disagreed with Moash's quest for blood, he was sympathetic about the plight of Ana and Da, and thought about them on several occasions.
+Cuando Dalinar regresó de las Llanuras, se enteró de que Ana y Da habían muerto debido a las acciones de Elhokar y Roshone en lo que se convirtió en un escándalo conocido como el "asunto Roshone". Dalinar abogó por un castigo relativamente severo, pero Elhokar pidió clemencia a Gavilar, y Roshone fue exiliado de Kholinar para convertirse en el señor de la ciudad de [[Piedralar]]. Aunque Roshone fue despedido para que "no pudiera hacer más daño", se enfrentó a los ciudadanos de su nueva ciudad, incluida la familia de [[Kaladin]]. Kaladin se indignó cuando se enteró de las circunstancias del exilio de Roshone.[2]
 
-
-
-https://coppermind.net/wiki/Da
+Moash consideraba que Ana y Da eran su única familia y creía que su amabilidad hizo que los mataran. El dolor de perderlos moldeó su personalidad y cambió la trayectoria de su vida.[1][5] Se difundieron rumores sobre el asunto Roshone y Moash culpó directamente a Elhokar por la muerte de sus abuelos.[6] Su odio hacia Elhokar le llevó a participar en un intento de asesinato que fue frustrado por poco por Kaladin.[6][7] Finalmente se vengó de Elhokar, matándolo durante el [[Asedio a Kholinar]].[7] Moash también sabía de la participación de Roshone en el encarcelamiento de sus abuelos,[6] y matándolo también más tarde.[8] Aunque Kaladin no estaba de acuerdo vehementemente con la búsqueda de sangre de Moash, simpatizaba con la difícil situación de Ana y Da, y pensó en ellos en varias ocasiones.[2]

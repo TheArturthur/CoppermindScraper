@@ -1,15 +1,16 @@
-|**Fia**|
+---
+url: "https://es.coppermind.net/wiki/Fia"
+---
+|**Fia **||
 |-|-|
-|**Died**|? 1174|
-|**Groups**|[[Diagram (group)\|Diagram]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Fallecido **|? 1174[1]|
+|**Grupo **|[[Diagrama (grupo)\|Diagrama]]🐱︎|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Fia** is a member of the [[Diagram (group)\|Diagram]] on [[Roshar\|Roshar]] during the [[Era of Solitude\|Era of Solitude]].
-Fia accompanied [[Febrth\|Febrth]], [[Moash\|Moash]], and [[Graves\|Graves]] on their trip across the [[Frostlands\|Frostlands]] to [[Kharbranth\|Kharbranth]]. She was killed on the evening when the [[Fused\|Fused]] ambushed their party.
-Fia is not a very good cook.
+**Fia** es una miembro del [[Diagrama (grupo)\|Diagrama]] en [[Roshar]] durante la [[Era de la Soledad]].[1]
 
+Fia acompañó a [[Febrth]], [[Moash]], y [[Graves]] en su viaje a través de las [[Tierras Heladas]] a [[Kharbranth]].[1] Fue asesinada en la tarde cuando los [[Fusionado\|Fusionados]] emboscaron su grupo.
 
-
-https://coppermind.net/wiki/Fia
+Fia no es muy buena cocinera.[1]

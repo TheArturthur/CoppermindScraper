@@ -1,20 +1,22 @@
-|**Tabaar**|
+---
+url: "https://es.coppermind.net/wiki/Tabaar"
+---
+|**Tabaar **||
 |-|-|
-|**Species**|[[Kandra\|Kandra]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Lost Metal\|The Lost Metal]]*|
+|**Especie **|[[Kandra]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Tabaar** is a [[Kandra\|kandra]] from Scadrial and an ally of [[Nicki Savage\|Nicki Savage]]. He is close to another Kandra, [[KeSun\|KeSun]] and the three of them have shared many adventures together.
+**Tabaar** es un [[Kandra\|kandra]] de Scadrial y aliado de [[Nicki Savage]]. Es muy amigo de otro kandra, [[KeSun]], y los tres han vivido muchas aventuras juntos.[1]
 
-## Attributes and Abilities
-As all Kandra, Tabaar is able to shape his flesh at will, allowing him to impersonate a wide variety of people. He also seem to have experience with (aluminum) [[True Body\|True Bodies]]. He is also said to be able to ‘merge’ with other Kandra, such as KeSun. This process takes about ten minutes, and it’s said to be somewhat nasty, with both Tabaar and KeSun preferring to do it unseen. Unlike his companion and friend KeSun, Tabaar doesn’t have any experience impersonating birds, and he needs KeSun to help him change his form to become a great [[Ornisaur\|Ornisaur]]. He is very good at impersonating people however.
+## Atributos y habilidades
 
-## History
-At some point during the third century PC, Tabaar encountered a woman named [[Nicelle Sauvage\|Nicelle Sauvage]]. They took to travelling together, and, by 348 PC, they were longtime companions. At some point during their travels, Tabaar impersonated an actor playing [[Human\|Human]] in [[A Hero for All Ages\|A Hero for All Ages]]. They also visited the [[Ornisaur Quarry\|Ornisaur Quarry]] together, where the Kandra found an aluminum skeleton of an [[Ornisaur\|Ornisaur]]. Afterwards, Nicki took them to find the [[Compass of Spirits\|Compass of Spirits]].
-After finding and retrieving it, one of Nicelle's rivals, [[Vila Mecant\|Vila Mecant]], stole the compass. She didn’t manage to take the key with her however, and Nicelle moved to hand the key to the device to Nazh so that he could keep it away from Vila while Nicelle persuaded her two companions to merge together into an Ornisaur, using the bones that they had found. With this done, they gave chase to Vila and Nicelle fought her off, managing to retrieve the compass in the process. After Nicelle fell off the great bird, Tabaar and KeSun managed to save her, and put her down on the ground safely.
-Afterwards, she spoke to Nazh who held her and then moved in for a kiss before stealing the compass from Nicelle. He apologized before disappearing to the ghostly dimension. Realizing the betrayal, Nicelle was hurt and panicked, realizing that there was no way for them to locate Nazh, concluding their quest was lost. KeSun and Tabaar, however, stopped Nicelle and told her that there was another way to enter the ghostly dimension that they had never told her about.
+Como todos los kandra, Tabaar es capaz de moldear su carne a voluntad, lo que le permite hacerse pasar por una gran variedad de personas. También parece tener experiencia con [[Cuerpo Verdadero\|Cuerpos Verdaderos]] (de aluminio). También se dice que puede «fusionarse» con otros kandra, como KeSun. Este proceso dura unos diez minutos, y se dice que es algo desagradable, y que tanto Tabaar como KeSun prefieren hacerlo sin ser vistos. A diferencia de su compañero y amigo KeSun, Tabaar no tiene ninguna experiencia haciéndose pasar por pájaros, y necesita que KeSun le ayude a cambiar de forma para convertirse en un gran [[Ornisaurio\|ornisaurio]]. Sin embargo, se le da muy bien hacerse pasar por la gente.[1]
 
+## Historia
 
+En algún momento del siglo III PC, Tabaar conoció a una mujer llamada [[Nicelle Sauvage]]. Empezaron a viajar juntos y, en 348 PC, ya eran compañeros desde hacía mucho. En algún momento de sus viajes, Tabaar se hizo pasar por un actor que interpretaba a [[Humano]] en *[[Un héroe para todas las eras]]*. También visitaron juntos la [[Cantera de los ornisaurios\|cantera de los ornisaurios]], donde los kandra encontraron un esqueleto de aluminio de un [[Ornisaurio\|ornisaurio]]. Después, Nicki les llevó a encontrar la [[Brújula de los Espíritus]].[1]
 
-https://coppermind.net/wiki/Tabaar
+Tras encontrarla y recuperarla, una de las rivales de Nicelle, [[Vila Mecant]], robó la brújula. Sin embargo, no consiguió llevarse la llave, por lo que Nicelle pasó a entregar la llave del aparato a Nazh para que la mantuviera alejada de Vila mientras ella convencía a sus dos compañeros para que se fusionaran en un ornisaurio, utilizando los huesos que habían encontrado. Una vez hecho esto, persiguieron a Vila y Nicelle luchó contra ella, consiguiendo recuperar la brújula en el proceso. Después de que Nicelle se cayera del gran pájaro, Tabaar y KeSun consiguieron salvarla y ponerla a salvo en el suelo.[1]
+
+Después, habló con Nazh, que la abrazó y se acercó para besarla antes de robarle la brújula. Se disculpó antes de desaparecer a la dimensión fantasmal. Al darse cuenta de la traición, Nicelle se sintió herida y presa del pánico, dándose cuenta de que no había forma de que localizaran a Nazh, concluyendo que su búsqueda estaba perdida. KeSun y Tabaar, sin embargo, detuvieron a Nicelle y le dijeron que había otra forma de entrar en la dimensión fantasmal de la que nunca le habían hablado.[1]

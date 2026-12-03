@@ -1,14 +1,16 @@
-|**Ulric Stromfin**|
+---
+url: "https://es.coppermind.net/wiki/Ulric_Stromfin"
+aliases:
+  - "Ulric"
+---
+|**Ulric Stromfin **||
 |-|-|
-|**Died**|Killed by [[Ealstan\|Ealstan]]|
-|**Aliases**|Ulric Lordslayer, Ulric the Butcher|
-|**Homeworld**|[[Earth (Frugal Wizard)\|Earth (Frugal Wizard)]]|
-|**Introduced In**|*[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*|
+|**Fallecido **|Asesinado por [[Ealstan]][1]|
+|**Apodos **|Ulric Mataseñores,[2] Ulric el carnicero[3]|
+|**Mundo natal **|[[Tierra (Mago frugal)]]|
+|**Presentado en **|*[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*|
 
-> [!info] This page or section needs to be updated with new information for *[[The Frugal Wizard's Handbook for Surviving Medieval England\|The Frugal Wizard's Handbook for Surviving Medieval England]]*!Be aware that in its current state, it may not include all additional content yet.
+> [!info] Parece que esta página necesita actualizarse con nueva información de *[[La guía del mago frugal para sobrevivir en la Inglaterra del medievo]]*!
+¡Ten cuidado! Es posible que, en su estado, no contenga toda la información adicional todavía.
 
-**Ulric Stromfin** is the head of the Seattle branch of the [[Fabian Augments\|Fabian Augments]] cartel.
-
-
-
-https://coppermind.net/wiki/Ulric_Stromfin
+**Ulric Stromfin** es el actual líder de la división de Seattle del [[Cártel Fabian]] de mejoras.[4]

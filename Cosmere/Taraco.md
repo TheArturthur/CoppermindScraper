@@ -1,14 +1,14 @@
-|**Taraco**|
+---
+url: "https://es.coppermind.net/wiki/Taraco"
+---
+|**Taraco **||
 |-|-|
-|**Profession**|Bandit|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Alloy of Law\|The Alloy of Law]]*|
+|**Oficio **|Bandit|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
 
-**Taraco** was a bandit in the [[Roughs\|Roughs]], considered to be one of the greatest bandits of the age.
-[[Waxillium Ladrian\|Waxillium Ladrian]] captured Taraco because he had robbed a cobbler a few days earlier, and Wax hoped to get a new pair of boots out of it. It was commonly thought that Wax went after Taraco because Taraco had shot a lawkeeper in [[Faradana\|Faradana]] the week before. In truth, Wax did not hear of the lawkeeper's death until he had brought Taraco in to face justice.
-Wax tells the truth behind his capture of Taraco to convince [[Marasi Colms\|Marasi Colms]] that his heroics look different from his perspective.
+**Taraco** era un bandido en [[Los Áridos\|los Áridos]], considerado uno de los más grandes bandidos de la época.[1]
 
+[[Waxillium Ladrian]] capturó a Taraco porque había robado una zapatería unos días antes, y Wax esperaba conseguir un nuevo par de botas allí.[1] Comúnmente se pensaba que Wax fue tras Taraco porque Taraco había disparado a un guardián en [[Faradana]] la semana anterior. En verdad, Wax no se enteró de la muerte del guardián de la ley hasta que trajo a Taraco ante la justicia.
 
-
-https://coppermind.net/wiki/Taraco
+Wax dice la verdad sobre como capturó a Taraco para convencer a [[Marasi Colms]] de que su heroicidad se ve diferente desde su propia perspectiva.[1]

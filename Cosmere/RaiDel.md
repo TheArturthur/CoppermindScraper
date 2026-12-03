@@ -1,11 +1,11 @@
-|**RaiDel**|
+---
+url: "https://es.coppermind.net/wiki/RaiDel"
+---
+|**RaiDel **||
 |-|-|
-|**World of Origin**|[[Sel\|Sel]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Mundo de origen **|[[Sel]]|
+|**Universo **|[[Cosmere]]|
 
-**RaiDel** is a pepper grown in [[JinDo\|JinDo]] on [[Sel\|Sel]]. It is a key ingredient of [[RaiDomo Mai\|RaiDomo Mai]].
-In the year prior to the [[Invasion of Arelon\|Invasion of Arelon]], RaiDel peppers had a poor season.
+**RaiDel** es un pimiento que se cultiva en [[JinDo]] en [[Sel]].[1] Es un ingrediente clave del [[RaiDomo Mai]].
 
-
-
-https://coppermind.net/wiki/RaiDel
+El año anterior a la [[Invasión de Arelon\|invasión de Arelon]], los pimientos RaiDel tuvieron una mala cosecha.

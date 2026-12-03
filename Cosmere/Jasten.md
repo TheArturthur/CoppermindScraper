@@ -1,17 +1,17 @@
-|**Jasten**|
+---
+url: "https://es.coppermind.net/wiki/Jasten"
+---
+|**Jasten **||
 |-|-|
-|**Siblings**|[[Thurts\|Thurts]]|
-|**Profession**|Canal worker|
-|**Groups**|[[Luthadel Assembly\|Luthadel Assembly]]|
-|**Residence**|[[Luthadel\|Luthadel]]|
-|**Ethnicity**|[[Skaa\|Skaa]]|
-|**Homeworld**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Well of Ascension\|The Well of Ascension]]*|
+|**Hermanos **|[[Thurts]]|
+|**Oficio **|Trabajador en el canal|
+|**Grupo **|[[Asamblea de Luthadel]]🐱︎|
+|**Residencia **|[[Luthadel]]|
+|**Etnia **|[[Skaa]]|
+|**Mundo natal **|[[Scadrial]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El Pozo de la Ascensión (libro)\|El Pozo de la Ascensión]]*|
 
-**Jasten** is a skaa member of the [[Luthadel Assembly\|Luthadel Assembly]], and a canal worker.
-Both he and his brother [[Thurts\|Thurts]] vote for [[Ferson Penrod\|Ferson Penrod]] in the vote for king during the [[Siege of Luthadel\|Siege of Luthadel]]. According to [[Elend Venture\|Elend Venture]], neither of them liked the [[Church of the Survivor\|Church of the Survivor]], and so weren't swayed by Elend's devotion to the Church.
+**Jasten** es un skaa miembro de la [[Asamblea de Luthadel]], y un trabajador en el canal.[1]
 
-
-
-https://coppermind.net/wiki/Jasten
+Ambos, su hermano [[Thurts]] y él, votaron a [[Ferson Penrod]] en la elección para el cargo de rey durante el [[Asedio de Luthadel\|asedio de Luthadel]]. Según [[Elend Venture]], a ninguno de los dos les gustaba la [[Iglesia del Superviviente]], por lo que no fueron persuadidos por la devoción de Elend a dicha Iglesia.[1]

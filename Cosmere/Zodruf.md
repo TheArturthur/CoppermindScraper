@@ -1,11 +1,10 @@
-|**Zodruf**|
+---
+url: "https://es.coppermind.net/wiki/Zodruf"
+---
+|**Zodruf **||
 |-|-|
-|**Nation**|[[Azir\|Azir]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Azir]]🐱︎|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Zodruf** is a town in central [[Azir\|Azir]] on [[Roshar\|Roshar]], located on a river that flows south to [[Azimir\|Azimir]].
-
-
-
-https://coppermind.net/wiki/Zodruf
+**Zodruf** es una ciudad en el centro de [[Azir]], en [[Roshar]], situada en un río que fluye hacia el sur hasta [[Azimir]].[1]

@@ -1,14 +1,14 @@
-|**Bettam**|
+---
+url: "https://es.coppermind.net/wiki/Bettam"
+---
+|**Bettam **||
 |-|-|
-|**Profession**|[[Ardent\|Ardent]] in the Devotary of the Mind|
-|**Residence**|[[Jokasha Monastery\|Jokasha Monastery]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|[[Fervoroso]] en el Devotario de la Mente|
+|**Residencia **|[[Monasterio de Jokasha]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[Juramentada]]*|
 
-**Bettam** is an [[Ardent\|ardent]] at [[Jokasha Monastery\|Jokasha Monastery]] on [[Roshar\|Roshar]].
-He believed that the [[Everstorm\|Everstorm]] would force the ardentia to move to a new location, as the wind would knock down all the trees and leave the monastery exposed. He disputed another ardent's measurements claiming that the Everstorm's winds were not strong enough to cause that level of damage.
+**Bettam** es un [[Fervoroso\|fervoroso]] en el [[Monasterio de Jokasha]] en [[Roshar]].[1]
 
-
-
-https://coppermind.net/wiki/Bettam
+Creyó que la [[Tormenta eterna\|tormenta eterna]] forzaría al fervor a cambiarse a una nueva localización, pues el viento derribaría todos los árboles y dejaría el monasterio expuesto. Discutió las medidas de otro fervoroso que afirmaba que los vientos de la tormenta eterna no eran lo bastante fuertes como para causar ese nivel de daño.[1]

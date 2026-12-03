@@ -1,13 +1,12 @@
-|**Aqqu**|
+---
+url: "https://es.coppermind.net/wiki/Aqqu"
+---
+|**Aqqu **||
 |-|-|
-|**Profession**|Scholar|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Oathbringer\|Oathbringer]]*|
+|**Oficio **|Erudito|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-**Aqqu** is the author of seven *Logical Forms*.
-[[Jasnah Kholin\|Jasnah Kholin]] impresses a number of [[Vizier\|Viziers]] with her treatise *[[Verdict\|Verdict]]* which includes references to all seven of Aqqu's Forms, alongside references to many other well-known themes such as *Grand Orientation* and Prime [[Kasimarlix\|Kasimarlix]].
+**Aqqu** es el autor de las siete *Formas Lógicas*.
 
-
-
-https://coppermind.net/wiki/Aqqu
+[[Jasnah Kholin]] impresiona a varios [[Visir\|visires]] con su tratado *[[Veredicto]]* que incluye referencias a las siete Formas de Aqqu, junto con referencias a muchos otros temas conocidos como la *Gran Orientación* y el Supremo [[Kasimarlix]].[1]

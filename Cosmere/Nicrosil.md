@@ -1,75 +1,65 @@
-|**Nicrosil**|
+---
+url: "https://es.coppermind.net/wiki/Nicrosil"
+aliases:
+  - "Nicroestallante"
+---
+|**Nicrosil **||
 |-|-|
+|![[attachments/Nicrosil.svg]]|![[attachments/Nicrosil_(Feruchemy).svg]]|
 |||
-||
-|**[[Allomancy\|Allomancy]]**|
-|**Power**|Flare and expend another person's Allomantic metals|
-|**Type**|External, Pushing, Enhancement|
-|**Misting**|Nicroburst|
-|**[[Feruchemy\|Feruchemy]]**|
-|**Power**|Store [[Investiture\|Investiture]]|
-|**Type**|Spiritual|
-|**Ferring**|Soulbearer|
-|**[[Hemalurgy\|Hemalurgy]]**|
-|**Power**|Steal [[Investiture\|Investiture]]|
-|**Type**|Spiritual|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**[[Alomancia]] **||
+|**Poder **|Potencia el metal que queme el objetivo|
+|**Tipo **|Externo, de empuje, de mejora|
+|**Brumoso **|Nicroestallante|
+|**[[Feruquimia]] **||
+|**Poder **|Almacena [[Investidura]]|
+|**Tipo **|Espiritual|
+|**Ferrin **|Portaalmas|
+|**[[Hemalurgia]] **||
+|**Poder **|Roba [[Investidura]]|
+|**Tipo **|Espiritual|
+|**Universe **|[[Cosmere]]|
 
-**Nicrosil** is the external enhancement pushing metal. An Allomancer burning nicrosil is able to enhance the effects of another Allomancer's powers. Feruchemists can use nicrosil to store Investiture, and when used as a Hemalurgic spike, nicrosil steals Investiture. It is the paired alloy of [[Chromium\|chromium]] in the Metallic Arts. While the exact composition of Allomantic or Feruchemical nicrosil is unknown, real-world nicrosil is an alloy primarily of nickel, with some chromium and a small amount of silicon.
+El **nicrosil** es el metal externo de empuje de potenciación. Un alomante que quema nicrosil es capaz de potenciar los poderes de otro alomante. Los feruquimistas pueden utilizar el nicrosil para almacenar Investidura, y cuando se utiliza como clavo hemalurgico, el nicrosil roba esta misma. Es la aleación emparejada con el [[Cromo\|cromo]] en las Artes Metálicas. Aunque se desconoce la composición exacta del nicrosil alomántico o ferruquímico, el nicrosil del mundo real es una aleación principalmente de níquel, con algo de [[Cromo\|cromo]] y una pequeña cantidad de silicio.
 
-## Contents
+## Uso alomántico
 
-1 Allomantic Use. [[#Allomantic Use]] 
+Un [[Brumoso\|brumoso]] de nicrosil se conoce como **nicroestallante**. Un nicroestallante quemando nicrosil y tocando a otro alomante hará que las reservas de este último de los metales que está quemando en ese momento desaparezcan y dará una enorme ráfaga de poder al receptor.[1] Esto puede usarse tanto para mejorar a un alomante aliado como para entorpecer a un alomante enemigo.[2]
 
-1. [[#Allomantic Interactions]] 
-1. [[#Other Invested Arts Interactions]] 
+### Interacciones alománticas
 
+- [[Hierro]]/[[Acero]]: Al tirar o empujar con nicrosil, un alomante obtiene una explosión de poder, pero le otorga una fuerza base mucho mayor, permitiéndole tirar o empujar objetos mucho más pesados o [[Investidura\|Investidos]] de lo normal.[3][4][5][6] Estos tirones/empujones pueden llegar a ser tan fuertes que puede parecer que el alomante está siendo destrozado. Un lanzamonedas también podría lanzarse increíblemente lejos con un solo empujón.[7]
 
-2 Feruchemical Use. [[#Feruchemical Use]] 
+- [[Estaño]]: Al quemar estaño, un ojo de estaño corre el riesgo de recibir una descarga por la sobrecarga sensorial y quedarse temporalmente entumecido, ciego y sordo.[8]
 
-2. [[#Compounding]] 
+- [[Peltre]]: Mientras quema peltre, un violento puede resistir o infligir un daño muy superior al normal.[9] Un violento también puede resistir brevemente los efectos de las drogas, pero esto no elimina los efectos de las drogas a largo plazo.[10]
 
+- [[Cinc]]/[[Latón]]: Tirar o empujar de las emociones mientras se quema nicrosil hace que los objetivos sientan un intenso encendido o aplacamiento de sus emociones.[11] Aquellos aplacados sienten un aplanamiento de las emociones, haciéndolos sentir vacíos y desprovistos de toda emoción.[12][13] Aquellos que se encienden sienten un intenso ardor de emociones, haciéndolos más propensos a actuar. El nicrosil también permite a un alomante encender/aplacar las emociones de un ahumador a través de una [[Cobre\|mente de cobre]] momentáneamente.[13] Cuando se combina con la alomancia emocional, el nicrosil también permite a los alomantes «entrar» y obtener el control de constructos [[Hemalurgia\|hemalúrgicos]] como [[Kandra\|kandra]] y [[Koloss\|koloss]], incluso si normalmente no tienen suficiente poder en bruto para hacerlo.[14][15]
 
-3 Hemalurgic Use. [[#Hemalurgic Use]] 
+- [[Bronce]]: Mientras quema bronce, un buscador siente pulsos alománticos mucho más fuertes y agudos de lo normal.[16] Con nicrosil, los buscadores también pueden sentir impulsos alománticos a través de una nube de cobre momentáneamente, aunque no tan efectivos como ser capaces de atravesar la nube de cobre naturalmente.[17] Esta combinación también permite que la alomancia emocional funcione en ahumadores.[18]
 
-3. [[#Hemalurgic Constructs]] 
+- [[Cadmio]]/[[Bendaleo]]: Mientras crea una burbuja de tiempo con nicrosil, un alomante puede condensar o expandir el tiempo que la burbuja está afectando. Para el bendaleo, esto hace que el tiempo dentro de la burbuja se comprima, y desde dentro, el tiempo fuera de la burbuja se ralentiza hasta detenerse por completo.[19][20] Para el cadmio, es probable que sea el efecto contrario, expandiendo el tiempo fuera de la burbuja y siendo capaz de saltar el tiempo a un ritmo mucho más rápido. El efecto del cadmio específicamente es importante para los viajes espaciales más rápidos que la velocidad de la luz.[21]
 
+- [[Atium]]: Mientras quema atium, un alomante es capaz de ver más allá en el futuro, permitiéndole asomarse al [[Reino Espiritual]].[22][23][24]
 
-4 Trivia. [[#Trivia]] 
-5 Notes. [[#Notes]] 
+### Otras Interacciones con Artes Investidas
 
+Quemar nicrosil podría usarse potencialmente para obtener una ráfaga de poder de otras formas de Investidura, como [[Potenciación\|potenciación]] o [[Feruquimia\|feruquimia]].[25][26]
 
-## Allomantic Use
-A nicrosil [[Misting\|Misting]] is known as a **Nicroburst**. A Nicroburst burning nicrosil and touching another Allomancer will cause the latter's reserves of the metals that are currently burning to disappear and give a huge burst of power to the recipient. This could be used either to enhance an ally Allomancer or to hinder an enemy Allomancer.
+## Uso feruquímico
 
-### Allomantic Interactions
-[[Iron\|Iron]]/[[Steel\|Steel]]: While Pulling or Pushing with nicrosil, an Allomancer gains an explosion of power, but grants them a far greater base strength, allowing them to Pull or Push on objects far heavier or [[Investiture\|Invested]] than normal. These Pulls/Pushes could become so strong it can feel like the Allomancer is being torn apart. A Coinshot could also launch incredibly far with a single Push.
-[[Tin\|Tin]]: While burning tin, a Tineye risks being shocked by the sensory overload and becoming temporarily numb, blind, and deaf.
-[[Pewter\|Pewter]]: While burning pewter, a Thug can withstand or deal damage far greater than normal. A Thug could also briefly resist the effects of drugs, but this does not remove the effects of the drugs long term.
-[[Zinc\|Zinc]]/[[Brass\|Brass]]: Pulling or Pushing on emotions while burning nicrosil causes the targets to feel an intense Rioting or Soothing of their emotions. Those Soothed feel a flattening of emotions, making them feel empty and devoid of all feelings. Those Rioted feel an intense flare of emotions, making them to be more likely to act. Nicrosil also allows an Allomancer to Riot/Soothe the emotions of a Smoker through a [[Copper\|coppercloud]] momentarily. When combined with emotional Allomancy, nicrosil also allows Allomancers to "break into" and gain control of [[Hemalurgy\|Hemalurgic]] constructs such as [[Kandra\|kandra]] and [[Koloss\|koloss]], even if they would not normally have enough raw power to do so.
-[[Bronze\|Bronze]]: While burning bronze, a Seeker feels Allomantic pulses much louder and more acutely than normal. With nicrosil, Seekers can also feel Allomantic pulses through a coppercloud momentarily, although not as effective as being able to pierce the coppercloud naturally. This combination also allows emotional Allomancy to work on smokers.
-[[Cadmium\|Cadmium]]/[[Bendalloy\|Bendalloy]]: While creating a time bubble with nicrosil, an Allomancer can condense or expand the time that the bubble is affecting. For bendalloy, this makes the time inside the bubble compressed, and from inside, time outside the bubble slows to a complete halt. For cadmium, it is likely the opposite effect, expanding the time outside the bubble and being able to skip time at a much faster pace. Cadmium's effect specifically is important for FTL space travel.
-[[Atium\|Atium]]: While burning atium, an Allomancer is able to see farther into the future, by allowing them to peer into the [[Spiritual Realm\|Spiritual Realm]].
-### Other Invested Arts Interactions
-Burning nicrosil could potentially be used to gain a burst of power from other forms of Investiture, such as [[Surgebinding\|Surgebinding]] or [[Feruchemy\|Feruchemy]].
+Un [[Ferrin\|ferrin]] de nicrosil se conoce como **portaalmas**. El nicrosil se utiliza para almacenar [[Investidura\|investidura]]. Esta habilidad no es entendida (incluso por aquellos que la utilizan).[1] Un portaalmas que almacena investidura almacena su capacidad de utilizar la suya propia. Por lo tanto, un portaalmas podría almacenar su capacidad de usar la feruquimia y otra persona que la aprovechara se convertiría en un feruquimista de manera temporal que tiene la capacidad de llenar una mente de metal (suponiendo que la mente de metal de nicrosil estuviera [[Feruquimia\|liberada]]).[27] Entre otras cosas, una mente de metal de nicrosil puede usarse para almacenar el [[Aliento Divino]] de los [[Retornado\|Retornados]] y la capacidad de usar varias [[Potencia\|Potencias]] de los [[Caballeros Radiantes]].[28] Llenar una mente de metal de nicrosil lo más rápido posible oculta a una persona del sentido de la vida de un [[Despertador\|despertador]].[29]
 
-## Feruchemical Use
-A nicrosil [[Ferring\|Ferring]] is known as a **Soulbearer**. Nicrosil is used to store [[Investiture\|Investiture]]. This ability is not well understood in the Terris community (even by those who utilize it). A Soulbearer stores their ability to use their Investiture, making their [[Invested Art\|Invested Art]] weaker. Tapping would increase the potency of the Soulbearer's Invested Art, allowing them to surpass the usual limits. For example, a [[Twinborn\|Twinborn]] who is both a Soulbearer and [[Brass\|Soother]] would be able to take control of a [[Koloss\|Koloss]].
-Assuming the nicrosilmind was [[/wiki/Feruchemy#Unkeyed Metalminds]], a Soulbearer could store their ability to use Feruchemy and another person tapping it would be turned into a temporary Feruchemist who has the ability to fill a metalmind. Among other things, a nicrosilmind can be used to store the [[Divine Breath\|divine Breath]] of the [[Returned\|Returned]] and the ability to use various [[Surge\|surges]] of the [[Knights Radiant\|Knights Radiant]]. Filling a nicrosilmind as much as possible can hide a person from an [[Awakener\|Awakener's]] life sense.
+### Composición
 
-### Compounding
-Next to nothing is known about the possible applications of [[Compounding\|Compounding]] Feruchemical nicrosil, however it is theoretically possible to create a metalmind as Invested as [[Nightblood\|Nightblood]].
+No se sabe casi nada sobre las posibles aplicaciones de [[Composición\|componer]] nicrosil feruquímico, sin embargo es teóricamente posible crear una mente metálica tan Investida como [[Sangre Nocturna]].[30]
 
-## Hemalurgic Use
-When used as a Hemalurgic spike, nicrosil steals [[Investiture\|Investiture]]. This does not steal powers—the ability to use Invested Arts like Allomancy or [[Sand mastery\|sand mastery]]—but rather general Investiture, such as a piece of a person's soul or [[BioChromatic Breath\|BioChromatic Breaths]].
-If a [[Scadrian\|Scadrian]] is stabbed with a spike Invested with stolen Investiture from another Scadrian, they may temporarily gain Allomantic powers.
+## Uso hemalúrgico
 
-### Hemalurgic Constructs
- are created when a living human is implanted in the neck with a nicrosil spike charged with Investiture.
- are created when a living human is implanted in the chest with a nicrosil spike heavily charged with Investiture, a [[Steel Inquisitor\|Steel Inquisitor]]’s latticework of Allomantic and Feruchemical spikes, and a [[Trellium\|Trellium]] spike charged with an unknown attribute.
+Cuando se usa como púa hemalúrgica, el nicrosil roba [[Investidura]].[31]. Esto no roba los poderes —la capacidad de usar artes investidas como la alomancia o la [[Maestría de la arena\|maestría de la arena]]—sino más bien Investidura en general, como una parte del alma de una persona o [[Aliento biocromático\|alientos]].[32][33]
 
-## Trivia
-In the [[Mistborn Adventure Game\|Mistborn Adventure Game]] nicrosil can be used to convert between forms of [[Investiture\|Investiture]]. This allows for a [[Feruchemist\|Feruchemist]] to convert between attributes stored in their [[Metalmind\|metalminds]] (i.e. converting the mental speed in a zincmind into the strength in a pewtermind).
+Si un [[Scadriano\|scadriano]] es apuñalado con un clavo Invertido con la Investidura robada de otro scadriano, puede obtener temporalmente poderes Alománticos.[32]
 
+## Curiosidades
 
-https://coppermind.net/wiki/Nicrosil
+- En *[[Mistborn Adventure Game]]* el nicrosil se puede usar para cambiar entre formas de [[Investidura]]. Esto permite a un [[Feruquimista\|feruquimista]] cambiar entre los atributos almacenados en sus [[Mente de metal\|mentes de metal]] (por ejemplo, convertir la velocidad mental de una mente de metal de zinc en la fuerza de una mente de metal de peltre).

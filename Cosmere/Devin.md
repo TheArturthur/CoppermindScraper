@@ -1,12 +1,12 @@
-|**Devin**|
+---
+url: "https://es.coppermind.net/wiki/Devin"
+---
+|**Devin **||
 |-|-|
-|**Groups**|[[Reckoners\|Reckoners]]|
-|**Homeworld**|[[Earth (Reckoners)\|Earth (Reckoners)]]|
-|**Introduced In**|*[[Firefight\|Firefight]]*|
+|**Grupo **|[[Reckoners]]🐱︎|
+|**Mundo natal **|[[Tierra (Reckoners)]]|
+|**Presentado en **|*[[Firefight]]*|
 
-**Devin** is the leader of a [[Reckoners\|Reckoners]] cell.
-When [[Jonathan Phaedrus\|Prof]], [[Tia\|Tia]], and [[David Charleston\|David]] left [[Newcago\|Newcago]] to assist the Reckoners cell in [[Babilar\|Babilar]], Devin's team traveled from  to reinforce [[Abraham\|Abraham]] and [[Cody\|Cody]] in Newcago. They were already on their way when Prof's team left and Prof instructed Abraham and Cody not to engage any [[Epic\|Epics]] until they arrived.
+**Devin** is the leader of a [[Reckoners]] cell.[1]
 
-
-
-https://coppermind.net/wiki/Devin
+When [[Jonathan Phaedrus\|Prof]], [[Tia]], and [[David Charleston\|David]] left Newcago to assist the Reckoners cell in [[Babilar]], Devin's team traveled from St. Louis to reinforce [[Abraham]] and [[Cody]] in Newcago. They were already on their way when Prof's team left and Prof instructed Abraham and Cody not to engage any Epics until they arrived.[1]

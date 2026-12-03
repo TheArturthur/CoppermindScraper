@@ -1,12 +1,12 @@
-|**Rianal**|
+---
+url: "https://es.coppermind.net/wiki/Rianal"
+---
+|**Rianal **||
 |-|-|
-|**Nation**|[[Rira (country)\|Rira]]|
-|**World**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|**Nación **|[[Rira (country)\|Rira]]|
+|**Mundo **|[[Roshar]]🐱︎|
+|**Universo **|[[Cosmere]]|
 
-**Rianal** is a place "far to the west" of [[Alethkar\|Alethkar]] on Roshar.
-[[Drehy\|Drehy]] is from there. Given Drehy's blond hair, it is likely Rianal is in [[Rira (country)\|Rira]].
+**Rianal** es un lugar "del oeste lejano" de [[Alezkar]] en Roshar.[1]
 
-
-
-https://coppermind.net/wiki/Rianal
+[[Drehy]] es de allí. Por el pelo rubio de Drehy,[1] es probable que Rianal esté en [[Rira (país)\|Rira]].

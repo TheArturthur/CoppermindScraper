@@ -1,24 +1,26 @@
-|**Chemoarish**|
+---
+url: "https://es.coppermind.net/wiki/Chemoarish"
+aliases:
+  - "Madrepolvo"
+---
+|**Chemoarish **||
 |-|-|
-|**Abilities**|[[Splinter\|Splinter]] of [[Odium\|Odium]]|
-|**Titles**|Dustmother|
-|**Groups**|[[Unmade\|Unmade]]|
-|**Species**|[[Spren\|Spren]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[The Way of Kings\|The Way of Kings]]*|
+|**Capacidades **|[[Astilla]] de [[Odium]]|
+|**Títulos **|Madrepolvo|
+|**Grupo **|Deshecho|
+|**Especie **|[[Spren]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
->“* Chemoarish, the Dustmother, has some of the most varied lore surrounding her. The wealth of it makes sorting lies from truths extremely difficult. I do believe she is not the [[Nightwatcher\|Nightwatcher]], contrary to what some stories claim.*”
-\- From Hessi's Mythica, page 231[1]
+>“*Chemoarish, la Madrepolvo, está rodeada por las leyendas más variopintas. Existen tantas que separar la mentira de la verdad se revela difícil en extremo. Pero estoy convencida de que no es la Vigilante Nocturna, como afirman algunos relatos. *”
+>\- De la Mítica de Hessi, página 231[1]
 
+**Chemoarish** es una de los [[Deshecho\|Deshechos]],[1] unos antiguos y terribles [[Spren\|spren]] de [[Odium]].[2]
 
-**Chemoarish** is one of the [[Unmade\|Unmade]], an ancient and terrible [[Spren\|spren]] of [[Odium\|Odium]].
+## Vista general
 
-## Overview
-Little is known about Chemoarish, and she isn't known to be active since [[Aharietiam\|Aharietiam]]. She is culturally remembered during the [[Era of Solitude\|Era of Solitude]], but a variety of myths and stories have grown up around her, obscuring the truth. She is often referred to as the **Dustmother** in modern times, and is  sometimes mistakenly conflated with the [[Nightwatcher\|Nightwatcher]], a spren of [[Cultivation\|Cultivation]]. The people of [[Bavland\|Bavland]] swear by the Dustmother's name. Some associate her with the disappearance of entire cities during the Desolations.
+Poco se sabe sobre Chemoarish, y no se le ha visto activa desde [[Aharietiam]]. Es culturalmente recordada durante la [[Era de la Soledad]], pero una variedad de mitos e historias han crecido alrededor de ella, oscureciendo la verdad.[3] A menudo se habla de ella como la **Madrepolvo** en los tiempos actuales y a veces se la mezcla erróneamente con la [[Vigilante Nocturna]], un spren de [[Cultivación]].[1] La gente de [[Bavlandia]] juran en nombre de la Madrepolvo.[4] Algunos la asocian con la desaparición de ciudades enteras durante las Desolaciones.[5]
 
-## Trivia
-The name Chemoarish is possibly derived from , an ancient Middle-Eastern god. It could also be derived from , a mythical bird from Persian Mythology.
+## Curiosidades
 
-
-https://coppermind.net/wiki/Chemoarish
+- El nombre de Chemoarish probablemente derive de Qhemos, un antiguo dios del Oriente Medio.[6] También podría venir de Chamrosh, un ave mítica de la mitología persa.

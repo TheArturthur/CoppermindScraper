@@ -1,10 +1,10 @@
-For the historical figure, see [[Zellion (Threnody)\|Zellion (Threnody)]].
-**Zellion** is a Yolish name that means "One Who Finds".
+---
+url: "https://es.coppermind.net/wiki/Zellion"
+---
+**Zellion** es un nombre de Yolen que significa «El que encuentra».[1]
 
-## Spoiler Warning
-The following link contains major spoilers for the whole of *[[The Sunlit Man\|The Sunlit Man]]*. Please be very sure you have either read the book or are happy to be spoiled on some major points of the story.
+## Aviso de spoiler
 
-[[Sigzil\|SPOILERS AHEAD]]
+El siguiente enlace contiene spoilers importantes de todo *[[El Hombre Iluminado]]*. Por favor, asegúrese de haber leído el libro o estar dispuesto a que le estropeen algunos puntos importantes de la historia.
 
-
-https://coppermind.net/wiki/Zellion
+[[Sigzil\|SPOILERS ADELANTE]]

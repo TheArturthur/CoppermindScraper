@@ -1,30 +1,39 @@
-|**Skaa**|
+---
+url: "https://es.coppermind.net/wiki/Skaa"
+---
+|**Skaa **||
 |-|-|
-||
-|**Related to**|[[Final Empire\|Final Empire]]|
-|**World of Origin**|[[Scadrial\|Scadrial]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
+|![[attachments/200px-Skaa.png]]||
+|**Relacionado con **|[[Imperio Final]]|
+|**Mundo de origen **|[[Scadrial]]|
+|**Universo de origen **|[[Cosmere]]|
 
-The **skaa** are a race of humans on [[Scadrial\|Scadrial]].
-The skaa were effectively created by the [[Lord Ruler\|Lord Ruler]] when he forcibly divided the people of the world. Skaa were believed to be descendants of the people who did not support the Lord Ruler during his rise to power, unlike the nobles. However, it is later revealed that skaa were created during the Lord Ruler's [[Ascension of the Lord Ruler\|Ascension]], when he altered the physiology of people. The majority of the people he changed became skaa, built to be shorter, hardier, and more fertile. These physical differences were small, and have mostly been erased by noble and skaa interbreeding over the thousand years of the [[Final Empire\|Final Empire's]] history. All skaa [[Allomancer\|Allomancers]] are the result of noble and skaa blood mixing during some point in the person's heritage.
+Los **skaa** son una raza de humanos de [[Scadrial]].
 
-## Culture
-While not technically , because by law they are not the property of their masters, in practice they are treated like cattle and given about as much respect. The skaa are the beaten down, oppressed working class, and because of this many are timid in regards to the nobles. Skaa generally keep to themselves, and in the cities, a large number turn to a life of crime to sustain themselves.
-Those who are not criminals are worked to near death in some situations by their masters. Most skaa toil on farms and canals, while others labor in mines or factories. Plantation skaa are especially brutalized and often do not live as long as their city counterparts as they are killed if they are unable to work. Only very skilled skaa are able to have a trade and work as a craftsman, like [[Clubs\|Clubs]], although they are still underpaid and looked down upon by the nobility.
-Skaa are fearful of the evening [[Mist\|mists]] due to folklore and misinformation spread by the nobles, believing those who go out into the mists are killed and turn into [[Mistwraith\|mistwraiths]]. They often create knickknacks such as small [[Sunwraith\|sunwraith]] guardian effigies, designed to ward off especially thick mists at night. Skaa maintain an oral tradition of [[Longtales\|longtales]], folk stories that pass on values and wisdom. On plantations, runaway skaa rely on a hidden network to help them traverse the canals. Like the nobility, skaa marriages legally require an obligator’s witness, but many skaa have developed their own informal ceremonies to mark spousal relationships. Most skaa in large industrial cities work in factories or mills and live in crowded tenements owned by their noble employers. Skaa are usually paid in tokens that can be redeemed for specific food or resources, rather than in clips and boxings. Skaa elders provide blessings for marriages, births, and funerals. In the [[Eastern Dominance\|Eastern Dominance]], skaa were required to wear dingy colors so they blended in with the ash they were responsible for cleaning.
-Skaa living in the outer dominances, far from the Central Dominance, are allowed to own lands and become rich, but the Lord Ruler does not allow this to become publicly known. Nobles from the Eastern Dominance make an effort to speak to skaa as little as possible. To reduce the need for complex communication, nobles clap their hands together or pound the ground with their dueling canes in designated patterns, thus conveying common instructions. For the skaa [[Worktide\|Worktides]] are joyous celebrations.
+Fueron creados en realidad por el [[Lord Legislador\|lord Legislador]] cuando dividió por la fuerza a la gente del mundo. Se creía que los skaa eran descendientes de la gente que no apoyó al lord Legislador durante su ascenso al poder, a diferencia de los nobles.[1] Sin embargo, más tarde se revela que los skaa fueron creados durante la [[Ascensión del lord Legislador\|Ascensión]], cuando él alteró la fisiología de la gente. La mayoría de las personas a las que cambió se convirtieron en skaa, creados para ser más bajos, más resistentes y más fértiles.[2] Estas diferencias físicas eran pequeñas, y han sido borradas en su mayoría por el mestizaje entre nobles y skaa durante los mil años de historia del [[Imperio Final]]. Todos los [[Alomante\|alomantes]] skaa son el resultado de la mezcla de sangre noble y skaa durante algún momento de la herencia de la persona.[3]
 
-## Notable skaa
-For a complete list of skaa characters, see :Category: Skaa.
+## Cultura
 
-[[Kelsier\|Kelsier]]
-[[Vin\|Vin]]
-[[Clubs\|Clubs]]
-[[Dockson\|Dockson]]
-[[Demoux\|Demoux]]
-[[Ham\|Ham]]
-[[Spook\|Spook]]
+Aunque técnicamente no son esclavos, porque por ley no son propiedad de sus amos, en la práctica se les trata como al ganado y se les da el mismo respeto. Los skaa son la clase trabajadora oprimida y golpeada, y por ello muchos son tímidos ante los nobles. Los skaa se mantienen generalmente aislados y, en las ciudades, un gran número recurre a una vida de delincuencia para mantenerse.
 
+Los que no son criminales son sometidos a trabajos casi mortales  por sus amos. Los skaa de las plantaciones son especialmente maltratados y a menudo no viven tanto como sus homólogos de la ciudad, ya que son asesinados si no pueden trabajar. Sólo los skaa muy hábiles pueden tener un oficio y trabajar como artesanos, como [[Clubs]], aunque siguen estando mal pagados y siendo menospreciados por la nobleza.[4].
 
+Los skaa mantienen el miedo a las [[Brumas\|brumas]] vespertinas debido al folclore y a la desinformación difundida por los nobles, creyendo que aquellos que se adentran en las brumas son asesinados y se convierten en [[Espectro de la bruma\|espectros de la bruma]].[5]
 
-https://coppermind.net/wiki/Skaa
+Los skaa que viven en los dominios exteriores, lejos del Dominio Central, pueden poseer tierras y enriquecerse, pero el lord Legislador no permite que esto se conozca públicamente.[6]
+
+## Skaa destacados
+
+- [[Kelsier]]
+
+- [[Vin]]
+
+- [[Clubs]]
+
+- [[Dockson]]
+
+- [[Demoux]]
+
+- [[Ham]]
+
+- [[Fantasma]]

@@ -1,37 +1,29 @@
-|***I Hate Dragons***|
+---
+url: "https://es.coppermind.net/wiki/I_Hate_Dragons"
+---
+|***I Hate Dragons* **||
 |-|-|
-|**Released**|December 2011|
-|**Word Count**|2,015|
+|**Fecha original **|Diciembre de 2011|
+|**Número de Palabras **|2,015|
 
-***I Hate Dragons*** is a short story written by [[Brandon Sanderson\|Brandon Sanderson]] as part of a dialogue exercise. He wrote the story using only dialogue, although admittedly, he did use large caps and occasionally very descriptive conversation. Some time later, Brandon expanded the short story, putting in descriptions, and added more chapters.
-The short story can also be found in ** (WordFire Press, 2016).
+***I Hate Dragons***[NdT 1] es una historia corta escrita por [[Brandon Sanderson]] como un ejercicio para practicar el diálogo. Escribió la historia utilizando por tanto solo el diálogo como elemento narrativo, aunque lo cierto es que usó largos capítulos y de vez en cuando conversaciones muy descriptivas.[1] Tiempo después, Brandon expandió esta historia corta, introduciendo descripciones y añadiendo más capítulos.[2]
 
-## Contents
+Además de estar en su página web, esta historia corta se puede encontrar en la antología *Dragon Writers: An Anthology* (WordFire Press, 2016).
 
-1 Summary. [[#Summary]] 
+## Resumen
 
-1. [[#Original]] 
-1. [[#Extended]] 
+[[Skip]] tiene la inusual habilidad de oler delicioso para los dragones, y también puede oír la puntuación y la ortografía cuando la gente (o los dragones) hablan. Debido al primer talento, Skip actúa como cebo en una cuadrilla de cazadores de dragones. El líder de la banda, Master Johnston, sólo paga a Skip con comida.
 
+Durante una cacería, Skip le pregunta a Johnston si puede cambiar de papel y convertirse en uno de los cazadores. Johnston intenta apaciguarlo con cumplidos y un aumento porcentual sin sentido.
 
-2 Cosmere. [[#Cosmere]] 
-3 Notes. [[#Notes]] 
+Entonces llega un dragón, Johnston se esconde y Skip se mete en su papel. El dragón insulta la actuación de Skip e intenta convencerle de que se deje comer. Tras un rato discutiendo sobre los papeles de los humanos y los dragones en la cadena alimentaria, Skip finge estar convencido para ponerse en posición para la trampa. Entonces los cazadores salen y matan al dragón.
 
+### Ampliado
 
-## Summary
-### Original
-[[Skip\|Skip]] has the unusual ability to smell delicious to the dragons, and he can also hear punctuation and spelling when people (or dragons) speak. Because of the former talent, Skip acts as bait in a crew of dragon hunters. The leader of the crew, , only pays Skip in food.
-During a hunt, Skip ask Johnston if he can switch roles and become one of the actual hunters instead. Johnston tries to appease him with compliments and a meaningless percentage-based raise.
-A dragon then comes, Johnston hides, and Skip gets into his role. The dragon insults Skip's acting and attempts to convince Skip to let himself be eaten. After some time arguing about the roles of humans and dragons in the food chain, Skip pretends to be convinced to get into position for the trap. The hunters then come out and kill the dragon.
+En esta versión, tenemos algunas descripciones y detalles adicionales sobre el mundo, como que es un cubo. Las habilidades de Skip se llaman knacks, y la mayoría de la gente de su lado del cubo tiene algún tipo de knack. Pero la trama comienza prácticamente igual que en la versión original.
 
-### Extended
-In this version, we get some additional descriptions and details about the world, like that it is a cube. Skip's abilities are called knacks, and most people on his side of the cube have some kind of knack. But the actual plot begins mostly the same as the original version.
-After the dragon is dead, Skip reflects on his own mortality. A sorceress takes Johnston's sword and opens the dragon’s stomach. It is filled with riches, but the sorceress does not find what she was searching for. She tells Johnston to move the hunters into the more-dangerous mountains with larger draconic beasts.
-The sorceress then talks to Skip and tries to dissuade him from quitting his role as bait. Skip explains that he does not get paid, and that he wishes to invent a dictionary. The sorceress promises to help him with his dream of writing a dictionary if Skip continues to be bait for a few more weeks. Skip never agrees, but the sorceress seems to think he does. Their conversation ends, a couple hours pass, and Skip finds himself alone and cornered by another dragon.
+Una vez muerto el dragón, Skip reflexiona sobre su propia mortalidad. Una hechicera coge la espada de Johnston y abre el estómago del dragón. Está lleno de riquezas, pero la hechicera no encuentra lo que buscaba. Le dice a Johnston que traslade a los cazadores a las montañas más peligrosas con bestias dracónicas más grandes.
 
-## Cosmere
-At FanX 2025 Brandon read an excerpt of an unnamed and unfinished story being narrated by Hoid that included both [[Knack\|knacks]] and [[Dragon\|dragons]]. When questioned on this later he confirmed that the story took place on the same world as *I Hate Dragons*.
+La hechicera habla entonces con Skip e intenta disuadirle de que abandone su papel de cebo. Skip le explica que no le pagan y que quiere inventar un diccionario. La hechicera promete ayudarle con su sueño de escribir un diccionario si sigue siendo el cebo durante unas semanas más. Él nunca accede, pero la hechicera parece creer que sí. Su conversación termina, pasan un par de horas y Skip se encuentra solo y acorralado por otro dragón.
 
-
-
-https://coppermind.net/wiki/I_Hate_Dragons
+## Notas del traductor

@@ -1,16 +1,16 @@
-|**Gevelmar**|
+---
+url: "https://es.coppermind.net/wiki/Gevelmar"
+---
+|**Gevelmar **||
 |-|-|
-|**Family**|
-|**Children**|[[Malise Gevelmar\|Malise Gevelmar]]|
-|**Nationality**|[[Veden\|Veden]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Words of Radiance\|Words of Radiance]]*|
+|**Familia **||
+|**Hijos **|[[Malise Gevelmar]]|
+|**Nacionalidad **|[[De Jah Keved\|de Jah Keved]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
 
-Brightlord **Gevelmar** is a [[Lighteyes\|lighteyed]] [[Veden\|Veden]] lord on [[Roshar\|Roshar]].
-In 1169, Gevelmar arranged for his youngest daughter [[Malise Gevelmar\|Malise]] to marry the much older [[Lin Davar\|Lin Davar]]. He sent Malise to the Davar estate, along with the appropriate writs of marriage. Gevelmar was a rural lord of little consequence, likely of the fifth or sixth [[Dahn\|dahn]]. The marriage was presumably political in nature since Lin needed a new wife and House Davar still had some prestige at the time.
-[[Tavinar\|Tavinar]] knew of Gevelmar.
+El brillante **Gevelmar** es un señor [[Ojos claros\|ojos claros]] [[Veden\|veden]] en [[Roshar]].[1]
 
+En 1169, Gevelmar arregló el matrimonio de su hija menor, [[Malise Gevelmar\|Malise]], con el mucho mayor [[Lin Davar]]. Envió a Malise a la finca Davar, junto con los documentos matrimoniales correspondientes.[1] Gevelmar era un señor rural de poca importancia,[2] probablemente del quinto o sexto [[Dahn\|dahn]]. El matrimonio presumiblemente tenía un carácter político, ya que Lin necesitaba una nueva esposa y la casa Davar aún conservaba cierto prestigio en ese momento.[3]
 
-
-https://coppermind.net/wiki/Gevelmar
+[[Tavinar]] sabía de Gevelmar.[1]

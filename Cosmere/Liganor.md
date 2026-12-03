@@ -1,23 +1,23 @@
-|**Liganor**|
+---
+url: "https://es.coppermind.net/wiki/Liganor"
+---
+|**Liganor **||
 |-|-|
-|**Profession**|Potter|
-|**Residence**|[[Urithiru\|Urithiru]]|
-|**Homeworld**|[[Roshar\|Roshar]]|
-|**Universe**|[[Cosmere\|Cosmere]]|
-|**Introduced In**|*[[Rhythm of War\|Rhythm of War]]*|
+|**Oficio **|Alfarero|
+|**Residencia **|[[Urithiru]]|
+|**Mundo natal **|[[Roshar]]|
+|**Universo **|[[Cosmere]]|
+|**Presentado en **|*[[El ritmo de la guerra]]*|
 
->“*Something's happening, Alalan. Something in the atrium. I don’t like it. I think I’ll close the shop today. Just in case.*”
-\-Liganor to Alalan[1]
+>“*Está pasando algo, Alalan. En el atrio. No me gusta. Creo que hoy cerraré la tienda. Por si acaso. *”
+>\- Liganor a Alalan[1]
 
+**Liganor** es un alfarero [[Ojos claros\|ojos claros]] en [[Urithiru]], [[Roshar]].[1]
 
-**Liganor** is a [[Lighteyed\|lighteyed]] potter in [[Urithiru\|Urithiru]] on [[Roshar\|Roshar]].
+## Apariencia y personalidad
 
-## Appearance and Personality
-Liganor is a nice older man. He is short, bald, and somewhat tubby with a short neck. He is brave enough to keep his shop open during the tower's occupation, but he is too fearful to make an open stand supporting the [[Knights Radiant\|Knights Radiant]] when he realizes things are brewing for a fight in the atrium.
+Liganor es un hombre mayor agradable. Es bajo, calvo y algo rechoncho, con el cuello corto. Es lo suficientemente valiente como para mantener su tienda abierta durante la ocupación de la torre, pero es demasiado temeroso para hacer una postura abierta de apoyo a los [[Caballeros Radiantes]] cuando se da cuenta de que las cosas se están preparando para una pelea en el atrio.[1]
 
-## History
-Master Liganor at some point moved to [[Urithiru\|Urithiru]] and opened a pottery shop in the market that consisted of a workroom and a showroom down below, with his personal rooms upstairs. He used to do all of the glaze work on the pottery himself, but after employing [[Gub\|Gub]] and [[Alalan\|Alalan]] he delegated that particular task to Gub. Liganor kept his shop open for business during [[Raboniel\|Raboniel's]] occupation of the tower. The day of [[Kaladin\|Kaladin's]] final confrontation with [[Lezian\|Lezian]], he came in from the atrium and discussed the situation with Alalan, looking to him for approval in closing the shop. After locking the door, he retreated upstairs.
+## Historia
 
-
-
-https://coppermind.net/wiki/Liganor
+El maestro Liganor en algún momento se mudó a [[Urithiru]] y abrió una tienda de cerámica en el mercado que consistía en una sala de trabajo y una sala de exposición abajo con sus habitaciones personales arriba. Solía realizar él mismo todo el trabajo de vidriado de la cerámica, pero tras contratar a [[Gub]] y [[Alalan]] delegó esa tarea concreta en Gub. Liganor mantuvo abierta su tienda durante la ocupación de la torre por [[Rabeniel]]. El día del enfrentamiento final de [[Kaladin]] con [[Lezian]], llegó del atrio y discutió la situación con Alalan, buscando su aprobación para cerrar la tienda. Tras cerrar la puerta, se retiró al piso de arriba.[1]
