@@ -1,0 +1,15 @@
+{
+  "main.css": "./static/css/main.f1779990.chunk.css",
+  "main.js": "./static/js/main.d2a03344.chunk.js",
+  "main.js.map": "./static/js/main.d2a03344.chunk.js.map",
+  "static/js/1.8f854571.chunk.js": "./static/js/1.8f854571.chunk.js",
+  "static/js/1.8f854571.chunk.js.map": "./static/js/1.8f854571.chunk.js.map",
+  "static/js/2.135375ad.chunk.js": "./static/js/2.135375ad.chunk.js",
+  "static/js/2.135375ad.chunk.js.map": "./static/js/2.135375ad.chunk.js.map",
+  "runtime~main.js": "./static/js/runtime~main.da6208e8.js",
+  "runtime~main.js.map": "./static/js/runtime~main.da6208e8.js.map",
+  "static/css/main.f1779990.chunk.css.map": "./static/css/main.f1779990.chunk.css.map",
+  "index.html": "./index.html",
+  "precache-manifest.463dc517f75cd70be60ecb8894e0ccad.js": "./precache-manifest.463dc517f75cd70be60ecb8894e0ccad.js",
+  "service-worker.js": "./service-worker.js"
+}
